@@ -111,5 +111,6 @@ jobs:
             echo "No validation report changes."
           else
             git commit -m "Add Hungarian localisation validation report"
+            git pull --rebase origin main
             git push origin HEAD:main
           fi
