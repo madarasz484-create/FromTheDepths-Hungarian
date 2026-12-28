@@ -1,0 +1,113 @@
+name: Validate Hungarian localisation
+
+on:
+  push:
+    paths:
+      - "_unpacked/pack/Loc_contents/**/HU.json"
+      - ".github/workflows/validate-hungarian.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Check Hungarian files against English sources
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          import re
+          from pathlib import Path
+
+          root = Path("_unpacked/pack/Loc_contents")
+          report_path = Path("_unpacked/pack/HUNGARIAN_VALIDATION_REPORT.txt")
+          tag_re = re.compile(r"<[^>]+>|\\{[^{}]+\\}|%(?:[0-9]+\\$)?[a-zA-Z]|\\\\[nrt]|\\$[A-Za-z_][A-Za-z0-9_]*")
+          errors = []
+          total = 0
+          matching = 0
+          same_as_english = 0
+          missing_meta = 0
+
+          def collect(node, prefix=""):
+              out = {}
+              if isinstance(node, dict):
+                  for key, value in node.items():
+                      path = prefix + "/" + str(key)
+                      if key == "t" and isinstance(value, str):
+                          out[prefix] = value
+                      else:
+                          out.update(collect(value, path))
+              elif isinstance(node, list):
+                  for index, value in enumerate(node):
+                      out.update(collect(value, prefix + "/" + str(index)))
+              return out
+
+          hu_files = sorted(root.rglob("HU.json"))
+          if not hu_files:
+              errors.append("No HU.json files were found.")
+          for hu_path in hu_files:
+              total += 1
+              en_path = hu_path.with_name("EN.json")
+              meta_path = hu_path.with_name("HU.json.meta")
+              if not en_path.exists():
+                  errors.append("Missing EN source: " + str(en_path))
+                  continue
+              if not meta_path.exists():
+                  missing_meta += 1
+                  errors.append("Missing HU meta: " + str(meta_path))
+              try:
+                  hu = json.loads(hu_path.read_text(encoding="utf-8-sig"))
+                  en = json.loads(en_path.read_text(encoding="utf-8-sig"))
+                  if hu.get("Language") != 16:
+                      errors.append("Wrong language ID: " + str(hu_path))
+                  hu_items = collect(hu.get("Items", {}))
+                  en_items = collect(en.get("Items", {}))
+                  if set(hu_items) != set(en_items):
+                      errors.append("Key mismatch: " + str(hu_path))
+                  else:
+                      matching += 1
+                  for key, source_text in en_items.items():
+                      translated_text = hu_items.get(key)
+                      if translated_text == source_text and source_text.strip():
+                          same_as_english += 1
+                      if translated_text is not None:
+                          if sorted(tag_re.findall(source_text)) != sorted(tag_re.findall(translated_text)):
+                              errors.append("Markup/placeholder mismatch: " + str(hu_path) + " " + key)
+              except Exception as exc:
+                  errors.append("JSON error: " + str(hu_path) + " | " + str(exc))
+
+          lines = [
+              "Hungarian JSON files checked: " + str(total),
+              "Files with matching English key structure: " + str(matching),
+              "Non-empty strings still identical to English: " + str(same_as_english),
+              "Missing HU meta files: " + str(missing_meta),
+              "Validation errors: " + str(len(errors)),
+              ""
+          ] + errors
+          report_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+          print("\n".join(lines))
+          if errors:
+              raise SystemExit(1)
+          PY
+
+      - name: Commit validation report
+        if: always()
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _unpacked/pack/HUNGARIAN_VALIDATION_REPORT.txt
+          if git diff --cached --quiet; then
+            echo "No validation report changes."
+          else
+            git commit -m "Add Hungarian localisation validation report"
+            git push origin HEAD:main
+          fi
