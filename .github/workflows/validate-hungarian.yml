@@ -28,7 +28,7 @@ jobs:
 
           root = Path("_unpacked/pack/Loc_contents")
           report_path = Path("_unpacked/pack/HUNGARIAN_VALIDATION_REPORT.txt")
-          tag_re = re.compile(r"<[^>]+>|\\{[^{}]+\\}|%(?:[0-9]+\\$)?[a-zA-Z]|\\\\[nrt]|\\$[A-Za-z_][A-Za-z0-9_]*")
+          tag_re = re.compile(r"<[^>]+>|[{][^{}]+[}]|%(?:[0-9]+[$])?[a-zA-Z]|\\[nrt]|[$][A-Za-z_][A-Za-z0-9_]*")
           errors = []
           total = 0
           matching = 0
