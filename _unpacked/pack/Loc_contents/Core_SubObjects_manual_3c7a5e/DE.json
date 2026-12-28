@@ -1,0 +1,119 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Beine, Gangzyklen und die Gelenke, aus denen sie bestehen",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Läufer",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systeme",
+      "s": 0,
+      "d": ""
+    },
+    "9f1c0a52-4d3b-4e17-8a26-1b7c05d9e340_header": {
+      "v": 1,
+      "t": "Woraus ein Läufer besteht",
+      "s": 0,
+      "d": ""
+    },
+    "9f1c0a52-4d3b-4e17-8a26-1b7c05d9e340_paragraph": {
+      "v": 2,
+      "t": "Ein Läufer besteht aus einem <<Gangart-Taktgeber>> und einigen Beinen. Der Taktgeber lässt einen Takt auf einem benannten Kanal laufen, und jedes Gelenk und jeder Fuß auf diesem Kanal folgt ihm mit seiner eigenen Phase. Zwei Beine, die um einen halben Zyklus versetzt sind, ergeben einen Gang. Es wird keine Steckplatine gebraucht.\n\nEin Bein besteht aus einem Gelenk für die Hüfte, meist einem zweiten für das Knie, oft einem dritten für den Knöchel und einem <<Klemmfuß>> unten, der sich am Boden festhält. Zum Laufen braucht es nur Hüfte und Knie. Welches Gelenk du für die Hüfte nimmst, hängt davon ab, wie das Bein hängt: siehe nächster Abschnitt.\n\n<<Zum Fahren muss nichts verdrahtet werden.>> Halte Vorwärts gedrückt, um vorwärts zu laufen, Rückwärts, um rückwärts zu laufen, und lass los, um anzuhalten. Die KI kann ihn genauso steuern. Aktiviere beim Bauen <<Immer laufen>> am Taktgeber, um den Zyklus zu beobachten, ohne zu fahren.",
+      "s": 0,
+      "d": ""
+    },
+    "2b8e6d14-77af-42c0-9c58-3ea1d0b95f76_header": {
+      "v": 1,
+      "t": "Wie herum gehören die Gelenke?",
+      "s": 0,
+      "d": ""
+    },
+    "2b8e6d14-77af-42c0-9c58-3ea1d0b95f76_paragraph": {
+      "v": 2,
+      "t": "Es gibt zwei Arten, ein Bein an ein Gelenk zu hängen. Das Spiel erkennt selbst, welche du gebaut hast, und der Baumodus warnt dich, wenn du irgendwo zwischen beiden gelandet bist.\n\n<<Neben der Achse hängend.>> Schraube das Gelenk seitlich an, sodass seine Achse seitlich aus dem Fahrzeug zeigt und das Bein daneben herabhängt wie eine Tür an ihrem Scharnier. Das Drehen des Gelenks ist der Schritt, also reicht ein einfacher <<Drehblock>>. Die Achse muss quer zum Läufer liegen: Zeigt sie längs, schwingt das Bein seitlich aus und der Läufer paddelt.\n\n<<Am Ende der Achse hängend.>> Dreh das Gelenk um, sodass sein Schaft nach unten zeigt, und bau das Bein daran nach unten. Jetzt dreht das Gelenk das Bein nur noch um dessen Längsachse, also braucht der Schritt eine zweite Achse: Nimm ein <<Kugelgelenk>>. Der Schaft muss nach unten zeigen, denn die Standhöhe wird entlang des Schafts gemessen. Das Gelenk muss in Fahrzeuglängsrichtung zeigen, denn das ist die Ebene, in der das Bein schwingt. Rollst du es um eine Vierteldrehung, schwingt das Bein seitlich aus.\n\nOb vorwärts oder rückwärts gerichtet, macht keinen Unterschied, und eine Hüfte hat keinen Umkehrschalter. Ein leicht schief sitzendes Gelenk lässt sich mit dem Beinroll-Schieberegler im Reiter Gangart korrigieren.\n\nEin <<Knie>> ist einfacher. Knickt das Bein falsch herum, schalte <<Dieses Knie ist rückwärts montiert>> ein. Steht das Gelenk schräg, wenn das Bein gestreckt ist, gleiche das mit <<Mitte>> aus.",
+      "s": 0,
+      "d": ""
+    },
+    "60d4a7fb-1e95-4f38-b0c7-8d2569ae31c4_header": {
+      "v": 1,
+      "t": "Welcher Block für die Hüfte?",
+      "s": 0,
+      "d": ""
+    },
+    "60d4a7fb-1e95-4f38-b0c7-8d2569ae31c4_paragraph": {
+      "v": 2,
+      "t": "Das hängt nur davon ab, wie das Bein hängt.\n\nEin Bein, das neben dem Gelenk hängt, wird von der Drehung des Gelenks geschwungen, also ist ein <<Drehblock>> eine gute Hüfte.\n\nEin Bein, das am Ende der Achse hängt, braucht ein <<Kugelgelenk>>. Eine Achse schwingt das Bein, die andere hält sein Rollen fest, denn Knie, Knöchel und Fuß drehen sich alle mit diesem Rollen. Die Drehung bleibt dort, wo du sie einstellst, und bewegt sich nicht mit dem Zyklus. Richtest du eine der beiden Achsen eines Kugelgelenks als Hüfte ein, wird die andere mit eingerichtet.\n\nEin <<Knöchel>> folgt derselben Aufteilung. Neben seiner Achse hängend hält er den Fuß flach, indem er die Drehung der Gelenke darüber zurückdreht. Am Ende einer Achse ist er ein <<Kugelgelenk>>, auf den Boden gerichtet, und kann den Fuß auch flach auf einen Hang legen.",
+      "s": 0,
+      "d": ""
+    },
+    "a37f2c08-5b61-4d92-8e70-c419af6d8b25_header": {
+      "v": 1,
+      "t": "Ein Bein einrichten",
+      "s": 0,
+      "d": ""
+    },
+    "a37f2c08-5b61-4d92-8e70-c419af6d8b25_paragraph": {
+      "v": 2,
+      "t": "Öffne an der Hüfte <<Gangart>> und wähle <<Wo der Fuß sein muss>>, dann <<Hüfte>>. Gib dem Bein einen Namen. Trage die Länge von Oberschenkel und Unterschenkel ein, wie hoch der Läufer stehen soll, wie lang ein Schritt sein soll und wie hoch der Fuß angehoben wird.\n\nWähle am Knie <<Wo der Fuß sein muss>> und <<Knie>> und gib ihm denselben Beinnamen. Mehr braucht es nicht: Die Hüfte berechnet, wie weit es sich beugt.\n\nWähle am Knöchel <<Fuß waagerecht halten>>. Montiere ihn nach unten gerichtet am unteren Ende des Unterschenkels, mit dem Fuß darunter, genauso herum wie die anderen Gelenke am Bein. Er gleicht die Neigung der Gelenke darüber aus, sodass der Fuß flach bleibt. Das braucht beide Achsen des Gelenks, also wird beim Einrichten der einen die andere mit eingerichtet.\n\nAn einem steilen Seitenhang wird der Fuß flach, zeigt dann aber quer zum Läufer. In Längsrichtung ist es exakt.\n\nSchalte am Fuß <<Nach Gangart-Kanal takten>> ein, gib ihm denselben Kanal und denselben <<Beinnamen>> wie der Hüfte und stelle sein Standphasenfenster passend zur Standphase der Hüfte ein. Ohne Beinnamen klemmen und heben sich alle Füße im selben Moment, und der Läufer kann keinen Schritt machen.",
+      "s": 0,
+      "d": ""
+    },
+    "7c4e1a90-63bd-4f52-9de8-2a0f5c81b743_header": {
+      "v": 1,
+      "t": "Wenden",
+      "s": 0,
+      "d": ""
+    },
+    "7c4e1a90-63bd-4f52-9de8-2a0f5c81b743_paragraph": {
+      "v": 2,
+      "t": "Ein Läufer lenkt mit seinen Beinen. Wendet er, verkürzen die Beine auf der Innenseite der Kurve ihren Schritt, während die auf der Außenseite ihren behalten.\n\n<<Mit den Beinen lenken>> am Taktgeber gibt an, wie stark. Bei einhalb treten die inneren Beine auf der Stelle und der Läufer dreht sich um sie. Bei eins laufen sie rückwärts und er dreht sich auf der Stelle. Bei null schreiten die Beine gleichmäßig und er dreht sich allein mit seinen <<Klemmfüßen>>.\n\nDer Schritt wird immer nur verkürzt, nie verlängert. Ein Bein auf der Mittellinie nimmt an einer Kurve nicht teil.",
+      "s": 0,
+      "d": ""
+    },
+    "c58b1e73-9042-4a6d-bf31-72e0d4a95c68_header": {
+      "v": 1,
+      "t": "Erst zuschauen, dann fahren",
+      "s": 0,
+      "d": ""
+    },
+    "c58b1e73-9042-4a6d-bf31-72e0d4a95c68_paragraph": {
+      "v": 2,
+      "t": "Solange der Reiter <<Gangart>> offen ist, wird das Bein in Originalgröße in der Welt eingezeichnet.\n\nDie <<blaue Linie>> ist der Schaft, die Richtung, in die das Bein verläuft. Die <<orangen Striche>> zeigen, in welche Richtung der Fuß nach vorn schreitet. Die <<Schleife>> ist der Weg, den der Fuß ziehen wird, und das <<magentafarbene Kreuz>> zeigt, wo sich der Fuß gerade im Zyklus befindet.\n\nZwei Dinge werden <<rot>>. Eine rote Schleife bedeutet, dass das Bein zu kurz ist, um diesen Teil zu erreichen, der Fuß also zu kurz kommt und schleift. Rote Striche bedeuten, dass das Gelenk gerollt ist und das Bein seitwärts schwingen würde. Behebe beides, bevor du weitere Beine genauso baust.",
+      "s": 0,
+      "d": ""
+    },
+    "e2917d4a-b358-4c06-9d71-05af8362ce19_header": {
+      "v": 1,
+      "t": "Mehr als zwei Beine",
+      "s": 0,
+      "d": ""
+    },
+    "e2917d4a-b358-4c06-9d71-05af8362ce19_paragraph": {
+      "v": 2,
+      "t": "Stelle am Taktgeber die Anzahl der Beine ein, wähle eine Gangart und nummeriere dann jedes Bein an seiner Hüfte. <<Abwechselnd>> versetzt die ungeraden Beine um einen halben Zyklus gegenüber den geraden: ein zweibeiniger Gang oder ein vierbeiniger Trab. <<Welle>> verteilt die Beine gleichmäßig über den Zyklus, für sechs oder acht Beine.\n\nMit gewählter Gangart wird die Phase aus der Beinnummer berechnet, du musst sie also nicht in jedes Gelenk eintippen.",
+      "s": 0,
+      "d": ""
+    },
+    "7d0a63c5-4e18-49bf-a2c9-1b6e57d0842f_header": {
+      "v": 1,
+      "t": "Wenn er nicht läuft",
+      "s": 0,
+      "d": ""
+    },
+    "7d0a63c5-4e18-49bf-a2c9-1b6e57d0842f_paragraph": {
+      "v": 2,
+      "t": "Bewegt sich gar nichts, sieh zuerst am Taktgeber nach. Der Zyklus läuft nur, wenn der Läufer gesteuert wird, ohne Gas steht er also still. Schalte beim Bauen <<Immer laufen>> ein. Der Reiter des Taktgebers zeigt die Zyklusposition und listet jede Achse auf, die ihm folgt, jeweils mit Phase und ob sie in der Standphase oder in der Schwungphase ist. Zwei Beine, die sich abwechseln sollten, zeigen dieselbe Phase, wenn sie falsch eingerichtet sind.\n\nBewegt er sich, aber falsch, warnt der Baumodus vor den meisten Fehlern: ein Bein ohne Namen, ein Knie, dessen Bein keine Hüfte hat, zwei Hüften am selben Bein, eine Hüfte auf einem Block, der keine sein kann, eine Hüfte, die so gerollt ist, dass ihr Bein seitwärts schwingt, eine Hüfte, deren Bein nicht nach unten hängt, ein Schritt, der länger ist, als das Bein reicht, ein Läufer, der voll gestreckt steht.\n\nBewegen sich die Beine, aber der Läufer bleibt, wo er ist, sieh dir die Füße an. Sie halten sich am Boden fest, während das Bein nach hinten schwingt, und jeder Fuß braucht den Beinnamen der Hüfte darüber, um von einem Bein zum nächsten zu übergeben. Ein Fuß ohne Namen wird im Baumodus markiert.\n\nLäuft er zwar, taumelt aber, sieh dir an den Gelenken die Einstellungen zur <<Lagekorrektur>> an. Sie korrigieren den Zyklus, damit der Läufer waagerecht und auf seiner Fahrhöhe bleibt.\n\n<<Er läuft, neigt sich aber immer weiter.>> Ein Bein unter der Mitte des Läufers kann sein Nicken nicht halten. Stehen die Beine nebeneinander, kann der Läufer sein Nicken nur halten, indem er die Füße nach vorn und hinten setzt. Genau das macht <<Längs ausgleichen>> an der Hüfte. Die Einrichtungsschaltfläche stellt es für dich ein, und der Baumodus warnt, wenn nichts das Nicken hält. Soll er still an einem Hang stehen, verteile die Beine entlang des Fahrzeugs: Die Einrichtungsschaltfläche gibt aus, wie viel Nicken jedes Bein halten kann, aufgesetzt und schreitend.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

@@ -1,0 +1,191 @@
+{
+  "Items": {
+    "Attribute_IdleThrust": {
+      "v": 2,
+      "t": "대기 추력: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleThrust_tip": {
+      "v": 1,
+      "t": "전투 중이 아니고 웨이포인트로 이동하지도 않을 때 이 정도의 추력을 사용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance": {
+      "v": 2,
+      "t": "대기 선회 거리: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance_tip": {
+      "v": 1,
+      "t": "대기 중에는 마지막 웨이포인트 주변을 이 거리로 선회합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Pitch": {
+      "v": 1,
+      "t": "피치 0 유지",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchDemandOf": {
+      "v": 2,
+      "t": "피치 요구값 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AdjustYaw": {
+      "v": 1,
+      "t": "요 조정을 위해 피치 제어 중",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Pitching": {
+      "v": 1,
+      "t": "웨이포인트를 향하도록 피치 조정 중",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ReachWaypointAltitude": {
+      "v": 1,
+      "t": "웨이포인트 고도에 도달하도록 피치 조정 중",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingUp": {
+      "v": 1,
+      "t": "{0}. 피치 상승 중({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingDown": {
+      "v": 1,
+      "t": "{0}. 피치 하강 중({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Roll": {
+      "v": 1,
+      "t": "롤 0 유지",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AchievingRollDemandOf": {
+      "v": 2,
+      "t": "{0}의 롤 요구값 달성 중",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Banking": {
+      "v": 2,
+      "t": "뱅크 {0}로 조정 중",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingRight": {
+      "v": 1,
+      "t": "{0}. 우측 롤 중({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingLeft": {
+      "v": 1,
+      "t": "{0}. 좌측 롤 중({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ControlPitch": {
+      "v": 1,
+      "t": "피치 제어를 위해 요 조정 중",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Yawing": {
+      "v": 1,
+      "t": "웨이포인트를 향해 요 조정 중",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingRight": {
+      "v": 1,
+      "t": "{0}. 우측 요 조정 중({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingLeft": {
+      "v": 1,
+      "t": "{0}. 좌측 요 조정 중({1})",
+      "s": 0,
+      "d": ""
+    },
+    "String_SetPointIs": {
+      "v": 1,
+      "t": "설정값은 목표 피치이고, 제어 변수는 현재 피치입니다. 뱅크 선회 중에는 제어값이 요 각도 오차이고 설정값은 0입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_BringVehiclePitchControlVariable": {
+      "v": 1,
+      "t": "뱅크 선회에서는 이 모듈을 사용해 기체 피치(제어 변수)를 원하는 설정값으로 맞춥니다. 그 밖의 상황에서는 요 오차를 0으로 맞추는 데 사용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurRoll": {
+      "v": 1,
+      "t": "설정값은 목표 롤이고, 제어 변수는 기체의 롤입니다. 롤축 장비를 제어합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurAltitude": {
+      "v": 1,
+      "t": "설정값은 목표 고도이고, 제어 변수는 현재 고도입니다. 출력은 호버축 장비를 제어합니다. 뱅크 선회 중에는 요 모듈의 피치 설정값을 결정하는 데도 사용됩니다. '목표 고도에 도달하기 위한 피치' 모드에서는 호버 출력에 최대 피치 값을 곱한 값을 피치 제어기의 설정값으로 사용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_VehicleRolledAbove45Strafing": {
+      "v": 1,
+      "t": "기체의 롤 각도가 45°를 초과하면 횡이동 축 장비를 제어해 원하는 고도에 도달하도록 횡이동을 사용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Unused": {
+      "v": 1,
+      "t": "미사용",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_CannotSitStationary": {
+      "v": 1,
+      "t": "{0} 사용 시 <<추락하지 않고 정지>>할 수 없으면 추락합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReliesOnHoverPid": {
+      "v": 1,
+      "t": "{0}에는 피치 제어기와 <<호버 PID>>가 필요합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_BankingTurnsBenefit": {
+      "v": 1,
+      "t": "뱅크 선회 중 요 제어기로 피치를 제어하려면 좋은 <<호버 PID>>가 도움이 됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_OptionalFeatureOfThisAi": {
+      "v": 1,
+      "t": "<<고도 제어>>는 이 AI의 유용한 선택 기능입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_InForwardMotionOnly": {
+      "v": 1,
+      "t": "기체가 <<후진>>할 수 있다면 6축 또는 호버 기동을 고려하세요. 이 기동은 전진만 사용합니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

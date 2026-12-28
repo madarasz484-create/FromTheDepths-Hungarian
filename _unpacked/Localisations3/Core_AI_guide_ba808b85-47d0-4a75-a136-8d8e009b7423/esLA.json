@@ -1,0 +1,395 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Aprende a construir sistemas de detección para la IA",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Detección",
+      "s": 0,
+      "d": ""
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_description": {
+      "v": 1,
+      "t": "Los sistemas de detección son componentes de IA y necesitan una conexión a la IA para funcionar... así que empezamos colocando el mainframe de IA al que pertenecerá todo nuestro equipo de detección.",
+      "s": 0,
+      "d": ""
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_extraNote": {
+      "v": 1,
+      "t": "En general, un barco necesita equipo de detección orientado en todas direcciones, con parte del equipo sobre el agua (radar, IR, visible, láser) y parte bajo el agua (sónar).",
+      "s": 0,
+      "d": ""
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_description": {
+      "v": 1,
+      "t": "Conectaremos todo nuestro equipo físicamente, lo que nos ayuda a ser más discretos (¡el enemigo puede detectar las señales inalámbricas!).",
+      "s": 0,
+      "d": ""
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_extraNote": {
+      "v": 2,
+      "t": "Los componentes con un campo de observación amplio (como este radar de 360 grados) tienen peor precisión que los de campo más reducido (como el equipo de 90 grados y los \"seguidores\").",
+      "s": 0,
+      "d": ""
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_extraNote": {
+      "v": 1,
+      "t": "Los sensores de retrorreflexión enemigos pueden detectar las cámaras visibles, así que son menos discretas que las cámaras IR.",
+      "s": 0,
+      "d": ""
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_extraNote": {
+      "v": 1,
+      "t": "Probablemente los submarinos enemigos también usen sónar activo, así que podríamos colocar un sónar pasivo en lugar de uno activo y detectaríamos sus \"pings\".",
+      "s": 0,
+      "d": ""
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_description": {
+      "v": 1,
+      "t": "Ahora mismo no tenemos nada que pueda detectar un submarino. Añadimos un sónar activo de 360 grados y un sónar de 90 grados que mire hacia delante.",
+      "s": 0,
+      "d": ""
+    },
+    "faeb569e-73ba-4fc0-a53d-00229e23f3f9_description": {
+      "v": 1,
+      "t": "Los telémetros de coincidencia son una gran alternativa a las cámaras visibles, ya que dan muy buenas estimaciones de distancia y de rumbo. Sustituyamos algunas de nuestras cámaras de 90 grados por telémetros de coincidencia. ",
+      "s": 0,
+      "d": ""
+    },
+    "95484186-358e-497b-b481-effeabd7a788_extraNote": {
+      "v": 1,
+      "t": "Todos los seguidores pueden ver en todas direcciones (van montados en cardanes y pueden girar). Sin embargo, necesitan una línea de visión válida hasta el objetivo para poder seguirlo.",
+      "s": 0,
+      "d": ""
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_extraNote": {
+      "v": 1,
+      "t": "Si no tienes suficiente capacidad de procesamiento, la frecuencia de detección de todo tu equipo se reduce. Nunca se detendrá, porque el mainframe aporta dos unidades de capacidad de procesamiento automáticamente.",
+      "s": 0,
+      "d": ""
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_description": {
+      "v": 1,
+      "t": "Para todo este equipo de detección necesitamos mucha capacidad de procesamiento. Añadimos tarjetas de procesamiento de uso general para aportarla. Cada pieza de equipo de detección requiere una cantidad distinta de capacidad de procesamiento.",
+      "s": 0,
+      "d": ""
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_name": {
+      "v": 1,
+      "t": "El mainframe",
+      "s": 0,
+      "d": ""
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_name": {
+      "v": 1,
+      "t": "Conexiones",
+      "s": 0,
+      "d": ""
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_name": {
+      "v": 1,
+      "t": "Radar de búsqueda",
+      "s": 0,
+      "d": ""
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_name": {
+      "v": 1,
+      "t": "Cámaras",
+      "s": 0,
+      "d": ""
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_name": {
+      "v": 1,
+      "t": "Sónares",
+      "s": 0,
+      "d": ""
+    },
+    "faeb569e-73ba-4fc0-a53d-00229e23f3f9_name": {
+      "v": 1,
+      "t": "Telémetros",
+      "s": 0,
+      "d": ""
+    },
+    "95484186-358e-497b-b481-effeabd7a788_name": {
+      "v": 1,
+      "t": "Seguidores",
+      "s": 0,
+      "d": ""
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_name": {
+      "v": 1,
+      "t": "Tarjetas de procesamiento de uso general",
+      "s": 0,
+      "d": ""
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_name": {
+      "v": 1,
+      "t": "Vista general",
+      "s": 0,
+      "d": ""
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_name": {
+      "v": 1,
+      "t": "Tarjeta de procesamiento de uso general",
+      "s": 0,
+      "d": ""
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_extraNote": {
+      "v": 1,
+      "t": "Como referencia, la mayoría de piezas de detección usan entre 1 y 3 de capacidad de procesamiento. Si no hay suficiente, baja la frecuencia de detección, lo que provoca imprecisión. ",
+      "s": 0,
+      "d": ""
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_name": {
+      "v": 1,
+      "t": "Cámara visual",
+      "s": 0,
+      "d": ""
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_name": {
+      "v": 1,
+      "t": "Radar activo",
+      "s": 0,
+      "d": ""
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_extraNote": {
+      "v": 1,
+      "t": "A diferencia de las cámaras visuales, el radar no puede ver a través de vidrio, ojos de buey ni barandillas. Debe estar sobre el agua para funcionar.",
+      "s": 0,
+      "d": ""
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_name": {
+      "v": 1,
+      "t": "Cámara IR",
+      "s": 0,
+      "d": ""
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_extraNote": {
+      "v": 1,
+      "t": "A diferencia de las cámaras visuales, la cámara IR no puede ver a través de vidrio, ojos de buey ni barandillas. Debe estar sobre el agua para funcionar.",
+      "s": 0,
+      "d": ""
+    },
+    "bd0aa0e6-5787-4de5-bd66-6e6c5b3d1cde_name": {
+      "v": 1,
+      "t": "Sónar activo",
+      "s": 0,
+      "d": ""
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_name": {
+      "v": 1,
+      "t": "Telémetro",
+      "s": 0,
+      "d": ""
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_extraNote": {
+      "v": 1,
+      "t": "El telémetro tiene una versión básica y otra blindada. La básica tiene más puntos de conexión para otros bloques, mientras que la blindada es más resistente y más cara.",
+      "s": 0,
+      "d": ""
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_name": {
+      "v": 1,
+      "t": "Seguidores",
+      "s": 0,
+      "d": ""
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_extraNote": {
+      "v": 1,
+      "t": "Ninguno de los seguidores funciona bajo el agua.",
+      "s": 0,
+      "d": ""
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_name": {
+      "v": 1,
+      "t": "Soporte de boyas de radar/sónar",
+      "s": 0,
+      "d": ""
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_extraNote": {
+      "v": 1,
+      "t": "Un vehículo solo puede desplegar tantas boyas de misil como soportes de boyas tenga. Si solo tienes un soporte de boyas de radar, solo puedes disparar un misil con boya de radar a la vez.",
+      "s": 0,
+      "d": ""
+    },
+    "9838eb61-3094-45c1-852f-f1e5eaede4d7_name": {
+      "v": 1,
+      "t": "Sensor de retrorreflexión",
+      "s": 0,
+      "d": ""
+    },
+    "0b69e50a-bd0e-45df-890e-2531ee3040c4_name": {
+      "v": 1,
+      "t": "Radar pasivo",
+      "s": 0,
+      "d": ""
+    },
+    "b79a37ad-d905-4fb8-bb00-800c07261986_name": {
+      "v": 1,
+      "t": "Sónar pasivo",
+      "s": 0,
+      "d": ""
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_name": {
+      "v": 1,
+      "t": "Rastreador inalámbrico",
+      "s": 0,
+      "d": ""
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_extraNote": {
+      "v": 1,
+      "t": "El rastreador inalámbrico no necesita línea de visión y funciona tanto sobre el agua como bajo ella, por lo que conviene añadirlo a la mayoría de vehículos junto a su mainframe de IA como último recurso de detección.",
+      "s": 0,
+      "d": ""
+    },
+    "1ee27a9e-46b8-4584-bfaf-11c65d2b672b_name": {
+      "v": 1,
+      "t": "Transmisor entre vehículos",
+      "s": 0,
+      "d": ""
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_name": {
+      "v": 1,
+      "t": "Interfaz/parámetros avanzados",
+      "s": 0,
+      "d": ""
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_extraNote": {
+      "v": 1,
+      "t": "Si la configuración de tu partida tiene la detección automática en 1, esta interfaz está deshabilitada.",
+      "s": 0,
+      "d": ""
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_extraNote": {
+      "v": 1,
+      "t": "Aunque el equipo de detección necesita un mainframe para funcionar, todas las detecciones hechas por todos los mainframes de un vehículo se comparten entre todos ellos. Esto significa que, si usas varios mainframes, no necesitas varios conjuntos duplicados de equipo de detección.",
+      "s": 0,
+      "d": ""
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_description": {
+      "v": 1,
+      "t": "Empezaremos añadiendo un radar de búsqueda 360 que, por su posición, podrá ver objetivos sobre el agua hacia delante, atrás, izquierda, derecha y arriba. No tendrá mucho alcance, pero funcionará en la mayoría de situaciones y solo requiere un componente.",
+      "s": 0,
+      "d": ""
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_description": {
+      "v": 1,
+      "t": "Las cámaras tienen una \"precisión de rumbo\" fantástica (mucho mejor que el radar). Tienen muy mala \"precisión de distancia\" (al contrario que el radar). Además detectan todo tipo de objetivos sobre el agua a distancias muy grandes. Añadimos tres cámaras de 90 grados... una hacia la izquierda, otra hacia la derecha y otra hacia delante.",
+      "s": 0,
+      "d": ""
+    },
+    "95484186-358e-497b-b481-effeabd7a788_description": {
+      "v": 1,
+      "t": "Hay seguidores de radar, de telémetro láser, IR y visibles. Los seguidores NO PUEDEN detectar un objetivo nuevo, pero a cada uno se le puede indicar que siga UN objetivo existente y darán detecciones de muy alta calidad sobre ese objetivo.",
+      "s": 0,
+      "d": ""
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_extraNote": {
+      "v": 1,
+      "t": "Por defecto, los mundos integrados tienen una precisión de detección automática de 0.1, lo que significa que la IA nunca está totalmente ciega ante la presencia enemiga. Si eres un jugador nuevo y quieres construir y probar sin necesidad de detección, puedes ajustar y anular el control deslizante \"precisión de detección automática\" en la pestaña Config. del menú Opciones.",
+      "s": 0,
+      "d": ""
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_description": {
+      "v": 1,
+      "t": "La detección es esencial para que los diseños con IA puedan apuntar con precisión a los enemigos. Hay varios bloques para ello, cada uno con sus ventajas e inconvenientes. La mayoría necesitan una línea de visión despejada para funcionar, y todos deben estar conectados a la IA de alguna manera. Esta guía repasa los conceptos básicos del sistema en su conjunto.",
+      "s": 0,
+      "d": ""
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_description": {
+      "v": 1,
+      "t": "Todas las formas de detección dependen de la \"capacidad de procesamiento de uso general\" (GPPP). Cada tarjeta de procesamiento de uso general aumenta este valor en 1 y son esenciales para tener suficientes opciones de detección en un vehículo. Se conectan al sistema de IA principalmente mediante conectores. Los diseños con varios componentes de detección necesitan mucha capacidad de procesamiento, así que reserva bastante espacio para ellas.",
+      "s": 0,
+      "d": ""
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_extraNote": {
+      "v": 1,
+      "t": "La mayoría de sistemas de detección activa tienen dos variantes: una que solo ve por delante (90 grados) y otra que ve a su alrededor (360 grados). Aunque la primera tiene un campo de visión limitado, usa menos capacidad de procesamiento y da lecturas más precisas.",
+      "s": 0,
+      "d": ""
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_description": {
+      "v": 1,
+      "t": "Hay dos tipos de detección: \"activa\" y \"pasiva\". Primero repasaremos los sistemas de detección activa, que buscan objetivos activamente, empezando por la cámara visual. Es el componente de detección más universal: detecta vehículos sobre el agua y en el aire según su superficie y orientación, pero no puede ver bajo el agua. Ofrece una precisión angular de rumbo excelente, pero estimaciones de distancia pobres. Las cámaras visuales son menos eficaces de noche, y el humo también puede reducir su eficacia.\n\nLas cámaras visuales necesitan una línea de visión despejada, pero pueden ver a través de vidrio, ojos de buey y barandillas, lo que permite protegerlas mejor. Deben estar sobre el agua para funcionar.\n\nLa detección visual habilita la opción \"apuntar a grupos de bloques\" de la tarjeta de selección de punto de puntería.",
+      "s": 0,
+      "d": ""
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_description": {
+      "v": 1,
+      "t": "El radar activo es otra forma habitual de detección. Igual que la cámara visual, detecta vehículos sobre el agua y en el aire según su superficie, pero no bajo el agua. En cambio, ofrece una precisión de distancia mucho mejor a costa de algo de precisión angular de rumbo. El radar activo es una gran forma universal de detección, ya que no le afecta el ciclo de día y noche, pero no puede seguir con precisión a los vehículos que usan emisores de chaff, y algunos materiales como la aleación son más difíciles de detectar.\n\nLa detección por radar habilita la opción \"apuntar a grupos de bloques\" de la tarjeta de selección de punto de puntería.",
+      "s": 0,
+      "d": ""
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_description": {
+      "v": 1,
+      "t": "La cámara IR es ideal para detectar vehículos que usan bloques calientes, como motores a reacción. Esto la hace mucho más eficaz para ver la mayoría de aviones pequeños que otras detecciones activas, aunque cualquier vehículo que apenas use motores, como los veleros, puede evitar ser vista por una cámara IR. En precisión angular y de distancia es similar a las cámaras visuales.\n\nLa detección IR habilita la opción \"apuntar a bloques calientes\" de la tarjeta de selección de punto de puntería.",
+      "s": 0,
+      "d": ""
+    },
+    "bd0aa0e6-5787-4de5-bd66-6e6c5b3d1cde_description": {
+      "v": 1,
+      "t": "El sónar activo usa pulsos de sonido para detectar vehículos bajo el agua, como submarinos, y es una de las pocas formas de detección que funcionan bajo el agua. Tiene muy buena precisión angular y de distancia, y es más eficaz viendo vehículos grandes con exteriores rugosos y metálicos. Necesita una línea de visión despejada y debe estar bajo el agua para funcionar.\n\nLa detección por sónar habilita la opción \"apuntar a grupos de bloques\" de la tarjeta de selección de punto de puntería.",
+      "s": 0,
+      "d": ""
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_description": {
+      "v": 1,
+      "t": "El telémetro es un bloque de detección grande con cámaras visuales en sus extremos. Tiene una precisión angular y de distancia excelente, que mejora aún más en las variantes más anchas. Por su forma y porque solo ve hacia delante, suele añadirse a las torretas de cañones. Igual que las cámaras visuales, necesita una línea de visión despejada, pero puede ver a través de vidrio, ojos de buey y barandillas. Solo los extremos del telémetro, donde están las cámaras, necesitan ese espacio libre.\n\nComo el telémetro funciona de forma parecida a la cámara visual, es menos eficaz de noche y el humo lo perturba. No funciona bajo el agua.",
+      "s": 0,
+      "d": ""
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_description": {
+      "v": 1,
+      "t": "Los seguidores dependen de otro equipo de detección para encontrar objetivos; después siguen esos objetivos y dan lecturas de detección precisas sobre ellos. Hay varios tipos de seguidores basados en otros sistemas de detección activa, cada uno con sus ventajas e inconvenientes.\n\nEl único seguidor que no tiene equivalente de detección activa es el seguidor con telémetro láser, que usa un láser para seguir un objetivo detectado. Puede ver a través de vidrio, ojos de buey y barandillas, igual que las cámaras visuales. Como usa un láser, el humo lo perturba.",
+      "s": 0,
+      "d": ""
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_description": {
+      "v": 1,
+      "t": "La última forma de detección activa son las boyas de radar y de sónar. Permiten usar módulos de boya de radar/sónar en los misiles, que son formas de detección desplegables. Por ejemplo, un submarino, que normalmente no puede detectar aviones porque bajo el agua solo funciona el sónar, puede desplegar una boya de radar que flotará hasta la superficie y hará de radar, permitiendo al submarino detectarlos. También funciona al revés: los aviones pueden desplegar boyas de sónar para detectar submarinos.",
+      "s": 0,
+      "d": ""
+    },
+    "9838eb61-3094-45c1-852f-f1e5eaede4d7_description": {
+      "v": 1,
+      "t": "Vistos los sistemas de detección activa, pasemos a los pasivos, que funcionan de forma más discreta y localizan a los enemigos a partir de su propio equipo y comportamiento.\n\nEl sensor de retrorreflexión usa un láser invisible para localizar componentes ópticos enemigos, como las cámaras visuales (pero no las cámaras IR), y da detecciones de esos vehículos con buena precisión. El enemigo no puede ver este láser, lo que permite detectar un vehículo sigilosamente siempre que se vean sus cámaras visuales. El sistema de retrorreflexión funciona incluso a través de vidrio, ojos de buey y barandillas, pero no bajo el agua.",
+      "s": 0,
+      "d": ""
+    },
+    "0b69e50a-bd0e-45df-890e-2531ee3040c4_description": {
+      "v": 1,
+      "t": "El radar pasivo escucha los radares activos enemigos y da detecciones de esos vehículos con una precisión general bastante buena. También detecta eficazmente los misiles con buscador de radar y las boyas de radar para que los sistemas defensivos los destruyan, lo que lo convierte en una gran opción para vehículos grandes que suelen ser objetivo de misiles de radar. Ve a su alrededor en todas direcciones, siempre que tenga una línea de visión despejada y esté sobre el agua.",
+      "s": 0,
+      "d": ""
+    },
+    "b79a37ad-d905-4fb8-bb00-800c07261986_description": {
+      "v": 1,
+      "t": "El sónar pasivo escucha sonidos bajo el agua, como sónares activos enemigos, hélices y motores, y da detecciones de esos vehículos con buena precisión general. También detecta eficazmente los torpedos guiados por sónar y las boyas de sónar para que los sistemas defensivos los destruyan. Ve a su alrededor en todas direcciones, siempre que tenga una línea de visión despejada y esté bajo el agua.",
+      "s": 0,
+      "d": ""
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_description": {
+      "v": 1,
+      "t": "El último tipo de detección pasiva es el rastreador inalámbrico. Escucha las transmisiones inalámbricas de los vehículos enemigos para obtener detecciones de ellos. Esto incluye la comunicación con transmisores/receptores de IA, los transmisores entre vehículos (explicados a continuación) y las boyas de sónar/radar. Cuanto mayor sea la distancia y el número de actividades inalámbricas emitidas, mejor puede seguirlas el rastreador. Sin embargo, su precisión angular y de distancia es bastante pobre, por lo que necesita otras formas de detección, como los seguidores, para mejorar esas lecturas.",
+      "s": 0,
+      "d": ""
+    },
+    "1ee27a9e-46b8-4584-bfaf-11c65d2b672b_description": {
+      "v": 1,
+      "t": "Vistas todas las formas de detección pasiva y activa, aún queda un bloque especializado para los sistemas de detección: el transmisor entre vehículos. Cualquier vehículo con este transmisor comparte sus datos de detección con los vehículos aliados, lo que permite que algunos diseños funcionen sin ninguna detección propia siempre que otros vehículos les envíen información de detección. Sin embargo, usar este transmisor permite automáticamente que un enemigo con un rastreador inalámbrico detecte a quien lo usa. Los perturbadores de señal ECM también pueden perturbar el transmisor e impedir por completo que funcione.",
+      "s": 0,
+      "d": ""
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_description": {
+      "v": 1,
+      "t": "Esta última página trata información avanzada sobre la interfaz de detección. Puedes presionar 'Q' sobre un bloque de detección para abrir un menú que muestra lo bien que cada bloque de detección ve al enemigo seleccionado, y también puedes ajustar algunos parámetros, como los tiempos de promediado de velocidad, rumbo y distancia, para afinar cómo apunta la IA a partir de esas detecciones. Los parámetros predeterminados suelen funcionar bien, así que no se recomienda cambiarlos hasta que tengas mucha experiencia con el funcionamiento interno de la detección en su conjunto.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

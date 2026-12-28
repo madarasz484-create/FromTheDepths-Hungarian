@@ -1,0 +1,269 @@
+{
+  "Items": {
+    "Param_WarheadArmDelay": {
+      "v": 1,
+      "t": "Retardo de armado de la ojiva",
+      "s": 0,
+      "d": ""
+    },
+    "Param_WarheadArmDelay_Desc": {
+      "v": 1,
+      "t": "El misil no explotará hasta que haya pasado este tiempo desde el lanzamiento",
+      "s": 0,
+      "d": ""
+    },
+    "Param_WarheadArmDelay_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Param_GuideActDelay": {
+      "v": 1,
+      "t": "Retardo de activación del guiado",
+      "s": 0,
+      "d": ""
+    },
+    "Param_GuideActDelay_Desc": {
+      "v": 1,
+      "t": "El guiado se activará este tiempo después del lanzamiento",
+      "s": 0,
+      "d": ""
+    },
+    "Param_GuideActDelay_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectElev_Desc": {
+      "v": 1,
+      "t": "El misil será eyectado con esta elevación desde la plataforma de lanzamiento",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectElev_Format": {
+      "v": 1,
+      "t": "{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectAzi": {
+      "v": 1,
+      "t": "Acimut de eyección",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectAzi_Desc": {
+      "v": 1,
+      "t": "El misil será eyectado con este acimut desde la plataforma de lanzamiento",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectAzi_Format": {
+      "v": 1,
+      "t": "{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FreeSpaceUsedFor": {
+      "v": 1,
+      "t": "Espacio interno libre usado para",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FreeSpaceUsedFor_Desc": {
+      "v": 1,
+      "t": "El volumen interno libre que traen algunos componentes se usará para este fin",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ThrustBeforeLocking": {
+      "v": 1,
+      "t": "Empuje antes de fijar",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ThrustBelowLocking_Format": {
+      "v": 1,
+      "t": "{0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Error_NoGantries": {
+      "v": 1,
+      "t": "Sin pórticos",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_ConnectsForwards": {
+      "v": 1,
+      "t": "Se conecta por delante con bloques de misil",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_SupportsOneMissile": {
+      "v": 1,
+      "t": "Admite un misil por plataforma de lanzamiento",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FullAmmoCost": {
+      "v": 2,
+      "t": "Costo de material de carga completa: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LaunchSpeed": {
+      "v": 2,
+      "t": "Velocidad de lanzamiento: <<{0}m/s>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Ejectors": {
+      "v": 3,
+      "t": "<<{0}>> eyectores conectados a esta plataforma de lanzamiento",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_EjectElev": {
+      "v": 2,
+      "t": "Elevación de eyección: <<{0}°>>, acimut: <<{1}°>>",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectEli": {
+      "v": 1,
+      "t": "Elevación de eyección",
+      "s": 0,
+      "d": ""
+    },
+    "No": {
+      "v": 1,
+      "t": "No",
+      "s": 0,
+      "d": ""
+    },
+    "Yes": {
+      "v": 1,
+      "t": "Sí",
+      "s": 0,
+      "d": ""
+    },
+    "Param_RailEject": {
+      "v": 1,
+      "t": "Soltado como bomba",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughMaterialToReload": {
+      "v": 1,
+      "t": "No hay material suficiente para terminar de recargar",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughEnergyToReload": {
+      "v": 1,
+      "t": "No hay energía suficiente para terminar de recargar",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance": {
+      "v": 1,
+      "t": "Guiado predeterminado",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance_Desc": {
+      "v": 1,
+      "t": "Elige el guiado predeterminado que se usará cuando no haya ningún otro guiado de mayor prioridad",
+      "s": 0,
+      "d": ""
+    },
+    "SeaSkim": {
+      "v": 1,
+      "t": "Rozando el mar|Sigue la dirección de lanzamiento durante los primeros segundos y después la dirección frontal del misil. Mantiene la altitud justo por debajo de la altitud de disparo y justo por encima del agua. ",
+      "s": 0,
+      "d": ""
+    },
+    "StraightLineFiring": {
+      "v": 1,
+      "t": "Recto (línea de disparo)| Se mueve siempre en la dirección en la que fue disparado.",
+      "s": 0,
+      "d": ""
+    },
+    "StraightLineMissile": {
+      "v": 1,
+      "t": "Recto (dirección actual del misil)| Se mueve siempre en la dirección en la que se está moviendo.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_EjectLimitedByHatch": {
+      "v": 1,
+      "t": "<<Ángulo de eyección limitado por la escotilla>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HackingCableUsed": {
+      "v": 1,
+      "t": "Cable de hackeo usado: {0}/{1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HackingProgress": {
+      "v": 1,
+      "t": "Captura por hackeo: {0}% - quedan {1}s",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HackingProgressHeld": {
+      "v": 1,
+      "t": "Captura por hackeo: {0}% - {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance_Altitude": {
+      "v": 1,
+      "t": "Altitud del guiado predeterminado",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance_Altitude_Desc": {
+      "v": 1,
+      "t": "La altitud a la que vuela un misil en 'Altitud fijada' mientras no tiene objetivo. Por debajo de 0 es bajo el agua.",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance_Altitude_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "LevelOff": {
+      "v": 1,
+      "t": "Vuelo nivelado|Sigue la dirección de lanzamiento durante los primeros segundos y después el rumbo del propio misil. Vuela nivelado a la altitud a la que está el misil.",
+      "s": 0,
+      "d": ""
+    },
+    "SetAltitude": {
+      "v": 1,
+      "t": "Altitud fijada|Sigue la dirección de lanzamiento durante los primeros segundos y después el rumbo del propio misil. Sube o baja hasta la altitud del guiado predeterminado y la mantiene.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_RailEject_Desc": {
+      "v": 1,
+      "t": "El misil será eyectado a 90° del riel, a baja velocidad",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ThrustBelowLocking_Desc2": {
+      "v": 1,
+      "t": "Empuje antes de que el misil fije un objetivo por primera vez, como porcentaje del empuje de su propulsor. Nunca baja del mínimo del propulsor, y 0% apaga el propulsor hasta entonces. Un misil sin buscador nunca fija un objetivo, así que vuela todo el trayecto con este empuje. Los propulsores de corto alcance lo ignoran.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

@@ -1,0 +1,203 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Controlador de racimo",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Este contenedor alberga tipos de misil más pequeños y los suelta en algún momento del vuelo del misil. Puedes ampliar su longitud y su volumen añadiendo extensiones de contenedor de racimo adyacentes.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DistToTarget": {
+      "v": 1,
+      "t": "Distancia al objetivo",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DistToTarget_Desc": {
+      "v": 2,
+      "t": "Inicia la liberación cuando la distancia al objetivo es inferior a este valor",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DistToTarget_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget": {
+      "v": 1,
+      "t": "Distancia al objetivo (inteligente)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget_Desc": {
+      "v": 1,
+      "t": "Inicia la liberación si la distancia al objetivo es inferior a este valor pero está aumentando",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime": {
+      "v": 1,
+      "t": "Soltar tras tiempo de vuelo",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime_Desc": {
+      "v": 1,
+      "t": "Inicia la liberación cuando haya transcurrido este tiempo de vuelo",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger": {
+      "v": 1,
+      "t": "Escalonado de suelta",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger_Desc": {
+      "v": 1,
+      "t": "Escalona opcionalmente la suelta de los misiles de racimo. Ajústalo a cero para soltarlos todos a la vez.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff": {
+      "v": 1,
+      "t": "Diferencia de tamaño",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff_Desc": {
+      "v": 1,
+      "t": "El número de tamaños por debajo del de nuestro misil entre los que elegimos la munición. Un misil grande con este valor a 1 solo disparará misiles medianos.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_SameOnly": {
+      "v": 2,
+      "t": "Solo el mismo nivel (H=H) (L=L) (M=M) (S=S)",
+      "s": 0,
+      "d": ""
+    },
+    "String_OneLevelBelow": {
+      "v": 2,
+      "t": "Un nivel por debajo (H=H/L) (L=L/M) (M=M/S)",
+      "s": 0,
+      "d": ""
+    },
+    "String_TwoLevelsBelow": {
+      "v": 2,
+      "t": "Dos niveles por debajo (H=H/L/M) (L=L/M/S) (M=M/S)",
+      "s": 0,
+      "d": ""
+    },
+    "String_ThreeLevelsBelow": {
+      "v": 2,
+      "t": "Tres niveles por debajo (H=H/L/M/S) (L=L/M/S) (M=M/S)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt": {
+      "v": 1,
+      "t": "Soltar por encima de la altitud",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt_Desc": {
+      "v": 1,
+      "t": "Los racimos se soltarán si subimos por encima de esta altitud",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt": {
+      "v": 1,
+      "t": "Soltar por debajo de la altitud",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt_Desc": {
+      "v": 1,
+      "t": "Los racimos se soltarán si bajamos por debajo de esta altitud",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity": {
+      "v": 1,
+      "t": "Velocidad de eyección",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity_Desc": {
+      "v": 1,
+      "t": "Velocidad adicional aplicada a las submuniciones eyectadas. Equivale a 0-4 componentes eyectores de misil. El valor depende del tamaño del misil.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity_Format": {
+      "v": 1,
+      "t": "{0:F1}x eyectores",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread": {
+      "v": 1,
+      "t": "Ángulo de dispersión de eyección",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread_Format": {
+      "v": 1,
+      "t": "{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread_Desc": {
+      "v": 1,
+      "t": "Ángulo de dispersión aleatoria (en grados) alrededor de la dirección de eyección configurada. Ajústalo a 0 para usar solo el acimut/elevación de eyección de la plataforma de lanzamiento. Los valores más altos crean un cono de dispersión más amplio.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

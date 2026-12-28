@@ -1,0 +1,149 @@
+{
+  "Items": {
+    "DropDown_Continuous": {
+      "v": 1,
+      "t": "Continu",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Continuous_Tip": {
+      "v": 1,
+      "t": "Tourne en continu dans le sens horaire (si la vitesse est positive) à vitesse constante",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ContinuousReverse": {
+      "v": 1,
+      "t": "Continu (inversé)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ContinuousReverse_Tip": {
+      "v": 1,
+      "t": "Tourne en continu dans le sens ANTI-horaire (si la vitesse est positive) à vitesse constante",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Rotate": {
+      "v": 1,
+      "t": "Pivoter vers un angle",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Rotate_Tip": {
+      "v": 1,
+      "t": "Ce mode permet un contrôle précis de l'angle du bloc rotatif. Le bloc rotatif tourne lentement pour atteindre cet angle.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RotateReverse": {
+      "v": 1,
+      "t": "Pivoter vers un angle (inversé)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RotateReverse_Tip": {
+      "v": 1,
+      "t": "Ce mode permet un contrôle précis de l'angle du bloc rotatif. Le bloc rotatif tourne lentement pour atteindre cet angle. Les commandes de changement d'angle sont inversées.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Données du rotor",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Données des rotors",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ModeOfOperation": {
+      "v": 2,
+      "t": "Choisissez le mode de fonctionnement. Le bloc rotatif peut pointer vers un angle donné, tourner à une vitesse fixe ou tourner très vite lorsque l'entrée est déclenchée",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LockInputs": {
+      "v": 1,
+      "t": "Verrouiller les entrées",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LockInputs_Tip": {
+      "v": 1,
+      "t": "Interdit les changements d'angle et de vitesse de rotation. Vous pourrez toujours les modifier manuellement dans les autres onglets de cette interface.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse": {
+      "v": 1,
+      "t": "Consommation d'énergie (actuelle / max.)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip": {
+      "v": 1,
+      "t": "Ce que ce bloc rotatif tire actuellement de la centrale, et le maximum qu'il pourrait tirer. En mode rotation, les {0}° par seconde de rotation sont gratuits et tout ce qui va plus vite coûte de la puissance, y compris les articulations qui suivent un cycle de marche. En mode continu, le coût vient de l'entraînement moteur.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TurningAt": {
+      "v": 1,
+      "t": "Rotation actuelle / max. avec puissance",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TurningAt_Tip": {
+      "v": 1,
+      "t": "La vitesse à laquelle ce bloc tourne actuellement, et la vitesse maximale qu'il pourrait atteindre avec de la puissance. Une articulation qui ne peut pas payer sa vitesse est ralentie à la vitesse gratuite, pas arrêtée. Si ces deux valeurs sont très éloignées et que la consommation d'énergie est au maximum, le véhicule ne peut pas se permettre la vitesse demandée.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AngleRange": {
+      "v": 1,
+      "t": "Empêche le bloc rotatif de tourner au-delà de ces angles. Utilisé dans les modes « Pivoter vers un angle ».",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip2": {
+      "v": 1,
+      "t": "Ce que ce bloc rotatif tire actuellement de la centrale, et le maximum qu'il pourrait tirer. En mode rotation, tourner jusqu'à {0}° par seconde est gratuit. Au-delà, cela coûte un montant constant, fixé par le poids porté et la vitesse réglée, et non par l'ampleur de la rotation. En mode continu, le coût vient de l'entraînement moteur.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip3": {
+      "v": 1,
+      "t": "Ce que l'entraînement moteur tire actuellement de la centrale, et le maximum qu'il pourrait tirer. Seul le mode continu consomme de la puissance. Tourner vers un angle est gratuit.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FastTurnCost": {
+      "v": 1,
+      "t": "Poids : {0}. Tourner vers un angle à plus de {1} rad/s coûte {2} de puissance.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FastTurnCost_Tip": {
+      "v": 1,
+      "t": "Plus la charge est lourde, plus la vitesse à laquelle il tourne gratuitement est basse. La puissance est un montant fixe qui dépend du poids, tiré seulement tant qu'il tourne plus vite que cela. S'il manque de puissance, il ralentit vers la vitesse gratuite.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip5": {
+      "v": 3,
+      "t": "Ce que l'entraînement moteur tire actuellement de la centrale, et le maximum qu'il pourrait tirer. Seul le mode continu a un entraînement moteur. Le coût pour tourner vite, sur la ligne au-dessus, n'est pas compté ici.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SupportCost": {
+      "v": 1,
+      "t": "Porter le véhicule coûte {0} de puissance en marchant, partagée entre les jambes qui ont un pied au sol.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

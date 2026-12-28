@@ -1,0 +1,395 @@
+{
+  "Items": {
+    "Info_BetterAiming": {
+      "v": 1,
+      "t": "Você pode notar que a torre agora mira melhor nos alvos acima da água (se eles ainda estiverem vivos).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CameraFiring": {
+      "v": 1,
+      "t": "Você vai notar que a torre começou a atirar no alvo sem assinatura térmica (ou começou a rastreá-lo, se ainda estiver atirando no alvo anterior).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Combinations": {
+      "v": 1,
+      "t": "Com o tempo, você vai descobrir as combinações e posições de blocos que maximizam a detecção de vários tipos de alvos e mantêm sua própria detectabilidade no mínimo.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Complete": {
+      "v": 1,
+      "t": "Muito bem, este tutorial está completo!",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GimbalTrackers": {
+      "v": 1,
+      "t": "Note que os rastreadores em cardã oferecem uma detecção melhor de um único alvo, mas não conseguem fazer a detecção inicial. Por isso, dependem de pelo menos um outro detector para começar a rastrear.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Infrared": {
+      "v": 1,
+      "t": "O <<equipamento de detecção>> infravermelho (IV) consegue detectar e rastrear objetos quentes. Vamos começar com uma <<Câmera IV 360>>, pois ela tem um arco de detecção maior que o da Câmera IV 90 e, ao contrário do Rastreador de câmera IV em cardã, consegue fazer a detecção inicial de um alvo.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Intro": {
+      "v": 1,
+      "t": "Este tutorial vai mostrar como montar um sistema de detecção funcional para que a IA consiga mirar nos veículos inimigos e prever seus movimentos. O objetivo do sistema de detecção é otimizar a <<detecção>> e a <<previsão de alvo>> da IA de acordo com suas necessidades. Tudo começa com um mainframe de IA, que já está posicionado para você!",
+      "s": 0,
+      "d": ""
+    },
+    "Info_IrFiring": {
+      "v": 1,
+      "t": "Você vai notar que a torre começou a atirar no alvo com chamarizes térmicos e motor grande.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_NeedsMainframe": {
+      "v": 1,
+      "t": "Todo equipamento de detecção precisa de uma conexão com o mainframe. Vamos começar colocando um Receptor sem fio nos conectores de IA que usaremos para o equipamento de detecção. Marquei os locais em verde.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Optical": {
+      "v": 1,
+      "t": "O <<equipamento de detecção>> óptico (câmera) consegue detectar e rastrear objetos pela visão. Vamos usar uma <<Câmera 360>>, pois ela tem um arco de detecção maior que o da Câmera 90 e, ao contrário do Rastreador de câmera em cardã, consegue fazer a detecção inicial de um alvo.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Rangefinder": {
+      "v": 1,
+      "t": "O telêmetro é um <<equipamento de detecção>> que funciona muito bem com torres para melhorar a previsão de alvo delas. Por enquanto, vamos usar um Telêmetro (5m) e colocá-lo no conector de IA amarelo em cima da torre do canhão APS.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Sonar": {
+      "v": 1,
+      "t": "O sonar é um <<equipamento de detecção>> que consegue detectar e rastrear objetos submersos emitindo um pulso de sonar. Vamos usar um <<Sonar 360>>, pois ele tem um arco de detecção maior que o do Sonar 90.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SonarFiring": {
+      "v": 1,
+      "t": "Você vai notar que a torre começou a atirar no alvo submerso (ou começou a rastreá-lo, se ainda estiver atirando no alvo anterior).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Tuning": {
+      "v": 1,
+      "t": "O equipamento de detecção pode ser ajustado pressionando <<{0}>> com o mouse sobre qualquer um dos blocos detectores.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Varieties": {
+      "v": 1,
+      "t": "Há vários tipos de <<equipamento de detecção>>, cada um com suas vantagens e desvantagens. Todos precisam de linha de visão para detectar um alvo e de unidades de <<poder de processamento de uso geral>> para funcionar com eficiência máxima.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabCards": {
+      "v": 1,
+      "t": "Selecione a <<aba IA>> e selecione <<Cartão de processamento de uso geral>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabCards_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você entrou na aba <<IA>>. Agora selecione <<Cartão de processamento de uso geral>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabIr": {
+      "v": 1,
+      "t": "Selecione a <<aba IA>>, selecione <<Componentes de detecção>> e depois selecione <<Câmera IV 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabIr_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você entrou na aba <<IA>>. Agora selecione <<Componentes de detecção>> e depois selecione <<Câmera IV 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabTransmitter": {
+      "v": 1,
+      "t": "Selecione a <<aba IA>> e selecione <<Transmissor sem fio>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabTransmitter_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você entrou na aba <<IA>>. Agora selecione <<Transmissor sem fio>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_BuildMode": {
+      "v": 1,
+      "t": "Entre no <<modo de construção>> com <<{0}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_BuildMode_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você entrou no <<modo de construção>> com <<{0}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LeaveFireMode": {
+      "v": 1,
+      "t": "Para permitir que a IA controle a arma, saia do modo de controle de armas pressionando <<{0}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LeaveFireMode_Completed": {
+      "v": 1,
+      "t": "Muito bem! A IA não vai atirar se você estiver controlando a mira da arma.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryCamera": {
+      "v": 1,
+      "t": "Abra o <<inventário>> com <<{0}>> e selecione <<Câmera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryCamera_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você abriu o inventário com {0}. Agora selecione <<Câmera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryCards": {
+      "v": 1,
+      "t": "Agora vamos colocar <<Cartões de processamento de uso geral>> nos conectores de IA. Abra o <<inventário>> com <<{0}>>, selecione a <<aba IA>> e selecione <<Cartões de processamento de uso geral>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryCards_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você abriu o inventário com {0}. Agora abra a aba IA e selecione <<Cartão de processamento de uso geral>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryIr": {
+      "v": 1,
+      "t": "Abra o <<inventário>> com <<{0}>>, selecione a <<aba IA>>, selecione <<Componentes de detecção>> e depois selecione <<Câmera IV 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryIr_Completed": {
+      "v": 1,
+      "t": "Muito bem, você abriu o inventário com {0}. Agora abra a aba IA, selecione <<Componentes de detecção>> e depois selecione <<Câmera IV 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryRangefinder": {
+      "v": 1,
+      "t": "Abra o <<inventário>> com <<{0}>>, selecione <<Telêmetros de coincidência>> e depois selecione <<Telêmetro (5m)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryRangefinder_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você abriu o inventário com {0}. Agora selecione <<Telêmetros de coincidência>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryReceiver": {
+      "v": 1,
+      "t": "Abra o <<inventário>> com <<{0}>>, selecione a <<aba IA>>, selecione <<Transmissor sem fio>> e depois selecione <<Receptor sem fio>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryReceiver_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você abriu o inventário com {0}. Agora abra a aba IA e selecione Transmissor sem fio e depois Receptor sem fio.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventorySonar": {
+      "v": 1,
+      "t": "Abra o <<inventário>> com <<{0}>> e selecione <<Sonar 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventorySonar_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você abriu o inventário com {0}. Agora selecione <<Sonar 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceCamera": {
+      "v": 1,
+      "t": "Agora vamos colocar uma <<Câmera 360>> em um dos conectores de IA verdes que ligamos ao mainframe antes.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceCamera_Completed": {
+      "v": 1,
+      "t": "Muito bem! A <<Câmera 360>> foi conectada com sucesso.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceCards": {
+      "v": 1,
+      "t": "Agora coloque 8 <<Cartões de processamento de uso geral>> nos <<conectores de IA>>. Marquei os locais em azul. <<Confira se a frente dos cartões está voltada para os conectores>>, ou eles não vão funcionar! Para girar o <<marcador de construção>>, mantenha <<{0}>> pressionado e depois pressione <<{1}>> <<{2}>> <<{3}>> <<{4}>> <<{5}>> e <<{6}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceCards_Completed": {
+      "v": 1,
+      "t": "Muito bem! 8 <<Cartões de processamento de uso geral>> foram conectados com sucesso.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceIr": {
+      "v": 1,
+      "t": "Agora vamos colocar uma <<Câmera IV 360>> em um dos conectores de IA verdes que ligamos ao mainframe antes. Marquei os conectores de IA em verde.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceIr_Completed": {
+      "v": 1,
+      "t": "Muito bem! A <<Câmera IV 360>> foi conectada com sucesso.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceRangefinder": {
+      "v": 1,
+      "t": "Agora vamos colocar um <<Telêmetro (5m)>> no conector de IA amarelo em cima da torre. Marquei o conector de IA em amarelo. Confira se você está no modo de construção na torre, e não no casco!",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceRangefinder_Completed": {
+      "v": 1,
+      "t": "Muito bem! O <<Telêmetro (5m)>> foi conectado com sucesso.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceReceivers": {
+      "v": 1,
+      "t": "Coloque um <<Receptor sem fio>> em cada um dos conectores de IA na parte externa do barco. Marquei os conectores de IA em verde.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceReceivers_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você colocou os receptores sem fio.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceSonar": {
+      "v": 1,
+      "t": "Agora vamos colocar um <<Sonar 360>> no conector de IA vermelho no fundo do barco. Marquei o conector de IA em vermelho.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceSonar_Completed": {
+      "v": 1,
+      "t": "Muito bem! O <<Sonar 360>> foi conectado com sucesso.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectCamera": {
+      "v": 1,
+      "t": "Selecione <<Câmera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectCamera_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você selecionou a <<Câmera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectCard": {
+      "v": 1,
+      "t": "Selecione <<Cartão de processamento de uso geral>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectCard_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você selecionou o <<Cartão de processamento de uso geral>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectDetectionIr": {
+      "v": 1,
+      "t": "Selecione <<Componentes de detecção>> e selecione <<Câmera IV 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectDetectionIr_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você selecionou <<Componentes de detecção>>. Agora selecione <<Câmera IV 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectIr": {
+      "v": 1,
+      "t": "Selecione <<Câmera IV 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectIr_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você selecionou a <<Câmera IV 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectRangefinder": {
+      "v": 1,
+      "t": "Selecione <<Telêmetros de coincidência>> e depois <<Telêmetro (5m)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectRangefinder_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você selecionou o <<Telêmetro (5m)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectReceiver": {
+      "v": 1,
+      "t": "Selecione <<Receptor sem fio>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectReceiver_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você selecionou o <<Receptor sem fio>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectSonar": {
+      "v": 1,
+      "t": "Selecione <<Sonar 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectSonar_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você selecionou o <<Sonar 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectTransmitter": {
+      "v": 1,
+      "t": "Selecione <<Transmissor sem fio>>",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectTransmitter_Completed": {
+      "v": 1,
+      "t": "Muito bem! Você selecionou o <<Transmissor sem fio>>.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

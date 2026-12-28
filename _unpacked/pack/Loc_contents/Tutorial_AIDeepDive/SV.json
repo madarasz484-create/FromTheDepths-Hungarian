@@ -1,0 +1,629 @@
+{
+  "Items": {
+    "Info_DurationOfThisTutorial": {
+      "v": 1,
+      "t": "Jag har tagit över kameran under den här handledningen.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_UnderstandTheseFundamentalsYoull": {
+      "v": 1,
+      "t": "I den här handledningen lär vi oss att ställa in en AI för ett jaktplan från grunden. Om du förstår grunderna kommer du inte ha några problem att använda kunskaperna för att automatisera vilken fordonstyp du vill",
+      "s": 0,
+      "d": ""
+    },
+    "Info_DeepwaterGuardDusterHas": {
+      "v": 1,
+      "t": "En version av Deepwater Guard Duster har placerats ut. Jag har tagit bort dess AI-beteenden, AI-manövrer och PID-regleringar. Vi ska lägga tillbaka dem.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiMainframeInterfaceIs": {
+      "v": 1,
+      "t": "Ett enkelt sätt att nå centraldatorns gränssnitt är via gränssnittet <<AI-styrning>>. Vi öppnar det genom att trycka C. Tryck C nu.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiMainframeInterfaceIs_Completed": {
+      "v": 1,
+      "t": "Gränssnittet AI-styrning öppnat med C",
+      "s": 0,
+      "d": ""
+    },
+    "Step_InThisInterface": {
+      "v": 1,
+      "t": "I det här gränssnittet kan vi snabbt växla mellan AI-beteenden, slå på och av vapen och liknande. Vi vill gå vidare till centraldatorns gränssnitt och det gör vi genom att klicka på knappen <<on Duster for AI(Husk)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_InThisInterface_Completed": {
+      "v": 1,
+      "t": "Huvudgränssnittet för AI öppnat",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OpensUpIsCalledBehaviours": {
+      "v": 1,
+      "t": "Den första fliken som öppnas heter <<Beteenden>>. Här lägger vi till beteenden i AI:n. Ett beteende kan vara mycket komplext, men i grunden talar det bara om för manövern vart den ska åka och åt vilket håll den ska vara vänd när den kommer fram. En position och en riktning.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OneFreeBehaviourSlot": {
+      "v": 1,
+      "t": "Varje centraldator ger en gratis beteendeplats. Vi kan lägga till upp till 3 beteenden eftersom vi har två <<Additional Routine Cards>> i kortavläsarna på centraldatorn.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsAddABehaviour": {
+      "v": 1,
+      "t": "Nu lägger vi till ett beteende. Klicka på knappen Lägg till beteende",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsAddABehaviour_Completed": {
+      "v": 1,
+      "t": "Vi är nu i menyn för att lägga till beteenden.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AerialBombingBehaviourIn": {
+      "v": 2,
+      "t": "Lägg till beteendet <<Anfall 1.0 (med överflygning)>>",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AerialBombingBehaviourIn_Completed": {
+      "v": 2,
+      "t": "Attack run 1.0 (with flyover) tillagt",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ALoadOfSettings": {
+      "v": 1,
+      "t": "Du ser att <<Flygredigerare>> har öppnats med en massa inställningar du kan välja bland.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsSetFlyoverHeight": {
+      "v": 1,
+      "t": "Nyckeln till framgång med AI är att ta sig tid att justera varje steg. Ställ in <<Flyover height till 50m>>. Det betyder att vi alltid passerar minst 50m över målet.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsSetFlyoverHeight_Completed": {
+      "v": 1,
+      "t": "Överflygningshöjd inställd",
+      "s": 0,
+      "d": ""
+    },
+    "Step_FlyHalfAKilometer": {
+      "v": 1,
+      "t": "Ställ nu in <<Begin attack run when beyond>> på <<500m>>. Det betyder att vi bryter och flyger en halv kilometer bort innan vi vänder för ett nytt anfall. Det ger oss tid att ladda om missilerna och bomben.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_FlyHalfAKilometer_Completed": {
+      "v": 1,
+      "t": "Avstånd för anfall inställt",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn": {
+      "v": 1,
+      "t": "Det räcker för nu. Vi går vidare till fliken för justeringar.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn_Completed": {
+      "v": 1,
+      "t": "Fliken för justeringar öppnad...",
+      "s": 0,
+      "d": ""
+    },
+    "Info_EnsureASubmarineStaysUnderwater": {
+      "v": 1,
+      "t": "Fliken för justeringar är oerhört viktig. Här justeras vägpunkterna från beteendet innan de når manöverfasen. Om du vill se till att en ubåt håller sig under vattnet, eller att ett flygplan håller sig borta från land, vatten och rymden, är det här du måste göra det.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_UnderSelectVehicleType": {
+      "v": 1,
+      "t": "Se först till att vi under <<Välj fordonstyp>> väljer <<I luften>>. Det är extremt viktigt för flygplan, annars försöker de ändra kurs för att undvika land och fartyg i stället för att flyga över dem.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_UnderSelectVehicleType_Completed": {
+      "v": 1,
+      "t": "Lufttyp vald",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MetersAboveLand": {
+      "v": 1,
+      "t": "Nu ställer vi in höjdinställningarna. Något av det viktigaste vi behöver göra. AI:n tar positionen som beteendet ger den och justerar den till att inte vara högre än maxhöjden X. Sedan justerar vi positionen till minst Y meter över land, och justerar den sedan vidare till minst Z meter över vatten.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneBelow400M": {
+      "v": 1,
+      "t": "Vi håller flygplanet <<under 400m>>... ställ in maxhöjden på 400.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneBelow400M_Completed": {
+      "v": 1,
+      "t": "...under 400m",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly50AboveLand": {
+      "v": 1,
+      "t": "Vi flyger inte lägre än <<50m över land>>... Ställ in minsta höjd över land på 50",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly50AboveLand_Completed": {
+      "v": 1,
+      "t": "...50m över land",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly30AboveWater": {
+      "v": 1,
+      "t": "Vi flyger inte lägre än <<30m över vatten>>... Ställ in minsta höjd över vatten på 30",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly30AboveWater_Completed": {
+      "v": 1,
+      "t": "...30m över vatten",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn2": {
+      "v": 1,
+      "t": "Nu går vi vidare till manöverfliken",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn2_Completed": {
+      "v": 1,
+      "t": "...manöverfliken",
+      "s": 0,
+      "d": ""
+    },
+    "Info_YawLeft/RightPropulsionAxesOf": {
+      "v": 1,
+      "t": "På manöverfliken väljer vi den manöverrutin vi vill att fordonet ska använda. Varje fordonstyp har en manöverrutin som passar den bäst. Manöverrutinen tar den justerade vägpunkten från beteendet via justeraren och försöker manövrera fordonet till vägpunkten genom att använda fordonets framdrivningsaxlar framåt/bakåt, sidled vänster/höger, sväva upp/ned, rolla vänster/höger, tippa upp/ned och gira vänster/höger. Jetmotorer, roder, propellrar osv. kan ställas in att reagera när AI:n (eller spelaren) påverkar de här axlarna.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_NoBehaviourRoutine": {
+      "v": 1,
+      "t": "Du kan ha hur många manövrer du vill. Ett fordon utan manöverrutin rör sig inte alls. Ett fordon med en manöverrutin men utan beteenderutin kan styras manuellt, men strider aldrig på egen hand.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AddAManoeuvreRoutine": {
+      "v": 2,
+      "t": "Vi lägger till en manöverrutin. Klicka på knappen <<Lägg till manöver>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AddAManoeuvreRoutine_Completed": {
+      "v": 2,
+      "t": "Gränssnittet Lägg till manöver öppnat",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AirplaneMovementRoutineWritten": {
+      "v": 2,
+      "t": "Lägg till manöverrutinen <<Flygplan 1.0>>. Det finns också en rutin Flygplan 2.0 skriven av en annan utvecklare, men vi använder <<Flygplan 1.0>> i det här exemplet.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AirplaneMovementRoutineWritten_Completed": {
+      "v": 3,
+      "t": "Manövern Airplane 1.0 tillagd",
+      "s": 0,
+      "d": ""
+    },
+    "Info_InAutoMode": {
+      "v": 1,
+      "t": "Flygplanet sätter nu igång. Det är i läget AUTO, vilket betyder att det utför sitt beteende. Men eftersom det inte finns några fiender hoppas beteendet över och det cirklar bara runt sin senaste vägpunkt, som är dess startpunkt.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_LotsOfSettings": {
+      "v": 1,
+      "t": "Nu ser vi anpassningarna för manöverrutinen... precis som för beteendet finns det många inställningar vi vill få rätt.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ContinueABankingTurn": {
+      "v": 1,
+      "t": "Eftersom vi är ett smidigt flygplan med skevroder och roder vill vi kunna göra krängande svängar, men bara när vi behöver svänga med en stor vinkel. Ställ in <<Roll to turn if angle deviation is over>> på 30° så att vi påbörjar (eller fortsätter) en krängande sväng om vi är mer än 30° från önskad kurs.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ContinueABankingTurn_Completed": {
+      "v": 1,
+      "t": "Rolla för att svänga över 30°...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ClimbABitWhilst": {
+      "v": 1,
+      "t": "Vi vill inte störta när vi gör en krängande sväng, så begränsa den maximala rollvinkeln till 85°. Då stiger vi lite under svängen.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ClimbABitWhilst_Completed": {
+      "v": 1,
+      "t": "Rollar aldrig mer än 85°...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_KeepingAHeavyVehicle": {
+      "v": 1,
+      "t": "Vårt flygplan är smidigt och vi vill vara säkra på att vi pekar rakt mot målet, så slå av alternativet <<use velocity instead of forward>>. Alternativet kan vara användbart för att hålla ett tungt fordon utan naturlig lyftkraft på kurs, men använd det bara om du är säker på att det hjälper.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_KeepingAHeavyVehicle_Completed": {
+      "v": 1,
+      "t": "Använder bara framåtriktningen",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPlaneIsIdling": {
+      "v": 1,
+      "t": "När vårt flygplan väntar före eller efter strid försöker det oftast nå den senaste position det beordrades till, eller positionen där det placerades ut. När det gör det, eller följer manuella vägpunkter, vill vi inte att flygplanet flyger ändlösa snäva spiraler runt vägpunkterna. Öka <<wander distance>> till 250m så att flygplanet får sträcka på vingarna lite.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPlaneIsIdling_Completed": {
+      "v": 1,
+      "t": "Vandringsavstånd 250m",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OrderCompleteDistance": {
+      "v": 1,
+      "t": "Avståndet för slutförd order kan justeras till 50m så att flygplanet inte behöver träffa vägpunkterna exakt. Det är inte nödvändigt, men hjälper lite när det följer en lång kedja av manuella vägpunkter.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OrderCompleteDistance_Completed": {
+      "v": 1,
+      "t": "Avstånd för slutförd order inställt på 50m",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PidTab": {
+      "v": 1,
+      "t": "Nu går vi till PID-fliken. Jag ska ordna om gränssnittet åt dig lite nu.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PidTab_Completed": {
+      "v": 1,
+      "t": "... PID-fliken",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PlaneGoingBerserk": {
+      "v": 1,
+      "t": "Flygplanet beter sig ganska vilt. Det har svårt att kontrollera sig själv, överkompenserar och svänger fram och tillbaka hela tiden. På PID-fliken fixar vi det.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SolutionIs": {
+      "v": 2,
+      "t": "Lösningen är att aktivera PID-reglering för roll, tippning och girning.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ProportionalIntegralDerivative": {
+      "v": 1,
+      "t": "PID står för <<proportionell>>, <<integrerande>> och <<deriverande>>. Systemen låter flygplanet kompensera inte bara för det aktuella felet i till exempel roll, utan också för det framtida felet (derivata) och det ackumulerade tidigare felet (integral). Vi använder inte integraltermen i den här handledningen. Den är aldrig helt nödvändig för stabil flygning och gör ofta saken värre.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneIsJerkingUp": {
+      "v": 1,
+      "t": "Nu går vi in i PID-regulatorerna och redigerar dem för att öka stabiliteten. Vi börjar med tippningsregulatorn eftersom flygplanet rycker upp och ned.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneIsJerkingUp_Completed": {
+      "v": 1,
+      "t": "Tippningsregulatorn öppen",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ADerivativeTimeOf1": {
+      "v": 1,
+      "t": "PID-regulatorer har som standard en förstärkning på 0,1, en integraltid så hög att integralen i praktiken ignoreras, och en derivatatid på 1,5 sekunder.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_StartingWithDerivative": {
+      "v": 1,
+      "t": "Vi börjar med derivatan.. det betyder att vi förutsäger vad tippningen är om 1,5 sekunder och korrigerar för det. Rätt inställd hindrar den oss från att skjuta över. Om vi tar i för mycket hindrar den oss från att nå målet i tid.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PitchUp/DownControlAxis": {
+      "v": 1,
+      "t": "I grafen ser vi att den blå linjen, som är utgången till styraxeln tippa upp/ned, slår mellan max och min väldigt snabbt. Det är inte bra. det gör oss ganska instabila, och om vi använde jetmotorer skulle vi slösa mycket material på att köra dem på full effekt. Den blå linjen visar alltså att vi har ett problem.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PerformABankingTurn": {
+      "v": 1,
+      "t": "Den gröna linjen visar felet mellan tippningen fordonet har och tippningen det vill ha. Vi vill att den gröna linjen alltid ska vara noll. När den hoppar bort från noll begär flygplanet en annan tippning, för att styra höjden eller göra en krängande sväng. Vi måste trimma systemet så att den gröna linjen återgår till noll så snabbt som möjligt med minsta möjliga krångel.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPitchingMotionVeryQuickly": {
+      "v": 1,
+      "t": "Det här lilla flygplanet är så smidigt att vi kan starta eller stoppa tippningsrörelsen väldigt snabbt. Det betyder att vi bara behöver korrigera för den förutsagda tippningen en mycket kort tid framåt för att inte skjuta över önskad tippning och svänga fram och tillbaka. Ställ in derivatatiden på 0,1 sekunder.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPitchingMotionVeryQuickly_Completed": {
+      "v": 1,
+      "t": "tippningens derivatatid till 0,1s",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OutputHugelyReducing": {
+      "v": 1,
+      "t": "Nu bör den blå linjen (utgången) minska kraftigt och den gröna linjen hålla sig mycket bättre på noll.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PreviousAccumulatedErrors": {
+      "v": 1,
+      "t": "Integraltermen kan oftast ignoreras. Den korrigerar för tidigare ackumulerade fel och kan därför vara bra för att stabilisera ett obalanserat flygplan som hela tiden drar uppåt eller nedåt, eller för att korrigera svävhöjden för ett fordon som sjunker på grund av gravitationen.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GainTermIsAMultiplier": {
+      "v": 1,
+      "t": "Förstärkningstermen är en multiplikator för utgången. 0,1 fungerar bra för det här fordonet, men för andra fordon kan du vilja sänka den ännu mer",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisPID": {
+      "v": 1,
+      "t": "Vi stänger PID-gränssnittet för nu...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisPID_Completed": {
+      "v": 1,
+      "t": "PID-gränssnittet för tippning stängt",
+      "s": 0,
+      "d": ""
+    },
+    "Step_YawPidEditor": {
+      "v": 1,
+      "t": "Öppna nu PID-redigeraren för girning",
+      "s": 0,
+      "d": ""
+    },
+    "Step_YawPidEditor_Completed": {
+      "v": 1,
+      "t": "Girningsregulatorn är öppen",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TakesAVeryLongTime": {
+      "v": 1,
+      "t": "Återigen ser vi att derivatatiden är för hög. När AI:n vill göra en större girning dämpar en lång derivatatid reaktionen och ökar tiden det tar att svänga. Ett fordon kan förstöras av en för hög derivatatid. Vi ser att derivatatiden är för hög eftersom den gröna linjen, som är girningsfelet, hoppar upp varje gång planet svänger och tar mycket lång tid att återgå till noll. Samtidigt ser vi utgången, den blå linjen, slå kraftigt upp och ned.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GoalOfAPid": {
+      "v": 1,
+      "t": "Det vi vill se är att den gröna linjen hoppar när AI:n begär en ny girningsvinkel, och att den blå utgången sedan hoppar för att korrigera felet. Den gröna linjen ska snabbt gå mot noll, kanske slå över lite, och sedan återgå till noll och stanna där. Det är målet med en PID.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_On0Seconds": {
+      "v": 1,
+      "t": "Vi provar 0 sekunder bara för att se vad som händer.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_On0Seconds_Completed": {
+      "v": 1,
+      "t": "girningens derivatatid till 0",
+      "s": 0,
+      "d": ""
+    },
+    "Info_BasicallyDisabledAll": {
+      "v": 1,
+      "t": "Med noll sekunder ignoreras derivatatermen och vi ser svängningar i den gröna linjen (girningsfelet). De svängningarna försvinner aldrig, eftersom vi i princip har inaktiverat alla PID:ns användbara funktioner.. så vi provar ett annat värde.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsTry03": {
+      "v": 1,
+      "t": "Vi provar 0,3 sekunder",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsTry03_Completed": {
+      "v": 1,
+      "t": "girningens derivatatid till 0,3",
+      "s": 0,
+      "d": ""
+    },
+    "Info_QuicklyBroughtUnderControl": {
+      "v": 1,
+      "t": "Med 0,3 sekunder dämpas svängningen ganska snabbt. Det är vi nöjda med. Studera graferna en stund medan planet svänger för att se att du förstår hur de ska tolkas...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisYawPID": {
+      "v": 1,
+      "t": "Stäng PID-gränssnittet för girning när du är redo...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisYawPID_Completed": {
+      "v": 1,
+      "t": "PID-gränssnittet för girning är stängt",
+      "s": 0,
+      "d": ""
+    },
+    "Step_RollPidEditor": {
+      "v": 1,
+      "t": "Öppna nu PID-redigeraren för roll",
+      "s": 0,
+      "d": ""
+    },
+    "Step_RollPidEditor_Completed": {
+      "v": 1,
+      "t": "Rollregulatorn är öppen",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ActualRollOfOurAircraft": {
+      "v": 1,
+      "t": "Roll-PID:n används på ett annat sätt. Nu ser vi en röd linje som visar den rollvinkel AI:n vill nå. Den gröna linjen är nu flygplanets faktiska roll. Målet är att den gröna linjen ska följa den röda. Med en derivatatid på 1 sekund ser vi att den gröna linjen inte följer den röda särskilt bra, och utgången, i blått, far åt alla håll.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_DerivativeTime": {
+      "v": 1,
+      "t": "Ställ derivatatiden på 0,1 sekunder",
+      "s": 0,
+      "d": ""
+    },
+    "Step_DerivativeTime_Completed": {
+      "v": 1,
+      "t": "rollens derivatatid till 0,1s",
+      "s": 0,
+      "d": ""
+    },
+    "Info_LetsMoveOn3": {
+      "v": 1,
+      "t": "Den gröna linjen följer nu den röda begäran mycket bättre, och den blå utgången är väl under kontroll. Vi går vidare.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseDownAll": {
+      "v": 1,
+      "t": "Stäng nu alla gränssnitt",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseDownAll_Completed": {
+      "v": 1,
+      "t": "Gränssnitten är stängda",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ActivatePathView": {
+      "v": 1,
+      "t": "För att bättre förstå vad AI:n gör kan vi aktivera ruttvyn.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AllowActivationOfPathView": {
+      "v": 1,
+      "t": "Tryck <<{0}>> för att visa muspekaren och kunna aktivera <<ruttvyn>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AllowActivationOfPathView_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Med <<{0}>> visas muspekaren och fler alternativ.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ActivatePathView": {
+      "v": 1,
+      "t": "Aktivera nu ruttvyn",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ActivatePathView_Completed": {
+      "v": 1,
+      "t": "Ruttvyn är aktiverad",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PathViewActive": {
+      "v": 1,
+      "t": "Med ruttvyn aktiv ser vi vägpunkten som planet styr mot, i lila, och i grönt ser vi exakt den punkt som beteendet och justeraren har sagt åt manövern att styra mot",
+      "s": 0,
+      "d": ""
+    },
+    "Info_WatchOurPlaneInAction": {
+      "v": 1,
+      "t": "Nu placerar vi ut en fiende och ser vårt plan i aktion. Dess missiler är inställda att avfyras på nära håll. Det fokuserar på upptäckt framåt för att kunna sikta missilerna. Det har också en bomb som det kastar upp och över när det är inom räckvidd. Det kan ta några överflygningar att få en fullträff på målet, men planet ska styra sig självt bra.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_APlanePerfectlyControls": {
+      "v": 1,
+      "t": "Observera att ett plan som styr sig självt perfekt blir ett ganska lätt mål... du kommer att göras odödlig!",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_Kill": {
+      "v": 1,
+      "t": "Förstör <<Vanguard>>",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_Kill_Completed": {
+      "v": 1,
+      "t": "Vanguard förstörd",
+      "s": 0,
+      "d": ""
+    },
+    "Info_EndOfTutorial": {
+      "v": 2,
+      "t": "Nu har vi nått slutet av handledningen. Jag hoppas att du har lärt dig hur beteendet, justeraren och manövern i AI:n samverkar, och att PID-regulatorerna kan användas för att stabilisera dina fordon.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ManoeuvreRoutine": {
+      "v": 1,
+      "t": "Jag rekommenderar att du lär dig ställa in varje manöverrutin så att du kan välja den bästa för ditt fordon. Lär dig sedan vad varje beteenderutin gör och hur den ställs in.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ThisIsAllTooComplex": {
+      "v": 1,
+      "t": "Om allt detta är för komplicerat kan du alltid falla tillbaka på de enkla AI-korten som bara är att koppla in, och som ganska lätt får igång vilket fordon som helst.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TheseWorkInBuildMode": {
+      "v": 1,
+      "t": "Observera också att du kan kopiera inställningarna från AI-centraldatorn i ett fordon med bra AI och klistra in dem i ditt eget fordon. CTRL+C och CTRL+V är tangenterna för kopiera och klistra in, och de fungerar i byggläget.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ThisTutorialIsComplete": {
+      "v": 1,
+      "t": "Bra jobbat, handledningen är klar",
+      "s": 0,
+      "d": ""
+    },
+    "Info_AntiSurfacePlaneAlwaysHoldsBearing": {
+      "v": 1,
+      "t": "Vi är ett plan mot ytmål, med missiler och en stor bomb, så vi vill peka rakt mot målet. Tills den behöver luta girar den här manövern alltid för att hålla bäringen mot målet, så det finns inget att ställa in för det.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

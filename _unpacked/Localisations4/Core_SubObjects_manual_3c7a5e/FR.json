@@ -1,0 +1,119 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Les jambes, les cycles de marche et les articulations qui les composent",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Marcheurs",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systèmes",
+      "s": 0,
+      "d": ""
+    },
+    "9f1c0a52-4d3b-4e17-8a26-1b7c05d9e340_header": {
+      "v": 1,
+      "t": "De quoi se compose un marcheur",
+      "s": 0,
+      "d": ""
+    },
+    "9f1c0a52-4d3b-4e17-8a26-1b7c05d9e340_paragraph": {
+      "v": 2,
+      "t": "Un marcheur, c'est un <<pilote de démarche>> et quelques jambes. Le pilote fait tourner une horloge sur un canal nommé, et chaque articulation et chaque pied de ce canal la suit avec sa propre phase. Deux jambes décalées d'un demi-cycle, c'est une marche. Aucun breadboard n'est nécessaire.\n\nUne jambe, c'est une articulation pour la hanche, généralement une deuxième pour le genou, souvent une troisième pour la cheville, et un <<pied agrippant>> en bas pour tenir le sol. Seuls la hanche et le genou sont nécessaires pour marcher. L'articulation à utiliser pour la hanche dépend de la façon dont la jambe est suspendue : voir la section suivante.\n\n<<Rien n'a besoin d'être câblé pour le piloter.>> Maintenez la marche avant pour avancer, l'arrière pour reculer, et relâchez pour vous arrêter. L'IA peut le piloter de la même façon. Pendant la construction, cochez <<toujours actif>> sur le pilote pour observer le cycle sans piloter.",
+      "s": 0,
+      "d": ""
+    },
+    "2b8e6d14-77af-42c0-9c58-3ea1d0b95f76_header": {
+      "v": 1,
+      "t": "Dans quel sens monter les articulations ?",
+      "s": 0,
+      "d": ""
+    },
+    "2b8e6d14-77af-42c0-9c58-3ea1d0b95f76_paragraph": {
+      "v": 2,
+      "t": "Il existe deux façons de suspendre une jambe à une articulation. Le jeu détermine celle que vous avez construite, et le mode construction vous prévient si vous êtes quelque part entre les deux.\n\n<<Suspendue à côté de l'axe.>> Fixez l'articulation de côté, de sorte que son axe sorte du flanc du véhicule et que la jambe pende à côté, comme une porte sur ses gonds. Faire tourner l'articulation constitue le pas : un simple <<bloc rotatif>> suffit donc. L'axe doit être en travers du marcheur : orientez-le de l'avant vers l'arrière et la jambe se balance sur le côté, et le marcheur pagaie.\n\n<<Suspendue au bout de l'axe.>> Retournez l'articulation pour que sa tige pointe vers le bas et construisez la jambe dans son prolongement. Faire tourner l'articulation ne fait alors que rouler la jambe sur sa longueur : le pas a donc besoin d'un second axe, utilisez une <<rotule>>. La tige doit pointer vers le bas, car la hauteur de station se mesure le long de celle-ci. L'articulation doit être orientée dans l'axe du véhicule, car c'est le plan dans lequel la jambe se balance. Faites-la rouler d'un quart de tour et la jambe se balance sur le côté.\n\nOrientée vers l'avant ou vers l'arrière, cela ne change rien, et une hanche n'a pas d'inverseur. Une articulation légèrement de travers peut être corrigée avec le curseur de roulis de jambe de l'onglet Démarche.\n\nUn <<genou>> est plus simple. Si la jambe plie dans le mauvais sens, activez <<inverser>>. Si l'articulation forme un angle quand la jambe est droite, corrigez-le avec <<centre>>.",
+      "s": 0,
+      "d": ""
+    },
+    "60d4a7fb-1e95-4f38-b0c7-8d2569ae31c4_header": {
+      "v": 1,
+      "t": "Quel bloc pour la hanche ?",
+      "s": 0,
+      "d": ""
+    },
+    "60d4a7fb-1e95-4f38-b0c7-8d2569ae31c4_paragraph": {
+      "v": 2,
+      "t": "Cela dépend uniquement de la façon dont la jambe est suspendue.\n\nUne jambe suspendue à côté de l'articulation est balancée par la rotation de l'articulation : un <<bloc rotatif>> fait donc une bonne hanche.\n\nUne jambe suspendue au bout de l'axe a besoin d'une <<rotule>>. Un axe balance la jambe et l'autre maintient son roulis immobile, car le genou, la cheville et le pied tournent tous avec ce roulis. Le pivotement reste là où vous le réglez et ne bouge pas avec le cycle. Configurer l'un des axes d'une rotule comme hanche configure aussi l'autre.\n\nUne <<cheville>> suit la même répartition. Suspendue à côté de son axe, elle garde le pied à plat en annulant la rotation des articulations au-dessus. Au bout d'un axe, c'est une <<rotule>> orientée vers le sol, qui peut aussi poser le pied à plat sur une pente.",
+      "s": 0,
+      "d": ""
+    },
+    "a37f2c08-5b61-4d92-8e70-c419af6d8b25_header": {
+      "v": 1,
+      "t": "Configurer une jambe",
+      "s": 0,
+      "d": ""
+    },
+    "a37f2c08-5b61-4d92-8e70-c419af6d8b25_paragraph": {
+      "v": 2,
+      "t": "Sur la hanche, ouvrez <<Démarche>> et choisissez <<position requise du pied>>, puis <<hanche>>. Donnez un nom à la jambe. Saisissez la longueur de la cuisse et du tibia, la hauteur à laquelle le marcheur doit se tenir, la longueur de foulée voulue et la hauteur à laquelle lever le pied.\n\nSur le genou, choisissez <<position requise du pied>> et <<genou>>, et donnez-lui le même nom de jambe. Il n'a besoin de rien d'autre : la hanche calcule de combien il plie.\n\nSur la cheville, choisissez <<garder le pied à plat>>. Montez-la tournée vers le bas, sous le tibia, avec le pied en dessous, dans le même sens que les autres articulations de la jambe. Elle annule l'inclinaison des articulations au-dessus pour que le pied reste à plat. Cela demande les deux axes de l'articulation, donc régler l'un configure aussi l'autre.\n\nSur une forte pente latérale, le pied se pose à plat mais finit pointé en travers du marcheur. D'avant en arrière, c'est exact.\n\nSur le pied, activez <<synchroniser avec un canal de démarche>>, donnez-lui le même canal et le même <<nom de jambe>> que la hanche, et réglez sa fenêtre d'appui pour correspondre à la fraction d'appui de la hanche. Sans le nom de jambe, tous les pieds s'agrippent et se lèvent au même instant et le marcheur ne peut pas faire un pas.",
+      "s": 0,
+      "d": ""
+    },
+    "7c4e1a90-63bd-4f52-9de8-2a0f5c81b743_header": {
+      "v": 1,
+      "t": "Tourner",
+      "s": 0,
+      "d": ""
+    },
+    "7c4e1a90-63bd-4f52-9de8-2a0f5c81b743_paragraph": {
+      "v": 2,
+      "t": "Un marcheur se dirige avec ses jambes. Quand il tourne, les jambes à l'intérieur du virage raccourcissent leur foulée tandis que celles de l'extérieur gardent la leur.\n\n<<Diriger avec les jambes>> sur le pilote indique dans quelle mesure. À 0,5, les jambes intérieures piétinent sur place et le marcheur pivote autour d'elles. À 1, elles marchent à reculons et il tourne sur place. À 0, les jambes font des foulées égales et il tourne uniquement sur ses <<pieds agrippants>>.\n\nLa foulée est seulement raccourcie, jamais allongée. Une jambe sur l'axe central ne participe pas au virage.",
+      "s": 0,
+      "d": ""
+    },
+    "c58b1e73-9042-4a6d-bf31-72e0d4a95c68_header": {
+      "v": 1,
+      "t": "Observez-le avant de le piloter",
+      "s": 0,
+      "d": ""
+    },
+    "c58b1e73-9042-4a6d-bf31-72e0d4a95c68_paragraph": {
+      "v": 2,
+      "t": "Tant que l'onglet <<Démarche>> est ouvert, la jambe est dessinée dans le monde en taille réelle.\n\nLa <<ligne bleue>> est la tige, la direction de la jambe. Les <<tirets orange>> indiquent la direction dans laquelle le pied avance. La <<boucle>> est le trajet que suivra le pied, et la <<croix magenta>> indique où se trouve le pied dans le cycle à cet instant.\n\nDeux choses deviennent <<rouges>>. Une boucle rouge signifie que la jambe est trop courte pour atteindre cette partie, donc le pied n'y arrivera pas et raclera. Des tirets rouges signifient que l'articulation a du roulis et que la jambe se balancerait sur le côté. Corrigez les deux avant de construire d'autres jambes identiques.",
+      "s": 0,
+      "d": ""
+    },
+    "e2917d4a-b358-4c06-9d71-05af8362ce19_header": {
+      "v": 1,
+      "t": "Plus de deux jambes",
+      "s": 0,
+      "d": ""
+    },
+    "e2917d4a-b358-4c06-9d71-05af8362ce19_paragraph": {
+      "v": 2,
+      "t": "Réglez le nombre de jambes sur le pilote et choisissez un schéma, puis numérotez chaque jambe sur sa hanche. <<Alterné>> décale les jambes impaires d'un demi-cycle par rapport aux paires : une marche à deux jambes ou un trot à quatre jambes. <<Vague>> répartit les jambes uniformément sur le cycle, pour six ou huit jambes.\n\nAvec un schéma choisi, la phase est calculée à partir du numéro de jambe : vous n'avez pas à saisir une phase dans chaque articulation.",
+      "s": 0,
+      "d": ""
+    },
+    "7d0a63c5-4e18-49bf-a2c9-1b6e57d0842f_header": {
+      "v": 1,
+      "t": "Quand il ne marche pas",
+      "s": 0,
+      "d": ""
+    },
+    "7d0a63c5-4e18-49bf-a2c9-1b6e57d0842f_paragraph": {
+      "v": 2,
+      "t": "Si rien ne bouge du tout, regardez d'abord le pilote. Le cycle ne tourne que lorsque le marcheur est piloté : sans gaz, il reste immobile. Activez <<toujours actif>> pendant la construction. L'onglet du pilote affiche la position dans le cycle et liste chaque axe qui le suit, avec sa phase et s'il est en appui ou en balancement. Deux jambes qui devraient alterner afficheront la même phase si elles sont mal configurées.\n\nS'il bouge mais mal, le mode construction signale la plupart des erreurs : une jambe sans nom, un genou dont la jambe n'a pas de hanche, deux hanches sur la même jambe, une hanche sur un bloc qui ne peut pas en être une, une hanche avec du roulis qui fait balancer sa jambe sur le côté, une hanche dont la jambe ne pend pas vers le bas, une foulée plus longue que ce que la jambe peut atteindre, un marcheur debout en pleine extension.\n\nSi les jambes bougent mais que le marcheur reste sur place, regardez les pieds. Ils tiennent le sol pendant que la jambe balaie vers l'arrière, et chaque pied a besoin du nom de jambe de la hanche au-dessus pour passer le relais d'une jambe à l'autre. Un pied sans nom est signalé en mode construction.\n\nS'il marche mais titube, regardez les réglages de <<mise à niveau>> des articulations. Ils corrigent le cycle pour garder le marcheur à l'horizontale et à sa hauteur de caisse.\n\n<<Il marche, mais penche de plus en plus.>> Une jambe placée sous le milieu du marcheur ne peut pas tenir son tangage. Avec les jambes côte à côte, le marcheur ne peut tenir son tangage qu'en déplaçant ses pieds d'avant en arrière. C'est ce que fait <<mise à niveau avant/arrière>> sur la hanche. Le bouton de configuration le règle pour vous, et le mode construction vous prévient si rien ne tient le tangage. Pour qu'il tienne immobile sur une pente, répartissez les jambes le long du véhicule : le bouton de configuration affiche le tangage que chaque jambe peut tenir, en appui et en marche.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

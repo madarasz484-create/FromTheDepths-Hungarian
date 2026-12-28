@@ -1,0 +1,89 @@
+{
+  "Items": {
+    "Attribute_Threshold": {
+      "v": 1,
+      "t": "Umbral",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Threshold_tip": {
+      "v": 2,
+      "t": "Umbral de la señal de conmutación a partir del cual el interruptor se cierra y la entrada principal pasa a la salida",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OpenValue": {
+      "v": 1,
+      "t": "Valor abierto",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OpenValue_tip": {
+      "v": 1,
+      "t": "Valor que pasa a la salida cuando el interruptor está abierto (el valor de conmutación no supera el umbral).",
+      "s": 0,
+      "d": ""
+    },
+    "Return_SwitchIsClosed": {
+      "v": 1,
+      "t": "La señal que pasará a la salida cuando el interruptor esté 'cerrado'",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ThresholdOfInOrder": {
+      "v": 1,
+      "t": "La señal de conmutación. Debe superar el 'umbral' de {0} para 'cerrar' el interruptor y pasar la otra señal a la salida",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Input": {
+      "v": 1,
+      "t": "La entrada",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DefaultOpenValue": {
+      "v": 1,
+      "t": "El valor abierto predeterminado",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DefaultValueOfIsPassed": {
+      "v": 1,
+      "t": "La primera señal de entrada sale por aquí cuando el interruptor está 'cerrado'. Cuando está 'abierto', se pasa un valor predeterminado de {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Interruptor: pasa la entrada principal a todas las salidas solo cuando el 'conmutador' tiene una señal superior a {0}. Si no, pasa un valor constante de {1} a todas las salidas.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Switch": {
+      "v": 1,
+      "t": "Interruptor",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Switch_tip": {
+      "v": 2,
+      "t": "Pasa la entrada principal a todas las salidas solo cuando el 'conmutador' tiene una señal superior a un umbral. Si no, pasa a todas las salidas un valor constante que tú elijas",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LogicGate": {
+      "v": 1,
+      "t": "Puerta lógica",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LogicGate_tip": {
+      "v": 1,
+      "t": "Una puerta lógica multiusos con un número variable de entradas.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

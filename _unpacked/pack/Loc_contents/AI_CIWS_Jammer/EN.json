@@ -1,0 +1,143 @@
+{
+  "Items": {
+    "Attribute_ConeHalfAngle": {
+      "v": 1,
+      "t": "Beam half angle {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "Attribute_ConeHalfAngle_tip": {
+      "v": 2,
+      "t": "How far either side of where the head points the beam reaches. A narrow beam is much stronger on each missile but harder to keep on target. A wide one covers more but barely affects any of them.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "Attribute_PowerToUse": {
+      "v": 1,
+      "t": "Power while jamming {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "Attribute_PowerToUse_tip": {
+      "v": 1,
+      "t": "Power drawn while the jammer has a target. It sets the strength of the interference.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "SpecialDescription_Weapon": {
+      "v": 2,
+      "t": "Aims a narrow jamming beam at incoming remote-guided missiles, picked by a CIWS controller",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Directional ECM jammer",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "TechInfo_Cable": {
+      "v": 1,
+      "t": "Missiles on a cable are immune, and signal processors halve the effect",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "TechInfo_Controller": {
+      "v": 2,
+      "t": "Aimed by a CIWS controller, which picks the missile with its rulesets",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "Tip_Beam": {
+      "v": 1,
+      "t": "Beam: <<{0}{1}>> cone, <<{2}m>> range, slews at <<{3}{1}/s>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "Tip_Concentration": {
+      "v": 1,
+      "t": "Strength <<x{0}>> of a {1}{2} half angle beam (capped at {3}m error)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "Tip_Engaging": {
+      "v": 1,
+      "t": "Engaging, <<{0}>> missile(s) in the beam",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "Tip_MissileError": {
+      "v": 1,
+      "t": "Max missile error at {0}m: <<{1}m>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "Tip_TargetPowerUse": {
+      "v": 1,
+      "t": "Power while jamming: {0}, current power: {1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "TechInfo_Beam2": {
+      "v": 1,
+      "t": "Only affects detected missiles with remote guidance, a Lua receiver or a breadboard receiver inside its beam",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "TechInfo_Sight": {
+      "v": 1,
+      "t": "Needs a clear line to each missile: vehicle blocks and terrain stop the beam",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "Tip_OutOfSight": {
+      "v": 1,
+      "t": "<<{0}>> missile(s) in the beam hidden by a vehicle or terrain",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "Idle azimuth {0}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "Where the head rests when nothing is aiming it: degrees right of the block's forwards.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "Idle elevation {0}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "Where the head rests when nothing is aiming it: degrees above the block's level.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "TechInfo_Breadboard": {
+      "v": 1,
+      "t": "A breadboard can turn the head with the idle angles and switch the beam on with the fire command",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "TechInfo_Power2": {
+      "v": 1,
+      "t": "Only draws power while a controller has it aimed at a missile it can jam, or a breadboard is firing it",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    },
+    "Tip_IdleNoController2": {
+      "v": 1,
+      "t": "Idle: no CIWS controller is aiming it at a missile it can jam, and no breadboard is firing it",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerBlock.cs"
+    }
+  },
+  "Language": 1
+}

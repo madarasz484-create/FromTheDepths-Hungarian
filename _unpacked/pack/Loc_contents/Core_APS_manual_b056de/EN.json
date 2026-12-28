@@ -1,0 +1,161 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Description of the HEAT mechanics",
+      "s": 300,
+      "d": "HEAT"
+    },
+    "displayName": {
+      "v": 1,
+      "t": "HEAT",
+      "s": 300,
+      "d": "HEAT"
+    },
+    "b0027d3c-3815-4a2f-b05a-b3bed11f3df1_header": {
+      "v": 1,
+      "t": "Name",
+      "s": 300,
+      "d": "Info 0 (header)"
+    },
+    "b0027d3c-3815-4a2f-b05a-b3bed11f3df1_paragraph": {
+      "v": 1,
+      "t": "<<HEAT>> stands for <<High Explosive Anti Tank>>, or <<High Energy Anti Tank>>. It is the name given to a warhead with a <<Shaped Charge>> in it that fires a jet of molten copper at extreme speed.",
+      "s": 300,
+      "d": "Info 0 (para)"
+    },
+    "abe318b5-dfc2-4ca1-a6be-0ffc36cf9cb9_header": {
+      "v": 1,
+      "t": "How to..",
+      "s": 300,
+      "d": "Info 1 (header)"
+    },
+    "abe318b5-dfc2-4ca1-a6be-0ffc36cf9cb9_paragraph": {
+      "v": 2,
+      "t": "<<HEAT>> rounds are currently available in the <<Advanced Projectile System>> and <<missile system>>. Equip a <<Shaped Charge Warhead>> or <<Secondary Shaped Charge>> component to create this effect.",
+      "s": 300,
+      "d": "Info 1 (para)"
+    },
+    "3fc2cde6-5b1b-4124-8716-128b76fce593_header": {
+      "v": 1,
+      "t": "What it does",
+      "s": 300,
+      "d": "Info 2 (header)"
+    },
+    "3fc2cde6-5b1b-4124-8716-128b76fce593_paragraph": {
+      "v": 1,
+      "t": "<<HEAT>> damage has two elements: <<Penetration>> and <<Fragmentation>>",
+      "s": 300,
+      "d": "Info 2 (para)"
+    },
+    "5b766637-60f1-4ceb-bab4-d34d1ce64e42_header": {
+      "v": 1,
+      "t": "Penetration Effect",
+      "s": 300,
+      "d": "Info 3 (header)"
+    },
+    "67018474-d5ce-4985-bcc1-2b4c4e3f6f6b_header": {
+      "v": 1,
+      "t": "Penetration",
+      "s": 300,
+      "d": "Info 4 (header)"
+    },
+    "67018474-d5ce-4985-bcc1-2b4c4e3f6f6b_paragraph": {
+      "v": 1,
+      "t": "When a <<HEAT>> warhead explodes the copper jet will be fired forward and can pass through many armour layers. Each HEAT warhead has a certain number of potential penetration.",
+      "s": 300,
+      "d": "Info 4 (para)"
+    },
+    "53c403bd-356a-4900-a9a6-134ce4cc236d_header": {
+      "v": 1,
+      "t": "Air gaps",
+      "s": 300,
+      "d": "Info 5 (header)"
+    },
+    "53c403bd-356a-4900-a9a6-134ce4cc236d_paragraph": {
+      "v": 2,
+      "t": "An <<Air Gap>> is a layer of air between two <<Armour Layers>>. When an air gap is met the HEAT jet generates fragments based on its settings.",
+      "s": 300,
+      "d": "Info 5 (para)"
+    },
+    "39c1962f-9c26-454e-88e3-fb64d21c4c1b_header": {
+      "v": 1,
+      "t": "Pen damage",
+      "s": 300,
+      "d": "Info 6 (header)"
+    },
+    "39c1962f-9c26-454e-88e3-fb64d21c4c1b_paragraph": {
+      "v": 1,
+      "t": "Each block has a 'fraction of damage sustained per meter of HEAT penetration' value.  In the inventory it will tell you if a block suffers abnormal heat damage. The basic level is 5% damage per meter of HEAT penetration.",
+      "s": 300,
+      "d": "Info 6 (para)"
+    },
+    "18c5639d-5a3f-4c84-9384-c663fda4caaa_header": {
+      "v": 1,
+      "t": "Fragment Effect",
+      "s": 300,
+      "d": "Info 7 (header)"
+    },
+    "3a4f9a15-fba0-418b-af50-53871a34dd19_header": {
+      "v": 1,
+      "t": "Fragments",
+      "s": 300,
+      "d": "Info 8 (header)"
+    },
+    "3a4f9a15-fba0-418b-af50-53871a34dd19_paragraph": {
+      "v": 1,
+      "t": "Each HEAT copper jet, on exiting an <<Armour Layer>> will produce a number of fragments. The exact number will be <<TotalFragments * FractionPenetrationUsedUpInThatLayer>>.",
+      "s": 300,
+      "d": "Info 8 (para)"
+    },
+    "7bd181ad-5934-4a70-bb50-aaf0a6942fc3_header": {
+      "v": 1,
+      "t": "Damage",
+      "s": 300,
+      "d": "Info 9 (header)"
+    },
+    "7bd181ad-5934-4a70-bb50-aaf0a6942fc3_paragraph": {
+      "v": 1,
+      "t": "Each HEAT fragment has Armour Piercing value 10 and 100 damage (and a speed of 60m/s)",
+      "s": 300,
+      "d": "Info 9 (para)"
+    },
+    "0fb03c82-ddfa-4537-9baf-24caf9933fc6_header": {
+      "v": 1,
+      "t": "Left overs",
+      "s": 300,
+      "d": "Info 10 (header)"
+    },
+    "0fb03c82-ddfa-4537-9baf-24caf9933fc6_paragraph": {
+      "v": 1,
+      "t": "Any fragments left as we exit the opposite side of a vehicle (that have not been lost by air gap penetration depth usage) will be ejected at that point",
+      "s": 300,
+      "d": "Info 10 (para)"
+    },
+    "42b52fa6-4574-4ede-a746-cd2c9a267302_header": {
+      "v": 1,
+      "t": "Protection",
+      "s": 300,
+      "d": "Info 11 (header)"
+    },
+    "2046eccf-d3d1-407c-84a6-61a5f48d240a_header": {
+      "v": 1,
+      "t": "ERA",
+      "s": 300,
+      "d": "Info 12 (header)"
+    },
+    "2046eccf-d3d1-407c-84a6-61a5f48d240a_paragraph": {
+      "v": 1,
+      "t": "<<Explosive Reactive Armour (ERA)>> will stop a <<HEAT penetration jet>> completely, and be blown up in the process",
+      "s": 300,
+      "d": "Info 12 (para)"
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Mechanics",
+      "s": 300,
+      "d": "HEAT"
+    }
+  },
+  "Language": 1
+}

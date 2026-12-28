@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Attribute_SixAxis": {
+      "v": 1,
+      "t": "Sechsachsig",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProvideAConstantValue": {
+      "v": 1,
+      "t": "Der Seitwärtsregler bringt das Fahrzeug auf seinen Wegpunkt. Ein Fake-Sollwert von 10 würde 10 Meter rechts neben den Wegpunkt zielen. Eine konstante Stellgröße des Reglertyps 'Keiner' würde der Seitwärtsachse einen konstanten Wert vorgeben",
+      "s": 0,
+      "d": ""
+    },
+    "String_Forward/BackwardControllerIsUsed": {
+      "v": 1,
+      "t": "Der Vorwärts-/Rückwärtsregler bringt das Fahrzeug auf seinen Wegpunkt. Ein Fake-Sollwert von 10 würde 10 Meter über den Wegpunkt hinaus zielen. Eine konstante Stellgröße des Reglertyps 'Keiner' würde der Vorwärts-/Rückwärtsachse einen konstanten Wert vorgeben.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LookAhead_tip": {
+      "v": 1,
+      "t": "Gieren und Nicken können entweder danach gesteuert werden, in welche Richtung wir schauen sollen, oder danach, in welche Richtung wir uns bewegen sollen. Je höher dieser Wert, desto mehr schauen wir in die Richtung, in die wir schauen sollen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LookAhead": {
+      "v": 1,
+      "t": "Vorausschau {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SixAxis_desc": {
+      "v": 1,
+      "t": "Ein Sechs-Achsen-Controller zur Steuerung der Roll-, Nick-, Gier-, Schwebe-, Seitwärts- und Vorwärtsachse.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ALookAheadDistanceOf": {
+      "v": 1,
+      "t": "Mit einer Vorausschau-Entfernung von {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NegativePropulsionOrders": {
+      "v": 1,
+      "t": "Das Fahrzeug sollte in der Lage sein, <<stehen zu bleiben, ohne abzustürzen>>, da null/negative Antriebsbefehle gegeben werden.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReverseOrders": {
+      "v": 1,
+      "t": "Das Fahrzeug sollte <<rückwärts fahren>> können, da Rückwärtsbefehle erteilt werden",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReachOurWaypoint": {
+      "v": 1,
+      "t": "{0} ohne <<Seitwärtsbewegung>> macht es schwierig, unseren Wegpunkt zu erreichen, da wir nicht darauf zeigen werden",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

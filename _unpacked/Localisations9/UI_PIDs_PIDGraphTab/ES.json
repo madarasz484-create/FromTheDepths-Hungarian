@@ -1,0 +1,359 @@
+{
+  "Items": {
+    "String_Default": {
+      "v": 1,
+      "t": "Por defecto",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Pid": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Pid_Tip": {
+      "v": 1,
+      "t": "Ajusta la configuración del controlador PID y consulta las gráficas",
+      "s": 0,
+      "d": ""
+    },
+    "Header_PidWorks": {
+      "v": 1,
+      "t": "Cómo funciona un PID",
+      "s": 0,
+      "d": ""
+    },
+    "Header_PidWorks_Tip": {
+      "v": 1,
+      "t": "El texto siguiente explica cómo funciona un controlador PID",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StandardForm": {
+      "v": 1,
+      "t": "Este PID está en la \"forma estándar\". La salida es kP (e  +  I/Ti  +  Td d), donde kP es la ganancia, Ti es el tiempo integral, Td es el tiempo derivativo, I es la integral del error a lo largo de todo el tiempo y d es la velocidad de cambio del error con el tiempo. e es el error actual.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_IntegralTime": {
+      "v": 1,
+      "t": "Ti es el tiempo integral: si lo ajustas a 2 segundos, el sistema intentará corregir todos los errores integrados anteriormente a lo largo de los 2 segundos siguientes.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DerivativeTime": {
+      "v": 1,
+      "t": "Td es el tiempo derivativo: si lo ajustas a 2 segundos, el sistema predecirá el error con 2 segundos de antelación e intentará eliminarlo ya. Predecir el error con 2 segundos de antelación suele ser muy muy impreciso, así que mantén este término bajo (centésimas de segundo, por ejemplo)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SystemGain": {
+      "v": 1,
+      "t": "kP es la ganancia del sistema. Empieza con valores muy pequeños para evitar que la salida se sature. Recibirás una advertencia cuando la salida se sature.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SettingTiToMaximumValue": {
+      "v": 1,
+      "t": "Puedes crear un controlador PI poniendo Td a 0. Puedes crear un controlador PD (¡no lo hagas!) poniendo Ti al valor máximo. Puedes crear un controlador P poniendo Td a 0 y Ti al valor máximo.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Saturated": {
+      "v": 1,
+      "t": "Salida saturada ({0}). Consigna {1}. Valor actual {2}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Normal": {
+      "v": 1,
+      "t": "La salida es {0}. Consigna {1}. Valor actual {2}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Tip": {
+      "v": 1,
+      "t": "Muestra la salida (valor de control) y avisa cuando la salida está saturada (-100% o +100%). Si la salida está saturada, plantéate reducir la ganancia.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_NoneMode": {
+      "v": 1,
+      "t": "Configuración del 'modo ninguno'",
+      "s": 0,
+      "d": ""
+    },
+    "Table_PidModeSettings": {
+      "v": 1,
+      "t": "Configuración del modo PID",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain": {
+      "v": 1,
+      "t": "<<Ganancia>>: ",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Desc": {
+      "v": 1,
+      "t": "Ajustar la ganancia del PID a {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Tip": {
+      "v": 1,
+      "t": "Ajusta la ganancia del PID. Empieza bajo y auméntala solo si es necesario.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime_Desc": {
+      "v": 1,
+      "t": "Ajustar el tiempo de cancelación integral del PID a {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime_Tip": {
+      "v": 1,
+      "t": "Ajusta el tiempo de cancelación integral del PID. Para anular el término integral, pon un valor alto. Si el valor es bajo, la integral tendrá mucha importancia.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime": {
+      "v": 1,
+      "t": "Tiempo <<derivativo>> {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime_Desc": {
+      "v": 1,
+      "t": "Ajustar el tiempo de predicción derivativa del PID a {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime_Tip": {
+      "v": 1,
+      "t": "Ajusta el tiempo de predicción derivativa del PID. Pon este término muy bajo para ignorarlo.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_FakeSetPointAdjustment": {
+      "v": 1,
+      "t": "Ajuste de consigna ficticia",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint": {
+      "v": 1,
+      "t": "Habilitar consigna ficticia",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Tip": {
+      "v": 1,
+      "t": "Crea una consigna ficticia para que, por ejemplo, tu vehículo circule con una elevación de 5 grados en lugar de 0 grados.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Enable": {
+      "v": 1,
+      "t": "Habilitar la consigna ficticia",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Disable": {
+      "v": 1,
+      "t": "Deshabilitar la consigna ficticia",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint": {
+      "v": 1,
+      "t": "Consigna <<ficticia>>: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint_Desc": {
+      "v": 2,
+      "t": "Cambiar la consigna ficticia de {0} a {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint_Tip": {
+      "v": 1,
+      "t": "Cambia la consigna ficticia",
+      "s": 0,
+      "d": ""
+    },
+    "Section_SetPointAdjustment": {
+      "v": 1,
+      "t": "Ajuste de consigna",
+      "s": 0,
+      "d": ""
+    },
+    "String_Pid": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "String_None": {
+      "v": 1,
+      "t": "Ninguno",
+      "s": 0,
+      "d": ""
+    },
+    "Section_TypeSelection": {
+      "v": 1,
+      "t": "Selección de tipo",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type": {
+      "v": 1,
+      "t": "Tipo:",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type_Tip": {
+      "v": 1,
+      "t": "Selecciona el tipo de controlador que quieres usar. Si eliges 'Ninguno', la señal de control devuelta será siempre cero. Así puedes integrar PID de uso general en tu diseño sin que entren en conflicto con los PID de la IA.",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type_Desc": {
+      "v": 2,
+      "t": "Usar el controlador {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Desired": {
+      "v": 2,
+      "t": "Deseado (consigna)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Actual": {
+      "v": 2,
+      "t": "Real (variable de proceso)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Drive": {
+      "v": 2,
+      "t": "Propulsión (variable de control)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Simple": {
+      "v": 1,
+      "t": "Simple",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoneConstant": {
+      "v": 1,
+      "t": "Ninguno (constante)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Integral": {
+      "v": 1,
+      "t": "Integral",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Saturated_NoSetPoint": {
+      "v": 1,
+      "t": "Salida saturada ({0}). Error {1}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Error": {
+      "v": 1,
+      "t": "La salida es {0}. Error {1}.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Error": {
+      "v": 1,
+      "t": "Error (variable de proceso - consigna)",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_HelpPid": {
+      "v": 1,
+      "t": "Ayuda y explicación de los PID",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_HelpPid_Tip": {
+      "v": 1,
+      "t": "Lee cómo funcionan los controladores PID.",
+      "s": 0,
+      "d": ""
+    },
+    "String_SystemSetPointsp": {
+      "v": 2,
+      "t": "<color=red> El rojo es la consigna (SP) del sistema.  Es lo que se pide.</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcessVariablePv": {
+      "v": 1,
+      "t": "<color=lime>El verde es la variable de proceso (PV). Es el valor actual.</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcessVariablePv2": {
+      "v": 1,
+      "t": "<color=lime>El controlador tiene una consigna (SP) de 0, así que, para simplificar, podemos interpretar la línea verde, que es la variable de proceso (PV), como el error. Debe acercarse lo más posible a 0 (línea negra fina).</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableCv": {
+      "v": 3,
+      "t": "<color=cyan>El azul es la variable de control (CV). Es la salida del PID y la entrada de los sistemas de propulsión. Sus valores máximo y mínimo están en la parte superior e inferior de la gráfica, respectivamente.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_NwhiteIs": {
+      "v": 3,
+      "t": "\nEl blanco es el valor del término integral (I * kP / Ti). Sus valores máximo y mínimo están en la parte superior e inferior de la gráfica, respectivamente.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime": {
+      "v": 1,
+      "t": "Tiempo <<integral>> {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Off": {
+      "v": 1,
+      "t": "desactivado",
+      "s": 0,
+      "d": ""
+    },
+    "Table_BasicMode": {
+      "v": 1,
+      "t": "Configuración del 'modo básico'",
+      "s": 0,
+      "d": ""
+    },
+    "String_Basic": {
+      "v": 1,
+      "t": "Básico",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Tip2": {
+      "v": 2,
+      "t": "Ajusta la ganancia del PID. Empieza bajo y auméntala solo si es necesario. Un vehículo pequeño y ligero necesita una ganancia mucho menor que uno grande. Escríbela en el cuadro para bajar hasta 0.00001.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

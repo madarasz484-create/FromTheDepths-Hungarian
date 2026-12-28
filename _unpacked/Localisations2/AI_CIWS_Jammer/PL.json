@@ -1,0 +1,161 @@
+{
+  "Items": {
+    "Attribute_ConeHalfAngle": {
+      "v": 1,
+      "t": "Połowa kąta wiązki {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ConeHalfAngle_tip": {
+      "v": 2,
+      "t": "Jak daleko na boki od kierunku głowicy sięga wiązka. Węższa wiązka działa znacznie silniej na każdą rakietę, ale trudniej utrzymać ją na celu. Szersza pokrywa większy obszar, ale ledwie przeszkadza którejkolwiek z rakiet.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerToUse": {
+      "v": 1,
+      "t": "Moc podczas zagłuszania {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerToUse_tip": {
+      "v": 1,
+      "t": "Moc pobierana, gdy zagłuszacz ma cel. Określa siłę zakłóceń.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription_Weapon": {
+      "v": 2,
+      "t": "Kieruje wąską wiązkę zagłuszającą na nadlatujące rakiety zdalnie naprowadzane, wybrane przez kontroler CIWS",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Kierunkowy zagłuszacz ECM",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Beam": {
+      "v": 1,
+      "t": "Działa tylko na wykryte rakiety zdalnie naprowadzane i naprowadzane przez Lua w obrębie wiązki",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Cable": {
+      "v": 1,
+      "t": "Rakiety kierowane przewodowo są odporne, a procesory sygnału zmniejszają efekt o połowę",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Controller": {
+      "v": 2,
+      "t": "Nakierowuje go kontroler CIWS, który wybiera rakietę według swoich zestawów reguł",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Power": {
+      "v": 1,
+      "t": "Pobiera moc tylko wtedy, gdy jest wycelowany w rakietę, którą może zagłuszyć",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Beam": {
+      "v": 1,
+      "t": "Wiązka: stożek <<{0}{1}>>, zasięg <<{2}m>>, obrót <<{3}{1}/s>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Concentration": {
+      "v": 1,
+      "t": "Siła <<x{0}>> wiązki o połowie kąta {1}{2} (limit błędu {3}m)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Engaging": {
+      "v": 1,
+      "t": "Zwalczanie, rakiety w wiązce: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_IdleNoController": {
+      "v": 1,
+      "t": "Bezczynny: żaden kontroler CIWS nie celuje nim w rakietę, którą może zagłuszyć",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MissileError": {
+      "v": 1,
+      "t": "Maks. błąd rakiety przy {0}m: <<{1}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetPowerUse": {
+      "v": 1,
+      "t": "Moc podczas zagłuszania: {0}, bieżąca moc: {1}",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Beam2": {
+      "v": 1,
+      "t": "Działa tylko na wykryte rakiety ze zdalnym naprowadzaniem, odbiornikiem Lua lub odbiornikiem płytki stykowej w obrębie wiązki",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Sight": {
+      "v": 1,
+      "t": "Wymaga wolnej linii do każdej rakiety: bloki pojazdów i teren zatrzymują wiązkę",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_OutOfSight": {
+      "v": 1,
+      "t": "Rakiety w wiązce zasłonięte przez pojazd lub teren: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "Azymut spoczynkowy {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "Gdzie spoczywa głowica, gdy nic nią nie celuje: stopnie w prawo od przodu bloku.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "Spoczynkowy kąt podniesienia {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "Gdzie spoczywa głowica, gdy nic nią nie celuje: stopnie powyżej poziomu bloku.",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Breadboard": {
+      "v": 1,
+      "t": "Płytka stykowa może obracać głowicę kątami spoczynkowymi i włączać wiązkę rozkazem strzału",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Power2": {
+      "v": 1,
+      "t": "Pobiera moc tylko wtedy, gdy kontroler celuje nim w rakietę, którą może zagłuszyć, albo gdy odpala go płytka stykowa",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_IdleNoController2": {
+      "v": 1,
+      "t": "Bezczynny: żaden kontroler CIWS nie celuje nim w rakietę, którą może zagłuszyć, i żadna płytka stykowa go nie odpala",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

@@ -1,0 +1,1595 @@
+{
+  "Items": {
+    "AreaTitle_ShellStatistics": {
+      "v": 2,
+      "t": "Geschossdaten",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ShellDiameter": {
+      "v": 1,
+      "t": "Geschoss Durchmesser [mm]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ShellDiameter_Tip": {
+      "v": 1,
+      "t": "Der Durchmesser des Geschosses beinflusst die Parameter. Benutze diesen Regler um die Daten des Geschosses an das Kaliber, das du benutzt, anzupassen.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailDraw": {
+      "v": 1,
+      "t": "Energieverbrauch [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailDraw_Tip": {
+      "v": 1,
+      "t": "Der Energieverbrauch einer Schienenkanone pro Schuss.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity": {
+      "v": 2,
+      "t": "Erwartete Mündungsgeschwindigkeit [m/s]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_Tip": {
+      "v": 2,
+      "t": "Die Mündungsgeschwindigkeit",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FirePowerPerIntake_Tip": {
+      "v": 1,
+      "t": "Jede voll ausgelastete Geschossaufnahme addiert diese Menge an Feuerkraft (1 Feuerkraft = Schaden eines kleinen Raketensprengkopfs pro Sekunde).",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellPower_Tip": {
+      "v": 1,
+      "t": "Jedes Geschoss verursacht Schaden in Höhe von etwa so vielen kleinen Raketensprengköpfen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellInaccuracy_Tip": {
+      "v": 3,
+      "t": "Geschossmodule verändern die Basisgenauigkeit auf diesen Wert.\nIn der Anzeige \"Rohrlänge für 0.3° Basisungenauigkeit\" nicht berücksichtigt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthFor0.3_Tip": {
+      "v": 3,
+      "t": "Bevor Modifikatoren einberechnet werden.\nUngenauigkeit ist 0.3 * (Geschosslänge / Rohrlänge)^0.4",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_lengthForFullBurn_Tip": {
+      "v": 1,
+      "t": "Die Länge des Geschützrohres, die benötigt wird, um die gesamte Treibladung zu verbrennen und somit das Geschoss auf seine höchste Mündungsgeschwindigkeit zu beschleunigen. Die Gleichung hierfür ist 6 * Treibladungslänge^0.75",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize_Tip": {
+      "v": 1,
+      "t": "Die Länge des Selbstladers/Geschossmagazins, die benötigt wird, um ein Geschoss mit diesem Kaliber zu laden.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimeAndRange_Tip": {
+      "v": 1,
+      "t": "Die Zeit bevor das Geschoss von Luftwiderstand beeinflusst wird und verlangsamt wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost_Tip": {
+      "v": 2,
+      "t": "Die Materialmenge, die zur Herstellung dieses Geschosses mit diesem Kaliber benötigt wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime_Tip": {
+      "v": 1,
+      "t": "Benötigte Zeit, um ein Geschoss von Selbstladern zum Kanonenverschluss oder von Geschossaufnahmen zu Selbstladern/Magazinen zu bewegen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CoolDown_Tip": {
+      "v": 1,
+      "t": "Die Kühlzeit erhöht sich, wenn das Treibladungsvolumen vergrößert wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailDraw_Tip": {
+      "v": 1,
+      "t": "Die maximale Schienenenergie, die benutzt werden kann, ohne das Geschoss zu zerstören. Füge Schienentreibladungen hinzu, um dieses Limit zu erhöhen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedRecoil_Tip": {
+      "v": 1,
+      "t": "Der Rückstoß wird durch bestimmte Rohrtypen verändert und durch Schienenkanonen erhöht.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic": {
+      "v": 2,
+      "t": "Erwarteter kinetischer Schaden",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_Tip": {
+      "v": 2,
+      "t": "Der verursachte kinetische Schaden ist proportiornal zur Geschwindigkeit.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP": {
+      "v": 2,
+      "t": "Erwartete Durchschlagskraft (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_Tip": {
+      "v": 2,
+      "t": "Die Durchschlagskraft ist proportional zur Geschwindigkeit.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump": {
+      "v": 2,
+      "t": "Erwarteter Einschlagsschaden",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_Tip": {
+      "v": 2,
+      "t": "Der Einschlagsschaden ist proportional zur Geschwindigkeit.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP": {
+      "v": 2,
+      "t": "Einschlagspanzerdurchdringung (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_Tip": {
+      "v": 2,
+      "t": "Einschlagsschaden ignoriert den Bonus von Panzerstapelung sowie den Einschlagswinkel.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHEDamage_Tip": {
+      "v": 1,
+      "t": "Der Explosionsschaden des Geschosses",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHERadius_Tip": {
+      "v": 1,
+      "t": "Der Radius der Explosion, sobald das Geschoss explodiert",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakDamage_Tip": {
+      "v": 1,
+      "t": "Der \"Flak\"-Explosionsschaden des Geschosses",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakRadius_Tip": {
+      "v": 1,
+      "t": "Der Radius der \"Flak\"-Explosion, sobald das Geschoss explodiert",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHSpall_Tip": {
+      "v": 5,
+      "t": "Der Gesamtschaden der erzeugten Splitter ist dieser Wert geteilt durch die Quadratwurzel der Summe der Panzerung der durchquerten Blöcke.\nDer AP-Wert der erzeugten Splitter entspricht einem nach Dicke gewichteten Durchschnitt der Panzerung der Blöcke, die die HESH-Druckwelle durchquert hat, wobei die Schicht, von der die Abplatzungen ausgehen, dreifach zählt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump_Tip": {
+      "v": 1,
+      "t": "Der kinetische Einschlagsschaden, der durch die Quetschkopfexplosion auftritt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragCount_Tip": {
+      "v": 1,
+      "t": "Die Menge an Splittern, die freigegeben werden.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragDamage_Tip": {
+      "v": 1,
+      "t": "Der kinetische Schaden der Splitter. Je höher der Splitterkegelwinkel ist, desto höher wird der Schaden pro Splitter sein.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle_Tip": {
+      "v": 1,
+      "t": "Der Winkel, in dem sich die Splitter verteilen. Der Wert ist der Durchschnitt von allen Sprengköpfen des Geschosses.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATPenMetric": {
+      "v": 2,
+      "t": "Durchschlagskennzahl der Hohlladung",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATFragCount": {
+      "v": 2,
+      "t": "{0} ({1} Schaden/{2} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATPenMetric": {
+      "v": 2,
+      "t": "Durchschlagskennzahl der Sekundär-Hohlladung",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATFragCount": {
+      "v": 1,
+      "t": "Sekundär-Hohlladungsfragmente {0} ({1} Schaden/{2} Durchschlag)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EMPStrength_Tip": {
+      "v": 1,
+      "t": "Die Stärke des EMP-Schlags.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction_Tip": {
+      "v": 1,
+      "t": "Ein stapelnder, multiplikativer Debuff auf die Schildstärke.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength": {
+      "v": 3,
+      "t": "{0} (Laserintensität auf {1}% reduziert)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange": {
+      "v": 2,
+      "t": "Aufklärdistanz",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange_Tip": {
+      "v": 1,
+      "t": "Die Distanz, ab der ein Geschosswarnsystem dieses Geschoss erfassen kann.",
+      "s": 0,
+      "d": ""
+    },
+    "DisplayAttribute_Health": {
+      "v": 4,
+      "t": "Geschoss-Lebenspunkte ({0} Panzerung)",
+      "s": 0,
+      "d": ""
+    },
+    "DisplayAttribute_Health_Desc": {
+      "v": 2,
+      "t": "Der Schaden, dem das Geschoss widerstehen kann, bevor es zerstört wird. Dieser Wert ist eine Funktion aus dem Volumen des Geschosses und den benutzten Modulen.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_InvalidDesign": {
+      "v": 1,
+      "t": "Ungültiges Design",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Invalid": {
+      "v": 2,
+      "t": "Dieses Geschossdesign ist ungültig. Geschossköpfe müssen vorne und Treibladungen hinten sitzen, und es muss mindestens ein Geschossmodul vorhanden sein.",
+      "s": 0,
+      "d": ""
+    },
+    "AreaTitle_PartInfo": {
+      "v": 1,
+      "t": "Modul-Info",
+      "s": 0,
+      "d": ""
+    },
+    "Box_SelectOrMove": {
+      "v": 1,
+      "t": "Wähle ein Modul aus oder bewege die Maus über ein Modul um Infos anzuzeigen.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Detectability": {
+      "v": 1,
+      "t": "Erfassbarkeitsfaktor {0} (für gegnerische Warnsysteme)",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ShellHealth": {
+      "v": 1,
+      "t": "Geschoss-Lebenspunkte um Faktor {0} verändert (für Verteidigung gegen Laser-Antimunitionssysteme)",
+      "s": 0,
+      "d": ""
+    },
+    "Box_MaxLength": {
+      "v": 1,
+      "t": "Maximale Länge des Moduls: {0}mm",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LengthCap": {
+      "v": 1,
+      "t": "Module des Typs {1} werden bei Geschossen mit Kaliber {0} oder größer auf eine Länge von {0} begrenzt.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_SpeedModifier": {
+      "v": 1,
+      "t": "Geschwindigkeitsmodifikator {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_APModifier": {
+      "v": 1,
+      "t": "Durchschlagskraft-Modifikator {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_KineticModifier": {
+      "v": 1,
+      "t": "Kinetischer Schadensmodifikator {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_InaccuracyModifier": {
+      "v": 1,
+      "t": "Ungenauigkeitsmodifikator {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_HealthModifier": {
+      "v": 1,
+      "t": "Lebenspunkte-Modifikator {0}",
+      "s": 0,
+      "d": ""
+    },
+    "AreaTitle_CustomisePart": {
+      "v": 1,
+      "t": "Passe dein <b>{0}</b> an",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_TimedFuse": {
+      "v": 2,
+      "t": "Zeitgesteuerte Zündung {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_TimedFuse_Tip": {
+      "v": 1,
+      "t": "Das Geschoss wird nach so vielen Sekunden ab dem Feuern automatisch explodieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeAbove": {
+      "v": 2,
+      "t": "Zündung über {0} [m] Höhe",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeAbove_Tip": {
+      "v": 1,
+      "t": "Das Geschoss wird automatisch über dieser Höhe explodieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeBelow": {
+      "v": 2,
+      "t": "Zündung unter {0} [m] Höhe",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeBelow_Tip": {
+      "v": 1,
+      "t": "Das Geschoss wird automatisch unter dieser Höhe explodieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle": {
+      "v": 2,
+      "t": "Splitterkegelwinkel {0} [Grad]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_Tip": {
+      "v": 1,
+      "t": "Die Hälfte des Winkels, in dem sich die Splitter verteilen. 180° wird die Splitter kugelförmig verteilen.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset": {
+      "v": 2,
+      "t": "Vertikalwinkelversatz {0} [Grad]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_Tip": {
+      "v": 1,
+      "t": "Der Vertikalwinkelversatz des Splitterkegels. Nützlich, um die Splitter nach oben oder unten zu verteilen.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_2": {
+      "v": 1,
+      "t": "Fragmentationswinkel [Grad]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_2_Tip": {
+      "v": 1,
+      "t": "Die Hälfte des Winkels, in dem sich die Fragmente verteilen. 180° wird die Fragmente kugelförmig verteilen.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_2": {
+      "v": 1,
+      "t": "Höhenversatz [Grad]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_2_Tip": {
+      "v": 1,
+      "t": "Der Höhenversatz der Fragmentation. Nützlich, um die Fragmente nach oben oder unten zu verteilen.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ProxFuseDistance": {
+      "v": 1,
+      "t": "Distanzzünder [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ProxFuseDistance_Tip": {
+      "v": 1,
+      "t": "Der Distanzzünder reagiert nur auf Geschehnisse linear vor sich und ist somit etwas unzuverlässig. Der Zünder hat eine viel größere Chance zum Zünden, wenn der Wert hoch eingestellt ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_DepthDistance": {
+      "v": 2,
+      "t": "Einschlagstiefenzünder {0} [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_DepthDistance_Tip": {
+      "v": 1,
+      "t": "Die Strecke, die das Geschoss durchschlagen muss, bevor es explodiert. Wenn das Geschoss vorher keine kinetische Energie mehr hat, explodiert es automatisch.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FirstSurface": {
+      "v": 2,
+      "t": "Kontaktzeitverzögerung {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FirstSurface_Tip": {
+      "v": 2,
+      "t": "Das Geschoss explodiert so viele Sekunden nach dem Auftreffen auf die erste Oberfläche.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_AngleTolerance": {
+      "v": 2,
+      "t": "Winkeltoleranz {0} [Grad]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_AngleTolerance_Tip": {
+      "v": 1,
+      "t": "Der maximale Winkel, um den das Geschoss abgelenkt werden kann, bevor der Trägheitszünder auslöst.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Color": {
+      "v": 1,
+      "t": "Farbe [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Color_Tip": {
+      "v": 1,
+      "t": "Die Farbe der Leuchtspur.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_Color": {
+      "v": 1,
+      "t": "Farbe",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SpecialFactor": {
+      "v": 2,
+      "t": "HE-Spezialfaktor {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SpecialFactor_Tip": {
+      "v": 3,
+      "t": "Wenn sich ein HE-Sprengkopf hinter einem Spezialkopf (Hohlladung oder Quetschkopf) befindet, wird seine Sprengkraft in diesen Kopf geleitet.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PropellantAmount": {
+      "v": 2,
+      "t": "Treibladungsmenge {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PropellantAmount_Tip": {
+      "v": 1,
+      "t": "Reduziere die Menge der Treibladung, um das Geschoss zu verlangsamen und seine Länge zu reduzieren.",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactor_Desc": {
+      "v": 1,
+      "t": "Verändere die Balance zwischen der Fragmentmenge und der Durchschlagsleistung. Ein hoher Wert bedeutet hohe Durchschlagsleistung, aber auch eine geringe Fragmentmenge. Ein niedriger Wert bedeutet schwache Durchschlagsleistung, aber mehr Fragmente Austritt aus der Panzerung. Ein praktisches Beispiel wäre, den Wert niedrig zu setzen, um 100% einer hohen Fragmentmenge nach einem Meter an Panzerung zu erhalten, wogegen ein hoher Wert zu 100% einer geringen Fragmentmenge nach 4 Metern an Panzerung führen wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PenFactor": {
+      "v": 1,
+      "t": "Durchschlagsfaktor [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SecPenFactor": {
+      "v": 2,
+      "t": "Sekundärer Durchschlagsfaktor der Hohlladung {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength_Tip": {
+      "v": 2,
+      "t": "Die Stärke von Rauch und Schilden, die einen Laser beeinflussen, wird addiert, bevor die Intensitätsminderung berechnet wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction": {
+      "v": 1,
+      "t": "Schildstärke auf {0}% des momentanen Wertes reduziert",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellPower": {
+      "v": 2,
+      "t": "Geschosskraft",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EMPStrength": {
+      "v": 2,
+      "t": "EMP-Stärke",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle": {
+      "v": 2,
+      "t": "Splitterkegelwinkel",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragDamage": {
+      "v": 3,
+      "t": "Schaden pro Splitter ({0} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragCount": {
+      "v": 2,
+      "t": "Splitteranzahl",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump": {
+      "v": 1,
+      "t": "HESH-Einschlagsschaden {0} ({1} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHERadius": {
+      "v": 3,
+      "t": "Erwarteter Explosionsradius",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakRadius": {
+      "v": 4,
+      "t": "Explosionsradius gegen Munition",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakDamage": {
+      "v": 4,
+      "t": "Schaden gegen Munition",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHSpall": {
+      "v": 2,
+      "t": "HESH-Abplatzungsbasisschaden",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHEDamage": {
+      "v": 3,
+      "t": "Erwarteter Explosionsschaden",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedRecoil": {
+      "v": 2,
+      "t": "Erwartete Rückstoßkraft",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailDraw": {
+      "v": 2,
+      "t": "Maximaler Energieverbrauch",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CoolDown": {
+      "v": 2,
+      "t": "Rohrkühlzeit",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime": {
+      "v": 2,
+      "t": "{0}s ({1} Schuss/min pro Geschossaufnahme)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost": {
+      "v": 3,
+      "t": "{0} ({1}/s pro Geschossaufnahme)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimeAndRange": {
+      "v": 1,
+      "t": "Effektive Flugzeit {1}s, {1}m Reichweite",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize": {
+      "v": 1,
+      "t": "{0}m Geschossmagazin für dieses {1}mm lange Geschoss ({2}mm ohne Treibladung)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthForFullBurn": {
+      "v": 2,
+      "t": "Rohrlänge für volle Treibladungsverbrennung",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthFor0.3": {
+      "v": 2,
+      "t": "Rohrlänge für 0.3° Basisungenauigkeit",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellInaccuracy": {
+      "v": 2,
+      "t": "Geschossungenauigkeitsmodifikator",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FirepowerPerIntake": {
+      "v": 2,
+      "t": "Feuerkraft pro Geschossaufnahme",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Color": {
+      "v": 1,
+      "t": "Farbe",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ShellEditor": {
+      "v": 2,
+      "t": "Geschosseditor",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Exit_Tip": {
+      "v": 1,
+      "t": "Schließe die GUI",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Exit": {
+      "v": 1,
+      "t": "Exit",
+      "s": 0,
+      "d": ""
+    },
+    "Button_EditShell_Tip": {
+      "v": 1,
+      "t": "Bearbeite das Geschoss",
+      "s": 0,
+      "d": ""
+    },
+    "Button_EditShell": {
+      "v": 1,
+      "t": "Geschoss bearbeiten",
+      "s": 0,
+      "d": ""
+    },
+    "String_ShellNoseOnly_Tip": {
+      "v": 1,
+      "t": "Module, die nur in die Spitze des Geschosses passen",
+      "s": 0,
+      "d": ""
+    },
+    "String_ShellNoseOnly": {
+      "v": 1,
+      "t": "Nur Geschossspitze",
+      "s": 0,
+      "d": ""
+    },
+    "String_ShellMiddle_Tip": {
+      "v": 1,
+      "t": "Module, die in die Mitte oder ans Ende des Geschosses passen",
+      "s": 0,
+      "d": ""
+    },
+    "String_ShellMiddle": {
+      "v": 1,
+      "t": "Geschossmitte",
+      "s": 0,
+      "d": ""
+    },
+    "String_ShellRearOnly_Tip": {
+      "v": 1,
+      "t": "Module, die nur ans Ende eines Geschosses passen",
+      "s": 0,
+      "d": ""
+    },
+    "String_ShellRearOnly": {
+      "v": 1,
+      "t": "Nur Geschossende",
+      "s": 0,
+      "d": ""
+    },
+    "String_Casing_Tip": {
+      "v": 1,
+      "t": "Das Treibmittel sitzt im Gehäuse am hintersten Teil des Geschosses",
+      "s": 0,
+      "d": ""
+    },
+    "String_Casing": {
+      "v": 1,
+      "t": "TREIBLADUNGEN",
+      "s": 0,
+      "d": ""
+    },
+    "String_AllParts_Tip": {
+      "v": 1,
+      "t": "Alle Module anzeigen",
+      "s": 0,
+      "d": ""
+    },
+    "String_AllParts": {
+      "v": 1,
+      "t": "Alle Teile",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorB": {
+      "v": 1,
+      "t": "Blau [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorG": {
+      "v": 1,
+      "t": "Grün [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorR": {
+      "v": 1,
+      "t": "Rot [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Width_Tip": {
+      "v": 2,
+      "t": "Die Breite der Leuchtspur im Vergleich zu einem Standardgeschoss",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Width": {
+      "v": 3,
+      "t": "Leuchtspurbreitenmultiplikator {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "String_Warhead": {
+      "v": 1,
+      "t": "SPRENGKOPF",
+      "s": 0,
+      "d": ""
+    },
+    "String_Utility": {
+      "v": 1,
+      "t": "NÜTZLICHES",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fuse": {
+      "v": 1,
+      "t": "ZÜNDER",
+      "s": 0,
+      "d": ""
+    },
+    "String_Cap": {
+      "v": 1,
+      "t": "GESCHOSSKOPF",
+      "s": 0,
+      "d": ""
+    },
+    "String_Propellant": {
+      "v": 1,
+      "t": "TREIBLADUNGEN",
+      "s": 0,
+      "d": ""
+    },
+    "String_Nose": {
+      "v": 1,
+      "t": "KOPF",
+      "s": 0,
+      "d": ""
+    },
+    "String_Body": {
+      "v": 1,
+      "t": "KÖRPER",
+      "s": 0,
+      "d": ""
+    },
+    "String_Rear": {
+      "v": 1,
+      "t": "RÜCKSEITE",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength_Name": {
+      "v": 1,
+      "t": "Rauchstärke",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Smoke": {
+      "v": 1,
+      "t": "Rauch",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction_Name": {
+      "v": 1,
+      "t": "Reduzierung der Schildstärke",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Shield": {
+      "v": 1,
+      "t": "Schildstörung",
+      "s": 0,
+      "d": ""
+    },
+    "Table_EMP": {
+      "v": 1,
+      "t": "Elektromagnetischer Impuls (EMP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATFragCount_Name": {
+      "v": 1,
+      "t": "Sekundäre HEAT-Splitteranzahl",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATFragCount_Name": {
+      "v": 1,
+      "t": "HEAT-Splitteranzahl",
+      "s": 0,
+      "d": ""
+    },
+    "Table_HEAT": {
+      "v": 1,
+      "t": "Panzerabwehr-Hohlladungsgeschosse (HEAT)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump_Name": {
+      "v": 1,
+      "t": "HESH-Einschlagsschaden ({0} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_HESH": {
+      "v": 1,
+      "t": "Quetschkopfgeschosse (HESH)",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Degrees": {
+      "v": 1,
+      "t": "{0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Fragments": {
+      "v": 1,
+      "t": "Zersplitterung",
+      "s": 0,
+      "d": ""
+    },
+    "Table_High_Explosive": {
+      "v": 1,
+      "t": "Hochexplosiv (HE)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime_Name": {
+      "v": 1,
+      "t": "Nachladezeit",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost_Name": {
+      "v": 1,
+      "t": "Materialkosten",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Kinetic": {
+      "v": 1,
+      "t": "{0} (Modifikator ist x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Kinetic": {
+      "v": 1,
+      "t": "Kinetisch",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellLength_Tip": {
+      "v": 1,
+      "t": "Die Länge nur des Geschosses (nicht der Treibladungen)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellAndCasingLength_Tip": {
+      "v": 1,
+      "t": "Die Länge des Geschosses plus Treibladungen",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Reload": {
+      "v": 1,
+      "t": "Nachladen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP2": {
+      "v": 1,
+      "t": "{0} (Modifikator ist x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellLength_Name": {
+      "v": 1,
+      "t": "Geschosslänge",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_LengthMm": {
+      "v": 1,
+      "t": "{0} [mm]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP2": {
+      "v": 1,
+      "t": "{0} (Modifikator ist x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellAndCasingLength_Name": {
+      "v": 1,
+      "t": "Geschoss- + Treibladungslänge",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize_Name": {
+      "v": 1,
+      "t": "Benötigte Magazinlänge",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Gun": {
+      "v": 1,
+      "t": "Waffenanforderungen",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Firepower": {
+      "v": 1,
+      "t": "Feuerkraft",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Percent": {
+      "v": 1,
+      "t": "{0} %",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Range_Tip": {
+      "v": 1,
+      "t": "Die Reichweite (basierend auf der Mündungsgeschwindigkeit), ab der der Luftwiderstand sich auf das Projektil auswirkt und es verlangsamt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Range_Name": {
+      "v": 1,
+      "t": "Effektive Reichweite (Schätzung)",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Seconds": {
+      "v": 1,
+      "t": "{0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Time_Tip": {
+      "v": 1,
+      "t": "Die Zeit, bis der Luftwiderstand beginnt, das Projektil zu beeinflussen und zu verlangsamen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Time_Name": {
+      "v": 1,
+      "t": "Effektive Zeit",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_LengthMeter": {
+      "v": 1,
+      "t": "{0} [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Speed_Modifier": {
+      "v": 1,
+      "t": "{0} [m/s] (Modifikator ist x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Basics": {
+      "v": 1,
+      "t": "Grundlagen",
+      "s": 0,
+      "d": ""
+    },
+    "StatsError": {
+      "v": 1,
+      "t": "Geschossstatistiken werden angezeigt, wenn ein gültiges Geschoss erstellt wird.",
+      "s": 0,
+      "d": ""
+    },
+    "EightMShell_Tip": {
+      "v": 1,
+      "t": "Schau dir die Statistiken des Geschosses an, das in ein 8m-Magazin passt",
+      "s": 0,
+      "d": ""
+    },
+    "EightMShell": {
+      "v": 1,
+      "t": "{0} mm (für 8-m-Magazin)",
+      "s": 0,
+      "d": ""
+    },
+    "SixMShell_Tip": {
+      "v": 1,
+      "t": "Schau dir die Statistiken des Geschosses an, das in ein 6m-Magazin passt",
+      "s": 0,
+      "d": ""
+    },
+    "SizMShell": {
+      "v": 1,
+      "t": "{0}mm (für 6-m-Magazin)",
+      "s": 0,
+      "d": ""
+    },
+    "FourMShell_Tip": {
+      "v": 1,
+      "t": "Schau dir die Statistiken des Geschosses an, das in ein 4m-Magazin passt",
+      "s": 0,
+      "d": ""
+    },
+    "FourMShell": {
+      "v": 1,
+      "t": "{0} mm (für 4-m-Magazin)",
+      "s": 0,
+      "d": ""
+    },
+    "ThreeMShell_Tip": {
+      "v": 1,
+      "t": "Schau dir die Statistiken des Geschosses an, das in ein 3m-Magazin passt",
+      "s": 0,
+      "d": ""
+    },
+    "ThreeMShell": {
+      "v": 1,
+      "t": "{0}mm (für 3-m-Magazin)",
+      "s": 0,
+      "d": ""
+    },
+    "TwoMShell_Tip": {
+      "v": 1,
+      "t": "Schau dir die Statistiken des Geschosses an, das in ein 2m-Magazin passt",
+      "s": 0,
+      "d": ""
+    },
+    "TwoMShell": {
+      "v": 1,
+      "t": "{0}mm (für 2-m-Magazin)",
+      "s": 0,
+      "d": ""
+    },
+    "OneMShell_Tip": {
+      "v": 1,
+      "t": "Schau dir die Statistiken des Geschosses an, das in ein 1m-Magazin passt",
+      "s": 0,
+      "d": ""
+    },
+    "OneMShell": {
+      "v": 1,
+      "t": "{0}mm (für 1-m-Magazin)",
+      "s": 0,
+      "d": ""
+    },
+    "ApsStatView": {
+      "v": 1,
+      "t": "Zeige die Statistiken des Geschosses mit dem Kaliber dieser Waffe an",
+      "s": 0,
+      "d": ""
+    },
+    "APS Key": {
+      "v": 1,
+      "t": "Statistiken für Kanonenverschluss {0} ({1} mm) anzeigen",
+      "s": 0,
+      "d": ""
+    },
+    "DropDownExplanation_Tip": {
+      "v": 1,
+      "t": "Verwende dieses Menü, um ein Kaliber auszuwählen, das eine deiner Waffen verwendet, oder finde ein Kaliber, das die Länge eines Magazins perfekt ausfüllt.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDownExplanation": {
+      "v": 1,
+      "t": "Kalibervoreinstellungsauswahl",
+      "s": 0,
+      "d": ""
+    },
+    "SliderPurpose": {
+      "v": 3,
+      "t": "Wähle Kaliber und Schienenladung für die Statistik. Hat keinen Einfluss auf das Verhalten der Kanone.",
+      "s": 0,
+      "d": ""
+    },
+    "RightClick": {
+      "v": 1,
+      "t": "<color=magenta>Klicke hier mit der rechten Maustaste, um <color=orange>\"{0}\"</color> schnell zuzuweisen</color>",
+      "s": 0,
+      "d": ""
+    },
+    "TracerColor": {
+      "v": 1,
+      "t": "Leuchtspurfarbauswahl",
+      "s": 0,
+      "d": ""
+    },
+    "Pick color button": {
+      "v": 1,
+      "t": "Wähle Leuchtspurfarbe",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PriPenFactor": {
+      "v": 1,
+      "t": "Primärer Durchschlagsfaktor der Hohlladung {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Shell_Header": {
+      "v": 1,
+      "t": "Geschoss",
+      "s": 0,
+      "d": ""
+    },
+    "Casing_Header": {
+      "v": 1,
+      "t": "Treibladungen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyLastPart": {
+      "v": 1,
+      "t": "{0} an Position {1} hinzufügen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyLastPart_Tip": {
+      "v": 1,
+      "t": "Fügt ein weiteres gleiches Modul hinter dem zuletzt platzierten hinzu.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FillWithLastPart": {
+      "v": 1,
+      "t": "Bis zum Kopf mit {0} füllen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FillWithLastPart_Tip": {
+      "v": 1,
+      "t": "Kopiert das zuletzt platzierte Modul in jeden Steckplatz bis zur Kopfposition.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FixInvalid": {
+      "v": 1,
+      "t": "Geschoss korrigieren",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FixInvalid_Tip": {
+      "v": 1,
+      "t": "Verschiebt Treibladungsmodule von vorne an das Ende des Geschosses und ersetzt Kopf- und Treibladungsmodule in der Mitte durch den häufigsten vorhandenen Sprengkopf (HE, wenn keine Sprengköpfe gefunden werden).",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactorShaped_Desc": {
+      "v": 1,
+      "t": "Ändert das Verhältnis zwischen Kupfervolumen (Splitteranzahl) und Durchdringungstiefe. Ein hoher Wert ermöglicht enorme Durchdringungstiefen, aber nur wenige Abplatzungen. Ein niedriger Wert bedeutet geringere Durchdringungstiefen, aber mehr Abplatzungen.",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactorSec_Desc": {
+      "v": 1,
+      "t": "Ändert das Verhältnis zwischen Kupfervolumen (Splitteranzahl) und Durchdringungstiefe. Ein hoher Wert ermöglicht enorme Durchdringungstiefen (die bestimmte Blöcke beschädigen oder sogar zerstören können), aber nur wenige Abplatzungen. Ein niedriger Wert bedeutet geringere Durchdringungstiefen, aber mehr austretende Abplatzungen. Ein praktisches Beispiel: Ein niedriger Wert sorgt dafür, dass nach 1 Meter Panzerung sehr viele Abplatzungen zu 100% austreten, ein hoher Wert dagegen dafür, dass nach 4 Metern Metallpanzerung wenige Abplatzungen zu 100% austreten.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP": {
+      "v": 1,
+      "t": "Erwartetes KD * AP",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP_Tip": {
+      "v": 1,
+      "t": "Der kinetische Schaden (KD), multipliziert mit der Durchschlagskraft (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP": {
+      "v": 1,
+      "t": "Erwartetes TD * AP",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP_Tip": {
+      "v": 1,
+      "t": "Der Einschlagsschaden (TD), multipliziert mit der Durchschlagskraft (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Length": {
+      "v": 1,
+      "t": "Leuchtspurlängenmultiplikator {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Length_Tip": {
+      "v": 1,
+      "t": "Die Länge der Leuchtspur im Vergleich zu einem Standardgeschoss",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryIntensity": {
+      "v": 1,
+      "t": "Brandintensität {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryIntensity_Tip": {
+      "v": 1,
+      "t": "Die Intensität des vom Geschoss entfachten Feuers.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryOxidizer": {
+      "v": 1,
+      "t": "Brand-Oxidationsmittel {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryOxidizer_Tip": {
+      "v": 1,
+      "t": "Die Menge an Oxidationsmittel im Geschoss.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Fire": {
+      "v": 1,
+      "t": "Brand",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireFuel": {
+      "v": 1,
+      "t": "Brennstoff (Brand)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireFuel_Tip": {
+      "v": 1,
+      "t": "Die Menge an Brennstoff für den Brand, die das Geschoss mitführt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireIntensity": {
+      "v": 1,
+      "t": "Brandintensität",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireIntensity_Tip": {
+      "v": 1,
+      "t": "Brände mit höherer Intensität verbrennen den Brennstoff schneller und richten an feuerfesten Materialien mehr Schaden an.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireOxidizer": {
+      "v": 1,
+      "t": "Brand-Oxidationsmittel",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireOxidizer_Tip": {
+      "v": 1,
+      "t": "Jede Einheit Oxidationsmittel ermöglicht es, 1 Einheit Brennstoff unter Wasser zu verbrennen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange_v2": {
+      "v": 1,
+      "t": "Erfassungsreichweite",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_Tip_v2": {
+      "v": 1,
+      "t": "Die Durchschlagskraft, direkt proportional zur Geschossgeschwindigkeit.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_v2": {
+      "v": 1,
+      "t": "Erwartete Durchschlagskraft (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_Tip_v2": {
+      "v": 1,
+      "t": "Der verursachte kinetische Schaden, direkt proportional zur Geschossgeschwindigkeit.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_v2": {
+      "v": 1,
+      "t": "Erwarteter kinetischer Schaden",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_Tip_v2": {
+      "v": 1,
+      "t": "Der verursachte Einschlagsschaden, direkt proportional zur Geschossgeschwindigkeit",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_v2": {
+      "v": 1,
+      "t": "Erwarteter Einschlagsschaden",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_Tip_v2": {
+      "v": 1,
+      "t": "Die Mündungsgeschwindigkeit",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_v2": {
+      "v": 1,
+      "t": "Erwartete Mündungsgeschwindigkeit",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATPenMetric_v2": {
+      "v": 1,
+      "t": "HEAT-Durchdringungswert",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailCasingDraw": {
+      "v": 1,
+      "t": "Schienenenergie der Schienentreibladungen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailCasingDraw_Tip": {
+      "v": 1,
+      "t": "Die Menge an Schienenenergie, die dank der Schienentreibladungen nur {0}% Rückstoß erzeugt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed": {
+      "v": 1,
+      "t": "Schadensabgabe pro Meter",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed2": {
+      "v": 1,
+      "t": "{0}% des Rests",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed_Tip": {
+      "v": 2,
+      "t": "Beim Durchdringen gibt das Geschoss pro Meter durchquerter Strukturblöcke diesen Anteil seines verbleibenden kinetischen Schadens ab. Dieser Schaden wird seitlich als Einschlagsschaden mit dem AP-Wert des Geschosses verteilt und von seinem kinetischen Budget abgezogen. So schlagen Geschosse mit zu hohem AP-Wert nicht glatt durch ein ganzes Fahrzeug.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATPenMetric_v2": {
+      "v": 1,
+      "t": "Sekundärer HEAT-Durchdringungswert",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_Tip_v2": {
+      "v": 1,
+      "t": "Einschlagsschaden ignoriert Boni durch Panzerungsstapelung und den Einschlagwinkel.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_v2": {
+      "v": 1,
+      "t": "Durchschlagskraft Einschlag (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Box_FinInaccuracy": {
+      "v": 1,
+      "t": "Der Ungenauigkeitsmodifikator sinkt mit dem Anteil des Geschosskörpers, der aus Finnen besteht, allerdings mit abnehmendem Nutzen: Ein Fünftel Finnen ergibt {0}, die Hälfte ergibt {1} und ein Körper nur aus Finnen ergibt {2}. Die ersten verbauten Finnen bringen am meisten.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailChargeCapacity": {
+      "v": 1,
+      "t": "Schienenladungskapazität {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailChargeCapacity_Tip": {
+      "v": 1,
+      "t": "Stellt die Schienenladungskapazität ein. Verringert die maximale Aufnahme von Schienenenergie und die Länge der Treibladung.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyShell": {
+      "v": 1,
+      "t": "Geschoss kopieren",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyShell_Tip": {
+      "v": 1,
+      "t": "Kopiert dieses Geschossdesign, damit es in ein integriertes Geschoss auf einem beliebigen Fahrzeug eingefügt werden kann",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell": {
+      "v": 1,
+      "t": "Geschoss einfügen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell_Tip": {
+      "v": 1,
+      "t": "Ersetzt dieses Geschossdesign durch das kopierte Geschoss <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell_TipEmpty": {
+      "v": 1,
+      "t": "Kopiere zuerst ein Geschoss",
+      "s": 0,
+      "d": ""
+    },
+    "Box_PayloadModifier": {
+      "v": 1,
+      "t": "Ladungsschadensmodifikator {0} (HE, Splitter, Flak, EMP, Brand, HEAT und HESH)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold": {
+      "v": 1,
+      "t": "Ein Geschoss alle {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold_Name": {
+      "v": 1,
+      "t": "Wolke auf voller Stärke",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold_Tip": {
+      "v": 1,
+      "t": "Schlägt eines dieser Geschosse so oft in dieselbe Wolke ein, füllt jedes Geschoss sie wieder ganz auf. Eine Wolke fasst höchstens {0} und dünnt zwischen den Geschossen aus.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_FinInaccuracy2": {
+      "v": 2,
+      "t": "Der Ungenauigkeitsmodifikator sinkt, je mehr vom Geschosskörper aus Finnen besteht, mit abnehmendem Nutzen: Ein Fünftel Finnen ergibt {0}, die Hälfte ergibt {1} und ein Körper nur aus Finnen ergibt {2}. Zum Körper zählen alle Module außer dem Kopf und den Treibladungen.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

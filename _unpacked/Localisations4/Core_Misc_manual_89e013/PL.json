@@ -1,0 +1,233 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Opis regulatora PID",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "df8d7c90-48ea-4fd4-aec9-25bb0f74e30a_header": {
+      "v": 1,
+      "t": "Teoria",
+      "s": 0,
+      "d": ""
+    },
+    "5910f37e-087a-48b0-808e-b90551ebf557_header": {
+      "v": 1,
+      "t": "Nazwa",
+      "s": 0,
+      "d": ""
+    },
+    "5910f37e-087a-48b0-808e-b90551ebf557_paragraph": {
+      "v": 1,
+      "t": "<<PID>> to skrót od regulatora <<proporcjonalno-całkująco-różniczkującego>>. Brzmi to zawile, więc skróćmy to do <<P>>, <<I>> i <<D>>. <<P (proporcjonalny)>> oznacza, że „korekta będzie proporcjonalna do bieżącego uchybu”. <<I (całkujący)>> oznacza po prostu, że „korekta skoryguje wszystkie wcześniejsze uchyby”. <<D (różniczkujący)>> oznacza, że „korekta skoryguje przewidywany przyszły uchyb”. Regulator <<PID>> nie musi używać wszystkich trzech członów (<<P, I, D>>). Możemy utworzyć regulatory <<PI>> lub <<PD>>, wyłączając odpowiednio <<D>> lub <<I>>.",
+      "s": 0,
+      "d": ""
+    },
+    "427c1f83-804a-46ad-bd16-9e2e6c54115b_header": {
+      "v": 1,
+      "t": "Absolutne podstawy",
+      "s": 0,
+      "d": ""
+    },
+    "427c1f83-804a-46ad-bd16-9e2e6c54115b_paragraph": {
+      "v": 1,
+      "t": "Układ regulacji można traktować jako sposób sterowania jedną liczbą przez ustawianie innej. Na przykład możemy sterować wysokością okrętu, ustawiając udział wyporu pompy powietrza. Albo sterować przechyleniem samolotu, ustawiając polecenie dla lotek. Rozwijając tę definicję: liczba, którą sterujemy, to <<wartość mierzona (PV)>>. Chcemy doprowadzić ją do <<wartości zadanej (SP)>>. Wartość, którą ustawiamy, to <<zmienna sterująca>>. Posługując się tymi pojęciami, możemy wziąć <<wartość mierzoną: wysokość>> i doprowadzić ją do <<wartości zadanej: 0m n.p.m.>>, używając <<zmiennej sterującej: udział wyporu pompy powietrza>>.",
+      "s": 0,
+      "d": ""
+    },
+    "2c9d3d4c-a00c-477f-8280-d83c8246a655_header": {
+      "v": 1,
+      "t": "Równanie PID",
+      "s": 0,
+      "d": ""
+    },
+    "2c9d3d4c-a00c-477f-8280-d83c8246a655_paragraph": {
+      "v": 1,
+      "t": "<<CV = kP ( (SP-PV) + I/Ti + d*Td)>>",
+      "s": 0,
+      "d": ""
+    },
+    "80418b16-0437-461d-b94e-dca834095292_header": {
+      "v": 1,
+      "t": "CV",
+      "s": 0,
+      "d": ""
+    },
+    "80418b16-0437-461d-b94e-dca834095292_paragraph": {
+      "v": 1,
+      "t": "<<Zmienna sterująca>>. Wyjście układu. We wszystkich systemach FtD mieści się w zakresie od -1 do 1.",
+      "s": 0,
+      "d": ""
+    },
+    "6aab4668-9806-44de-9ef2-a3587ee14090_header": {
+      "v": 1,
+      "t": "SP",
+      "s": 0,
+      "d": ""
+    },
+    "6aab4668-9806-44de-9ef2-a3587ee14090_paragraph": {
+      "v": 1,
+      "t": "<<Wartość zadana>>. To wartość, którą ma osiągnąć <<wartość mierzona (PV)>>",
+      "s": 0,
+      "d": ""
+    },
+    "9f114838-10e2-402a-9693-fb70010469bf_header": {
+      "v": 1,
+      "t": "PV",
+      "s": 0,
+      "d": ""
+    },
+    "9f114838-10e2-402a-9693-fb70010469bf_paragraph": {
+      "v": 1,
+      "t": "<<Wartość mierzona>>. To bieżąca wartość układu. Chcemy, aby osiągnęła <<wartość zadaną (SP)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "1c7ba324-6a29-46f5-aa93-893f41bfec8a_header": {
+      "v": 1,
+      "t": "e (niewidoczne)",
+      "s": 0,
+      "d": ""
+    },
+    "1c7ba324-6a29-46f5-aa93-893f41bfec8a_paragraph": {
+      "v": 1,
+      "t": "<<e>> to <<(SP-PV)>>, czyli bieżący uchyb między stanem, w jakim chcemy mieć układ (<<SP>>), a stanem, w jakim jest obecnie (<<PV>>)",
+      "s": 0,
+      "d": ""
+    },
+    "908a18e3-6d45-40cf-8db5-ac8c4271a291_header": {
+      "v": 1,
+      "t": "I",
+      "s": 0,
+      "d": ""
+    },
+    "908a18e3-6d45-40cf-8db5-ac8c4271a291_paragraph": {
+      "v": 1,
+      "t": "<<I>> to całka (suma) wszystkich wcześniejszych <<uchybów (e)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "cd907409-8ac4-48af-ab8b-c6e8deab217f_header": {
+      "v": 1,
+      "t": "d",
+      "s": 0,
+      "d": ""
+    },
+    "cd907409-8ac4-48af-ab8b-c6e8deab217f_paragraph": {
+      "v": 1,
+      "t": "<<d>> to szybkość zmiany <<uchybu (e)>> w czasie. <<d*Td>> to przewidywany dodatkowy uchyb w chwili <<Td>> sekund w przyszłości.",
+      "s": 0,
+      "d": ""
+    },
+    "a862d543-795a-43d1-b530-d9d2e4cd0055_header": {
+      "v": 1,
+      "t": "Ti",
+      "s": 0,
+      "d": ""
+    },
+    "a862d543-795a-43d1-b530-d9d2e4cd0055_paragraph": {
+      "v": 1,
+      "t": "<<Ti>> to <<czas całkowania>>. Fizycznie oznacza to: „układ zniweluje wszystkie wcześniej zmierzone uchyby w ciągu następnych <<Ti>> sekund”",
+      "s": 0,
+      "d": ""
+    },
+    "b222ef77-d023-4390-b0f7-9bee96607c74_header": {
+      "v": 1,
+      "t": "Td",
+      "s": 0,
+      "d": ""
+    },
+    "b222ef77-d023-4390-b0f7-9bee96607c74_paragraph": {
+      "v": 1,
+      "t": "<<Td>> to <<czas różniczkowania>>. Fizycznie oznacza to: „układ zniweluje uchyb, który według przewidywań narośnie w ciągu następnych <<Td>> sekund”",
+      "s": 0,
+      "d": ""
+    },
+    "dd538c26-a643-421f-ab82-cdf123abfb3a_header": {
+      "v": 1,
+      "t": "Nasycenie członu całkującego",
+      "s": 0,
+      "d": ""
+    },
+    "dd538c26-a643-421f-ab82-cdf123abfb3a_paragraph": {
+      "v": 1,
+      "t": "I jest ograniczane tak, aby wartość <<(I * kP / Ti)>> nigdy nie przekroczyła maksymalnych wejść układu regulacji (zawsze 1 i -1)",
+      "s": 0,
+      "d": ""
+    },
+    "2d30878d-58be-4853-9442-8040552f326c_header": {
+      "v": 1,
+      "t": "Bloki",
+      "s": 0,
+      "d": ""
+    },
+    "20b6eb3c-6911-4fe6-899c-fdbbc418fca2_header": {
+      "v": 1,
+      "t": "Regulator PID AI",
+      "s": 0,
+      "d": ""
+    },
+    "20b6eb3c-6911-4fe6-899c-fdbbc418fca2_paragraph": {
+      "v": 1,
+      "t": "Regulator PID AI pozwala dostroić, jak AI steruje potrzebnymi jej systemami. Aby działał, umieść go tak, by był połączony z komputerem głównym AI.",
+      "s": 0,
+      "d": ""
+    },
+    "2cfdbde7-3b33-419b-b83e-1cb64ef862c5_header": {
+      "v": 1,
+      "t": "Regulator PID GP",
+      "s": 0,
+      "d": ""
+    },
+    "2cfdbde7-3b33-419b-b83e-1cb64ef862c5_paragraph": {
+      "v": 1,
+      "t": "Regulator PID ogólnego przeznaczenia (GP) automatycznie steruje różnymi elementami pojazdu. Można go umieścić w dowolnym miejscu.",
+      "s": 0,
+      "d": ""
+    },
+    "8728cd57-71f2-4011-8277-80138dbbc4f1_header": {
+      "v": 1,
+      "t": "Strojenie",
+      "s": 0,
+      "d": ""
+    },
+    "d36f3ac0-1a74-42b8-a303-305abee91e3a_header": {
+      "v": 1,
+      "t": "Interfejs",
+      "s": 0,
+      "d": ""
+    },
+    "d36f3ac0-1a74-42b8-a303-305abee91e3a_paragraph": {
+      "v": 1,
+      "t": "Naciśnij Q na regulatorze PID, aby otworzyć jego interfejs.",
+      "s": 0,
+      "d": ""
+    },
+    "b677c3fc-0198-4875-89c3-82ad894f6281_header": {
+      "v": 1,
+      "t": "Wykresy",
+      "s": 0,
+      "d": ""
+    },
+    "b677c3fc-0198-4875-89c3-82ad894f6281_paragraph": {
+      "v": 1,
+      "t": "Dostosuj parametry tak, aby <<wartość mierzona (PV)>> szybko osiągała <<wartość zadaną (SP)>> i ustały oscylacje. <<Zmienna sterująca>> nie powinna często przekraczać górnej granicy. Suma całkowa również nie powinna często przekraczać swojej górnej granicy.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systemy",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

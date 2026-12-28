@@ -1,0 +1,371 @@
+{
+  "Items": {
+    "String_ErrorIn5s": {
+      "v": 1,
+      "t": "未来5秒的预测位置误差",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError_Tip": {
+      "v": 1,
+      "t": "十字是每一个探测在转换为估算目标位置时的米数误差。青色粗线是滤波后的位置估算误差。接近0的数值表明方位和距离精度良好。",
+      "s": 0,
+      "d": ""
+    },
+    "String_ErrorOfFilteredPosition": {
+      "v": 1,
+      "t": "滤波后的位置的误差",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError": {
+      "v": 1,
+      "t": "位置误差[米]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_BearingAngularError_Tip": {
+      "v": 1,
+      "t": "十字是测得的到目标的方向与实际到目标的方向之间的角度误差度数。青色线是跟踪滤波器输出的角度误差。接近0度的值显然是理想的。",
+      "s": 0,
+      "d": ""
+    },
+    "String_ErrorOfFilteredDirection": {
+      "v": 1,
+      "t": "滤波后的方向的误差",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_BearingAngularError": {
+      "v": 1,
+      "t": "方位角度误差[{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "1_ThinWhiteLineIs": {
+      "v": 1,
+      "t": "细白线是载具的真实速度，仅作为参考。青色粗线是<b>滤波后的速度</b>，是人工智能接战目标使用的速度。",
+      "s": 0,
+      "d": ""
+    },
+    "String_FilteredSpeed": {
+      "v": 1,
+      "t": "滤波后的速度",
+      "s": 0,
+      "d": ""
+    },
+    "String_TrueSpeed": {
+      "v": 1,
+      "t": "真实速度",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_M/S": {
+      "v": 1,
+      "t": "米/秒",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetSpeed": {
+      "v": 1,
+      "t": "目标速度[米/秒]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetRange_Tip": {
+      "v": 1,
+      "t": "十字是对目标距离(从你的质心到它们的质心)的实际瞬时测量。细白线是真实距离，仅作为参考。青色粗线是<b>滤波后的距离</b>，是人工智能接战目标使用的距离。",
+      "s": 0,
+      "d": ""
+    },
+    "String_FilteredRange": {
+      "v": 1,
+      "t": "滤波后的距离",
+      "s": 0,
+      "d": ""
+    },
+    "String_TrueRange": {
+      "v": 1,
+      "t": "真实距离",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_M": {
+      "v": 1,
+      "t": "米",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_S": {
+      "v": 1,
+      "t": "秒",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetRange": {
+      "v": 1,
+      "t": "目标距离[米]",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError5S_Tip": {
+      "v": 1,
+      "t": "假设目标速度不变，未来5秒的估算位置与未来5秒的实际位置之间的距离",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError5S": {
+      "v": 1,
+      "t": "未来5秒瞬时位置估算误差：<< {0}米 >>",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError_Tip": {
+      "v": 1,
+      "t": "估计位置与实际位置之间的距离",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError": {
+      "v": 1,
+      "t": "瞬时位置估算误差：<< {0}米>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MainframeInformation": {
+      "v": 1,
+      "t": "目标和主机信息",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ViewMainframeInformation": {
+      "v": 1,
+      "t": "没有目标。你需要一个目标才能查看主机信息。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoTarget": {
+      "v": 1,
+      "t": "没有目标。主机{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoMainframe": {
+      "v": 1,
+      "t": "没有主机",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TrackingOf": {
+      "v": 1,
+      "t": "{1}对{0}的跟踪",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FuturePositionError_Tip": {
+      "v": 1,
+      "t": "查看你未来5秒的位置估算误差(米)。这是基于你的方位和距离估算，以及它们在一段时间的精确程度。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FuturePositionError": {
+      "v": 1,
+      "t": "未来位置误差",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PositionError_Tip": {
+      "v": 1,
+      "t": "查看你的位置估算的误差 (米)。这是基于你的方位和距离估算。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PositionError": {
+      "v": 1,
+      "t": "位置误差",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Speed_Tip": {
+      "v": 1,
+      "t": "查看由你的主机的速度滤波器所计算出的目标速度，并将其与目标的真实速度进行比较。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Speed": {
+      "v": 1,
+      "t": "速度",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VelocityVectorError_Tip": {
+      "v": 1,
+      "t": "查看主机速度滤波器得出的目标运动方向与目标实际运动方向之间的角度误差度数",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VelocityVectorError": {
+      "v": 1,
+      "t": "速度矢量误差",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Range_Tip": {
+      "v": 1,
+      "t": "查看探测组件的距离输出。你还可以检查主机的距离滤波器如何提高精度。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Range": {
+      "v": 1,
+      "t": "范围",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BearingError_Tip": {
+      "v": 1,
+      "t": "查看目标的实际方位与探测到的方位之间的误差度数。你还可以检查你的主机的方位滤波器如何提高精度。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BearingError": {
+      "v": 1,
+      "t": "方位误差",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoAdjustDetectorSettings_Tip": {
+      "v": 1,
+      "t": "根据精度和更新率调整所有检测仪器\n（独立于主机）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoAdjustDetectorSettings": {
+      "v": 1,
+      "t": "自动调整检测器设置",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mainframe_Tip": {
+      "v": 1,
+      "t": "使用主机索引滑块来更改选定的主机",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowDetections_tip": {
+      "v": 1,
+      "t": "可同时绘图的最大探测数",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowDetections": {
+      "v": 1,
+      "t": "显示{0}次探测",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MainframeIndex_tip": {
+      "v": 1,
+      "t": "查看和编辑此主机的数据",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MainframeIndex": {
+      "v": 1,
+      "t": "主机索引{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrackIndex_tip": {
+      "v": 1,
+      "t": "循环切换你的构造体正在探测的目标",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrackIndex": {
+      "v": 1,
+      "t": "跟踪索引{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mainframe": {
+      "v": 1,
+      "t": "主机<<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoTarget": {
+      "v": 1,
+      "t": "没有目标",
+      "s": 0,
+      "d": ""
+    },
+    "String_InstrumentsAttached": {
+      "v": 1,
+      "t": "{0}\n{1} 个安装在此主机上的仪器正在为这个目标提供探测。",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_VelocityVectorAngularError_Tip": {
+      "v": 1,
+      "t": "这条线显示了滤波后的目标速度矢量与目标实际速度矢量之间的角度误差度数。接近0度的值很明显是理想的。",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_VelocityVectorAngularError": {
+      "v": 1,
+      "t": "速度矢量角度误差[{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError5S_Tip": {
+      "v": 1,
+      "t": "这条线显示了将追踪器数据转换为未来5秒的目标位置估算后的误差（米）。接近0的值表明两项测量的精度都很好，并且主机中的速度估计时间设置得当。",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError5S": {
+      "v": 1,
+      "t": "根据当前目标速度，未来5秒的位置误差[米]",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TrackerMode": {
+      "v": 1,
+      "t": "追踪器指派模式：",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryTarget_Tip": {
+      "v": 1,
+      "t": "将所有追踪器指派给它们可以看到的最高优先级目标。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TwoPerTarget_Tip": {
+      "v": 1,
+      "t": "按优先级降序向每个目标指派一个侧重方位和一个侧重距离的追踪器(跳过追踪器看不到的目标)，并重复进行，直到指派了所有追踪器为止。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TwoPerTarget": {
+      "v": 1,
+      "t": "每个目标两个",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryTarget": {
+      "v": 1,
+      "t": "主要目标",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TrackerMode_Tip": {
+      "v": 1,
+      "t": "确定主机如何指派追踪器。无论设置如何，追踪器都只会被指派给它们有视线且探测几率非零的目标。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

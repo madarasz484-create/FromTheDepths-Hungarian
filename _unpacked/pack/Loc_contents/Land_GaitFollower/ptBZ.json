@@ -1,0 +1,467 @@
+{
+  "Items": {
+    "Attribute_Amplitude": {
+      "v": 1,
+      "t": "Amplitude {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Amplitude_tip": {
+      "v": 1,
+      "t": "Até onde este eixo oscila para cada lado do centro. Negativo o espelha, como as pernas do outro lado normalmente precisam.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Centre": {
+      "v": 1,
+      "t": "Centro {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Centre_tip": {
+      "v": 1,
+      "t": "O ângulo em torno do qual a oscilação é centrada: a pose em pé.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Channel": {
+      "v": 1,
+      "t": "Nome do canal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Channel_tip": {
+      "v": 1,
+      "t": "Ciclo de caminhada a seguir. Deve corresponder ao nome do canal de um acionador de marcha.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Curve": {
+      "v": 1,
+      "t": "Curva",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Curve_tip": {
+      "v": 1,
+      "t": "Forma traçada ao longo do ciclo. Apoio e balanço para uma perna que toca o chão; seno para um balanço do corpo ou uma articulação que nunca se apoia.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Driver": {
+      "v": 1,
+      "t": "Acionado por",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Driver_tip": {
+      "v": 1,
+      "t": "O que decide para onde este eixo aponta. A correção de nivelamento é somada a todos, exceto manter o pé nivelado.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundClearance": {
+      "v": 1,
+      "t": "Distância do chão {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundClearance_tip": {
+      "v": 1,
+      "t": "A que altura acima do chão um pé apoiado deve ficar. Um pouco evita que raspe; demais e o pé nunca alcança.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundSeek": {
+      "v": 1,
+      "t": "Buscar o chão {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundSeek_tip": {
+      "v": 1,
+      "t": "Graus que este eixo se move por metro que seu pé está fora do chão. Precisa do mesmo nome de perna no pé. Só alcança para baixo, então use uma articulação que alongue a perna, normalmente o joelho.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HeightResponse": {
+      "v": 1,
+      "t": "Manter altura {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HeightResponse_tip": {
+      "v": 1,
+      "t": "Graus que este eixo se move por metro acima da altura de rodagem. O sinal depende de para que lado a articulação estende a perna. Precisa de uma altura de rodagem no acionador de marcha.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KneeForward": {
+      "v": 1,
+      "t": "Joelho dobra para frente - humano, não ave",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KneeForward_tip": {
+      "v": 1,
+      "t": "Ligado: joelho humano, dobrando para frente. Desligado: de ave, ou da perna traseira de um cachorro. Combine com a construção da perna. Não é o mesmo que 'montado ao contrário' na articulação do joelho, que diz para que lado essa dobradiça gira.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegIndex": {
+      "v": 1,
+      "t": "Número da perna {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegIndex_tip": {
+      "v": 1,
+      "t": "Em qual perna este eixo está, contando a partir de um. Só os padrões Alternado e Onda o leem, e então ele substitui a fase. Zero usa a fase.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Nome da perna",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "A qual perna este eixo pertence. Coloque o mesmo nome no pé de fixação abaixo para que este eixo possa buscar o chão.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Phase": {
+      "v": 1,
+      "t": "Fase {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Phase_tip": {
+      "v": 1,
+      "t": "Onde no ciclo este eixo começa, como fração. Duas pernas alternadas são 0 e 0.5.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchResponse": {
+      "v": 1,
+      "t": "Nivelar frente e trás {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchResponse_tip": {
+      "v": 2,
+      "t": "Graus que este eixo se move por grau que o andador inclina de nariz para baixo. Pernas dianteiras e traseiras precisam de sinais opostos. Inverta se piorar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Raked": {
+      "v": 1,
+      "t": "Coxa construída inclinada {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Raked_tip": {
+      "v": 1,
+      "t": "Quanto a coxa foi construída fora do próprio eixo da articulação, no plano de oscilação. Zero é reta para fora. Se estiver errado, o pé erra para onde é mandado. Configurar a perna mede isso.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reverse": {
+      "v": 1,
+      "t": "Este joelho está montado ao contrário",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reverse_tip": {
+      "v": 1,
+      "t": "Ative só se esta articulação do joelho girar para o lado oposto ao que a perna precisa. Para um joelho humano use 'joelho dobra para frente' no quadril, ou a perna se dobra ao meio.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RollResponse": {
+      "v": 1,
+      "t": "Nivelar lado a lado {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RollResponse_tip": {
+      "v": 2,
+      "t": "Graus que este eixo se move por grau que o andador se inclina para a esquerda. Pernas esquerdas e direitas precisam de sinais opostos.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Segment": {
+      "v": 1,
+      "t": "Parte da perna",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Segment_tip": {
+      "v": 1,
+      "t": "Qual parte da perna este eixo move. Defina a articulação de cima como quadril e a de baixo como joelho, com o mesmo nome de perna.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shin": {
+      "v": 1,
+      "t": "Joelho ao pé {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shin_tip": {
+      "v": 1,
+      "t": "Distância da articulação abaixo desta até o pé.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stance": {
+      "v": 1,
+      "t": "Apoio {0} do ciclo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWidth": {
+      "v": 1,
+      "t": "Abertura {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWidth_tip": {
+      "v": 2,
+      "t": "Quão longe do quadril cada pé fica. Negativo o coloca para dentro, sob o andador. Mais largo para qualquer lado deixa menos alcance para a passada.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stance_tip": {
+      "v": 1,
+      "t": "Fração do ciclo em que esta perna fica apoiada. Ajuste o pé de fixação abaixo para combinar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandHeight": {
+      "v": 1,
+      "t": "Altura em pé {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandHeight_tip": {
+      "v": 2,
+      "t": "Quão abaixo desta articulação fica o pé apoiado. Define a altura em que o andador fica e quanto alcance sobra para a passada.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StepHeight": {
+      "v": 1,
+      "t": "Altura do passo {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StepHeight_tip": {
+      "v": 1,
+      "t": "Quanto o pé sobe durante o balanço. O suficiente para não tocar o chão, não mais.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stride": {
+      "v": 1,
+      "t": "Passada {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stride_tip": {
+      "v": 1,
+      "t": "Quanto o pé percorre ao longo do chão por passo. A aba avisa se a perna não alcançar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Thigh": {
+      "v": 1,
+      "t": "Quadril ao joelho {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Thigh_tip": {
+      "v": 1,
+      "t": "Distância desta articulação até a articulação abaixo. Um valor aproximado basta.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrimLimit": {
+      "v": 1,
+      "t": "Limite de correção {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrimLimit_tip": {
+      "v": 2,
+      "t": "O máximo que este eixo pode se mover para corrigir o andador. Mantenha bem dentro da faixa da articulação.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WideStance": {
+      "v": 1,
+      "t": "Postura aberta",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WideStance_tip": {
+      "v": 2,
+      "t": "Os pés ficam ao lado dos quadris conforme a abertura: para fora, então as pernas formam um V, ou para dentro sob o andador. Só quadris com articulação esférica.",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_Driver": {
+      "v": 1,
+      "t": "Acionado por: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_Following": {
+      "v": 1,
+      "t": "Seguindo '{0}' na fase {1}, oscilando {2}° em torno de {3}°",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_NoDriver": {
+      "v": 1,
+      "t": "Aguardando o canal '{0}' (nenhum acionador o está rodando)",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_FullStretch": {
+      "v": 1,
+      "t": "Esta perna está totalmente esticada, então não tem espaço para a passada e o pé não vai se mover. Reduza a altura em pé para menos de {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipAxisNotAcross": {
+      "v": 2,
+      "t": "O eixo deste quadril não aponta transversalmente ao andador, então a perna oscila para o lado e o andador rema em vez de andar. Gire a articulação para que seu eixo aponte para fora da lateral do veículo. A aba Marcha mostra a direção do passo em vermelho até estar certa.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipNeedsTwoAxes": {
+      "v": 1,
+      "t": "Esta perna pende da ponta do eixo da articulação, o que exige dois eixos para oscilá-la, e um bloco giratório só tem um. Use uma articulação esférica, ou monte esta de lado para que a perna penda ao lado dela.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipNotHanging": {
+      "v": 1,
+      "t": "A perna deste quadril não pende para baixo. Gire a articulação para que fique voltada para baixo, saindo do casco, ou monte-a de lado para que a perna penda ao lado dela.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRange": {
+      "v": 1,
+      "t": "Esta perna precisa que o quadril incline entre {0} e {1} graus, mas ele só pode de {2} a {3}, então a passada vai ficar curta. Amplie a faixa de inclinação ou encurte a passada.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRolled": {
+      "v": 2,
+      "t": "Este quadril está rotacionado, então a perna oscila para o lado e o andador rema em vez de andar. Gire a articulação um quarto de volta em torno da sua haste para que fique voltada ao longo do veículo, ou use o controle deslizante de rolagem da perna. A aba Marcha mostra a direção do passo em vermelho até estar certa.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_KneeRange": {
+      "v": 1,
+      "t": "A perna '{0}' precisa que este joelho se mova entre {1} e {2} graus, mas ele só pode de {3} a {4}, então o pé não vai alcançar o chão. Amplie a faixa desta articulação ou reduza a altura do passo no quadril.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_KneeWithNoHip": {
+      "v": 1,
+      "t": "Este joelho está na perna '{0}', mas nenhum quadril tem esse nome de perna, então ele não sabe quanto dobrar. O quadril é a articulação de cima da perna.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoLegName": {
+      "v": 1,
+      "t": "Esta articulação está definida para posicionar um pé, mas não tem nome de perna, então só fica parada. Dê a ela um nome de perna e use o mesmo nome no joelho abaixo.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NothingHoldsTheNose": {
+      "v": 2,
+      "t": "Esta perna está a apenas {0}m do centro de massa ao longo do andador, perto demais para segurar o nariz, e seu nivelamento frente e trás é zero. Nada está segurando a arfagem do andador, então ele vai tombar aos poucos. Defina 'nivelar frente e trás' neste quadril, pressione o botão de configuração ou espalhe as pernas mais ao longo do veículo.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_StrideTooLong": {
+      "v": 1,
+      "t": "Pede-se a esta perna uma passada de {0}m, mas ela só consegue {1}m nesta altura em pé, então o pé arrasta em cada extremidade do passo. Encurte a passada ou reduza a altura em pé.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_TwoHips": {
+      "v": 1,
+      "t": "Mais de uma articulação é o quadril da perna '{0}'. Só a primeira é usada. Dê a cada perna seu próprio nome.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FootForward": {
+      "v": 1,
+      "t": "Pé à frente {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FootForward_tip": {
+      "v": 1,
+      "t": "Quão à frente do quadril o pé fica. Negativo é atrás. Deixa menos alcance para a passada.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SpreadMeetsTheOtherSide": {
+      "v": 1,
+      "t": "Este pé está aberto tão para dentro que alcança o meio do andador, onde encontra o pé do outro lado. Deixe a abertura menos negativa.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke": {
+      "v": 1,
+      "t": "Movimento do quadril",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke_tip": {
+      "v": 1,
+      "t": "Como este quadril leva o pé para frente e para trás. Definido pelo botão de configuração do acionador de marcha.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipSwivelRange": {
+      "v": 1,
+      "t": "Esta perna precisa que o quadril gire entre {0} e {1} graus, mas ele só pode de {2} a {3}, então a passada vai ficar curta. Amplie a faixa de giro ou encurte a passada.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRollRange": {
+      "v": 1,
+      "t": "Esta perna precisa de uma rolagem do quadril entre {0} e {1} graus, mas ele só pode de {2} a {3}, então a passada vai ficar curta. Amplie a faixa de rolagem ou encurte a passada.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FollowsTheKnee": {
+      "v": 1,
+      "t": "Segue o joelho {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FollowsTheKnee_tip": {
+      "v": 1,
+      "t": "Quanto esta articulação gira para cada grau que o joelho de cima dobra. -1 mantém a parte de baixo da perna alinhada com a coxa. 0 a mantém parada. 1 se curva com o joelho.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SecondKneeRange": {
+      "v": 1,
+      "t": "A perna '{0}' precisa que este segundo joelho se mova entre {1} e {2} graus, mas ele só pode de {3} a {4}. Amplie a faixa desta articulação ou reduza 'Segue o joelho'.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

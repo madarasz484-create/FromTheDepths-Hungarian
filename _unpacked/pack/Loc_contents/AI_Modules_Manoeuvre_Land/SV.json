@@ -1,0 +1,221 @@
+{
+  "Items": {
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "Tillåt svävning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "För svävare. Använder utrustning som lyssnar på ”svävningsaxeln” för att hålla en höjd över marken, som du ställer in på fliken Justeringar. Låt den vara av för hjul och band.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CorneringMargin": {
+      "v": 1,
+      "t": "Kurvtagning vid {0} av vältgränsen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CorneringMargin_tip": {
+      "v": 1,
+      "t": "Hur stor del av vältgränsen fordonet använder i en kurva. Gränsen beror på hur brett hjulen sitter och hur högt tyngdpunkten ligger. Det hindrar bara att fordonet välter, inte att det sladdar. Ställ på 0 för att ta kurvor så fort gaspådraget tillåter.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Land": {
+      "v": 1,
+      "t": "Markrörelse",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Land_desc": {
+      "v": 1,
+      "t": "För hjul-, band- och svävarfordon på land. Saktar in när den närmar sig sin sista vägpunkt och lämnar tippning och roll åt fjädringen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Kör igen {0}m bortom det",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Hur långt förbi stoppavståndet fordonet kan knuffas eller rulla innan det kör igen. Marginalen hindrar det från att starta och stanna om och om igen vid gränsen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shunt": {
+      "v": 1,
+      "t": "Backa vid kurvor som inte går att ta",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shunt_tip": {
+      "v": 1,
+      "t": "Låter ett fordon med styrda hjul backa när vägpunkten ligger för nära ena sidan för att svänga in mot, som en trepunktsvändning. Utan det kan fordonet hamna i att cirkla runt vägpunkten för evigt. Gör ingenting för fordon som kan svänga på stället.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowOnSlopes": {
+      "v": 1,
+      "t": "Släpp på gasen över {0}° lutning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowOnSlopes_tip": {
+      "v": 1,
+      "t": "Minskar gaspådraget när fordonet tippar upp eller ned mer än så här, så att det inte välter i branta backar eller skenar nedför dem. Tippningsaxeln används inte. Ställ på 0 för att bortse från lutningar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast": {
+      "v": 1,
+      "t": "Sakta in under de sista {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast_tip": {
+      "v": 1,
+      "t": "Hur långt från den sista vägpunkten fordonet börjar sakta in. Målhastigheten sjunker ju närmare det kommer och når noll vid stoppavståndet. Markfordon bromsar bra, så det kan vara kort, men snabba fordon behöver ändå en del. Ställ på 0 för att köra med fullt gaspådrag hela vägen in.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopToTurn": {
+      "v": 1,
+      "t": "Stanna för att svänga {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopToTurn_tip": {
+      "v": 1,
+      "t": "Om fordonet ska sakta in helt och vrida sig mot en vägpunkt som ligger långt åt sidan. Stridsvagnar svänger snävast när de står still, men bilar kan inte svänga alls om de inte rör sig.\n\n”När hjulen tillåter” avgör det utifrån hjulen: fordon med bandstyrning vrider sig på stället, fordon med styrda hjul gör det inte.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Stanna inom {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "Hur nära den sista vägpunkten som räknas som framme. Väl innanför slutar fordonet köra helt i stället för att försöka hålla hastigheten noll, så att det inte kryper fram och tillbaka.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "Om vi kan <<stå still utan att krascha>> behöver vi inte {0} (det slösar bränsle).",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForcedPivot": {
+      "v": 1,
+      "t": "Stanna för att svänga är inställt på ”alltid”, men fordonet har styrda hjul. När det har stannat kan det inte svänga, så det blir bara stående. Ställ in det på ”när hjulen tillåter”.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "<<svävningskontroll>> behövs för {0}. Låt den vara av för allt på hjul eller band.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStill": {
+      "v": 1,
+      "t": "På grund av {0} slutar fordonet köra när det är framme, så det måste kunna <<stå still utan att krascha>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_EasingForTheCorner": {
+      "v": 1,
+      "t": "Släpper på gasen: den här kurvan klarar {0}m/s och jag kör {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Reversing": {
+      "v": 1,
+      "t": "Order att backa - backar",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RunningIn": {
+      "v": 1,
+      "t": "Saktar in: siktar på {0}m/s vid {1}m kvar",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Shunting": {
+      "v": 1,
+      "t": "Backar: vägpunkten ligger innanför min svängradie",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Stopped": {
+      "v": 1,
+      "t": "Stannade vid vägpunkten",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Används vid inbromsning mot den sista vägpunkten. Börvärdet är en hastighet i m/s som sjunker till noll vid stoppavståndet, och styrvariabeln är vår hastighet framåt. Längre ut ställs gaspådraget in direkt, och efter stopp begärs ingenting.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverUsage": {
+      "v": 1,
+      "t": "Används bara när ”tillåt svävning” är ikryssat. Håller vägpunktens höjd, som ställs in på fliken Justeringar.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 1,
+      "t": "Används inte. Markfordon lämnar tippningen åt fjädringen. Inbromsning i lutningar läser vinkeln direkt i stället.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollUsage": {
+      "v": 1,
+      "t": "Används inte. Markfordon lämnar rollen åt fjädringen.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SettingOff": {
+      "v": 1,
+      "t": "Ger sig av: {0}m kvar från stillastående",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithinAndBrake": {
+      "v": 1,
+      "t": "Stanna inom {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithinAndBrake_tip": {
+      "v": 1,
+      "t": "Hur nära den sista vägpunkten, eller platsen som ett beteende som 'Peka mot' väljer, som räknas som framme. Väl innanför bromsar fordonet tills det står still och slutar sedan köra, så att det inte kryper fram och tillbaka.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Braking": {
+      "v": 1,
+      "t": "Framme: bromsar från {0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StoppedFacing": {
+      "v": 1,
+      "t": "Stannade på min plats, vänd dit beteendet begär",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

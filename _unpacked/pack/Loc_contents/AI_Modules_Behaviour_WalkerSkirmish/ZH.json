@@ -1,0 +1,185 @@
+{
+  "Items": {
+    "Attribute_ClosingSpeed": {
+      "v": 1,
+      "t": "对以{0}米/秒接近的目标后撤",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClosingSpeed_tip": {
+      "v": 1,
+      "t": "敌人朝步行载具接近的速度达到多少时，步行载具才会后撤。只计算敌人自身的速度，不计步行载具的速度。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GiveGround": {
+      "v": 1,
+      "t": "后撤{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GiveGround_tip": {
+      "v": 1,
+      "t": "步行载具何时应向后行走以保持距离。它后撤时不转身，因此装甲和火炮始终朝向敌人。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitReach": {
+      "v": 1,
+      "t": "绕敌侧移{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitReach_tip": {
+      "v": 1,
+      "t": "步行载具战斗时将移动目标点向侧方偏移的距离，使其在面朝敌人的同时持续绕敌移动。值越大，绕行越快，也越难被击中。设为0则原地坚守。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitSide": {
+      "v": 1,
+      "t": "绕行方向{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitSide_tip": {
+      "v": 1,
+      "t": "绕敌移动的方向。“两侧”会定时切换方向，使敌人更难对步行载具计算提前量。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantMargin": {
+      "v": 1,
+      "t": "超出上述范围{0}后放弃站位",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantMargin_tip": {
+      "v": 1,
+      "t": "站定后，步行载具可以再偏离位置多少（距离以米计，朝向以度计）才会再次移动。这一余量可防止它在站立和行走之间反复切换。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantToShoot": {
+      "v": 1,
+      "t": "站定射击",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantToShoot_tip": {
+      "v": 2,
+      "t": "步行载具进入射程并面朝敌人后站定不动，以便更稳定地射击。明显偏离位置后会再次移动。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinAzimuth": {
+      "v": 1,
+      "t": "朝向偏差{0}°以内时站定",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinAzimuth_tip": {
+      "v": 1,
+      "t": "步行载具的朝向需与敌人方向相差多少以内才会站定。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinRange": {
+      "v": 1,
+      "t": "距离偏差{0}米以内时站定",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinRange_tip": {
+      "v": 1,
+      "t": "步行载具需与战斗距离相差多少以内才会站定。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Skirmish": {
+      "v": 1,
+      "t": "游击",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Skirmish_desc": {
+      "v": 1,
+      "t": "用于步行载具。始终面朝敌人，横向侧移绕行，并站定射击。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopsBackingOffAt": {
+      "v": 1,
+      "t": "低于{0}米/秒时停止后撤",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopsBackingOffAt_tip": {
+      "v": 1,
+      "t": "步行载具停止后撤时的接近速度。请使其低于后撤速度，以免步行载具反复启停。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SwitchSidesEvery": {
+      "v": 1,
+      "t": "每{0}秒换边",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SwitchSidesEvery_tip": {
+      "v": 1,
+      "t": "设为“两侧”时，向一个方向绕行多久后切换。时间越短越难预测，但改变方向浪费的时间也越多。",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsReverse": {
+      "v": 1,
+      "t": "后撤意味着向后行走，这需要<<倒退>>。“步行载具移动”的“避免倒退”设置不会阻止这一点。",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsStrafe": {
+      "v": 1,
+      "t": "此行为在不转身的情况下绕敌移动，因此需要<<平移>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsToSitStill": {
+      "v": 1,
+      "t": "“站定射击”会让步行载具完全停下，因此它需要能够<<静止不动且不坠毁>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Left": {
+      "v": 1,
+      "t": "左",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Planted": {
+      "v": 1,
+      "t": "站定射击中",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Right": {
+      "v": 1,
+      "t": "右",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WorkingRound": {
+      "v": 1,
+      "t": "正在向{0}侧绕行，距离{1}米",
+      "s": 0,
+      "d": ""
+    },
+    "String_Skirmish": {
+      "v": 1,
+      "t": "游击",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

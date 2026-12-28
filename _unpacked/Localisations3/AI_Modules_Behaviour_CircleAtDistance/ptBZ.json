@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Attribute_Circle": {
+      "v": 1,
+      "t": "Circular",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Circle_desc": {
+      "v": 1,
+      "t": "Circula em torno do inimigo a uma distância definida",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll": {
+      "v": 2,
+      "t": "Rolagem máx. para o alvo: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll_tip": {
+      "v": 1,
+      "t": "Ângulo mínimo/máximo de rolagem do veículo para apontar a lateral para o alvo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll": {
+      "v": 2,
+      "t": "Rolar para o alvo dentro do azimute: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll_tip": {
+      "v": 1,
+      "t": "Só rola para acompanhar o alvo quando o ângulo de guinada estiver dentro deste ângulo da perpendicular. Rolar nas curvas fica desativado nesta faixa se a rolagem para o alvo for > 0°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle": {
+      "v": 2,
+      "t": "Ângulo mínimo de aproximação: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle_tip": {
+      "v": 2,
+      "t": "Ao se aproximar de inimigos, sempre os mantém pelo menos a este ângulo da proa. Ajuda a evitar projéteis vindo em sua direção. Qualquer valor acima de 90° conta como 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Deslocamento de altitude da evasão para cima: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "Quando diferente de 0, o veículo sobe com potência máxima até chegar à altitude de combate + este valor e então passa a descer.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Deslocamento de altitude da evasão para baixo: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "Quando diferente de 0, o veículo desce com potência máxima até chegar à altitude de combate + este valor e então passa a subir.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion": {
+      "v": 2,
+      "t": "Evasão dentro do azimute: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion_tip": {
+      "v": 1,
+      "t": "Só usar evasão quando estivermos dentro deste ângulo de estar a 90° do alvo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferredSide": {
+      "v": 1,
+      "t": "Lado preferido",
+      "s": 0,
+      "d": ""
+    },
+    "String_CircleAtDistance": {
+      "v": 1,
+      "t": "Circular a distância",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_IsNeeded": {
+      "v": 2,
+      "t": "<<Controle de altitude>> é necessário para usar o sistema de evasão",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle": {
+      "v": 1,
+      "t": "Ângulo máximo de recuo: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle_tip": {
+      "v": 2,
+      "t": "Ao reabrir a distância, nunca virar mais do que isto em relação ao alvo. 90° não reabre a distância e 180° foge em linha reta. 0 usa o ângulo mínimo de aproximação. Qualquer outro valor abaixo de 90° conta como 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift": {
+      "v": 1,
+      "t": "Trocar de lado quando o centro de massa do casco estiver mais de {0}m para um lado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift_tip": {
+      "v": 1,
+      "t": "Um lado que perde blocos fica mais leve, então o centro de massa se afasta dele. Além dessa distância, o veículo vira o outro lado para o inimigo, para distribuir o dano. 0 desativa. Não é usado quando só um lado é permitido. Subobjetos não são contados.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

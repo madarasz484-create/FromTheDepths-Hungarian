@@ -1,0 +1,179 @@
+{
+  "Items": {
+    "Display_Arriving": {
+      "v": 1,
+      "t": "Das Fahrzeug bremst bei Annäherung an seinen letzten Wegpunkt ab und hört auf zu fahren, sobald es innerhalb des Halteabstands ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Für Rad-, Ketten- und Schwebefahrzeuge an Land. Nicken und Rollen werden der Aufhängung überlassen. ",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arriving": {
+      "v": 1,
+      "t": "Ankunft",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arriving_Tip": {
+      "v": 1,
+      "t": "Wie das Fahrzeug am letzten Wegpunkt seiner Route zum Stehen kommt.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ground": {
+      "v": 1,
+      "t": "Gelände und Kurven",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ground_Tip": {
+      "v": 1,
+      "t": "Wie das Fahrzeug mit Hängen und Kurven umgeht.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Always": {
+      "v": 1,
+      "t": "Immer zum Drehen anhalten",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Always_Tip": {
+      "v": 1,
+      "t": "Hält immer an und dreht auf der Stelle. Für Fahrzeuge, die mit Triebwerken, Drehblöcken oder einer Steckplatine gelenkt werden. Nicht mit gelenkten Rädern verwenden, sonst hält das Fahrzeug an und kann sich dann nicht mehr drehen.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Auto": {
+      "v": 1,
+      "t": "Zum Drehen anhalten, wenn die Räder es erlauben",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Auto_Tip": {
+      "v": 1,
+      "t": "Ermittelt es anhand der Räder. Fahrzeuge mit Panzerlenkung halten zum Drehen an, Fahrzeuge mit gelenkten Rädern nicht.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Never": {
+      "v": 1,
+      "t": "Nie zum Drehen anhalten",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Never_Tip": {
+      "v": 1,
+      "t": "Fährt wie ein Auto durch Kurven, ohne anzuhalten. Für jedes Fahrzeug sicher.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverController": {
+      "v": 1,
+      "t": "Es verwendet den Schweberegler, um seine Schwebehöhe zu halten. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_KeepsWayOn": {
+      "v": 1,
+      "t": "Es fährt durch Kurven, statt zum Drehen auf der Stelle anzuhalten. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoRunIn": {
+      "v": 1,
+      "t": "Es fährt mit Vollgas, bis es weniger als {0}m von seinem letzten Wegpunkt entfernt ist, und hält dann an. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoSlopes": {
+      "v": 1,
+      "t": "Es fährt unabhängig von der Hangneigung mit Vollgas. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_Rollover": {
+      "v": 1,
+      "t": " Es sollte bei etwa {0}m/s² Querbeschleunigung umkippen, daher hält es seine Kurvengeschwindigkeit unter dem Anteil davon, den du eingestellt hast.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RunIn": {
+      "v": 1,
+      "t": "Es bremst auf den letzten {0}m bis zu seinem letzten Wegpunkt ab und hört im Umkreis von {1}m um ihn auf zu fahren. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_SingleTrack": {
+      "v": 1,
+      "t": " Seine Räder stehen in einer Linie, wie bei einem Fahrrad. Zweiräder werden noch nicht unterstützt, rechne also mit seltsamem Verhalten.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Slopes": {
+      "v": 1,
+      "t": "Es nimmt an Hängen steiler als {0}° Gas weg. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_StopToTurn": {
+      "v": 1,
+      "t": "Es bremst stark ab und dreht sich auf der Stelle zu Wegpunkten, die weit seitlich liegen. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_TurningCircleSeen": {
+      "v": 1,
+      "t": "\n\nDieses Fahrzeug hat in einem Kreis von etwa {0}m gewendet. Sein eingestellter Wendekreis beträgt {1}m.",
+      "s": 0,
+      "d": ""
+    },
+    "String_TurningCircleTooTight": {
+      "v": 1,
+      "t": "\n\nDer Wendekreis ist auf {0}m eingestellt, aber dieses Fahrzeug hat nur etwa {1}m geschafft. Die Wegfindung plant dann Kurven, die es nicht fahren kann, was meist zu Warnungen <<KI außer Kontrolle>> führt. Erhöhe den Wendekreis im Reiter Anpassungen in Richtung {1}m.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSkid": {
+      "v": 1,
+      "t": "\n\nDieses Fahrzeug hat Panzerlenkung und kann daher auf der Stelle drehen.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSteered": {
+      "v": 1,
+      "t": "\n\nDieses Fahrzeug hat gelenkte Räder und kann daher nicht auf der Stelle drehen. Sein engster Wendekreis hat etwa {0}m Durchmesser.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSteeredNoCircle": {
+      "v": 1,
+      "t": "\n\nDieses Fahrzeug hat gelenkte Räder und kann daher nicht auf der Stelle drehen.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsUnknown": {
+      "v": 1,
+      "t": "\n\nEs wurden keine Räder gefunden, daher wird angenommen, dass es nicht auf der Stelle drehen kann. Schlimmstenfalls nimmt es seine Kurven etwas weit.",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Landbewegung",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ArrivingBrakes": {
+      "v": 1,
+      "t": "Das Fahrzeug bremst bei Annäherung an seinen letzten Wegpunkt oder an die Stelle ab, die ein Verhalten wie 'Auf Ziel ausrichten' wählt. Innerhalb des Halteabstands bremst es bis zum Stillstand und dreht sich in die Richtung, die ihm vorgegeben wurde.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

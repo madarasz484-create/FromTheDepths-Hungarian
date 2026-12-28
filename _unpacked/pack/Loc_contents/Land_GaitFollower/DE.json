@@ -1,0 +1,467 @@
+{
+  "Items": {
+    "Attribute_Amplitude": {
+      "v": 1,
+      "t": "Ausschlag {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Amplitude_tip": {
+      "v": 1,
+      "t": "Wie weit diese Achse zu beiden Seiten der Mitte schwingt. Negativ spiegelt sie, wie es Beine auf der anderen Seite meist brauchen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Centre": {
+      "v": 1,
+      "t": "Mitte {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Centre_tip": {
+      "v": 1,
+      "t": "Der Winkel, um den der Schwung zentriert ist: die Standpose.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Channel": {
+      "v": 1,
+      "t": "Kanalname",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Channel_tip": {
+      "v": 1,
+      "t": "Gangzyklus, dem gefolgt wird. Muss mit dem Kanalnamen eines Gangart-Taktgebers übereinstimmen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Curve": {
+      "v": 1,
+      "t": "Kurve",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Curve_tip": {
+      "v": 1,
+      "t": "Form der Bewegung über den Zyklus. 'Stand und Schwung' für ein Bein, das den Boden berührt; 'Sinus' für ein Schwanken oder ein Gelenk, das nie aufsetzt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Driver": {
+      "v": 1,
+      "t": "Gesteuert von",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Driver_tip": {
+      "v": 1,
+      "t": "Was bestimmt, wohin diese Achse zeigt. Die Lagekorrektur kommt bei allen Optionen außer 'Fuß waagerecht halten' noch hinzu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundClearance": {
+      "v": 1,
+      "t": "Bodenabstand {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundClearance_tip": {
+      "v": 1,
+      "t": "Wie weit über dem Boden ein aufgesetzter Fuß sitzen soll. Ein wenig verhindert Schleifen; zu viel, und der Fuß erreicht den Boden nie.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundSeek": {
+      "v": 1,
+      "t": "Boden suchen {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundSeek_tip": {
+      "v": 1,
+      "t": "Grad, um die sich diese Achse pro Meter Abstand ihres Fußes vom Boden bewegt. Braucht denselben Beinnamen am Fuß. Wirkt nur nach unten, nutze also ein Gelenk, das das Bein verlängert, meist das Knie.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HeightResponse": {
+      "v": 1,
+      "t": "Höhe halten {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HeightResponse_tip": {
+      "v": 1,
+      "t": "Grad, um die sich diese Achse pro Meter über der Fahrhöhe bewegt. Das Vorzeichen hängt davon ab, in welche Richtung das Gelenk das Bein streckt. Braucht eine Fahrhöhe am Gangart-Taktgeber.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KneeForward": {
+      "v": 1,
+      "t": "Knie beugt sich nach vorne - Mensch, nicht Vogel",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KneeForward_tip": {
+      "v": 1,
+      "t": "An: ein menschliches Knie, das sich nach vorne beugt. Aus: das eines Vogels oder das Hinterbein eines Hundes. Passe es an den Bau des Beins an. Nicht dasselbe wie 'rückwärts montiert' am Kniegelenk, das angibt, in welche Richtung sich dieses Scharnier dreht.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegIndex": {
+      "v": 1,
+      "t": "Beinnummer {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegIndex_tip": {
+      "v": 1,
+      "t": "An welchem Bein diese Achse ist, ab eins gezählt. Nur die Gangarten Abwechselnd und Welle lesen sie, und dann ersetzt sie die Phase. Null nutzt die Phase.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Beinname",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "Zu welchem Bein diese Achse gehört. Gib dem Klemmfuß darunter denselben Namen, damit diese Achse den Boden suchen kann.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Phase": {
+      "v": 1,
+      "t": "Phase {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Phase_tip": {
+      "v": 1,
+      "t": "Wo im Zyklus diese Achse beginnt, als Anteil von 0 bis 1. Zwei abwechselnde Beine haben 0 und 0.5.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchResponse": {
+      "v": 1,
+      "t": "Längs ausgleichen {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchResponse_tip": {
+      "v": 2,
+      "t": "Grad, um die sich diese Achse pro Grad bewegt, den der Läufer mit der Nase nach unten kippt. Vorder- und Hinterbeine brauchen entgegengesetzte Vorzeichen. Kehre das Vorzeichen um, wenn es schlimmer wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Raked": {
+      "v": 1,
+      "t": "Oberschenkel schräg gebaut {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Raked_tip": {
+      "v": 1,
+      "t": "Um wie viel Grad der Oberschenkel in der Schwungebene schräg zur Gelenkachse gebaut ist. Null ist gerade heraus. Stimmt dies nicht, verfehlt der Fuß sein Ziel. Wird beim Einrichten des Beins gemessen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reverse": {
+      "v": 1,
+      "t": "Dieses Knie ist rückwärts montiert",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reverse_tip": {
+      "v": 1,
+      "t": "Nur einschalten, wenn sich dieses Kniegelenk entgegengesetzt zu dem dreht, was das Bein braucht. Für ein menschliches Knie nutze stattdessen 'Knie beugt sich nach vorne' an der Hüfte, sonst klappt das Bein zusammen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RollResponse": {
+      "v": 1,
+      "t": "Seitlich ausgleichen {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RollResponse_tip": {
+      "v": 2,
+      "t": "Grad, um die sich diese Achse pro Grad bewegt, den sich der Läufer nach links neigt. Linke und rechte Beine brauchen entgegengesetzte Vorzeichen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Segment": {
+      "v": 1,
+      "t": "Teil des Beins",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Segment_tip": {
+      "v": 1,
+      "t": "Welchen Teil des Beins diese Achse bewegt. Setze das oberste Gelenk auf Hüfte und das darunter auf Knie, mit demselben Beinnamen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shin": {
+      "v": 1,
+      "t": "Knie bis Fuß {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shin_tip": {
+      "v": 1,
+      "t": "Abstand vom Gelenk unter diesem bis zum Fuß.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stance": {
+      "v": 1,
+      "t": "Standphase {0} des Zyklus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWidth": {
+      "v": 1,
+      "t": "Spreizung {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWidth_tip": {
+      "v": 2,
+      "t": "Wie weit seitlich der Hüfte jeder Fuß steht. Negativ stellt ihn nach innen, unter den Läufer. Breiter in beide Richtungen lässt weniger Reichweite für den Schritt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stance_tip": {
+      "v": 1,
+      "t": "Anteil des Zyklus, in dem dieses Bein aufgesetzt ist. Stelle den Klemmfuß darunter passend ein.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandHeight": {
+      "v": 1,
+      "t": "Standhöhe {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandHeight_tip": {
+      "v": 2,
+      "t": "Wie weit unter diesem Gelenk der aufgesetzte Fuß sitzt. Bestimmt, wie hoch der Läufer steht und wie viel Reichweite für einen Schritt bleibt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StepHeight": {
+      "v": 1,
+      "t": "Schritthöhe {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StepHeight_tip": {
+      "v": 1,
+      "t": "Wie hoch sich der Fuß beim Schwingen hebt. Gerade genug, um nicht am Boden zu schleifen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stride": {
+      "v": 1,
+      "t": "Schrittlänge {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stride_tip": {
+      "v": 1,
+      "t": "Wie weit sich der Fuß pro Schritt am Boden entlang bewegt. Der Reiter warnt, wenn das Bein dies nicht erreichen kann.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Thigh": {
+      "v": 1,
+      "t": "Hüfte bis Knie {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Thigh_tip": {
+      "v": 1,
+      "t": "Abstand von diesem Gelenk zum Gelenk darunter. Ungefähr richtig reicht.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrimLimit": {
+      "v": 1,
+      "t": "Korrekturgrenze {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrimLimit_tip": {
+      "v": 2,
+      "t": "Wie weit sich diese Achse höchstens bewegen darf, um den Läufer auszurichten. Halte den Wert deutlich innerhalb des Bewegungsbereichs des Gelenks.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WideStance": {
+      "v": 1,
+      "t": "Breiter Stand",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WideStance_tip": {
+      "v": 2,
+      "t": "Die Füße stehen um die Spreizung seitlich der Hüften: nach außen, sodass die Beine ein V bilden, oder nach innen unter den Läufer. Nur für Hüften mit Kugelgelenk.",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_Driver": {
+      "v": 1,
+      "t": "Gesteuert von: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_Following": {
+      "v": 1,
+      "t": "Folgt '{0}' mit Phase {1}, Ausschlag {2}° um {3}°",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_NoDriver": {
+      "v": 1,
+      "t": "Wartet auf Kanal '{0}' (kein Taktgeber gibt dort den Takt vor)",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_FullStretch": {
+      "v": 1,
+      "t": "Dieses Bein ist voll gestreckt, hat daher keinen Platz für Schritte, und der Fuß bewegt sich nicht. Senke die Standhöhe unter {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipAxisNotAcross": {
+      "v": 2,
+      "t": "Die Achse dieser Hüfte zeigt nicht quer zum Läufer, daher schwingt das Bein seitwärts, und der Läufer paddelt, statt zu laufen. Drehe das Gelenk, sodass seine Achse aus der Seite des Fahrzeugs zeigt. Der Gangart-Reiter zeigt die Schrittrichtung rot, bis es stimmt.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipNeedsTwoAxes": {
+      "v": 1,
+      "t": "Dieses Bein hängt am Ende der Gelenkachse; um es zu schwingen, braucht es zwei Achsen, ein Drehblock hat aber nur eine. Nutze ein Kugelgelenk oder montiere den Drehblock seitlich, sodass das Bein daneben hängt.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipNotHanging": {
+      "v": 1,
+      "t": "Das Bein dieser Hüfte hängt nicht nach unten. Drehe das Gelenk so, dass es nach unten aus dem Rumpf zeigt, oder montiere es seitlich, sodass das Bein daneben hängt.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRange": {
+      "v": 1,
+      "t": "Dieses Bein braucht eine Hüftneigung zwischen {0} und {1} Grad, erlaubt sind aber nur {2} bis {3}, daher fällt der Schritt zu kurz aus. Erweitere den Neigungsbereich oder verkürze die Schrittlänge.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRolled": {
+      "v": 2,
+      "t": "Diese Hüfte ist verdreht, daher schwingt das Bein seitwärts, und der Läufer paddelt, statt zu laufen. Drehe das Gelenk eine Vierteldrehung um seinen Schaft, sodass es in Fahrzeuglängsrichtung zeigt, oder nutze den Schieberegler für das Rollen des Beins. Der Gangart-Reiter zeigt die Schrittrichtung rot, bis es stimmt.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_KneeRange": {
+      "v": 1,
+      "t": "Bein '{0}' braucht eine Kniebewegung zwischen {1} und {2} Grad, erlaubt sind aber nur {3} bis {4}, daher erreicht der Fuß den Boden nicht. Erweitere den Bereich dieses Gelenks oder senke die Schritthöhe an der Hüfte.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_KneeWithNoHip": {
+      "v": 1,
+      "t": "Dieses Knie gehört zu Bein '{0}', aber keine Hüfte hat diesen Beinnamen, daher weiß es nicht, wie weit es sich beugen soll. Die Hüfte ist das oberste Gelenk des Beins.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoLegName": {
+      "v": 1,
+      "t": "Dieses Gelenk soll einen Fuß setzen, hat aber keinen Beinnamen und hält daher nur still. Gib ihm einen Beinnamen und verwende denselben Namen am Knie darunter.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NothingHoldsTheNose": {
+      "v": 2,
+      "t": "Dieses Bein ist längs des Läufers nur {0}m vom Schwerpunkt entfernt, zu nah, um die Nase oben zu halten, und sein Längsausgleich ist null. Nichts stabilisiert das Nicken des Läufers, daher kippt er langsam um. Setze 'Längs ausgleichen' an dieser Hüfte, drücke die Einrichtungsschaltfläche oder verteile die Beine weiter entlang des Fahrzeugs.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_StrideTooLong": {
+      "v": 1,
+      "t": "Von diesem Bein wird eine Schrittlänge von {0}m verlangt, bei dieser Standhöhe schafft es aber nur {1}m, daher schleift der Fuß an beiden Enden des Schritts. Verkürze die Schrittlänge oder senke die Standhöhe.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_TwoHips": {
+      "v": 1,
+      "t": "Mehr als ein Gelenk ist die Hüfte von Bein '{0}'. Nur das erste wird genutzt. Gib jedem Bein einen eigenen Namen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FootForward": {
+      "v": 1,
+      "t": "Fuß voraus {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FootForward_tip": {
+      "v": 1,
+      "t": "Wie weit vor der Hüfte der Fuß steht. Negativ ist dahinter. Lässt weniger Reichweite für den Schritt.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SpreadMeetsTheOtherSide": {
+      "v": 1,
+      "t": "Dieser Fuß ist so weit nach innen gespreizt, dass er die Mitte des Läufers erreicht, wo er auf den Fuß der anderen Seite trifft. Mache die Spreizung weniger negativ.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke": {
+      "v": 1,
+      "t": "Hüftbewegung",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke_tip": {
+      "v": 1,
+      "t": "Wie diese Hüfte den Fuß vor und zurück führt. Wird von der Einrichtungsschaltfläche des Gangart-Taktgebers gesetzt.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipSwivelRange": {
+      "v": 1,
+      "t": "Dieses Bein braucht eine Hüftdrehung zwischen {0} und {1} Grad, erlaubt sind aber nur {2} bis {3}, daher fällt der Schritt zu kurz aus. Erweitere den Drehbereich oder verkürze die Schrittlänge.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRollRange": {
+      "v": 1,
+      "t": "Dieses Bein braucht ein Rollen der Hüfte zwischen {0} und {1} Grad, erlaubt sind aber nur {2} bis {3}, daher fällt der Schritt zu kurz aus. Erweitere den Rollbereich oder verkürze die Schrittlänge.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FollowsTheKnee": {
+      "v": 1,
+      "t": "Folgt dem Knie {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FollowsTheKnee_tip": {
+      "v": 1,
+      "t": "Wie weit sich dieses Gelenk für jedes Grad dreht, um das sich das Knie darüber beugt. -1 hält den Unterschenkel in einer Linie mit dem Oberschenkel. 0 hält es still. 1 krümmt sich mit dem Knie.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SecondKneeRange": {
+      "v": 1,
+      "t": "Bein '{0}' braucht eine Bewegung dieses zweiten Knies zwischen {1} und {2} Grad, erlaubt sind aber nur {3} bis {4}. Erweitere den Bereich dieses Gelenks oder senke 'Folgt dem Knie'.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

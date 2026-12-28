@@ -1,0 +1,557 @@
+{
+  "Items": {
+    "String_MaterialGatherer": {
+      "v": 1,
+      "t": "<<zbieracz materiałów>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaterialGatherer_NoBrackets": {
+      "v": 1,
+      "t": "zbieracz materiałów",
+      "s": 0,
+      "d": ""
+    },
+    "String_SupplyBoat": {
+      "v": 1,
+      "t": "<<łódź zaopatrzeniowa>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SupplyBoat_NoBrackets": {
+      "v": 1,
+      "t": "łódź zaopatrzeniowa",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatBoat": {
+      "v": 1,
+      "t": "<<łódź bojowa>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatBoat_NoBrackets": {
+      "v": 1,
+      "t": "łódź bojowa",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcFleet": {
+      "v": 1,
+      "t": "<<flota przetwórcza>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SuppFleet": {
+      "v": 1,
+      "t": "<<flota zaopatrzeniowa>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatFleet": {
+      "v": 1,
+      "t": "<<flota bojowa>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SuppFleet_NoBrackets": {
+      "v": 1,
+      "t": "flota zaopatrzeniowa",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatFleet_NoBrackets": {
+      "v": 1,
+      "t": "flota bojowa",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcFleet_NoBrackets": {
+      "v": 1,
+      "t": "flota przetwórcza",
+      "s": 0,
+      "d": ""
+    },
+    "String_Material": {
+      "v": 1,
+      "t": "materiały",
+      "s": 0,
+      "d": ""
+    },
+    "String_Flashing": {
+      "v": 1,
+      "t": "<color=red>który miga na czerwono</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Goal": {
+      "v": 2,
+      "t": "Nauczymy się przemieszczać materiały i zaopatrywać nasze jednostki. Ten samouczek najbardziej przyda się przed grą w kampanii.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_AllOutOfPlay": {
+      "v": 1,
+      "t": "Cały samouczek przejdziemy z jednostkami w stanie <<Poza grą>> (omówionym po raz pierwszy w samouczku <<Dowodzenie strategiczne>>).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OpenFleetInterface": {
+      "v": 1,
+      "t": "Wszystko zrobimy z poziomu <<interfejsu floty>>... otwórzmy go teraz",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_OpenFleetInterface": {
+      "v": 1,
+      "t": "Otwórz <<interfejs floty>>, naciskając <<{0}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CreatedFortress": {
+      "v": 2,
+      "t": "Stworzyłem dla ciebie fortecę wydobywczą. Ma <<zbieracze materiałów>> zasilane <<silnikami spalinowymi>> (które spalają trochę materiałów). Wytwarza <<materiały>>, gdy znajduje się w <<strefie surowców>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MouseOver": {
+      "v": 2,
+      "t": "Gdy najedziesz kursorem na jednostkę {0}, zobaczysz, że po spawnie ma <<100 materiałów>>. Te liczby nie zmienią się, dopóki nie wejdzie do <<strefy surowców>> i nie zacznie wydobycia.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MoveIntoZone": {
+      "v": 1,
+      "t": "Przesuńmy teraz jednostkę {0} do strefy surowców... Stworzyłem dla ciebie strefę surowców tuż na wschód (w lewo) od jednostki {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveIntoZone": {
+      "v": 1,
+      "t": "Przesuń jednostkę {0} do strefy surowców (zaznacz jednostkę i kliknij PPM wewnątrz zielonego pierścienia strefy surowców).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_FuelToMaterials": {
+      "v": 2,
+      "t": "Gdy jednostka {0} znajdzie się w strefie, zacznie <<spalać trochę materiałów>>, aby <<zbierać więcej materiałów>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RefineryFleetSuffix": {
+      "v": 1,
+      "t": " – flota",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutFacilitiesIntoSameFleet": {
+      "v": 2,
+      "t": "Umieśćmy obie te jednostki w jednej flocie (było to w samouczku <<Dowodzenie strategiczne>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Info_UsingSupplyGroups": {
+      "v": 2,
+      "t": "Zrobimy to za pomocą <<typów zaopatrzenia>>...",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ActivateResView": {
+      "v": 1,
+      "t": "Najpierw włączamy <<widok zasobów>> (który pokazuje mnóstwo dodatkowych opcji logistycznych)",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_ActivateResView": {
+      "v": 1,
+      "t": "Włącz <<widok zasobów>>, klikając jeden z przycisków, {0}, lub naciskając <<{1}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectForce": {
+      "v": 1,
+      "t": "Teraz wybierz jednostkę {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ProcurementLevels": {
+      "v": 1,
+      "t": "Teraz ustawimy <<rezerwę własną>>. To <<MINIMALNA>> ilość poszczególnych zasobów, którą zatrzymamy. Zasoby ponad tę rezerwę można przekazać innym jednostkom, ale nigdy nie oddamy tyle, by spaść poniżej <<rezerwy własnej>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_KeepSmallAmountOfMats": {
+      "v": 1,
+      "t": "Ustaw jednostkę {0} tak, aby zatrzymywała tylko niewielką ilość zasobu {1} (dzięki temu może dużo przekazać jednostce {2}) (szukaj przycisku, {3}).",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectRefinery": {
+      "v": 1,
+      "t": "Teraz wybierz jednostkę {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RefineryKeepsLotsOfMats": {
+      "v": 2,
+      "t": "Ustaw jednostkę {0} tak, aby zatrzymywała dużo zasobu {1} (szukaj przycisku, {2}).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_NeedToAssign": {
+      "v": 3,
+      "t": "Żądane poziomy są ustawione... ale nic się nie dzieje... To dlatego, że musimy przypisać <<typ zaopatrzenia>> tym dwóm jednostkom.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_FiveSupplyGroups": {
+      "v": 3,
+      "t": "Są 3 <<typy zaopatrzenia>>: <<Producent>>, <<Transport>> i <<Odbiorca>>. Te ustawienia określają, jak <<energia>> i <<materiały>> są dzielone między pojazdami.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PutBothIn1": {
+      "v": 3,
+      "t": "Przypiszmy teraz nasze jednostki do typów...",
+      "s": 0,
+      "d": ""
+    },
+    "Info_FlowOfStuff": {
+      "v": 2,
+      "t": "Na ekranie zobaczysz teraz przelatujące liczby, które pokazują przepływ zasobu {0} między tymi dwiema jednostkami",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GreenBubble": {
+      "v": 2,
+      "t": "Zobaczysz też zielony obrys bańki, który pokazuje jednostki dzielące się zasobem {0}.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_DistantFleets": {
+      "v": 1,
+      "t": "<<Grupy zaopatrzenia>> pomagają utrzymać wszystkie jednostki we flocie dobrze zaopatrzone... ale co z zaopatrywaniem odległych flot?",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SpawnedBoat": {
+      "v": 2,
+      "t": "Zespawnowałem daleko stąd łódź ({0}) bez zasobu {1} oraz statek zaopatrzeniowy ({2}) z dużą pojemnością magazynową na {3}.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ForceGive": {
+      "v": 2,
+      "t": "Zaczniemy od ustawienia jednostki {0} na typ <<Transport>>. Oznacza to, że jednostka {1} będzie próbowała zapełnić ją zasobem {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_WaitUntilFull": {
+      "v": 2,
+      "t": "Teraz poczekamy, aż jednostka {0} będzie <<pełna>> zasobu {1}...",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_x10": {
+      "v": 1,
+      "t": "Naciśnij przycisk <<x10>> w prawym dolnym rogu ekranu, aby przyspieszyć czas!",
+      "s": 0,
+      "d": ""
+    },
+    "Info_WillGiveOnExcess": {
+      "v": 3,
+      "t": "Jednostka {0} przekaże zasób {1} jednostce {2}, gdy tylko będzie miała nadwyżkę.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_RefineryWantsLotsOfStuff": {
+      "v": 2,
+      "t": "Ponieważ ustawiliśmy jednostce {0} duże zapotrzebowanie na zasób {1}, potrwa to trochę.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SetProcLevelsToMin": {
+      "v": 2,
+      "t": "W czasie oczekiwania skonfigurujemy <<rezerwę własną>> jednostki {0}. Chcemy ustawić <<rezerwę własną>> na absolutne minimum, aby większość zapasów trafiła do zaopatrywanej jednostki {1}.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SupplyKeepsSmallAmountOfMats": {
+      "v": 1,
+      "t": "Ustaw jednostkę {0} tak, aby zatrzymywała tylko niewielką ilość zasobu {1} (dzięki temu może dużo przekazać jednostce {2}) (szukaj przycisku, {3}).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MoveSupplyFleet": {
+      "v": 1,
+      "t": "Teraz przesuniemy jednostkę {0} w pobliże jednostki {1}, aby umożliwić uzupełnienie zapasów.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveSupplyFleet": {
+      "v": 1,
+      "t": "Rozkaż jednostce {0} przemieścić się w pobliże jednostki {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SetCombatProcLevels": {
+      "v": 2,
+      "t": "Teraz ustawimy <<rezerwę własną>> jednostki {0}, aby {1} mogła w pełni uzupełnić jej zapasy. Ustawmy rezerwę własną zasobu {2} na maksimum.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectCombat": {
+      "v": 1,
+      "t": "Wybierz jednostkę {0}...",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_CombatKeepsMaxMats": {
+      "v": 1,
+      "t": "Ustaw jednostkę {0} tak, aby zatrzymywała MAKSYMALNĄ ilość zasobu {1} (aby zawsze była gotowa do walki) (szukaj przycisku, {2}).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Review": {
+      "v": 3,
+      "t": "W tym samouczku nauczyliśmy się używać <<typów zaopatrzenia>> do dzielenia się zapasami i ich dostarczania.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CheckFleets": {
+      "v": 1,
+      "t": "Jeśli {0} będzie kursować tam i z powrotem na trasie {1} – {2}, zobaczysz, jak {3} uzupełnia i opróżnia swoje zapasy (dopóki {4} nie będzie pełna).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Completed": {
+      "v": 1,
+      "t": "Samouczek ukończony!",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedGatherer": {
+      "v": 1,
+      "t": "<color=red>Jednostka {0} nie jest już zaznaczona – zaznaczyłem ją ponownie.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedRefinery": {
+      "v": 1,
+      "t": "<color=red>Jednostka {0} nie jest już zaznaczona – zaznaczyłem ją ponownie.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedSupply": {
+      "v": 1,
+      "t": "<color=red>Jednostka {0} nie jest już zaznaczona – zaznaczyłem ją ponownie.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedCombat": {
+      "v": 1,
+      "t": "<color=red>Jednostka {0} nie jest już zaznaczona – zaznaczyłem ją ponownie.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_GathererLeftZone": {
+      "v": 1,
+      "t": "<color=red>Jednostka {0} opuściła strefę surowców – kazałem jej wrócić.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_OpenFleetInterface_Completed": {
+      "v": 1,
+      "t": "Brawo, interfejs floty otwarty klawiszem {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaterialFleetSuffix": {
+      "v": 1,
+      "t": " – flota",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveIntoZone_Completed": {
+      "v": 1,
+      "t": "Brawo, jednostka {0} jest teraz w strefie surowców",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutFacilitiesIntoSameFleet_Completed": {
+      "v": 1,
+      "t": "Brawo, <<zbieracz materiałów>> i <<rafineria>> są w tej samej flocie",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RenameFleet": {
+      "v": 2,
+      "t": "Teraz zmieńmy nazwę floty na „{0}”: naciśnij przycisk, {1}, i wpisz nową nazwę...",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RenameFleet_Completed": {
+      "v": 2,
+      "t": "Brawo – flota nazywa się „{0}”",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_ActivateResView_Completed": {
+      "v": 1,
+      "t": "Brawo, <<widok zasobów>> włączony",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectForce_Completed": {
+      "v": 1,
+      "t": "Brawo – trzymaj jednostkę {0} zaznaczoną do odwołania",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_KeepSmallAmountOfMats_Completed": {
+      "v": 1,
+      "t": "Brawo – jednostka {0} może teraz swobodnie oddawać dużo zasobu {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectRefinery_Completed": {
+      "v": 1,
+      "t": "Brawo – trzymaj jednostkę {0} zaznaczoną do odwołania",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RefineryKeepsLotsOfMats_Completed": {
+      "v": 2,
+      "t": "Brawo – jednostka {0} przyjmie dużo zasobu {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectSupplyForce_Completed": {
+      "v": 1,
+      "t": "Brawo – jednostka {0} jest zaznaczona",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_x10_Completed": {
+      "v": 1,
+      "t": "Brawo, prędkość wynosi teraz x10",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SupplyKeepsSmallAmountOfMats_Completed": {
+      "v": 1,
+      "t": "Brawo – jednostka {0} może teraz swobodnie oddawać dużo zasobu {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveSupplyFleet_Completed": {
+      "v": 1,
+      "t": "Brawo – rozkaz wydany!",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectCombat_Completed": {
+      "v": 1,
+      "t": "Brawo, jednostka {0} zaznaczona. Trzymaj ją zaznaczoną do końca samouczka.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_CombatKeepsMaxMats_Completed": {
+      "v": 2,
+      "t": "Brawo – jednostka {0} będzie teraz uzupełniać zasób {1}, gotowa do napraw w walce, zaopatrywania broni w amunicję i zasilania silników.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Guard": {
+      "v": 1,
+      "t": "<<łódź ochrony>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Guard_NoBrackets": {
+      "v": 1,
+      "t": "łódź strażnicza",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Guard": {
+      "v": 1,
+      "t": "Aby przetrwać, musimy <<bronić>> jednostki {0}. Utworzę dla ciebie pojazd strażniczy.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GuardCreated": {
+      "v": 1,
+      "t": "Dobrze – jednostka strażnicza gotowa",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutHarvesterInCreator": {
+      "v": 2,
+      "t": "Ustaw jednostce {0} typ <<Producent>>: zaznacz ją i kliknij LPM przycisk, {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutHarvesterInCreator_Completed": {
+      "v": 1,
+      "t": "Brawo – jednostka {0} ma typ <<Producent>>",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutGuardInUser": {
+      "v": 2,
+      "t": "Ustaw jednostce {0} typ <<Odbiorca>>: zaznacz ją i kliknij LPM przycisk, {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutGuardInUser_Completed": {
+      "v": 1,
+      "t": "Brawo – jednostka {0} ma typ <<Odbiorca>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutSupplyInCargo": {
+      "v": 2,
+      "t": "Ustaw jednostce {0} typ <<Transport>>, naciskając przycisk, {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutSupplyInCargo_Completed": {
+      "v": 1,
+      "t": "Brawo – jednostka {0} ma typ <<Transport>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CombatExplanation": {
+      "v": 2,
+      "t": "Teraz nadamy jednostce {0} typ <<Odbiorca>>, aby jednostka {1} dostarczała jej dużo zasobu {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutCombatInUser": {
+      "v": 2,
+      "t": "Ustaw jednostce {0} typ <<Odbiorca>>, naciskając przycisk, {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutCombatInUser_Completed": {
+      "v": 1,
+      "t": "Brawo – jednostka {0} ma typ <<Odbiorca>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectSupplyForce": {
+      "v": 1,
+      "t": "Wybierz jednostkę {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GiveRefineryMats_v2": {
+      "v": 1,
+      "t": "Chcemy, aby jednostka {0} przekazywała zasób {1} jednostce {2}.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

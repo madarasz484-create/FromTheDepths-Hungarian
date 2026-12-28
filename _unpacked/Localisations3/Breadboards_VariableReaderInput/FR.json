@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Attribute_VariableReaderInput": {
+      "v": 1,
+      "t": "Lecteur de variables",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VariableReaderInput_tip": {
+      "v": 1,
+      "t": "Lit des variables (de tous types, tableaux compris) dans les données partagées.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReadLagOfArrayIndices": {
+      "v": 1,
+      "t": "Retard de lecture de {0} indices de tableau",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReadLagOfArrayIndices_tip": {
+      "v": 1,
+      "t": "Soustrait de l'indice (deuxième broche d'entrée, facultative) pour garantir que, si des breadboards écrivent dans l'élément X pendant cette image, la lecture se fasse dans l'élément X-1. Une valeur de 1 est prudente.",
+      "s": 0,
+      "d": ""
+    },
+    "String_NotAvailable": {
+      "v": 1,
+      "t": "{0} n'est pas disponible dans {1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Lit des variables dans les données partagées.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Input": {
+      "v": 1,
+      "t": "L'indice à lire, pour lire dans des tableaux de données. Facultatif, 0 par défaut. Les valeurs de 0 à 1000 sont acceptées. Au-delà de 1000, l'indice repart à 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_InputIndexIsPassed": {
+      "v": 1,
+      "t": "L'indice d'entrée est transmis à cette sortie",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Unknown": {
+      "v": 1,
+      "t": "Inconnu",
+      "s": 0,
+      "d": ""
+    },
+    "String_GetString": {
+      "v": 1,
+      "t": "Lit « {0} » dans {1}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

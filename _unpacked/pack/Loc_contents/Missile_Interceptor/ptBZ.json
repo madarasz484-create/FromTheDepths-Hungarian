@@ -1,0 +1,107 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Interceptador",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Mira mísseis e projéteis CRAM. O interceptador recebe o alvo das câmeras de alerta de mísseis da IA. Quando chega perto o bastante desse alvo, ele detona e satura a área com pequenos fragmentos, podendo destruir vários projéteis inimigos próximos. Projéteis maiores são atingidos por mais fragmentos.",
+      "s": 0,
+      "d": ""
+    },
+    "Target_MissileToIntercept": {
+      "v": 2,
+      "t": "Projétil a interceptar",
+      "s": 0,
+      "d": ""
+    },
+    "Param_InterceptorType": {
+      "v": 2,
+      "t": "Alvo",
+      "s": 0,
+      "d": ""
+    },
+    "Param_InterceptorType_Desc": {
+      "v": 1,
+      "t": "Determina que tipo de projéteis os interceptadores vão mirar",
+      "s": 0,
+      "d": ""
+    },
+    "String_AllProjectiles": {
+      "v": 1,
+      "t": "mísseis e CRAMs",
+      "s": 0,
+      "d": ""
+    },
+    "String_MissilesOnly": {
+      "v": 1,
+      "t": "só mísseis",
+      "s": 0,
+      "d": ""
+    },
+    "String_CramsOnly": {
+      "v": 1,
+      "t": "só CRAMs",
+      "s": 0,
+      "d": ""
+    },
+    "String_ACiwsTargetIsUnavailable": {
+      "v": 1,
+      "t": "O projétil alvo a mirar. A coordenação será usada se não houver um alvo do CIWS disponível.",
+      "s": 0,
+      "d": ""
+    },
+    "String_AvoidOverkill": {
+      "v": 1,
+      "t": "Coordenar entre interceptadores para evitar dano excessivo e alvos ruins",
+      "s": 0,
+      "d": ""
+    },
+    "PreferCiwsControllerTarget_String": {
+      "v": 2,
+      "t": "Preferir o alvo do controlador CIWS no lançamento (não recomendado)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage": {
+      "v": 1,
+      "t": "Contar como dano recebido",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage_Desc": {
+      "v": 1,
+      "t": "Conta o dano que este interceptador causará como dano recebido no projétil em que ele travar, onde a prevenção de dano excessivo do CIWS pode vê-lo. Ele continua contado depois que o interceptador detona, acertando ou não, e é retirado se o interceptador trocar de alvo ou for destruído antes de detonar.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Off": {
+      "v": 1,
+      "t": "desligado",
+      "s": 0,
+      "d": ""
+    },
+    "String_On": {
+      "v": 1,
+      "t": "ligado",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_InterceptorHasDamageModules": {
+      "v": 2,
+      "t": "<b><color=red>O interceptador não precisa de nenhum outro módulo de dano — só os próprios fragmentos dele são disparados contra o projétil interceptado.</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage_Desc_v2": {
+      "v": 1,
+      "t": "Conta o dano que este interceptador causará como dano recebido no projétil em que ele travar, onde a prevenção de dano excessivo do CIWS pode vê-lo. Ele conta enquanto o interceptador voa até o projétil, e é retirado quando o interceptador detona, troca de alvo ou é destruído.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

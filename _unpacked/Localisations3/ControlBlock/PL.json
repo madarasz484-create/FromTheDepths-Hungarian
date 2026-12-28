@@ -1,0 +1,6473 @@
+{
+  "Items": {
+    "Status_Disabled": {
+      "v": 1,
+      "t": "<color=red><b>Wyłączony</b></color>",
+      "s": 0,
+      "d": ""
+    },
+    "Status_Executing": {
+      "v": 1,
+      "t": "<color=lime><b>Wykonywanie</b></color>",
+      "s": 0,
+      "d": ""
+    },
+    "Status_DelayedExecution": {
+      "v": 1,
+      "t": "<color=cyan><i>Trwa opóźnione wykonanie</i></color>",
+      "s": 0,
+      "d": ""
+    },
+    "Status_TooSoon": {
+      "v": 1,
+      "t": "<color=grey>Za wcześnie na ponowne wykonanie</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Status_Enabled": {
+      "v": 1,
+      "t": "Włączony",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Name": {
+      "v": 1,
+      "t": "Automatyczny blok sterujący (ACB)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Description": {
+      "v": 1,
+      "t": "Umożliwia automatyzację sterowalnych bloków",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Disabled": {
+      "v": 1,
+      "t": "<!Wyłączony!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Priority": {
+      "v": 1,
+      "t": "Priorytet: ",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SlaveCondition": {
+      "v": 1,
+      "t": "To jest blok ACB z warunkiem podrzędnym",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SlaveAction": {
+      "v": 1,
+      "t": "To jest blok ACB z akcją podrzędną",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Activate": {
+      "v": 1,
+      "t": "Aktywacja: ",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Executing": {
+      "v": 1,
+      "t": "<*Wykonywanie*>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_DelayedExecution": {
+      "v": 1,
+      "t": "<<Trwa opóźnione wykonanie>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TooSoon": {
+      "v": 1,
+      "t": "<&Nie można wykonać tak szybko&>",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Modes": {
+      "v": 7,
+      "t": "Bloki ACB mają 3 tryby:\n\t. zwykły ACB (skonfigurowany warunek i akcja)\n\t. akcja podrzędna (skonfigurowana tylko akcja)\n\t. warunek podrzędny (skonfigurowany tylko warunek)",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ConnectionMultiple": {
+      "v": 1,
+      "t": "Podrzędny blok ACB może być połączony z kilkoma zwykłymi blokami ACB",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ConnectionRequirements": {
+      "v": 1,
+      "t": "Aby został połączony, podrzędny blok ACB musi stykać się z innym blokiem ACB i tak dalej, aż do zwykłego bloku ACB",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ConnectionRequired": {
+      "v": 1,
+      "t": "Podrzędny blok ACB musi być połączony z co najmniej jednym zwykłym blokiem ACB",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SlaveAction": {
+      "v": 1,
+      "t": "Akcja podrzędna zostanie wykonana, gdy zostanie wykonany zwykły blok ACB, z którym jest połączona",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SlaveCondition": {
+      "v": 1,
+      "t": "Warunek podrzędny „dodaje” swój warunek do zwykłego bloku ACB, z którym jest połączony, przez bramkę logiczną „AND”, więc aby zwykły blok ACB został wykonany, oba warunki muszą być spełnione",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Naciśnij <<Q>>, aby zmienić ustawienia",
+      "s": 0,
+      "d": ""
+    },
+    "Description_OrIf": {
+      "v": 1,
+      "t": " lub jeśli ",
+      "s": 0,
+      "d": ""
+    },
+    "Description_If": {
+      "v": 1,
+      "t": "jeśli ",
+      "s": 0,
+      "d": ""
+    },
+    "Description_Or": {
+      "v": 1,
+      "t": " lub ",
+      "s": 0,
+      "d": ""
+    },
+    "Description_Pressed": {
+      "v": 1,
+      "t": " jest wciśnięty",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Priority": {
+      "v": 1,
+      "t": "Priorytet {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Priority_Tip": {
+      "v": 1,
+      "t": "Bloki ACB są wykonywane według priorytetu; gdy 2 bloki ACB mają ten sam priorytet, jako pierwszy wykonywany jest ten, który umieszczono wcześniej",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Enabled": {
+      "v": 1,
+      "t": "Włączony",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Enabled_Tip": {
+      "v": 1,
+      "t": "Włącza i wyłącza automatyczny blok sterujący",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EffectDelay": {
+      "v": 1,
+      "t": "Opóźnienie efektu {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EffectDelay_Tip": {
+      "v": 1,
+      "t": "Opóźnienie (w sekundach) między impulsem wyzwalającym a faktycznym wystąpieniem efektu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AffectRange": {
+      "v": 1,
+      "t": "Zasięg działania {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AffectRange_Tip": {
+      "v": 1,
+      "t": "Zmienia odległość, poniżej której bloki są objęte działaniem. Gdy suwak jest na maksimum, działanie obejmuje wszystkie bloki pojazdu. Odległość mierzona jest w blokach, w metryce Manhattan, a nie euklidesowej.",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Seconds": {
+      "v": 1,
+      "t": "s",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Hours": {
+      "v": 1,
+      "t": "h",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Meters": {
+      "v": 1,
+      "t": "m",
+      "s": 0,
+      "d": ""
+    },
+    "Units_MetersPerSeconds": {
+      "v": 1,
+      "t": "m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Degrees": {
+      "v": 1,
+      "t": "°",
+      "s": 0,
+      "d": ""
+    },
+    "Units_DegreesPerSecond": {
+      "v": 1,
+      "t": "°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Percent": {
+      "v": 1,
+      "t": "%",
+      "s": 0,
+      "d": ""
+    },
+    "ActionNone": {
+      "v": 1,
+      "t": "Brak",
+      "s": 0,
+      "d": ""
+    },
+    "ActionNone_ToolTip": {
+      "v": 1,
+      "t": "Nic nie robi",
+      "s": 0,
+      "d": ""
+    },
+    "Buoyancy_ActionCategory": {
+      "v": 1,
+      "t": "Wypór",
+      "s": 0,
+      "d": ""
+    },
+    "AirPumps": {
+      "v": 1,
+      "t": "Pompy powietrza",
+      "s": 0,
+      "d": ""
+    },
+    "AirPumps_Tooltip": {
+      "v": 1,
+      "t": "Akcje pomp powietrza",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPumps": {
+      "v": 1,
+      "t": "Pompy helu",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPumps_Tooltip": {
+      "v": 1,
+      "t": "Akcje pomp helu",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoils": {
+      "v": 1,
+      "t": "Płaty nośne",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoils_Tooltip": {
+      "v": 1,
+      "t": "Akcje płatów nośnych",
+      "s": 0,
+      "d": ""
+    },
+    "Balloons": {
+      "v": 1,
+      "t": "Balony",
+      "s": 0,
+      "d": ""
+    },
+    "Balloons_Tooltip": {
+      "v": 1,
+      "t": "Akcje balonów",
+      "s": 0,
+      "d": ""
+    },
+    "AI_ActionCategory": {
+      "v": 1,
+      "t": "AI",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframes": {
+      "v": 1,
+      "t": "Komputery główne",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframes_Tooltip": {
+      "v": 1,
+      "t": "Akcje komputerów głównych",
+      "s": 0,
+      "d": ""
+    },
+    "Detection": {
+      "v": 1,
+      "t": "Elementy wykrywania",
+      "s": 0,
+      "d": ""
+    },
+    "Detection_Tooltip": {
+      "v": 1,
+      "t": "Akcje elementów wykrywania",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint": {
+      "v": 1,
+      "t": "Karty punktu celowania",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_Tooltip": {
+      "v": 1,
+      "t": "Akcje kart punktu celowania",
+      "s": 0,
+      "d": ""
+    },
+    "ACBs": {
+      "v": 1,
+      "t": "Bloki ACB",
+      "s": 0,
+      "d": ""
+    },
+    "ACBs_Tooltip": {
+      "v": 1,
+      "t": "Akcje bloków ACB",
+      "s": 0,
+      "d": ""
+    },
+    "GPPIDs": {
+      "v": 1,
+      "t": "Regulatory PID ogólnego przeznaczenia",
+      "s": 0,
+      "d": ""
+    },
+    "GPPIDs_Tooltip": {
+      "v": 1,
+      "t": "Akcje regulatorów PID ogólnego przeznaczenia",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitters": {
+      "v": 1,
+      "t": "Nadajniki bezprzewodowe",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitters_Tooltip": {
+      "v": 1,
+      "t": "Akcje nadajników bezprzewodowych",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceivers": {
+      "v": 1,
+      "t": "Odbiorniki bezprzewodowe",
+      "s": 0,
+      "d": ""
+    },
+    "Simulators": {
+      "v": 1,
+      "t": "Symulatory wroga",
+      "s": 0,
+      "d": ""
+    },
+    "Simulators_Tooltip": {
+      "v": 1,
+      "t": "Akcje symulatorów wroga",
+      "s": 0,
+      "d": ""
+    },
+    "MovingPartsDrones_ActionCategory": {
+      "v": 1,
+      "t": "Części ruchome / drony",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblocks": {
+      "v": 1,
+      "t": "Bloki obrotowe",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblocks_Tooltip": {
+      "v": 1,
+      "t": "Akcje bloków obrotowych",
+      "s": 0,
+      "d": ""
+    },
+    "Pistons": {
+      "v": 1,
+      "t": "Tłoki teleskopowe",
+      "s": 0,
+      "d": ""
+    },
+    "Pistons_Tooltip": {
+      "v": 1,
+      "t": "Akcje tłoków teleskopowych",
+      "s": 0,
+      "d": ""
+    },
+    "Spawners": {
+      "v": 1,
+      "t": "Spawnery pojazdów",
+      "s": 0,
+      "d": ""
+    },
+    "Spawners_Tooltip": {
+      "v": 1,
+      "t": "Akcje spawnerów pojazdów",
+      "s": 0,
+      "d": ""
+    },
+    "Docking": {
+      "v": 1,
+      "t": "Stacje dokujące",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Tooltip": {
+      "v": 1,
+      "t": "Akcje stacji dokujących",
+      "s": 0,
+      "d": ""
+    },
+    "Turrets": {
+      "v": 1,
+      "t": "Wieże",
+      "s": 0,
+      "d": ""
+    },
+    "Turrets_Tooltip": {
+      "v": 1,
+      "t": "Akcje wież",
+      "s": 0,
+      "d": ""
+    },
+    "Controls_ActionCategory": {
+      "v": 1,
+      "t": "Sterowanie",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion": {
+      "v": 1,
+      "t": "Elementy napędu",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_Tooltip": {
+      "v": 1,
+      "t": "Akcje bloków napędu",
+      "s": 0,
+      "d": ""
+    },
+    "Warp": {
+      "v": 1,
+      "t": "Napędy warp",
+      "s": 0,
+      "d": ""
+    },
+    "Warp_Tooltip": {
+      "v": 1,
+      "t": "Akcje napędów warp",
+      "s": 0,
+      "d": ""
+    },
+    "Sails": {
+      "v": 1,
+      "t": "Żagle",
+      "s": 0,
+      "d": ""
+    },
+    "Sails_Tooltip": {
+      "v": 1,
+      "t": "Akcje żagli",
+      "s": 0,
+      "d": ""
+    },
+    "WeaponsDefenses_ActionCategory": {
+      "v": 1,
+      "t": "Uzbrojenie / obrona",
+      "s": 0,
+      "d": ""
+    },
+    "Shields": {
+      "v": 1,
+      "t": "Projektory tarczy",
+      "s": 0,
+      "d": ""
+    },
+    "Shields_Tooltip": {
+      "v": 1,
+      "t": "Akcje tarcz",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS": {
+      "v": 1,
+      "t": "LAMS",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_Tooltip": {
+      "v": 1,
+      "t": "Akcje systemów LAMS",
+      "s": 0,
+      "d": ""
+    },
+    "Weapons": {
+      "v": 1,
+      "t": "Systemy uzbrojenia",
+      "s": 0,
+      "d": ""
+    },
+    "Weapons_Tooltip": {
+      "v": 1,
+      "t": "Akcje uzbrojenia",
+      "s": 0,
+      "d": ""
+    },
+    "Missiles": {
+      "v": 1,
+      "t": "Systemy rakietowe",
+      "s": 0,
+      "d": ""
+    },
+    "Missiles_Tooltip": {
+      "v": 1,
+      "t": "Akcje rakiet",
+      "s": 0,
+      "d": ""
+    },
+    "APS": {
+      "v": 1,
+      "t": "APS",
+      "s": 0,
+      "d": ""
+    },
+    "APS_Tooltip": {
+      "v": 1,
+      "t": "Akcje dział APS",
+      "s": 0,
+      "d": ""
+    },
+    "Lasers": {
+      "v": 1,
+      "t": "Systemy laserowe",
+      "s": 0,
+      "d": ""
+    },
+    "Lasers_Tooltip": {
+      "v": 1,
+      "t": "Akcje laserów",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoIntakes": {
+      "v": 1,
+      "t": "Podajniki amunicji",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoIntakes_Tooltip": {
+      "v": 1,
+      "t": "Akcje podajników amunicji",
+      "s": 0,
+      "d": ""
+    },
+    "PoweredDecoys": {
+      "v": 1,
+      "t": "Wabiki zasilane",
+      "s": 0,
+      "d": ""
+    },
+    "PoweredDecoys_Tooltip": {
+      "v": 1,
+      "t": "Akcje wszystkich wabików zasilanych (termicznych, radarowych i sonarowych)",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoys": {
+      "v": 1,
+      "t": "Wabiki termiczne",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoys_Tooltip": {
+      "v": 1,
+      "t": "Akcje wabików termicznych",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoys": {
+      "v": 1,
+      "t": "Wabiki radarowe",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoys_Tooltip": {
+      "v": 1,
+      "t": "Akcje wabików radarowych",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoys": {
+      "v": 1,
+      "t": "Wabiki sonarowe",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoys_Tooltip": {
+      "v": 1,
+      "t": "Akcje wabików sonarowych",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffDecoys": {
+      "v": 1,
+      "t": "Wyrzutnie dipoli",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffDecoys_Tooltip": {
+      "v": 1,
+      "t": "Akcje wyrzutni dipoli",
+      "s": 0,
+      "d": ""
+    },
+    "SimpleWeapons": {
+      "v": 1,
+      "t": "Broń prosta",
+      "s": 0,
+      "d": ""
+    },
+    "SimpleWeapons_Tooltip": {
+      "v": 1,
+      "t": "Akcje broni prostej",
+      "s": 0,
+      "d": ""
+    },
+    "Resources_ActionCategory": {
+      "v": 1,
+      "t": "Zasoby",
+      "s": 0,
+      "d": ""
+    },
+    "Refineries": {
+      "v": 1,
+      "t": "Rafinerie",
+      "s": 0,
+      "d": ""
+    },
+    "Refineries_Tooltip": {
+      "v": 1,
+      "t": "Akcje rafinerii",
+      "s": 0,
+      "d": ""
+    },
+    "Power_ActionCategory": {
+      "v": 1,
+      "t": "Zasilanie",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngines": {
+      "v": 1,
+      "t": "Silniki elektryczne",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngines_Tooltip": {
+      "v": 1,
+      "t": "Akcje silników elektrycznych",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngines": {
+      "v": 1,
+      "t": "Silniki spalinowe",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngines_Tooltip": {
+      "v": 1,
+      "t": "Akcje silników spalinowych",
+      "s": 0,
+      "d": ""
+    },
+    "SteamBoilers": {
+      "v": 1,
+      "t": "Kotły parowe",
+      "s": 0,
+      "d": ""
+    },
+    "SteamBoilers_Tooltip": {
+      "v": 2,
+      "t": "Akcje kontrolerów kotłów parowych",
+      "s": 0,
+      "d": ""
+    },
+    "Misc_ActionCategory": {
+      "v": 1,
+      "t": "Różne",
+      "s": 0,
+      "d": ""
+    },
+    "Lights": {
+      "v": 1,
+      "t": "Światła",
+      "s": 0,
+      "d": ""
+    },
+    "Lights_Tooltip": {
+      "v": 1,
+      "t": "Akcje świateł",
+      "s": 0,
+      "d": ""
+    },
+    "Spotlights": {
+      "v": 1,
+      "t": "Reflektory",
+      "s": 0,
+      "d": ""
+    },
+    "Spotlights_Tooltip": {
+      "v": 1,
+      "t": "Akcje reflektorów",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerators": {
+      "v": 1,
+      "t": "Generatory dymu",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerators_Tooltip": {
+      "v": 1,
+      "t": "Akcje generatorów dymu",
+      "s": 0,
+      "d": ""
+    },
+    "VideoScreens": {
+      "v": 1,
+      "t": "Ekrany wideo",
+      "s": 0,
+      "d": ""
+    },
+    "VideoScreens_Tooltip": {
+      "v": 1,
+      "t": "Akcje ekranów wideo",
+      "s": 0,
+      "d": ""
+    },
+    "HologramProjectors": {
+      "v": 1,
+      "t": "Projektory hologramów",
+      "s": 0,
+      "d": ""
+    },
+    "HologramProjectors_Tooltip": {
+      "v": 1,
+      "t": "Akcje projektorów hologramów",
+      "s": 0,
+      "d": ""
+    },
+    "MissileLaserEmitters": {
+      "v": 1,
+      "t": "Laserowe emitery naprowadzania rakiet",
+      "s": 0,
+      "d": ""
+    },
+    "MissileLaserEmitters_Tooltip": {
+      "v": 1,
+      "t": "Akcje laserowych emiterów naprowadzania rakiet",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispensers": {
+      "v": 1,
+      "t": "Wytwornice dymu",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispensers_Tooltip": {
+      "v": 1,
+      "t": "Akcje wytwornic dymu",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlocks": {
+      "v": 1,
+      "t": "Bloki dźwiękowe",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlocks_Tooltip": {
+      "v": 1,
+      "t": "Akcje bloków dźwiękowych",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_ActivateAtFull": {
+      "v": 1,
+      "t": "Aktywuj na 100%",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_ActivateAtFull_Description": {
+      "v": 1,
+      "t": "aktywuj pompę powietrza na 100%",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_ActivateAtFull_ToolTip": {
+      "v": 1,
+      "t": "Ustawia pompy powietrza na 100%",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_Disable": {
+      "v": 1,
+      "t": "Wyłącz",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_Disable_Description": {
+      "v": 1,
+      "t": "wyłącz pompę powietrza",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_Disable_ToolTip": {
+      "v": 1,
+      "t": "Wyłącza pompy powietrza",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_SetValue": {
+      "v": 1,
+      "t": "Ustaw wydajność",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_SetValue_Description": {
+      "v": 1,
+      "t": "ustaw pompę powietrza na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_SetValue_ToolTip": {
+      "v": 1,
+      "t": "Ustawia wydajność pomp powietrza",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_ActivateAtFull": {
+      "v": 1,
+      "t": "Aktywuj na 100%",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_ActivateAtFull_Description": {
+      "v": 1,
+      "t": "aktywuj pompę helu na 100%",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_ActivateAtFull_ToolTip": {
+      "v": 1,
+      "t": "Ustawia pompy helu na 100%",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_Disable": {
+      "v": 1,
+      "t": "Wyłącz",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_Disable_Description": {
+      "v": 1,
+      "t": "wyłącz pompę helu",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_Disable_ToolTip": {
+      "v": 1,
+      "t": "Wyłącza pompy helu",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_SetValue": {
+      "v": 1,
+      "t": "Ustaw wydajność",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_SetValue_Description": {
+      "v": 1,
+      "t": "ustaw pompę helu na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_SetValue_ToolTip": {
+      "v": 1,
+      "t": "Ustawia wydajność pomp helu",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoil_Set": {
+      "v": 1,
+      "t": "Ustaw kąt",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoil_Set_Description": {
+      "v": 1,
+      "t": "ustaw kąt płatów nośnych na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoil_Set_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kąt płatów nośnych",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Activate": {
+      "v": 1,
+      "t": "Aktywuj",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Activate_Description": {
+      "v": 1,
+      "t": "aktywuj balon",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Activate_ToolTip": {
+      "v": 1,
+      "t": "Aktywuje balony",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Disable": {
+      "v": 1,
+      "t": "Wyłącz",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Disable_Description": {
+      "v": 1,
+      "t": "wyłącz balon",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Disable_ToolTip": {
+      "v": 1,
+      "t": "Odcina balony",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_SetSizeTo": {
+      "v": 1,
+      "t": "Ustaw rozmiar",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_SetSizeTo_Description": {
+      "v": 1,
+      "t": "ustaw rozmiar balonu na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_SetSizeTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia rozmiar balonu (od 0 do 1)",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_ON": {
+      "v": 1,
+      "t": "Tylko uzbrojenie",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_ON_Description": {
+      "v": 1,
+      "t": "Uzbrojenie włączone, ruch wyłączony",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_ON_ToolTip": {
+      "v": 1,
+      "t": "Włącza sterowanie uzbrojeniem i wyłącza ruch",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_OFF": {
+      "v": 1,
+      "t": "WYŁ.",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_OFF_Description": {
+      "v": 1,
+      "t": "Bez uzbrojenia i ruchu",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_OFF_ToolTip": {
+      "v": 1,
+      "t": "Wyłącza komputery główne",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_COMBAT": {
+      "v": 1,
+      "t": "WALKA",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_COMBAT_Description": {
+      "v": 1,
+      "t": "ustaw komputery główne na tryb WALKA",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_COMBAT_ToolTip": {
+      "v": 1,
+      "t": "Ustawia komputery główne w tryb WALKA",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_PATROL": {
+      "v": 1,
+      "t": "PATROL",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_PATROL_Description": {
+      "v": 1,
+      "t": "ustaw komputery główne na tryb PATROL",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_PATROL_ToolTip": {
+      "v": 1,
+      "t": "Ustawia komputery główne w tryb PATROL",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_FLEET_MOVE": {
+      "v": 1,
+      "t": "RUCH FLOTY",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_FLEET_MOVE_Description": {
+      "v": 1,
+      "t": "ustaw komputer główny na tryb RUCH FLOTY",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_FLEET_MOVE_ToolTip": {
+      "v": 1,
+      "t": "Ustawia komputery główne w tryb RUCH FLOTY",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseFire": {
+      "v": 1,
+      "t": "Przerwij ogień",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseFire_Description": {
+      "v": 1,
+      "t": "wyłącz uzbrojenie",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseFire_ToolTip": {
+      "v": 1,
+      "t": "Wyłącza sterowanie uzbrojeniem",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_Fire": {
+      "v": 1,
+      "t": "Zezwól na ogień",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_Fire_Description": {
+      "v": 1,
+      "t": "włącz ponownie uzbrojenie",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_Fire_ToolTip": {
+      "v": 1,
+      "t": "Włącza sterowanie uzbrojeniem",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseMovement": {
+      "v": 1,
+      "t": "Zatrzymaj ruch",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseMovement_Description": {
+      "v": 1,
+      "t": "wyłącz ruch",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseMovement_ToolTip": {
+      "v": 1,
+      "t": "Zatrzymuje ruch",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBehaviour": {
+      "v": 1,
+      "t": "Ustaw zachowanie",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBehaviour_Description": {
+      "v": 1,
+      "t": "ustaw zachowanie komputerów głównych na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBehaviour_ToolTip": {
+      "v": 1,
+      "t": "Ustawia wybrane zachowanie w komputerach głównych (jeśli je mają)",
+      "s": 0,
+      "d": ""
+    },
+    "Detector_SetOnOff": {
+      "v": 1,
+      "t": "Włącz/wyłącz",
+      "s": 0,
+      "d": ""
+    },
+    "Detector_SetOnOff_Description": {
+      "v": 1,
+      "t": "przełącz elementy wykrywania: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Detector_SetOnOff_ToolTip": {
+      "v": 1,
+      "t": "Włącza lub wyłącza detektory",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToRandom": {
+      "v": 1,
+      "t": "Ustaw na losowy",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToRandom_Description": {
+      "v": 1,
+      "t": "ustaw karty punktu celowania na tryb losowy",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToRandom_ToolTip": {
+      "v": 1,
+      "t": "Karty punktu celowania będą losowo wybierać blok do namierzenia",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToSpecific": {
+      "v": 1,
+      "t": "Ustaw na określony",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToSpecific_Description": {
+      "v": 1,
+      "t": "ustaw karty punktu celowania na tryb określony",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToSpecific_ToolTip": {
+      "v": 1,
+      "t": "Karty punktu celowania będą losowo wybierać blok do namierzenia",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTimeTo": {
+      "v": 1,
+      "t": "Ustaw licznik czasu na",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTimeTo_Description": {
+      "v": 1,
+      "t": "ustaw licznik czasu karty punktu celowania na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTimeTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia opóźnienie, po którym karta punktu celowania namierza inny blok w tym samym pojeździe docelowym",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_ON": {
+      "v": 1,
+      "t": "Aktywuj",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_ON_Description": {
+      "v": 1,
+      "t": "włącz bloki ACB",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_ON_ToolTip": {
+      "v": 1,
+      "t": "Aktywuje bloki ACB",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_OFF": {
+      "v": 1,
+      "t": "Wyłącz",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_OFF_Description": {
+      "v": 1,
+      "t": "wyłącz bloki ACB",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_OFF_ToolTip": {
+      "v": 1,
+      "t": "Wyłącza bloki ACB",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_Execute": {
+      "v": 1,
+      "t": "Wykonaj",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_Execute_Description": {
+      "v": 1,
+      "t": "Wykonaj bloki ACB",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_Execute_ToolTip": {
+      "v": 2,
+      "t": "Wymusza wykonanie bloków ACB (tak jakby naciśnięto ich przycisk „Testuj”)",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Spawn": {
+      "v": 1,
+      "t": "Zespawnuj domyślny pojazd",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Spawn_Description": {
+      "v": 1,
+      "t": "zespawnuj domyślny pojazd",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Spawn_ToolTip": {
+      "v": 1,
+      "t": "Spawnuje domyślny pojazd",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_RotateTo": {
+      "v": 1,
+      "t": "Obróć",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_RotateTo_Description": {
+      "v": 1,
+      "t": "obróć bloki obrotowe na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_RotateTo_ToolTip": {
+      "v": 1,
+      "t": "Obraca bloki obrotowe",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetRotationSpeed": {
+      "v": 1,
+      "t": "Ustaw prędkość obrotu",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetRotationSpeed_Description": {
+      "v": 1,
+      "t": "ustaw prędkość obrotu bloku obrotowego na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetRotationSpeed_ToolTip": {
+      "v": 1,
+      "t": "Ustawia prędkość bloków obrotowych",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetContinuousSpeed": {
+      "v": 1,
+      "t": "Ustaw prędkość obrotu (w trybie ciągłym)",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetContinuousSpeed_Description": {
+      "v": 2,
+      "t": "ustaw prędkość obrotu bloku obrotowego na [value] (w trybie ciągłym)",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetContinuousSpeed_ToolTip": {
+      "v": 1,
+      "t": "Ustawia prędkość bloków obrotowych (tylko bloków w „trybie ciągłym”)",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_InstaSpinTo": {
+      "v": 1,
+      "t": "Natychmiastowy obrót",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_InstaSpinTo_Description": {
+      "v": 1,
+      "t": "natychmiast obróć blok obrotowy",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_InstaSpinTo_ToolTip": {
+      "v": 1,
+      "t": "Natychmiast obraca bloki obrotowe",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_ReverseInstaSpin": {
+      "v": 1,
+      "t": "Natychmiastowy obrót wstecz",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_ReverseInstaSpin_Description": {
+      "v": 1,
+      "t": " natychmiast obróć blok obrotowy wstecz",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_ReverseInstaSpin_ToolTip": {
+      "v": 1,
+      "t": "Natychmiast obraca bloki obrotowe w przeciwnym kierunku",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtension": {
+      "v": 1,
+      "t": "Ustaw wysunięcie (%)",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtension_Description": {
+      "v": 1,
+      "t": "ustaw wysunięcie tłoków na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtension_ToolTip": {
+      "v": 1,
+      "t": "Ustawia wysunięcie tłoków (podane jako ułamek)",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtensionTo": {
+      "v": 1,
+      "t": "Ustaw wysunięcie (m)",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtensionTo_Description": {
+      "v": 1,
+      "t": "ustaw wysunięcie tłoków na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtensionTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia wysunięcie tłoków (podane jako odległość)",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetVelocity": {
+      "v": 1,
+      "t": "Ustaw prędkość",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetVelocity_Description": {
+      "v": 1,
+      "t": "ustaw prędkość wysuwania tłoków na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetVelocity_ToolTip": {
+      "v": 1,
+      "t": "Ustawia prędkość wysuwania tłoków",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleAzimuth": {
+      "v": 1,
+      "t": "Ustaw azymut wieży",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleAzimuth_Description": {
+      "v": 1,
+      "t": "ustaw azymut spoczynkowy wież na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleAzimuth_ToolTip": {
+      "v": 1,
+      "t": "Ustawia azymut spoczynkowy wież",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleElevation": {
+      "v": 1,
+      "t": "Ustaw kąt podniesienia wieży",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleElevation_Description": {
+      "v": 1,
+      "t": "ustaw spoczynkowy kąt podniesienia wież na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleElevation_ToolTip": {
+      "v": 1,
+      "t": "Ustawia spoczynkowy kąt podniesienia wież",
+      "s": 0,
+      "d": ""
+    },
+    "APS_IdleElevation": {
+      "v": 1,
+      "t": "Ustaw kąt podniesienia APS",
+      "s": 0,
+      "d": ""
+    },
+    "APS_IdleElevation_Description": {
+      "v": 1,
+      "t": "ustaw spoczynkowy kąt podniesienia zamków APS na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "APS_IdleElevation_ToolTip": {
+      "v": 1,
+      "t": "Ustawia spoczynkowy kąt podniesienia zamków APS",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleAzimuth": {
+      "v": 1,
+      "t": "Ustaw azymut broni prostej",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleAzimuth_Description": {
+      "v": 1,
+      "t": "ustaw azymut spoczynkowy broni prostej na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleAzimuth_ToolTip": {
+      "v": 1,
+      "t": "Ustawia azymut spoczynkowy broni prostej",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleElevation": {
+      "v": 1,
+      "t": "Ustaw kąt podniesienia broni prostej",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleElevation_Description": {
+      "v": 1,
+      "t": "ustaw spoczynkowy kąt podniesienia broni prostej na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleElevation_ToolTip": {
+      "v": 1,
+      "t": "Ustawia spoczynkowy kąt podniesienia broni prostej",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_MainDrive": {
+      "v": 1,
+      "t": "Ustaw polecenie napędu głównego",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_MainDrive_Description": {
+      "v": 1,
+      "t": "ustaw polecenia napędu głównego na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_MainDrive_ToolTip": {
+      "v": 1,
+      "t": "Ustawia polecenie napędu głównego",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_SecondaryDrive": {
+      "v": 1,
+      "t": "Ustaw polecenie napędu pomocniczego",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_SecondaryDrive_Description": {
+      "v": 1,
+      "t": "ustaw polecenie napędu pomocniczego na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_SecondaryDrive_ToolTip": {
+      "v": 1,
+      "t": "Ustawia polecenie napędu pomocniczego",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_TertiaryDrive": {
+      "v": 1,
+      "t": "Ustaw polecenie napędu trzeciorzędnego",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_TertiaryDrive_Description": {
+      "v": 1,
+      "t": "ustaw polecenie napędu trzeciorzędnego na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_TertiaryDrive_ToolTip": {
+      "v": 1,
+      "t": "Ustawia polecenie napędu trzeciorzędnego",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_FortressControl": {
+      "v": 1,
+      "t": "Ustaw polecenie turbin fortecy",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_FortressControl_Description": {
+      "v": 1,
+      "t": "ustaw polecenie turbin fortecy na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_FortressControl_ToolTip": {
+      "v": 1,
+      "t": "Ustawia polecenie turbin fortecy",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_ReleaseAll": {
+      "v": 1,
+      "t": "Zwolnij wszystkie przypisane pojazdy",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_ReleaseAll_Description": {
+      "v": 1,
+      "t": "zwolnij wszystkie przypisane pojazdy",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_ReleaseAll_ToolTip": {
+      "v": 1,
+      "t": "Zwalnia zadokowane pojazdy",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_RecallAll": {
+      "v": 1,
+      "t": "Wezwij wszystkie przypisane pojazdy",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_RecallAll_Description": {
+      "v": 1,
+      "t": "wezwij wszystkie przypisane pojazdy",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_RecallAll_ToolTip": {
+      "v": 1,
+      "t": "Wzywa pojazdy do zadokowania",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Undock": {
+      "v": 1,
+      "t": "Oddokuj od nosiciela",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Undock_Description": {
+      "v": 1,
+      "t": "oddokuj od nosiciela",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Undock_ToolTip": {
+      "v": 1,
+      "t": "Oddokowuje pojazd od nosiciela",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Dock": {
+      "v": 1,
+      "t": "Zadokuj do nosiciela",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Dock_Description": {
+      "v": 1,
+      "t": "zadokuj do nosiciela",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Dock_ToolTip": {
+      "v": 1,
+      "t": "Dokuje pojazd do nosiciela",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Distance": {
+      "v": 1,
+      "t": "Ustaw odległość",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Distance_Description": {
+      "v": 1,
+      "t": "ustaw odległość promieni ściągających na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Distance_ToolTip": {
+      "v": 1,
+      "t": "Ustawia odległość dokowania",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveTo": {
+      "v": 1,
+      "t": "Ustaw siłę (poniżej 1 wyłącza)",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveTo_Description": {
+      "v": 1,
+      "t": "ustaw siłę tarcz na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia siłę tarcz",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveFactoredBy": {
+      "v": 1,
+      "t": "Ustaw mnożnik siły",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveFactoredBy_Description": {
+      "v": 1,
+      "t": "ustaw mnożnik siły tarcz na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveFactoredBy_ToolTip": {
+      "v": 1,
+      "t": "Ustawia mnożnik siły tarcz",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetColorTo": {
+      "v": 1,
+      "t": "Ustaw kolor",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetColorTo_Description": {
+      "v": 1,
+      "t": "ustaw kolor tarcz na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kolor tarcz",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_ActivateFor": {
+      "v": 1,
+      "t": "Aktywuj",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_ActivateFor_Description": {
+      "v": 1,
+      "t": "aktywuj symulację wroga na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_ActivateFor_ToolTip": {
+      "v": 1,
+      "t": "Aktywuje symulację wroga",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_Disable": {
+      "v": 1,
+      "t": "Wyłącz",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_Disable_Description": {
+      "v": 1,
+      "t": "wyłącz symulację wroga",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_Disable_ToolTip": {
+      "v": 1,
+      "t": "Zatrzymuje symulację wroga",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngine_SetOutputTo": {
+      "v": 1,
+      "t": "Ustaw moc wyjściową",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngine_SetOutputTo_Description": {
+      "v": 1,
+      "t": "ustaw moc wyjściową silników elektrycznych na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngine_SetOutputTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia współczynnik mocy wyjściowej silników elektrycznych",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_Fire": {
+      "v": 1,
+      "t": "Strzelaj",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_Fire_Description": {
+      "v": 1,
+      "t": "strzelaj z broni",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_Fire_ToolTip": {
+      "v": 1,
+      "t": "Strzela z broni",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetLasersColorTo": {
+      "v": 1,
+      "t": "Ustaw kolor laserów",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetLasersColorTo_Description": {
+      "v": 1,
+      "t": "ustaw kolor laserów na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetLasersColorTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kolor laserów",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_OpenHatches": {
+      "v": 1,
+      "t": "Wymuś otwarcie pokryw",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_OpenHatches_Description": {
+      "v": 1,
+      "t": "wymuś otwarcie pokryw wyrzutni",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_OpenHatches_ToolTip": {
+      "v": 1,
+      "t": "Wymusza otwarcie pokryw wyrzutni",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_CloseHatches": {
+      "v": 1,
+      "t": "Automatyczne pokrywy",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_CloseHatches_Description": {
+      "v": 1,
+      "t": "zautomatyzuj pokrywy wyrzutni",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_CloseHatches_ToolTip": {
+      "v": 1,
+      "t": "Przestaje wymuszać otwarcie pokryw; otworzą się, gdy AI wykryje wroga lub gdy broń zostanie wybrana",
+      "s": 0,
+      "d": ""
+    },
+    "APS_ClearClips": {
+      "v": 1,
+      "t": "Usuń pociski",
+      "s": 0,
+      "d": ""
+    },
+    "APS_ClearClips_Description": {
+      "v": 1,
+      "t": "usuń wszystkie pociski",
+      "s": 0,
+      "d": ""
+    },
+    "APS_ClearClips_ToolTip": {
+      "v": 1,
+      "t": "Usuwa wszystkie pociski i magazynki z tej broni",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetAmmoInputFeederTo": {
+      "v": 1,
+      "t": "Ustaw podajniki amunicji",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetAmmoInputFeederTo_Description": {
+      "v": 1,
+      "t": "ustaw podajniki amunicji na kontroler amunicji o ID [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetAmmoInputFeederTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia podłączony kontroler amunicji",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitter_SetChannel": {
+      "v": 1,
+      "t": "Ustaw kanał",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitter_SetChannel_Description": {
+      "v": 1,
+      "t": "ustaw kanał nadajników na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitter_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kanał nadajników bezprzewodowych",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceiver_SetChannel": {
+      "v": 1,
+      "t": "Ustaw kanał",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceiver_SetChannel_Description": {
+      "v": 1,
+      "t": "ustaw kanał odbiorników na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceiver_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kanał odbiorników bezprzewodowych",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetDrive": {
+      "v": 1,
+      "t": "Ustaw napęd",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetDrive_Description": {
+      "v": 1,
+      "t": "ustaw napędy na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetDrive_ToolTip": {
+      "v": 1,
+      "t": "Ustawia skalę mocy bloków napędowych",
+      "s": 0,
+      "d": ""
+    },
+    "AllDecoy_SetPower": {
+      "v": 1,
+      "t": "Ustaw zużycie",
+      "s": 0,
+      "d": ""
+    },
+    "AllDecoy_SetPower_Description": {
+      "v": 1,
+      "t": "ustaw moc wszystkich zasilanych wabików na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AllDecoy_SetPower_ToolTip": {
+      "v": 1,
+      "t": "Ustawia zużycie mocy zasilanych wabików (termicznych, sonarowych, radarowych)",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoy_SetPower": {
+      "v": 1,
+      "t": "Ustaw zużycie",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoy_SetPower_Description": {
+      "v": 1,
+      "t": "ustaw moc wabików termicznych na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoy_SetPower_ToolTip": {
+      "v": 1,
+      "t": "Ustawia zużycie mocy wabików termicznych",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoy_SetPower": {
+      "v": 1,
+      "t": "Ustaw zużycie",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoy_SetPower_Description": {
+      "v": 1,
+      "t": "ustaw moc wabików radarowych na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoy_SetPower_ToolTip": {
+      "v": 1,
+      "t": "Ustawia zużycie mocy wabików radarowych",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoy_SetPower": {
+      "v": 1,
+      "t": "Ustaw zużycie",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoy_SetPower_Description": {
+      "v": 1,
+      "t": "ustaw moc wabików sonarowych na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoy_SetPower_ToolTip": {
+      "v": 1,
+      "t": "Ustawia zużycie mocy wabików sonarowych",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffEmitter_SetMaterial": {
+      "v": 1,
+      "t": "Ustaw zużycie",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffEmitter_SetMaterial_Description": {
+      "v": 1,
+      "t": "ustaw zużycie materiałów wyrzutni dipoli na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffEmitter_SetMaterial_ToolTip": {
+      "v": 1,
+      "t": "Ustawia zużycie materiałów wyrzutni dipoli",
+      "s": 0,
+      "d": ""
+    },
+    "Refinery_SetOnOff": {
+      "v": 1,
+      "t": "Włącz/wyłącz",
+      "s": 0,
+      "d": ""
+    },
+    "Refinery_SetOnOff_Description": {
+      "v": 1,
+      "t": "przełącz rafinerie: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Refinery_SetOnOff_ToolTip": {
+      "v": 2,
+      "t": "Włącza/wyłącza rafinerie",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_TurnFakePointOnOff": {
+      "v": 1,
+      "t": "Włącz/wyłącz sztuczną wartość zadaną",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_TurnFakePointOnOff_Description": {
+      "v": 1,
+      "t": "sztuczna wartość zadana: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_TurnFakePointOnOff_ToolTip": {
+      "v": 1,
+      "t": "Włącza/wyłącza sztuczną wartość zadaną",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTo": {
+      "v": 1,
+      "t": "Ustaw sztuczną wartość zadaną",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTo_Description": {
+      "v": 1,
+      "t": "ustaw sztuczną wartość zadaną regulatorów PID GP na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia sztuczną wartość zadaną regulatorów PID ogólnego przeznaczenia (nie włącza jej użycia)",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetChangeTo": {
+      "v": 1,
+      "t": "Ustaw korektę wartości zadanej",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetChangeTo_Description": {
+      "v": 1,
+      "t": "ustaw korektę sztucznej wartości zadanej regulatorów PID GP na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetChangeTo_ToolTip": {
+      "v": 1,
+      "t": "Ta wartość jest dodawana do sztucznej wartości zadanej regulatorów PID ogólnego przeznaczenia",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetMulTo": {
+      "v": 1,
+      "t": "Ustaw mnożnik wartości zadanej",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetMulTo_Description": {
+      "v": 1,
+      "t": "ustaw mnożnik sztucznej wartości zadanej regulatorów PID GP na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetMulTo_ToolTip": {
+      "v": 1,
+      "t": "Sztuczna wartość zadana regulatorów PID ogólnego przeznaczenia jest mnożona przez tę wartość",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetModeTo": {
+      "v": 1,
+      "t": "Ustaw tryb",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetModeTo_Description": {
+      "v": 1,
+      "t": "ustaw tryb [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetModeTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia tryb regulatora PID GP",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetInput": {
+      "v": 1,
+      "t": "Ustaw wejście",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetInput_Description": {
+      "v": 1,
+      "t": "ustaw [value] jako wejście",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetInput_ToolTip": {
+      "v": 1,
+      "t": "Ustawia wejście używane przez regulatory PID GP",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetOutput": {
+      "v": 1,
+      "t": "Ustaw wyjście",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetOutput_Description": {
+      "v": 1,
+      "t": "ustaw [value] jako wyjście",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetOutput_ToolTip": {
+      "v": 1,
+      "t": "Ustawia wyjście używane przez regulatory PID GP (i wyłącza wszystkie inne wyjścia)",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_AddOutput": {
+      "v": 1,
+      "t": "Dodaj wyjście",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_AddOutput_Description": {
+      "v": 1,
+      "t": "dodaj wyjście [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_AddOutput_ToolTip": {
+      "v": 1,
+      "t": "Dodaje wyjście używane przez regulatory PID GP (pozostałe wyjścia nadal będą włączone)",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_RemoveOutput": {
+      "v": 1,
+      "t": "Usuń wyjście",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_RemoveOutput_Description": {
+      "v": 1,
+      "t": "usuń wyjście [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_RemoveOutput_ToolTip": {
+      "v": 1,
+      "t": "Usuwa wyjście używane przez regulatory PID GP (pozostałe wyjścia nadal będą włączone)",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTypeTo": {
+      "v": 1,
+      "t": "Ustaw typ PID (przestarzałe)",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTypeTo_Description": {
+      "v": 1,
+      "t": "ustaw typ regulatorów PID GP na [value] (przestarzałe)",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTypeTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia typ regulatorów PID ogólnego przeznaczenia (przestarzałe)",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetBatteryFractionTo": {
+      "v": 1,
+      "t": "Ustaw ładowanie baterii",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetBatteryFractionTo_Description": {
+      "v": 1,
+      "t": "ustaw ładowanie baterii przez silniki spalinowe na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetBatteryFractionTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia współczynnik ładowania baterii przez silniki spalinowe",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetIntensityTo": {
+      "v": 1,
+      "t": "Ustaw natężenie",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetIntensityTo_Description": {
+      "v": 1,
+      "t": "ustaw natężenie świateł na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetIntensityTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia natężenie świateł",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetRangeTo": {
+      "v": 1,
+      "t": "Ustaw zasięg",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetRangeTo_Description": {
+      "v": 1,
+      "t": "ustaw zasięg świateł na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetRangeTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia zasięg świateł",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetColorTo": {
+      "v": 1,
+      "t": "Ustaw kolor",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetColorTo_Description": {
+      "v": 1,
+      "t": "ustaw kolor świateł na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kolor świateł",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetConeAngleTo": {
+      "v": 1,
+      "t": "Ustaw kąt stożka",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetConeAngleTo_Description": {
+      "v": 1,
+      "t": "ustaw kąt stożka reflektorów na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetConeAngleTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kąt stożka reflektorów",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetAzimuthAngleTo": {
+      "v": 1,
+      "t": "Ustaw azymut",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetAzimuthAngleTo_Description": {
+      "v": 1,
+      "t": "ustaw azymut reflektorów na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetAzimuthAngleTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia azymut reflektorów",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetElevationAngleTo": {
+      "v": 1,
+      "t": "Ustaw kąt podniesienia",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetElevationAngleTo_Description": {
+      "v": 1,
+      "t": "ustaw kąt podniesienia reflektorów na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetElevationAngleTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kąt podniesienia reflektorów",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_Warp": {
+      "v": 2,
+      "t": "Wymuś skok",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_Warp_Description": {
+      "v": 2,
+      "t": "wykonaj skok napędami warp bez względu na odległość",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_Warp_ToolTip": {
+      "v": 2,
+      "t": "Wymusza skok napędów warp",
+      "s": 0,
+      "d": ""
+    },
+    "ComplexController_ActivateControl": {
+      "v": 1,
+      "t": "Aktywuj",
+      "s": 0,
+      "d": ""
+    },
+    "ComplexController_ActivateControl_Description": {
+      "v": 1,
+      "t": "naciśnij klawisz '[value]' kontrolera złożonego",
+      "s": 0,
+      "d": ""
+    },
+    "ComplexController_ActivateControl_ToolTip": {
+      "v": 1,
+      "t": "Naciska klawisz kontrolera złożonego",
+      "s": 0,
+      "d": ""
+    },
+    "Sail_WinchInOut": {
+      "v": 1,
+      "t": "Zwiń/rozwiń",
+      "s": 0,
+      "d": ""
+    },
+    "Sail_WinchInOut_Description": {
+      "v": 1,
+      "t": "zwiń/rozwiń żagle: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Sail_WinchInOut_ToolTip": {
+      "v": 1,
+      "t": "Zwija/rozwija żagle wciągarką",
+      "s": 0,
+      "d": ""
+    },
+    "Boiler_SetTo": {
+      "v": 1,
+      "t": "Ustaw tempo spalania",
+      "s": 0,
+      "d": ""
+    },
+    "Boiler_SetTo_Description": {
+      "v": 1,
+      "t": "ustaw tempo spalania kotłów na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Boiler_SetTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia tempo spalania kotłów parowych",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetType": {
+      "v": 1,
+      "t": "Ustaw typ",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetType_Description": {
+      "v": 1,
+      "t": "ustaw typ generatorów dymu na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetType_ToolTip": {
+      "v": 1,
+      "t": "Ustawia typ emisji generatorów dymu",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSpeed": {
+      "v": 1,
+      "t": "Ustaw prędkość",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSpeed_Description": {
+      "v": 1,
+      "t": "ustaw prędkość generatorów dymu na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSpeed_ToolTip": {
+      "v": 1,
+      "t": "Ustawia prędkość emisji generatorów dymu",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSize": {
+      "v": 1,
+      "t": "Ustaw rozmiar",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSize_Description": {
+      "v": 1,
+      "t": "ustaw rozmiar generatorów dymu na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSize_ToolTip": {
+      "v": 1,
+      "t": "Ustawia rozmiar emisji generatorów dymu",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSmokeColor": {
+      "v": 1,
+      "t": "Ustaw kolor dymu",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSmokeColor_Description": {
+      "v": 1,
+      "t": "ustaw kolor dymu generatorów na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSmokeColor_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kolor dymu generatorów dymu (bez efektu, jeśli generują płomienie)",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetStandardSmoke": {
+      "v": 1,
+      "t": "Ustaw standardowy kolor dymu",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetStandardSmoke_Description": {
+      "v": 1,
+      "t": "ustaw standardowy kolor dymu generatorów dymu",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetStandardSmoke_ToolTip": {
+      "v": 1,
+      "t": "Przywraca domyślny kolor dymu generatorów dymu (bez efektu, jeśli generują płomienie)",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispenser_Release": {
+      "v": 1,
+      "t": "Wypuść dym",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispenser_Release_Description": {
+      "v": 1,
+      "t": "wypuść dym z wytwornic dymu",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispenser_Release_ToolTip": {
+      "v": 1,
+      "t": "Wymusza wypuszczenie dymu z wytwornic dymu",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetColorTo": {
+      "v": 1,
+      "t": "Ustaw kolor",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetColorTo_Description": {
+      "v": 1,
+      "t": "ustaw kolor systemu LAMS na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kolor systemu LAMS",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetRangeTo": {
+      "v": 1,
+      "t": "Ustaw zasięg",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetRangeTo_Description": {
+      "v": 1,
+      "t": "ustaw zasięg systemu LAMS na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetRangeTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia zasięg systemu LAMS",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetAngleTo": {
+      "v": 1,
+      "t": "Ustaw kąt",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetAngleTo_Description": {
+      "v": 1,
+      "t": "ustaw kąt systemu LAMS na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetAngleTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kąt zwalczania celów systemu LAMS",
+      "s": 0,
+      "d": ""
+    },
+    "Video_On": {
+      "v": 1,
+      "t": "Włącz",
+      "s": 0,
+      "d": ""
+    },
+    "Video_On_Description": {
+      "v": 1,
+      "t": "włącz ekrany wideo",
+      "s": 0,
+      "d": ""
+    },
+    "Video_On_ToolTip": {
+      "v": 1,
+      "t": "Włącza ekrany wideo (odtwarzanie rozpocznie się automatycznie)",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Off": {
+      "v": 1,
+      "t": "Wyłącz",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Off_Description": {
+      "v": 1,
+      "t": "wyłącz ekrany wideo",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Off_ToolTip": {
+      "v": 1,
+      "t": "Wyłącza ekrany wideo (odtwarzanie zatrzyma się automatycznie)",
+      "s": 0,
+      "d": ""
+    },
+    "Video_SetChannel": {
+      "v": 1,
+      "t": "Ustaw kanał",
+      "s": 0,
+      "d": ""
+    },
+    "Video_SetChannel_Description": {
+      "v": 1,
+      "t": "ustaw kanał ekranów wideo na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Video_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "Ustawia wybrany kanał",
+      "s": 0,
+      "d": ""
+    },
+    "Video_PreviousChannel": {
+      "v": 1,
+      "t": "Poprzedni kanał",
+      "s": 0,
+      "d": ""
+    },
+    "Video_PreviousChannel_Description": {
+      "v": 1,
+      "t": "przełącz ekrany wideo na poprzedni kanał",
+      "s": 0,
+      "d": ""
+    },
+    "Video_PreviousChannel_ToolTip": {
+      "v": 1,
+      "t": "Przechodzi do poprzedniego prawidłowego kanału (prawidłowy kanał ma skonfigurowany URL lub wybraną kamerę)",
+      "s": 0,
+      "d": ""
+    },
+    "Video_NextChannel": {
+      "v": 1,
+      "t": "Następny kanał",
+      "s": 0,
+      "d": ""
+    },
+    "Video_NextChannel_Description": {
+      "v": 1,
+      "t": "przełącz ekrany wideo na następny kanał",
+      "s": 0,
+      "d": ""
+    },
+    "Video_NextChannel_ToolTip": {
+      "v": 1,
+      "t": "Przechodzi do następnego prawidłowego kanału (prawidłowy kanał ma skonfigurowany URL lub wybraną kamerę)",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Play": {
+      "v": 1,
+      "t": "Odtwórz",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Play_Description": {
+      "v": 1,
+      "t": "odtwórz filmy",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Play_ToolTip": {
+      "v": 1,
+      "t": "Odtwarza filmy",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Pause": {
+      "v": 1,
+      "t": "Pauza",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Pause_Description": {
+      "v": 1,
+      "t": "wstrzymaj filmy",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Pause_ToolTip": {
+      "v": 1,
+      "t": "Wstrzymuje filmy",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Stop": {
+      "v": 1,
+      "t": "Stop",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Stop_Description": {
+      "v": 1,
+      "t": "zatrzymaj filmy",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Stop_ToolTip": {
+      "v": 1,
+      "t": "Zatrzymuje filmy ",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Rewind": {
+      "v": 1,
+      "t": "Przewiń do tyłu",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Rewind_Description": {
+      "v": 1,
+      "t": "przewiń filmy do tyłu",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Rewind_ToolTip": {
+      "v": 1,
+      "t": "Przewija filmy o 30 s do tyłu",
+      "s": 0,
+      "d": ""
+    },
+    "Video_FastForward": {
+      "v": 1,
+      "t": "Przewiń do przodu",
+      "s": 0,
+      "d": ""
+    },
+    "Video_FastForward_Description": {
+      "v": 1,
+      "t": "Przewiń filmy do przodu",
+      "s": 0,
+      "d": ""
+    },
+    "Video_FastForward_ToolTip": {
+      "v": 1,
+      "t": "Przewija filmy o 30 s do przodu",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Volume": {
+      "v": 1,
+      "t": "Ustaw głośność",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Volume_Description": {
+      "v": 1,
+      "t": "ustaw głośność filmów na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Volume_ToolTip": {
+      "v": 1,
+      "t": "Ustawia głośność filmów",
+      "s": 0,
+      "d": ""
+    },
+    "Video_MaxVolumeDistance": {
+      "v": 1,
+      "t": "Ustaw odległość maks. głośności",
+      "s": 0,
+      "d": ""
+    },
+    "Video_MaxVolumeDistance_Description": {
+      "v": 1,
+      "t": "ustaw odległość maks. głośności na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Video_MaxVolumeDistance_ToolTip": {
+      "v": 1,
+      "t": "Ustawia odległość, poniżej której głośność filmów jest maksymalna",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_On": {
+      "v": 1,
+      "t": "Włącz",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_On_Description": {
+      "v": 1,
+      "t": "włącz projektory hologramów",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_On_ToolTip": {
+      "v": 1,
+      "t": "Włącza projektory hologramów",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_Off": {
+      "v": 1,
+      "t": "Wyłącz",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_Off_Description": {
+      "v": 1,
+      "t": "wyłącz projektory hologramów",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_Off_ToolTip": {
+      "v": 1,
+      "t": "Wyłącza projektory hologramów",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_ImageColor": {
+      "v": 1,
+      "t": "Ustaw kolor obrazu",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_ImageColor_Description": {
+      "v": 1,
+      "t": "ustaw kolor wyświetlanego obrazu na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_ImageColor_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kolor wyświetlanego obrazu",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_TextColor": {
+      "v": 1,
+      "t": "Ustaw kolor tekstu",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_TextColor_Description": {
+      "v": 1,
+      "t": "ustaw kolor wyświetlanego tekstu na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_TextColor_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kolor wyświetlanego tekstu",
+      "s": 0,
+      "d": ""
+    },
+    "MLE_SetTypeTo": {
+      "v": 1,
+      "t": "Ustaw typ",
+      "s": 0,
+      "d": ""
+    },
+    "MLE_SetTypeTo_Description": {
+      "v": 1,
+      "t": "ustaw emitery laserowe rakiet na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "MLE_SetTypeTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia typ emiterów laserowych rakiet",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Play": {
+      "v": 1,
+      "t": "Odtwórz dźwięk",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Play_Description": {
+      "v": 1,
+      "t": "odtwórz dźwięk",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Play_ToolTip": {
+      "v": 1,
+      "t": "Odtwarza dźwięk",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Stop": {
+      "v": 1,
+      "t": "Zatrzymaj dźwięk",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Stop_Description": {
+      "v": 1,
+      "t": "zatrzymaj odtwarzanie dźwięku",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Stop_ToolTip": {
+      "v": 1,
+      "t": "Zatrzymuje odtwarzanie dźwięku",
+      "s": 0,
+      "d": ""
+    },
+    "Misc_ConditionCategory": {
+      "v": 1,
+      "t": "Różne",
+      "s": 0,
+      "d": ""
+    },
+    "ConditionNone": {
+      "v": 1,
+      "t": "Brak",
+      "s": 0,
+      "d": ""
+    },
+    "ConditionNone_Description": {
+      "v": 1,
+      "t": "Nigdy nie wyzwala się sam – blok podrzędny sąsiednich bloków ACB.",
+      "s": 0,
+      "d": ""
+    },
+    "ConditionNone_ToolTip": {
+      "v": 1,
+      "t": "Nigdy się nie wyzwala, chyba że ręcznie, przyciskiem „Testuj”. Zmienia to też blok w blok ACB z „akcją podrzędną”, uruchamiany przez każdy sąsiedni blok ACB z ustawionym warunkiem, gdy ten się uruchomi. Pozwala to wykonać wiele akcji naraz.",
+      "s": 0,
+      "d": ""
+    },
+    "OnStart": {
+      "v": 1,
+      "t": "Start",
+      "s": 0,
+      "d": ""
+    },
+    "OnStart_Description": {
+      "v": 1,
+      "t": "na starcie",
+      "s": 0,
+      "d": ""
+    },
+    "OnStart_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy pojazd zostanie wczytany lub „wprowadzony do gry”.",
+      "s": 0,
+      "d": ""
+    },
+    "ACBTakingDamage": {
+      "v": 1,
+      "t": "Blok ACB otrzymuje obrażenia",
+      "s": 0,
+      "d": ""
+    },
+    "ACBTakingDamage_Description": {
+      "v": 1,
+      "t": "gdy blok ACB otrzymuje obrażenia",
+      "s": 0,
+      "d": ""
+    },
+    "ACBTakingDamage_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy blok ACB otrzyma obrażenia.",
+      "s": 0,
+      "d": ""
+    },
+    "Timer": {
+      "v": 1,
+      "t": "Licznik czasu",
+      "s": 0,
+      "d": ""
+    },
+    "Timer_Description": {
+      "v": 1,
+      "t": "co [input]",
+      "s": 0,
+      "d": ""
+    },
+    "Timer_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się co X sekund",
+      "s": 0,
+      "d": ""
+    },
+    "ObjectPresence": {
+      "v": 1,
+      "t": "Obecność obiektu",
+      "s": 0,
+      "d": ""
+    },
+    "ObjectPresence_Description": {
+      "v": 1,
+      "t": "jeśli [inverted?nie ma obiektu:jest obiekt] w odległości [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "ObjectPresence_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy dowolny obiekt (np. inny pojazd, gracz, blok) znajdzie się w określonej odległości przed blokiem ACB",
+      "s": 0,
+      "d": ""
+    },
+    "TimeOfDay": {
+      "v": 1,
+      "t": "Pora dnia",
+      "s": 0,
+      "d": ""
+    },
+    "TimeOfDay_Description": {
+      "v": 1,
+      "t": "jeśli bieżąca godzina [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "TimeOfDay_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy pora dnia (zegar 24-godzinny) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "WithinResourceZone": {
+      "v": 1,
+      "t": "W strefie surowców",
+      "s": 0,
+      "d": ""
+    },
+    "WithinResourceZone_Description": {
+      "v": 1,
+      "t": "jeśli [inverted?nie:] w strefie surowców",
+      "s": 0,
+      "d": ""
+    },
+    "WithinResourceZone_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy blok ACB znajduje się w granicach strefy surowców.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleStats_ConditionCategory": {
+      "v": 1,
+      "t": "Statystyki pojazdu",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleHealth": {
+      "v": 1,
+      "t": "Wytrzymałość",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleHealth_Description": {
+      "v": 1,
+      "t": "jeśli wytrzymałość pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleHealth_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy wytrzymałość pojazdu (w procentach) mieści się w określonych granicach.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmo": {
+      "v": 2,
+      "t": "Dostęp do amunicji",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmo_Description": {
+      "v": 2,
+      "t": "jeśli dostęp pojazdu do amunicji [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmo_ToolTip": {
+      "v": 2,
+      "t": "Wyzwala się, gdy przydział materiałów na amunicję pojazdu (w procentach) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuel": {
+      "v": 2,
+      "t": "Dostęp do paliwa",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuel_Description": {
+      "v": 2,
+      "t": "jeśli dostęp pojazdu do paliwa [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuel_ToolTip": {
+      "v": 2,
+      "t": "Wyzwala się, gdy przydział materiałów na paliwo pojazdu (w procentach) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBattery": {
+      "v": 1,
+      "t": "Bateria",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBattery_Description": {
+      "v": 1,
+      "t": "jeśli naładowanie baterii pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBattery_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy zapas energii w bateriach pojazdu (w procentach) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePower": {
+      "v": 1,
+      "t": "Moc",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePower_Description": {
+      "v": 1,
+      "t": "jeśli moc pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePower_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy niewykorzystana moc pojazdu (w procentach) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleLaserAttack": {
+      "v": 1,
+      "t": "Atak laserowy",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleLaserAttack_Description": {
+      "v": 2,
+      "t": "jeśli kadłub/wieża/blok obrotowy [inverted?nie:] został zaatakowany laserem w ciągu ostatnich [input]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleLaserAttack_ToolTip": {
+      "v": 2,
+      "t": "Wyzwala się, gdy kadłub/wieża/blok obrotowy, na którym jest blok ACB, został niedawno zaatakowany laserem",
+      "s": 0,
+      "d": ""
+    },
+    "SteamPressure": {
+      "v": 2,
+      "t": "Ciśnienie kotła (najbliższego)",
+      "s": 0,
+      "d": ""
+    },
+    "SteamPressure_Description": {
+      "v": 1,
+      "t": "jeśli ciśnienie najbliższego kontrolera kotła [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "SteamPressure_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy ciśnienie najbliższego kontrolera kotła mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAttitude_ConditionCategory": {
+      "v": 1,
+      "t": "Położenie pojazdu",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleSpeed": {
+      "v": 1,
+      "t": "Prędkość",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleSpeed_Description": {
+      "v": 1,
+      "t": "jeśli prędkość pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleSpeed_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy prędkość pojazdu mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleForwardVelocity": {
+      "v": 1,
+      "t": "Prędkość do przodu",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleForwardVelocity_Description": {
+      "v": 1,
+      "t": "jeśli prędkość pojazdu do przodu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleForwardVelocity_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy prędkość pojazdu (w kierunku do przodu) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePitch": {
+      "v": 1,
+      "t": "Pochylenie",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePitch_Description": {
+      "v": 1,
+      "t": "jeśli pochylenie pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePitch_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy pochylenie pojazdu mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleRoll": {
+      "v": 1,
+      "t": "Przechylenie",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleRoll_Description": {
+      "v": 1,
+      "t": "jeśli przechylenie pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleRoll_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy przechylenie pojazdu mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitude": {
+      "v": 1,
+      "t": "Wysokość",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitude_Description": {
+      "v": 1,
+      "t": "jeśli wysokość pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitude_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy wysokość pojazdu (0 to średni poziom morza) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverSeaOrTerrain": {
+      "v": 1,
+      "t": "Wysokość nad morzem lub terenem",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverSeaOrTerrain_Description": {
+      "v": 1,
+      "t": "jeśli wysokość pojazdu nad morzem lub terenem [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverSeaOrTerrain_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy wysokość nad średnim poziomem morza / terenem mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverTerrain": {
+      "v": 1,
+      "t": "Wysokość nad terenem",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverTerrain_Description": {
+      "v": 1,
+      "t": "jeśli wysokość pojazdu nad terenem [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverTerrain_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy wysokość pojazdu nad terenem (w tym nad dnem morza) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "Control_ConditionCategory": {
+      "v": 1,
+      "t": "Sterowanie",
+      "s": 0,
+      "d": ""
+    },
+    "ControlYaw": {
+      "v": 1,
+      "t": "Polecenie odchylenia",
+      "s": 0,
+      "d": ""
+    },
+    "ControlYaw_Description": {
+      "v": 1,
+      "t": "jeśli polecenie odchylenia [inverted?nie:] jest [input]",
+      "s": 0,
+      "d": ""
+    },
+    "ControlYaw_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy pojazd otrzyma polecenie odchylenia. Wybierz „brak”, „w lewo” lub „w prawo” i pamiętaj, że w razie potrzeby możesz odwrócić warunek (np. „gdy polecenie odchylenia NIE jest »brak«”).",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPitch": {
+      "v": 1,
+      "t": "Polecenie pochylenia",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPitch_Description": {
+      "v": 1,
+      "t": "jeśli polecenie pochylenia [inverted?nie:] jest [input]",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPitch_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy pojazd otrzyma polecenie pochylenia. Wybierz „brak”, „w górę” lub „w dół” i pamiętaj, że w razie potrzeby możesz odwrócić warunek (np. „gdy polecenie pochylenia NIE jest »brak«”).",
+      "s": 0,
+      "d": ""
+    },
+    "ControlRoll": {
+      "v": 1,
+      "t": "Polecenie przechylenia",
+      "s": 0,
+      "d": ""
+    },
+    "ControlRoll_Description": {
+      "v": 1,
+      "t": "jeśli polecenie przechylenia [inverted?nie:] jest [input]",
+      "s": 0,
+      "d": ""
+    },
+    "ControlRoll_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy pojazd otrzyma polecenie przechylenia. Wybierz „brak”, „przechylenie w lewo” lub „przechylenie w prawo” i pamiętaj, że w razie potrzeby możesz odwrócić warunek (np. „gdy polecenie przechylenia NIE jest »brak«”).",
+      "s": 0,
+      "d": ""
+    },
+    "ControlStrafe": {
+      "v": 1,
+      "t": "Polecenie ruchu bocznego",
+      "s": 0,
+      "d": ""
+    },
+    "ControlStrafe_Description": {
+      "v": 1,
+      "t": "jeśli polecenie ruchu bocznego [inverted?nie:] jest [input]",
+      "s": 0,
+      "d": ""
+    },
+    "ControlStrafe_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy pojazd otrzyma polecenie ruchu bocznego. Wybierz „brak”, „ruch boczny w lewo” lub „ruch boczny w prawo” i pamiętaj, że w razie potrzeby możesz odwrócić warunek (np. „gdy polecenie ruchu bocznego NIE jest »brak«”).",
+      "s": 0,
+      "d": ""
+    },
+    "ControlHover": {
+      "v": 1,
+      "t": "Polecenie ruchu pionowego",
+      "s": 0,
+      "d": ""
+    },
+    "ControlHover_Description": {
+      "v": 1,
+      "t": "jeśli polecenie ruchu pionowego [inverted?nie:] jest [input]",
+      "s": 0,
+      "d": ""
+    },
+    "ControlHover_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy pojazd otrzyma polecenie ruchu pionowego. Wybierz „brak”, „ruch pionowy w górę” lub „ruch pionowy w dół” i pamiętaj, że w razie potrzeby możesz odwrócić warunek (np. „gdy polecenie ruchu pionowego NIE jest »brak«”).",
+      "s": 0,
+      "d": ""
+    },
+    "MiscHigh": {
+      "v": 1,
+      "t": "Wejście różne A–E aktywne",
+      "s": 0,
+      "d": ""
+    },
+    "MiscHigh_Description": {
+      "v": 1,
+      "t": "jeśli polecenie wejścia różnego [input] [inverted?nie:] jest większe od zera ",
+      "s": 0,
+      "d": ""
+    },
+    "MiscHigh_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy pojazd otrzyma dodatnie polecenie na jednym z różnych wejść (do wyboru A, B, C, D lub E)",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPropulsion": {
+      "v": 1,
+      "t": "Polecenie napędu",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPropulsion_Description": {
+      "v": 1,
+      "t": "jeśli polecenie napędu [inverted?nie:] jest [input]",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPropulsion_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy pojazd otrzyma polecenie zwiększenia lub zmniejszenia napędu głównego albo polecenie ruchu naprzód/wstecz",
+      "s": 0,
+      "d": ""
+    },
+    "MainDrive": {
+      "v": 1,
+      "t": "Polecenie napędu głównego",
+      "s": 0,
+      "d": ""
+    },
+    "MainDrive_Description": {
+      "v": 1,
+      "t": "jeśli polecenie napędu głównego pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "MainDrive_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy wartość napędu głównego pojazdu mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryDrive": {
+      "v": 1,
+      "t": "Polecenie napędu pomocniczego",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryDrive_Description": {
+      "v": 1,
+      "t": "jeśli polecenie napędu pomocniczego pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryDrive_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy wartość napędu pomocniczego pojazdu mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "TertiaryDrive": {
+      "v": 1,
+      "t": "Polecenie napędu trzeciorzędnego",
+      "s": 0,
+      "d": ""
+    },
+    "TertiaryDrive_Description": {
+      "v": 1,
+      "t": "jeśli polecenie napędu trzeciorzędnego pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "TertiaryDrive_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy wartość napędu trzeciorzędnego pojazdu mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "PrimaryPropCommand": {
+      "v": 2,
+      "t": "Polecenie pierwszego napędu bodźcowego",
+      "s": 0,
+      "d": ""
+    },
+    "PrimaryPropCommand_Description": {
+      "v": 1,
+      "t": "jeśli polecenie pierwszego napędu bodźcowego pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "PrimaryPropCommand_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy pierwszy napęd bodźcowy pojazdu (kontrolery złożone, bloki utrzymania napędu itp.) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryPropCommand": {
+      "v": 2,
+      "t": "Polecenie drugiego napędu bodźcowego",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryPropCommand_Description": {
+      "v": 1,
+      "t": "jeśli polecenie drugiego napędu bodźcowego pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryPropCommand_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy drugi napęd bodźcowy pojazdu (kontrolery złożone, bloki utrzymania napędu itp.) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "TertiarPropCommand": {
+      "v": 2,
+      "t": "Polecenie trzeciego napędu bodźcowego",
+      "s": 0,
+      "d": ""
+    },
+    "TertiarPropCommand_Description": {
+      "v": 1,
+      "t": "jeśli polecenie trzeciego napędu bodźcowego pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "TertiarPropCommand_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy trzeci napęd bodźcowy pojazdu (kontrolery złożone, bloki utrzymania napędu itp.) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "Enemy_ConditionCategory": {
+      "v": 1,
+      "t": "Wróg",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyRange": {
+      "v": 1,
+      "t": "Odległość",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyRange_Description": {
+      "v": 1,
+      "t": "jeśli [inverted?nie ma wroga:jest wróg] w odległości [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyRange_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy wykryty wrogi pojazd znajduje się w określonym przedziale odległości",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyAltitude": {
+      "v": 1,
+      "t": "Wysokość",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyAltitude_Description": {
+      "v": 1,
+      "t": "jeśli [inverted?nie ma wroga:jest wróg], którego wysokość mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyAltitude_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy wykryty wrogi pojazd znajduje się w określonym przedziale wysokości",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyBearing": {
+      "v": 1,
+      "t": "Namiar",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyBearing_Description": {
+      "v": 1,
+      "t": "jeśli [inverted?nie ma wroga:jest wróg], którego namiar mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyBearing_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy wykryty wróg znajduje się w określonym przedziale azymutu (odchylenia), np. kąt między naszym dziobem a wrogiem wynosi od -20° do 20°",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySpeed": {
+      "v": 1,
+      "t": "Prędkość",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySpeed_Description": {
+      "v": 1,
+      "t": "jeśli [inverted?nie ma wroga:jest wróg], którego prędkość mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySpeed_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy prędkość wykrytego wroga mieści się w określonym przedziale",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyHealth": {
+      "v": 1,
+      "t": "Wytrzymałość",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyHealth_Description": {
+      "v": 1,
+      "t": "jeśli [inverted?nie ma wroga:jest wróg], którego wytrzymałość mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyHealth_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy procentowa wytrzymałość wroga mieści się w określonym przedziale",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyPower": {
+      "v": 1,
+      "t": "Moc",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyPower_Description": {
+      "v": 1,
+      "t": "jeśli [inverted?nie ma wroga:jest wróg], którego wytwarzana moc mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyPower_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy moc wytwarzana przez wroga mieści się w określonym przedziale",
+      "s": 0,
+      "d": ""
+    },
+    "HostileMissile": {
+      "v": 1,
+      "t": "Rakiety / torpedy",
+      "s": 0,
+      "d": ""
+    },
+    "HostileMissile_Description": {
+      "v": 1,
+      "t": "jeśli [input] [inverted?nie znajdują się:znajdują się] w odległości [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "HostileMissile_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy wykryte rakiety / torpedy znajdują się w określonym przedziale odległości od nas",
+      "s": 0,
+      "d": ""
+    },
+    "Target_ConditionCategory": {
+      "v": 1,
+      "t": "Cel",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyRange": {
+      "v": 1,
+      "t": "Odległość",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyRange_Description": {
+      "v": 1,
+      "t": "jeśli odległość wroga namierzonego na kanale [input] [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyRange_ToolTip": {
+      "v": 1,
+      "t": "Nadajnik i odbiornik bezprzewodowy muszą się komunikować, aby blok ACB mógł przechwycić komunikację komputera głównego",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyAltitude": {
+      "v": 1,
+      "t": "Wysokość",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyAltitude_Description": {
+      "v": 1,
+      "t": "jeśli wysokość wroga namierzonego na kanale [input] [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyAltitude_ToolTip": {
+      "v": 1,
+      "t": "Nadajnik i odbiornik bezprzewodowy muszą się komunikować, aby blok ACB mógł przechwycić komunikację komputera głównego",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyBearing": {
+      "v": 1,
+      "t": "Namiar",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyBearing_Description": {
+      "v": 1,
+      "t": "jeśli namiar wroga namierzonego na kanale [input] [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyBearing_ToolTip": {
+      "v": 1,
+      "t": "Nadajnik i odbiornik bezprzewodowy muszą się komunikować, aby blok ACB mógł przechwycić komunikację komputera głównego",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemySpeed": {
+      "v": 1,
+      "t": "Prędkość",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemySpeed_Description": {
+      "v": 2,
+      "t": "jeśli prędkość wroga namierzonego na kanale [input] [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemySpeed_ToolTip": {
+      "v": 1,
+      "t": "Nadajnik i odbiornik bezprzewodowy muszą się komunikować, aby blok ACB mógł przechwycić komunikację komputera głównego",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyHealth": {
+      "v": 1,
+      "t": "Wytrzymałość",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyHealth_Description": {
+      "v": 2,
+      "t": "jeśli wytrzymałość wroga namierzonego na kanale [input] [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyHealth_ToolTip": {
+      "v": 1,
+      "t": "Nadajnik i odbiornik bezprzewodowy muszą się komunikować, aby blok ACB mógł przechwycić komunikację komputera głównego",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyPower": {
+      "v": 1,
+      "t": "Moc",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyPower_Description": {
+      "v": 1,
+      "t": "jeśli moc wroga namierzonego na kanale [input] [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyPower_ToolTip": {
+      "v": 1,
+      "t": "Nadajnik i odbiornik bezprzewodowy muszą się komunikować, aby blok ACB mógł przechwycić komunikację komputera głównego",
+      "s": 0,
+      "d": ""
+    },
+    "Units_RadsPerSecond": {
+      "v": 1,
+      "t": "rad/s",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScramblers": {
+      "v": 2,
+      "t": "Zagłuszacze sygnału ECM",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScramblers_Tooltip": {
+      "v": 2,
+      "t": "Akcje zagłuszaczy sygnału",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScrambler_SetPower": {
+      "v": 1,
+      "t": "Ustaw zużycie",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScrambler_SetPower_Description": {
+      "v": 2,
+      "t": "ustaw moc zagłuszaczy sygnału na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScrambler_SetPower_ToolTip": {
+      "v": 2,
+      "t": "Ustawia zużycie zagłuszaczy sygnału",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Release": {
+      "v": 1,
+      "t": "Zwolnij pojazd",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Release_Description": {
+      "v": 1,
+      "t": "zwolnij obecnie trzymany pojazd",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Release_ToolTip": {
+      "v": 1,
+      "t": "Zwalnia obecnie trzymany pojazd",
+      "s": 0,
+      "d": ""
+    },
+    "Units_RPM": {
+      "v": 1,
+      "t": "obr./min",
+      "s": 0,
+      "d": ""
+    },
+    "Units_CubeMeters": {
+      "v": 1,
+      "t": "m³",
+      "s": 0,
+      "d": ""
+    },
+    "Doors": {
+      "v": 1,
+      "t": "Drzwi",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Tooltip": {
+      "v": 1,
+      "t": "Akcje drzwi",
+      "s": 0,
+      "d": ""
+    },
+    "RingShields": {
+      "v": 1,
+      "t": "Tarcze pierścieniowe",
+      "s": 0,
+      "d": ""
+    },
+    "RingShields_Tooltip": {
+      "v": 1,
+      "t": "Akcje tarcz pierścieniowych",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Open": {
+      "v": 1,
+      "t": "Otwórz",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Open_Description": {
+      "v": 1,
+      "t": "otwórz drzwi",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Open_ToolTip": {
+      "v": 1,
+      "t": "Otwiera drzwi",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Close": {
+      "v": 1,
+      "t": "Zamknij",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Close_Description": {
+      "v": 1,
+      "t": "zamknij drzwi",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Close_ToolTip": {
+      "v": 1,
+      "t": "Zamyka drzwi",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetDriveTo": {
+      "v": 1,
+      "t": "Ustaw siłę",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetDriveTo_Description": {
+      "v": 1,
+      "t": "ustaw siłę tarcz pierścieniowych na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetDriveTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia siłę tarcz pierścieniowych",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetPowerScaleTo": {
+      "v": 1,
+      "t": "Ustaw skalę mocy",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetPowerScaleTo_Description": {
+      "v": 1,
+      "t": "ustaw skalę mocy tarcz pierścieniowych na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetPowerScaleTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia skalę mocy tarcz pierścieniowych",
+      "s": 0,
+      "d": ""
+    },
+    "OnLoadedOrBuilt": {
+      "v": 1,
+      "t": "Wczytany lub zbudowany",
+      "s": 0,
+      "d": ""
+    },
+    "OnLoadedOrBuilt_Description": {
+      "v": 1,
+      "t": "po wczytaniu lub zbudowaniu",
+      "s": 0,
+      "d": ""
+    },
+    "OnLoadedOrBuilt_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy pojazd zostanie wczytany, „wprowadzony do gry” lub zbudowany.",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestSubconstructHealth": {
+      "v": 2,
+      "t": "Wytrzymałość najbliższej podkonstrukcji",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestSubconstructHealth_Description": {
+      "v": 1,
+      "t": "jeśli wytrzymałość najbliższej podkonstrukcji [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestSubconstructHealth_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy wytrzymałość najbliższej podkonstrukcji (w procentach) mieści się w określonych granicach.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmoQuantity": {
+      "v": 2,
+      "t": "Maks. dostęp do amunicji",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmoQuantity_Description": {
+      "v": 2,
+      "t": "jeśli maks. dostęp pojazdu do amunicji [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmoQuantity_ToolTip": {
+      "v": 2,
+      "t": "Wyzwala się, gdy maksymalny przydział materiałów na amunicję pojazdu (jako ilość) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuelQuantity": {
+      "v": 2,
+      "t": "Maks. dostęp do paliwa",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuelQuantity_Description": {
+      "v": 2,
+      "t": "jeśli maks. dostęp pojazdu do paliwa [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuelQuantity_ToolTip": {
+      "v": 2,
+      "t": "Wyzwala się, gdy maksymalny przydział materiałów na paliwo pojazdu mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBatteryQuantity": {
+      "v": 1,
+      "t": "Ilość energii w bateriach",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBatteryQuantity_Description": {
+      "v": 1,
+      "t": "jeśli ilość energii w bateriach pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBatteryQuantity_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy zapas energii w bateriach pojazdu (jako ilość) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePowerQuantity": {
+      "v": 1,
+      "t": "Ilość mocy",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePowerQuantity_Description": {
+      "v": 1,
+      "t": "jeśli ilość mocy pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePowerQuantity_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy zapas mocy pojazdu (jako ilość) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterial": {
+      "v": 1,
+      "t": "Materiały",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterial_Description": {
+      "v": 2,
+      "t": "jeśli zapas materiałów pojazdu (%) [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterial_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy niewykorzystany zapas materiałów pojazdu (w procentach) mieści się w określonym przedziale procentowym",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterialQuantity": {
+      "v": 1,
+      "t": "Ilość materiałów",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterialQuantity_Description": {
+      "v": 1,
+      "t": "jeśli ilość materiałów pojazdu [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterialQuantity_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy zapas materiałów pojazdu (jako ilość) mieści się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestGearboxRPM": {
+      "v": 2,
+      "t": "Obroty silnika parowego (najbliższego)",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestGearboxRPM_Description": {
+      "v": 1,
+      "t": "jeśli obroty skrzyni przekładniowej najbliższego silnika parowego [inverted?nie:] mieszczą się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestGearboxRPM_ToolTip": {
+      "v": 2,
+      "t": "Wyzwala się, gdy obroty skrzyni przekładniowej najbliższego silnika parowego mieszczą się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "HighestGearboxRPM": {
+      "v": 2,
+      "t": "Obroty silnika parowego (maks.)",
+      "s": 0,
+      "d": ""
+    },
+    "HighestGearboxRPM_Description": {
+      "v": 1,
+      "t": "jeśli najwyższe obroty skrzyń przekładniowych silników parowych [inverted?nie:] mieszczą się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "HighestGearboxRPM_ToolTip": {
+      "v": 2,
+      "t": "Wyzwala się, gdy najwyższe obroty skrzyń przekładniowych silników parowych mieszczą się w określonym zakresie",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyVolume": {
+      "v": 1,
+      "t": "Objętość",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyVolume_Description": {
+      "v": 1,
+      "t": "jeśli [inverted?nie ma wroga:jest wróg], którego objętość mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyVolume_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy objętość wroga mieści się w określonym przedziale",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyVolume": {
+      "v": 1,
+      "t": "Objętość",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyVolume_Description": {
+      "v": 1,
+      "t": "jeśli objętość wroga namierzonego na kanale [input] [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyVolume_ToolTip": {
+      "v": 1,
+      "t": "Nadajnik i odbiornik bezprzewodowy muszą się komunikować, aby blok ACB mógł przechwycić komunikację komputera głównego",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_AmmoStorageRestriction": {
+      "v": 2,
+      "t": "Ustaw minimalny zapas materiałów/energii",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_AmmoStorageRestriction_Description": {
+      "v": 2,
+      "t": "ustaw minimalny zapas materiałów/energii na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_AmmoStorageRestriction_ToolTip": {
+      "v": 2,
+      "t": "Ustawia minimalny procent materiałów/energii potrzebny do strzału (lub przeładowania)",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetYaw": {
+      "v": 1,
+      "t": "Ustaw odchylenie",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetYaw_Description": {
+      "v": 1,
+      "t": "ustaw odchylenie ciągu na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetYaw_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kąt odchylenia siły napędu",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetPitch": {
+      "v": 1,
+      "t": "Ustaw pochylenie",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetPitch_Description": {
+      "v": 1,
+      "t": "ustaw pochylenie ciągu na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetPitch_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kąt pochylenia siły napędu",
+      "s": 0,
+      "d": ""
+    },
+    "Control surfaces": {
+      "v": 1,
+      "t": "Elementy powierzchni sterowych",
+      "s": 0,
+      "d": ""
+    },
+    "ControlSurface_Tooltip": {
+      "v": 1,
+      "t": "Akcje bloków powierzchni sterowych",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverLandTo": {
+      "v": 1,
+      "t": "Ustaw min. wysokość nad lądem",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverLandTo_Description": {
+      "v": 1,
+      "t": "ustaw min. wysokość AI nad lądem na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverLandTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia minimalną wysokość nad lądem",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverWaterTo": {
+      "v": 1,
+      "t": "Ustaw min. wysokość nad wodą",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverWaterTo_Description": {
+      "v": 1,
+      "t": "ustaw min. wysokość AI nad wodą na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverWaterTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia minimalną wysokość nad wodą",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMaxAltitudeTo": {
+      "v": 1,
+      "t": "Ustaw maks. wysokość",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMaxAltitudeTo_Description": {
+      "v": 1,
+      "t": "ustaw maks. wysokość AI na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMaxAltitudeTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia maksymalną wysokość",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetCombatAltitudeTo": {
+      "v": 1,
+      "t": "Ustaw wysokość bojową/zawisu",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetCombatAltitudeTo_Description": {
+      "v": 1,
+      "t": "ustaw wysokość bojową/zawisu AI powietrznej na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetCombatAltitudeTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia wysokość bojową/zawisu",
+      "s": 0,
+      "d": ""
+    },
+    "ControlSurface_SetPowerScale": {
+      "v": 1,
+      "t": "Ustaw skalę mocy",
+      "s": 0,
+      "d": ""
+    },
+    "ControlSurface_SetPowerScale_Description": {
+      "v": 1,
+      "t": "ustaw skale mocy na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "ControlSurface_SetPowerScale_ToolTip": {
+      "v": 1,
+      "t": "Ustawia skalę mocy bloków powierzchni sterowych",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannons": {
+      "v": 1,
+      "t": "Działa cząsteczkowe",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannons_Tooltip": {
+      "v": 1,
+      "t": "Akcje dział cząsteczkowych",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerators": {
+      "v": 1,
+      "t": "Konfigurowalne generatory odrzutowe",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerators_Tooltip": {
+      "v": 1,
+      "t": "Akcje konfigurowalnych generatorów odrzutowych",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBearingAverage": {
+      "v": 1,
+      "t": "Uśrednianie namiaru",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBearingAverage_Description": {
+      "v": 1,
+      "t": "Ustaw interwał uśredniania namiaru na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBearingAverage_ToolTip": {
+      "v": 1,
+      "t": "Ustawia okres uśredniania namiaru",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetRangeAverage": {
+      "v": 1,
+      "t": "Uśrednianie odległości",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetRangeAverage_Description": {
+      "v": 1,
+      "t": "Ustaw interwał uśredniania odległości na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetRangeAverage_ToolTip": {
+      "v": 1,
+      "t": "Ustawia okres uśredniania odległości",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetVelocityAverage": {
+      "v": 1,
+      "t": "Uśrednianie prędkości",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetVelocityAverage_Description": {
+      "v": 1,
+      "t": "Ustaw interwał uśredniania prędkości na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetVelocityAverage_ToolTip": {
+      "v": 1,
+      "t": "Ustawia okres uśredniania prędkości",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetMinimumDetections": {
+      "v": 1,
+      "t": "Minimalna liczba wykryć",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetMinimumDetections_Description": {
+      "v": 1,
+      "t": "Ustaw minimalną liczbę wykryć do uśredniania na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetMinimumDetections_ToolTip": {
+      "v": 1,
+      "t": "Ustawia minimalną liczbę wykryć do uśredniania",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetTrackerMode": {
+      "v": 1,
+      "t": "Ustaw tryb modułów śledzących ",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetTrackerMode_Description": {
+      "v": 1,
+      "t": "Ustaw tryb przydziału modułów śledzących na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetTrackerMode_ToolTip": {
+      "v": 1,
+      "t": "Ustawia tryb przydziału modułów śledzących",
+      "s": 0,
+      "d": ""
+    },
+    "Aimpoint_SetType": {
+      "v": 1,
+      "t": "Ustaw rodzaj punktu celowania ",
+      "s": 0,
+      "d": ""
+    },
+    "Aimpoint_SetType_Description": {
+      "v": 1,
+      "t": "ustaw rodzaj punktu celowania na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Aimpoint_SetType_ToolTip": {
+      "v": 1,
+      "t": "Ustawia rodzaj punktu celowania",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetChargeTime": {
+      "v": 1,
+      "t": "Ustaw czas ładowania",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetChargeTime_Description": {
+      "v": 1,
+      "t": "ustaw czas ładowania działa PAC na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetChargeTime_ToolTip": {
+      "v": 1,
+      "t": "Ustawia czas ładowania działa cząsteczkowego",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetDamageType": {
+      "v": 1,
+      "t": "Ustaw rodzaj cząstek ",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetDamageType_Description": {
+      "v": 1,
+      "t": "ustaw rodzaj cząstek działa PAC na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetDamageType_ToolTip": {
+      "v": 1,
+      "t": "Ustawia rodzaj cząstek",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetMaxThrustFraction": {
+      "v": 1,
+      "t": "Ustaw używaną część ciągu",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetMaxThrustFraction_Description": {
+      "v": 1,
+      "t": "ustaw używaną część ciągu generatora odrzutowego na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetMaxThrustFraction_ToolTip": {
+      "v": 1,
+      "t": "Ustawia używaną część ciągu generatora odrzutowego",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModePower": {
+      "v": 1,
+      "t": "Ustaw wyjście na moc",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModePower_Description": {
+      "v": 1,
+      "t": "zmień wyjście na moc",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModePower_ToolTip": {
+      "v": 1,
+      "t": "Ustawia wyjście na moc",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModeEnergy": {
+      "v": 1,
+      "t": "Ustaw wyjście na energię",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModeEnergy_Description": {
+      "v": 1,
+      "t": "zmień wyjście na energię",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModeEnergy_ToolTip": {
+      "v": 1,
+      "t": "Ustawia wyjście na energię",
+      "s": 0,
+      "d": ""
+    },
+    "OnPressQ": {
+      "v": 1,
+      "t": "Interakcja",
+      "s": 0,
+      "d": ""
+    },
+    "OnPressQ_Description": {
+      "v": 1,
+      "t": "przy interakcji poza trybem budowania",
+      "s": 0,
+      "d": ""
+    },
+    "OnPressQ_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się przy interakcji (domyślnie naciśnij <<Q>>, patrząc na blok) poza trybem budowania.",
+      "s": 0,
+      "d": ""
+    },
+    "HostileCram": {
+      "v": 1,
+      "t": "Pociski CRAM",
+      "s": 0,
+      "d": ""
+    },
+    "HostileCram_Description": {
+      "v": 1,
+      "t": "jeśli [inverted?nie ma pocisków:są pociski] CRAM w odległości [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "HostileCram_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy wykryte pociski CRAM znajdują się w określonym przedziale odległości od nas",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionError": {
+      "v": 1,
+      "t": "Błąd wykrywania",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionError_Description": {
+      "v": 1,
+      "t": "jeśli błąd wykrywania wroga namierzonego na kanale [input] [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionError_ToolTip": {
+      "v": 1,
+      "t": "Nadajnik i odbiornik bezprzewodowy muszą się komunikować, aby blok ACB mógł przechwycić komunikację komputera głównego",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionSignature": {
+      "v": 1,
+      "t": "Sygnatura wykrywania",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionSignature_Description": {
+      "v": 1,
+      "t": "jeśli sygnatura [extraInput] wroga namierzonego na kanale [input] [inverted?nie:] mieści się w zakresie [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionSignature_ToolTip": {
+      "v": 1,
+      "t": "Nadajnik i odbiornik bezprzewodowy muszą się komunikować, aby blok ACB mógł przechwycić komunikację komputera głównego",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetShadowTo": {
+      "v": 1,
+      "t": "Ustaw cienie",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetShadowTo_Description": {
+      "v": 1,
+      "t": "ustaw cienie świateł na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetShadowTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia sposób generowania cieni świateł",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpads": {
+      "v": 1,
+      "t": "Wyrzutnie",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpads_Tooltip": {
+      "v": 1,
+      "t": "Akcje wyrzutni",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpad_SetColorTo": {
+      "v": 1,
+      "t": "Ustaw kolor dymu",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpad_SetColorTo_Description": {
+      "v": 1,
+      "t": "ustaw kolor dymu wyrzutni na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpad_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kolor dymu wyrzutni",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetColorTo": {
+      "v": 1,
+      "t": "Ustaw kolor dymu",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetColorTo_Description": {
+      "v": 1,
+      "t": "ustaw kolor dymu silników odrzutowych na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kolor dymu silników odrzutowych",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValves": {
+      "v": 1,
+      "t": "Zawory parowe",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValves_Tooltip": {
+      "v": 1,
+      "t": "Akcje zaworów parowych",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceOpen": {
+      "v": 1,
+      "t": "Otwórz zawory",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceOpen_Description": {
+      "v": 1,
+      "t": "otwórz zawory niezależnie od ustawień ciśnienia (wykrywanie rozszczelnienia ma pierwszeństwo)",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceOpen_ToolTip": {
+      "v": 1,
+      "t": "Otwiera zawory parowe",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceClosed": {
+      "v": 1,
+      "t": "Zamknij zawory",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceClosed_Description": {
+      "v": 1,
+      "t": "zamknij zawory niezależnie od ustawień ciśnienia",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceClosed_ToolTip": {
+      "v": 1,
+      "t": "Zamyka zawory parowe",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_WarpIfDistanceIsPossible": {
+      "v": 1,
+      "t": "Skocz",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_WarpIfDistanceIsPossible_Description": {
+      "v": 1,
+      "t": "wykonaj skok napędami warp, jeśli zadany skok jest możliwy",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_WarpIfDistanceIsPossible_ToolTip": {
+      "v": 1,
+      "t": "Wykonuje skok napędami warp",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetTargetDistance": {
+      "v": 1,
+      "t": "Ustaw odległość skoku",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetTargetDistance_Description": {
+      "v": 1,
+      "t": "ustaw odległość skoku na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetTargetDistance_ToolTip": {
+      "v": 1,
+      "t": "Ustawia odległość skoku warp",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetChargeRate": {
+      "v": 1,
+      "t": "Ustaw szybkość ładowania",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetChargeRate_Description": {
+      "v": 1,
+      "t": "ustaw szybkość ładowania warp na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetChargeRate_ToolTip": {
+      "v": 1,
+      "t": "Ustawia szybkość ładowania prętów warp",
+      "s": 0,
+      "d": ""
+    },
+    "String_Will": {
+      "v": 1,
+      "t": ">Akcja: </color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Will2": {
+      "v": 1,
+      "t": "Akcja: ",
+      "s": 0,
+      "d": ""
+    },
+    "String_And": {
+      "v": 1,
+      "t": ">\ni </color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_And2": {
+      "v": 1,
+      "t": "\ni ",
+      "s": 0,
+      "d": ""
+    },
+    "String_TriggerThisAcb": {
+      "v": 1,
+      "t": "Uruchom ten blok ACB (tak jak przycisk „Testuj”)\n{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToActivate": {
+      "v": 1,
+      "t": "Naciśnij <<Q>>, aby aktywować",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels": {
+      "v": 1,
+      "t": "Koła",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_Tooltip": {
+      "v": 1,
+      "t": "Akcje kół",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringForceTo": {
+      "v": 1,
+      "t": "Ustaw siłę sprężyny",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringForceTo_Description": {
+      "v": 1,
+      "t": "ustaw siłę sprężyny kół na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringForceTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia siłę sprężyny kół",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetExtensionLengthTo": {
+      "v": 1,
+      "t": "Ustaw długość wysunięcia",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetExtensionLengthTo_Description": {
+      "v": 1,
+      "t": "ustaw długość wysunięcia kół na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetExtensionLengthTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia długość wysunięcia kół",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringLengthTo": {
+      "v": 1,
+      "t": "Ustaw długość sprężyny",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringLengthTo_Description": {
+      "v": 1,
+      "t": "ustaw długość sprężyny kół na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringLengthTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia długość sprężyny kół",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetForwardFrictionTo": {
+      "v": 1,
+      "t": "Ustaw tarcie wzdłużne",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetForwardFrictionTo_Description": {
+      "v": 1,
+      "t": "ustaw tarcie wzdłużne kół na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetForwardFrictionTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia tarcie wzdłużne kół",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSideFrictionTo": {
+      "v": 1,
+      "t": "Ustaw tarcie boczne",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSideFrictionTo_Description": {
+      "v": 1,
+      "t": "ustaw tarcie boczne kół na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSideFrictionTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia tarcie boczne kół",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperBumpForceTo": {
+      "v": 1,
+      "t": "Ustaw siłę tłumienia ugięcia",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperBumpForceTo_Description": {
+      "v": 1,
+      "t": "ustaw siłę tłumienia ugięcia kół na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperBumpForceTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia siłę tłumienia ugięcia kół",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperReboundForceTo": {
+      "v": 1,
+      "t": "Ustaw siłę tłumienia odbicia",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperReboundForceTo_Description": {
+      "v": 1,
+      "t": "ustaw siłę tłumienia odbicia kół na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperReboundForceTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia siłę tłumienia odbicia kół",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetAxleOffsetTo": {
+      "v": 1,
+      "t": "Ustaw przesunięcie osi",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetAxleOffsetTo_Description": {
+      "v": 1,
+      "t": "ustaw przesunięcie osi kół na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetAxleOffsetTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia przesunięcie osi kół",
+      "s": 0,
+      "d": ""
+    },
+    "String_And_Nand": {
+      "v": 1,
+      "t": "\ni {0}",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceivers_Tooltip": {
+      "v": 1,
+      "t": "Akcje odbiorników bezprzewodowych",
+      "s": 0,
+      "d": ""
+    },
+    "MissileWirelessTransmitters": {
+      "v": 1,
+      "t": "Nadajniki bezprzewodowe rakiet",
+      "s": 0,
+      "d": ""
+    },
+    "MissileWirelessTransmitters_Tooltip": {
+      "v": 1,
+      "t": "Akcje nadajników bezprzewodowych rakiet",
+      "s": 0,
+      "d": ""
+    },
+    "MissileWirelessReceivers": {
+      "v": 1,
+      "t": "Odbiorniki bezprzewodowe rakiet",
+      "s": 0,
+      "d": ""
+    },
+    "MissileWirelessReceivers_Tooltip": {
+      "v": 1,
+      "t": "Akcje odbiorników bezprzewodowych rakiet",
+      "s": 0,
+      "d": ""
+    },
+    "MissileTransmitter_SetChannel": {
+      "v": 1,
+      "t": "Ustaw kanał nadajników bezprzewodowych rakiet",
+      "s": 0,
+      "d": ""
+    },
+    "MissileTransmitter_SetChannel_Description": {
+      "v": 1,
+      "t": "ustaw kanał nadajników bezprzewodowych rakiet na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "MissileTransmitter_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kanał nadajników bezprzewodowych rakiet",
+      "s": 0,
+      "d": ""
+    },
+    "MissileReceiver_SetChannel": {
+      "v": 1,
+      "t": "Ustaw kanał odbiorników bezprzewodowych rakiet",
+      "s": 0,
+      "d": ""
+    },
+    "MissileReceiver_SetChannel_Description": {
+      "v": 1,
+      "t": "ustaw kanał odbiorników bezprzewodowych rakiet na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "MissileReceiver_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "Ustawia kanał odbiorników bezprzewodowych rakiet",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBars": {
+      "v": 1,
+      "t": "Stabilizatory przechyłów",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBars_Tooltip": {
+      "v": 1,
+      "t": "Akcje stabilizatorów przechyłów",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBar_SetStabilizationForceTo": {
+      "v": 1,
+      "t": "Ustaw siłę stabilizacji",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBar_SetStabilizationForceTo_Description": {
+      "v": 1,
+      "t": "ustaw siłę stabilizacji stabilizatorów przechyłów na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBar_SetStabilizationForceTo_ToolTip": {
+      "v": 1,
+      "t": "Ustawia siłę stabilizacji stabilizatorów przechyłów",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet": {
+      "v": 1,
+      "t": "Stopy z zaciskiem",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Tooltip": {
+      "v": 1,
+      "t": "Akcje stóp z zaciskiem",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Clamp": {
+      "v": 1,
+      "t": "Zaciśnij",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Clamp_Description": {
+      "v": 1,
+      "t": "zaciśnij stopy",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Clamp_ToolTip": {
+      "v": 1,
+      "t": "Zaciska stopy (zaciśnięta może być tylko jedna; nie da się ustalić która, jeśli blok ACB zaciska kilka)",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Unclamp": {
+      "v": 1,
+      "t": "Zwolnij zacisk",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Unclamp_Description": {
+      "v": 1,
+      "t": "zwolnij zacisk stóp",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Unclamp_ToolTip": {
+      "v": 1,
+      "t": "Zwalnia zacisk stóp",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_EnableDisableClamping": {
+      "v": 1,
+      "t": "Włącz/wyłącz zaciskanie",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_EnableDisableClamping_Description": {
+      "v": 1,
+      "t": "zaciskanie: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_EnableDisableClamping_ToolTip": {
+      "v": 1,
+      "t": "Włącza/wyłącza stopy z zaciskiem",
+      "s": 0,
+      "d": ""
+    },
+    "Separator": {
+      "v": 1,
+      "t": "Separator",
+      "s": 0,
+      "d": ""
+    },
+    "Separator_Tooltip": {
+      "v": 1,
+      "t": "Akcje separatora",
+      "s": 0,
+      "d": ""
+    },
+    "Seprator_Separate": {
+      "v": 1,
+      "t": "Odłącz",
+      "s": 0,
+      "d": ""
+    },
+    "Seprator_Separate_Description": {
+      "v": 1,
+      "t": "odłącz pojazd",
+      "s": 0,
+      "d": ""
+    },
+    "Seprator_Separate_ToolTip": {
+      "v": 1,
+      "t": "Odłącza bloki przymocowane do bloku separatora, tworząc nowy pojazd",
+      "s": 0,
+      "d": ""
+    },
+    "Separator_Attach": {
+      "v": 1,
+      "t": "Dołącz",
+      "s": 0,
+      "d": ""
+    },
+    "Separator_Attach_Description": {
+      "v": 1,
+      "t": "dołącz pojazd",
+      "s": 0,
+      "d": ""
+    },
+    "Separator_Attach_ToolTip": {
+      "v": 1,
+      "t": "Dołącza pojazd do bloku separatora, jeśli w pobliżu jest pojazd z punktem mocowania",
+      "s": 0,
+      "d": ""
+    },
+    "OnAttached": {
+      "v": 1,
+      "t": "Dołączony",
+      "s": 0,
+      "d": ""
+    },
+    "OnAttached_Description": {
+      "v": 1,
+      "t": "jeśli pojazd dołączony",
+      "s": 0,
+      "d": ""
+    },
+    "OnAttached_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy blok ACB zostanie dołączony do innego pojazdu przez blok separatora.",
+      "s": 0,
+      "d": ""
+    },
+    "OnSeparated": {
+      "v": 1,
+      "t": "Odłączony",
+      "s": 0,
+      "d": ""
+    },
+    "OnSeparated_Description": {
+      "v": 1,
+      "t": "jeśli pojazd odłączony",
+      "s": 0,
+      "d": ""
+    },
+    "OnSeparated_ToolTip": {
+      "v": 1,
+      "t": "Wyzwala się, gdy blok ACB zostanie odłączony od głównego pojazdu przez blok separatora.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetCustom": {
+      "v": 1,
+      "t": "Ustaw oś własną",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetCustom_Description": {
+      "v": 1,
+      "t": "ustaw oś własną na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetCustom_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś własną („Wzorzec wyszukiwania” służy jako nazwa osi)",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustForward": {
+      "v": 1,
+      "t": "Ustaw oś 'ThrustForward'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustForward_Description": {
+      "v": 1,
+      "t": "ustaw oś 'ThrustForward' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustForward_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'ThrustForward'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustBackward": {
+      "v": 1,
+      "t": "Ustaw oś 'ThrustBackward'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustBackward_Description": {
+      "v": 1,
+      "t": "ustaw oś 'ThrustBackward' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustBackward_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'ThrustBackward'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeRight": {
+      "v": 1,
+      "t": "Ustaw oś 'StrafeRight'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeRight_Description": {
+      "v": 1,
+      "t": "ustaw oś 'StrafeRight' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeRight_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'StrafeRight'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeLeft": {
+      "v": 1,
+      "t": "Ustaw oś 'StrafeLeft'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeLeft_Description": {
+      "v": 1,
+      "t": "ustaw oś 'StrafeLeft' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeLeft_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'StrafeLeft'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverUp": {
+      "v": 1,
+      "t": "Ustaw oś 'HoverUp'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverUp_Description": {
+      "v": 1,
+      "t": "ustaw oś 'HoverUp' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverUp_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'HoverUp'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverDown": {
+      "v": 1,
+      "t": "Ustaw oś 'HoverDown'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverDown_Description": {
+      "v": 1,
+      "t": "ustaw oś 'HoverDown' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverDown_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'HoverDown'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawRight": {
+      "v": 1,
+      "t": "Ustaw oś 'YawRight'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawRight_Description": {
+      "v": 1,
+      "t": "ustaw oś 'YawRight' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawRight_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'YawRight'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawLeft": {
+      "v": 1,
+      "t": "Ustaw oś 'YawLeft'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawLeft_Description": {
+      "v": 1,
+      "t": "ustaw oś 'YawLeft' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawLeft_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'YawLeft'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchUp": {
+      "v": 1,
+      "t": "Ustaw oś 'PitchUp'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchUp_Description": {
+      "v": 1,
+      "t": "ustaw oś 'PitchUp' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchUp_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'PitchUp'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchDown": {
+      "v": 1,
+      "t": "Ustaw oś 'PitchDown'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchDown_Description": {
+      "v": 1,
+      "t": "ustaw oś 'PitchDown' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchDown_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'PitchDown'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollRight": {
+      "v": 1,
+      "t": "Ustaw oś 'RollRight'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollRight_Description": {
+      "v": 1,
+      "t": "ustaw oś 'RollRight' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollRight_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'RollRight'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollLeft": {
+      "v": 1,
+      "t": "Ustaw oś 'RollLeft'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollLeft_Description": {
+      "v": 1,
+      "t": "ustaw oś 'RollLeft' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollLeft_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'RollLeft'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryIncrease": {
+      "v": 1,
+      "t": "Ustaw oś 'PrimaryIncrease'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryIncrease_Description": {
+      "v": 1,
+      "t": "ustaw oś 'PrimaryIncrease' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryIncrease_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'PrimaryIncrease'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryDecrease": {
+      "v": 1,
+      "t": "Ustaw oś 'PrimaryDecrease'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryDecrease_Description": {
+      "v": 1,
+      "t": "ustaw oś 'PrimaryDecrease' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryDecrease_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'PrimaryDecrease'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryIncrease": {
+      "v": 1,
+      "t": "Ustaw oś 'SecondaryIncrease'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryIncrease_Description": {
+      "v": 1,
+      "t": "ustaw oś 'SecondaryIncrease' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryIncrease_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'SecondaryIncrease'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryDecrease": {
+      "v": 1,
+      "t": "Ustaw oś 'SecondaryDecrease'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryDecrease_Description": {
+      "v": 1,
+      "t": "ustaw oś 'SecondaryDecrease' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryDecrease_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'SecondaryDecrease'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryIncrease": {
+      "v": 1,
+      "t": "Ustaw oś 'TertiaryIncrease'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryIncrease_Description": {
+      "v": 1,
+      "t": "ustaw oś 'TertiaryIncrease' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryIncrease_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'TertiaryIncrease'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryDecrease": {
+      "v": 1,
+      "t": "Ustaw oś 'TertiaryDecrease'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryDecrease_Description": {
+      "v": 1,
+      "t": "ustaw oś 'TertiaryDecrease' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryDecrease_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'TertiaryDecrease'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryRun": {
+      "v": 1,
+      "t": "Ustaw oś 'PrimaryRun'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryRun_Description": {
+      "v": 1,
+      "t": "ustaw oś 'PrimaryRun' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryRun_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'PrimaryRun'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryRun": {
+      "v": 1,
+      "t": "Ustaw oś 'SecondaryRun'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryRun_Description": {
+      "v": 1,
+      "t": "ustaw oś 'SecondaryRun' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryRun_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'SecondaryRun'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryRun": {
+      "v": 1,
+      "t": "Ustaw oś 'TertiaryRun'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryRun_Description": {
+      "v": 1,
+      "t": "ustaw oś 'TertiaryRun' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryRun_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'TertiaryRun'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetA": {
+      "v": 1,
+      "t": "Ustaw oś 'A'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetA_Description": {
+      "v": 1,
+      "t": "ustaw oś 'A' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetA_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'A'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetB": {
+      "v": 1,
+      "t": "Ustaw oś 'B'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetB_Description": {
+      "v": 1,
+      "t": "ustaw oś 'B' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetB_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'B'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetC": {
+      "v": 1,
+      "t": "Ustaw oś 'C'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetC_Description": {
+      "v": 1,
+      "t": "ustaw oś 'C' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetC_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'C'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetD": {
+      "v": 1,
+      "t": "Ustaw oś 'D'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetD_Description": {
+      "v": 1,
+      "t": "ustaw oś 'D' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetD_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'D'.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetE": {
+      "v": 1,
+      "t": "Ustaw oś 'E'",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetE_Description": {
+      "v": 1,
+      "t": "ustaw oś 'E' na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetE_ToolTip": {
+      "v": 1,
+      "t": "Ustawia oś 'E'.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryTarget": {
+      "v": 1,
+      "t": "cel główny",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TwoPerTarget": {
+      "v": 1,
+      "t": "Dwa na cel",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Random": {
+      "v": 1,
+      "t": "losowo",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockClusters": {
+      "v": 1,
+      "t": "skupiska bloków",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HotBlocks": {
+      "v": 1,
+      "t": "gorące bloki",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Impact": {
+      "v": 1,
+      "t": "udarowe",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Piercing": {
+      "v": 1,
+      "t": "przebijające",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Emp": {
+      "v": 1,
+      "t": "EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Explosive": {
+      "v": 1,
+      "t": "wybuchowe",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_None": {
+      "v": 1,
+      "t": "brak",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AltitudeAbove": {
+      "v": 1,
+      "t": "wysokość nad średnim poziomem morza",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AltitudeAboveTerrain": {
+      "v": 1,
+      "t": "wysokość nad terenem",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AltitudeAboveTerrain2": {
+      "v": 1,
+      "t": "wysokość nad terenem lub falami",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AltitudeAboveWaves": {
+      "v": 1,
+      "t": "wysokość nad falami",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Roll": {
+      "v": 1,
+      "t": "przechylenie",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Pitch": {
+      "v": 1,
+      "t": "pochylenie",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Yaw": {
+      "v": 1,
+      "t": "odchylenie",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PropulsionRoll": {
+      "v": 1,
+      "t": "napęd – przechylenie",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PropulsionPitch": {
+      "v": 1,
+      "t": "napęd – pochylenie",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PropulsionVertical": {
+      "v": 1,
+      "t": "napęd – ruch pionowy",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AirpumpFractionControl": {
+      "v": 1,
+      "t": "sterowanie wydajnością pomp powietrza",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HydrofoilAngleControl": {
+      "v": 1,
+      "t": "sterowanie kątem płatów nośnych",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FirstStimDrive": {
+      "v": 1,
+      "t": "pierwszy napęd bodźcowy",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SecondStimDrive": {
+      "v": 1,
+      "t": "drugi napęd bodźcowy",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ThirdStimDrive": {
+      "v": 1,
+      "t": "trzeci napęd bodźcowy",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryDrive": {
+      "v": 1,
+      "t": "napęd główny",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SecondaryDrive": {
+      "v": 1,
+      "t": "napęd pomocniczy",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TertiaryDrive": {
+      "v": 1,
+      "t": "napęd trzeciorzędny",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Left": {
+      "v": 1,
+      "t": "w lewo",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Right": {
+      "v": 1,
+      "t": "w prawo",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Up": {
+      "v": 1,
+      "t": "w górę",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Down": {
+      "v": 1,
+      "t": "w dół",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RollLeft": {
+      "v": 1,
+      "t": "przechylenie w lewo",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RollRight": {
+      "v": 1,
+      "t": "przechylenie w prawo",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StrafeLeft": {
+      "v": 1,
+      "t": "ruch boczny w lewo",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StrafeRight": {
+      "v": 1,
+      "t": "ruch boczny w prawo",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoverUp": {
+      "v": 1,
+      "t": "ruch pionowy w górę",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoverDown": {
+      "v": 1,
+      "t": "ruch pionowy w dół",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Forward": {
+      "v": 1,
+      "t": "do przodu",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Reverse": {
+      "v": 1,
+      "t": "do tyłu",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MissilesOrTorpedoes": {
+      "v": 1,
+      "t": "rakiety lub torpedy",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Missiles": {
+      "v": 1,
+      "t": "rakiety",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Torpedoes": {
+      "v": 1,
+      "t": "torpedy",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Channel": {
+      "v": 1,
+      "t": "kanał {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Heat": {
+      "v": 1,
+      "t": "ciepło",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Visible": {
+      "v": 1,
+      "t": "widzialne",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Radar": {
+      "v": 1,
+      "t": "radar",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PassiveRadar": {
+      "v": 1,
+      "t": "radar pasywny",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Sonar": {
+      "v": 1,
+      "t": "sonar",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PassiveSonar": {
+      "v": 1,
+      "t": "sonar pasywny",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WirelessSnoop": {
+      "v": 1,
+      "t": "podsłuch radiowy",
+      "s": 0,
+      "d": ""
+    },
+    "AllPumps": {
+      "v": 1,
+      "t": "Wszystkie pompy",
+      "s": 0,
+      "d": ""
+    },
+    "AllPumps_Tooltip": {
+      "v": 1,
+      "t": "Akcje wszystkich pomp (pomp powietrza i helu)",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_ActivateAtFull": {
+      "v": 1,
+      "t": "Aktywuj na 100%",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_ActivateAtFull_Description": {
+      "v": 1,
+      "t": "aktywuj pompę na 100%",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_ActivateAtFull_ToolTip": {
+      "v": 1,
+      "t": "Ustawia pompy na 100%.",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_Disable": {
+      "v": 1,
+      "t": "Wyłącz",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_Disable_Description": {
+      "v": 1,
+      "t": "wyłącz pompę",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_Disable_ToolTip": {
+      "v": 1,
+      "t": "Wyłącza pompy.",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_SetValue": {
+      "v": 1,
+      "t": "Ustaw wydajność",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_SetValue_Description": {
+      "v": 1,
+      "t": "ustaw pompę na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_SetValue_ToolTip": {
+      "v": 1,
+      "t": "Ustawia wydajność pomp.",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_EnableFlame": {
+      "v": 1,
+      "t": "Płomień pędnika",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_EnableFlame_Description": {
+      "v": 1,
+      "t": "ustaw płomień pędników na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_EnableFlame_ToolTip": {
+      "v": 1,
+      "t": "Włącza/wyłącza efekt płomienia pędnika.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PropulsionYaw": {
+      "v": 1,
+      "t": "napęd – odchylenie",
+      "s": 0,
+      "d": ""
+    },
+    "Complex": {
+      "v": 1,
+      "t": "Sterowanie złożone",
+      "s": 0,
+      "d": ""
+    },
+    "Complex_Tooltip": {
+      "v": 1,
+      "t": "Akcje sterowania złożonego",
+      "s": 0,
+      "d": ""
+    },
+    "Drive controls": {
+      "v": 1,
+      "t": "Sterowanie napędem",
+      "s": 0,
+      "d": ""
+    },
+    "DriveControls_Tooltip": {
+      "v": 1,
+      "t": "Akcje sterowania napędem",
+      "s": 0,
+      "d": ""
+    },
+    "Fortress": {
+      "v": 1,
+      "t": "Sterowanie fortecą",
+      "s": 0,
+      "d": ""
+    },
+    "Fortress_Tooltip": {
+      "v": 1,
+      "t": "Akcje sterowania fortecą",
+      "s": 0,
+      "d": ""
+    },
+    "Speed": {
+      "v": 1,
+      "t": "Żądana prędkość",
+      "s": 0,
+      "d": ""
+    },
+    "Speed_Tooltip": {
+      "v": 1,
+      "t": "Akcje poleceń prędkości",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Roll": {
+      "v": 1,
+      "t": "Ustaw przechylenie",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Roll_Description": {
+      "v": 1,
+      "t": "ustaw przechylenie przegubów kulowych na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Roll_ToolTip": {
+      "v": 1,
+      "t": "Ustawia przechylenie przegubów kulowych",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Swivel": {
+      "v": 1,
+      "t": "Ustaw obrót",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Swivel_Description": {
+      "v": 1,
+      "t": "ustaw obrót przegubów kulowych na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Swivel_ToolTip": {
+      "v": 1,
+      "t": "Ustawia obrót przegubów kulowych (tak jak kąt bloku obrotowego)",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Tilt": {
+      "v": 1,
+      "t": "Ustaw nachylenie",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Tilt_Description": {
+      "v": 1,
+      "t": "ustaw nachylenie przegubów kulowych na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Tilt_ToolTip": {
+      "v": 1,
+      "t": "Ustawia nachylenie przegubów kulowych",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoints": {
+      "v": 1,
+      "t": "Przeguby kulowe",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoints_Tooltip": {
+      "v": 1,
+      "t": "Akcje przegubów kulowych",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm": {
+      "v": 1,
+      "t": "Kierunkowe zagłuszacze ECM",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_Fire": {
+      "v": 1,
+      "t": "Strzelaj",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_Fire_Description": {
+      "v": 1,
+      "t": "włącz wiązkę kierunkowych zagłuszaczy ECM",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_Fire_ToolTip": {
+      "v": 1,
+      "t": "Włącza wiązkę tam, gdzie skierowana jest głowica. Wiązka działa, dopóki ACB jest wyzwalany",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleAzimuth": {
+      "v": 1,
+      "t": "Ustaw azymut spoczynkowy",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleAzimuth_Description": {
+      "v": 1,
+      "t": "ustaw azymut spoczynkowy kierunkowych zagłuszaczy ECM na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleAzimuth_ToolTip": {
+      "v": 1,
+      "t": "Ustawia, gdzie spoczywa głowica, gdy nic jej nie nakierowuje",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleElevation": {
+      "v": 1,
+      "t": "Ustaw spoczynkowy kąt podniesienia",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleElevation_Description": {
+      "v": 1,
+      "t": "ustaw spoczynkowy kąt podniesienia kierunkowych zagłuszaczy ECM na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleElevation_ToolTip": {
+      "v": 1,
+      "t": "Ustawia, gdzie spoczywa głowica, gdy nic jej nie nakierowuje",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetBeamHalfAngle": {
+      "v": 1,
+      "t": "Ustaw połowę kąta wiązki",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetBeamHalfAngle_Description": {
+      "v": 1,
+      "t": "ustaw połowę kąta wiązki kierunkowych zagłuszaczy ECM na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetBeamHalfAngle_ToolTip": {
+      "v": 1,
+      "t": "Ustawia połowę kąta wiązki. Węższa wiązka jest silniejsza",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetPower": {
+      "v": 1,
+      "t": "Ustaw zużycie",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetPower_Description": {
+      "v": 1,
+      "t": "ustaw moc kierunkowych zagłuszaczy ECM na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetPower_ToolTip": {
+      "v": 1,
+      "t": "Ustawia moc, którą zagłuszacze zużywają, gdy wiązka jest włączona",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_Tooltip": {
+      "v": 1,
+      "t": "Akcje kierunkowych zagłuszaczy ECM",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetEnergy": {
+      "v": 1,
+      "t": "Ustaw zużycie energii baterii",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetEnergy_Description": {
+      "v": 1,
+      "t": "ustaw zużycie energii baterii przez pochłaniacze mocy na [value] na sekundę",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetEnergy_ToolTip": {
+      "v": 1,
+      "t": "Ustawia, ile energii baterii pochłaniacze zużywają na sekundę",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetPower": {
+      "v": 1,
+      "t": "Ustaw zużycie mocy silników",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetPower_Description": {
+      "v": 1,
+      "t": "ustaw zużycie mocy silników przez pochłaniacze mocy na [value] na sekundę",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetPower_ToolTip": {
+      "v": 1,
+      "t": "Ustawia, ile mocy silników pochłaniacze zużywają na sekundę",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSinks": {
+      "v": 1,
+      "t": "Pochłaniacze mocy",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSinks_Tooltip": {
+      "v": 1,
+      "t": "Akcje pochłaniaczy mocy",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_Roll": {
+      "v": 1,
+      "t": "Ustaw przechylenie wieży",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_Roll_Description": {
+      "v": 1,
+      "t": "ustaw przechylenie wież kulowych na [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_Roll_ToolTip": {
+      "v": 1,
+      "t": "Ustawia przechylenie wież kulowych. Inne wieże nie mogą się przechylać",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

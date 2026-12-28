@@ -1,0 +1,203 @@
+{
+  "Items": {
+    "Attribute_MotorDrive": {
+      "v": 1,
+      "t": "Acionamento do motor",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsForceFraction": {
+      "v": 1,
+      "t": "Fração de força para cima",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AdvControllerInstaspinFactor": {
+      "v": 1,
+      "t": "Fator de giro instantâneo do controlador avançado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedDetermined": {
+      "v": 1,
+      "t": "\"Girar\" na velocidade definida pelo controlador de velocidade",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Bloco giratório",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ContinuousMode": {
+      "v": 1,
+      "t": "Modo: contínuo",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ReversedContinuousMode": {
+      "v": 1,
+      "t": "Modo: contínuo (INVERTIDO!)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RotatableMode": {
+      "v": 1,
+      "t": "Modo: rotacionável",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RotationValue": {
+      "v": 1,
+      "t": "Rotação: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ReversedRotatableMode": {
+      "v": 1,
+      "t": "Modo: rotacionável (INVERTIDO)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MotorFactorAdjusted": {
+      "v": 1,
+      "t": "Fator do motor ajustado para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_UpFractionAdjusted": {
+      "v": 1,
+      "t": "Fração para cima ajustada para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Locked": {
+      "v": 1,
+      "t": "<!Bloqueado!!>",
+      "s": 0,
+      "d": ""
+    },
+    "Return_XRadiansPerSecond": {
+      "v": 1,
+      "t": "Velocidade: {0} x {1} = {2} radianos por segundo",
+      "s": 0,
+      "d": ""
+    },
+    "Return_RadiansPerSecond": {
+      "v": 1,
+      "t": "Velocidade: {0} radianos por segundo",
+      "s": 0,
+      "d": ""
+    },
+    "Return_XRadiansPerSecond2": {
+      "v": 1,
+      "t": "Velocidade: {0} x {1} = {2} radianos por segundo",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Power": {
+      "v": 1,
+      "t": "Consumo de potência: {0}/{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ConstructMass": {
+      "v": 1,
+      "t": "Peso do veículo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IsLocked": {
+      "v": 1,
+      "t": "Está bloqueado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AngleRange": {
+      "v": 1,
+      "t": "Intervalo de ângulo de {0}° a {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AngleRange": {
+      "v": 1,
+      "t": "Intervalo de ângulo: {0}° a {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MotorDrive_tip": {
+      "v": 2,
+      "t": "O acionamento do motor consome potência do motor proporcional à velocidade de giro e à massa.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsForceFraction_tip": {
+      "v": 1,
+      "t": "A fração da força que é aplicada diretamente para cima.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AdvControllerInstaspinFactor_tip": {
+      "v": 1,
+      "t": "Quando diferente de zero, os comandos do sistema de controlo avançado e do controlador do bloco giratório causam uma mudança instantânea na velocidade de rotação, em vez do efeito normal de aumentar ou diminuir a velocidade de rotação em repouso.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedDetermined_tip": {
+      "v": 1,
+      "t": "No modo de rotação, a velocidade de rotação é fixa, a menos que ative esta opção; nesse caso, será usada a velocidade definida atualmente no controlador de velocidade",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Uma subconstrução que pode girar os blocos construídos sobre ela",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToChange": {
+      "v": 1,
+      "t": "Prima <<Q>> para alterar as definições do girador",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PowerScaleIs0": {
+      "v": 1,
+      "t": "Velocidade 0, pois a escala de potência é 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReverseRotationInReverse": {
+      "v": 1,
+      "t": "Inverter o ângulo de rotação quando o veículo anda para trás",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReverseRotationInReverse_tip": {
+      "v": 1,
+      "t": "Inverte o ângulo de rotação quando o veículo está em marcha-atrás. Útil com lemes grandes.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AngleRange_tip": {
+      "v": 1,
+      "t": "Quanto o bloco giratório pode girar nos modos \"Girar até o ângulo\". Deixe de -180 a 180 para que ele dê a volta completa.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FastTurnCost": {
+      "v": 1,
+      "t": "Girar até um ângulo a mais de {0} rad/s custa {1} de potência",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SupportCost": {
+      "v": 1,
+      "t": "Sustentar o veículo custa {0} de potência ao andar, dividida entre as pernas com um pé no chão",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

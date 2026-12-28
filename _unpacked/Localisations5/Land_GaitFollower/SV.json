@@ -1,0 +1,467 @@
+{
+  "Items": {
+    "Attribute_Amplitude": {
+      "v": 1,
+      "t": "Svep {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Amplitude_tip": {
+      "v": 1,
+      "t": "Hur långt åt vardera hållet från mitten axeln svänger. Negativt spegelvänder den, som ben på andra sidan oftast vill.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Centre": {
+      "v": 1,
+      "t": "Mitt {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Centre_tip": {
+      "v": 1,
+      "t": "Vinkeln svängningen är centrerad kring: stående pose.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Channel": {
+      "v": 1,
+      "t": "Kanalnamn",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Channel_tip": {
+      "v": 1,
+      "t": "Gångcykel att följa. Måste matcha en gångartsgenerators kanalnamn.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Curve": {
+      "v": 1,
+      "t": "Kurva",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Curve_tip": {
+      "v": 1,
+      "t": "Formen som följs över cykeln. Stöd och sving för ett ben som når marken; sinus för en gungning eller en led som aldrig sätter ned foten.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Driver": {
+      "v": 1,
+      "t": "Drivs av",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Driver_tip": {
+      "v": 1,
+      "t": "Vad som avgör vart axeln pekar. Nivåkorrigering läggs ovanpå alla utom att hålla foten plan.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundClearance": {
+      "v": 1,
+      "t": "Markavstånd {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundClearance_tip": {
+      "v": 1,
+      "t": "Hur högt över marken en fot i marken ska sitta. Lite hindrar skrapning; för mycket och foten når aldrig ned.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundSeek": {
+      "v": 1,
+      "t": "Sträck mot marken {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundSeek_tip": {
+      "v": 1,
+      "t": "Grader axeln rör sig per meter som dess fot är ovanför marken. Kräver samma bennamn på foten. Sträcker bara nedåt, så använd en led som förlänger benet, oftast knät.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HeightResponse": {
+      "v": 1,
+      "t": "Håll höjd {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HeightResponse_tip": {
+      "v": 1,
+      "t": "Grader axeln rör sig per meter över markfrigången. Tecknet beror på åt vilket håll leden sträcker benet. Kräver en markfrigång på gångartsgeneratorn.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KneeForward": {
+      "v": 1,
+      "t": "Knät böjs framåt - människa, inte fågel",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KneeForward_tip": {
+      "v": 1,
+      "t": "På: ett människoknä som böjs framåt. Av: en fågels, eller en hunds bakben. Matcha hur benet är byggt. Inte samma sak som ”monterat baklänges” på knäleden, som anger åt vilket håll gångjärnet vrider sig.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegIndex": {
+      "v": 1,
+      "t": "Bennummer {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegIndex_tip": {
+      "v": 1,
+      "t": "Vilket ben axeln sitter på, räknat från ett. Bara mönstren Växelvis och Våg läser det, och då ersätter det fasen. Noll använder fasen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Bennamn",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "Vilket ben axeln hör till. Ge gripfoten nedanför samma namn så att axeln kan sträcka sig mot marken.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Phase": {
+      "v": 1,
+      "t": "Fas {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Phase_tip": {
+      "v": 1,
+      "t": "Var i cykeln axeln börjar, som bråkdel. Två växelvisa ben har 0 och 0,5.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchResponse": {
+      "v": 1,
+      "t": "Nivå fram och bak {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchResponse_tip": {
+      "v": 2,
+      "t": "Grader axeln rör sig per grad gångfordonet tippar nosen nedåt. Fram- och bakben behöver motsatta tecken. Byt tecken om det blir sämre.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Raked": {
+      "v": 1,
+      "t": "Lår byggt lutande {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Raked_tip": {
+      "v": 1,
+      "t": "Hur långt låret är byggt från ledens egen axel, i svängplanet. Noll är rakt ut. Är detta fel missar foten dit den skickas. Inställningen av benet mäter det.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reverse": {
+      "v": 1,
+      "t": "Knät är monterat baklänges",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reverse_tip": {
+      "v": 1,
+      "t": "Slå bara på om knäleden vrider sig åt motsatt håll mot vad benet behöver. För ett människoknä, använd i stället ”knät böjs framåt” på höften, annars viks benet dubbelt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RollResponse": {
+      "v": 1,
+      "t": "Nivå sida till sida {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RollResponse_tip": {
+      "v": 2,
+      "t": "Grader axeln rör sig per grad gångfordonet lutar åt vänster. Vänster och höger ben behöver motsatta tecken.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Segment": {
+      "v": 1,
+      "t": "Del av benet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Segment_tip": {
+      "v": 1,
+      "t": "Vilken del av benet axeln rör. Ställ den översta leden på höft och den under på knä, med samma bennamn.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shin": {
+      "v": 1,
+      "t": "Knä till fot {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shin_tip": {
+      "v": 1,
+      "t": "Avstånd från leden under denna ned till foten.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stance": {
+      "v": 1,
+      "t": "Stödfas {0} av cykeln",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWidth": {
+      "v": 1,
+      "t": "Spridning {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWidth_tip": {
+      "v": 2,
+      "t": "Hur långt ut från sin höft varje fot står. Negativt ställer den inåt, under gångfordonet. Bredare åt något håll lämnar mindre räckvidd för steget.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stance_tip": {
+      "v": 1,
+      "t": "Andel av cykeln benet står i marken. Ställ in gripfoten nedanför likadant.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandHeight": {
+      "v": 1,
+      "t": "Ståhöjd {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandHeight_tip": {
+      "v": 2,
+      "t": "Hur långt under leden foten i marken sitter. Avgör hur högt gångfordonet står och hur mycket räckvidd som blir kvar för ett steg.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StepHeight": {
+      "v": 1,
+      "t": "Steghöjd {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StepHeight_tip": {
+      "v": 1,
+      "t": "Hur högt foten lyfts när den svingar. Nog för att gå fri från marken, inte mer.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stride": {
+      "v": 1,
+      "t": "Steg {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stride_tip": {
+      "v": 1,
+      "t": "Hur långt foten färdas längs marken per steg. Fliken varnar om benet inte når.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Thigh": {
+      "v": 1,
+      "t": "Höft till knä {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Thigh_tip": {
+      "v": 1,
+      "t": "Avstånd från denna led till leden under. Ungefär rätt räcker.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrimLimit": {
+      "v": 1,
+      "t": "Korrigeringsgräns {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrimLimit_tip": {
+      "v": 2,
+      "t": "Mest axeln får röra sig för att korrigera gångfordonet. Håll den väl inom ledens intervall.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WideStance": {
+      "v": 1,
+      "t": "Bred ställning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WideStance_tip": {
+      "v": 2,
+      "t": "Fötterna står vid sidan av höfterna med spridningen: utåt, så benen bildar ett V, eller inåt under gångfordonet. Bara höfter med kulled.",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_Driver": {
+      "v": 1,
+      "t": "Drivs av: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_Following": {
+      "v": 1,
+      "t": "Följer ’{0}’ med fas {1}, sveper {2}° kring {3}°",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_NoDriver": {
+      "v": 1,
+      "t": "Väntar på kanalen ’{0}’ (ingen generator kör den)",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_FullStretch": {
+      "v": 1,
+      "t": "Benet är helt utsträckt, så det har inget utrymme att kliva och foten rör sig inte. Sänk ståhöjden under {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipAxisNotAcross": {
+      "v": 2,
+      "t": "Höftens axel pekar inte tvärs över gångfordonet, så benet svänger åt sidan och gångfordonet paddlar i stället för att gå. Vrid leden så att axeln pekar ut från fordonets sida. Fliken Gångart visar stegriktningen i rött tills den är rätt.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipNeedsTwoAxes": {
+      "v": 1,
+      "t": "Benet hänger från änden av ledens axel, vilket kräver två axlar för att svänga det, och ett rotationsblock har bara en. Använd en kulled, eller montera detta på sidan så att benet hänger bredvid.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipNotHanging": {
+      "v": 1,
+      "t": "Höftens ben hänger inte nedåt. Vrid leden så att den pekar ned ur skrovet, eller montera den på sidan så att benet hänger bredvid.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRange": {
+      "v": 1,
+      "t": "Benet behöver att höften lutar mellan {0} och {1} grader, men den får bara {2} till {3}, så steget blir för kort. Vidga lutningsintervallet eller korta steget.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRolled": {
+      "v": 2,
+      "t": "Höften är vriden, så benet svänger åt sidan och gångfordonet paddlar i stället för att gå. Vrid leden ett kvarts varv kring sitt skaft så att den pekar längs fordonet, eller använd reglaget för benrollning. Fliken Gångart visar stegriktningen i rött tills den är rätt.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_KneeRange": {
+      "v": 1,
+      "t": "Benet ’{0}’ behöver att knät rör sig mellan {1} och {2} grader, men det får bara {3} till {4}, så foten når inte marken. Vidga ledens intervall eller sänk steghöjden på höften.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_KneeWithNoHip": {
+      "v": 1,
+      "t": "Knät sitter på benet ’{0}’, men ingen höft har det bennamnet, så det vet inte hur mycket det ska böjas. Höften är benets översta led.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoLegName": {
+      "v": 1,
+      "t": "Leden är inställd på att placera en fot men har inget bennamn, så den står bara still. Ge den ett bennamn och använd samma namn på knät nedanför.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NothingHoldsTheNose": {
+      "v": 2,
+      "t": "Benet är bara {0}m från tyngdpunkten längs gångfordonet, för nära för att hålla uppe nosen, och dess nivå fram och bak är noll. Inget håller gångfordonets tippning, så det tippar sakta över. Ställ in ”nivå fram och bak” på höften, tryck på inställningsknappen eller sprid ut benen mer längs fordonet.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_StrideTooLong": {
+      "v": 1,
+      "t": "Benet ombeds ta ett steg på {0}m men klarar bara {1}m vid den här ståhöjden, så foten skrapar i varje ände av steget. Korta steget eller sänk ståhöjden.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_TwoHips": {
+      "v": 1,
+      "t": "Mer än en led är höft för benet ’{0}’. Bara den första används. Ge varje ben ett eget namn.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FootForward": {
+      "v": 1,
+      "t": "Fot framför {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FootForward_tip": {
+      "v": 1,
+      "t": "Hur långt framför höften foten står. Negativt är bakom. Lämnar mindre räckvidd för steget.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SpreadMeetsTheOtherSide": {
+      "v": 1,
+      "t": "Foten står så långt inåt att den når mitten av gångfordonet, där den möter foten från andra sidan. Gör spridningen mindre negativ.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke": {
+      "v": 1,
+      "t": "Höftrörelse",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke_tip": {
+      "v": 1,
+      "t": "Hur höften flyttar foten framåt och bakåt. Ställs in av gångartsgeneratorns inställningsknapp.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipSwivelRange": {
+      "v": 1,
+      "t": "Benet behöver att höften vrids mellan {0} och {1} grader, men den får bara {2} till {3}, så steget blir för kort. Vidga vridningsintervallet eller korta steget.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRollRange": {
+      "v": 1,
+      "t": "Benet behöver att höften rollar mellan {0} och {1} grader, men den får bara {2} till {3}, så steget blir för kort. Vidga rollintervallet eller korta steget.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FollowsTheKnee": {
+      "v": 1,
+      "t": "Följer knät {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FollowsTheKnee_tip": {
+      "v": 1,
+      "t": "Hur långt leden vrider sig för varje grad som knät ovanför böjs. -1 håller underbenet i linje med låret. 0 håller den stilla. 1 kröker sig med knät.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SecondKneeRange": {
+      "v": 1,
+      "t": "Benet ’{0}’ behöver att det andra knät rör sig mellan {1} och {2} grader, men det får bara {3} till {4}. Vidga ledens intervall eller sänk ’Följer knät’.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

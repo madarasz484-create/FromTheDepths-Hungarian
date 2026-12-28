@@ -1,0 +1,233 @@
+{
+  "Items": {
+    "Attribute_AvoidReversing": {
+      "v": 1,
+      "t": "Éviter de reculer",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AvoidReversing_tip": {
+      "v": 1,
+      "t": "Faire demi-tour et marcher en avant au lieu de marcher à reculons. Changer de direction coûte au marcheur quelques pas sur place. Les courts trajets se font quand même en reculant : voir « Faire demi-tour seulement pour un trajet de plus de ».",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeastWorthwhileDemand": {
+      "v": 1,
+      "t": "S'engager dans un déplacement à {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeastWorthwhileDemand_tip": {
+      "v": 1,
+      "t": "La puissance minimale à laquelle le marcheur se déplace. De faibles demandes lui font faire de petits pas lents : il piétine. Ce réglage le fait soit rester immobile, soit marcher normalement.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MostOfTheTurn": {
+      "v": 1,
+      "t": "Tourner avec au plus {0} de la demande",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MostOfTheTurn_tip": {
+      "v": 2,
+      "t": "Limite la force avec laquelle le marcheur tourne. Les virages serrés consomment l'adhérence dont il a besoin pour marcher : ce réglage en garde une partie. S'applique seulement aux marcheurs capables de pas latéraux. Les autres tournent aussi fort qu'ils le peuvent.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Repartir {0} m au-delà",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Jusqu'où le marcheur peut dériver au-delà de la distance d'immobilisation avant de se remettre à marcher. Cette marge empêche ses jambes de monter et descendre sans arrêt pendant qu'il cherche à se stabiliser.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SidestepWithin": {
+      "v": 1,
+      "t": "Marcher droit vers un but à moins de {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SidestepWithin_tip": {
+      "v": 1,
+      "t": "Dans cet angle autour de l'avant, le marcheur marche droit vers son but. Au-delà, il marche moins et fait davantage de pas latéraux, jusqu'à ce qu'un but à 90° soit atteint uniquement par pas latéraux. Sans effet sur les marcheurs incapables de pas latéraux.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Sidestepping": {
+      "v": 1,
+      "t": "Pas latéraux {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Sidestepping_tip": {
+      "v": 1,
+      "t": "Indique si le marcheur se déplace latéralement vers sa cible au lieu de se tourner d'abord vers elle.\n\n« Si les hanches le permettent » le déduit des jambes : des jambes fixées à une rotule peuvent faire des pas latéraux, des jambes fixées à une charnière ne le peuvent pas.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Rester immobile à moins de {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "À quelle distance de son point de passage le marcheur doit se trouver avant de s'arrêter et de rester immobile.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnOnTheSpot": {
+      "v": 1,
+      "t": "Tourner sur place",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnOnTheSpot_tip": {
+      "v": 1,
+      "t": "Indique si le marcheur peut tourner sur place. Désactivé, il ne tourne jamais et doit contourner en pas latéraux : les pas latéraux doivent donc être disponibles.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnsRoundBeyond": {
+      "v": 1,
+      "t": "Faire demi-tour seulement pour un trajet de plus de {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnsRoundBeyond_tip": {
+      "v": 1,
+      "t": "Avec « Éviter de reculer » activé, les trajets plus courts que cette valeur se font quand même à reculons (ou en pas latéraux), car faire demi-tour puis revenir prendrait plus de temps. Réglez sur 0 pour toujours faire demi-tour.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WalkerMovement": {
+      "v": 1,
+      "t": "Déplacement du marcheur",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WalkerMovement_desc": {
+      "v": 1,
+      "t": "Pour les marcheurs. Préfère les pas latéraux aux virages, et soit marche normalement, soit reste immobile au lieu de piétiner.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance": {
+      "v": 1,
+      "t": "Distance de verrouillage du lacet : {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance_tip": {
+      "v": 1,
+      "t": "Hors combat et au-delà de cette distance de son point de passage, le marcheur se tourne vers le point de passage et marche jusqu'à lui, au lieu d'avancer en crabe sur tout le trajet.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_FinerThanAStep": {
+      "v": 1,
+      "t": "Un cycle de marche déplace ce marcheur de {0} m : il ne peut donc pas s'arrêter plus près qu'environ {1} m. La distance d'immobilisation est inférieure, donc {1} m est utilisé à la place.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForcedSidestep": {
+      "v": 1,
+      "t": "Les pas latéraux sont réglés sur « toujours », mais ce véhicule ne peut pas effectuer de <<translation>>. Des jambes fixées à une charnière ne peuvent pas se déplacer latéralement. Réglez les pas latéraux sur « si les hanches le permettent ».",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeitherTurnNorStep": {
+      "v": 1,
+      "t": "<<Tourner sur place>> et les pas latéraux sont tous deux désactivés : ce marcheur n'a aucun moyen de se tourner vers sa cible. Autorisez l'un des deux.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_Reverse": {
+      "v": 1,
+      "t": "Cette manœuvre peut demander de <<reculer>> : soit « Éviter de reculer » est désactivé, soit le marcheur recule encore sur les courts trajets.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStationary": {
+      "v": 1,
+      "t": "<<Rester immobile sans s'écraser>> est requis, car cette manœuvre arrête net le marcheur à son arrivée.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_TurnOnTheSpot": {
+      "v": 1,
+      "t": "Cette manœuvre fait tourner le marcheur avec ses jambes, ce qui nécessite <<tourner sur place>>. Sans cela, le marcheur tournera lentement.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_TurnRateMismatch": {
+      "v": 1,
+      "t": "Les jambes de ce marcheur ne peuvent le faire tourner qu'à environ {0}° par seconde, mais ses pieds sont réglés pour demander jusqu'à {1}. L'IA ne demandera pas plus que ce que les jambes peuvent faire, mais elle aura du mal à rester face à une cible proche et rapide. Des foulées plus longues, un cycle plus rapide, plus d'<<autorité de direction>> sur le pilote de démarche ou une posture plus étroite aideront.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_DesiredRotation": {
+      "v": 1,
+      "t": "Rotation vers l'orientation demandée",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NotSidestepping": {
+      "v": 1,
+      "t": "Pas de pas latéraux.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NotTurning": {
+      "v": 1,
+      "t": "Ne tourne pas sur place. Contourne en pas latéraux à la place.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SteppingLeft": {
+      "v": 1,
+      "t": "Pas vers la gauche {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SteppingRight": {
+      "v": 1,
+      "t": "Pas vers la droite {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WaypointYawLock": {
+      "v": 1,
+      "t": "Orienté vers le point de passage (verrouillage du lacet)",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "La distance vers l'avant jusqu'au point de passage est la variable mesurée, avec une consigne de 0. Une valeur de commande NÉGATIVE est un ordre d'avancer. La propulsion avant est réduite pour les buts situés sur le côté (jusqu'à 30 % à 90°) et refusée quand « Éviter de reculer » s'applique. Elle est ensuite relevée au minimum « s'engager dans un déplacement », ou ramenée à zéro dans la distance d'immobilisation.",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeUsage": {
+      "v": 1,
+      "t": "La distance gauche/droite jusqu'au point de passage est la variable mesurée, avec une consigne de 0. Une valeur de commande POSITIVE fait un pas à droite. Hors combat, au-delà de la distance de verrouillage du lacet, elle ne fait qu'annuler la dérive latérale. Non utilisée si les hanches ne permettent pas les pas latéraux.",
+      "s": 0,
+      "d": ""
+    },
+    "String_YawUsage": {
+      "v": 1,
+      "t": "L'azimut vers la cible est la variable mesurée, avec une consigne de 0. Une valeur de commande NÉGATIVE tourne à droite. Le résultat est plafonné par « tourner avec au plus » (sauf si le marcheur ne peut pas faire de pas latéraux) et par le virage le plus rapide que ses jambes peuvent assurer.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

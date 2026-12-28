@@ -1,0 +1,221 @@
+{
+  "Items": {
+    "Attribute_FriendlyVehicle": {
+      "v": 1,
+      "t": "友军载具（ID）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FriendlyVehicle_tip": {
+      "v": 1,
+      "t": "按索引从友军载具列表中选出的一辆友军载具的信息。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TargetUniqueID": {
+      "v": 1,
+      "t": "目标索引：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TargetUniqueID_tip": {
+      "v": 1,
+      "t": "要选择的友军载具的索引（0=第1辆，1=第2辆，以此类推）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter": {
+      "v": 1,
+      "t": "名称筛选",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter_tip": {
+      "v": 1,
+      "t": "按蓝图名称筛选友军载具（使用“~”或“!”反向筛选）",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "输出按索引选定的一辆友军载具的信息（0=第1辆，1=第2辆，2=第3辆，以此类推）。使用下拉菜单选择，或连接索引输入。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_FriendlyVehicle": {
+      "v": 1,
+      "t": "友军（ID）\n索引：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueIDInput": {
+      "v": 1,
+      "t": "载具索引输入（0=第1辆，1=第2辆，以此类推。会覆盖滑块/下拉菜单的设置）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly": {
+      "v": 1,
+      "t": "是否有友军载具（0/1）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance": {
+      "v": 1,
+      "t": "到友军的距离（米）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude": {
+      "v": 1,
+      "t": "友军高度（米）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed": {
+      "v": 1,
+      "t": "友军速度（米/秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position": {
+      "v": 1,
+      "t": "友军位置（Vector3）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity": {
+      "v": 1,
+      "t": "友军速度矢量（Vector3）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing": {
+      "v": 1,
+      "t": "到友军的方位角（度）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID": {
+      "v": 1,
+      "t": "友军载具唯一ID",
+      "s": 0,
+      "d": ""
+    },
+    "Return_BlueprintName": {
+      "v": 1,
+      "t": "友军蓝图名称（文本）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoFriendly": {
+      "v": 1,
+      "t": "无友军：不适用",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter": {
+      "v": 1,
+      "t": "载具名称筛选",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter_Tip": {
+      "v": 1,
+      "t": "按蓝图名称筛选（部分匹配）。使用“~”或“!”排除。",
+      "s": 0,
+      "d": ""
+    },
+    "Dropdown_NoVehicles": {
+      "v": 1,
+      "t": "未找到友军载具",
+      "s": 0,
+      "d": ""
+    },
+    "Dropdown_NoVehicles_Tip": {
+      "v": 1,
+      "t": "没有符合筛选条件的友军载具",
+      "s": 0,
+      "d": ""
+    },
+    "Dropdown_NotInGame": {
+      "v": 1,
+      "t": "不在游戏中，无可用载具",
+      "s": 0,
+      "d": ""
+    },
+    "Dropdown_NotInGame_Tip": {
+      "v": 1,
+      "t": "进入游戏后，下拉菜单会自动填充",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly2": {
+      "v": 1,
+      "t": "有友军：是",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance2": {
+      "v": 1,
+      "t": "距离：{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude2": {
+      "v": 1,
+      "t": "高度：{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed2": {
+      "v": 1,
+      "t": "速度：{0}米/秒",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position2": {
+      "v": 1,
+      "t": "位置：({0:F0}, {1:F0}, {2:F0})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity2": {
+      "v": 1,
+      "t": "速度矢量：({0:F1}, {1:F1}, {2:F1})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing2": {
+      "v": 1,
+      "t": "方位：{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID2": {
+      "v": 1,
+      "t": "唯一ID：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Blueprint2": {
+      "v": 1,
+      "t": "蓝图：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ID": {
+      "v": 1,
+      "t": "[{0}] {1}（ID：{2}）",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ID_Tip": {
+      "v": 1,
+      "t": "选择0 {0}：{1}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

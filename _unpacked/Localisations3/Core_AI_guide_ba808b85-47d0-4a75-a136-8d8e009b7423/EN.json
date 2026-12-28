@@ -1,0 +1,395 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Learn how to build AI detection systems",
+      "s": 300,
+      "d": "Detection"
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Detection",
+      "s": 300,
+      "d": "Detection"
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_extraNote": {
+      "v": 1,
+      "t": "While detection equipment needs a mainframe to run all detections made by all of the mainframes on a vehicle are shared by all of the mainframes on a vehicle. This means if you use multiple mainframes you do not need multiple duplicate sets of detection equipment.",
+      "s": 300,
+      "d": "Step 0 extra note (name The mainframe)"
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_description": {
+      "v": 1,
+      "t": "Detection systems are AI components and require and AI connection to function... so we start by placing the AI mainframe which all of our detection equipment will belong to.",
+      "s": 300,
+      "d": "Step 0 main description (name The mainframe)"
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_extraNote": {
+      "v": 1,
+      "t": "In general terms a ship will want detection equipment facing in each direction and will want some equipment above the water (Radar,IR,Visible,Laser) and some below the water (Sonar).",
+      "s": 300,
+      "d": "Step 1 extra note (name Connections)"
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_description": {
+      "v": 1,
+      "t": "We will connect all of our equipment physics which helps us to be more covert (wireless signals can be detected by the enemy!).",
+      "s": 300,
+      "d": "Step 1 main description (name Connections)"
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_extraNote": {
+      "v": 2,
+      "t": "Components with a wide field of regard (such as this 360 degrees radar) have worse accuracy than those with smaller fields of regard (such as 90 degree equipment and \"trackers\").",
+      "s": 300,
+      "d": "Step 2 extra note (name Search radar)"
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_description": {
+      "v": 1,
+      "t": "We will start by adding a 360 search radar that, due to it's positioning, will be able to see above water targets forwards,backwards,left,right and up. It won't have very long range but it will work in most situations and only requires one component.",
+      "s": 300,
+      "d": "Step 2 main description (name Search radar)"
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_extraNote": {
+      "v": 1,
+      "t": "Visible cameras can be detected by enemy retroreflection sensors so they are less covert than IR cameras.",
+      "s": 300,
+      "d": "Step 3 extra note (name Cameras)"
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_description": {
+      "v": 1,
+      "t": "Cameras have fantastic \"bearing accuracy\" (much better than radar). They have very poor \"range accuracy\" (unlike the radar). They also detect all sorts of above water targets out to very long ranges. We add three 90 degree cameras... one pointing left, one right, one forwards.",
+      "s": 300,
+      "d": "Step 3 main description (name Cameras)"
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_extraNote": {
+      "v": 1,
+      "t": "Enemy submarines will probably also use active sonar so we could place a passive sonar instead of an active sonar and we will be able to detect their \"pings\".",
+      "s": 300,
+      "d": "Step 4 extra note (name Sonars)"
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_description": {
+      "v": 1,
+      "t": "We currently have nothing that can detect a submarine. We add a 360 degree active sonar and a 90 degree sonar to look forwards.",
+      "s": 300,
+      "d": "Step 4 main description (name Sonars)"
+    },
+    "faeb569e-73ba-4fc0-a53d-00229e23f3f9_description": {
+      "v": 1,
+      "t": "Coincidence range finders are a great alternative to visible cameras as they provide great range estimates and great bearing estimates. Let's replace some of our 90 degree cameras with coincidence range finders. ",
+      "s": 300,
+      "d": "Step 5 main description (name Range finders)"
+    },
+    "95484186-358e-497b-b481-effeabd7a788_extraNote": {
+      "v": 1,
+      "t": "All trackers can see in all directions (they are on gimbals so they can turn). Trackers, however, actually need a valid line of sight to the target to be able to track it.",
+      "s": 300,
+      "d": "Step 6 extra note (name Trackers)"
+    },
+    "95484186-358e-497b-b481-effeabd7a788_description": {
+      "v": 1,
+      "t": "There are radar, laser rangefinder, IR and visible trackers. Trackers CANNOT detect a new target but each tracker can be told to track ONE existing target and they will provide very high quality detections on that single target.",
+      "s": 300,
+      "d": "Step 6 main description (name Trackers)"
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_extraNote": {
+      "v": 1,
+      "t": "If you don't have enough processing power the detection rate of all of your equipment slows down. It will never stop because the mainframe provides two units of processing power automatically.",
+      "s": 300,
+      "d": "Step 7 extra note (name General Purpose Processing Cards)"
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_description": {
+      "v": 1,
+      "t": "For all this detection equipment we need a lot of processing power. We add General Purpose Processing cards to provide it. Each piece of detection equipment requires a different amount of processing power.",
+      "s": 300,
+      "d": "Step 7 main description (name General Purpose Processing Cards)"
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_name": {
+      "v": 1,
+      "t": "The mainframe",
+      "s": 300,
+      "d": "Step 0 (name The mainframe)"
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_name": {
+      "v": 1,
+      "t": "Connections",
+      "s": 300,
+      "d": "Step 1 (name Connections)"
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_name": {
+      "v": 1,
+      "t": "Search radar",
+      "s": 300,
+      "d": "Step 2 (name Search radar)"
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_name": {
+      "v": 1,
+      "t": "Cameras",
+      "s": 300,
+      "d": "Step 3 (name Cameras)"
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_name": {
+      "v": 1,
+      "t": "Sonars",
+      "s": 300,
+      "d": "Step 4 (name Sonars)"
+    },
+    "faeb569e-73ba-4fc0-a53d-00229e23f3f9_name": {
+      "v": 1,
+      "t": "Range finders",
+      "s": 300,
+      "d": "Step 5 (name Range finders)"
+    },
+    "95484186-358e-497b-b481-effeabd7a788_name": {
+      "v": 1,
+      "t": "Trackers",
+      "s": 300,
+      "d": "Step 6 (name Trackers)"
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_name": {
+      "v": 1,
+      "t": "General Purpose Processing Cards",
+      "s": 300,
+      "d": "Step 7 (name General Purpose Processing Cards)"
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_name": {
+      "v": 1,
+      "t": "Overview",
+      "s": 300,
+      "d": "Step 0 (name Overview)"
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_extraNote": {
+      "v": 1,
+      "t": "By default, built-in worlds have an automatic detection accuracy of 0.1, meaning that the AI is never truly blind to enemy presence. For newer players who want to build and test without needing detection, you can adjust and override the \"automatic detection accuracy\" slider in the Config tab of the Options menu.",
+      "s": 300,
+      "d": "Step 0 extra note (name Overview)"
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_description": {
+      "v": 1,
+      "t": "Detection is essential for AI designs to be able to accurately aim at enemies. There are various blocks to do this, each with their own pros and cons. Most of them require clear line of sight to function, and all of them will need to be connected to the AI in some manner. This guide will go over the basics of this system as a whole.",
+      "s": 300,
+      "d": "Step 0 main description (name Overview)"
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_name": {
+      "v": 1,
+      "t": "General Purpose Processing Card",
+      "s": 300,
+      "d": "Step 1 (name General Purpose Processing Card)"
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_extraNote": {
+      "v": 1,
+      "t": "For reference, most detection pieces use 1-3 processing power. Insufficient processing power will decrease detection rate, leading to inaccuracy. ",
+      "s": 300,
+      "d": "Step 1 extra note (name General Purpose Processing Card)"
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_description": {
+      "v": 1,
+      "t": "All forms of detection rely on \"General Purpose Processing Power\", or GPPP for short. General purpose processing cards increase this value by 1 per card and are essential to having sufficient detection options on a craft. They connect to the AI system primarily on connectors. Designs with several detection components will need a lot of processing power so prepare plenty of room for these.",
+      "s": 300,
+      "d": "Step 1 main description (name General Purpose Processing Card)"
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_name": {
+      "v": 1,
+      "t": "Visual Camera",
+      "s": 300,
+      "d": "Step 2 (name Visual Camera)"
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_extraNote": {
+      "v": 1,
+      "t": "Most active detection systems have two variants, one which only sees in front of it (90 degrees), and another that can see all around it (360 degrees). While the former is limited in its field of view, it uses less processing power and provides more accurate readings.",
+      "s": 300,
+      "d": "Step 2 extra note (name Visual Camera)"
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_description": {
+      "v": 1,
+      "t": "There are two types of detection, which are \"active\" and \"passive\". We'll review the active detection systems first that actively seek targets, starting with the visual camera. It's the most universal of the detection components, being able to detect craft on and above water based on their surface area and orientation, but cannot see underwater. It provides excellent angular bearing accuracy but poor range estimations. Visual cameras are less effective at night, and smoke can also impede their effectiveness.\n\nVisual cameras require clear line of sight, but they can still see through glass, portholes, and railings, allowing them to be better protected. They must be above water to function.\n\nVisual detection enables the \"target clusters of blocks\" option on the aim point selection card.",
+      "s": 300,
+      "d": "Step 2 main description (name Visual Camera)"
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_name": {
+      "v": 1,
+      "t": "Active Radar",
+      "s": 300,
+      "d": "Step 3 (name Active Radar)"
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_extraNote": {
+      "v": 1,
+      "t": "The radar cannot see through glass, portholes, or railings, unlike visual cameras. It must be above water to function.",
+      "s": 300,
+      "d": "Step 3 extra note (name Active Radar)"
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_description": {
+      "v": 1,
+      "t": "The active radar is another common form of detection. Just like the visual camera, it's able to detect craft on and above the water based on their surface area, but not underwater. In contrast, it provides a much better range bearing accuracy at the cost of a little angular bearing accuracy. The active radar is a great universal form of detection as it's not affected by the day/night cycle, but craft using chaff emitters can't accurately be tracked by a radar, and some materials such as alloy are harder to detect.\n\nRadar detection enables the \"target clusters of blocks\" option on the aim point selection card.",
+      "s": 300,
+      "d": "Step 3 main description (name Active Radar)"
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_name": {
+      "v": 1,
+      "t": "IR Camera",
+      "s": 300,
+      "d": "Step 4 (name IR Camera)"
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_extraNote": {
+      "v": 1,
+      "t": "Unlike visual cameras, the IR camera cannot see through glass, portholes, or railings. It must be above water to function.",
+      "s": 300,
+      "d": "Step 4 extra note (name IR Camera)"
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_description": {
+      "v": 1,
+      "t": "The IR camera is great for detecting craft using hot blocks such as jet engines. This makes it much more effective at seeing most small aircraft compared to other active detection, though any craft that barely uses engines, such as sail ships, can avoid being seen by an IR camera. It's similar to visual cameras in terms of the angular and range bearing accuracies.\n\nIR detection enables the \"target hot blocks\" option on the aim point selection card.",
+      "s": 300,
+      "d": "Step 4 main description (name IR Camera)"
+    },
+    "bd0aa0e6-5787-4de5-bd66-6e6c5b3d1cde_name": {
+      "v": 1,
+      "t": "Active Sonar",
+      "s": 300,
+      "d": "Step 5 (name Active Sonar)"
+    },
+    "bd0aa0e6-5787-4de5-bd66-6e6c5b3d1cde_description": {
+      "v": 1,
+      "t": "The active sonar uses pulses of sound to detect underwater craft such as submarines, and is one of the only forms of detection that works underwater. It has both great angular and range bearing accuracies, and is more effective at seeing larger craft with rough, metal exteriors. It requires clear line of sight and must be underwater to function.\n\nSonar detection enables the \"target clusters of blocks\" option on the aim point selection card.",
+      "s": 300,
+      "d": "Step 5 main description (name Active Sonar)"
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_name": {
+      "v": 1,
+      "t": "Rangefinder",
+      "s": 300,
+      "d": "Step 6 (name Rangefinder)"
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_extraNote": {
+      "v": 1,
+      "t": "There is both a basic and an armoured form of the rangefinder. The basic one has more connection points for other blocks while the armoured one is more durable and expensive.",
+      "s": 300,
+      "d": "Step 6 extra note (name Rangefinder)"
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_description": {
+      "v": 1,
+      "t": "The rangefinder is a large detection block featuring visual cameras on its ends. It has superb angular and range bearing accuracies which are further improved by the wider variants. Due to its shaping and restriction to only seeing forwards, it's commonly added onto gun turrets. Much like visual cameras, it requires clear line of sight but can see through glass, portholes, and railings. Only the ends of the rangefinder where the cameras are at will need this clearance.\n\nSince the rangefinder works similarly to the visual camera, it is less effective at night and is disrupted by smoke. It will not work underwater.",
+      "s": 300,
+      "d": "Step 6 main description (name Rangefinder)"
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_name": {
+      "v": 1,
+      "t": "Trackers",
+      "s": 300,
+      "d": "Step 7 (name Trackers)"
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_extraNote": {
+      "v": 1,
+      "t": "None of the trackers will work underwater.",
+      "s": 300,
+      "d": "Step 7 extra note (name Trackers)"
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_description": {
+      "v": 1,
+      "t": "Trackers rely on other detection equipment to find targets, at which point they track those targets and provide accurate detection readings on them. There are several types of trackers based on other active detection systems, each with their pros and cons.\n\nThe only standout tracker that lacks an active detection counterpart is the laser rangefinder tracker, which uses a laser to track a detected target. It can see through glass, portholes, and railings similar to visual cameras. As it uses a laser, smoke will disrupt them.",
+      "s": 300,
+      "d": "Step 7 main description (name Trackers)"
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_name": {
+      "v": 1,
+      "t": "Radar/Sonar Buoy Holder",
+      "s": 300,
+      "d": "Step 8 (name Radar/Sonar Buoy Holder)"
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_extraNote": {
+      "v": 1,
+      "t": "A craft can only deploy as many missile buoys as there are buoy holders. If you only have one radar buoy holder, you can only fire one missile with a radar buoy at a time.",
+      "s": 300,
+      "d": "Step 8 extra note (name Radar/Sonar Buoy Holder)"
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_description": {
+      "v": 1,
+      "t": "The last form of active detection is through radar and sonar buoys. These allow the use of radar/sonar buoy modules on missiles, which are deployable forms of detection. For example, a submarine, which normally can't detect aircraft due to only sonar working underwater, can deploy a radar buoy which will then float to the surface and serve as a radar, allowing the submarine to detect it. This works in the opposite way by allowing aircraft to deploy sonar buoys to detect submarines.",
+      "s": 300,
+      "d": "Step 8 main description (name Radar/Sonar Buoy Holder)"
+    },
+    "9838eb61-3094-45c1-852f-f1e5eaede4d7_name": {
+      "v": 1,
+      "t": "Retroreflection Sensor",
+      "s": 300,
+      "d": "Step 9 (name Retroreflection Sensor)"
+    },
+    "9838eb61-3094-45c1-852f-f1e5eaede4d7_description": {
+      "v": 1,
+      "t": "With the active detection systems covered, let's move onto the passive types, which are more covert in functionality and rely on finding enemies based on their own equipment and behaviour.\n\nThe retroreflection sensor uses an invisible laser to locate enemy optical components such as visual cameras (but not IR cameras) and provides detections on those craft with good accuracy. The enemy cannot see this laser, allowing stealthy detection of a craft as long as it can see their visual cameras. The retroreflection system even works through glass, portholes, and railings, but does not work underwater.",
+      "s": 300,
+      "d": "Step 9 main description (name Retroreflection Sensor)"
+    },
+    "0b69e50a-bd0e-45df-890e-2531ee3040c4_name": {
+      "v": 1,
+      "t": "Passive Radar",
+      "s": 300,
+      "d": "Step 10 (name Passive Radar)"
+    },
+    "0b69e50a-bd0e-45df-890e-2531ee3040c4_description": {
+      "v": 1,
+      "t": "The passive radar listens for enemy active radars and provides detections on those craft with fairly good overall accuracy. It also effectively detects radar seeker missiles and radar buoys for defensive systems to destroy, making it a great choice for large craft that would commonly be targets for radar missiles. It can see all around itself, so long as there's clear line of sight and it is above water.",
+      "s": 300,
+      "d": "Step 10 main description (name Passive Radar)"
+    },
+    "b79a37ad-d905-4fb8-bb00-800c07261986_name": {
+      "v": 1,
+      "t": "Passive Sonar",
+      "s": 300,
+      "d": "Step 11 (name Passive Sonar)"
+    },
+    "b79a37ad-d905-4fb8-bb00-800c07261986_description": {
+      "v": 1,
+      "t": "The passive sonar listens for sounds underwater such as opposing active sonars, propellers, and engines, and provides detections on those craft with good overall accuracy. It also effectively detects sonar-guided torpedoes and sonar buoys for defensive systems to destroy. It can see all around itself, so long as there's clear line of sight and it is underwater.",
+      "s": 300,
+      "d": "Step 11 main description (name Passive Sonar)"
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_name": {
+      "v": 1,
+      "t": "Wireless Snooper",
+      "s": 300,
+      "d": "Step 12 (name Wireless Snooper)"
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_extraNote": {
+      "v": 1,
+      "t": "The wireless snooper doesn't require line of sight and works both above and underwater, making it great to add to most craft around their AI mainframe as a last resort for detection.",
+      "s": 300,
+      "d": "Step 12 extra note (name Wireless Snooper)"
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_description": {
+      "v": 1,
+      "t": "The last of the passive types of detection is the wireless snooper. It listens for wireless transmissions from enemy craft in order to provide detections on them. This includes communication with AI transmitters/receivers, inter-vehicle transmitters (explained next), and sonar/radar buoys. The greater the distance and number of wireless activities being emitted, the better the snooper can track them. However, its angular and range bearing accuracies are rather poor, requiring other forms of detection, such as trackers, to improve those readings.",
+      "s": 300,
+      "d": "Step 12 main description (name Wireless Snooper)"
+    },
+    "1ee27a9e-46b8-4584-bfaf-11c65d2b672b_name": {
+      "v": 1,
+      "t": "Inter-vehicle Transmitter",
+      "s": 300,
+      "d": "Step 13 (name Inter-vehicle Transmitter)"
+    },
+    "1ee27a9e-46b8-4584-bfaf-11c65d2b672b_description": {
+      "v": 1,
+      "t": "With all passive and active forms of detection covered, there is still one niche block for detection systems altogether, which is the inter-vehicle transmitter. Any craft with this transmitter will share its detection data to allied craft, allowing some designs to work with no detection at all as long as other craft send detection information to them. However, the use of this transmitter will automatically allow an enemy with a wireless snooper to detect the user. ECM signal jammers can also jam the transmitter and prevent it from working at all.",
+      "s": 300,
+      "d": "Step 13 main description (name Inter-vehicle Transmitter)"
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_name": {
+      "v": 1,
+      "t": "Advanced Interface/Parameters",
+      "s": 300,
+      "d": "Step 14 (name Advanced Interface/Parameters)"
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_extraNote": {
+      "v": 1,
+      "t": "If your game configuration has the automatic detection set to 1, this interface is disabled.",
+      "s": 300,
+      "d": "Step 14 extra note (name Advanced Interface/Parameters)"
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_description": {
+      "v": 1,
+      "t": "This final page goes over advanced information about the detection interface. You can press 'Q' on a detection block to bring up a menu that allows you to see how well each detection block is seeing the targeted enemy, and you can also adjust some parameters such as speed, bearing, and range averaging times to fine tune how the AI aims based on those detections. The default parameters generally work fine so it's not recommended to adjust these settings until you are well experienced with the inner workings of detection as a whole.",
+      "s": 300,
+      "d": "Step 14 main description (name Advanced Interface/Parameters)"
+    }
+  },
+  "Language": 1
+}

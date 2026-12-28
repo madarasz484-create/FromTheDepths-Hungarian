@@ -1,0 +1,113 @@
+{
+  "Items": {
+    "Attribute_ClampHeight": {
+      "v": 1,
+      "t": "Wysokość zacisku",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClampHeight_tip": {
+      "v": 2,
+      "t": "Wysokość, na której stopa automatycznie się zaciska (przy ruchu w dół), i wysokość, na której stopa zostaje zmuszona do zwolnienia zacisku",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanClamp": {
+      "v": 1,
+      "t": "Stan zacisku",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanClamp_tip": {
+      "v": 1,
+      "t": "Czy zaciskanie jest włączone",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestLean": {
+      "v": 1,
+      "t": "Maks. prędkość przechylania {0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestLean_tip": {
+      "v": 2,
+      "t": "Jak szybko sterowanie pochyleniem i przechyleniem może przechylać pojazd. Domyślnie wolniej niż skręt, aby się nie przewrócił. Zero oznacza brak limitu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestTurn": {
+      "v": 1,
+      "t": "Maks. prędkość skrętu {0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestTurn_tip": {
+      "v": 2,
+      "t": "Jak szybko sterowanie może obracać pojazd. Przytrzymanie klawisza skrętu obraca z tą prędkością, a puszczenie zatrzymuje obrót, zamiast pozwolić mu wygasać siłą rozpędu. Zero oznacza brak limitu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GaitChannel": {
+      "v": 1,
+      "t": "Nazwa kanału",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GaitChannel_tip": {
+      "v": 1,
+      "t": "Nazwa cyklu chodu, z którym synchronizuje się stopa. Musi odpowiadać nazwie kanału w bloku generatora chodu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Przyczepność {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "Jak mocno ta stopa może pchać wzdłuż podłoża, zanim się poślizgnie, na każdy niuton ciężaru na niej. Gdy stoją wszystkie stopy, pojazd może przyspieszać z mniej więcej tyloma g. Jeden to dobra przyczepność na ziemi. Zero daje płozę, która dźwiga ciężar, ale nie może pchać.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Nazwa nogi",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "Na której nodze jest ta stopa. Musi dokładnie odpowiadać nazwie nogi w biodrze nad nią. Określa, kiedy stopa staje, i pozwala przegubom powyżej sięgać w dół, aż stopa znajdzie podłoże.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWindow": {
+      "v": 1,
+      "t": "Na podłożu od {0} do {1} cyklu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWindow_tip": {
+      "v": 1,
+      "t": "Część cyklu chodu, przez którą ta stopa jest na podłożu. Ustaw ją zgodnie z fazą podporu przegubu napędzającego tę nogę. Okno może przechodzić przez koniec cyklu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseGait": {
+      "v": 1,
+      "t": "Synchronizuj z kanałem chodu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseGait_tip": {
+      "v": 1,
+      "t": "Zaciska tylko w części cyklu chodu przypisanej tej stopie. Bez tego stopa zaciska się zawsze, gdy jest dość nisko i porusza się w dół.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

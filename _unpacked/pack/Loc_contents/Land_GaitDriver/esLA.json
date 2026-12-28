@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Marca el ritmo de un ciclo de marcha que las articulaciones y los pies pueden seguir",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Generador de marcha",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Clock": {
+      "v": 1,
+      "t": "Marca el ritmo de un ciclo de marcha y lo publica en un canal con nombre",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Followers": {
+      "v": 2,
+      "t": "Las articulaciones esféricas, los bloques giratorios y los pies de anclaje siguen ese canal con su propia fase. No hace falta protoboard",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_OnePerChannel": {
+      "v": 1,
+      "t": "Un generador por canal; los demás con el mismo nombre se ignoran",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Aim": {
+      "v": 1,
+      "t": "Patas orientadas a {0} grados de la dirección recta",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AlwaysRun": {
+      "v": 1,
+      "t": "Siempre en marcha (ignora el acelerador)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Channel": {
+      "v": 1,
+      "t": "Canal",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Drive": {
+      "v": 1,
+      "t": "Se pide: {0} adelante, {1} giro, {2} lateral",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoChannel": {
+      "v": 1,
+      "t": "<!ninguno!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Position": {
+      "v": 1,
+      "t": "Posición en el ciclo {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Rate": {
+      "v": 1,
+      "t": "Funcionando a {0} ciclos/s",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoChannel": {
+      "v": 1,
+      "t": "El controlador de marcha no tiene nombre de canal, así que nada puede seguirlo. Establece uno y usa el mismo nombre en sus articulaciones y pies.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SharedChannel": {
+      "v": 1,
+      "t": "Varios controladores de marcha usan el canal '{0}'. Solo funciona el primero; da a cada uno su propio nombre.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TwoLegsNeedGyros": {
+      "v": 1,
+      "t": "<!Necesita {0} de par para equilibrarse sobre una pata y tiene {1}!> (añade {2} giroscopios)",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_TwoLegsNeedGyros": {
+      "v": 1,
+      "t": "Un caminante de dos patas necesita {0} de par para equilibrarse sobre una pata y tiene {1}. Añade {2} giroscopios o acerca más sus pies.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SpinBlockHips": {
+      "v": 1,
+      "t": "<!{0} de {1} caderas no pueden dar pasos laterales!> (caderas de bloque giratorio)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Off": {
+      "v": 2,
+      "t": "Desactivado: parado",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQ": {
+      "v": 1,
+      "t": "Presiona <<Q>> para establecer el canal y la velocidad de marcha",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_LegsNeedPower": {
+      "v": 1,
+      "t": "El ciclo va a {0}/s con el acelerador a fondo, pero la pata más lenta solo sigue {1}/s gratis (articulación en {2}, {3}°/s). Por encima de eso sus articulaciones consumen potencia para seguir el ritmo, y se retrasan si no hay suficiente.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_PauseNeedsPower": {
+      "v": 1,
+      "t": "La pausa en cada paso hace que las patas vayan {0} veces más rápido entre pasos. La pata más lenta solo sigue {1} ciclos/s gratis (articulación en {2}). Por encima de eso sus articulaciones consumen potencia para seguir el ritmo, y se retrasan si no hay suficiente.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

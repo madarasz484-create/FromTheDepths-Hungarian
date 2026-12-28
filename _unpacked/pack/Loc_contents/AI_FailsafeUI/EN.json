@@ -1,0 +1,149 @@
+{
+  "Items": {
+    "DropDown_HoldFire": {
+      "v": 1,
+      "t": "Hold fire",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "DropDown_HoldFire_Tip": {
+      "v": 1,
+      "t": "Hold fire if we think we will hit a friendly vehicle.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "DropDown_SwitchTargets": {
+      "v": 1,
+      "t": "Switch targets",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "DropDown_SwitchTargets_Tip": {
+      "v": 1,
+      "t": "Aim at a different target if we would hit a friendly when firing at our preferred target.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Failsafe editor",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\FailsafeUi.cs"
+    },
+    "Header_ThisConstructSettings": {
+      "v": 1,
+      "t": "This construct settings",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Header_ThisConstructSettings_Tip": {
+      "v": 1,
+      "t": "Configure how the failsafe should prevent the weapon from hitting this construct.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Toggle_CheckThisConstruct": {
+      "v": 1,
+      "t": "Check this construct",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Toggle_CheckThisConstruct_Tip": {
+      "v": 1,
+      "t": "Toggle whether the failsafe should check for blocks on this vehicle that obstruct the weapon.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Bar_Range": {
+      "v": 1,
+      "t": "Range [m] {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Bar_Range_Tip": {
+      "v": 1,
+      "t": "Adjust to how far infront of the weapon it will look for obstructions.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Bar_Radius": {
+      "v": 1,
+      "t": "Radius [m] {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Bar_Radius_Tip": {
+      "v": 1,
+      "t": "Set to 0 to make the calculation take 66% less processing power. Lasers do not need a radius greater than 0.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "String_HorizontalLine": {
+      "v": 2,
+      "t": "Checks 3 rays of length {0} metres which are {1} metres apart in a horizontal line (left,center,right) to make sure it won't damage it's own vehicle when firing. Set radius to 0 to check only one ray (faster computation).",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "String_OwnVehicle": {
+      "v": 1,
+      "t": "Checks a ray of length {0} metres to make sure it won't damage it's own vehicle when firing. Adequate for lasers but cannons should use a non zero radius.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Tip_FailSafeChecks": {
+      "v": 1,
+      "t": "An explanation of how the fail safe checks whether the weapon is obstructed.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Header_ConstructsSettings": {
+      "v": 1,
+      "t": "Other constructs settings",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Header_ConstructsSettings_Tip": {
+      "v": 1,
+      "t": "Configure how the failsafe should prevent the weapon from hitting other constructs belonging to this team.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Toggle_OwnedConstructs": {
+      "v": 1,
+      "t": "Check other owned constructs",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Toggle_OwnedConstructs_Tip": {
+      "v": 1,
+      "t": "Toggle whether the failsafe should check for other vehicles on this team. This check only considers the main constructs of other vehicles, not any possible sub constructs (turrets, spinners etc).",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Bar_Margin": {
+      "v": 1,
+      "t": "Margin [m] {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Bar_Margin_Tip": {
+      "v": 2,
+      "t": "Adjust how close to friendly vehicles it is allowed to shoot. Setting this to larger values gives the failsafe some room for error and weapon inaccuracy.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Section_Failsafe": {
+      "v": 1,
+      "t": "Failsafe",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    },
+    "Section_Failsafe_Tip": {
+      "v": 1,
+      "t": "Adjust the failsafe",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Failsafe\\ControllerFailsafeTab.cs"
+    }
+  },
+  "Language": 1
+}

@@ -1,0 +1,107 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Intercepteur",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Cible les missiles et les projectiles CRAM. L'intercepteur reçoit sa cible des caméras d'alerte missile de l'IA. Lorsqu'il s'approche suffisamment de cette cible, il détone et sature la zone de minuscules fragments, pouvant détruire plusieurs projectiles ennemis proches. Les gros projectiles sont touchés par davantage de fragments.",
+      "s": 0,
+      "d": ""
+    },
+    "Target_MissileToIntercept": {
+      "v": 2,
+      "t": "Projectile à intercepter",
+      "s": 0,
+      "d": ""
+    },
+    "Param_InterceptorType": {
+      "v": 2,
+      "t": "Cible",
+      "s": 0,
+      "d": ""
+    },
+    "Param_InterceptorType_Desc": {
+      "v": 1,
+      "t": "Détermine quel type de projectiles les intercepteurs ciblent",
+      "s": 0,
+      "d": ""
+    },
+    "String_AllProjectiles": {
+      "v": 1,
+      "t": "missiles et CRAM",
+      "s": 0,
+      "d": ""
+    },
+    "String_MissilesOnly": {
+      "v": 1,
+      "t": "missiles uniquement",
+      "s": 0,
+      "d": ""
+    },
+    "String_CramsOnly": {
+      "v": 1,
+      "t": "CRAM uniquement",
+      "s": 0,
+      "d": ""
+    },
+    "String_ACiwsTargetIsUnavailable": {
+      "v": 1,
+      "t": "Le projectile cible à viser. La coordination est utilisée si aucune cible CIWS n'est disponible.",
+      "s": 0,
+      "d": ""
+    },
+    "String_AvoidOverkill": {
+      "v": 1,
+      "t": "Coordonner les intercepteurs pour éviter la surcapacité de destruction et les mauvaises cibles",
+      "s": 0,
+      "d": ""
+    },
+    "PreferCiwsControllerTarget_String": {
+      "v": 2,
+      "t": "Privilégier la cible du contrôleur CIWS au lancement (déconseillé)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage": {
+      "v": 1,
+      "t": "Compter comme dégâts entrants",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage_Desc": {
+      "v": 1,
+      "t": "Compte les dégâts que cet intercepteur infligera comme dégâts entrants sur le projectile qu'il verrouille, là où la prévention de surcapacité de destruction du CIWS peut les voir. Ils restent comptés une fois que l'intercepteur a détoné, qu'il touche ou non, et sont retirés si l'intercepteur change de cible ou est détruit avant de détoner.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Off": {
+      "v": 1,
+      "t": "désactivé",
+      "s": 0,
+      "d": ""
+    },
+    "String_On": {
+      "v": 1,
+      "t": "activé",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_InterceptorHasDamageModules": {
+      "v": 2,
+      "t": "<b><color=red>L'intercepteur n'a besoin d'aucun autre module de dégâts - seuls ses propres fragments sont tirés sur le projectile intercepté.</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage_Desc_v2": {
+      "v": 1,
+      "t": "Compte les dégâts que cet intercepteur infligera comme dégâts entrants sur le projectile qu'il verrouille, là où la prévention de surcapacité de destruction du CIWS peut les voir. Ils comptent tant que l'intercepteur vole vers le projectile, et sont retirés quand il détone, change de cible ou est détruit.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

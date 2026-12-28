@@ -1,0 +1,191 @@
+{
+  "Items": {
+    "Attribute_IdleThrust": {
+      "v": 2,
+      "t": "Dragkraft i viloläge: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleThrust_tip": {
+      "v": 1,
+      "t": "Använder så här mycket dragkraft när fordonet inte är i strid och inte är på väg mot en vägpunkt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance": {
+      "v": 2,
+      "t": "Cirkelavstånd i viloläge: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance_tip": {
+      "v": 1,
+      "t": "I viloläge cirklar fordonet på det här avståndet runt den sista vägpunkten.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Pitch": {
+      "v": 1,
+      "t": "Håller tippning 0",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchDemandOf": {
+      "v": 2,
+      "t": "Begärd tippning {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AdjustYaw": {
+      "v": 1,
+      "t": "Tippar för att justera girningen",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Pitching": {
+      "v": 1,
+      "t": "Tippar för att peka mot vägpunkten",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ReachWaypointAltitude": {
+      "v": 1,
+      "t": "Tippar för att nå vägpunktens höjd",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingUp": {
+      "v": 1,
+      "t": "{0}. Tippar upp ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingDown": {
+      "v": 1,
+      "t": "{0}. Tippar ned ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Roll": {
+      "v": 1,
+      "t": "Håller roll 0",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AchievingRollDemandOf": {
+      "v": 2,
+      "t": "Når begärd roll {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Banking": {
+      "v": 2,
+      "t": "Krängar till {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingRight": {
+      "v": 1,
+      "t": "{0}. Rollar höger ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingLeft": {
+      "v": 1,
+      "t": "{0}. Rollar vänster ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ControlPitch": {
+      "v": 1,
+      "t": "Girar för att styra tippningen",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Yawing": {
+      "v": 1,
+      "t": "Girar mot vägpunkten",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingRight": {
+      "v": 1,
+      "t": "{0}. Girar höger ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingLeft": {
+      "v": 1,
+      "t": "{0}. Girar vänster ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "String_SetPointIs": {
+      "v": 1,
+      "t": "Börvärdet är måltippningen och styrvariabeln är den aktuella tippningen. Under en krängd sväng är styrvärdet felet i girvinkel och börvärdet är 0.",
+      "s": 0,
+      "d": ""
+    },
+    "String_BringVehiclePitchControlVariable": {
+      "v": 1,
+      "t": "I en krängd sväng används den här modulen för att föra fordonets tippning (styrvariabel) till önskat börvärde. Annars används den för att föra girfelet till 0.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurRoll": {
+      "v": 1,
+      "t": "Börvärdet är en målroll. Styrvariabeln är vår roll. Styr utrustning på rollaxeln",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurAltitude": {
+      "v": 1,
+      "t": "Börvärdet är vår målhöjd och styrvariabeln är vår höjd. Utgången styr utrustning på svävningsaxeln. Utgången används också för att bestämma girmodulens tippningsbörvärde under en krängd sväng. I läget ”tippa för att nå målhöjden” matas svävningsutgången (multiplicerad med max tippning) in i tippningsregulatorn som börvärde.",
+      "s": 0,
+      "d": ""
+    },
+    "String_VehicleRolledAbove45Strafing": {
+      "v": 1,
+      "t": "När fordonet har rollat mer än 45° används förflyttning i sidled för att nå önskad höjd, genom att styra utrustning på sidledsaxeln.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Unused": {
+      "v": 1,
+      "t": "Används inte",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_CannotSitStationary": {
+      "v": 1,
+      "t": "{0} leder till krasch om fordonet inte kan <<stå still utan att krascha>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReliesOnHoverPid": {
+      "v": 1,
+      "t": "{0} är beroende av <<svävnings-PID>> och av tippningsregulatorn.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_BankingTurnsBenefit": {
+      "v": 1,
+      "t": "Krängda svängar har nytta av en bra <<svävnings-PID>> som hjälper till att styra tippningen (med girregulatorn) under svängen",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_OptionalFeatureOfThisAi": {
+      "v": 1,
+      "t": "<<höjdkontroll>> är en användbar (valfri) funktion för den här AI:n.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_InForwardMotionOnly": {
+      "v": 1,
+      "t": "Om fordonet kan <<backa>>, överväg sexaxlade manövrer eller svävningsmanövrer. Den här manövern håller dig bara i rörelse framåt.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

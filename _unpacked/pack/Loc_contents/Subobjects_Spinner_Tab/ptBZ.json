@@ -1,0 +1,149 @@
+{
+  "Items": {
+    "DropDown_Continuous": {
+      "v": 1,
+      "t": "Contínuo",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Continuous_Tip": {
+      "v": 1,
+      "t": "Gira continuamente no sentido horário (se a velocidade for positiva) a uma velocidade constante",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ContinuousReverse": {
+      "v": 1,
+      "t": "Contínuo (inverso)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ContinuousReverse_Tip": {
+      "v": 1,
+      "t": "Gira continuamente no sentido ANTI-horário (se a velocidade for positiva) a uma velocidade constante",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Rotate": {
+      "v": 1,
+      "t": "Girar até o ângulo",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Rotate_Tip": {
+      "v": 1,
+      "t": "Este modo permite um controle fino do ângulo do bloco giratório. O bloco giratório girará lentamente até alcançar esse ângulo.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RotateReverse": {
+      "v": 1,
+      "t": "Girar até o ângulo (inverso)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RotateReverse_Tip": {
+      "v": 1,
+      "t": "Este modo permite um controle fino do ângulo do bloco giratório. O bloco giratório girará lentamente até alcançar esse ângulo. Os controles para alterar o ângulo são invertidos.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Dados do girador",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Dados dos giradores",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ModeOfOperation": {
+      "v": 2,
+      "t": "Escolha o modo de operação. O bloco giratório pode apontar para um ângulo específico, girar a uma velocidade única ou girar muito rápido quando a entrada é acionada",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LockInputs": {
+      "v": 1,
+      "t": "Travar entradas",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LockInputs_Tip": {
+      "v": 1,
+      "t": "Impede alterações no ângulo e na velocidade de rotação. Você ainda poderá editá-los manualmente nas outras abas desta interface.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse": {
+      "v": 1,
+      "t": "Consumo de potência (atual / máx.)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip": {
+      "v": 1,
+      "t": "Quanto este bloco giratório está consumindo da usina de potência agora, e o máximo que poderia consumir. No modo de rotação, os primeiros {0}° por segundo de giro são gratuitos e qualquer coisa mais rápida custa potência, incluindo articulações seguindo um ciclo de caminhada. No modo contínuo, o custo vem do acionamento do motor.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TurningAt": {
+      "v": 1,
+      "t": "Girando a / máx. com potência",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TurningAt_Tip": {
+      "v": 1,
+      "t": "A velocidade com que este bloco está girando agora e a maior velocidade que poderia atingir com potência. Uma articulação que não consegue pagar pela sua velocidade é desacelerada até a velocidade gratuita, não parada. Se esses dois valores estiverem muito distantes e o consumo de potência estiver no máximo, o veículo não consegue bancar a velocidade que está pedindo.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AngleRange": {
+      "v": 1,
+      "t": "Impede o bloco giratório de girar além destes ângulos. Usado nos modos \"Girar até o ângulo\".",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip2": {
+      "v": 1,
+      "t": "Quanto este bloco giratório está consumindo da usina de potência agora, e o máximo que poderia consumir. No modo de rotação, girar até {0}° por segundo é gratuito. Mais rápido custa um valor constante, definido pelo peso que carrega e pela velocidade ajustada, não por quanto gira. No modo contínuo, o custo vem do acionamento do motor.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip3": {
+      "v": 1,
+      "t": "Quanto o acionamento do motor está consumindo da usina de potência agora, e o máximo que poderia consumir. Só o modo contínuo usa potência. Girar até um ângulo é gratuito.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FastTurnCost": {
+      "v": 1,
+      "t": "Peso: {0}. Girar até um ângulo a mais de {1} rad/s custa {2} de potência.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FastTurnCost_Tip": {
+      "v": 1,
+      "t": "Quanto mais pesada a carga, menor a velocidade em que ele gira de graça. A potência é uma quantidade fixa definida pelo peso, consumida só enquanto ele gira mais rápido que isso. Sem potência suficiente, ele desacelera em direção à velocidade gratuita.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip5": {
+      "v": 3,
+      "t": "Quanto o acionamento do motor está consumindo da usina de potência agora, e o máximo que poderia consumir. Só o modo contínuo tem acionamento do motor. O custo de giro rápido na linha acima não é contado aqui.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SupportCost": {
+      "v": 1,
+      "t": "Sustentar o veículo custa {0} de potência ao andar, dividida entre as pernas com um pé no chão.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

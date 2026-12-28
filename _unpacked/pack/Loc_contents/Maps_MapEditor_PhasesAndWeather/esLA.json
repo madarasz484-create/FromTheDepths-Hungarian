@@ -1,0 +1,911 @@
+{
+  "Items": {
+    "Button_Weather": {
+      "v": 1,
+      "t": "Clima",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Weather_Tip": {
+      "v": 1,
+      "t": "Modifica los sistemas climáticos del planeta. Ve a la pestaña de áreas para asignar las áreas del planeta a los distintos sistemas climáticos",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Phases": {
+      "v": 1,
+      "t": "Fases",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Phases_Tip": {
+      "v": 1,
+      "t": "Modifica el ciclo de día y noche del planeta.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PhaseSelect": {
+      "v": 1,
+      "t": "Selección de fase",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PhaseEditor": {
+      "v": 1,
+      "t": "Editor de fases",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PhaseTimestamp": {
+      "v": 1,
+      "t": "Hora de la fase",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PhaseTimestamp_Tip": {
+      "v": 1,
+      "t": "Es la hora de esta fase. 0 y 24 son medianoche, y 12 es mediodía.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensity": {
+      "v": 1,
+      "t": "Intensidad de los rayos de sol",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensity_Tip": {
+      "v": 1,
+      "t": "La intensidad de los rayos de sol.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensity": {
+      "v": 1,
+      "t": "Intensidad de la luz ambiental",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensity_Tip": {
+      "v": 1,
+      "t": "La intensidad de la luz solar. Básicamente controla el brillo.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudBrightnessFactor": {
+      "v": 1,
+      "t": "Factor de brillo de las nubes",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudBrightnessFactor_Tip": {
+      "v": 1,
+      "t": "El brillo de las nubes. Las nubes blancas de noche quedan algo raras, así que ponlo bajo (o a 0) por la noche.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacity": {
+      "v": 1,
+      "t": "Opacidad del agua",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacity_Tip": {
+      "v": 1,
+      "t": "La opacidad del agua. 0 significa transparente y 1 significa opaca.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectivity": {
+      "v": 1,
+      "t": "Reflectividad del agua",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectivity_Tip": {
+      "v": 1,
+      "t": "La fuerza del reflejo del cubemap sobre el agua. 0 significa sin reflejo del cubemap y 1 significa reflejo completo del cubemap.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpeedOfTime": {
+      "v": 1,
+      "t": "Velocidad del tiempo",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpeedOfTime_Tip": {
+      "v": 1,
+      "t": "Aumentar la velocidad del tiempo en tus fases nocturnas hace que la noche pase más rápido.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FogColor": {
+      "v": 1,
+      "t": "Color del horizonte y la niebla",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FogColor_Tip": {
+      "v": 1,
+      "t": "Color del horizonte y la niebla. También le afecta el clima.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_FogColor": {
+      "v": 1,
+      "t": "Color del horizonte y la niebla para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColor": {
+      "v": 1,
+      "t": "Color de los rayos de sol",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColor_Tip": {
+      "v": 1,
+      "t": "Color de los rayos de sol. ¿Quizá naranja al amanecer y al anochecer?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SunshaftColor": {
+      "v": 1,
+      "t": "Color de los rayos de sol para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor": {
+      "v": 1,
+      "t": "Color del agua",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor_Tip": {
+      "v": 1,
+      "t": "Color del agua. ¿Negra por la noche?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_WaterColor": {
+      "v": 1,
+      "t": "Color del agua para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLightColor": {
+      "v": 1,
+      "t": "Color de la luz ambiental",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLightColor_Tip": {
+      "v": 1,
+      "t": "Color de la luz solar ambiental. Probablemente es mejor dejarlo blanco, pero ¿quizá naranja al amanecer y al anochecer?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_AmbientLightColor": {
+      "v": 1,
+      "t": "Color de la luz ambiental para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisPhase": {
+      "v": 1,
+      "t": "Eliminar esta fase",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisPhase_Tip": {
+      "v": 2,
+      "t": "Elimina esta fase de forma permanente",
+      "s": 0,
+      "d": ""
+    },
+    "Area_DayNightCycle": {
+      "v": 1,
+      "t": "Ciclo de día y noche",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SelectDisplay": {
+      "v": 1,
+      "t": "Seleccionar vista",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Water": {
+      "v": 1,
+      "t": "Agua",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Water_Tip": {
+      "v": 1,
+      "t": "Muestra el color, la reflectividad y la opacidad del agua a lo largo del día.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShafts": {
+      "v": 1,
+      "t": "Rayos de sol",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShafts_Tip": {
+      "v": 1,
+      "t": "Muestra la intensidad y el color de los rayos de sol a lo largo del día",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Sun": {
+      "v": 1,
+      "t": "Sol",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Sun_Tip": {
+      "v": 1,
+      "t": "Muestra la intensidad y el color del sol a lo largo del día",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Fog": {
+      "v": 1,
+      "t": "Niebla",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Fog_Tip": {
+      "v": 1,
+      "t": "Muestra el color del horizonte y el color de la niebla a lo largo del día",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpeedOfTime": {
+      "v": 1,
+      "t": "Velocidad del tiempo",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpeedOfTime_Tip": {
+      "v": 1,
+      "t": "Muestra la velocidad del tiempo",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Legend": {
+      "v": 1,
+      "t": "Leyenda",
+      "s": 0,
+      "d": ""
+    },
+    "Label_FogColor": {
+      "v": 1,
+      "t": "Color del horizonte y la niebla",
+      "s": 0,
+      "d": ""
+    },
+    "Label_AmbientLightIntensity": {
+      "v": 1,
+      "t": "Intensidad y color de la luz ambiental",
+      "s": 0,
+      "d": ""
+    },
+    "Label_SunshaftIntensity": {
+      "v": 1,
+      "t": "Intensidad y color de los rayos de sol",
+      "s": 0,
+      "d": ""
+    },
+    "Label_WaterColor": {
+      "v": 1,
+      "t": "Color y opacidad del agua",
+      "s": 0,
+      "d": ""
+    },
+    "Label_WaterReflectivity": {
+      "v": 1,
+      "t": "<color=yellow>Reflectividad del agua</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Label_SpeedOfTime": {
+      "v": 1,
+      "t": "Velocidad del tiempo",
+      "s": 0,
+      "d": ""
+    },
+    "Area_DayNightCycleViewer": {
+      "v": 1,
+      "t": "Visor del ciclo de día y noche",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPhase": {
+      "v": 1,
+      "t": "Añadir una fase nueva en este momento",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPhase_Tip": {
+      "v": 1,
+      "t": "Añade una fase adicional en este momento del día",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor2": {
+      "v": 1,
+      "t": "Color del agua",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor2_Tip": {
+      "v": 1,
+      "t": "El color del agua en este momento",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShaft": {
+      "v": 1,
+      "t": "Rayos de sol",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShaft_Tip": {
+      "v": 1,
+      "t": "El color de los rayos de sol en este momento",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/Fog": {
+      "v": 1,
+      "t": "Horizonte / Niebla",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/Fog_Tip": {
+      "v": 1,
+      "t": "El color del horizonte y la niebla en este momento",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLight": {
+      "v": 1,
+      "t": "Luz ambiental",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLight_Tip": {
+      "v": 1,
+      "t": "El color de la luz ambiental en este momento",
+      "s": 0,
+      "d": ""
+    },
+    "Area_WeatherSelection": {
+      "v": 1,
+      "t": "Selección de clima",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewWeatherSystem": {
+      "v": 1,
+      "t": "Añadir un sistema climático nuevo",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewWeatherSystem_Tip": {
+      "v": 1,
+      "t": "Haz clic aquí para añadir un sistema climático nuevo",
+      "s": 0,
+      "d": ""
+    },
+    "area_WeatherSystemEditor": {
+      "v": 1,
+      "t": "Editor de sistemas climáticos (el clima se aplica automáticamente durante 60 segundos)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WeatherQualityMetric": {
+      "v": 1,
+      "t": "Métrica de calidad del clima",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WeatherQualityMetric_Tip": {
+      "v": 1,
+      "t": "La métrica de mal tiempo se usa cuando se ajusta la calidad del clima con el control deslizante de clima del menú de opciones. Así puedes probar todos tus climas sin viajar a todas las áreas donde se usan.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensityFactor": {
+      "v": 1,
+      "t": "Factor de intensidad de la luz ambiental",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensityFactor_Tip": {
+      "v": 2,
+      "t": "El factor de intensidad de la luz ambiental puede variar entre 0 (oscuridad total) y +10 (un desierto abrasador)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudCover": {
+      "v": 1,
+      "t": "Nubosidad",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudCover_Tip": {
+      "v": 1,
+      "t": "La nubosidad puede variar entre -5 (baja) y +5 (alta)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormCloudCover": {
+      "v": 1,
+      "t": "Nubosidad de tormenta",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormCloudCover_Tip": {
+      "v": 1,
+      "t": "La nubosidad de las nubes de tormenta. Puede variar entre -3.5(baja) y -1 (alta)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInCloudLayer": {
+      "v": 1,
+      "t": "Nivel de precipitación en la capa de nubes",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInCloudLayer_Tip": {
+      "v": 1,
+      "t": "Cuanto más bajo sea este valor, más oscura será la capa de nubes normal. Puede variar entre 0(oscura) y 2 (clara)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInStormLayer": {
+      "v": 1,
+      "t": "Nivel de precipitación en la capa de tormenta",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInStormLayer_Tip": {
+      "v": 1,
+      "t": "Cuanto más bajo sea este valor, más oscura será la capa de nubes de tormenta. Puede variar entre 0(oscura) y 2 (clara)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainParticleLevel": {
+      "v": 1,
+      "t": "Nivel de partículas de lluvia",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainParticleLevel_Tip": {
+      "v": 1,
+      "t": "Varía el número de partículas de lluvia de 0 a 2000.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainSoundFxLevel": {
+      "v": 1,
+      "t": "Nivel del efecto de sonido de lluvia",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainSoundFxLevel_Tip": {
+      "v": 1,
+      "t": "Varía el volumen del efecto de sonido de la lluvia de 0 a 1.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainParticleLevel": {
+      "v": 1,
+      "t": "Nivel de partículas de lluvia de tormenta",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainParticleLevel_Tip": {
+      "v": 1,
+      "t": "Varía el número de partículas de lluvia de tormenta de 0 a 2000.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainSoundFxLevel": {
+      "v": 1,
+      "t": "Nivel del efecto de sonido de lluvia de tormenta",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainSoundFxLevel_Tip": {
+      "v": 1,
+      "t": "Varía el volumen del efecto de sonido de la lluvia de tormenta de 0 a 1.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVariance": {
+      "v": 1,
+      "t": "Variación del resplandor",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVariance_Tip": {
+      "v": 1,
+      "t": "Aumentar la variación del resplandor hace que los bordes de las nubes brillen con intensidad. Ajustable entre 0 y 10.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVarianceStormLayer": {
+      "v": 1,
+      "t": "Variación del resplandor de la capa de tormenta",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVarianceStormLayer_Tip": {
+      "v": 1,
+      "t": "Aumentar la variación del resplandor hace que los bordes de las nubes brillen con intensidad. Ajustable entre 0 y 10.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ViewDistance": {
+      "v": 1,
+      "t": "Distancia de visión",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ViewDistance_Tip": {
+      "v": 1,
+      "t": "Cambia la distancia a la que las nubes se funden con el horizonte. Ajustable entre 0 y 10.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ScatteringRadius": {
+      "v": 1,
+      "t": "Radio de dispersión",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ScatteringRadius_Tip": {
+      "v": 1,
+      "t": "Afecta al color del cielo. Un valor de 45000 es razonable.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensityModifier": {
+      "v": 1,
+      "t": "Modificador de intensidad de los rayos de sol",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LightningFrequency": {
+      "v": 1,
+      "t": "Frecuencia de rayos",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LightningFrequency_Tip": {
+      "v": 1,
+      "t": "Cambia la frecuencia de truenos y relámpagos entre 0 (desactivados) y 100 (frecuentes)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MistLevel": {
+      "v": 1,
+      "t": "Nivel de neblina",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MistLevel_Tip": {
+      "v": 1,
+      "t": "El número de partículas de neblina.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SnowLevel": {
+      "v": 1,
+      "t": "Nivel de nieve",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SnowLevel_Tip": {
+      "v": 1,
+      "t": "El número de partículas de nieve.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectionModifier": {
+      "v": 1,
+      "t": "Modificador de reflejo del agua",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectionModifier_Tip": {
+      "v": 1,
+      "t": "Un modificador de la fuerza del reflejo sobre el agua.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FogDensity": {
+      "v": 1,
+      "t": "Densidad de la niebla",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FogDensity_Tip": {
+      "v": 1,
+      "t": "La densidad de la niebla.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveAmplitude": {
+      "v": 1,
+      "t": "Amplitud de las olas",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveAmplitude_Tip": {
+      "v": 1,
+      "t": "Cambia la altura (amplitud) de las olas entre 0 y 40 metros.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveFrequency": {
+      "v": 1,
+      "t": "Frecuencia de las olas",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveFrequency_Tip": {
+      "v": 1,
+      "t": "Cambia la frecuencia de las olas entre 0 y 4.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveWindChop": {
+      "v": 1,
+      "t": "Picado de las olas por el viento",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveWindChop_Tip": {
+      "v": 1,
+      "t": "Cambia el aspecto del viento.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSmoothness": {
+      "v": 1,
+      "t": "Suavidad de las olas",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSmoothness_Tip": {
+      "v": 1,
+      "t": "Los valores más altos muestran más detalle en las olas",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FoamThreshold": {
+      "v": 1,
+      "t": "Umbral de espuma",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FoamThreshold_Tip": {
+      "v": 1,
+      "t": "Baja el umbral por debajo del cual aparece espuma en las olas.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSpeed": {
+      "v": 1,
+      "t": "Velocidad de las olas",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSpeed_Tip": {
+      "v": 1,
+      "t": "Cambia la velocidad de las olas.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GpuOceanClarityFactor": {
+      "v": 1,
+      "t": "Factor de claridad del océano GPU",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GpuOceanClarityFactor_Tip": {
+      "v": 1,
+      "t": "Cambia el factor de claridad. Cuanto mayor sea, más profundo se podrá ver en el océano.",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Cubemap": {
+      "v": 1,
+      "t": "Nombre del cubemap",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Cubemap_Tip": {
+      "v": 1,
+      "t": "Escribe el nombre de un cubemap. Los nombres válidos son Eerie_CM, Universe_CM, Sunny[0->3]_CM.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/FogColorModifier": {
+      "v": 1,
+      "t": "Modificador de color del horizonte / niebla",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/FogColorModifier_Tip": {
+      "v": 1,
+      "t": "Este color se multiplica por el color del horizonte / niebla de la hora del día para obtener el color del horizonte / niebla que se renderiza",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_FogColor2": {
+      "v": 1,
+      "t": "Color del horizonte y la niebla para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColorModifier": {
+      "v": 1,
+      "t": "Modificador de color del agua",
+      "s": 0,
+      "d": ""
+    },
+    "ThisColorIsMultipliedIn": {
+      "v": 1,
+      "t": "Este color se multiplica por el color del agua de la hora del día para obtener el color del agua que se renderiza",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_WaterColorModifier": {
+      "v": 1,
+      "t": "Modificador de color del agua para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeepOceanColor": {
+      "v": 1,
+      "t": "Color del océano profundo",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeepOceanColor_Tip": {
+      "v": 1,
+      "t": "Este color se usa en las zonas profundas del océano. El control deslizante de intensidad ajusta la fuerza del efecto.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_DeepOceanColor": {
+      "v": 1,
+      "t": "Color del océano profundo para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColorModifier": {
+      "v": 1,
+      "t": "Modificador de color de los rayos de sol",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColorModifier_Tip": {
+      "v": 1,
+      "t": "Este color se multiplica por el color de los rayos de sol de la hora del día para obtener el color de los rayos de sol que se renderiza",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SunShaftColorModifier": {
+      "v": 1,
+      "t": "Modificador de color de los rayos de sol para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Header_CpuOcean": {
+      "v": 1,
+      "t": "Solo océano CPU",
+      "s": 0,
+      "d": ""
+    },
+    "Header_CpuOcean_Tip": {
+      "v": 1,
+      "t": "Elementos que solo afectan al océano CPU",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CpuOceanColor": {
+      "v": 1,
+      "t": "Color del océano CPU",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CpuOceanColor_Tip": {
+      "v": 1,
+      "t": "Este color se usa para el océano CPU.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_CpuOceanColor": {
+      "v": 1,
+      "t": "Color del océano CPU para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacityModifier": {
+      "v": 1,
+      "t": "Modificador de opacidad del agua",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacityModifier_Tip": {
+      "v": 1,
+      "t": "Un modificador de la opacidad del agua. 0 es totalmente transparente y los números grandes hacen el agua totalmente opaca. La fase (hora del día) también afecta a la opacidad.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Options": {
+      "v": 1,
+      "t": "Opciones",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Options_Tip": {
+      "v": 1,
+      "t": "Opciones a partir de aquí",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteWeather": {
+      "v": 1,
+      "t": "Eliminar clima",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteWeather_Tip": {
+      "v": 2,
+      "t": "Elimina este sistema climático de forma permanente",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete": {
+      "v": 1,
+      "t": "¿Eliminar {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete_Desc": {
+      "v": 1,
+      "t": "¿Seguro que quieres eliminar {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Input_SongHashTag": {
+      "v": 1,
+      "t": "Nombre de las etiquetas de canciones",
+      "s": 0,
+      "d": ""
+    },
+    "Input_SongHashTag_Tip": {
+      "v": 1,
+      "t": "Indica las etiquetas para este clima.\n\n{0}\n\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensityModifier_Tip": {
+      "v": 1,
+      "t": "Cambia la intensidad de los rayos que emanan del sol. Puedes desactivarlos por completo poniéndolo a 0 o hacerlos hasta diez veces más brillantes poniéndolo a 10. La intensidad de los rayos de sol también varía con la hora del día.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

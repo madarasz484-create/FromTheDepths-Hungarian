@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "Schweben erlauben",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "Nutzt Ausrüstung, die auf die 'Schwebeachse' hört, etwa U-Boot-Ballast oder den Auftrieb von Schwebefahrzeugen, um Tiefe oder Höhe zu halten. Stelle die gewünschte Höhe im Reiter Anpassungen ein.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdealPitch": {
+      "v": 1,
+      "t": "Idealer Trimmwinkel {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdealPitch_tip": {
+      "v": 1,
+      "t": "Der zu haltende Nickwinkel. Ist 'Nicksteuerung verwenden' an, wird er über die Nickachse erreicht. Ist es aus, nimmt das Schiff Gas weg, sobald es über diesen Winkel hinaus nickt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Wieder Fahrt aufnehmen {0}m darüber hinaus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Wie weit das Schiff über den Halteabstand hinaus treiben kann, bevor es wieder Fahrt aufnimmt. Dieser Puffer verhindert, dass es an der Grenze ständig anfährt und wieder anhält.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Ship": {
+      "v": 1,
+      "t": "Schiffsbewegung",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Ship_desc": {
+      "v": 1,
+      "t": "Für Fahrzeuge auf oder unter Wasser. Bremst bei Annäherung an den letzten Wegpunkt ab, damit es dort anhält, statt darüber hinauszuschießen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast": {
+      "v": 1,
+      "t": "Abbremsen auf den letzten {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast_tip": {
+      "v": 1,
+      "t": "Wie weit vor dem letzten Wegpunkt das Schiff abzubremsen beginnt. Seine Zielgeschwindigkeit sinkt bei der Annäherung und erreicht beim Halteabstand null.\n\nWenn dein Schiff trotzdem darüber hinausschießt, erhöhe diesen Wert. Schnelle oder schwere Schiffe brauchen mehr Platz. Setze den Wert auf 0, um mit voller Leistung bis ans Ziel zu fahren.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Position halten innerhalb von {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "Ab welcher Nähe zum letzten Wegpunkt das Schiff als angekommen gilt. Das Schiff versucht, bis dahin zum Stehen gekommen zu sein, sei bei großen Schiffen also großzügig.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePitchControls": {
+      "v": 1,
+      "t": "Nicksteuerung verwenden",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePitchControls_tip": {
+      "v": 1,
+      "t": "Nutzt Ausrüstung auf der 'Nickachse', etwa Tiefenruder oder Triebwerke, um den Trimmwinkel zu halten. Wenn aus, bestimmt der Winkel nur, wann Gas weggenommen wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "Wenn wir <<stillstehen können, ohne abzustürzen>>, brauchen wir {0} nicht (das verschwendet Treibstoff).",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "<<Schwebesteuerung>> wird für {0} benötigt",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReverseHelpsTheRunIn": {
+      "v": 1,
+      "t": "Zum Abbremsen vor einem Wegpunkt muss das Schiff <<rückwärts fahren>> können. Sonst kann es nur ohne Antrieb zum Stillstand treiben, also erhöhe {0}, um ihm mehr Platz zu geben.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SpotIsNeeded": {
+      "v": 1,
+      "t": "<<Auf der Stelle drehen>> wird für {0} benötigt, damit das Schiff beim Halten der Position das Gieren steuern kann.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Astern": {
+      "v": 1,
+      "t": "Rückwärts befohlen - fahre achteraus",
+      "s": 0,
+      "d": ""
+    },
+    "Message_HoldingStation": {
+      "v": 1,
+      "t": "Halte Position am Wegpunkt",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RunningIn": {
+      "v": 1,
+      "t": "Bremse ab: Ziel {0}m/s bei {1}m Entfernung",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Wird beim Abbremsen vor dem letzten Wegpunkt und beim Halten der Position verwendet. Der Sollwert ist eine Geschwindigkeit in m/s, die beim Halteabstand auf null sinkt, der Istwert ist unsere Vorwärtsgeschwindigkeit. Weiter entfernt wird das Gas direkt gesetzt.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverUsage": {
+      "v": 1,
+      "t": "Wird nur verwendet, wenn 'Schweben erlauben' aktiviert ist. Der Sollwert ist die Höhe des Wegpunkts (eingestellt im Reiter Anpassungen), der Istwert ist unsere Höhe. Ein Fake-Sollwert hält stattdessen eine feste Höhe über dem Meeresspiegel.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 1,
+      "t": "Ist 'Nicksteuerung verwenden' aktiviert, steuert der Nickregler die Nickachse an, um den Trimmwinkel zu halten. Ohne diese Option bestimmt der Nickwinkel nur, wie stark Gas weggenommen wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SettingOff": {
+      "v": 1,
+      "t": "Nimmt Fahrt auf: noch {0}m, noch keine Fahrt",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

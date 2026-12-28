@@ -1,0 +1,125 @@
+{
+  "Items": {
+    "Attribute_SkipMainRuleset": {
+      "v": 1,
+      "t": "조준 고정 표적에 주 규칙 세트 생략",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SkipMainRuleset_tip": {
+      "v": 1,
+      "t": "활성화하면 현재 표적에는 전용 규칙 세트만 적용됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TakeTargetAcceleration": {
+      "v": 1,
+      "t": "조준할 때 표적 가속도 고려",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TakeTargetAcceleration_tip": {
+      "v": 1,
+      "t": "항상 약간의 차이로 표적을 놓친다면 도움이 될 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAim": {
+      "v": 1,
+      "t": "대기 조준",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAim_tip": {
+      "v": 1,
+      "t": "사용 가능한 표적이 없을 때 조준할 방향입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention": {
+      "v": 1,
+      "t": "오버킬 방지",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPreventionPercent": {
+      "v": 1,
+      "t": "표적 내구도의 {0}%를 파괴하도록 사격",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPreventionPercent_tip": {
+      "v": 1,
+      "t": "표적을 오버킬/언더킬하는 옵션입니다(일부 무장 유형에서 유용할 수 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_tip": {
+      "v": 1,
+      "t": "현재 표적을 향해 날아가는 모든 발사체의 피해 합계가 표적의 내구도를 넘으면 표적을 변경합니다. (미사일 요격기에는 작동하지 않습니다)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction": {
+      "v": 1,
+      "t": "선회하는 표적의 선회 경로 예측",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction_tip": {
+      "v": 1,
+      "t": "'표적 가속도 고려'가 필요합니다. 표적의 가속도를 따라 직선으로 외삽하는 대신, 선회하는 표적이 비행 중인 호를 따라갑니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v2": {
+      "v": 1,
+      "t": "과잉 사격 방지",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v2_tip": {
+      "v": 1,
+      "t": "이 기체의 CIWS 무장이 명중 여부와 관계없이 미사일을 파괴하기에 충분한 양을 발사하면 다른 미사일로 넘어갑니다. 그 양은 슬라이더로 정합니다. 고급 포, CRAM 포, 플라즈마, 레이저가 계산되며, 미사일 요격기는 '예정 피해로 집계'이 켜져 있을 때만 계산됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v3": {
+      "v": 1,
+      "t": "과잉 사격 방지",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v3_tip": {
+      "v": 1,
+      "t": "이 기체의 CIWS 무장이 미사일을 파괴하기에 충분한 양을 발사하면 다른 미사일로 넘어갑니다. 그 양은 슬라이더로 정합니다. 그 사격이 도달했어야 할 시간이 지나도 미사일이 아직 날고 있으면 빗나간 사격은 더 이상 계산되지 않고 다시 교전합니다. 고급 포, CRAM 포, 플라즈마, 레이저가 포탑 장착 여부와 관계없이 계산되며, 미사일 요격기는 '예정 피해로 집계'이 켜져 있을 때만 계산됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillMinimumDiameter": {
+      "v": 1,
+      "t": "직경 {0} mm 미만의 발사체에는 적용하지 않음",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillMinimumDiameter_tip": {
+      "v": 1,
+      "t": "이 직경 미만의 발사체에는 과잉 사격 방지가 작동하지 않습니다. 소형 미사일은 250 mm, 중형은 500, 대형은 1000, 초대형은 2000입니다. 0이면 모든 발사체에 적용됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v4": {
+      "v": 1,
+      "t": "과잉 사격 방지",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v4_tip": {
+      "v": 1,
+      "t": "이 기체의 CIWS 무장이 미사일을 향해 날려 보낸 피해가 지금 상태의 미사일을 파괴하기에 충분하면 다른 미사일로 넘어갑니다. 그 양은 슬라이더로 정합니다. 사격은 그 포탄이 명중하거나 폭발하거나 빗나가면 더 이상 계산되지 않습니다. 고급 포, CRAM 포, 플라즈마가 포탑 장착 여부와 관계없이 계산되며, 미사일 요격기는 '예정 피해로 집계'이 켜져 있을 때만 계산됩니다. 레이저는 발사하는 즉시 명중하므로 사격을 보류하지 않습니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

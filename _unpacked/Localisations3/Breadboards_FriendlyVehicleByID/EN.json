@@ -1,0 +1,221 @@
+{
+  "Items": {
+    "Attribute_FriendlyVehicle": {
+      "v": 1,
+      "t": "Friendly Vehicle (ID)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Attribute_FriendlyVehicle_tip": {
+      "v": 1,
+      "t": "Information about a friendly vehicle selected by index in the friendly vehicles list.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Attribute_TargetUniqueID": {
+      "v": 1,
+      "t": "Target Index: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Attribute_TargetUniqueID_tip": {
+      "v": 1,
+      "t": "Index of the friendly vehicle to select (0=1st, 1=2nd, etc)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Attribute_NameFilter": {
+      "v": 1,
+      "t": "Name filter",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Attribute_NameFilter_tip": {
+      "v": 1,
+      "t": "Filter friendly vehicles by blueprint name (use ~ or ! to invert)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Outputs information about a friendly vehicle selected by index (0=1st, 1=2nd, 2=3rd, etc). Use dropdown to select or connect index input.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_FriendlyVehicle": {
+      "v": 1,
+      "t": "Friendly (ID)\nIndex:{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_UniqueIDInput": {
+      "v": 1,
+      "t": "Vehicle index input (0=1st, 1=2nd, etc. Overrides slider/dropdown)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_HasFriendly": {
+      "v": 1,
+      "t": "Has friendly vehicle (0/1)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_Distance": {
+      "v": 1,
+      "t": "Distance to friendly (m)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_Altitude": {
+      "v": 1,
+      "t": "Friendly altitude (m)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_Speed": {
+      "v": 1,
+      "t": "Friendly speed (m/s)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_Position": {
+      "v": 1,
+      "t": "Friendly position (Vector3)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_Velocity": {
+      "v": 1,
+      "t": "Friendly velocity (Vector3)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_Bearing": {
+      "v": 1,
+      "t": "Bearing angle to friendly (degrees)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_UniqueID": {
+      "v": 1,
+      "t": "Friendly vehicle UniqueID",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_BlueprintName": {
+      "v": 1,
+      "t": "Friendly blueprint name (text)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_NoFriendly": {
+      "v": 1,
+      "t": "No friendly: N/A",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Input_VehicleNameFilter": {
+      "v": 1,
+      "t": "Vehicle name filter",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Input_VehicleNameFilter_Tip": {
+      "v": 1,
+      "t": "Filter by blueprint name (partial match). Use ~ or ! to exclude.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Dropdown_NoVehicles": {
+      "v": 1,
+      "t": "No friendly vehicles found",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Dropdown_NoVehicles_Tip": {
+      "v": 1,
+      "t": "No friendly vehicles match the filter",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Dropdown_NotInGame": {
+      "v": 1,
+      "t": "Not in game - no vehicles available",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Dropdown_NotInGame_Tip": {
+      "v": 1,
+      "t": "Dropdown will populate when in game",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_HasFriendly2": {
+      "v": 1,
+      "t": "Has friendly: Yes",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_Distance2": {
+      "v": 1,
+      "t": "Distance: {0} m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_Altitude2": {
+      "v": 1,
+      "t": "Altitude: {0} m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_Speed2": {
+      "v": 1,
+      "t": "Speed: {0} m/s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_Position2": {
+      "v": 1,
+      "t": "Position: ({0:F0}, {1:F0}, {2:F0})",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_Velocity2": {
+      "v": 1,
+      "t": "Velocity: ({0:F1}, {1:F1}, {2:F1})",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_Bearing2": {
+      "v": 1,
+      "t": "Bearing: {0}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_UniqueID2": {
+      "v": 1,
+      "t": "UniqueID: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "Return_Blueprint2": {
+      "v": 1,
+      "t": "Blueprint: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "DropDown_ID": {
+      "v": 1,
+      "t": "[{0}] {1} (ID: {2})",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    },
+    "DropDown_ID_Tip": {
+      "v": 1,
+      "t": "Select 0 {0}: {1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\FriendlyVehicleByID.cs"
+    }
+  },
+  "Language": 1
+}

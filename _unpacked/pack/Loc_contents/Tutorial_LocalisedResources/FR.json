@@ -1,0 +1,557 @@
+{
+  "Items": {
+    "String_MaterialGatherer": {
+      "v": 1,
+      "t": "<<collecteur de matériaux>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaterialGatherer_NoBrackets": {
+      "v": 1,
+      "t": "collecteur de matériaux",
+      "s": 0,
+      "d": ""
+    },
+    "String_SupplyBoat": {
+      "v": 1,
+      "t": "<<navire de ravitaillement>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SupplyBoat_NoBrackets": {
+      "v": 1,
+      "t": "navire de ravitaillement",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatBoat": {
+      "v": 1,
+      "t": "<<navire de combat>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatBoat_NoBrackets": {
+      "v": 1,
+      "t": "navire de combat",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcFleet": {
+      "v": 1,
+      "t": "<<flotte de traitement>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SuppFleet": {
+      "v": 1,
+      "t": "<<flotte de ravitaillement>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatFleet": {
+      "v": 1,
+      "t": "<<flotte de combat>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SuppFleet_NoBrackets": {
+      "v": 1,
+      "t": "flotte de ravitaillement",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatFleet_NoBrackets": {
+      "v": 1,
+      "t": "flotte de combat",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcFleet_NoBrackets": {
+      "v": 1,
+      "t": "flotte de traitement",
+      "s": 0,
+      "d": ""
+    },
+    "String_Material": {
+      "v": 1,
+      "t": "matériaux",
+      "s": 0,
+      "d": ""
+    },
+    "String_Flashing": {
+      "v": 1,
+      "t": "<color=red>clignotant en rouge</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Goal": {
+      "v": 2,
+      "t": "Nous allons apprendre à déplacer des matériaux et à ravitailler nos unités. Ce tutoriel vous sera surtout utile pour préparer la campagne.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_AllOutOfPlay": {
+      "v": 1,
+      "t": "Nous ferons tout ce tutoriel avec des forces <<hors jeu>> (présentées dans le tutoriel <<Contrôle stratégique>>).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OpenFleetInterface": {
+      "v": 1,
+      "t": "Nous ferons tout depuis l'<<interface de flotte>>... ouvrons-la maintenant",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_OpenFleetInterface": {
+      "v": 1,
+      "t": "Ouvrez l'<<interface de flotte>> en appuyant sur <<{0}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CreatedFortress": {
+      "v": 2,
+      "t": "J'ai créé pour vous une forteresse de collecte de ressources. Elle porte des <<collecteurs de ressources>> alimentés par des <<moteurs à carburant>> (qui brûlent un peu de matériaux). Elle produit des <<matériaux>> lorsqu'elle se trouve dans une <<zone de ressources>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MouseOver": {
+      "v": 2,
+      "t": "Si vous survolez l'unité {0} avec la souris, vous verrez qu'elle est apparue avec <<100 matériaux>>. Ces chiffres ne changeront pas tant qu'elle n'entrera pas dans une <<zone de ressources>> pour commencer la collecte.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MoveIntoZone": {
+      "v": 1,
+      "t": "Déplaçons maintenant l'unité {0} dans la zone de ressources... J'en ai créé une pour vous juste à l'est (à gauche) de l'unité {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveIntoZone": {
+      "v": 1,
+      "t": "Déplacez l'unité {0} dans la zone de ressources (sélectionnez l'unité et faites un clic droit dans l'anneau vert de la zone de ressources).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_FuelToMaterials": {
+      "v": 2,
+      "t": "Une fois dans la zone, l'unité {0} commencera à <<brûler des matériaux>> pour <<collecter davantage de matériaux>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RefineryFleetSuffix": {
+      "v": 1,
+      "t": " (flotte)",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutFacilitiesIntoSameFleet": {
+      "v": 2,
+      "t": "Plaçons ces deux unités dans la même flotte (vous avez appris à le faire dans le <<tutoriel Contrôle stratégique>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Info_UsingSupplyGroups": {
+      "v": 2,
+      "t": "Nous le ferons grâce aux <<types de ravitaillement>>...",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ActivateResView": {
+      "v": 1,
+      "t": "Activons d'abord la <<vue des ressources>> (qui affiche de nombreuses options logistiques supplémentaires)",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_ActivateResView": {
+      "v": 1,
+      "t": "Activez la <<vue des ressources>> avec les boutons {0} ou en appuyant sur <<{1}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectForce": {
+      "v": 1,
+      "t": "Sélectionnez maintenant la force {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ProcurementLevels": {
+      "v": 1,
+      "t": "Nous allons maintenant régler les <<niveaux d'approvisionnement>>. Ce sont les quantités <<MINIMALES>> de chaque ressource que nous conserverons. Les ressources au-delà de ces niveaux peuvent être cédées à d'autres forces, mais nous n'en céderons jamais au point de descendre sous ces <<niveaux d'approvisionnement>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_KeepSmallAmountOfMats": {
+      "v": 1,
+      "t": "Réglez l'unité {0} pour ne garder qu'une petite quantité de {1} (afin qu'elle puisse en céder beaucoup à l'unité {2}) (cherchez le bouton {3}).",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectRefinery": {
+      "v": 1,
+      "t": "Sélectionnez maintenant la force {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RefineryKeepsLotsOfMats": {
+      "v": 2,
+      "t": "Réglez l'unité {0} pour garder beaucoup de {1} (cherchez le bouton {2}).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_NeedToAssign": {
+      "v": 3,
+      "t": "Les niveaux souhaités sont réglés... mais rien ne se passe... C'est parce que nous devons attribuer un <<type de ravitaillement>> à ces deux forces.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_FiveSupplyGroups": {
+      "v": 3,
+      "t": "Il existe 3 <<types de ravitaillement>> : <<Producteur>>, <<Cargo>> et <<Consommateur>>. Ce réglage détermine comment l'<<énergie>> et les <<matériaux>> sont partagés entre les véhicules.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PutBothIn1": {
+      "v": 3,
+      "t": "Attribuons maintenant un type à nos forces....",
+      "s": 0,
+      "d": ""
+    },
+    "Info_FlowOfStuff": {
+      "v": 2,
+      "t": "Vous voyez maintenant des chiffres voler à l'écran, qui représentent le flux de {0} entre ces deux forces",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GreenBubble": {
+      "v": 2,
+      "t": "Vous voyez aussi le contour d'une bulle verte qui indique les forces partageant {0}.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_DistantFleets": {
+      "v": 1,
+      "t": "Les <<groupes de ravitaillement>> sont utiles pour garder bien approvisionnées toutes les forces d'une flotte... mais comment ravitailler des flottes éloignées ?",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SpawnedBoat": {
+      "v": 2,
+      "t": "J'ai fait apparaître un navire éloigné ({0}) sans {1}, et un navire de ravitaillement ({2}) avec une grande capacité de stockage de {3}.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ForceGive": {
+      "v": 2,
+      "t": "Commençons par régler {0} sur le type <<Cargo>>. Ainsi, l'unité {1} tentera de le remplir de {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_WaitUntilFull": {
+      "v": 2,
+      "t": "Attendons maintenant que l'unité {0} soit <<pleine>> de {1}...",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_x10": {
+      "v": 1,
+      "t": "Appuyez sur le bouton <<x10>> en bas à droite de l'écran pour accélérer le temps !",
+      "s": 0,
+      "d": ""
+    },
+    "Info_WillGiveOnExcess": {
+      "v": 3,
+      "t": "{0} cédera {1} à l'unité {2} dès qu'il y aura un excédent.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_RefineryWantsLotsOfStuff": {
+      "v": 2,
+      "t": "Comme nous avons réglé l'unité {0} pour exiger de grandes quantités de {1}, cela prendra un peu de temps.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SupplyKeepsSmallAmountOfMats": {
+      "v": 1,
+      "t": "Réglez l'unité {0} pour ne garder qu'une petite quantité de {1} (afin qu'elle puisse en céder beaucoup à l'unité {2}) (cherchez le bouton {3}).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MoveSupplyFleet": {
+      "v": 1,
+      "t": "Déplaçons maintenant {0} près de {1} pour permettre le ravitaillement.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveSupplyFleet": {
+      "v": 1,
+      "t": "Ordonnez à {0} de se déplacer près de {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SetCombatProcLevels": {
+      "v": 2,
+      "t": "Réglons maintenant les <<niveaux d'approvisionnement>> de {0} pour qu'il puisse être entièrement ravitaillé par l'unité {1}. Réglons l'approvisionnement en {2} au maximum.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectCombat": {
+      "v": 1,
+      "t": "Sélectionnez {0}...",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_CombatKeepsMaxMats": {
+      "v": 1,
+      "t": "Réglez l'unité {0} pour garder un MAXIMUM de {1} (afin qu'elle soit toujours prête au combat) (cherchez le bouton {2}).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Review": {
+      "v": 3,
+      "t": "Au cours de ce tutoriel, nous avons appris à utiliser les <<types de ravitaillement>> pour partager et livrer des fournitures.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CheckFleets": {
+      "v": 1,
+      "t": "Si vous faites faire des allers-retours à {0} entre {1} et {2}, vous verrez {3} remplir et vider ses réserves (jusqu'à ce que {4} soit plein).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Completed": {
+      "v": 1,
+      "t": "Le tutoriel est terminé !",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedGatherer": {
+      "v": 1,
+      "t": "<color=red>Vous avez désélectionné {0}. Je l'ai resélectionné pour vous.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedRefinery": {
+      "v": 1,
+      "t": "<color=red>Vous avez désélectionné {0}. Je l'ai resélectionné pour vous.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedSupply": {
+      "v": 1,
+      "t": "<color=red>Vous avez désélectionné {0}. Je l'ai resélectionné pour vous.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedCombat": {
+      "v": 1,
+      "t": "<color=red>Vous avez désélectionné {0}. Je l'ai resélectionné pour vous.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_GathererLeftZone": {
+      "v": 1,
+      "t": "<color=red>Votre unité {0} a quitté la zone de ressources - je lui ai ordonné d'y retourner.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_OpenFleetInterface_Completed": {
+      "v": 1,
+      "t": "Bien joué, vous avez ouvert l'interface de flotte en appuyant sur {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaterialFleetSuffix": {
+      "v": 1,
+      "t": " (flotte)",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveIntoZone_Completed": {
+      "v": 1,
+      "t": "Bien joué, {0} est maintenant dans la zone de ressources",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutFacilitiesIntoSameFleet_Completed": {
+      "v": 1,
+      "t": "Bien joué, le <<collecteur de matériaux>> et la <<raffinerie>> sont dans la même flotte",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RenameFleet": {
+      "v": 2,
+      "t": "Renommons maintenant la flotte en « {0} » en appuyant sur le bouton {1} et en saisissant le nouveau nom...",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RenameFleet_Completed": {
+      "v": 2,
+      "t": "Bien joué - la flotte s'appelle « {0} »",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_ActivateResView_Completed": {
+      "v": 1,
+      "t": "Bien joué, <<vue des ressources>> activée",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectForce_Completed": {
+      "v": 1,
+      "t": "Bien joué - gardez {0} sélectionné jusqu'à nouvel ordre",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_KeepSmallAmountOfMats_Completed": {
+      "v": 1,
+      "t": "Bien joué - l'unité {0} est maintenant libre de céder une grande partie de ses {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectRefinery_Completed": {
+      "v": 1,
+      "t": "Bien joué - gardez {0} sélectionné jusqu'à nouvel ordre",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RefineryKeepsLotsOfMats_Completed": {
+      "v": 2,
+      "t": "Bien joué - l'unité {0} acceptera beaucoup de {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectSupplyForce_Completed": {
+      "v": 1,
+      "t": "Bien joué - la force {0} est sélectionnée",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_x10_Completed": {
+      "v": 1,
+      "t": "Bien joué, la vitesse est maintenant x10",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SupplyKeepsSmallAmountOfMats_Completed": {
+      "v": 1,
+      "t": "Bien joué - l'unité {0} est maintenant libre de céder une grande partie de ses {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveSupplyFleet_Completed": {
+      "v": 1,
+      "t": "Bien joué - ordre donné !",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectCombat_Completed": {
+      "v": 1,
+      "t": "Bien joué, {0} est sélectionné. Gardez-le sélectionné pendant le reste du tutoriel.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_CombatKeepsMaxMats_Completed": {
+      "v": 2,
+      "t": "Bien joué - l'unité {0} va maintenant faire le plein de {1}, prête pour les réparations au combat, les munitions des armes et l'alimentation des moteurs.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Guard": {
+      "v": 1,
+      "t": "<<navire de garde>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Guard_NoBrackets": {
+      "v": 1,
+      "t": "navire de garde",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Guard": {
+      "v": 1,
+      "t": "Nous devrons <<défendre>> {0} pour survivre. Je vais créer un véhicule de garde pour vous.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GuardCreated": {
+      "v": 1,
+      "t": "D'accord - un garde a été créé pour vous",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutHarvesterInCreator": {
+      "v": 2,
+      "t": "Réglez {0} sur le type <<Producteur>> en le sélectionnant puis en cliquant sur le bouton {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutHarvesterInCreator_Completed": {
+      "v": 1,
+      "t": "Bien joué - {0} est marqué comme <<Producteur>>",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutGuardInUser": {
+      "v": 2,
+      "t": "Réglez {0} sur le type <<Consommateur>> en le sélectionnant puis en cliquant sur le bouton {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutGuardInUser_Completed": {
+      "v": 1,
+      "t": "Bien joué - {0} est marqué comme <<Consommateur>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutSupplyInCargo": {
+      "v": 2,
+      "t": "Réglez {0} sur le type <<Cargo>> en appuyant sur le bouton {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutSupplyInCargo_Completed": {
+      "v": 1,
+      "t": "Bien joué - {0} est marqué comme <<Cargo>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CombatExplanation": {
+      "v": 2,
+      "t": "Passons maintenant l'unité {0} en type <<Consommateur>> pour que l'unité {1} lui fournisse beaucoup de {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutCombatInUser": {
+      "v": 2,
+      "t": "Réglez {0} sur le type <<Consommateur>> en appuyant sur le bouton {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutCombatInUser_Completed": {
+      "v": 1,
+      "t": "Bien joué - {0} est marqué comme <<Consommateur>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectSupplyForce": {
+      "v": 1,
+      "t": "Sélectionnez la force {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GiveRefineryMats_v2": {
+      "v": 1,
+      "t": "Notre objectif est que l'unité {0} cède {1} à l'unité {2}.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SetProcLevelsToMin": {
+      "v": 2,
+      "t": "En attendant, configurons les <<niveaux d'approvisionnement>> de l'unité {0}. Nous voulons régler les <<niveaux d'approvisionnement>> au strict minimum pour que la plupart des fournitures soient cédées à l'unité {1} que nous ravitaillons.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

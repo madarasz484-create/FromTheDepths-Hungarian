@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Attribute_Circle": {
+      "v": 1,
+      "t": "Circle",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_Circle_desc": {
+      "v": 1,
+      "t": "Circle around the enemy at a given distance",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_MaxRoll": {
+      "v": 2,
+      "t": "Max roll to target: {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_MaxRoll_tip": {
+      "v": 1,
+      "t": "Minimum/maximum angle the craft will roll at to point the side at the target.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_Roll": {
+      "v": 2,
+      "t": "Roll to target within azimuth: {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_Roll_tip": {
+      "v": 1,
+      "t": "Only roll to match the target when the yaw angle is within this angle from being perpendicular. Rolling into turns is disabled in this range if to roll to target is > 0°.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_MinimumApproachAngle": {
+      "v": 2,
+      "t": "Minimum approach angle: {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_MinimumApproachAngle_tip": {
+      "v": 2,
+      "t": "When approaching enemies always keep them at least at this angle from the nose. Helps in avoiding incoming projectiles. Anything above 90° counts as 90°.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Upwards evasion altitude offset: {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "When not 0 the vehicle will go upwards at full output until it gets to combat altitude + this value, then switches to downwards movement.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_EvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Downwards evasion altitude offset: {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_EvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "When not 0 the vehicle will go downwards at full output until it gets to combat altitude + this value, then switches to upwards movement.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_Evasion": {
+      "v": 2,
+      "t": "Evasion within azimuth: {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_Evasion_tip": {
+      "v": 1,
+      "t": "Only use evasion when we are within this angle to being at 90° to the target",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_PreferredSide": {
+      "v": 1,
+      "t": "Preferred side",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "String_CircleAtDistance": {
+      "v": 1,
+      "t": "Circle at distance",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Issue_IsNeeded": {
+      "v": 2,
+      "t": "<<Altitude control>> is needed to use the evasion system",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_MaximumRetreatAngle": {
+      "v": 1,
+      "t": "Maximum retreat angle: {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_MaximumRetreatAngle_tip": {
+      "v": 2,
+      "t": "When opening the range back out, never turn further than this from the target. 90° won't open the range at all and 180° runs straight away. 0 uses the minimum approach angle. Anything else below 90° counts as 90°.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_HullComShift": {
+      "v": 1,
+      "t": "Switch side when the hull's centre of mass is over {0}m to one side",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    },
+    "Attribute_HullComShift_tip": {
+      "v": 1,
+      "t": "A side that loses blocks gets lighter, so the centre of mass moves away from it. Past this distance the vehicle turns its other side to the enemy, to spread the damage. 0 is off. Not used when only one side is allowed. Sub objects are not counted.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourCircleAtDistance.cs"
+    }
+  },
+  "Language": 1
+}

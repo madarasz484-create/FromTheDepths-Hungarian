@@ -1,0 +1,119 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Patas, ciclos de marcha y las articulaciones que los forman",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Caminantes",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Sistemas",
+      "s": 0,
+      "d": ""
+    },
+    "9f1c0a52-4d3b-4e17-8a26-1b7c05d9e340_header": {
+      "v": 1,
+      "t": "De qué está hecho un caminante",
+      "s": 0,
+      "d": ""
+    },
+    "9f1c0a52-4d3b-4e17-8a26-1b7c05d9e340_paragraph": {
+      "v": 2,
+      "t": "Un caminante es un <<controlador de marcha>> y unas patas. El controlador lleva un reloj en un canal con nombre, y cada articulación y cada pie de ese canal lo sigue con su propia fase. Dos patas separadas medio ciclo son un paso. No hace falta ninguna placa de pruebas.\n\nUna pata es una articulación para la cadera, normalmente una segunda para la rodilla, a menudo una tercera para el tobillo, y un <<pie de anclaje>> abajo para agarrarse al suelo. Para caminar solo hacen falta la cadera y la rodilla. Qué articulación usar para la cadera depende de cómo cuelgue la pata: consulta la siguiente sección.\n\n<<No hace falta cablear nada para moverlo.>> Mantén adelante para caminar, atrás para caminar hacia atrás, y suelta para detenerte. La IA puede manejarlo de la misma forma. Mientras construyes, marca <<ejecutar siempre>> en el controlador para ver el ciclo sin manejar nada.",
+      "s": 0,
+      "d": ""
+    },
+    "2b8e6d14-77af-42c0-9c58-3ea1d0b95f76_header": {
+      "v": 1,
+      "t": "¿En qué sentido van las articulaciones?",
+      "s": 0,
+      "d": ""
+    },
+    "2b8e6d14-77af-42c0-9c58-3ea1d0b95f76_paragraph": {
+      "v": 2,
+      "t": "Hay dos formas de colgar una pata de una articulación. El juego deduce cuál has construido, y el modo construcción te avisa si te has quedado entre las dos.\n\n<<Colgando junto al eje.>> Fija la articulación de lado, de modo que su eje salga por el costado del vehículo y la pata cuelgue junto a él como una puerta de su bisagra. Girar la articulación es el paso, así que sirve un simple <<bloque giratorio>>. El eje debe quedar transversal al caminante: si apunta de proa a popa, la pata oscila hacia el lado y el caminante chapotea.\n\n<<Colgando del extremo del eje.>> Da la vuelta a la articulación para que su vástago apunte hacia abajo y construye la pata a lo largo de él. Ahora girar la articulación solo hace rotar la pata sobre su propia longitud, así que el paso necesita un segundo eje: usa una <<rótula>>. El vástago tiene que apuntar hacia abajo, porque la altura de pie se mide a lo largo de él. La articulación tiene que mirar a lo largo del vehículo, porque ese es el plano en el que oscila la pata. Gírala un cuarto de vuelta y la pata oscilará hacia el lado.\n\nMirar hacia delante o hacia atrás no cambia nada, y una cadera no tiene interruptor de inversión. Una articulación algo descuadrada se puede corregir con el control deslizante de alabeo de la pata en la pestaña Marcha.\n\nUna <<rodilla>> es más sencilla. Si la pata se dobla hacia el lado equivocado, activa <<invertir>>. Si la articulación queda en ángulo con la pata recta, corrígelo con <<centrar>>.",
+      "s": 0,
+      "d": ""
+    },
+    "60d4a7fb-1e95-4f38-b0c7-8d2569ae31c4_header": {
+      "v": 1,
+      "t": "¿Qué bloque usar para la cadera?",
+      "s": 0,
+      "d": ""
+    },
+    "60d4a7fb-1e95-4f38-b0c7-8d2569ae31c4_paragraph": {
+      "v": 2,
+      "t": "Depende solo de cómo cuelgue la pata.\n\nUna pata que cuelga junto a la articulación se balancea con el giro de esta, así que un <<bloque giratorio>> es una buena cadera.\n\nUna pata que cuelga del extremo del eje necesita una <<rótula>>. Un eje balancea la pata y el otro mantiene quieto su alabeo, porque la rodilla, el tobillo y el pie giran todos con ese alabeo. El giro se mantiene donde lo ajustes y no se mueve con el ciclo. Configurar cualquiera de los ejes de una rótula como cadera configura también el otro.\n\nUn <<tobillo>> sigue la misma división. Colgando junto a su eje, mantiene el pie plano deshaciendo el giro de las articulaciones de encima. En el extremo de un eje es una <<rótula>> orientada al suelo, y además puede apoyar el pie plano en una pendiente.",
+      "s": 0,
+      "d": ""
+    },
+    "a37f2c08-5b61-4d92-8e70-c419af6d8b25_header": {
+      "v": 1,
+      "t": "Configurar una pata",
+      "s": 0,
+      "d": ""
+    },
+    "a37f2c08-5b61-4d92-8e70-c419af6d8b25_paragraph": {
+      "v": 2,
+      "t": "En la cadera, abre <<Marcha>> y elige <<dónde tiene que estar el pie>> y luego <<cadera>>. Ponle nombre a la pata. Escribe la longitud del muslo y de la espinilla, a qué altura debe estar el caminante, qué longitud de zancada quieres y cuánto levantar el pie.\n\nEn la rodilla, elige <<dónde tiene que estar el pie>> y <<rodilla>>, y dale el mismo nombre de pata. No necesita nada más: la cadera calcula cuánto se dobla.\n\nEn el tobillo, elige <<mantener el pie nivelado>>. Móntalo mirando hacia abajo desde la parte inferior de la espinilla, con el pie debajo, en el mismo sentido que las demás articulaciones de la pata. Anula la inclinación de las articulaciones de encima para que el pie quede plano. Esto requiere los dos ejes de la articulación, así que configurar uno configura también el otro.\n\nEn una pendiente lateral pronunciada el pie queda plano, pero acaba apuntando de través al caminante. De proa a popa es exacto.\n\nEn el pie, activa <<sincronizar con un canal de marcha>>, dale el mismo canal y el mismo <<nombre de pata>> que la cadera, y ajusta su ventana de apoyo para que coincida con la fracción de apoyo de la cadera. Sin el nombre de pata, todos los pies se anclan y se levantan en el mismo instante y el caminante no puede dar un paso.",
+      "s": 0,
+      "d": ""
+    },
+    "7c4e1a90-63bd-4f52-9de8-2a0f5c81b743_header": {
+      "v": 1,
+      "t": "Giro",
+      "s": 0,
+      "d": ""
+    },
+    "7c4e1a90-63bd-4f52-9de8-2a0f5c81b743_paragraph": {
+      "v": 2,
+      "t": "Un caminante gira con las patas. Al girar, las patas del interior del giro acortan su zancada mientras las del exterior la mantienen.\n\n<<Girar con las patas>> en el controlador indica cuánto. Con un medio, las patas interiores marcan el paso en el sitio y el caminante gira en torno a ellas. Con uno, caminan hacia atrás y gira sobre sí mismo. Con cero, las patas dan zancadas iguales y gira solo con sus <<pies de anclaje>>.\n\nLa zancada solo se acorta, nunca se alarga. Una pata en la línea central no participa en el giro.",
+      "s": 0,
+      "d": ""
+    },
+    "c58b1e73-9042-4a6d-bf31-72e0d4a95c68_header": {
+      "v": 1,
+      "t": "Obsérvalo antes de pilotarlo",
+      "s": 0,
+      "d": ""
+    },
+    "c58b1e73-9042-4a6d-bf31-72e0d4a95c68_paragraph": {
+      "v": 2,
+      "t": "Mientras la pestaña <<Marcha>> está abierta, la pata se dibuja en el mundo a tamaño real.\n\nLa <<línea azul>> es el vástago: la dirección de la pata. Los <<trazos naranjas>> muestran la dirección en que el pie avanza. El <<bucle>> es la trayectoria que trazará el pie, y la <<cruz magenta>> es dónde está el pie en el ciclo ahora.\n\nHay dos cosas que se ponen en <<rojo>>. Un bucle rojo significa que la pata es demasiado corta para llegar a esa parte, así que el pie se quedará corto y arrastrará. Los trazos rojos significan que la articulación está girada y la pata oscilaría hacia el lado. Corrige ambas antes de construir más patas iguales.",
+      "s": 0,
+      "d": ""
+    },
+    "e2917d4a-b358-4c06-9d71-05af8362ce19_header": {
+      "v": 1,
+      "t": "Más de dos patas",
+      "s": 0,
+      "d": ""
+    },
+    "e2917d4a-b358-4c06-9d71-05af8362ce19_paragraph": {
+      "v": 2,
+      "t": "Ajusta el número de patas en el controlador y elige un patrón; luego numera cada pata en su cadera. <<Alterno>> pone las patas impares a medio ciclo de las pares: un paso de dos patas o un trote de cuatro. <<Onda>> reparte las patas por igual a lo largo del ciclo, para seis u ocho patas.\n\nCon un patrón elegido, la fase se calcula a partir del número de pata, así que no tienes que escribir una fase en cada articulación.",
+      "s": 0,
+      "d": ""
+    },
+    "7d0a63c5-4e18-49bf-a2c9-1b6e57d0842f_header": {
+      "v": 1,
+      "t": "Cuando no camina",
+      "s": 0,
+      "d": ""
+    },
+    "7d0a63c5-4e18-49bf-a2c9-1b6e57d0842f_paragraph": {
+      "v": 2,
+      "t": "Si no se mueve nada, mira primero el controlador. El ciclo solo avanza cuando se maneja el caminante, así que sin acelerador se queda quieto. Activa <<ejecutar siempre>> mientras construyes. La pestaña del controlador muestra la posición del ciclo y lista todos los ejes que lo siguen, con la fase de cada uno y si está apoyado u oscilando. Dos patas que deberían alternarse mostrarán la misma fase si están mal configuradas.\n\nSi se mueve mal, el modo construcción avisa de la mayoría de los errores: una pata sin nombre, una rodilla cuya pata no tiene cadera, dos caderas en la misma pata, una cadera en un bloque que no puede serlo, una cadera girada de modo que su pata oscila hacia el lado, una cadera cuya pata no cuelga hacia abajo, una zancada más larga de lo que alcanza la pata, un caminante de pie totalmente estirado.\n\nSi las patas se mueven pero el caminante no avanza, mira los pies. Se agarran al suelo mientras la pata barre hacia atrás, y cada pie necesita el nombre de pata de la cadera que tiene encima para pasarse el relevo de una pata a la siguiente. Un pie sin él se marca en el modo construcción.\n\nSi camina pero se tambalea, revisa los ajustes de <<nivelación>> de las articulaciones. Corrigen el ciclo para mantener el caminante horizontal y a su altura de marcha.\n\n<<Camina, pero se inclina cada vez más.>> Una pata situada bajo el centro del caminante no puede sostener su cabeceo. Con las patas una al lado de otra, el caminante solo puede mantener su cabeceo moviendo los pies de proa a popa al dar pasos. Eso es lo que hace <<nivelar de proa a popa>> en la cadera. El botón de configuración lo ajusta por ti, y el modo construcción avisa si nada sostiene el cabeceo. Para quedarse quieto en una pendiente, reparte las patas a lo largo del vehículo: el botón de configuración indica cuánto cabeceo puede sostener cada pata, apoyada y dando pasos.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

@@ -1,0 +1,113 @@
+{
+  "Items": {
+    "Attribute_ClampHeight": {
+      "v": 1,
+      "t": "Låshöjd",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClampHeight_tip": {
+      "v": 2,
+      "t": "Höjden där foten automatiskt låser fast (på väg nedåt) och höjden där foten tvingas släppa sitt fäste",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanClamp": {
+      "v": 1,
+      "t": "Fastlåsning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanClamp_tip": {
+      "v": 1,
+      "t": "Om fastlåsning är aktiverad",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestLean": {
+      "v": 1,
+      "t": "Snabbaste lutning {0} grader/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestLean_tip": {
+      "v": 2,
+      "t": "Hur snabbt reglagen för tippning och roll får luta fordonet. Som standard långsammare än svängning, så att det inte välter. Noll betyder ingen gräns.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestTurn": {
+      "v": 1,
+      "t": "Snabbaste svängning {0} grader/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestTurn_tip": {
+      "v": 2,
+      "t": "Hur snabbt reglagen får svänga fordonet. Håller du ned svängtangenten svänger det i den här takten, och släpper du den stoppas svängen i stället för att fortsätta av farten. Noll betyder ingen gräns.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GaitChannel": {
+      "v": 1,
+      "t": "Kanalnamn",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GaitChannel_tip": {
+      "v": 1,
+      "t": "Namnet på gångcykeln som foten tidsstyrs mot. Måste matcha kanalnamnet på ett gångartsgeneratorblock.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Grepp {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "Hur hårt foten kan trycka längs marken innan den slirar, per newton vikt på den. Med alla fötter nedsatta kan fordonet accelerera med ungefär så många g. Ett är bra grepp på jord. Noll ger en mede som bär vikt men inte kan trycka.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Bennamn",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "Vilket ben foten sitter på. Måste exakt matcha bennamnet på höften ovanför. Det avgör när foten sätts ned och låter lederna ovanför sträcka sig nedåt tills foten hittar marken.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWindow": {
+      "v": 1,
+      "t": "Nedsatt från {0} till {1} av cykeln",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWindow_tip": {
+      "v": 1,
+      "t": "Den del av gångcykeln som foten står på marken. Ställ in den så att den matchar stödfasen för leden som driver benet. Fönstret får sträcka sig förbi cykelns slut.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseGait": {
+      "v": 1,
+      "t": "Tidsstyr mot gångartskanal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseGait_tip": {
+      "v": 1,
+      "t": "Lås bara fast under fotens del av gångcykeln. Utan detta låser foten fast så fort den är tillräckligt lågt och rör sig nedåt.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

@@ -1,0 +1,149 @@
+{
+  "Items": {
+    "DropDown_Continuous": {
+      "v": 1,
+      "t": "Ciągły",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Continuous_Tip": {
+      "v": 1,
+      "t": "Obraca się w sposób ciągły zgodnie z ruchem wskazówek zegara (jeśli prędkość jest dodatnia) ze stałą prędkością",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ContinuousReverse": {
+      "v": 1,
+      "t": "Ciągły (odwrócony)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ContinuousReverse_Tip": {
+      "v": 1,
+      "t": "Obraca się w sposób ciągły PRZECIWNIE do ruchu wskazówek zegara (jeśli prędkość jest dodatnia) ze stałą prędkością",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Rotate": {
+      "v": 1,
+      "t": "Obrót do kąta",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Rotate_Tip": {
+      "v": 1,
+      "t": "Ten tryb pozwala precyzyjnie sterować kątem bloku obrotowego. Blok obrotowy będzie się powoli obracał, aż osiągnie ten kąt.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RotateReverse": {
+      "v": 1,
+      "t": "Obrót do kąta (odwrócony)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RotateReverse_Tip": {
+      "v": 1,
+      "t": "Ten tryb pozwala precyzyjnie sterować kątem bloku obrotowego. Blok obrotowy będzie się powoli obracał, aż osiągnie ten kąt. Sterowanie zmianą kąta jest odwrócone.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Dane bloku obrotowego",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Dane bloków obrotowych",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ModeOfOperation": {
+      "v": 2,
+      "t": "Wybierz tryb pracy. Blok obrotowy może ustawić się pod określonym kątem, obracać się ze stałą prędkością lub obracać się bardzo szybko po wyzwoleniu wejścia",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LockInputs": {
+      "v": 1,
+      "t": "Zablokuj wejścia",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LockInputs_Tip": {
+      "v": 1,
+      "t": "Blokuje zmiany kąta i prędkości obrotu. Nadal możesz je ręcznie edytować na innych zakładkach tego okna.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse": {
+      "v": 1,
+      "t": "Zużycie mocy (teraz / maks.)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip": {
+      "v": 1,
+      "t": "Ile mocy ten blok obrotowy pobiera teraz z układu napędowego i ile maksymalnie mógłby pobrać. W trybie obrotu do kąta pierwsze {0}° obrotu na sekundę są darmowe, a szybszy obrót kosztuje moc, także w przegubach podążających za cyklem chodu. W trybie ciągłym koszt wynika z napędu silnikowego.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TurningAt": {
+      "v": 1,
+      "t": "Obrót teraz / maks. z mocą",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TurningAt_Tip": {
+      "v": 1,
+      "t": "Jak szybko ten blok obraca się teraz i jak szybko mógłby się obracać z mocą. Przegub, który nie może opłacić swojej prędkości, zwalnia do prędkości darmowej, ale się nie zatrzymuje. Jeśli te dwie wartości bardzo się różnią, a zużycie mocy jest maksymalne, pojazdu nie stać na żądaną prędkość.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AngleRange": {
+      "v": 1,
+      "t": "Nie pozwala blokowi obrotowemu obrócić się poza te kąty. Działa w trybach „Obrót do kąta”.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip2": {
+      "v": 1,
+      "t": "Ile mocy ten blok obrotowy pobiera teraz z układu napędowego i ile maksymalnie mógłby pobrać. W trybie obrotu do kąta obrót do {0}° na sekundę jest darmowy. Szybszy kosztuje stałą ilość mocy, zależną od dźwiganej masy i ustawionej prędkości, a nie od tego, jak daleko się obraca. W trybie ciągłym koszt wynika z napędu silnikowego.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip3": {
+      "v": 1,
+      "t": "Ile mocy napęd silnikowy pobiera teraz z układu napędowego i ile maksymalnie mógłby pobrać. Tylko tryb ciągły zużywa moc. Obrót do kąta jest darmowy.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FastTurnCost": {
+      "v": 1,
+      "t": "Masa: {0}. Obrót do kąta szybciej niż {1} rad/s kosztuje {2} mocy.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FastTurnCost_Tip": {
+      "v": 1,
+      "t": "Im cięższy ładunek, tym niższa prędkość, z jaką obraca się za darmo. Moc to stała ilość zależna od masy, pobierana tylko wtedy, gdy obraca się szybciej. Gdy mocy brakuje, zwalnia w stronę darmowej prędkości.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip5": {
+      "v": 3,
+      "t": "Ile mocy silników pobiera teraz napęd silnikowy i ile maksymalnie mógłby pobrać. Tylko tryb ciągły ma napęd silnikowy. Koszt szybkiego obrotu podany w wierszu powyżej nie jest tu wliczany.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SupportCost": {
+      "v": 1,
+      "t": "Podtrzymywanie pojazdu podczas chodu kosztuje {0} mocy, rozdzielanej między nogi stojące na ziemi.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

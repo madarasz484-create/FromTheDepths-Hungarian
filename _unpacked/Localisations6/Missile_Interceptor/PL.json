@@ -1,0 +1,107 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Głowica przechwytująca",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Atakuje rakiety i pociski CRAM. Pocisk przechwytujący otrzymuje cel od ostrzegaczy o pociskach AI. Gdy zbliży się wystarczająco do celu, wybucha i zasypuje obszar drobnymi odłamkami, mogąc zniszczyć kilka pobliskich wrogich pocisków. Większe pociski trafia więcej odłamków.",
+      "s": 0,
+      "d": ""
+    },
+    "Target_MissileToIntercept": {
+      "v": 2,
+      "t": "Pocisk do przechwycenia",
+      "s": 0,
+      "d": ""
+    },
+    "Param_InterceptorType": {
+      "v": 2,
+      "t": "Cel",
+      "s": 0,
+      "d": ""
+    },
+    "Param_InterceptorType_Desc": {
+      "v": 1,
+      "t": "Określa, jakie pociski będą celem pocisków przechwytujących",
+      "s": 0,
+      "d": ""
+    },
+    "String_AllProjectiles": {
+      "v": 1,
+      "t": "rakiety i pociski CRAM",
+      "s": 0,
+      "d": ""
+    },
+    "String_MissilesOnly": {
+      "v": 1,
+      "t": "tylko rakiety",
+      "s": 0,
+      "d": ""
+    },
+    "String_CramsOnly": {
+      "v": 1,
+      "t": "tylko pociski CRAM",
+      "s": 0,
+      "d": ""
+    },
+    "String_ACiwsTargetIsUnavailable": {
+      "v": 1,
+      "t": "Pocisk, w który należy celować. Jeśli cel systemu CIWS jest niedostępny, używana jest koordynacja.",
+      "s": 0,
+      "d": ""
+    },
+    "String_AvoidOverkill": {
+      "v": 1,
+      "t": "Koordynuj pociski przechwytujące, aby uniknąć nadmiernego ostrzału i złych celów",
+      "s": 0,
+      "d": ""
+    },
+    "PreferCiwsControllerTarget_String": {
+      "v": 2,
+      "t": "Preferuj cel kontrolera CIWS w chwili odpalenia (niezalecane)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage": {
+      "v": 1,
+      "t": "Licz jako nadchodzące obrażenia",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage_Desc": {
+      "v": 1,
+      "t": "Wlicza obrażenia, które zada ten pocisk przechwytujący, jako nadchodzące obrażenia namierzonego pocisku, gdzie widzi je zapobieganie nadmiernemu ostrzałowi CIWS. Pozostają wliczone po detonacji pocisku przechwytującego, niezależnie od trafienia, i są odejmowane, jeśli pocisk przechwytujący zmieni cel lub zostanie zniszczony przed detonacją.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Off": {
+      "v": 1,
+      "t": "wył.",
+      "s": 0,
+      "d": ""
+    },
+    "String_On": {
+      "v": 1,
+      "t": "wł.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_InterceptorHasDamageModules": {
+      "v": 2,
+      "t": "<b><color=red>Pocisk przechwytujący nie potrzebuje innych modułów zadających obrażenia – w przechwytywany pocisk wystrzeliwane są tylko jego własne odłamki.</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage_Desc_v2": {
+      "v": 1,
+      "t": "Wlicza obrażenia, które zada ten pocisk przechwytujący, do nadchodzących obrażeń namierzonego przez niego pocisku, aby widział je system CIWS zapobiegający nadmiernemu ostrzałowi. Liczą się, dopóki pocisk przechwytujący leci do celu, i są odejmowane, gdy wybuchnie, zmieni cel lub zostanie zniszczony.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

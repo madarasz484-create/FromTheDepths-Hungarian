@@ -1,0 +1,119 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Pernas, ciclos de caminhada e as articulações que os formam",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Andadores",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Sistemas",
+      "s": 0,
+      "d": ""
+    },
+    "9f1c0a52-4d3b-4e17-8a26-1b7c05d9e340_header": {
+      "v": 1,
+      "t": "Do que é feito um andador",
+      "s": 0,
+      "d": ""
+    },
+    "9f1c0a52-4d3b-4e17-8a26-1b7c05d9e340_paragraph": {
+      "v": 2,
+      "t": "Um andador é um <<acionador de marcha>> e algumas pernas. O acionador roda um relógio em um canal com nome, e toda articulação e todo pé nesse canal o seguem com sua própria fase. Duas pernas separadas por meio ciclo formam uma caminhada. Nenhuma protoboard é necessária.\n\nUma perna é uma articulação para o quadril, normalmente uma segunda para o joelho, muitas vezes uma terceira para o tornozelo, e um <<pé de fixação>> embaixo para se prender ao chão. Só o quadril e o joelho são necessários para andar. Qual articulação usar para o quadril depende de como a perna fica pendurada: veja a próxima seção.\n\n<<Nada precisa ser ligado para acioná-lo.>> Segure para frente para andar, para trás para andar de ré, e solte para parar. A IA pode conduzi-lo da mesma forma. Enquanto estiver construindo, marque <<sempre rodar>> no acionador para ver o ciclo sem conduzir.",
+      "s": 0,
+      "d": ""
+    },
+    "2b8e6d14-77af-42c0-9c58-3ea1d0b95f76_header": {
+      "v": 1,
+      "t": "Para que lado as articulações ficam?",
+      "s": 0,
+      "d": ""
+    },
+    "2b8e6d14-77af-42c0-9c58-3ea1d0b95f76_paragraph": {
+      "v": 2,
+      "t": "Há duas maneiras de pendurar uma perna em uma articulação. O jogo descobre qual delas você construiu, e o modo de construção avisa se você ficou entre as duas.\n\n<<Pendurada ao lado do eixo.>> Fixe a articulação de lado, de modo que seu eixo aponte para fora da lateral do veículo e a perna fique pendurada ao lado dele, como uma porta na dobradiça. Girar a articulação é o passo, então um simples <<bloco giratório>> serve. O eixo precisa ficar atravessado no andador: aponte-o de proa a popa e a perna balança para o lado, e o andador rema.\n\n<<Pendurada na ponta do eixo.>> Vire a articulação de modo que sua haste aponte para baixo e construa a perna seguindo-a para baixo. Agora girar a articulação só rola a perna em torno do seu próprio comprimento, então o passo precisa de um segundo eixo: use uma <<articulação esférica>>. A haste tem que apontar para baixo, porque a altura de apoio é medida ao longo dela. A articulação tem que estar voltada ao longo do veículo, porque esse é o plano em que a perna balança. Gire-a um quarto de volta e a perna balança para o lado.\n\nEstar voltada para frente ou para trás não faz diferença, e um quadril não tem chave de inversão. Uma articulação um pouco fora de esquadro pode ser corrigida com o controle deslizante de rolagem da perna na aba Marcha.\n\nUm <<joelho>> é mais simples. Se a perna dobra para o lado errado, ative <<inverter>>. Se a articulação fica em ângulo quando a perna está reta, corrija isso com <<centro>>.",
+      "s": 0,
+      "d": ""
+    },
+    "60d4a7fb-1e95-4f38-b0c7-8d2569ae31c4_header": {
+      "v": 1,
+      "t": "Qual bloco usar no quadril?",
+      "s": 0,
+      "d": ""
+    },
+    "60d4a7fb-1e95-4f38-b0c7-8d2569ae31c4_paragraph": {
+      "v": 2,
+      "t": "Depende apenas de como a perna fica pendurada.\n\nUma perna pendurada ao lado da articulação é balançada pelo giro da articulação, então um <<bloco giratório>> é um bom quadril.\n\nUma perna pendurada na ponta do eixo precisa de uma <<articulação esférica>>. Um eixo balança a perna e o outro mantém a rolagem dela parada, porque o joelho, o tornozelo e o pé giram todos com essa rolagem. O giro fica onde você o definiu e não se move com o ciclo. Configurar qualquer um dos eixos de uma articulação esférica como quadril configura o outro também.\n\nUm <<tornozelo>> segue a mesma divisão. Pendurado ao lado do seu eixo, ele mantém o pé plano desfazendo o giro das articulações acima dele. Na ponta de um eixo, ele é uma <<articulação esférica>> voltada para o chão, e também pode deitar o pé plano em uma rampa.",
+      "s": 0,
+      "d": ""
+    },
+    "a37f2c08-5b61-4d92-8e70-c419af6d8b25_header": {
+      "v": 1,
+      "t": "Configurando uma perna",
+      "s": 0,
+      "d": ""
+    },
+    "a37f2c08-5b61-4d92-8e70-c419af6d8b25_paragraph": {
+      "v": 2,
+      "t": "No quadril, abra <<Marcha>> e escolha <<onde o pé tem que estar>>, depois <<quadril>>. Dê um nome à perna. Digite o comprimento da coxa e da canela, a altura em que o andador deve ficar, o tamanho de passada que você quer e a altura até onde levantar o pé.\n\nNo joelho, escolha <<onde o pé tem que estar>> e <<joelho>>, e dê a ele o mesmo nome de perna. Ele não precisa de mais nada: o quadril calcula o quanto ele dobra.\n\nNo tornozelo, escolha <<manter o pé nivelado>>. Monte-o voltado para baixo, saindo da parte de baixo da canela, com o pé abaixo dele, do mesmo jeito que as outras articulações da perna. Ele cancela a inclinação das articulações acima para que o pé fique plano. Isso usa os dois eixos da articulação, então configurar qualquer um deles configura o outro.\n\nEm uma rampa lateral íngreme, o pé fica plano, mas acaba apontando atravessado no andador. De proa a popa é exato.\n\nNo pé, ative <<sincronizar com um canal de marcha>>, dê a ele o mesmo canal e o mesmo <<nome de perna>> do quadril, e defina sua janela de apoio para corresponder à fração de apoio do quadril. Sem o nome da perna, todos os pés se prendem e se levantam no mesmo instante e o andador não consegue dar um passo.",
+      "s": 0,
+      "d": ""
+    },
+    "7c4e1a90-63bd-4f52-9de8-2a0f5c81b743_header": {
+      "v": 1,
+      "t": "Fazendo curvas",
+      "s": 0,
+      "d": ""
+    },
+    "7c4e1a90-63bd-4f52-9de8-2a0f5c81b743_paragraph": {
+      "v": 2,
+      "t": "Um andador faz curvas com as pernas. Quando ele vira, as pernas do lado de dentro da curva encurtam a passada enquanto as do lado de fora mantêm a sua.\n\n<<Virar com as pernas>> no acionador define o quanto. Em meio, as pernas de dentro marcam passo e o andador gira em torno delas. Em um, elas andam para trás e ele gira no lugar. Em zero, as pernas dão passadas iguais e ele vira só com seus <<pés de fixação>>.\n\nA passada só é encurtada, nunca alongada. Uma perna na linha central não participa de uma curva.",
+      "s": 0,
+      "d": ""
+    },
+    "c58b1e73-9042-4a6d-bf31-72e0d4a95c68_header": {
+      "v": 1,
+      "t": "Observe antes de pilotar",
+      "s": 0,
+      "d": ""
+    },
+    "c58b1e73-9042-4a6d-bf31-72e0d4a95c68_paragraph": {
+      "v": 2,
+      "t": "Enquanto a aba <<Marcha>> está aberta, a perna é desenhada no mundo em tamanho real.\n\nA <<linha azul>> é a haste, a direção em que a perna corre. Os <<traços laranja>> mostram a direção em que o pé dá o passo à frente. O <<laço>> é o caminho que o pé vai traçar, e a <<cruz magenta>> é onde o pé está no ciclo agora.\n\nDuas coisas ficam <<vermelhas>>. Um laço vermelho significa que a perna é curta demais para alcançar aquela parte, então o pé não vai chegar e vai se arrastar. Traços vermelhos significam que a articulação está rolada e a perna balançaria para o lado. Corrija ambos antes de construir mais pernas do mesmo jeito.",
+      "s": 0,
+      "d": ""
+    },
+    "e2917d4a-b358-4c06-9d71-05af8362ce19_header": {
+      "v": 1,
+      "t": "Mais de duas pernas",
+      "s": 0,
+      "d": ""
+    },
+    "e2917d4a-b358-4c06-9d71-05af8362ce19_paragraph": {
+      "v": 2,
+      "t": "Defina o número de pernas no acionador e escolha um padrão, depois numere cada perna no seu quadril. <<Alternado>> coloca as pernas ímpares a meio ciclo das pares: uma caminhada de duas pernas ou um trote de quatro. <<Onda>> distribui as pernas igualmente ao longo do ciclo, para seis ou oito pernas.\n\nCom um padrão escolhido, a fase vem do número da perna, então você não digita uma fase em cada articulação.",
+      "s": 0,
+      "d": ""
+    },
+    "7d0a63c5-4e18-49bf-a2c9-1b6e57d0842f_header": {
+      "v": 1,
+      "t": "Quando ele não anda",
+      "s": 0,
+      "d": ""
+    },
+    "7d0a63c5-4e18-49bf-a2c9-1b6e57d0842f_paragraph": {
+      "v": 2,
+      "t": "Se nada se move, olhe primeiro o acionador. O ciclo só roda quando o andador está sendo conduzido, então sem aceleração ele fica parado. Ative <<sempre rodar>> enquanto estiver construindo. A aba do acionador mostra a posição do ciclo e lista todos os eixos que o seguem, com a fase de cada um e se está apoiado ou balançando. Duas pernas que deveriam alternar mostrarão a mesma fase se estiverem mal configuradas.\n\nSe ele se move errado, o modo de construção avisa sobre a maioria dos erros: uma perna sem nome, um joelho cuja perna não tem quadril, dois quadris na mesma perna, um quadril em um bloco que não pode sê-lo, um quadril rolado de modo que sua perna balança para o lado, um quadril cuja perna não pende para baixo, uma passada maior do que a perna alcança, um andador de pé totalmente esticado.\n\nSe as pernas se movem mas o andador fica onde está, olhe os pés. Eles seguram o chão enquanto a perna varre para trás, e cada pé precisa do nome de perna do quadril acima dele para passar o apoio de uma perna para a próxima. Um pé sem nome é sinalizado no modo de construção.\n\nSe ele anda mas cambaleia, olhe as configurações de <<nivelamento>> nas articulações. Elas corrigem o ciclo para manter o andador nivelado e na sua altura de rodagem.\n\n<<Ele anda, mas se inclina cada vez mais.>> Uma perna sob o meio do andador não consegue segurar a arfagem dele. Com as pernas lado a lado, o andador só consegue manter a arfagem levando os pés para frente e para trás. É isso que <<nivelar de proa a popa>> no quadril faz. O botão de configuração define isso para você, e o modo de construção avisa se nada segura a arfagem. Para ficar parado em uma rampa, espalhe as pernas ao longo do veículo: o botão de configuração mostra quanta arfagem cada perna consegue segurar, apoiada e dando passos.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

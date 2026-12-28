@@ -1,0 +1,233 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "성능",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "시각 품질을 낮추는 대신 성능을 높이도록 설정을 변경합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Description": {
+      "v": 2,
+      "t": "이 옵션에서는 컴퓨터에서 게임 성능을 최대화하도록 특정 설정을 조정할 수 있습니다. 낮은 세밀도(LOD) 전환 거리, 입자 계수, 궤적 길이 계수를 낮추면 도움이 됩니다. 부하 완화 모드 진입 프레임 속도와 목표 최소 프레임 속도를 높이는 것도 도움이 됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_DecreaseForBetterPerformance": {
+      "v": 1,
+      "t": "성능을 높이려면 이 값을 낮추세요...",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_LowLODDistance": {
+      "v": 2,
+      "t": "낮은 세밀도(LOD) 전환 거리 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_LowLODDistance_Tip": {
+      "v": 1,
+      "t": "이 거리보다 멀리 있는 기체는 더 낮은 세밀도로 렌더링됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleFactor": {
+      "v": 1,
+      "t": "입자 계수 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleFactor_Tip": {
+      "v": 1,
+      "t": "입자 시스템에서 사용하는 입자 수를 줄입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_TrailLengthFactor": {
+      "v": 1,
+      "t": "궤적 길이 계수 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_TrailLengthFactor_Tip": {
+      "v": 1,
+      "t": "궤적 길이를 줄입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_IncreaseForBetterPerformance": {
+      "v": 1,
+      "t": "성능을 높이려면 이 값을 높이세요...",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_DegradedMode": {
+      "v": 1,
+      "t": "부하 완화 모드 진입 프레임 속도 {0} Hz",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_DegradedMode_Tip": {
+      "v": 1,
+      "t": "프레임 속도가 이 값 아래로 내려가면 부하 완화 모드로 전환됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MinFPS": {
+      "v": 1,
+      "t": "목표 최소 프레임 속도 {0} Hz",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MinFPS_Tip": {
+      "v": 1,
+      "t": "프레임 속도가 이 값보다 낮아지면 FPS를 유지하기 위해 게임 진행 속도를 늦춥니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleEmittersNumber": {
+      "v": 1,
+      "t": "입자 방출기 자동 조절 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleEmittersNumber_Total": {
+      "v": 1,
+      "t": "(활성 입자 방출기: {0})",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleEmittersNumber_Tip": {
+      "v": 2,
+      "t": "입자 방출기를 자동으로 조절합니다. 입자 방출기가 이 수보다 많으면 평소보다 적은 입자를 방출합니다. 최댓값은 조절하지 않음을 의미합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_FrameRate": {
+      "v": 1,
+      "t": "프레임 속도",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Rendering": {
+      "v": 1,
+      "t": "렌더링",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BlockMeshLods": {
+      "v": 1,
+      "t": "원거리 블록 메시 단순화",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BlockMeshLods_Tip": {
+      "v": 2,
+      "t": "기체가 차이를 알아볼 수 없을 만큼 멀어지면 더 단순한 블록 형태를 사용합니다. 주로 CRAM 펠릿이나 엔진 부품처럼 세밀한 부품에 영향을 줍니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FaceCulling": {
+      "v": 1,
+      "t": "완전히 둘러싸인 블록 숨기기",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FaceCulling_Tip": {
+      "v": 2,
+      "t": "여섯 면이 모두 단단한 인접 블록으로 막힌 블록은 그리지 않습니다. 장갑이 두꺼운 기체에서는 삼각형 수를 크게 줄여 줍니다. 보여야 할 것이 숨겨지는 것 같다면 끄세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FrameRateCapOrNone": {
+      "v": 1,
+      "t": "프레임 속도 제한 {0} fps(0은 제한 없음)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FrameRateCap_Tip": {
+      "v": 2,
+      "t": "게임이 1초에 그리는 최대 프레임 수입니다. 게임이 필요 이상으로 빠르게 실행될 때 낮추면 전력 소모와 발열을 줄일 수 있습니다. 맨 좌측은 제한 없음입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MeshLodDistance1": {
+      "v": 1,
+      "t": "단순화 블록 메시 시작 거리 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MeshLodDistance1_Tip": {
+      "v": 2,
+      "t": "첫 번째 단순화 블록 메시를 사용하기 시작하는 거리입니다. 낮을수록 빠릅니다. 기체 전체가 상자로 표시되는 세밀도 표시 거리(LOD)를 넘을 수 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MeshLodDistance2": {
+      "v": 1,
+      "t": "최단순 블록 메시 시작 거리 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MeshLodDistance2_Tip": {
+      "v": 1,
+      "t": "해당 메시가 있는 부품에서 두 번째이자 가장 단순한 블록 메시를 사용하기 시작하는 거리입니다. 첫 번째 거리보다 가까워지지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_PerformanceProbe": {
+      "v": 1,
+      "t": "프레임 시간 사용처 기록",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_PerformanceProbe_Tip": {
+      "v": 1,
+      "t": "10초마다 게임 로그 파일(Logs 폴더)에 프레임 속도, 가장 느린 프레임, 각 프레임의 시간이 어디에 쓰였는지를 한 줄로 기록합니다. 성능 문제를 보고할 때 이 로그를 함께 보내세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ShowProximityFuseCones": {
+      "v": 1,
+      "t": "근접 신관 원뿔 표시",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ShowProximityFuseCones_Tip": {
+      "v": 2,
+      "t": "근접 신관을 장착한 미사일이 적 기체 근처에 있고 카메라와 가까울 때, 신관이 탐색하는 원뿔을 희미한 빨간 선으로 표시합니다. 표시 전용이며, 신관이 기폭하는 시점은 바뀌지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SkipVehiclesOutOfSight": {
+      "v": 1,
+      "t": "시야 밖 기체 생략",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SkipVehiclesOutOfSight_Tip": {
+      "v": 2,
+      "t": "카메라에 보이지 않고 그림자도 보이지 않는 기체는 그리지 않습니다. 화면 가장자리에서 기체나 그 그림자가 잠깐 늦게 나타나면 끄세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_VSync": {
+      "v": 1,
+      "t": "수직 동기화",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_VSync_Tip": {
+      "v": 1,
+      "t": "화면이 준비되었을 때만 각 프레임을 표시합니다. 카메라를 움직일 때 화면이 어긋난 띠 모양으로 갈라지면(티어링) 켜세요. 큰 전투에서는 프레임 속도가 낮아질 수 있습니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

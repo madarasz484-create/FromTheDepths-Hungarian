@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "Attribute_AltitudeAboveLand": {
+      "v": 1,
+      "t": "陸からの最小高度：{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater": {
+      "v": 1,
+      "t": "水面からの最小高度：{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max": {
+      "v": 1,
+      "t": "最高高度：{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveLand_tip": {
+      "v": 2,
+      "t": "行動可能な最低限の陸からの高度。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ShipStayOnWaterAndShallowLand": {
+      "v": 1,
+      "t": "船は海上<<と深度{0}m以下の地形を移動できます>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_StayOnWater": {
+      "v": 1,
+      "t": "船は水深{0}m以上の海域に留まります。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLandAndShallowWater": {
+      "v": 1,
+      "t": "戦車は陸上<<と水深{0}m以下の水域を移動できます>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLand": {
+      "v": 1,
+      "t": "戦車は水面からの高さが{0}m以上の陸上で待機します。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TurningCircle": {
+      "v": 1,
+      "t": "ビークルの旋回直径は{0}mです。経路探索のグリッドサイズは{1}mで、これは全解像度グリッドのステップサイズの{2}要素に相当します。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConverted": {
+      "v": 1,
+      "t": "<<表面を経路探索するため、ウェイポイントは海／地形の高さに変換されます>>。その後、ウェイポイントの高度は<<{0}mに制限>>されます。その後、<<陸地から最低{1}m>>、最後に<<波の{2}m{3}の高さ>>になるように調整されます。",
+      "s": 0,
+      "d": ""
+    },
+    "String_Below": {
+      "v": 1,
+      "t": "下",
+      "s": 0,
+      "d": ""
+    },
+    "String_Above": {
+      "v": 1,
+      "t": "上",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimited": {
+      "v": 1,
+      "t": "ウェイポイントの高度を<<{0}mに制限>>します。その後、<<陸地から最低{1}m>>、最後に<<波の{2}m{3}の高さ>>になるように調整されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime_tip": {
+      "v": 1,
+      "t": "未来の地形の高さを推定するために使用する時間です。例えば、これを2秒に設定すると、2秒後のビークル下の地形の高さを調べ、これを利用して地形にぶつからないようにウェイポイントの高度を調整します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime": {
+      "v": 1,
+      "t": "地形高度予測時間 {0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle_tip": {
+      "v": 3,
+      "t": "このビークルが実際に旋回できる最小の円。経路探索はこれを基にルートを計画します。\n\n小さく設定しても、ビークルの旋回が速くなるわけではありません。曲がりきれない角のあるルートが作られるだけで、たいていは<<制御不能>>警告として現れます。大型艦がこの警告を繰り返し出す場合は、まずこの値を上げてみてください。「船舶移動」と「陸上移動」では、ビークルが実際に旋回した円を確認できます。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle": {
+      "v": 1,
+      "t": "旋回直径 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding_tip": {
+      "v": 1,
+      "t": "帆船は風上を走行できないことが多いため、帆に頼ることが多い場合は、このチェックを外してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding": {
+      "v": 1,
+      "t": "風上への経路探索を可能にする",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse_tip": {
+      "v": 1,
+      "t": "バックができないビークルの場合はチェックを外してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse": {
+      "v": 1,
+      "t": "後進許可",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired_tip": {
+      "v": 1,
+      "t": "必要な陸の高さです。これを-2に設定すると、水深2メートルの場所でも経路探索ができるようになります。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired": {
+      "v": 1,
+      "t": "{0}mの陸上高度が必要",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired_tip": {
+      "v": 1,
+      "t": "負の値に設定すると、移動できる海岸の最低高度になります。（-2=高さ2mの海岸まで）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired": {
+      "v": 1,
+      "t": "{0}mの水深が必要",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max_tip": {
+      "v": 1,
+      "t": "行動可能な最大限の水面からの高度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater_tip": {
+      "v": 2,
+      "t": "行動可能な最低限の水面からの高度。負の値にすると水面下を行動可能です。",
+      "s": 0,
+      "d": ""
+    },
+    "String_xzAdjustedSea": {
+      "v": 1,
+      "t": "衝突回避（方位）",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin2": {
+      "v": 1,
+      "t": "{0}m 以内でウェイポイントを与える",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin": {
+      "v": 1,
+      "t": "{0}m以内でウェイポイントを与えます",
+      "s": 0,
+      "d": ""
+    },
+    "String_caAltAdj": {
+      "v": 1,
+      "t": "高度調整",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedLand": {
+      "v": 1,
+      "t": "高度調整",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedSea": {
+      "v": 1,
+      "t": "高度調整",
+      "s": 0,
+      "d": ""
+    },
+    "String_caVertical": {
+      "v": 1,
+      "t": "衝突回避（上下）",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAdjustedLand": {
+      "v": 1,
+      "t": "衝突回避（上下）",
+      "s": 0,
+      "d": ""
+    },
+    "String_colissionAdjusted": {
+      "v": 1,
+      "t": "衝突回避（上下）",
+      "s": 0,
+      "d": ""
+    },
+    "String_landSurfacePathfinding": {
+      "v": 1,
+      "t": "陸上経路探索",
+      "s": 0,
+      "d": ""
+    },
+    "String_seaSurfacePathfinding": {
+      "v": 1,
+      "t": "海上経路探索",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAvoidanceXz": {
+      "v": 1,
+      "t": "衝突回避（方位）",
+      "s": 0,
+      "d": ""
+    },
+    "String_xZAdjustedLand": {
+      "v": 1,
+      "t": "衝突回避（方位）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "高度見越し時間 {0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "この時間内に衝突が予想されるとき、方位変更による回避ルーティンを行います",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "方位見越し時間 {0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "この時間内に衝突が予想されるとき、高度変更による回避ルーティンを行います",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel": {
+      "v": 1,
+      "t": "平均海面から測定",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel_tip": {
+      "v": 2,
+      "t": "水面からの最小高度を、ビークル直下の波ではなく平均海面から測定します。これにより、低空を高速で飛行するときに波でホバー制御が不安定になりません。最小高度は波を越えられる高さに設定してください。デフォルトではオンです。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimitedMeanSea": {
+      "v": 1,
+      "t": "ウェイポイントの高度を<<{0}mに制限>>します。その後、<<陸地から最低{1}m>>、最後に<<平均海面の{2}m{3}の高さ>>になるように調整されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConvertedMeanSea": {
+      "v": 1,
+      "t": "<<表面を経路探索するため、ウェイポイントは海／地形の高さに変換されます>>。その後、ウェイポイントの高度を<<{0}mに制限>>します。続いて<<陸地から最低{1}m>>、最後に<<平均海面の{2}m{3}の高さ>>になるように調整されます。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

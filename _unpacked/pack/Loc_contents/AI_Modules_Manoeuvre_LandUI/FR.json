@@ -1,0 +1,179 @@
+{
+  "Items": {
+    "Display_Arriving": {
+      "v": 1,
+      "t": "Le véhicule ralentit à l'approche de son dernier point de passage, puis cesse de rouler une fois dans la distance d'arrêt.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Pour les véhicules à roues, à chenilles et les aéroglisseurs sur terre. Le tangage et le roulis sont laissés à la suspension. ",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arriving": {
+      "v": 1,
+      "t": "Arrivée",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arriving_Tip": {
+      "v": 1,
+      "t": "Comment le véhicule s'immobilise au dernier point de passage de son itinéraire.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ground": {
+      "v": 1,
+      "t": "Terrain et virages",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ground_Tip": {
+      "v": 1,
+      "t": "Comment le véhicule gère les pentes et les virages.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Always": {
+      "v": 1,
+      "t": "Toujours s'arrêter pour tourner",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Always_Tip": {
+      "v": 1,
+      "t": "S'arrête toujours pour pivoter. Pour les véhicules dirigés par des propulseurs, des blocs rotatifs ou un breadboard. Ne l'utilisez pas avec des roues directrices, sinon le véhicule s'arrêtera puis sera incapable de tourner.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Auto": {
+      "v": 1,
+      "t": "S'arrêter pour tourner quand les roues le permettent",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Auto_Tip": {
+      "v": 1,
+      "t": "Décide d'après les roues. Les véhicules à direction par glissement s'arrêtent pour tourner, ceux à roues directrices non.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Never": {
+      "v": 1,
+      "t": "Ne jamais s'arrêter pour tourner",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Never_Tip": {
+      "v": 1,
+      "t": "Continue d'avancer dans les virages, comme une voiture. Sans risque pour tout véhicule.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverController": {
+      "v": 1,
+      "t": "Utilise le contrôleur de sustentation pour tenir la hauteur de son coussin d'air. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_KeepsWayOn": {
+      "v": 1,
+      "t": "Continue d'avancer dans les virages au lieu de s'arrêter pour pivoter. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoRunIn": {
+      "v": 1,
+      "t": "Roule à plein gaz jusqu'à moins de {0} m de son dernier point de passage, puis s'arrête. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoSlopes": {
+      "v": 1,
+      "t": "Roule à plein gaz quelle que soit la pente. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_Rollover": {
+      "v": 1,
+      "t": " Il devrait se renverser vers {0} m/s² en latéral : il garde donc sa vitesse en virage sous la part de cette valeur que vous avez réglée.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RunIn": {
+      "v": 1,
+      "t": "Ralentit sur les {0} derniers mètres avant son dernier point de passage et cesse de rouler à moins de {1} m de celui-ci. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_SingleTrack": {
+      "v": 1,
+      "t": " Ses roues sont alignées, comme sur un vélo. Les deux-roues ne sont pas encore pris en charge : attendez-vous à un comportement étrange.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Slopes": {
+      "v": 1,
+      "t": "Réduit les gaz sur les pentes de plus de {0}°. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_StopToTurn": {
+      "v": 1,
+      "t": "Ralentit fortement et pivote vers les points de passage nettement sur le côté. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_TurningCircleSeen": {
+      "v": 1,
+      "t": "\n\nCe véhicule a tourné dans un rayon d'environ {0} m. Son réglage de rayon de braquage est de {1} m.",
+      "s": 0,
+      "d": ""
+    },
+    "String_TurningCircleTooTight": {
+      "v": 1,
+      "t": "\n\nLe rayon de braquage est réglé sur {0} m, mais ce véhicule n'a réussi qu'environ {1} m. La recherche de chemin planifiera des virages qu'il ne peut pas prendre, ce qui provoque généralement des avertissements <<IA hors de contrôle>>. Augmentez le rayon de braquage dans l'onglet Ajustements vers {1} m.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSkid": {
+      "v": 1,
+      "t": "\n\nCe véhicule a une direction par glissement : il peut donc tourner sur place.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSteered": {
+      "v": 1,
+      "t": "\n\nCe véhicule a des roues directrices : il ne peut donc pas tourner sur place. Son cercle de braquage le plus serré mesure environ {0} m de diamètre.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSteeredNoCircle": {
+      "v": 1,
+      "t": "\n\nCe véhicule a des roues directrices : il ne peut donc pas tourner sur place.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsUnknown": {
+      "v": 1,
+      "t": "\n\nAucune roue trouvée : il est donc considéré comme incapable de tourner sur place. Au pire, il prendra ses virages un peu larges.",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Mouvement terrestre",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ArrivingBrakes": {
+      "v": 1,
+      "t": "Le véhicule ralentit à l'approche de son dernier point de passage, ou de l'endroit choisi par un comportement comme 'Pointer vers'. Dans la distance d'arrêt, il freine jusqu'à l'arrêt et se tourne dans la direction demandée.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

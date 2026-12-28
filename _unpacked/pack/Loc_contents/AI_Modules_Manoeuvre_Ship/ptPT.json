@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "Permitir pairar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdealPitch": {
+      "v": 1,
+      "t": "Ângulo de trim ideal {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Voltar a navegar {0}m além disso",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Ship": {
+      "v": 1,
+      "t": "Movimento de navio",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast": {
+      "v": 1,
+      "t": "Desacelerar nos últimos {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Manter posição a {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Astern": {
+      "v": 1,
+      "t": "Ordem de marcha-atrás - a andar em marcha-atrás",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "Usa equipamentos que respondem ao \"eixo de pairar\", como o lastro de submarinos ou a sustentação de aerodeslizadores, para manter profundidade ou altura. Defina a altitude desejada no separador Ajustes.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdealPitch_tip": {
+      "v": 1,
+      "t": "O ângulo de arfagem a manter. Com \"usar controlos de arfagem\" ligado, o eixo de arfagem é usado para atingi-lo. Desligado, o navio alivia o acelerador quando arfa além deste ângulo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Quanto além da distância de manter posição o navio pode derivar antes de se mover de novo. A folga impede que ele fique a arrancar e a parar sem parar na borda.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Ship_desc": {
+      "v": 1,
+      "t": "Para embarcações na superfície ou debaixo de água. Desacelera ao aproximar-se do último ponto de rota para parar nele em vez de passar dele.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast_tip": {
+      "v": 1,
+      "t": "A que distância do último ponto de rota o navio começa a desacelerar. Sua velocidade alvo cai conforme se aproxima e chega a zero na distância de manter posição.\n\nSe o seu navio ainda passa do ponto, aumente este valor. Navios rápidos ou pesados precisam de mais espaço. Defina como 0 para ir com potência total até o fim.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "A que distância do último ponto de rota conta como chegada. O navio tenta estar parado quando chegar a essa distância, então seja generoso com navios grandes.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePitchControls": {
+      "v": 1,
+      "t": "Usar controlos de arfagem",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePitchControls_tip": {
+      "v": 1,
+      "t": "Usa equipamentos no \"eixo de arfagem\", como hidroplanos ou propulsores, para manter o ângulo de trim. Desligado, o ângulo só decide quando aliviar o acelerador.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "Se pudermos <<ficar parado sem cair>>, não precisamos de {0} (é um desperdício de combustível).",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "<<controlo de pairar>> é necessário para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReverseHelpsTheRunIn": {
+      "v": 1,
+      "t": "Desacelerar para um ponto de rota usa a <<marcha-atrás>> para travar. Sem ela, o navio só pode parar por inércia, então aumente {0} para lhe dar mais espaço.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SpotIsNeeded": {
+      "v": 1,
+      "t": "<<girar no lugar>> é necessário para que {0} possa controlar a guinada enquanto mantém a posição.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_HoldingStation": {
+      "v": 1,
+      "t": "A manter posição no ponto de rota",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RunningIn": {
+      "v": 1,
+      "t": "A desacelerar: a visar {0}m/s a {1}m de distância",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Usado ao desacelerar para o último ponto de rota e ao manter a posição. O ponto de ajuste é uma velocidade em m/s que cai a zero na distância de manter posição, a variável controlada é a nossa velocidade para a frente. Mais longe, o acelerador é definido diretamente.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverUsage": {
+      "v": 1,
+      "t": "Usado só com \"permitir pairar\" marcado. O ponto de ajuste é a altitude do ponto de rota (definida no separador Ajustes), a variável controlada é a nossa altitude. Um ponto de ajuste falso mantém uma altura fixa acima do nível do mar.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 1,
+      "t": "Com \"usar controlos de arfagem\" marcado, o controlador de arfagem aciona o eixo de resposta de arfagem para manter o ângulo de trim. Sem isto, a arfagem só decide o quanto reduzir o acelerador.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SettingOff": {
+      "v": 1,
+      "t": "A arrancar: faltam {0}m e ainda sem seguimento",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

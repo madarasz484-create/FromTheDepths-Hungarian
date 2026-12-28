@@ -1,0 +1,1253 @@
+{
+  "Items": {
+    "328006a1-123f-432a-b18b-601dd1284247_description": {
+      "v": 2,
+      "t": "Kann mehrere ACBs steuern oder Tastendrücke an einen Getter auf einer Steckplatine weitergeben.",
+      "s": 0,
+      "d": ""
+    },
+    "ceed114a-ddb5-47d4-9b7a-ef1ce9398e09_description": {
+      "v": 1,
+      "t": "Der Proportional-Integral-Derivativ-Regler (PID) erlaubt es, die KI-Steuerung für Werte wie Nicken, Rollen und Höhe mit einer Genauigkeit zu optimieren, die ACBs nicht bieten können. Mit ein wenig Herumprobieren kannst du einen extrem stabilen Flug erreichen. Dieser PID nutzt die Steuerflächen auf eine allgemeinere Weise.",
+      "s": 0,
+      "d": ""
+    },
+    "f817665f-e59a-43a0-9c86-0d39f64b594a_description": {
+      "v": 2,
+      "t": "Markiert den Punkt, der an den Spawnpunkt kommt, wenn das Fahrzeug geladen, von einem Fahrzeugbauplan-Spawner gebaut oder als Drohne gespawnt wird. Ein Traktorstrahl hält das Fahrzeug an diesem Punkt, und ein Bauwerk steht mit ihm auf dem Land. Den Ursprung des Fahrzeugs verschiebt er nicht: Dafür gibt es „Fahrzeugursprung“ in den Werkzeugen für den Baumodus.",
+      "s": 0,
+      "d": ""
+    },
+    "d3924bae-be5a-43a0-be19-64fc7c8d6059_description": {
+      "v": 3,
+      "t": "Ermöglicht das Schreiben und Ausführen von Lua-Code, mit dem du Teile des Fahrzeugs steuern kannst. Ein sehr vielseitiger Block. Die Lua-Bibliothek wird unter Windows 32 und 64 Bit, OS X 32 und 64 Bit sowie Linux 64 Bit unterstützt. Über den Link unten findest du eine externe Quelle mit funktionierenden Lua-Funktionen und Informationen zur Fehlerbehebung. Die Lua-Box basiert auf uLua, einem Asset aus dem Unity Asset Store.",
+      "s": 0,
+      "d": ""
+    },
+    "4576e3fe-8eda-4e24-9823-eb68e4a9c953_description": {
+      "v": 1,
+      "t": "Der Hitzetäuschkörper verwendet Motorleistung, um sich auf unglaubliche Temperaturen zu erhitzen. IR-Raketen, die normalerweise Motoren oder Strahltriebwerke ansteuern, werden diesen Block bevorzugen.",
+      "s": 0,
+      "d": ""
+    },
+    "7cd6a310-cf17-4f6d-a818-8f29d029778f_description": {
+      "v": 3,
+      "t": "Veraltet: Herzsteine verbrauchen keine Leistung, daher bewirkt eine Erweiterung nichts. Bleibt erhalten, damit ältere Konstruktionen weiterhin laden. Kann nicht mehr platziert werden.",
+      "s": 0,
+      "d": ""
+    },
+    "6a7c1ad1-21e5-4b2e-bf04-cc08d639313c_description": {
+      "v": 3,
+      "t": "Herzsteine liefern die Spielerenergie, die zum Überleben in Storymissionen nötig ist. Ohne Herzstein gilt das Fahrzeug/Bauwerk in manchen Storymissionen als tot. Sie verbrauchen keine Leistung. Sie können nur im Fahrzeugdesigner platziert werden, und auf jedem Fahrzeug, jeder Festung und jedem Bauwerk kann es nur einen geben.",
+      "s": 0,
+      "d": ""
+    },
+    "20100af6-ccd1-41ff-b7b0-5d2f6bb99f85_description": {
+      "v": 1,
+      "t": "Dieser Block ermöglicht dir die Steuerung von Festungen. Die verfügbare Leistung für deren Bewegung hängt von der Anzahl ihrer Turbinen ab.",
+      "s": 0,
+      "d": ""
+    },
+    "5b609887-c1dd-407b-b3b6-b1eb35d1e818_description": {
+      "v": 2,
+      "t": "Inzwischen veraltet.",
+      "s": 0,
+      "d": ""
+    },
+    "d24cdfe7-bb26-403d-a854-dfa77506e5fb_description": {
+      "v": 1,
+      "t": "Arbeitet zusammen mit dem Komplexen Controller und ermöglicht eine fortlaufende, analoge Steuerung von Antriebssystemen.",
+      "s": 0,
+      "d": ""
+    },
+    "7e9abf0f-84a7-44e6-b4c3-e3da6f942072_description": {
+      "v": 2,
+      "t": "Die Andockstation ermöglicht dir, ein Fahrzeug zum An- und Abdocken auszuwählen. Ein Traktorstrahl zieht dieses heran, und du kannst den Annäherungskreis sowie Halteabstand und Winkel anpassen.",
+      "s": 0,
+      "d": ""
+    },
+    "e961fe5b-cce0-4a1e-8742-936ab8088636_description": {
+      "v": 4,
+      "t": "Mit einer Strategischen Antenne verbinden. Wirkt und verbraucht Leistung wie eine weitere Antenne.",
+      "s": 0,
+      "d": ""
+    },
+    "1240b6db-1f41-442a-88ce-5ab0944d804b_description": {
+      "v": 2,
+      "t": "Das Kontrollterminal kann sich entweder mit Fahrzeugfernsteuerungen verbinden und die Fernsteuerung eines Fahrzeugs übernehmen, mit der Perspektive von dessen Funkkameras. Oder du kannst es verwenden, um zwischen den Funkkameras des aktuellen Fahrzeugs zu wechseln.",
+      "s": 0,
+      "d": ""
+    },
+    "6a04c57e-0076-4f30-9f99-f92eba7fcd53_description": {
+      "v": 3,
+      "t": "Dieser Controller bietet eine anpassbare Belegung von QWERTASDFG und den Pfeiltasten für alle steuerbaren Elemente des Fahrzeugs. Platziere einfach diese Komponente und öffne die Benutzeroberfläche von beispielsweise einem Propeller. Wähle dann die Tasten, welche du mit den positiven und negativen Eingaben des Propellers verknüpfen möchtest. Kombiniert mit einem Antriebshalter kannst du die primären, sekundären und tertiären Antriebseingaben verwenden. Dasselbe System kann auch vom ACB genutzt werden, um diese Befehle zu automatisieren.",
+      "s": 0,
+      "d": ""
+    },
+    "46fc87ec-0f7f-4c55-a5d3-721365c5f364_description": {
+      "v": 2,
+      "t": "Reparaturtentakel reparieren andere Fahrzeuge in einer gewissen Reichweite. Diese Variante hat keine beweglichen Teile.",
+      "s": 0,
+      "d": ""
+    },
+    "2e715d3f-349f-41e1-bd89-7f685939d5aa_description": {
+      "v": 33,
+      "t": "Mit der Taste \"Q\" setzt du dich auf einen Sitz, mit der Leertaste stehst du wieder auf. Hält Rambot davon ab, an Orte zu gehen, an denen du ihn lieber nicht hättest! Dieser Sitz setzt Rambot 1 Block höher.",
+      "s": 0,
+      "d": ""
+    },
+    "f4138d11-e258-4925-9a8e-1b0054e4b82b_description": {
+      "v": 2,
+      "t": "Der Düppelwerfer verbraucht Material, um eine große Fläche mit kleinen Metallstreifen zu bedecken, die aktive Radargeräte (sowohl Sensoren als auch Raketensuchköpfe) stören und deren Messfehler erhöhen. Das starke Radarecho der Düppel erhöht allerdings die Wahrscheinlichkeit, dass Sensoren und Raketen etwas in diesem Bereich bemerken.",
+      "s": 0,
+      "d": ""
+    },
+    "7fcfdaf0-2d2a-43be-842a-423e736ccdd0_description": {
+      "v": 2,
+      "t": "Mit der Steckplatine kannst du Schaltungen bauen, die verschiedene Dinge im Fahrzeug steuern.",
+      "s": 0,
+      "d": ""
+    },
+    "d4806e59-5ebe-40b1-b223-c8232691396d_description": {
+      "v": 2,
+      "t": "Ein einstellbarer Explosionsblock.",
+      "s": 0,
+      "d": ""
+    },
+    "a3d914e9-697d-425f-abda-a6b21b4de952_description": {
+      "v": 2,
+      "t": "Ermöglicht es, das Fahrzeug zu programmieren und zu steuern. Wenn ein ACB nur eine Bedingung oder eine Aktion eingestellt hat, wird er von benachbarten ACBs abhängig, welche sowohl eine Aktion, als auch eine Bedingung haben und ihn 'berühren' (direkt oder indirekt durch andere abhängige ACBs), so kannst du 'UND'-Logikgatter simulieren.",
+      "s": 0,
+      "d": ""
+    },
+    "2133d1cd-0307-44e8-b156-5aecf3625230_description": {
+      "v": 1,
+      "t": "Der Sonartäuschkörper verwendet Motorleistung, um laute Geräusche in einem Muster zu erzeugen, das sonargesteuerte Torpedos auf ihn zieht.",
+      "s": 0,
+      "d": ""
+    },
+    "936f57b0-0376-411e-a9c2-776681111efc_description": {
+      "v": 2,
+      "t": "Das Steuerrad entspricht der \"Wassermodus\"-Belegung des Fahrzeugcontrollers.",
+      "s": 0,
+      "d": ""
+    },
+    "f7042d78-d7ae-4a0b-b273-197813c61648_description": {
+      "v": 4,
+      "t": "Diese Komponente projiziert einen Schild, der Schutz vor Geschossen und Lasern bietet. Drücke \"Q\", um damit zu interagieren. Je größer der Schild ist oder je weiter entfernt er ist, desto mehr Leistung benötigt er für einen zuverlässigen Betrieb. Der Schild ist gegen kleinere Geschosse wirksamer.",
+      "s": 0,
+      "d": ""
+    },
+    "3af29052-8fa5-4998-a0e0-b3ea188d8860_description": {
+      "v": 1,
+      "t": "Wenn einer davon (mit genug Leistung) auf deinem Fahrzeug vorhanden ist, erlaubt er dir, nach dem Tod neu zu spawnen.",
+      "s": 0,
+      "d": ""
+    },
+    "0b59767f-dcf2-43f3-895b-d876afed0063_description": {
+      "v": 2,
+      "t": "Reparaturtentakel reparieren andere Fahrzeuge innerhalb einer bestimmten Entfernung.",
+      "s": 0,
+      "d": ""
+    },
+    "bf0db0d2-8582-41d2-bcfe-5299bec3d06b_description": {
+      "v": 2,
+      "t": "Reparatur-Bots reparieren die Blöcke deines eigenen Fahrzeuges, wenn dieses beschädigt ist.",
+      "s": 0,
+      "d": ""
+    },
+    "ad96a3cc-119e-4842-86cd-c633b1c702bb_description": {
+      "v": 2,
+      "t": "Die Fahrzeugfernsteuerung kann von einem Kontrollterminal aus gesteuert werden. Sie erlaubt dir, weit entfernte Drohnenfahrzeuge zu steuern. Von der Tastenbelegung her funktioniert sie genau wie der Fahrzeugcontroller.",
+      "s": 0,
+      "d": ""
+    },
+    "8dd0863a-d0c7-4cc9-b583-d7482d0459a2_description": {
+      "v": 1,
+      "t": "Der Radartäuschkörper verwendet Motorleistung, um Radiowellen in einem Muster zu erzeugen, das radargesteuerte Raketen auf ihn zieht.",
+      "s": 0,
+      "d": ""
+    },
+    "042cfada-38db-4af5-a1c8-13ddce0da29c_description": {
+      "v": 1,
+      "t": "Mit diesem Block kannst du Drehblöcke auf deinen Bauten in jeder der drei Achsen (vertikal, links-rechts, vorwärts-rückwärts) unabhängig voneinander steuern. Dies ist nützlich, um einen Helikopter zu bauen.",
+      "s": 0,
+      "d": ""
+    },
+    "0706d2b0-c244-4e0f-8577-79338cb073cf_description": {
+      "v": 1,
+      "t": "Du kannst dich auf einen Stuhl setzen, indem du die \"Q\"-Taste drückst und mit der Leertaste wieder aufstehen. Dies verhindert, dass Rambot an Orte gelangt, an denen du ihn lieber nicht hättest!",
+      "s": 0,
+      "d": ""
+    },
+    "22c7914a-d836-4b41-93e7-7de9e3b9b11e_description": {
+      "v": 2,
+      "t": "Eine kabellose Kamera bietet einen festen Blickwinkel, auf den über ein Kontrollterminal zugegriffen werden kann. Großartig, um Fahrzeuge manuell von einem eingekapselten Cockpit aus zu steuern.",
+      "s": 0,
+      "d": ""
+    },
+    "7d005e15-c63a-44f0-b12e-b8599a9f0424_description": {
+      "v": 2,
+      "t": "Dekoration.",
+      "s": 0,
+      "d": ""
+    },
+    "251a3c8a-62d7-41bd-a648-268e3b1c2c83_description": {
+      "v": 2,
+      "t": "Kann mehrere Videobildschirme steuern.",
+      "s": 0,
+      "d": ""
+    },
+    "2ed46940-a47c-4283-bf5d-6b52132da9b4_description": {
+      "v": 2,
+      "t": "Der Fahrzeugcontroller hat zwei Modi: \"Luftmodus\" und \"Wassermodus\". Beide bieten dieselben Funktionen, haben aber jeweils eine eigene Tastenbelegung (welche du im Optionsmenü anpassen kannst). Mit dem Controller kannst du verschiedene Antriebsmodi steuern, jeweils im Luft- oder Wassermodus. Die Tastenbelegung wird oben links auf deinem Bildschirm angezeigt.",
+      "s": 0,
+      "d": ""
+    },
+    "d43b5a55-9e60-48f9-9e77-ac1cfa97dafa_description": {
+      "v": 3,
+      "t": "Mit diesem Block kannst du ein Fahrzeug als Bauplan spawnen, das anschließend repariert werden kann.  Das Limit für gleichzeitige Spawns ist deaktiviert, wenn du die Gesamtzahl der Spawns auf unbegrenzt setzt.",
+      "s": 0,
+      "d": ""
+    },
+    "ae2bb239-d304-4037-b35d-eb7d3ded91bf_description": {
+      "v": 1,
+      "t": "Der Schubregler ist dem \"Luftmodus\" des Fahrzeugcontrollers sehr ähnlich, aber bevor jeder Befehl ausgeführt wird, gleicht er die Triebwerke aus, um möglichst eine stabile Bewegung in jeder Achse zu erreichen.",
+      "s": 0,
+      "d": ""
+    },
+    "14930ee7-6795-44f4-ab26-a55a67e8ce01_description": {
+      "v": 2,
+      "t": "Speichert und zeigt Text an.",
+      "s": 0,
+      "d": ""
+    },
+    "4c352619-ef4f-4919-b64c-ef11d4435754_description": {
+      "v": 1,
+      "t": "Teleport-Pads ermöglichen die Teleportation von Fahrzeug zu Fahrzeug.",
+      "s": 0,
+      "d": ""
+    },
+    "06484d1a-d956-49a4-b9de-e779696d001c_description": {
+      "v": 2,
+      "t": "Die taktische Atombombe explodiert, wenn sie zerstört wird und kann mithilfe von ACBs verwendet werden, um ein effektives Kamikaze-Design zu bauen.",
+      "s": 0,
+      "d": ""
+    },
+    "9a564782-3a07-472b-ae06-5a7dfd123e7d_description": {
+      "v": 3,
+      "t": "Absorbiert eine riesige Menge EMP-Schaden und lenkt EMP-Treffer so wirksam von empfindlicher Computertechnik ab, die sonst zerstört werden könnte.",
+      "s": 0,
+      "d": ""
+    },
+    "58e7abb1-de9f-47f9-864b-d5c8218f1769_description": {
+      "v": 1,
+      "t": "Der Subfahrzeugspawner ermöglicht es, ein Mutterschiff zu erstellen, das mit einer Flotte kleinerer Schiffe wie Jägern oder Reparaturfahrzeugen spawnt und reist. Diese Subfahrzeuge können, sobald sie zugewiesen wurden, nicht mehr alleine reisen und werden mit dem Bauplan ihres Mutterschiffs gespeichert.",
+      "s": 0,
+      "d": ""
+    },
+    "5ea1b039-9f46-45ac-b8d3-ba837f10f069_description": {
+      "v": 3,
+      "t": "Erhöht die Radarreichweite auf der strategischen Karte. Verbinde Antennenschüsselstücke mit ihr. Mit 360-Radar, 360-Kamera, 360-IR-Kamera oder Retroreflektor nutzt sie außerdem überschüssige Leistung, um kleine Ziele aus größerer Entfernung zu finden. Bis zu 20 Stück zählen.",
+      "s": 0,
+      "d": ""
+    },
+    "8957aaa8adb46c9440006228420156e4": {
+      "v": 1,
+      "t": "Du kannst die Parameter beliebiger Blöcke kopieren und einfügen, indem du im Baumodus STRG+C und STRG+V drückst. Dazu gehören Blöcke wie Imitatoren, Steckplatinen und ACBs.",
+      "s": 0,
+      "d": ""
+    },
+    "f7042d78-d7ae-4a0b-b273-197813c61648_displayName": {
+      "v": 2,
+      "t": "Ebener Schildprojektor",
+      "s": 0,
+      "d": ""
+    },
+    "f7042d78-d7ae-4a0b-b273-197813c61648_inventoryNameOverride": {
+      "v": 2,
+      "t": "Ebener Schildprojektor",
+      "s": 0,
+      "d": ""
+    },
+    "a3d914e9-697d-425f-abda-a6b21b4de952_displayName": {
+      "v": 1,
+      "t": "Automatischer Steuerblock (ACB)",
+      "s": 0,
+      "d": ""
+    },
+    "79ed106f-2691-4b49-8994-e7127b396ee0_displayName": {
+      "v": 1,
+      "t": "Steuerung",
+      "s": 0,
+      "d": ""
+    },
+    "e6b63003-67cc-4884-87ef-f791b1a3a30c_description": {
+      "v": 2,
+      "t": "Der Separator trennt alles, was mit seiner Vorderseite verbunden ist, vom Rest des Fahrzeugs.  Platziere eine Andockstation hinter diesem Block, damit ein Fahrzeug beim Abtrennen automatisch andockt.",
+      "s": 0,
+      "d": ""
+    },
+    "328006a1-123f-432a-b18b-601dd1284247_displayName": {
+      "v": 1,
+      "t": "ACB-Controller",
+      "s": 0,
+      "d": ""
+    },
+    "328006a1-123f-432a-b18b-601dd1284247_inventoryNameOverride": {
+      "v": 2,
+      "t": "ACB-Controller",
+      "s": 0,
+      "d": ""
+    },
+    "a3d914e9-697d-425f-abda-a6b21b4de952_inventoryNameOverride": {
+      "v": 1,
+      "t": "ACB",
+      "s": 0,
+      "d": ""
+    },
+    "d4806e59-5ebe-40b1-b223-c8232691396d_displayName": {
+      "v": 1,
+      "t": "Explosionsblock",
+      "s": 0,
+      "d": ""
+    },
+    "d4806e59-5ebe-40b1-b223-c8232691396d_inventoryNameOverride": {
+      "v": 1,
+      "t": "Explosionsblock",
+      "s": 0,
+      "d": ""
+    },
+    "7fcfdaf0-2d2a-43be-842a-423e736ccdd0_displayName": {
+      "v": 1,
+      "t": "Steckplatine",
+      "s": 0,
+      "d": ""
+    },
+    "7fcfdaf0-2d2a-43be-842a-423e736ccdd0_inventoryNameOverride": {
+      "v": 1,
+      "t": "Nicht-KI-Steckplatine",
+      "s": 0,
+      "d": ""
+    },
+    "f4138d11-e258-4925-9a8e-1b0054e4b82b_displayName": {
+      "v": 1,
+      "t": "Düppelwerfer",
+      "s": 0,
+      "d": ""
+    },
+    "f4138d11-e258-4925-9a8e-1b0054e4b82b_inventoryNameOverride": {
+      "v": 1,
+      "t": "Düppelwerfer",
+      "s": 0,
+      "d": ""
+    },
+    "0706d2b0-c244-4e0f-8577-79338cb073cf_displayName": {
+      "v": 1,
+      "t": "Sitz",
+      "s": 0,
+      "d": ""
+    },
+    "0706d2b0-c244-4e0f-8577-79338cb073cf_inventoryNameOverride": {
+      "v": 1,
+      "t": "Sitz",
+      "s": 0,
+      "d": ""
+    },
+    "46fc87ec-0f7f-4c55-a5d3-721365c5f364_displayName": {
+      "v": 1,
+      "t": "Kompakter Reparaturtentakel",
+      "s": 0,
+      "d": ""
+    },
+    "46fc87ec-0f7f-4c55-a5d3-721365c5f364_inventoryNameOverride": {
+      "v": 1,
+      "t": "Kompakter Reparaturtentakel",
+      "s": 0,
+      "d": ""
+    },
+    "6a04c57e-0076-4f30-9f99-f92eba7fcd53_displayName": {
+      "v": 1,
+      "t": "Komplexer Controller",
+      "s": 0,
+      "d": ""
+    },
+    "6a04c57e-0076-4f30-9f99-f92eba7fcd53_inventoryNameOverride": {
+      "v": 1,
+      "t": "Komplexer Controller",
+      "s": 0,
+      "d": ""
+    },
+    "1240b6db-1f41-442a-88ce-5ab0944d804b_displayName": {
+      "v": 1,
+      "t": "Kontrollterminal",
+      "s": 0,
+      "d": ""
+    },
+    "1240b6db-1f41-442a-88ce-5ab0944d804b_inventoryNameOverride": {
+      "v": 1,
+      "t": "Kontrollterminal",
+      "s": 0,
+      "d": ""
+    },
+    "e961fe5b-cce0-4a1e-8742-936ab8088636_displayName": {
+      "v": 1,
+      "t": "Antennenschüsselstück",
+      "s": 0,
+      "d": ""
+    },
+    "e961fe5b-cce0-4a1e-8742-936ab8088636_inventoryNameOverride": {
+      "v": 1,
+      "t": "Antennenschüsselstück",
+      "s": 0,
+      "d": ""
+    },
+    "7e9abf0f-84a7-44e6-b4c3-e3da6f942072_displayName": {
+      "v": 1,
+      "t": "Andockstation",
+      "s": 0,
+      "d": ""
+    },
+    "7e9abf0f-84a7-44e6-b4c3-e3da6f942072_inventoryNameOverride": {
+      "v": 1,
+      "t": "Andockstation",
+      "s": 0,
+      "d": ""
+    },
+    "d24cdfe7-bb26-403d-a854-dfa77506e5fb_displayName": {
+      "v": 1,
+      "t": "Antriebshalter",
+      "s": 0,
+      "d": ""
+    },
+    "d24cdfe7-bb26-403d-a854-dfa77506e5fb_inventoryNameOverride": {
+      "v": 1,
+      "t": "Antriebshalter",
+      "s": 0,
+      "d": ""
+    },
+    "2e715d3f-349f-41e1-bd89-7f685939d5aa_displayName": {
+      "v": 1,
+      "t": "Erhöhter Sitz",
+      "s": 0,
+      "d": ""
+    },
+    "2e715d3f-349f-41e1-bd89-7f685939d5aa_inventoryNameOverride": {
+      "v": 1,
+      "t": "Erhöhter Sitz",
+      "s": 0,
+      "d": ""
+    },
+    "5b609887-c1dd-407b-b3b6-b1eb35d1e818_displayName": {
+      "v": 1,
+      "t": "Feuerleitcomputer",
+      "s": 0,
+      "d": ""
+    },
+    "5b609887-c1dd-407b-b3b6-b1eb35d1e818_inventoryNameOverride": {
+      "v": 1,
+      "t": "Feuerleitcomputer",
+      "s": 0,
+      "d": ""
+    },
+    "20100af6-ccd1-41ff-b7b0-5d2f6bb99f85_displayName": {
+      "v": 1,
+      "t": "Festungscontroller",
+      "s": 0,
+      "d": ""
+    },
+    "20100af6-ccd1-41ff-b7b0-5d2f6bb99f85_inventoryNameOverride": {
+      "v": 1,
+      "t": "Festungscontroller",
+      "s": 0,
+      "d": ""
+    },
+    "6a7c1ad1-21e5-4b2e-bf04-cc08d639313c_displayName": {
+      "v": 1,
+      "t": "Herzstein",
+      "s": 0,
+      "d": ""
+    },
+    "6a7c1ad1-21e5-4b2e-bf04-cc08d639313c_inventoryNameOverride": {
+      "v": 1,
+      "t": "Herzstein",
+      "s": 0,
+      "d": ""
+    },
+    "7cd6a310-cf17-4f6d-a818-8f29d029778f_displayName": {
+      "v": 2,
+      "t": "Herzsteinerweiterung (veraltet)",
+      "s": 0,
+      "d": ""
+    },
+    "7cd6a310-cf17-4f6d-a818-8f29d029778f_inventoryNameOverride": {
+      "v": 2,
+      "t": "Herzsteinerweiterung (veraltet)",
+      "s": 0,
+      "d": ""
+    },
+    "4576e3fe-8eda-4e24-9823-eb68e4a9c953_displayName": {
+      "v": 1,
+      "t": "Hitzetäuschkörper",
+      "s": 0,
+      "d": ""
+    },
+    "4576e3fe-8eda-4e24-9823-eb68e4a9c953_inventoryNameOverride": {
+      "v": 1,
+      "t": "Hitzetäuschkörper",
+      "s": 0,
+      "d": ""
+    },
+    "d3924bae-be5a-43a0-be19-64fc7c8d6059_displayName": {
+      "v": 1,
+      "t": "Lua-Box",
+      "s": 0,
+      "d": ""
+    },
+    "d3924bae-be5a-43a0-be19-64fc7c8d6059_inventoryNameOverride": {
+      "v": 1,
+      "t": "Lua-Box",
+      "s": 0,
+      "d": ""
+    },
+    "f817665f-e59a-43a0-9c86-0d39f64b594a_displayName": {
+      "v": 1,
+      "t": "Ursprungsblock",
+      "s": 0,
+      "d": ""
+    },
+    "f817665f-e59a-43a0-9c86-0d39f64b594a_inventoryNameOverride": {
+      "v": 1,
+      "t": "Ursprungsblock",
+      "s": 0,
+      "d": ""
+    },
+    "ceed114a-ddb5-47d4-9b7a-ef1ce9398e09_displayName": {
+      "v": 1,
+      "t": "PID (Allzweck)",
+      "s": 0,
+      "d": ""
+    },
+    "ceed114a-ddb5-47d4-9b7a-ef1ce9398e09_inventoryNameOverride": {
+      "v": 1,
+      "t": "PID (Allzweck)",
+      "s": 0,
+      "d": ""
+    },
+    "8dd0863a-d0c7-4cc9-b583-d7482d0459a2_displayName": {
+      "v": 2,
+      "t": "Radartäuschkörper",
+      "s": 0,
+      "d": ""
+    },
+    "8dd0863a-d0c7-4cc9-b583-d7482d0459a2_inventoryNameOverride": {
+      "v": 1,
+      "t": "Radartäuschkörper",
+      "s": 0,
+      "d": ""
+    },
+    "ad96a3cc-119e-4842-86cd-c633b1c702bb_displayName": {
+      "v": 1,
+      "t": "Fahrzeugfernsteuerung",
+      "s": 0,
+      "d": ""
+    },
+    "ad96a3cc-119e-4842-86cd-c633b1c702bb_inventoryNameOverride": {
+      "v": 1,
+      "t": "Fahrzeugfernsteuerung",
+      "s": 0,
+      "d": ""
+    },
+    "bf0db0d2-8582-41d2-bcfe-5299bec3d06b_displayName": {
+      "v": 1,
+      "t": "Reparaturbot",
+      "s": 0,
+      "d": ""
+    },
+    "bf0db0d2-8582-41d2-bcfe-5299bec3d06b_inventoryNameOverride": {
+      "v": 1,
+      "t": "Reparaturbot",
+      "s": 0,
+      "d": ""
+    },
+    "0b59767f-dcf2-43f3-895b-d876afed0063_displayName": {
+      "v": 1,
+      "t": "Reparaturtentakel",
+      "s": 0,
+      "d": ""
+    },
+    "0b59767f-dcf2-43f3-895b-d876afed0063_inventoryNameOverride": {
+      "v": 1,
+      "t": "Reparaturtentakel",
+      "s": 0,
+      "d": ""
+    },
+    "3af29052-8fa5-4998-a0e0-b3ea188d8860_displayName": {
+      "v": 1,
+      "t": "Respawn-Signalfeuer",
+      "s": 0,
+      "d": ""
+    },
+    "3af29052-8fa5-4998-a0e0-b3ea188d8860_inventoryNameOverride": {
+      "v": 1,
+      "t": "Respawn-Signalfeuer",
+      "s": 0,
+      "d": ""
+    },
+    "e6b63003-67cc-4884-87ef-f791b1a3a30c_displayName": {
+      "v": 2,
+      "t": "Separator (1m)",
+      "s": 0,
+      "d": ""
+    },
+    "e6b63003-67cc-4884-87ef-f791b1a3a30c_inventoryNameOverride": {
+      "v": 2,
+      "t": "Separator (1m)",
+      "s": 0,
+      "d": ""
+    },
+    "936f57b0-0376-411e-a9c2-776681111efc_displayName": {
+      "v": 1,
+      "t": "Steuerrad",
+      "s": 0,
+      "d": ""
+    },
+    "936f57b0-0376-411e-a9c2-776681111efc_inventoryNameOverride": {
+      "v": 1,
+      "t": "Steuerrad",
+      "s": 0,
+      "d": ""
+    },
+    "2133d1cd-0307-44e8-b156-5aecf3625230_displayName": {
+      "v": 1,
+      "t": "Sonartäuschkörper",
+      "s": 0,
+      "d": ""
+    },
+    "2133d1cd-0307-44e8-b156-5aecf3625230_inventoryNameOverride": {
+      "v": 1,
+      "t": "Sonartäuschkörper",
+      "s": 0,
+      "d": ""
+    },
+    "042cfada-38db-4af5-a1c8-13ddce0da29c_displayName": {
+      "v": 1,
+      "t": "Drehblock-Controller",
+      "s": 0,
+      "d": ""
+    },
+    "042cfada-38db-4af5-a1c8-13ddce0da29c_inventoryNameOverride": {
+      "v": 1,
+      "t": "Drehblock-Controller",
+      "s": 0,
+      "d": ""
+    },
+    "5ea1b039-9f46-45ac-b8d3-ba837f10f069_displayName": {
+      "v": 1,
+      "t": "Strategische Antenne",
+      "s": 0,
+      "d": ""
+    },
+    "5ea1b039-9f46-45ac-b8d3-ba837f10f069_inventoryNameOverride": {
+      "v": 1,
+      "t": "Strategische Antenne",
+      "s": 0,
+      "d": ""
+    },
+    "58e7abb1-de9f-47f9-864b-d5c8218f1769_displayName": {
+      "v": 1,
+      "t": "Subfahrzeugspawner",
+      "s": 0,
+      "d": ""
+    },
+    "58e7abb1-de9f-47f9-864b-d5c8218f1769_inventoryNameOverride": {
+      "v": 1,
+      "t": "Subfahrzeugspawner",
+      "s": 0,
+      "d": ""
+    },
+    "9a564782-3a07-472b-ae06-5a7dfd123e7d_displayName": {
+      "v": 1,
+      "t": "Überspannungsschutz",
+      "s": 0,
+      "d": ""
+    },
+    "9a564782-3a07-472b-ae06-5a7dfd123e7d_inventoryNameOverride": {
+      "v": 1,
+      "t": "Überspannungsschutz",
+      "s": 0,
+      "d": ""
+    },
+    "06484d1a-d956-49a4-b9de-e779696d001c_displayName": {
+      "v": 1,
+      "t": "Taktische Atombombe",
+      "s": 0,
+      "d": ""
+    },
+    "06484d1a-d956-49a4-b9de-e779696d001c_inventoryNameOverride": {
+      "v": 1,
+      "t": "Taktische Atombombe",
+      "s": 0,
+      "d": ""
+    },
+    "4c352619-ef4f-4919-b64c-ef11d4435754_displayName": {
+      "v": 1,
+      "t": "Teleport-Pad",
+      "s": 0,
+      "d": ""
+    },
+    "4c352619-ef4f-4919-b64c-ef11d4435754_inventoryNameOverride": {
+      "v": 1,
+      "t": "Teleport-Pad",
+      "s": 0,
+      "d": ""
+    },
+    "14930ee7-6795-44f4-ab26-a55a67e8ce01_displayName": {
+      "v": 1,
+      "t": "Textbildschirm",
+      "s": 0,
+      "d": ""
+    },
+    "14930ee7-6795-44f4-ab26-a55a67e8ce01_inventoryNameOverride": {
+      "v": 1,
+      "t": "Textbildschirm",
+      "s": 0,
+      "d": ""
+    },
+    "ae2bb239-d304-4037-b35d-eb7d3ded91bf_displayName": {
+      "v": 1,
+      "t": "Schubregler",
+      "s": 0,
+      "d": ""
+    },
+    "ae2bb239-d304-4037-b35d-eb7d3ded91bf_inventoryNameOverride": {
+      "v": 1,
+      "t": "Schubregler",
+      "s": 0,
+      "d": ""
+    },
+    "d43b5a55-9e60-48f9-9e77-ac1cfa97dafa_displayName": {
+      "v": 1,
+      "t": "Fahrzeugbauplan-Spawner",
+      "s": 0,
+      "d": ""
+    },
+    "d43b5a55-9e60-48f9-9e77-ac1cfa97dafa_inventoryNameOverride": {
+      "v": 1,
+      "t": "Fahrzeugbauplan-Spawner",
+      "s": 0,
+      "d": ""
+    },
+    "2ed46940-a47c-4283-bf5d-6b52132da9b4_displayName": {
+      "v": 1,
+      "t": "Fahrzeugcontroller",
+      "s": 0,
+      "d": ""
+    },
+    "2ed46940-a47c-4283-bf5d-6b52132da9b4_inventoryNameOverride": {
+      "v": 1,
+      "t": "Fahrzeugcontroller",
+      "s": 0,
+      "d": ""
+    },
+    "251a3c8a-62d7-41bd-a648-268e3b1c2c83_displayName": {
+      "v": 1,
+      "t": "Videocontroller",
+      "s": 0,
+      "d": ""
+    },
+    "251a3c8a-62d7-41bd-a648-268e3b1c2c83_inventoryNameOverride": {
+      "v": 1,
+      "t": "Videocontroller",
+      "s": 0,
+      "d": ""
+    },
+    "7d005e15-c63a-44f0-b12e-b8599a9f0424_displayName": {
+      "v": 1,
+      "t": "Widget",
+      "s": 0,
+      "d": ""
+    },
+    "22c7914a-d836-4b41-93e7-7de9e3b9b11e_displayName": {
+      "v": 1,
+      "t": "Kabellose Kamera",
+      "s": 0,
+      "d": ""
+    },
+    "22c7914a-d836-4b41-93e7-7de9e3b9b11e_inventoryNameOverride": {
+      "v": 1,
+      "t": "Kabellose Kamera",
+      "s": 0,
+      "d": ""
+    },
+    "79ed106f-2691-4b49-8994-e7127b396ee0_description": {
+      "v": 1,
+      "t": "Alle Controller, die du zum Steuern deiner Fahrzeuge, Drehblöcke und Himmelsfestungen brauchst, sowie weitere Komponenten wie Sitze und Feuerleitcomputer.",
+      "s": 0,
+      "d": ""
+    },
+    "c105cfc3-1712-4d20-9ba9-3aedfc805007_description": {
+      "v": 1,
+      "t": "Verschiedene Zusatzkomponenten, die unter anderem Reparieren, Spawnen und Respawnen ermöglichen.",
+      "s": 0,
+      "d": ""
+    },
+    "c105cfc3-1712-4d20-9ba9-3aedfc805007_displayName": {
+      "v": 1,
+      "t": "Sonstiges",
+      "s": 0,
+      "d": ""
+    },
+    "d9469dd202ac7f7758057d2a5240523c": {
+      "v": 1,
+      "t": "Drücke (B), um in den Baumodus zu wechseln - sieh ein Fahrzeug in der Nähe an, um daran zu bauen, oder das Gelände, um ein neues Bauwerk zu errichten.",
+      "s": 0,
+      "d": ""
+    },
+    "cb815ccdd7cf62b8d02b516e86ea28f7": {
+      "v": 1,
+      "t": "Drücke im Baumodus (B) die Taste (E), um dein Inventar zu öffnen und einen anderen Block zu wählen.",
+      "s": 0,
+      "d": ""
+    },
+    "38aad0a57447f85218d37f44735f7e77": {
+      "v": 1,
+      "t": "Sieh ein Objekt an, mit dem du interagieren willst, und drücke (Q), um damit zu interagieren. Fahrzeugcontroller und Sitze sind gute Beispiele.",
+      "s": 0,
+      "d": ""
+    },
+    "30925e03c929fd56bd4939e7850f73db": {
+      "v": 1,
+      "t": "Um die Waffen deines Fahrzeugs abzufeuern, brauchst du Munitionsfässer. Sieh in die Richtung, in die du die Waffen deines Fahrzeugs abfeuern willst, und drücke die mittlere Maustaste oder STRG. Wenn du direkt auf einen Feind schaust, zielen alle deine Waffen automatisch auf ihn.",
+      "s": 0,
+      "d": ""
+    },
+    "d2ea75e51d2ab8f5debb35f9f896e424": {
+      "v": 1,
+      "t": "Du kannst Bauwerke an Land bauen, indem du auf ein ebenes Stück Boden schaust und (B) drückst.",
+      "s": 0,
+      "d": ""
+    },
+    "f051dfa4347ec0bb3e2f647c3712613d": {
+      "v": 1,
+      "t": "Im Baumodus kannst du ganz einfach ein weiteres Fahrzeug oder eine Festung platzieren - öffne dazu einfach den Reiter Neue Baupläne im Inventar. ",
+      "s": 0,
+      "d": ""
+    },
+    "6c6eb73034089fa8b5da802a2c4e9783": {
+      "v": 1,
+      "t": "Drücke (TAB), um in eine frei bewegliche Ansicht aus der dritten Person zu wechseln.",
+      "s": 0,
+      "d": ""
+    },
+    "ccdc2e35b40c72258855a30f1e0b91dc": {
+      "v": 1,
+      "t": "Drücke (Backslash), um umzuschalten, ob deine Spielfigur an Fahrzeugen haftet oder nicht",
+      "s": 0,
+      "d": ""
+    },
+    "3773cadbcd36df905ed872689cea961b": {
+      "v": 1,
+      "t": "Drücke '+' und '-', um die Zeit zu beschleunigen und zu verlangsamen",
+      "s": 0,
+      "d": ""
+    },
+    "f833fb598a6daf13d7f50ba0065658e4": {
+      "v": 1,
+      "t": "Die meisten Tasten lassen sich im Launcher des Spiels neu belegen",
+      "s": 0,
+      "d": ""
+    },
+    "efcfaa50aa0b20b83c963652558450af": {
+      "v": 1,
+      "t": "Wenn du im freien Kameramodus herumfliegst, kannst du 'Shift' gedrückt halten, um die Bewegungsgeschwindigkeit der Kamera zu vervierfachen.",
+      "s": 0,
+      "d": ""
+    },
+    "b3f19fdf0b4ef087998690995b6572b7": {
+      "v": 1,
+      "t": "Die Grundgeschwindigkeit der freien Kamera kannst du im Optionsmenü (Gameplay) einstellen.",
+      "s": 0,
+      "d": ""
+    },
+    "41b9e9e0a4da29eae949c3c8fc1d3578": {
+      "v": 1,
+      "t": "Nachdem du eine Waffe manuell abgefeuert hast, kannst du 'Capslock' drücken, um die Verfolgerkamera für das Projektil zu aktivieren, die sogar interessante Zahlenwerte anzeigt.",
+      "s": 0,
+      "d": ""
+    },
+    "62a825392fcbb19948c040eb472dfdd3": {
+      "v": 1,
+      "t": "Springe niemals (LEERTASTE) im Weltraum! Falls doch, drücke (ALT), um dich wieder nach unten zu bewegen.",
+      "s": 0,
+      "d": ""
+    },
+    "f30e68d4ba8c9982dd3a1563dc2ec15f": {
+      "v": 1,
+      "t": "Keine Lust, dich im Baumodus langsam über dein Fahrzeug zu bewegen? Tippe die Bewegungstaste zweimal kurz an, um dich doppelt so schnell zu bewegen.",
+      "s": 0,
+      "d": ""
+    },
+    "3d3dd85523ec01fa87d6a4d48c227186": {
+      "v": 1,
+      "t": "Nutze Materialsammler (oder Ölbohrer) in den Ressourcenzonen (grüne Ringe), um Material zu sammeln.",
+      "s": 0,
+      "d": ""
+    },
+    "cfa448bec0c92704189f1e65704e0ca4": {
+      "v": 1,
+      "t": "Erstelle benutzerdefinierte Raketen mit den modularen Raketenblöcken - drücke (Q), um mit ihnen zu interagieren und die gewünschten Teile auszuwählen.",
+      "s": 0,
+      "d": ""
+    },
+    "1cd902e80d0e6b378e86c692e9c3273a": {
+      "v": 1,
+      "t": "Blei eignet sich als Gegengewicht und Kiel für ein sonst instabiles Boot.",
+      "s": 0,
+      "d": ""
+    },
+    "da4a1234af3c8742cd68d1aa1c39fe7a": {
+      "v": 1,
+      "t": "Der Widerstand ist proportional zum Unterwasserquerschnitt des Boots in Fahrtrichtung - halte den Bug oben!",
+      "s": 0,
+      "d": ""
+    },
+    "5a39ae4bc33741b8b6236437b5ffa0c2": {
+      "v": 1,
+      "t": "Du kannst Fahrzeugdesigns ganz einfach mit deinen Freunden tauschen, indem ihr die Dateien \"[Name deines Bauplans].blueprint\" aus deinem Ordner [Profil]/Constructables austauscht. Oder nutze den Steam Workshop!",
+      "s": 0,
+      "d": ""
+    },
+    "6532d77034987add68d49f9fa2edb060": {
+      "v": 1,
+      "t": "Reparaturbots können ein beschädigtes Konstrukt schnell wieder wie neu aufbauen, sofern du das Material dafür hast.",
+      "s": 0,
+      "d": ""
+    },
+    "4c3073e2ad6b1e06dcc516146c2a307c": {
+      "v": 1,
+      "t": "From the Depths speichert Dateien in deinem Ordner \"Dokumente\".",
+      "s": 0,
+      "d": ""
+    },
+    "9dd36338f3d72bb2b7c7276a89add218": {
+      "v": 1,
+      "t": "Stören dich dunkle Nächte beim Bauen? Schalte sie im Optionsmenü aus",
+      "s": 0,
+      "d": ""
+    },
+    "677c6dd6d71d788d4ed9e33b06c537d3": {
+      "v": 1,
+      "t": "Falls du dein Fahrzeug einmal falsch herum gebaut hast, kannst du die gespeicherte Datei im Menü zum Laden von Fahrzeugen (rechte untere Ecke) 'drehen'.",
+      "s": 0,
+      "d": ""
+    },
+    "52c77aa8f0c4dc65101276f82b0fbe5c": {
+      "v": 1,
+      "t": "Wenn du bei größeren Fahrzeugen 'Balken'-Blöcke statt nur würfelförmiger Blöcke verwendest, werden weniger Computerressourcen beansprucht, und du erhältst zusätzlich einen Haltbarkeitsbonus.",
+      "s": 0,
+      "d": ""
+    },
+    "419d688ceb71f33bb7afd5272213a365": {
+      "v": 1,
+      "t": "Wenn dir die Tutorials nicht reichen, findest du jede Menge Anleitungen auf YouTube und anderen Plattformen.",
+      "s": 0,
+      "d": ""
+    },
+    "20a2dd897082007e7219f08db9fa595f": {
+      "v": 1,
+      "t": "Der Mehrspieler-Designer macht mit Freunden mehr Spaß.",
+      "s": 0,
+      "d": ""
+    },
+    "f8f193c1642cfbd2a4266cb2de277db9": {
+      "v": 1,
+      "t": "Hast du Probleme? Tritt unserem Discord bei! /FromTheDepths - dort kann dir die Community helfen.",
+      "s": 0,
+      "d": ""
+    },
+    "90043b1b2ef4e94af64670fdb2f1d3bb": {
+      "v": 1,
+      "t": "Der leere Raum in Rampen- und Eckblöcken zählt beim Durchschlag von Hohlladungsgeschossen (HEAT) als Luftspalt.",
+      "s": 0,
+      "d": ""
+    },
+    "4ade12c53368056526c6bd090ff1d93e": {
+      "v": 1,
+      "t": "Nerven dich die Möwen? Oder willst du lieber noch mehr davon? Ändere ihre Einstellungen in den Umgebungsoptionen!",
+      "s": 0,
+      "d": ""
+    },
+    "e7cf1a6e70d188fa3907e178438054c2": {
+      "v": 1,
+      "t": "ACBs lassen sich so einstellen, dass sie nur Blöcke mit einem bestimmten, von dir vergebenen Namen steuern. Der Namensfilter des ACB unterstützt Teilübereinstimmungen.",
+      "s": 0,
+      "d": ""
+    },
+    "f5dc57efe074557e051a865c8a2fefa6": {
+      "v": 1,
+      "t": "Ein U-förmiger Rumpf ist viel stabiler als ein V-förmiger.",
+      "s": 0,
+      "d": ""
+    },
+    "17b0f56210de99da7a1e98bda92b6aeb": {
+      "v": 1,
+      "t": "Der Widerstand senkt die Höchstgeschwindigkeit aller Fahrzeuge erheblich. Um den Widerstand zu verringern, verwende Rampen für eine stromlinienförmigere Form. ",
+      "s": 0,
+      "d": ""
+    },
+    "c674661bacaf3c1bcb12b0ba25df6ec8": {
+      "v": 1,
+      "t": "Ein \"gescheitertes\" Design ist kein Misserfolg. Es ist eine Lernerfahrung.",
+      "s": 0,
+      "d": ""
+    },
+    "9b816186833b0e7b0b3e40545c0da110": {
+      "v": 1,
+      "t": "Fasziniert dich ein mitgeliefertes Fahrzeug? Lade es im Designer, um zu sehen, wie es gebaut ist!",
+      "s": 0,
+      "d": ""
+    },
+    "28d89cde3932b8be9bc31f3d05db1329": {
+      "v": 1,
+      "t": "Seid gegrüßt, werte Herren und Herrinnen, habt ihr heute schon euer Opfer dargebracht?",
+      "s": 0,
+      "d": ""
+    },
+    "c50195f7ba1b44b38580e65317c40be9": {
+      "v": 1,
+      "t": "Hast du schon deinen eigenen McWarlus auf deinem Schiff eröffnet?",
+      "s": 0,
+      "d": ""
+    },
+    "9352294799cc996ac463dc528c671fa6": {
+      "v": 1,
+      "t": "Hast du schon deinen eigenen McWalrus auf deinem Schiff eröffnet?",
+      "s": 0,
+      "d": ""
+    },
+    "fd4ee0ce-cfb2-411f-8c1e-043ecc582e94_description": {
+      "v": 1,
+      "t": "Verleihe deinem Fahrzeug mit einer sprechenden KI etwas Persönlichkeit.",
+      "s": 0,
+      "d": ""
+    },
+    "fd4ee0ce-cfb2-411f-8c1e-043ecc582e94_displayName": {
+      "v": 1,
+      "t": "Sprachbeispiel",
+      "s": 0,
+      "d": ""
+    },
+    "c6b9d38c-01e5-4a37-8493-2b7f7f1d74fb_description": {
+      "v": 1,
+      "t": "Der Fahrzeugcontroller hat zwei Modi: \"Luftmodus\" und \"Wassermodus\". Beide Modi bieten dieselben Funktionen, haben aber jeweils eine eigene, anpassbare Tastenbelegung (siehe Optionsmenü). Über den Controller kannst du verschiedene Antriebsmodi steuern. Das alles geht sowohl im Luftmodus als auch im Wassermodus. Die Tastenbelegung wird oben links auf dem Bildschirm angezeigt.",
+      "s": 0,
+      "d": ""
+    },
+    "c6b9d38c-01e5-4a37-8493-2b7f7f1d74fb_displayName": {
+      "v": 1,
+      "t": "Kleiner Fahrzeugcontroller",
+      "s": 0,
+      "d": ""
+    },
+    "c6b9d38c-01e5-4a37-8493-2b7f7f1d74fb_inventoryNameOverride": {
+      "v": 1,
+      "t": "Kleiner Fahrzeugcontroller",
+      "s": 0,
+      "d": ""
+    },
+    "07d89ff6-b780-47af-b0bb-ed1aa6c04104_description": {
+      "v": 1,
+      "t": "Mit der Andockstation kannst du Fahrzeuge zum An- und Abdocken auswählen. Ein Traktorstrahl zieht sie heran, und du kannst den Anflugkreis, die Halteabstände und die Winkel einstellen.",
+      "s": 0,
+      "d": ""
+    },
+    "07d89ff6-b780-47af-b0bb-ed1aa6c04104_displayName": {
+      "v": 1,
+      "t": "Andockstation 1m",
+      "s": 0,
+      "d": ""
+    },
+    "07d89ff6-b780-47af-b0bb-ed1aa6c04104_inventoryNameOverride": {
+      "v": 1,
+      "t": "Andockstation 1m",
+      "s": 0,
+      "d": ""
+    },
+    "26622409-60f8-43dd-afb9-f33853bf50c1_description": {
+      "v": 1,
+      "t": "Der Separator trennt alles, was mit seiner Vorderseite verbunden ist, vom Rest des Fahrzeugs.  Platziere eine Andockstation hinter diesem Block, damit ein Fahrzeug beim Abtrennen automatisch andockt.",
+      "s": 0,
+      "d": ""
+    },
+    "26622409-60f8-43dd-afb9-f33853bf50c1_displayName": {
+      "v": 1,
+      "t": "Separator (3m)",
+      "s": 0,
+      "d": ""
+    },
+    "26622409-60f8-43dd-afb9-f33853bf50c1_inventoryNameOverride": {
+      "v": 1,
+      "t": "Separator (3m)",
+      "s": 0,
+      "d": ""
+    },
+    "9ce5e591-bb6b-4827-91af-5c8530210516_description": {
+      "v": 1,
+      "t": "Der Separatoraufsatz wird mit einem Separatorblock verbunden.  An dieser Stelle trennt sich ein Fahrzeugteil ab und bildet ein neues Fahrzeug.",
+      "s": 0,
+      "d": ""
+    },
+    "9ce5e591-bb6b-4827-91af-5c8530210516_displayName": {
+      "v": 1,
+      "t": "Separatoraufsatz (1m)",
+      "s": 0,
+      "d": ""
+    },
+    "9ce5e591-bb6b-4827-91af-5c8530210516_inventoryNameOverride": {
+      "v": 1,
+      "t": "Separatoraufsatz (1m)",
+      "s": 0,
+      "d": ""
+    },
+    "12904332-3830-42bd-b34a-3cb522e2c6d6_description": {
+      "v": 1,
+      "t": "Der Separatoraufsatz wird mit einem Separatorblock verbunden.  An dieser Stelle trennt sich ein Fahrzeugteil ab und bildet ein neues Fahrzeug.",
+      "s": 0,
+      "d": ""
+    },
+    "12904332-3830-42bd-b34a-3cb522e2c6d6_displayName": {
+      "v": 1,
+      "t": "Separatoraufsatz (3m)",
+      "s": 0,
+      "d": ""
+    },
+    "12904332-3830-42bd-b34a-3cb522e2c6d6_inventoryNameOverride": {
+      "v": 1,
+      "t": "Separatoraufsatz (3m)",
+      "s": 0,
+      "d": ""
+    },
+    "9a564782-3a07-472b-ae06-5a7dfd123e7d_inventoryCategoryNameOverride": {
+      "v": 1,
+      "t": "Überspannungsschutz",
+      "s": 0,
+      "d": ""
+    },
+    "c125728d-3952-44cd-939e-84f8290fbd9f_description": {
+      "v": 2,
+      "t": "Absorbiert enorm viel EMP-Schaden und lenkt so EMP-Treffer wirksam von empfindlicher Computertechnik ab, die sonst zerstört werden könnte.",
+      "s": 0,
+      "d": ""
+    },
+    "c125728d-3952-44cd-939e-84f8290fbd9f_displayName": {
+      "v": 1,
+      "t": "Überspannungsschutz 2m",
+      "s": 0,
+      "d": ""
+    },
+    "c125728d-3952-44cd-939e-84f8290fbd9f_inventoryNameOverride": {
+      "v": 1,
+      "t": "Überspannungsschutz 2m",
+      "s": 0,
+      "d": ""
+    },
+    "86fc7d73-2558-4dce-ad25-0825d2786063_description": {
+      "v": 2,
+      "t": "Absorbiert enorm viel EMP-Schaden und lenkt so EMP-Treffer wirksam von empfindlicher Computertechnik ab, die sonst zerstört werden könnte.",
+      "s": 0,
+      "d": ""
+    },
+    "86fc7d73-2558-4dce-ad25-0825d2786063_displayName": {
+      "v": 1,
+      "t": "Überspannungsschutz 3m",
+      "s": 0,
+      "d": ""
+    },
+    "86fc7d73-2558-4dce-ad25-0825d2786063_inventoryNameOverride": {
+      "v": 1,
+      "t": "Überspannungsschutz 3m",
+      "s": 0,
+      "d": ""
+    },
+    "ac2d906e-4ff2-47bf-a8a8-4381a50ad5bc_description": {
+      "v": 2,
+      "t": "Absorbiert enorm viel EMP-Schaden und lenkt so EMP-Treffer wirksam von empfindlicher Computertechnik ab, die sonst zerstört werden könnte.",
+      "s": 0,
+      "d": ""
+    },
+    "ac2d906e-4ff2-47bf-a8a8-4381a50ad5bc_displayName": {
+      "v": 1,
+      "t": "Überspannungsschutz 4m",
+      "s": 0,
+      "d": ""
+    },
+    "ac2d906e-4ff2-47bf-a8a8-4381a50ad5bc_inventoryNameOverride": {
+      "v": 1,
+      "t": "Überspannungsschutz 4m",
+      "s": 0,
+      "d": ""
+    },
+    "585b5669-d551-4bbe-b9ee-f7e3c1802773_description": {
+      "v": 1,
+      "t": "Mit der Taste \"Q\" setzt du dich auf einen Sitz, mit der Leertaste verlässt du ihn. Der Gelenksitz gleicht das Rollen und Nicken des Fahrzeugs aus und sorgt so für eine ruhige Fahrt. ",
+      "s": 0,
+      "d": ""
+    },
+    "585b5669-d551-4bbe-b9ee-f7e3c1802773_displayName": {
+      "v": 2,
+      "t": "Gelenksitz",
+      "s": 0,
+      "d": ""
+    },
+    "4530f64d-a4d9-465c-8160-e69ddcc29d9d_description": {
+      "v": 1,
+      "t": "Ermöglicht es, Raketen mit Dekorationen zu versehen",
+      "s": 0,
+      "d": ""
+    },
+    "4530f64d-a4d9-465c-8160-e69ddcc29d9d_displayName": {
+      "v": 1,
+      "t": "Munitionsdekorator",
+      "s": 0,
+      "d": ""
+    },
+    "7d3ca7b4-1b99-4e18-a1ee-498fa86b3ef4_description": {
+      "v": 1,
+      "t": "Keine Lust mehr zu warten? Interagiere damit, um im Abenteuermodus einen neuen Feind zu spawnen.",
+      "s": 0,
+      "d": ""
+    },
+    "7d3ca7b4-1b99-4e18-a1ee-498fa86b3ef4_displayName": {
+      "v": 1,
+      "t": "Abenteuerglocke",
+      "s": 0,
+      "d": ""
+    },
+    "7d3ca7b4-1b99-4e18-a1ee-498fa86b3ef4_inventoryNameOverride": {
+      "v": 1,
+      "t": "Abenteuerglocke",
+      "s": 0,
+      "d": ""
+    },
+    "bbb799ae-95b8-4de4-9295-70ad817c3649_displayName": {
+      "v": 1,
+      "t": "Avatar-Spawner",
+      "s": 0,
+      "d": ""
+    },
+    "bbb799ae-95b8-4de4-9295-70ad817c3649_inventoryNameOverride": {
+      "v": 1,
+      "t": "Avatar-Spawner",
+      "s": 0,
+      "d": ""
+    },
+    "61a51e2c89adf1d901479bfe4e50e052": {
+      "v": 1,
+      "t": "Um die Waffen deines Fahrzeugs abzufeuern, brauchst du Munitionsfässer. Schau in die Richtung, in die die Fahrzeugwaffen feuern sollen, und drücke die mittlere Maustaste oder CTRL. Wenn du direkt auf einen Feind schaust, zielen alle deine Waffen automatisch auf ihn.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

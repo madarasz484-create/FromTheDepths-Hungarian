@@ -1,0 +1,299 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Lär dig hur sensorerna fungerar",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Upptäckt",
+      "s": 0,
+      "d": ""
+    },
+    "bba8ee90-aceb-4e32-99a5-7b26e1597df8_header": {
+      "v": 1,
+      "t": "Grunderna",
+      "s": 0,
+      "d": ""
+    },
+    "0bd7b53a-ad38-4bad-b14f-727cadb8fddd_header": {
+      "v": 1,
+      "t": "När behöver du sensorer?",
+      "s": 0,
+      "d": ""
+    },
+    "0bd7b53a-ad38-4bad-b14f-727cadb8fddd_paragraph": {
+      "v": 1,
+      "t": "I vissa spellägen och på vissa planeter upptäcker centraldatorerna automatiskt alla andra fordon med mycket hög träffsäkerhet. De flesta planeter och spellägen ger upptäckter med låg träffsäkerhet, och vissa ger inga upptäckter alls. Om de automatiska upptäckterna är av låg kvalitet behöver du sensorer för att få noggranna uppskattningar av fiendens position och hastighet.",
+      "s": 0,
+      "d": ""
+    },
+    "68e8fe02-9798-42a2-bde7-b202f3f4d875_header": {
+      "v": 1,
+      "t": "Avstånd",
+      "s": 0,
+      "d": ""
+    },
+    "68e8fe02-9798-42a2-bde7-b202f3f4d875_paragraph": {
+      "v": 1,
+      "t": "En av de två parametrar som sensorerna mäter är avstånd. Laseravståndsmätare, radarer, sonarer och koincidensavståndsmätare är bra på att uppskatta det.",
+      "s": 0,
+      "d": ""
+    },
+    "c994c61b-86cc-4268-a12f-915270fc785a_header": {
+      "v": 1,
+      "t": "Bäring",
+      "s": 0,
+      "d": ""
+    },
+    "c994c61b-86cc-4268-a12f-915270fc785a_paragraph": {
+      "v": 1,
+      "t": "Den andra parametern som sensorerna mäter är bäring. Kameror har högst noggrannhet i bäring. ",
+      "s": 0,
+      "d": ""
+    },
+    "fb7e2e80-a91a-478a-89b0-1cab95bcb3f4_header": {
+      "v": 1,
+      "t": "Position",
+      "s": 0,
+      "d": ""
+    },
+    "fb7e2e80-a91a-478a-89b0-1cab95bcb3f4_paragraph": {
+      "v": 1,
+      "t": "Fiendens position bygger på fiendens bäring och avstånd. Bäringen och avståndet som används i beräkningen kan medelvärdesbildas över många olika upptäckter av AI-centraldatorn. Positionsuppskattningen sparas så att fiendens hastighet kan beräknas.",
+      "s": 0,
+      "d": ""
+    },
+    "1f18ebaa-7fb1-4f7d-a37f-45d6c6384c1f_header": {
+      "v": 1,
+      "t": "Hastighet",
+      "s": 0,
+      "d": ""
+    },
+    "1f18ebaa-7fb1-4f7d-a37f-45d6c6384c1f_paragraph": {
+      "v": 1,
+      "t": "Fiendens hastighet beräknas med hjälp av tidigare positionsuppskattningar. Du kan ange för AI-centraldatorn över vilken tidsperiod den ska beräkna hastigheten.",
+      "s": 0,
+      "d": ""
+    },
+    "d8b527af-463c-41fc-8695-104846fdfb39_header": {
+      "v": 1,
+      "t": "Upptäcktsfrekvens",
+      "s": 0,
+      "d": ""
+    },
+    "d8b527af-463c-41fc-8695-104846fdfb39_paragraph": {
+      "v": 1,
+      "t": "Varje sensor har en upptäcktsfrekvens, som är antalet tillfällen per sekund den har att upptäcka mål. Den faktiska upptäcktsfrekvensen påverkas dessutom av en upptäcktschans, som beror på målets signatur och avståndet till målet. En sensor med upptäcktsfrekvensen 20 ger i genomsnitt 10 upptäckter per sekund mot ett mål med 50% upptäcktschans.",
+      "s": 0,
+      "d": ""
+    },
+    "8c01af03-e32b-49eb-acd4-635d44a348a7_header": {
+      "v": 1,
+      "t": "Upptäcktssignaturer",
+      "s": 0,
+      "d": ""
+    },
+    "8c01af03-e32b-49eb-acd4-635d44a348a7_paragraph": {
+      "v": 1,
+      "t": "Ett fordon har en upptäcktssignatur för varje upptäcktstyp. Den kan visas i byggläget, eller genom att slå på upptäcktsvyn, välja den upptäcktstyp du är intresserad av och hålla muspekaren över fordonet. Den nominella signaturen är det avstånd där fiendens sensorer har 50% upptäcktschans; chansen avtar sedan långsamt och når till slut noll vid 25 gånger det nominella avståndet.",
+      "s": 0,
+      "d": ""
+    },
+    "fa2d4ad3-5b75-4d78-8c80-408cee3b0295_header": {
+      "v": 1,
+      "t": "Beräkningskapacitet",
+      "s": 0,
+      "d": ""
+    },
+    "fa2d4ad3-5b75-4d78-8c80-408cee3b0295_paragraph": {
+      "v": 1,
+      "t": "Varje instrument kräver en viss mängd beräkningskapacitet. <<Allmänna processorkort>> måste placeras ut för att ge denna kapacitet, annars minskar din upptäcktsfrekvens.",
+      "s": 0,
+      "d": ""
+    },
+    "1edfaa9e-43fb-4607-b94c-4b5a478a3d23_header": {
+      "v": 1,
+      "t": "Dela upptäckter",
+      "s": 0,
+      "d": ""
+    },
+    "1edfaa9e-43fb-4607-b94c-4b5a478a3d23_paragraph": {
+      "v": 1,
+      "t": "AI-centraldatorer i samma lag men på olika fordon kan dela sina positionsuppskattningar med varandra. För detta behöver du en <<sändare mellan fordon>> på den centraldator som SKICKAR upptäckterna. Den MOTTAGANDE centraldatorn använder den noggrannaste positionsuppskattningen. Genom att dela positionsuppskattningar kan varje centraldator ändå välja den bästa tiden för hastighetsuppskattning. Bara upptäckter av fordon delas; missiler och projektiler delas inte.",
+      "s": 0,
+      "d": ""
+    },
+    "9f07447f-9509-4c8d-8e3f-a510e3cb09cf_header": {
+      "v": 1,
+      "t": "Upptäcktstyper",
+      "s": 0,
+      "d": ""
+    },
+    "8a395d23-8777-4cae-9630-ce98f6f6fc3d_header": {
+      "v": 1,
+      "t": "Optisk",
+      "s": 0,
+      "d": ""
+    },
+    "8a395d23-8777-4cae-9630-ce98f6f6fc3d_paragraph": {
+      "v": 1,
+      "t": "Optiska sensorer (kameror) kan se genom glas och upptäcka mål ovanför vattnet. Retroreflexsystem kan dock upptäcka dessa sensorer. Rök stör optisk upptäckt – fordon som producerar rök kan ses på längre avstånd (rökmolnet syns mycket väl), men optiska sensorer har dålig noggrannhet om det finns rök mellan sensorn och målet.",
+      "s": 0,
+      "d": ""
+    },
+    "e5c3ff21-13a3-42d1-ac15-974bfab6a7b5_header": {
+      "v": 1,
+      "t": "Infraröd",
+      "s": 0,
+      "d": ""
+    },
+    "e5c3ff21-13a3-42d1-ac15-974bfab6a7b5_paragraph": {
+      "v": 1,
+      "t": "Infraröda sensorer upptäcker mål ovanför vattnet och kan inte upptäckas med retroreflex. Målen måste vara varma. IR-sensorer kan se genom rök. Eftersom snabba mål ofta är varma, på grund av framdrivning och friktionsvärme, är IR idealiskt för noggrann upptäckt av snabba mål.",
+      "s": 0,
+      "d": ""
+    },
+    "2475b13c-10db-4176-96c5-4276c6ba3f76_header": {
+      "v": 1,
+      "t": "Radar",
+      "s": 0,
+      "d": ""
+    },
+    "2475b13c-10db-4176-96c5-4276c6ba3f76_paragraph": {
+      "v": 1,
+      "t": "Radar upptäcker mål ovanför vattnet men avslöjar din position för fiendens passiva radarutrustning. Remsor försämrar aktiva radarers noggrannhet, på samma sätt som rök stör optisk upptäckt.",
+      "s": 0,
+      "d": ""
+    },
+    "452c3193-da42-4854-8bd1-b91e76e78707_header": {
+      "v": 1,
+      "t": "Sonar",
+      "s": 0,
+      "d": ""
+    },
+    "452c3193-da42-4854-8bd1-b91e76e78707_paragraph": {
+      "v": 1,
+      "t": "Sonar upptäcker mål under vattnet men avslöjar din position för fiendens passiva sonarutrustning",
+      "s": 0,
+      "d": ""
+    },
+    "6e86ea35-4d2d-4431-b856-5d0fe120b048_header": {
+      "v": 1,
+      "t": "Trådlös avlyssning",
+      "s": 0,
+      "d": ""
+    },
+    "6e86ea35-4d2d-4431-b856-5d0fe120b048_paragraph": {
+      "v": 1,
+      "t": "Du kan upptäcka fiendens trådlösa AI-signaler om de är tillräckligt nära och du har en trådlös avlyssnare.",
+      "s": 0,
+      "d": ""
+    },
+    "041878c2-774e-4874-b3c4-3bfd618b83d2_header": {
+      "v": 1,
+      "t": "Filtrering och uppskattning",
+      "s": 0,
+      "d": ""
+    },
+    "5de292cf-b311-463a-83e8-12cbff6d5541_header": {
+      "v": 1,
+      "t": "Bäringsfiltrering",
+      "s": 0,
+      "d": ""
+    },
+    "5de292cf-b311-463a-83e8-12cbff6d5541_paragraph": {
+      "v": 1,
+      "t": "Centraldatorn kan välja ett tidsintervall för bäringsfiltret. Om du till exempel ställer det på 3 sekunder används varje bäringsuppskattning från de senaste 3 sekunderna för att beräkna målets aktuella bäring. Gamla upptäckter projiceras fram till aktuell tid för att minska (men inte eliminera) den eftersläpning du annars kunde förvänta dig. Generellt gäller att ju fler bäringsuppskattningar du filtrerar, desto noggrannare blir bäringen. För mycket manöverdugliga mål på kort avstånd kan du vilja minska bäringsfiltrets tid så att bäringen reagerar snabbare på fiendens snabba svängar. Spelet viktar automatiskt observationerna efter deras noggrannhet, så en onoggrann sensor förstör inte medelvärdet.",
+      "s": 0,
+      "d": ""
+    },
+    "6bf1e0a6-7a36-4977-ad54-91073929973f_header": {
+      "v": 1,
+      "t": "Avståndsfiltrering",
+      "s": 0,
+      "d": ""
+    },
+    "6bf1e0a6-7a36-4977-ad54-91073929973f_paragraph": {
+      "v": 1,
+      "t": "Det som är möjligt (och beskrivs ovan) för bäring är också möjligt för avstånd.",
+      "s": 0,
+      "d": ""
+    },
+    "3896a5ee-09dc-45d9-9eda-69149798c455_header": {
+      "v": 1,
+      "t": "Position",
+      "s": 0,
+      "d": ""
+    },
+    "3896a5ee-09dc-45d9-9eda-69149798c455_paragraph": {
+      "v": 1,
+      "t": "Positionen som AI-centraldatorn beräknar är kombinationen av fiendens bäring och avståndet till fienden.",
+      "s": 0,
+      "d": ""
+    },
+    "ba96a11e-e4e0-48f1-84a8-e52461b85e3a_header": {
+      "v": 1,
+      "t": "Hastighetsuppskattning",
+      "s": 0,
+      "d": ""
+    },
+    "ba96a11e-e4e0-48f1-84a8-e52461b85e3a_paragraph": {
+      "v": 1,
+      "t": "Hastigheten beräknas med positionen nu och positionen för X sekunder sedan, där X är intervallet för hastighetsuppskattning (och kan ställas in). Ett långt intervall kan hjälpa till att filtrera bort målets oregelbundna rörelser och ge en bra hastighetsuppskattning även med upptäckter av relativt dålig kvalitet. Ett kort intervall kan hjälpa till att följa ett mål som svänger eller flyger i cirkel.",
+      "s": 0,
+      "d": ""
+    },
+    "3b9c99a0-87fb-4c6c-a059-4d84c8f0b69d_header": {
+      "v": 1,
+      "t": "Upptäckt av missiler/projektiler",
+      "s": 0,
+      "d": ""
+    },
+    "40ff1aa2-56f5-4aea-a27c-277fcabe6061_header": {
+      "v": 1,
+      "t": "Signaturer",
+      "s": 0,
+      "d": ""
+    },
+    "40ff1aa2-56f5-4aea-a27c-277fcabe6061_paragraph": {
+      "v": 1,
+      "t": "Missiler och projektiler har både aktiva och passiva upptäcktssignaturer. Den aktiva signaturen beror på projektilens storlek, den passiva på dragkraften. (Den passiva signaturen är alltså noll för skott, glidande missiler, magnetminor osv. – bara motordrivna missiler/torpeder har en signatur.)",
+      "s": 0,
+      "d": ""
+    },
+    "35d4d503-8d60-4497-a9ba-289c17e3f489_header": {
+      "v": 1,
+      "t": "Sensorer",
+      "s": 0,
+      "d": ""
+    },
+    "35d4d503-8d60-4497-a9ba-289c17e3f489_paragraph": {
+      "v": 1,
+      "t": "Aktiv radar kan upptäcka missiler och projektiler ovanför vattnet med hjälp av deras aktiva signatur. IR-sensorer och optiska sensorer (utom målföljare, koincidensavståndsmätare och bojar) kan upptäcka missiler med hjälp av deras passiva signatur. Under vattnet kan aktiv sonar upptäcka alla missiler (även drivande minor), och passiv sonar kan upptäcka torpeder. 360-graderssensorer fungerar också, men har mycket kortare räckvidd.",
+      "s": 0,
+      "d": ""
+    },
+    "0a28b920-4bf8-4e78-8c58-f819f48dd6d7_header": {
+      "v": 1,
+      "t": "Ammunitionsdetektorer",
+      "s": 0,
+      "d": ""
+    },
+    "0a28b920-4bf8-4e78-8c58-f819f48dd6d7_paragraph": {
+      "v": 1,
+      "t": "Ammunitionsdetektorer kan upptäcka både aktiva och passiva signaturer, men inte fordon. De behövs därför oftast inte på fordon med mångsidiga sensoruppsättningar.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "System",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

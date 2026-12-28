@@ -1,0 +1,467 @@
+{
+  "Items": {
+    "Button_AutoConfigure": {
+      "v": 1,
+      "t": "Configurar a perna inteira a partir de como foi construída",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigure_Tip": {
+      "v": 1,
+      "t": "Mede esta perna e configura quadril, joelho, tornozelo e pé. Pressione uma vez, em qualquer articulação da perna. Escolhe uma passada e altura de passo que as articulações aguentam, nomeia a perna e amplia a faixa de uma articulação se ela não conseguir manter a pose construída. Detalhes no registro.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Opposite": {
+      "v": 1,
+      "t": "Tornar esta a perna oposta",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Opposite_Tip": {
+      "v": 1,
+      "t": "Desloca esta articulação em meio ciclo e inverte sua amplitude, transformando uma perna copiada na oposta. Copie uma perna pronta para o outro lado e pressione isto nas cópias.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Report": {
+      "v": 1,
+      "t": "Escrever um relatório de marcha no registro",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Report_Tip": {
+      "v": 2,
+      "t": "Registra tudo sobre a marcha deste andador: o acionador, como cada articulação está montada, o que cada eixo exige e quais pés estão apoiados. Envie isto quando um andador não andar.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ShapeToAll": {
+      "v": 1,
+      "t": "Aplicar esta forma a todas as outras articulações",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ShapeToAll_Tip": {
+      "v": 1,
+      "t": "Copia o acionamento, o canal, a amplitude, o centro, a curva e o apoio desta articulação para todas as outras articulações do veículo. As fases não são alteradas.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Sine": {
+      "v": 1,
+      "t": "Seno",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Sine_Tip": {
+      "v": 1,
+      "t": "Vaivém suave. Para um balanço do corpo, um contrapeso ou uma articulação que nunca apoia um pé.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_StanceSwing": {
+      "v": 1,
+      "t": "Apoio e balanço",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_StanceSwing_Tip": {
+      "v": 1,
+      "t": "Para uma articulação cujo pé toca o chão. Oscila de forma constante enquanto apoiado, depois volta rápido pelo ar.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_SwingLift": {
+      "v": 1,
+      "t": "Elevação no balanço (joelhos)",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_SwingLift_Tip": {
+      "v": 1,
+      "t": "Para um joelho. Mantém a pose enquanto apoiado, depois dobra uma vez para levantar o pé no balanço. Dê a ele a mesma fase e apoio do seu quadril.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Triangle": {
+      "v": 1,
+      "t": "Triângulo",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Triangle_Tip": {
+      "v": 1,
+      "t": "Taxa constante na ida e taxa constante na volta, virando bruscamente em cada extremidade.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Ankle": {
+      "v": 1,
+      "t": "Coloque uma articulação esférica na parte de baixo da perna, voltada para baixo, com o pé abaixo dela, e defina-a como 'mantendo o pé nivelado'. Ela cancela a inclinação das articulações acima para que o pé fique plano. Isto usa os dois eixos, então definir um define o outro.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Arrived": {
+      "v": 1,
+      "t": "sem buscar (o pé já está baixo o suficiente)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FootNow": {
+      "v": 1,
+      "t": "O pé está a {0}m de altura, esta perna está {1} e está {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_GroundSeek": {
+      "v": 2,
+      "t": "Permite que esta perna alcance para baixo quando seu pé está fora do chão, para descer em uma depressão. Coloque o mesmo nome de perna no pé de fixação abaixo. Só alcança para baixo, e só enquanto apoiada. Use uma articulação que alongue a perna, normalmente o joelho, não o quadril.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMounting": {
+      "v": 1,
+      "t": "Um quadril deve ser uma articulação esférica. Definir um eixo para posicionar o pé define os dois.\n\nA haste pode apontar para baixo para uma perna sob a máquina, ou para o lado para uma ao lado dela. A articulação deve estar voltada para frente ou para trás ao longo do veículo, ou a perna rema para o lado. Enquanto esta aba estiver aberta, a direção do passo é desenhada na máquina, em vermelho se a articulação estiver rotacionada demais.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Escolha o que aciona cada eixo: seu próprio controlador, o ciclo de caminhada, onde o pé precisa estar ou manter o pé nivelado. Só as configurações dessa escolha são mostradas. A correção de nivelamento é somada a todos, exceto manter o pé nivelado.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_KneeFit": {
+      "v": 1,
+      "t": "Ative 'montado ao contrário' só se esta articulação girar para o lado oposto ao que a perna precisa. Use o centro para eliminar qualquer ângulo em que ela fique quando a perna está reta.\n\nPara escolher um joelho humano ou de ave, use 'joelho dobra para frente' no quadril. Inverter o joelho em vez disso dobra a perna ao meio.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Levelling": {
+      "v": 2,
+      "t": "Estes fazem este eixo corrigir a inclinação do andador. Pernas dianteiras e traseiras precisam de sinais frente e trás opostos, e pernas esquerdas e direitas, sinais lado a lado opostos. Se uma configuração piorar, inverta o sinal.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoFoot": {
+      "v": 1,
+      "t": "Nenhum pé de fixação se chama '{0}', então não há nada a buscar",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoLeg": {
+      "v": 1,
+      "t": "Sem nome de perna, então este eixo não está buscando nada",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoReach": {
+      "v": 1,
+      "t": "<!Perna totalmente esticada, sem espaço para a passada. Reduza a altura em pé para menos de {0}m.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Now": {
+      "v": 1,
+      "t": "Este eixo está em {0} do seu ciclo",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PlaceFoot": {
+      "v": 1,
+      "t": "Este eixo é calculado a partir de onde o pé precisa estar: defina a passada e a altura do passo e os ângulos seguem. Defina a articulação de cima da perna como quadril e a de baixo como joelho, com o mesmo nome de perna nas duas.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Planted": {
+      "v": 1,
+      "t": "apoiada",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Reach": {
+      "v": 1,
+      "t": "Esta perna consegue uma passada de até {0}m nesta altura",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Reaching": {
+      "v": 1,
+      "t": "buscando {0}m mais para baixo",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Swinging": {
+      "v": 1,
+      "t": "em balanço",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TooLong": {
+      "v": 1,
+      "t": "<!Passada de {0}m pedida, mas esta perna só consegue {1}m nesta altura. O pé vai ficar aquém.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Trim": {
+      "v": 1,
+      "t": "Corrigindo {0}° agora",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Ankle": {
+      "v": 1,
+      "t": "Mantendo o pé nivelado",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Ankle_Tip": {
+      "v": 1,
+      "t": "Cancela a inclinação que as articulações acima colocam na perna, mantendo o pé plano. Usa os dois eixos. Nenhuma correção de nivelamento é somada.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Controller": {
+      "v": 1,
+      "t": "Seu próprio controlador",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Controller_Tip": {
+      "v": 2,
+      "t": "Mantém o ângulo que seu controlador pedir, como um bloco giratório normal. A correção de nivelamento ainda é somada por cima.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Cycle": {
+      "v": 1,
+      "t": "O ciclo de caminhada",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Cycle_Tip": {
+      "v": 1,
+      "t": "Segue um ciclo nomeado com fase, amplitude, centro e curva, ajustados à mão. Para pernas, 'onde o pé precisa estar' costuma ser melhor e é o que o botão de configuração usa. Use isto para caudas, balanços do corpo e articulações que nunca se apoiam.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_PlaceFoot": {
+      "v": 1,
+      "t": "Onde o pé precisa estar",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_PlaceFoot_Tip": {
+      "v": 1,
+      "t": "Calculado a partir do trajeto do pé: defina a passada e a altura do passo e os ângulos do quadril e do joelho seguem, sem ajustar articulações umas contra as outras.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ankle": {
+      "v": 1,
+      "t": "Tornozelo",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ankle_Tip": {
+      "v": 1,
+      "t": "Tornar esta a articulação que mantém o pé plano enquanto o resto da perna oscila",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Swivel": {
+      "v": 1,
+      "t": "Eixo de giro",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Swivel_Tip": {
+      "v": 1,
+      "t": "O eixo em que um bloco giratório comum gira",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Tilt": {
+      "v": 1,
+      "t": "Eixo de inclinação",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Tilt_Tip": {
+      "v": 1,
+      "t": "O segundo eixo da articulação esférica, que a inclina para fora do próprio eixo",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Gravity": {
+      "v": 1,
+      "t": "Gravidade",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Gravity_Tip": {
+      "v": 1,
+      "t": "Mantém o pé nivelado com o horizonte. Mais barato; serve para terreno plano.",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Ground": {
+      "v": 1,
+      "t": "O chão abaixo",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Ground_Tip": {
+      "v": 1,
+      "t": "Deita o pé plano na encosta, para que a sola mantenha contato total em um morro.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Hip": {
+      "v": 1,
+      "t": "Quadril, a articulação de cima",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Hip_Tip": {
+      "v": 1,
+      "t": "A articulação de cima da perna. Guarda as medidas da perna e calcula a pose inteira.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Knee": {
+      "v": 1,
+      "t": "Joelho, a articulação de baixo",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Knee_Tip": {
+      "v": 1,
+      "t": "A articulação abaixo do quadril. Segue o quadril e só precisa do mesmo nome de perna.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Deixar um ciclo de caminhada acionar esta articulação em vez de uma protoboard",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Marcha",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Roll": {
+      "v": 1,
+      "t": "Eixo de rolagem",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Roll_Tip": {
+      "v": 1,
+      "t": "O terceiro eixo da articulação esférica. Posicionar um pé e mantê-lo nivelado nunca o movem, então ele só pode seguir o próprio controlador ou o ciclo de caminhada.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FootStands": {
+      "v": 1,
+      "t": "Onde o pé fica em relação ao quadril. Configurar a perna mede isso a partir de como foi construída.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMountingQuarterTurn": {
+      "v": 1,
+      "t": "Um quadril deve ser uma articulação esférica. Definir um eixo para posicionar o pé define os dois.\n\nA haste pode apontar para baixo para uma perna sob o andador, ou para o lado para uma ao lado dele. Um quadril voltado para fora da lateral abre a coxa para o lado, como a perna de um caranguejo. Enquanto esta aba estiver aberta, a direção do passo é desenhada no andador, em vermelho se a articulação estiver rotacionada demais.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToLegJoints": {
+      "v": 1,
+      "t": "Copiar para os outros quadris ou joelhos",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToLegJoints_Tip": {
+      "v": 1,
+      "t": "Configure esta articulação como quadril ou joelho para copiar as configurações dela para as outras.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToHips": {
+      "v": 1,
+      "t": "Copiar para os outros quadris ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToKnees": {
+      "v": 1,
+      "t": "Copiar para os outros joelhos ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToHips_Tip": {
+      "v": 1,
+      "t": "Copia as configurações deste quadril para todos os outros quadris do veículo. Cada um mantém o próprio nome de perna, fase e medidas, e o nivelamento mantém o próprio sentido.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToKnees_Tip": {
+      "v": 1,
+      "t": "Copia as configurações deste joelho para todos os outros joelhos do veículo. Cada um mantém o próprio nome de perna, fase e medidas, e o nivelamento mantém o próprio sentido.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigureKeeping": {
+      "v": 1,
+      "t": "Configurar esta perna, mantendo meus ajustes",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigureKeeping_Tip": {
+      "v": 1,
+      "t": "O mesmo, mas os limites de ângulo que você alterou não são mexidos, e uma perna já configurada mantém altura em pé, altura do passo, sentido do joelho, abertura e deslocamento do pé. A passada é encurtada para caber dentro dos limites. Detalhes no registro.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMountingEitherJoint": {
+      "v": 2,
+      "t": "Um quadril é uma articulação esférica, ou um bloco giratório com o eixo apontando para fora da lateral do veículo. Em uma articulação esférica, definir um eixo para posicionar o pé define os dois.\n\nA haste pode apontar para baixo, para uma perna sob o andador, ou para o lado, para uma ao lado dele. Um quadril voltado para fora da lateral move a coxa para o lado, como a perna de um caranguejo. Enquanto esta aba está aberta, a direção do passo é desenhada no andador, em vermelho se a articulação estiver rotacionada demais.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToSecondKnees": {
+      "v": 1,
+      "t": "Copiar para os outros segundos joelhos ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToSecondKnees_Tip": {
+      "v": 1,
+      "t": "Copia as configurações deste segundo joelho para todos os outros segundos joelhos do veículo. Cada um mantém o próprio nome de perna e o próprio sentido de giro.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SecondKnee": {
+      "v": 1,
+      "t": "Esta articulação gira quando o joelho de cima dobra. Escolha quanto com 'Segue o joelho'. Configurar a perna a partir do quadril ajusta o resto.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_SecondKnee": {
+      "v": 1,
+      "t": "Segundo joelho, abaixo do joelho",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_SecondKnee_Tip": {
+      "v": 1,
+      "t": "Uma articulação abaixo do joelho. Gira quando o joelho dobra e precisa do mesmo nome de perna.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

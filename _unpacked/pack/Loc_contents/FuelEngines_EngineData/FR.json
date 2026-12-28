@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "Attribute_BatteryChargeDrive": {
+      "v": 1,
+      "t": "Part de charge des batteries",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BatteryChargeDrive_tip": {
+      "v": 2,
+      "t": "Part de la puissance maximale du moteur qu'il demande pour charger les batteries, limitée à la capacité restante de celles-ci",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRelativeRpm": {
+      "v": 1,
+      "t": "Régime maximal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRelativeRpm_tip": {
+      "v": 1,
+      "t": "Le moteur sera limité à cette fraction du régime maximal possible",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth": {
+      "v": 1,
+      "t": "Profondeur de simplification de l'enveloppe : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth_tip": {
+      "v": 1,
+      "t": "0 = désactivé. 1 simplifie tous les blocs intérieurs (seule l'enveloppe la plus externe reste détaillée). Des valeurs plus élevées gardent plus de couches intérieures détaillées. Réduit le nombre de sommets des grands moteurs.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers": {
+      "v": 1,
+      "t": "Masquer l'intérieur, garder les couches extérieures : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers_tip": {
+      "v": 1,
+      "t": "0 = désactivé. 1 masque les blocs à l'intérieur du moteur et ne garde que sa couche extérieure. 2 garde deux couches, et ainsi de suite. Les blocs masqués fonctionnent toujours. Les grands moteurs sont ainsi plus rapides à afficher.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

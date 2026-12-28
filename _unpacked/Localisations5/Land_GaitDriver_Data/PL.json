@@ -1,0 +1,305 @@
+{
+  "Items": {
+    "Attribute_AlwaysRun": {
+      "v": 1,
+      "t": "Działaj zawsze",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AlwaysRun_tip": {
+      "v": 1,
+      "t": "Uruchamia cykl z pełną prędkością, ignorując przepustnicę. Do sprawdzenia chodu przed jazdą.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChannelName": {
+      "v": 1,
+      "t": "Nazwa kanału",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChannelName_tip": {
+      "v": 1,
+      "t": "Nazwa tego cyklu chodu. Podążają za nim przeguby i stopy o tej samej nazwie.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DeadZone": {
+      "v": 1,
+      "t": "Martwa strefa {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DeadZone_tip": {
+      "v": 1,
+      "t": "Sygnał wejściowy potrzebny, zanim nogi ruszą. Zapobiega dreptaniu, gdy drążek jest prawie na środku.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FullStrideAt": {
+      "v": 1,
+      "t": "Pełny krok przy {0} prędkości maks.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FullStrideAt_tip": {
+      "v": 2,
+      "t": "Część prędkości maksymalnej, przy której pojazd kroczący osiąga pełny krok i kadencję. Przy niskiej wartości dzieje się to prawie od razu, przy wysokiej później. Zero wyłącza przełożenie. Wykres pokazuje, gdzie pojazd kroczący jest na krzywej.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Przyczepność wszystkich stóp {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "Siła pchania wzdłuż podłoża na niuton docisku, mniej więcej maksymalne przyspieszenie pojazdu kroczącego w g. Przycisk konfiguracji kopiuje ją do każdej stopy z zaciskiem. Zwiększ, jeśli stopy się ślizgają.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoldRideHeight": {
+      "v": 1,
+      "t": "Utrzymuj prześwit",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoldRideHeight_tip": {
+      "v": 2,
+      "t": "Nogi na tym kanale utrzymują pojazd kroczący na zadanym prześwicie. Zakładka „Chód” każdej nogi ustala, jak bardzo pomaga.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegCount": {
+      "v": 1,
+      "t": "Nogi: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegCount_tip": {
+      "v": 2,
+      "t": "Ile nóg ma ten pojazd kroczący. Uzupełniane przyciskiem konfiguracji.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LongestStride": {
+      "v": 1,
+      "t": "Najdłuższy krok {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LongestStride_tip": {
+      "v": 2,
+      "t": "Część zmierzonego kroku używana przy pełnej prędkości. Jeden to pełny zasięg nogi. Zmniejsz, jeśli pojazd kroczący potyka się o własne nogi przy dużej prędkości.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pattern": {
+      "v": 1,
+      "t": "Wzorzec chodu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pattern_tip": {
+      "v": 1,
+      "t": "Jak nogi są rozłożone w cyklu. Stosowane przez „Przygotuj całą maszynę do chodu”. „Ręczny” zostawia wpisane fazy bez zmian.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerBudget": {
+      "v": 1,
+      "t": "Moc na chód {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerBudget_tip": {
+      "v": 1,
+      "t": "Maksymalna moc na sekundę, jaką mogą łącznie pobierać wszystkie nogi. Dzielona wg zapotrzebowania; gdy brakuje, wszystkie nogi zwalniają razem. Zero oznacza brak limitu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RideHeight": {
+      "v": 1,
+      "t": "Prześwit {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RideHeight_tip": {
+      "v": 1,
+      "t": "Wysokość środka masy nad podłożem. Wyżej łatwiej pokonać nierówny teren; niżej stabilniej.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShortestStride": {
+      "v": 1,
+      "t": "Najkrótszy krok {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShortestStride_tip": {
+      "v": 2,
+      "t": "Część kroku używana z miejsca. Zależy od rzeczywistej prędkości, nie przepustnicy, więc pojazd kroczący zablokowany o ścianę stawia krótkie kroki. Ustaw równą „Najdłuższemu krokowi”, aby to wyłączyć.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowestCadence": {
+      "v": 1,
+      "t": "Najniższa kadencja {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowestCadence_tip": {
+      "v": 1,
+      "t": "Część pełnej częstotliwości cyklu używana z miejsca. Mnoży się z „Najkrótszym krokiem”, więc obie niskie dają powolny start. Obrót w miejscu nie ma przełożenia. Ustaw jeden, aby przełożenie dotyczyło tylko kroku.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Speed": {
+      "v": 1,
+      "t": "Pełna prędkość {0} cykli/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Speed_tip": {
+      "v": 2,
+      "t": "Cykle chodu na sekundę przy pełnej przepustnicy. Każda noga robi jeden krok na cykl, więc duże, wolne pojazdy kroczące potrzebują niskiej wartości.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandFraction": {
+      "v": 1,
+      "t": "Postawa na {0} zasięgu nogi",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandFraction_tip": {
+      "v": 2,
+      "t": "Wysokość postawy jako część zasięgu nogi. Blisko pełnego zasięgu nie ma miejsca na krok, więc pojazd kroczący trzęsie się przy wysokiej kadencji. Zacznij od ok. 0.75. Zero zachowuje wysokość z budowy.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StrideRamp": {
+      "v": 1,
+      "t": "Krok rośnie z przepustnicą {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StrideRamp_tip": {
+      "v": 1,
+      "t": "O ile krótsze są kroki przy małej przepustnicy. Zero zachowuje pełny krok przy każdej prędkości; przy jedynce nogi ledwie stąpają, dopóki nie zwiększysz przepustnicy. Prędkość to krok razy kadencja, więc przy małej przepustnicy pojazd idzie dużo wolniej.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnAuthority": {
+      "v": 1,
+      "t": "Skręcanie nogami {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnAuthority_tip": {
+      "v": 1,
+      "t": "Długość kroku przy skręcie: jedna strona idzie do przodu, druga do tyłu, więc czysty skręt odbywa się w miejscu. Niska wartość daje wiele małych kroków i wolny skręt; wysoka – mniej długich kroków i szybki skręt. Zero wyłącza skręcanie nogami.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke": {
+      "v": 1,
+      "t": "Ruch biodra",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke_tip": {
+      "v": 1,
+      "t": "Jak biodra ze stopami wysuniętymi na bok przenoszą stopę do przodu i do tyłu. Stosowane przez „Przygotuj całą maszynę do chodu”.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAcross": {
+      "v": 1,
+      "t": "Przesunięcie między stronami {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAcross_tip": {
+      "v": 1,
+      "t": "Jak bardzo przesunięte w czasie są kroki obu stron. 0.5 – strony naprzemiennie, tak chodzą owady i pareczniki. 0 – każda para razem, tak chodzą krocionogi.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAlongASide": {
+      "v": 1,
+      "t": "Przesunięcie wzdłuż boku {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAlongASide_tip": {
+      "v": 1,
+      "t": "O jaką część cyklu każda noga kroczy za sąsiednią. 0.5 to trójpodpór owada, 0.33 – jego czteropodpór, małe wartości – powolna fala.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveRunsForwards": {
+      "v": 1,
+      "t": "Fala biegnie od tyłu do przodu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveRunsForwards_tip": {
+      "v": 1,
+      "t": "Wł.: każda strona kroczy od tylnej nogi do przodu, jak owady i krocionogi. Wył.: od przodu do tyłu, jak pareczniki.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandTallWhenStopped": {
+      "v": 1,
+      "t": "Prostuj nogi po zatrzymaniu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandTallWhenStopped_tip": {
+      "v": 1,
+      "t": "Prostuje nogi, gdy pojazd kroczący się zatrzyma. Zginają się znowu, gdy rusza.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandLowWhenStopped": {
+      "v": 1,
+      "t": "Uginaj nogi po zatrzymaniu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandLowWhenStopped_tip": {
+      "v": 1,
+      "t": "Zgina nogi, aby obniżyć pojazd kroczący, gdy się zatrzyma. Prostują się znowu, gdy rusza. Po włączeniu naciśnij przycisk konfiguracji, aby przeguby mogły zgiąć się wystarczająco.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PauseOnEachStep": {
+      "v": 1,
+      "t": "Pauza przy każdym kroku {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PauseOnEachStep_tip": {
+      "v": 1,
+      "t": "Do ciężkiego chodu: każda stopa łagodnie opada, pojazd kroczący zatrzymuje się na niej, a potem się odpycha. Zero to równy chód. Stopy potrzebują przyczepności, by zatrzymać pojazd kroczący przy każdym kroku; gdy jej brakuje, ślizgają się. Bez pauzy przy krokach w bok.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_On": {
+      "v": 1,
+      "t": "Generator chodu włączony",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_On_tip": {
+      "v": 1,
+      "t": "Wyłącz, aby zatrzymać nogi i stać w miejscu, bez względu na to, czego żąda sterowanie. Płytka stykowa może to przełączać.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

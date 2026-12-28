@@ -1,0 +1,581 @@
+{
+  "Items": {
+    "Button_Configure": {
+      "v": 1,
+      "t": "Régler toute la machine pour marcher",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Configure_Tip": {
+      "v": 1,
+      "t": "Trouve, mesure et met en phase chaque jambe pour la démarche ci-dessus, et copie l'adhérence sur chaque pied. Écrase les jambes réglées à la main : appuyez avant de peaufiner, pas après. Les détails vont dans le journal.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace": {
+      "v": 1,
+      "t": "Enregistrer la démarche pendant {0} secondes",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace_Tip": {
+      "v": 1,
+      "t": "Consigne {0} secondes de chaque jambe, par axe et par pas physique : position dans le cycle, phase, appui, et position demandée du pied comparée à sa position réelle. Contrairement à l'enregistrement du pied agrippant, cela inclut les pieds en l'air. Marchez, arrêtez-vous et laissez tourner.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Attitude": {
+      "v": 1,
+      "t": "Inclinée de {0}° vers l'avant et de {1}° sur la gauche, à {2} m de hauteur",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Channel": {
+      "v": 1,
+      "t": "Pilote le canal « {0} »",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Clash": {
+      "v": 1,
+      "t": "<!{0} générateurs sont réglés sur « {1} » !> Seul le premier fonctionne. Donnez à chacun son propre nom.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Grip": {
+      "v": 2,
+      "t": "L'adhérence limite l'accélération : environ autant de g avec tous les pieds posés. Le bouton de réglage la copie sur chaque pied agrippant. Si le marcheur avance plus lentement que ses jambes ne font de pas, les pieds glissent : augmentez-la.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HeightError": {
+      "v": 1,
+      "t": ", soit {0} m d'écart avec la garde au sol",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HowTo": {
+      "v": 1,
+      "t": "Réglage à la main : choisissez Manuel et activez « Toujours actif ». Dans l'onglet Démarche de chaque articulation, donnez à un côté la phase 0 et à l'autre 0,5, et faites poser chaque pied agrippant sur la partie du cycle que balaie sa jambe. Désactivez « Toujours actif » une fois terminé.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Fait tourner un cycle de marche sur un canal nommé. Chaque rotule, bloc rotatif et pied agrippant de ce canal le suit avec sa propre phase.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Left": {
+      "v": 1,
+      "t": "gauche",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoChannel": {
+      "v": 1,
+      "t": "Aucun nom de canal défini, rien ne peut donc suivre ce générateur",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoSidestep": {
+      "v": 1,
+      "t": "Aucun pas latéral demandé.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Pattern": {
+      "v": 2,
+      "t": "Choisissez une démarche, puis appuyez sur « Régler toute la machine pour marcher ». Cela trouve chaque jambe (une articulation, une articulation en dessous, un pied agrippant à l'extrémité), la mesure et la met en phase selon sa place sur le marcheur.\n\nLe trot convient à la plupart des marcheurs. La vague garde le plus de pieds au sol : utilisez-la si le marcheur tombe. Appuyez de nouveau après avoir changé de démarche, ou ajouté ou perdu une jambe.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Position": {
+      "v": 1,
+      "t": "Position dans le cycle {0} sur 1",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Power": {
+      "v": 1,
+      "t": "Les articulations tournent gratuitement à 45°/s et consomment de la puissance au-delà, davantage pour les jambes lourdes. Ceci plafonne ce que la marche peut consommer ; en cas de manque, toutes les jambes ralentissent ensemble. Zéro signifie aucun plafond. Fixez-en un pour éviter qu'une course n'affame les boucliers ou les moteurs.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerDraw": {
+      "v": 1,
+      "t": "Jambes consommant {0} sur {1} de puissance/s autorisée.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerDrawNoLimit": {
+      "v": 1,
+      "t": "Jambes consommant {0} de puissance/s, sans limite.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerNotStarved": {
+      "v": 1,
+      "t": " Chaque jambe a assez de puissance pour tourner aussi vite que demandé.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerSomeStarved": {
+      "v": 1,
+      "t": " <!Certaines jambes manquent de puissance et tournent moins vite que demandé.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Rate": {
+      "v": 1,
+      "t": "Fonctionne à {0} cycles par seconde",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Right": {
+      "v": 1,
+      "t": "droite",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Sidestep": {
+      "v": 1,
+      "t": "Pas de côté de {0} vers la {1} ; jambes orientées à {2}° de l'axe avant.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepHinged": {
+      "v": 1,
+      "t": " {0} hanches sur {1} ne peuvent pas faire de pas de côté : leurs jambes pendent d'une charnière, qui ne peut pas orienter un pas sur le côté. Les jambes suspendues à une rotule le peuvent.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepNotAiming": {
+      "v": 1,
+      "t": " Les jambes ne sont pas orientées, donc la machine ne se déplacera pas latéralement.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed": {
+      "v": 1,
+      "t": "La vitesse est la cadence de cycle multipliée par la foulée : augmentez la cadence pour aller plus vite. Un cycle plus rapide coûte de la puissance : les articulations peuvent atteindre jusqu'à trois fois leur vitesse sans puissance. Vous êtes averti si les jambes ne peuvent pas tourner assez vite ou n'en ont pas les moyens.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit": {
+      "v": 1,
+      "t": " C'est la limite des jambes. Pour aller plus vite, donnez-leur plus de puissance, des jambes plus légères ou plus longues - une foulée plus longue seule n'aidera pas.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedCould": {
+      "v": 2,
+      "t": " Les jambes pourraient suivre {0} cycles/s (environ {1} m/s). Augmentez la cadence de cycle.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedNow": {
+      "v": 1,
+      "t": "Plein gaz : environ {0} m/s ({1} m par cycle à {2} cycles/s).",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StandHeight": {
+      "v": 2,
+      "t": "Hauteur debout, en fraction de l'allonge de la jambe. Trop haute, et les jambes n'ont plus de place pour avancer : le marcheur tremble à cadence élevée. Commencez vers 0,75. Zéro conserve la hauteur à laquelle les jambes sont construites.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Stride": {
+      "v": 1,
+      "t": "La foulée de chaque jambe est mesurée d'après son allonge lors de la configuration. Ceci règle la part que les jambes abandonnent à bas régime ; zéro garde la foulée complète à toute vitesse. La vitesse est la foulée multipliée par la cadence, donc augmenter ceci rend les bas régimes bien plus lents.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Legs": {
+      "v": 1,
+      "t": "Jambes suivant ce canal",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Legs_Tip": {
+      "v": 1,
+      "t": "Chaque axe suivant ce canal et sa position dans le cycle. Activez « toujours actif » pour vérifier l'espacement",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Now": {
+      "v": 1,
+      "t": "En cours",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Now_Tip": {
+      "v": 1,
+      "t": "Ce que fait le cycle en ce moment",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Pattern": {
+      "v": 1,
+      "t": "Comment cette machine marche",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Pattern_Tip": {
+      "v": 1,
+      "t": "Choisissez une démarche, puis appuyez sur le bouton de configuration pour y adapter chaque jambe",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_None": {
+      "v": 1,
+      "t": "Rien ne suit encore ce canal. Indiquez le nom de ce canal dans l'onglet Démarche d'une articulation.",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Numbered": {
+      "v": 1,
+      "t": "Jambe {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Planted": {
+      "v": 1,
+      "t": "au sol",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Row": {
+      "v": 1,
+      "t": "{0} {1} : phase {2}, à {3} de son cycle, {4}",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Swinging": {
+      "v": 1,
+      "t": "en balancement",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Swivel": {
+      "v": 1,
+      "t": "pivot",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Tilt": {
+      "v": 1,
+      "t": "inclinaison",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Unnumbered": {
+      "v": 1,
+      "t": "Jambe sans numéro",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Alternating": {
+      "v": 1,
+      "t": "Alterné (par numéro de jambe)",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Alternating_Tip": {
+      "v": 2,
+      "t": "Ancien mode : les jambes impaires avancent, puis les paires. Conservé pour les anciens marcheurs. Utilisez plutôt Trot.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Amble": {
+      "v": 1,
+      "t": "Amble rompu",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Amble_Tip": {
+      "v": 2,
+      "t": "Un amble où les jambes de chaque côté sont légèrement décalées, pour que le marcheur ne repose jamais sur un seul côté. Bien plus stable que l'amble.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Bound": {
+      "v": 1,
+      "t": "Bonds",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Bound_Tip": {
+      "v": 1,
+      "t": "Jambes avant ensemble, puis jambes arrière ensemble.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_FrontThenBack": {
+      "v": 1,
+      "t": "Avant puis arrière",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_FrontThenBack_Tip": {
+      "v": 2,
+      "t": "La moitié avant avance, puis la moitié arrière, sans tenir compte des côtés. Pour les marcheurs sans deux côtés identiques, comme un tripode.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Gallop": {
+      "v": 1,
+      "t": "Galop",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Gallop_Tip": {
+      "v": 2,
+      "t": "Jambes arrière, puis avant, un côté menant. Le plus rapide et le moins stable, souvent sur deux pieds ou moins.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Manual": {
+      "v": 1,
+      "t": "Manuel",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Manual_Tip": {
+      "v": 1,
+      "t": "Laisse la phase de chaque articulation telle que saisie.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Pace": {
+      "v": 1,
+      "t": "Amble",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Pace_Tip": {
+      "v": 2,
+      "t": "Les deux jambes d'un même côté ensemble. Le marcheur roule d'un côté à l'autre.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Ripple": {
+      "v": 1,
+      "t": "Vague circulaire",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Ripple_Tip": {
+      "v": 1,
+      "t": "Une jambe à la fois en faisant le tour, chacune passant le relais à sa voisine. La démarche la plus stable pour un nombre impair de jambes.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot": {
+      "v": 1,
+      "t": "Trot",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot_Tip": {
+      "v": 1,
+      "t": "Paires diagonales ensemble. Convient à la plupart des machines. Sur six jambes, c'est le tripode alterné ; sur deux, une marche.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition": {
+      "v": 1,
+      "t": "Vague",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition_Tip": {
+      "v": 1,
+      "t": "Un pied à la fois, de l'arrière vers l'avant. Le plus lent et le plus stable - idéal pour les machines lourdes ou à nombreuses jambes.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "L'horloge d'un cycle de marche",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Générateur de démarche",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Roll": {
+      "v": 1,
+      "t": "roulis",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Power2": {
+      "v": 1,
+      "t": "Les articulations tournent gratuitement jusqu'à {0}°/s. Au-delà, cela coûte un montant constant, davantage pour les jambes lourdes et un cycle rapide. L'onglet « Puissance des jambes » montre chaque jambe. Ceci plafonne ce que la marche peut consommer ; en cas de manque, toutes les jambes ralentissent ensemble. Zéro signifie aucun plafond.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Stroke": {
+      "v": 1,
+      "t": "Mouvement de hanche : comment les hanches aux pieds écartés sur le côté portent le pied vers l'avant et l'arrière. « Lacet » et « Les deux » nécessitent une hanche à rotule dont la tige pointe vers le bas. Les autres jambes gardent « Roulis ».",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Wave": {
+      "v": 1,
+      "t": "Tripode d'insecte : 0,5 et 0,5. Tétrapode : 0,33 et 0,33. Mille-pattes : 0,1 et 0. Scolopendre : 0,1 et 0,5, de l'avant vers l'arrière.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Metachronal": {
+      "v": 1,
+      "t": "Onde métachronale",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Metachronal_Tip": {
+      "v": 1,
+      "t": "Une onde de pas le long de chaque côté, avec le décalage réglé ci-dessous. Couvre les insectes, les mille-pattes et les scolopendres.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Tetrapod": {
+      "v": 1,
+      "t": "Tétrapode",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Tetrapod_Tip": {
+      "v": 1,
+      "t": "Les jambes se balancent par paires diagonales, en trois temps par cycle, si bien que quatre pieds sont toujours au sol. La marche lente des insectes.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot_Tip2": {
+      "v": 1,
+      "t": "Paires diagonales ensemble. Convient à la plupart des marcheurs. Sur six jambes, c'est le tripode d'un insecte ; sur huit, la marche d'une araignée ou d'un scorpion ; sur deux, une marche.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition_Tip2": {
+      "v": 1,
+      "t": "Un pied à la fois, de l'arrière vers l'avant. Le plus lent et le plus stable. La marche d'un lézard sur quatre jambes, d'un insecte lent sur six.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Both": {
+      "v": 1,
+      "t": "Les deux",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Both_Tip": {
+      "v": 1,
+      "t": "Lacet et roulis ensemble, comme bouge la cuisse d'un lézard.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Roll": {
+      "v": 1,
+      "t": "Roulis",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Roll_Tip": {
+      "v": 1,
+      "t": "La jambe tourne sur son axe longitudinal, balançant le pied sous elle comme un pendule.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Yaw": {
+      "v": 1,
+      "t": "Lacet",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Yaw_Tip": {
+      "v": 1,
+      "t": "Toute la jambe balaie vers l'avant et l'arrière autour de la hanche, comme marchent les insectes, les araignées et les écrevisses. Utilise l'axe de roulis de la rotule.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit2": {
+      "v": 1,
+      "t": " C'est la limite des jambes. Pour aller plus vite, construisez des jambes plus légères ou plus longues - une foulée plus longue seule n'aidera pas.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed2": {
+      "v": 1,
+      "t": "La vitesse est la cadence de cycle multipliée par la foulée : augmentez la cadence pour aller plus vite. Vous êtes averti si les jambes ne peuvent pas tourner assez vite pour suivre.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Cycle": {
+      "v": 1,
+      "t": "Le cycle de marche",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Cycle_Tip": {
+      "v": 1,
+      "t": "À quelle vitesse le cycle tourne et à quoi il répond",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed3": {
+      "v": 1,
+      "t": "La vitesse est la cadence de cycle multipliée par la foulée : augmentez la cadence pour aller plus vite. Vous êtes averti quand les jambes ont besoin de puissance pour suivre.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit3": {
+      "v": 1,
+      "t": " C'est la vitesse à laquelle les jambes suivent gratuitement. Aller plus vite coûte de la puissance, affichée sur chaque articulation.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WalkingCost": {
+      "v": 1,
+      "t": " Porter le véhicule coûte {0} de puissance en marchant.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConfigureKeeping": {
+      "v": 1,
+      "t": "Régler en gardant mes réglages",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConfigureKeeping_Tip": {
+      "v": 1,
+      "t": "Pareil, mais les limites d'angle que vous avez modifiées sont conservées, et les jambes déjà réglées gardent leur hauteur debout, hauteur de pas, sens du genou, écartement et décalage du pied. La foulée est raccourcie pour tenir dans les limites. Les détails vont dans le journal.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepSpinBlocks": {
+      "v": 1,
+      "t": " {0} hanches sur {1} ne peuvent pas faire de pas de côté : une hanche à bloc rotatif ne balance sa jambe que dans un sens. Les hanches à rotule le peuvent.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip": {
+      "v": 1,
+      "t": "Adhérence de chaque pied",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip_Applied": {
+      "v": 1,
+      "t": "Appliquée à chaque pied agrippant quand vous la déplacez.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

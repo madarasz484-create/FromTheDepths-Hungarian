@@ -1,0 +1,185 @@
+{
+  "Items": {
+    "TechInfo_ClampToGroun": {
+      "v": 1,
+      "t": "Se puede anclar al terreno",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_SimpleWalker/Crawler": {
+      "v": 1,
+      "t": "Útil para crear un caminante o reptador sencillo.",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_OnlyOneclamped": {
+      "v": 2,
+      "t": "Solo puede estar anclado a la vez un pie de anclaje sin sincronizar. Los pies sincronizados con un ciclo de marcha se anclan juntos, así que un caminante puede apoyarse en varios a la vez",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Pie de anclaje",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Un pie de caminante que se puede anclar al terreno",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Disabled": {
+      "v": 1,
+      "t": "<!Deshabilitado!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Clamped": {
+      "v": 1,
+      "t": "<<Anclado>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ReadyToClamp": {
+      "v": 1,
+      "t": "Listo para anclar",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_6Axis": {
+      "v": 1,
+      "t": "Permite controlar el alabeo, el cabeceo y la guiñada cuando está anclado",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Forward": {
+      "v": 1,
+      "t": "Corrigiendo el {0}% del movimiento del pie hacia adelante",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_ForwardNull": {
+      "v": 1,
+      "t": "Sin corregir el movimiento del pie hacia adelante",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Backward": {
+      "v": 1,
+      "t": "Corrigiendo el {0}% del movimiento del pie hacia atrás",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_BackwardNull": {
+      "v": 1,
+      "t": "Sin corregir el movimiento del pie hacia atrás",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Right": {
+      "v": 1,
+      "t": "Corrigiendo el {0}% del movimiento lateral del pie a la derecha",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_RightNull": {
+      "v": 1,
+      "t": "Sin corregir el movimiento lateral del pie a la derecha",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Left": {
+      "v": 1,
+      "t": "Corrigiendo el {0}% del movimiento lateral del pie a la izquierda",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_LeftNull": {
+      "v": 1,
+      "t": "Sin corregir el movimiento lateral del pie a la izquierda",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Yaw": {
+      "v": 1,
+      "t": "Aplicando el {0}% del par de guiñada",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_YawNull": {
+      "v": 1,
+      "t": "Sin aplicar par de guiñada",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Pitch": {
+      "v": 1,
+      "t": "Aplicando el {0}% del par de cabeceo",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_PitchNull": {
+      "v": 1,
+      "t": "Sin aplicar par de cabeceo",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Roll": {
+      "v": 1,
+      "t": "Aplicando el {0}% del par de alabeo",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_RollNull": {
+      "v": 1,
+      "t": "Sin aplicar par de alabeo",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Bearing": {
+      "v": 1,
+      "t": "Soportando {0}kN",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Slipping": {
+      "v": 1,
+      "t": "Soportando {0}kN y resbalando: aumenta el agarre o pídele menos",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Unweighted": {
+      "v": 1,
+      "t": "No soporta peso, así que no empuja",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_FootWithNoHip": {
+      "v": 1,
+      "t": "Este pie está en la pata '{0}', pero ninguna cadera tiene ese nombre de pata, así que el pie no sabe cuándo apoyarse. Comprueba que el nombre de la pata coincide exactamente con el de la cadera.",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_PointsHolding": {
+      "v": 1,
+      "t": "Anclado en {0} de {1} puntos",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToInteract": {
+      "v": 1,
+      "t": "Presiona <<Q>> para interactuar con el pie y cambiar algunos ajustes.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_FootWithNoLeg": {
+      "v": 2,
+      "t": "Este pie sigue un ciclo de marcha pero no tiene nombre de pata, así que se apoya y se levanta a la vez que todos los demás pies y el caminante no puede dar pasos. Presiona <<Q>> sobre el pie y escribe el nombre de pata de la cadera en 'nombre de pata'. No basta con ponérselo a la cadera.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Attribute_Circle": {
+      "v": 1,
+      "t": "Círculo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Circle_desc": {
+      "v": 1,
+      "t": "Gira en círculos alrededor del enemigo a una distancia dada",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll": {
+      "v": 2,
+      "t": "Alabeo máx. hacia el objetivo: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll_tip": {
+      "v": 1,
+      "t": "Ángulo mínimo/máximo de alabeo del vehículo para apuntar el costado hacia el objetivo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll": {
+      "v": 2,
+      "t": "Alabear hacia el objetivo dentro del acimut: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll_tip": {
+      "v": 1,
+      "t": "Solo alabea para alinearse con el objetivo cuando el ángulo de guiñada está a menos de este ángulo de la perpendicular. Si el alabeo hacia el objetivo es > 0°, alabear en los giros se deshabilita en este intervalo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle": {
+      "v": 2,
+      "t": "Ángulo de aproximación mínimo: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle_tip": {
+      "v": 2,
+      "t": "Al acercarse a los enemigos, los mantiene siempre al menos a este ángulo de la proa. Ayuda a esquivar los proyectiles entrantes. Cualquier valor por encima de 90° cuenta como 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Desplazamiento de altitud de evasión hacia arriba: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "Si no es 0, el vehículo subirá a plena potencia hasta llegar a la altitud de combate + este valor, y luego pasará a moverse hacia abajo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Desplazamiento de altitud de evasión hacia abajo: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "Si no es 0, el vehículo bajará a plena potencia hasta llegar a la altitud de combate + este valor, y luego pasará a moverse hacia arriba.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion": {
+      "v": 2,
+      "t": "Evasión dentro del acimut: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion_tip": {
+      "v": 1,
+      "t": "Usa la evasión solo cuando estamos a menos de este ángulo de estar a 90° respecto al objetivo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferredSide": {
+      "v": 1,
+      "t": "Costado preferido",
+      "s": 0,
+      "d": ""
+    },
+    "String_CircleAtDistance": {
+      "v": 1,
+      "t": "Círculo a distancia",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_IsNeeded": {
+      "v": 2,
+      "t": "Se necesita <<control de altitud>> para usar el sistema de evasión",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle": {
+      "v": 1,
+      "t": "Ángulo de retirada máximo: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle_tip": {
+      "v": 2,
+      "t": "Al volver a abrir la distancia, nunca gira más de esto respecto al objetivo. Con 90° no abre la distancia en absoluto y con 180° huye en línea recta. Con 0 usa el ángulo de aproximación mínimo. Cualquier otro valor por debajo de 90° cuenta como 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift": {
+      "v": 1,
+      "t": "Cambiar de costado cuando el centro de masas del casco esté a más de {0}m hacia un costado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift_tip": {
+      "v": 1,
+      "t": "Un costado que pierde bloques se vuelve más ligero, así que el centro de masas se aleja de él. Pasada esta distancia, el vehículo presenta el otro costado al enemigo para repartir el daño. 0 lo desactiva. No se usa cuando solo se permite un costado. Los subobjetos no cuentan.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

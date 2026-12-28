@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Giro único",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DownRangeAimDist": {
+      "v": 1,
+      "t": "Distancia de puntería en la trayectoria",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DownRangeAimDist_Desc": {
+      "v": 2,
+      "t": "La distancia a lo largo de la línea de puntería a la que apuntamos. Los valores altos dan un vuelo más suave pero una convergencia más lenta; los valores cortos pueden dar un vuelo serpenteante tras una convergencia rápida.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DownRangeAimDist_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ActDelay": {
+      "v": 1,
+      "t": "Retardo de activación",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ActDelay_Desc": {
+      "v": 1,
+      "t": "El giro único no se activará hasta que pase este tiempo tras el lanzamiento.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ActDelay_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Target_AimingViaOneTurn": {
+      "v": 1,
+      "t": "Apuntando mediante el giro único",
+      "s": 0,
+      "d": ""
+    },
+    "Target_WaitingForOneTurn": {
+      "v": 1,
+      "t": "Esperando a que se active el giro único",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Esta unidad dirige el misil hacia el rumbo al que miraba el jugador al lanzarlo. Si la IA controla el misil, girará hacia el objetivo fijado por el controlador de armas. En cuanto un buscador, láser, etc. proporcione un punto de puntería 'real', el giro único se deshabilita para siempre. El giro único funciona con independencia del retardo de guiado.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

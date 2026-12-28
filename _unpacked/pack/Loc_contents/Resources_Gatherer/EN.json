@@ -1,0 +1,149 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "Material Gatherer",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Gathers {0} material per second when in a resource zone with available material",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "String_NoRawStorage": {
+      "v": 2,
+      "t": "Material gatherer is turning off as there is no raw storage.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "String_NoFreeRawStorage": {
+      "v": 2,
+      "t": "Material gatherer is turning off as there is no free material storage capacity left.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "String_ResourceGathererUnderwater": {
+      "v": 2,
+      "t": "Material gatherer is underwater- and cannot function",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "String_ResourceGathererAtAngle": {
+      "v": 2,
+      "t": "Material gatherer is at a large angle- and cannot function",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "TechInfo_FullPower": {
+      "v": 1,
+      "t": "Gathers more slowly when not provided with full power",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "TechInfo_Power": {
+      "v": 1,
+      "t": "Power use",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "TechInfo_MaterialPer": {
+      "v": 2,
+      "t": "Gathers {0} material per second (if the resource zone has enough to provide that)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "Tip_SeaLevel": {
+      "v": 1,
+      "t": "<!Underwater and cannot function.!> Place above sea level",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "Tip_InResourceZone": {
+      "v": 1,
+      "t": "<<In resource zone>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "Tip_ZoneHasMaterial": {
+      "v": 1,
+      "t": "Zone has {0} material.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "Tip_TurnedOn": {
+      "v": 1,
+      "t": "<<Turned ON: press Q to turn OFF>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "Tip_RunningAt": {
+      "v": 1,
+      "t": "Running at : {0}%.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "Tip_PowerUse": {
+      "v": 1,
+      "t": "Power use {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "Tip_TurnedOff": {
+      "v": 1,
+      "t": "<!Turned OFF: press Q to turn ON!>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "Tip_NotInResourceZone": {
+      "v": 1,
+      "t": "<<Not in a resource zone>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "Tip_FreeTime": {
+      "v": 1,
+      "t": "Gathering at 100% regardless of power provided for the next {0} seconds",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "TechInfo_Free": {
+      "v": 1,
+      "t": "Is allowed 5 seconds of 100% collection immediately after spawn to jump start a gatherer with 0 materials",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "Error_NoMaterialStorage": {
+      "v": 1,
+      "t": "No material storage capacity",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "String_NotEnoughFreeRawStorage": {
+      "v": 1,
+      "t": "Material gatherer is slowing down as there is no free material storage capacity left.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "String_ZoneEmpty": {
+      "v": 1,
+      "t": "Material gatherer is turning off as there is no  material in the zone",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "String_ZoneNearlyEmpty": {
+      "v": 1,
+      "t": "Material gatherer is slowing down as there is not enough material in the zone.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    },
+    "TechInfo_GathersMaterial_v2": {
+      "v": 1,
+      "t": "Gathers material when in a resource zone with available resource",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\ResourceGatherer\\ResourceGathererAbstract.cs"
+    }
+  },
+  "Language": 1
+}

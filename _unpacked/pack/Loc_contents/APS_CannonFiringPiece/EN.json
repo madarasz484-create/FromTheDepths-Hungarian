@@ -1,0 +1,527 @@
+{
+  "Items": {
+    "Attribute_DesiredGauge": {
+      "v": 1,
+      "t": "Desired gauge {0} mm",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_DesiredGauge_tip": {
+      "v": 1,
+      "t": "The gauge you want. Use this to limit the gun to a specific guage smaller than it can theoretically handle",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_EnergyUsed": {
+      "v": 1,
+      "t": "{0}% of energy used for accuracy buff",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_EnergyUsed_tip": {
+      "v": 1,
+      "t": "The percentage of the energy used to improve accuracy. This energy will not be used to increase speed. Railgun casing shell modules help to deliver more accuracy using this method.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_DontFireUntil": {
+      "v": 1,
+      "t": "Don't fire until battery {0}% full",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_DontFireUntil_tip": {
+      "v": 1,
+      "t": "The gun will refuse to fire until the battery is this full.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_Reserve": {
+      "v": 1,
+      "t": "Untouchable energy reserve {0}%",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_Reserve_tip": {
+      "v": 1,
+      "t": "This percentage of your vehicle's energy will never be touched by the railgun.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_MaxEnergy": {
+      "v": 1,
+      "t": "Maximum energy per shot: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_MaxEnergy_tip": {
+      "v": 1,
+      "t": "Use this much energy for each shot, or the maximum possible for the loaded shell(whichever is lower)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_ArcType": {
+      "v": 1,
+      "t": "Aiming arc type",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_ArcType_tip": {
+      "v": 1,
+      "t": "type of the aiming arc",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_FireWhenPartiallyCharged": {
+      "v": 1,
+      "t": "Allow railgun to fire when partially charged",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_FireWhenPartiallyCharged_tip": {
+      "v": 1,
+      "t": "When unchecked, the gun will only fire when it is done charging.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_CanMagnetsSpin": {
+      "v": 1,
+      "t": "Allow railgun magnets to spin",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_CanMagnetsSpin_tip": {
+      "v": 2,
+      "t": "Enable the visual spinning of the railgun",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_CanBarrelsSpin": {
+      "v": 1,
+      "t": "Allow gun barrels to spin",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_CanBarrelsSpin_tip": {
+      "v": 2,
+      "t": "Enable the visual spinning of the barrel",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "Idle elevation {0} degrees",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "Set the resting elevation angle of the weapon, in degrees",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_BarrelSpacing": {
+      "v": 1,
+      "t": "Barrel spacing {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_BarrelSpacing_tip": {
+      "v": 1,
+      "t": "You can reduce the barrel spacing for multi-barrel weapons by reducing this number. Set to zero and they'll be as close together as possible, set to 0.5m and they'll be as far apart as they can be. For anything else, experiment!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_ForceGauge": {
+      "v": 1,
+      "t": "Force desired gauge",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_ForceGauge_tip": {
+      "v": 1,
+      "t": "Always use the desired gauge set on the slider. Won't clear clips and won't fire if there are not enough gauge increases available",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Warning_NoIntakeAssigned": {
+      "v": 1,
+      "t": "An ammo intake isn't assigned",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Warning_NoShellLoaded": {
+      "v": 2,
+      "t": "No shell is loaded",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_Slot": {
+      "v": 1,
+      "t": "Weapon slot: <<{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_NoShellLoaded": {
+      "v": 1,
+      "t": "<!NO SHELL LOADED!>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_ShellsAvailable": {
+      "v": 1,
+      "t": "Shells available: <<{0}/{1}>> (<<{2}>> materials)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_ShellSpeed_Rails": {
+      "v": 1,
+      "t": "Shell speed: <<{0}m/s>> (including <<{1}m/s>> from rails)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_ShellSpeed": {
+      "v": 1,
+      "t": "Shell speed: <<{0}m/s>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_Inaccuracy": {
+      "v": 1,
+      "t": "<<{0}{1}>> from recoil",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_Inaccuracy_Multibarrel": {
+      "v": 1,
+      "t": "<<{0}{1}>> from multibarrel",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_Extra_Inaccuracy_Existing": {
+      "v": 1,
+      "t": "{0}, {1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_Extra_Inacccuracy_New": {
+      "v": 1,
+      "t": " ({0})",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_FinalAccuracy": {
+      "v": 1,
+      "t": "Inaccuracy: <<{0}{1}>>{2}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_InaccuracyAfterTracer": {
+      "v": 1,
+      "t": "Inaccuracy after tracer: <<{0}%>> (<<-{1}°>>)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_CannonUsingMaxComponents": {
+      "v": 2,
+      "t": "Cannon using {0} components",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_RecoilDisplay": {
+      "v": 1,
+      "t": "Recoil: <<{0}>> ({1}/s). Absorption: <<{2}>>/{3} ({4}/s)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_RailDisplay": {
+      "v": 1,
+      "t": "Rail use: <<{0}>> ({1}/s). Capacity: <<{2}>>/{3} ({4}/s)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_CantFireOverMaxGauge": {
+      "v": 1,
+      "t": "<!Can't fire, max gauge with {0} barrels: {1}mm!>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_TargetGauge": {
+      "v": 1,
+      "t": "Target gauge: <<{0}mm>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_NotEnoughGaugeIncreases": {
+      "v": 2,
+      "t": "<!Not enough gauge increasers, can't fire!>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_TargetGauge_NonForced": {
+      "v": 2,
+      "t": "Target gauge: <<{0}mm>> (<<{1}/{2}>> gauge increasers available)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_Gauge": {
+      "v": 2,
+      "t": "Gauge: <<{0}mm>> (<<{1}>> gauge increasers available)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Main component for the advanced projectile system",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Stats_SustainedFirepower": {
+      "v": 1,
+      "t": " (sustained: <<{0}>>)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Stats_SustainedAmmo": {
+      "v": 1,
+      "t": " (sustained: <<{0}/s>>)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_SustainedFirepower": {
+      "v": 1,
+      "t": "Firepower: <<{0}>>{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_ShellPower": {
+      "v": 1,
+      "t": "Shell power: <<{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_SustainedAmmo": {
+      "v": 2,
+      "t": "Material use: <<{0}/s>>{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_SustainedROF": {
+      "v": 1,
+      "t": "Rate of fire: <<{0} RPM>> ({1}s/shot)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_AutoloaderLimit": {
+      "v": 1,
+      "t": "Autoloader limit: {0} RPM",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_IntakeLimit": {
+      "v": 1,
+      "t": "Ammo intake limit: {0} RPM",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_CoolingLimit": {
+      "v": 1,
+      "t": "Cooling limit: {0} RPM (+{1} RPM/cooler)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_BarrelCooldown": {
+      "v": 3,
+      "t": "\nBarrel cooldown: {0}s ({1} coolers)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_MultibarrelMultiplier": {
+      "v": 3,
+      "t": "\nMultibarrel: {0}X cooling time multiplier",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "BarrelCount": {
+      "v": 1,
+      "t": "Barrel count {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "BarrelCount_tip": {
+      "v": 1,
+      "t": "The number of barrels.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "TechInfo_Azimuth_Value": {
+      "v": 2,
+      "t": "Azimuth range: <<{0}{1}>> to <<{2}{3}>> ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "TechInfo_Elevation_Value": {
+      "v": 2,
+      "t": "Elevation range: <<{0}{1}>> to <<{2}{3}>> ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Warning_NotEnoughMaterialToReload": {
+      "v": 1,
+      "t": "Not enough material to reload",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Warning_NotEnoughEnergyToReload": {
+      "v": 1,
+      "t": "Not enough energy to reload",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Attribute_CanBarrelsRetract": {
+      "v": 2,
+      "t": "Disable barrel reciprocation",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_CanBarrelsRetract_tip": {
+      "v": 1,
+      "t": "Prevent barrels from retracting when fired",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "Idle azimuth {0} degrees",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "Set the resting azimuth angle of the weapon, in degrees",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Warning_RotationIsOdd": {
+      "v": 1,
+      "t": "The firing piece and the mantlet are placed with different rotations",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Attribute_InvertSpinDirection": {
+      "v": 1,
+      "t": "Invert spin direction",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_InvertSpinDirection_tip": {
+      "v": 1,
+      "t": "Invert the direction that the barrels spin",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_ClearClips": {
+      "v": 1,
+      "t": "Clear all clips command",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_ClearClips_tip": {
+      "v": 1,
+      "t": "Any input other than 0 will trigger this",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "SpecialName_v2": {
+      "v": 1,
+      "t": "APS Firing Piece",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Tip_AutoloaderKeptUp": {
+      "v": 1,
+      "t": "Kept up with belt-fed reloading: {0} RPM",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Attribute_HideInteriorLayers": {
+      "v": 1,
+      "t": "Hide interior, keep outer layers: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_HideInteriorLayers_tip": {
+      "v": 1,
+      "t": "0 = off. 1 hides the blocks inside the advanced cannon and keeps only its outer layer. 2 keeps two layers, and so on. Hidden blocks still work. Makes big advanced cannons quicker to draw.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_ShowRailgunElectricity": {
+      "v": 1,
+      "t": "Show railgun electricity",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_ShowRailgunElectricity_tip": {
+      "v": 1,
+      "t": "Show the electric glow along the railgun magnets while they charge. Turn it off if it covers your decorations.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Tip_RecoilPush": {
+      "v": 1,
+      "t": "Recoil push on the vehicle: <<{0}%>>. Fast shells and propellant the barrel cannot burn push less.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonFiringPiece.cs"
+    },
+    "Attribute_ShellDecoratorId": {
+      "v": 1,
+      "t": "Munition decorator ID",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_ShellDecoratorId_tip": {
+      "v": 1,
+      "t": "Dress this cannon's shells with a munition decorator block",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_ShellTrail": {
+      "v": 1,
+      "t": "Shell trail",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_ShellTrail_tip": {
+      "v": 1,
+      "t": "Turn off to fire the shells without a trail",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_ShellTrailLength": {
+      "v": 1,
+      "t": "Trail length {0}x",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_ShellTrailLength_tip": {
+      "v": 1,
+      "t": "How long the trail behind each shell is. 1 is the normal length. A tracer's own length from the Ammo Customiser still applies",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_MaxRPM2": {
+      "v": 1,
+      "t": "Max fire rate {0} per minute",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    },
+    "Attribute_MaxRPM2_tip": {
+      "v": 1,
+      "t": "Set the maximum shot count per minute.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonData.cs"
+    }
+  },
+  "Language": 1
+}

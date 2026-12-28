@@ -1,0 +1,461 @@
+{
+  "Items": {
+    "Type_ProxyFuse": {
+      "v": 1,
+      "t": "Détonateur de proximité",
+      "s": 0,
+      "d": ""
+    },
+    "Type_ProxyFuse_Desc": {
+      "v": 1,
+      "t": "Vous permet de définir la distance à la cible à laquelle le projectile explosera.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_AltFuse": {
+      "v": 1,
+      "t": "Détonateur d'altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Type_AltFuse_Desc": {
+      "v": 1,
+      "t": "Vous permet de définir une altitude générale ou l'altitude d'une cible à laquelle le projectile détonera.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SquashHead": {
+      "v": 2,
+      "t": "Tête d'écrasement (HESH)",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SquashHead_Desc": {
+      "v": 1,
+      "t": "Concentre tout l'explosif placé directement derrière elle dans une onde de choc qui crée des fragments d'impact à l'intérieur du véhicule touché et endommage de grandes parties des compartiments du véhicule touché.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_TimedFuse": {
+      "v": 1,
+      "t": "Détonateur chronométré",
+      "s": 0,
+      "d": ""
+    },
+    "Type_TimedFuse_Desc": {
+      "v": 1,
+      "t": " Vous permet de régler une minuterie pour faire exploser un projectile à un temps voulu",
+      "s": 0,
+      "d": ""
+    },
+    "Type_PenDepthFuse": {
+      "v": 1,
+      "t": "Détonateur de profondeur",
+      "s": 0,
+      "d": ""
+    },
+    "Type_PenDepthFuse_Desc": {
+      "v": 1,
+      "t": "Permet de faire détoner le projectile après avoir percé X mètres de blindage ou Y secondes après le premier impact",
+      "s": 0,
+      "d": ""
+    },
+    "Type_HeavyHead": {
+      "v": 1,
+      "t": "Tête lourde",
+      "s": 0,
+      "d": ""
+    },
+    "Type_HeavyHead_Desc": {
+      "v": 3,
+      "t": "Projectile à forts dégâts cinétiques mais à faible pénétration de blindage. Idéal contre les cibles peu protégées. Augmente la perte de dégâts par mètre à {0} %",
+      "s": 0,
+      "d": ""
+    },
+    "Type_APHead": {
+      "v": 1,
+      "t": "Tête pénétrante",
+      "s": 0,
+      "d": ""
+    },
+    "Type_APHead_Desc": {
+      "v": 3,
+      "t": "Grande vitesse et forte pénétration de blindage, dégâts cinétiques moyens. Idéale contre un blindage moyen à fort, et pour la plupart des projectiles munis d'un détonateur percutant. La présence de cette tête ramène les dégâts HE/EMP/fragmentation/flak/incendiaires à {0} %.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SabotHead": {
+      "v": 1,
+      "t": "Tête sabot (APDS)",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SabotHead_Desc": {
+      "v": 5,
+      "t": "Vitesse élevée et pénétration de blindage encore supérieure, mais dégâts cinétiques plus faibles que la tête AP ; à utiliser contre des cibles extrêmement blindées. La présence de cette tête ramène les dégâts HE/EMP/fragmentation/flak/incendiaires à {0} %. Réduit l'angle d'impact effectif à {1} %.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_ShapedChargeHead": {
+      "v": 2,
+      "t": "Tête à charge creuse (HEAT)",
+      "s": 0,
+      "d": ""
+    },
+    "Type_ShapedChargeHead_Desc": {
+      "v": 2,
+      "t": "Utilise les charges explosives directement reliées pour projeter un jet de cuivre perforant dans la cible.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_HEHEad": {
+      "v": 1,
+      "t": "Tête explosive (HE)",
+      "s": 0,
+      "d": ""
+    },
+    "Type_HEHEad_Desc": {
+      "v": 1,
+      "t": "Tête lente qui crée une explosion en détonant.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_FlakHead": {
+      "v": 3,
+      "t": "Ogive de défense anti-munitions",
+      "s": 0,
+      "d": ""
+    },
+    "Type_FlakHead_Desc": {
+      "v": 4,
+      "t": "Ogive lente dont l'explosion ne doit servir que contre les munitions entrantes, pas contre les véhicules. Rayon plus grand, dégâts plus faibles et moins efficace contre le blindage qu'une charge HE standard",
+      "s": 0,
+      "d": ""
+    },
+    "Type_EMPHead": {
+      "v": 1,
+      "t": "Tête EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Type_EMPHead_Desc": {
+      "v": 1,
+      "t": "Tête lente avec une charge EMP.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_FragHead": {
+      "v": 1,
+      "t": "Tête à fragmentation",
+      "s": 0,
+      "d": ""
+    },
+    "Type_FragHead_Desc": {
+      "v": 1,
+      "t": "Tête lente qui crée une nuée de fragments en détonant.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_ShapedChargeSecondary": {
+      "v": 2,
+      "t": "Charge creuse secondaire (HEAT)",
+      "s": 0,
+      "d": ""
+    },
+    "Type_ShapedChargeSecondary_Desc": {
+      "v": 2,
+      "t": "Utilise les charges explosives reliées derrière elle pour projeter un jet de cuivre perforant dans la cible. Permet les obus HEAT à double charge pour pénétrer le blindage réactif. Une charge secondaire a 80 % de la puissance d'une charge primaire comportant le même nombre de modules HE.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_StabFinBody": {
+      "v": 1,
+      "t": "Module stabilisateur à ailettes",
+      "s": 0,
+      "d": ""
+    },
+    "Type_StabFinBody_Desc": {
+      "v": 3,
+      "t": "Augmente la précision au prix de la vitesse. Les ailettes ont des rendements décroissants : les premières montées sont donc les plus utiles.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_FragWarheadBody": {
+      "v": 1,
+      "t": "Module à fragmentation",
+      "s": 0,
+      "d": ""
+    },
+    "Type_FragWarheadBody_Desc": {
+      "v": 1,
+      "t": "Crée une nuée de fragments en détonant.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_HEWarheadBody": {
+      "v": 1,
+      "t": "Module explosif (HE)",
+      "s": 0,
+      "d": ""
+    },
+    "Type_HEWarheadBody_Desc": {
+      "v": 1,
+      "t": "Crée une explosion en détonant",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SolidWarheadBody": {
+      "v": 1,
+      "t": "Module solide",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SolidWarheadBody_Desc": {
+      "v": 1,
+      "t": "Ajoute beaucoup de masse au projectile, ce qui augmente les dégâts cinétiques et la vitesse.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SabotWarheadBody": {
+      "v": 1,
+      "t": "Module de sabot (APDS)",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SabotWarheadBody_Desc": {
+      "v": 3,
+      "t": "Augmente l'AP mais réduit les dégâts cinétiques. La présence de cette ogive ramène les dégâts HE/EMP/fragmentation/flak/incendiaires à {0} %.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_GunCasing": {
+      "v": 1,
+      "t": "Charge de poudre à canon",
+      "s": 0,
+      "d": ""
+    },
+    "Type_GunCasing_Desc": {
+      "v": 3,
+      "t": "Charge de poudre à canon.\nLes charges ne comptent que comme 1/4 d'un module standard pour le coût de la munition et les calculs de temps de rechargement.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_RailgunCasing": {
+      "v": 1,
+      "t": "Charge de railgun",
+      "s": 0,
+      "d": ""
+    },
+    "Type_RailgunCasing_Desc": {
+      "v": 4,
+      "t": "Augmente l'énergie de rail maximale utilisable pour tirer le projectile.\nLes charges ne comptent que pour {0} d'un module standard dans le calcul du coût des munitions et du rechargement.\nRéduit le recul de l'énergie de rail utilisée sur la capacité fournie par les charges de railgun",
+      "s": 0,
+      "d": ""
+    },
+    "Type_EMPWarhead": {
+      "v": 2,
+      "t": "Module d'EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Type_EMPWarhead_Desc": {
+      "v": 1,
+      "t": "Contient une charge EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Type_InertialFuse": {
+      "v": 1,
+      "t": "Détonateur inertiel",
+      "s": 0,
+      "d": ""
+    },
+    "Type_InertialFuse_Desc": {
+      "v": 1,
+      "t": "Ce détonateur se déclenche quand un changement de trajectoire est mesuré. Les ricochets, les déviations par les boucliers et les rebonds sur l'eau peuvent le déclencher.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SmokeWarhead": {
+      "v": 2,
+      "t": "Module fumigène",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SmokeWarhead_Desc": {
+      "v": 1,
+      "t": " Ce module fumigène génère un nuage de fumée quand il explose. Cela ne marche qu'avec un calibre supérieur à 200mm",
+      "s": 0,
+      "d": ""
+    },
+    "Type_FlakWarhead": {
+      "v": 4,
+      "t": "Corps de défense anti-munitions",
+      "s": 0,
+      "d": ""
+    },
+    "Type_FlakWarhead_Desc": {
+      "v": 5,
+      "t": "La charge de défense anti-munitions crée une explosion de plus grand rayon, destinée aux munitions ennemies entrantes. Elle inflige moins de dégâts et est moins efficace contre le blindage qu'une charge HE standard.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_GravComp": {
+      "v": 1,
+      "t": "Compensateur de gravité",
+      "s": 0,
+      "d": ""
+    },
+    "Type_GravComp_Desc": {
+      "v": 1,
+      "t": "Le compensateur de gravité ajoute, quand c'est possible, une force vers le bas pour simuler à toutes les altitudes supérieures la gravité de l'altitude de tir. Cela aide à rester précis sur les trajectoires hautes.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_Tracer": {
+      "v": 1,
+      "t": "Traceur Lumineux",
+      "s": 0,
+      "d": ""
+    },
+    "Type_Tracer_Desc": {
+      "v": 1,
+      "t": "Le traceur lumineux augmente la précision des tirs suivants, pourvu qu'ils soient tirés assez rapidement après et avec une vitesse similaire. Les traceurs rendent votre projectile plus visible pour les défenses ennemies.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_Defuser": {
+      "v": 1,
+      "t": "Désamorçage d'éjection d'urgence",
+      "s": 0,
+      "d": ""
+    },
+    "Type_Defuser_Desc": {
+      "v": 1,
+      "t": "Ce composant est lié au système d'éjection du chargeur et désamorcera le projectile juste avant son éjection afin qu'il ne fasse pas de dégâts. ATTENTION : Ne marche que quand les projectiles sont éjectés.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_Disruptor_Desc": {
+      "v": 1,
+      "t": "La tête disruptive perturbe les boucliers qu'elle transperce, réduisant leur force. Cet effet augmente selon la charge EMP du projectile. L'électronique de pointe prend beaucoup d'espace, réduisant la force de tous les modules offensifs à 50%.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_Disruptor": {
+      "v": 1,
+      "t": "Tête disruptive",
+      "s": 0,
+      "d": ""
+    },
+    "Type_HollowHead": {
+      "v": 1,
+      "t": "Tête creuse",
+      "s": 0,
+      "d": ""
+    },
+    "Type_HollowHead_Desc": {
+      "v": 3,
+      "t": "L'ogive à pointe creuse convertit les dégâts cinétiques en dégâts d'impact. Les dégâts d'impact ignorent l'empilement du blindage et ne sont pas réduits par le blindage incliné. Si le bloc touché est détruit, les dégâts restants sont transmis aux blocs voisins.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_GravRam_Desc": {
+      "v": 1,
+      "t": "Le projectile exercera sur le véhicule touché une force égale à son recul non amorti. Réduit légèrement les dégâts cinétiques.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_GravRam": {
+      "v": 1,
+      "t": "Bélier à gravitons",
+      "s": 0,
+      "d": ""
+    },
+    "Type_BaseBleeder_Desc": {
+      "v": 1,
+      "t": "Augmente le multiplicateur de vitesse du projectile de 0.15 mais le déstabilise, multipliant son imprécision par 1.35",
+      "s": 0,
+      "d": ""
+    },
+    "Type_CavBase_Desc": {
+      "v": 2,
+      "t": "Le culot à supercavitation permet au prejectile de maintenir sa vitesse dans l'eau, cela aussi supprime les chances que le projectile rebondisse à la surface de l'eau. Cependant ça limite les explosifs du projectile à 75% de dégats.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_CavBase": {
+      "v": 1,
+      "t": "Culot à supercavitation",
+      "s": 0,
+      "d": ""
+    },
+    "Type_BaseBleeder": {
+      "v": 1,
+      "t": "Réducteur de traînée de culot (Base Bleeder)",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SkimmerTip_Desc": {
+      "v": 2,
+      "t": "L'obus aura 100 % de chances de ricocher sur la surface de l'eau et de repartir dans les airs. Augmente l'angle d'incidence de ricochet de 15 % à 30 %.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SkimmerTip": {
+      "v": 1,
+      "t": "Tête rebondissante",
+      "s": 0,
+      "d": ""
+    },
+    "Type_FireHead": {
+      "v": 1,
+      "t": "Tête incendiaire",
+      "s": 0,
+      "d": ""
+    },
+    "Type_FireHead_Desc": {
+      "v": 1,
+      "t": "Déclenche un incendie à la détonation",
+      "s": 0,
+      "d": ""
+    },
+    "Type_FireWarheadBody": {
+      "v": 1,
+      "t": "Corps incendiaire",
+      "s": 0,
+      "d": ""
+    },
+    "Type_FireWarheadBody_Desc": {
+      "v": 1,
+      "t": "Déclenche un incendie à la détonation",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SmokeWarhead_Obsolete": {
+      "v": 1,
+      "t": "Module d'ogive fumigène (obsolète)",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SmokeWarhead_Obsolete_Desc": {
+      "v": 1,
+      "t": "Les ogives fumigènes n'ont plus aucun effet. Un projectile qui en contenait une la voit remplacée par une charge de poudre à canon au chargement.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_SmokeWarhead_v2_Desc": {
+      "v": 1,
+      "t": "Éclate en un nuage de fumée. Seuls les projectiles de 200mm ou plus produisent de la fumée. Plus vos projectiles éclatent dans le même nuage, plus il devient épais.",
+      "s": 0,
+      "d": ""
+    },
+    "Type_CavBase_v2_Desc": {
+      "v": 1,
+      "t": "Le culot à supercavitation permet au projectile de maintenir sa vitesse dans l'eau, au prix de sa vitesse globale. Il supprime aussi toute chance que le projectile rebondisse à la surface de l'eau.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

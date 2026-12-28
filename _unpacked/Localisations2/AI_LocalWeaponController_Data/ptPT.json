@@ -1,0 +1,173 @@
+{
+  "Items": {
+    "Attribute_AltitudeBracket": {
+      "v": 1,
+      "t": "Intervalo de altitude de {0}m até {1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureType": {
+      "v": 1,
+      "t": "Tipo de assinatura para filtrar: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferUnique": {
+      "v": 1,
+      "t": "Preferir alvos exclusivos.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTargetAcceleration": {
+      "v": 1,
+      "t": "Usar a aceleração do alvo ao mirar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction": {
+      "v": 1,
+      "t": "Prever a curva de alvos em curva",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadUnguidedMissiles": {
+      "v": 1,
+      "t": "Antecipar mísseis não guiados",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadGuidedMissiles": {
+      "v": 1,
+      "t": "Antecipar mísseis guiados",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeBracket_tip": {
+      "v": 1,
+      "t": "Altitudes mín. e máx. para atacar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumSpeed": {
+      "v": 1,
+      "t": "Velocidade máxima para atacar {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumSpeed_tip": {
+      "v": 1,
+      "t": "Não atacaremos alvos acima desta velocidade",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesAboveBlocks": {
+      "v": 1,
+      "t": "Atacar veículos acima de {0} blocos",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesAboveBlocks_tip": {
+      "v": 1,
+      "t": "Não atacaremos alvos abaixo deste tamanho",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumDetectionError": {
+      "v": 1,
+      "t": "Atacar veículos abaixo de {0}m de erro de deteção",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumDetectionError_tip": {
+      "v": 1,
+      "t": "Não atacaremos alvos acima deste erro de deteção",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureType_tip": {
+      "v": 1,
+      "t": "O tipo de deteção usado no filtro de assinatura",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureBracket": {
+      "v": 1,
+      "t": "Gama de assinatura de deteção de {0}m até {1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureBracket_tip": {
+      "v": 1,
+      "t": "Assinaturas de deteção mín. e máx. para atacar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedToEngageBracket": {
+      "v": 2,
+      "t": "Gama de velocidade para atacar de {0}m/s até {1}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedToEngageBracket_tip": {
+      "v": 1,
+      "t": "Velocidades mín. e máx. para atacar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesRangeBlocks": {
+      "v": 1,
+      "t": "Atacar veículos neste intervalo de número de blocos: de {0} blocos até {1} blocos",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesRangeBlocks_tip": {
+      "v": 1,
+      "t": "Número de blocos mín. e máx. para atacar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferUnique_tip": {
+      "v": 1,
+      "t": "Prioriza mirar em alvos que não estão a ser visados por outros controladores locais de armas deste veículo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTargetAcceleration_tip": {
+      "v": 1,
+      "t": "Antecipa alvos que estão a fazer curvas ou a mudar de velocidade. Pode ajudar se os projéteis caírem atrás de alvos rápidos ou em zigue-zague. Desligado por predefinição.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction_tip": {
+      "v": 3,
+      "t": "Requer 'Usar a aceleração do alvo'. Segue o arco que um alvo em curva está a percorrer, em vez de mirar em linha reta ao longo da sua aceleração. Com mais de 5 segundos de voo do projétil, pode mirar pior do que só a aceleração do alvo, ou até pior do que com as duas opções desligadas. Não faz nada além de 9 segundos. Desligado por predefinição.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadUnguidedMissiles_tip": {
+      "v": 1,
+      "t": "Mira mísseis e torpedos sem buscador onde o alvo estará, levando em conta o seu impulso, a sua rampa de impulso, a sua resistência ao ar e a sua queda. As plataformas de lançamento só disparam quando apontam ao longo dessa trajetória, então plataformas fixas esperam que o veículo se alinhe. Desligado por predefinição.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreTargetAltitude": {
+      "v": 1,
+      "t": "Ignorar a diferença de altitude nos limites de alcance",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreTargetAltitude_tip": {
+      "v": 1,
+      "t": "Mede os limites de alcance na horizontal, sem contar o quanto o alvo está acima ou abaixo. Os limites de altitude continuam a valer. Desligado por predefinição.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadGuidedMissiles_tip": {
+      "v": 2,
+      "t": "Mira mísseis e torpedos guiados onde o alvo estará, como se não tivessem guiamento. As plataformas de lançamento em torres só disparam quando apontam ao longo dessa trajetória. Plataformas fixas disparam como antes. Desligado por predefinição.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

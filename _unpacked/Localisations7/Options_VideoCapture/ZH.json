@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "视频获取",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "视频录制选项",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoMicrophoneRecording": {
+      "v": 1,
+      "t": "<b>离线：</b>保持帧速率和游戏速度。切勿掉帧。没有麦克风录音。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoMicrophoneRecording_Tip": {
+      "v": 1,
+      "t": "为每个物理帧捕获一帧视频。无法录制麦克风，因为视频不是实时录制的，因此无法处理实时麦克风（例如语音）。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SlowsGameSpeed": {
+      "v": 1,
+      "t": "<b>实时：</b>必要时降低帧数并降低游戏速度。可以录制麦克风。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SlowsGameSpeed_Tip": {
+      "v": 1,
+      "t": "允许麦克风捕捉，但游戏视频帧速率和游戏速度将“如所见”",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAudioCapture": {
+      "v": 1,
+      "t": "没有音频采集",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAudioCapture_Tip": {
+      "v": 1,
+      "t": "仅录制游戏声音",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RecordMicrophoneIncludesOptions": {
+      "v": 1,
+      "t": "录制麦克风（包括通过“环回”录制所有系统声音的选项）",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_StoreRelative": {
+      "v": 1,
+      "t": "相对于“视频”文件夹存储",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_StoreRelative2": {
+      "v": 1,
+      "t": "相对于“桌面”文件夹存储",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AbsolutePath": {
+      "v": 1,
+      "t": "绝对路径",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DontLimitVideoLength": {
+      "v": 1,
+      "t": "不限制视频长度",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LimitVideoLength": {
+      "v": 1,
+      "t": "受视频长度限制",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RealWorldDurationOfCapture": {
+      "v": 1,
+      "t": "受现实世界录制持续时间的限制",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RealWorldDurationOfCapture_Tip": {
+      "v": 1,
+      "t": "例如，在手表上显示 10 秒。在离线模式下，这可能会导致视频长度少于 10 秒。",
+      "s": 0,
+      "d": ""
+    },
+    "Table_CaptureModes": {
+      "v": 1,
+      "t": "拍摄模式",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CaptureOneFrameOfVideo": {
+      "v": 1,
+      "t": "《深海远航》内置视频录制功能。当设置为“实时”模式时，它可以录制你的麦克风，但当设置为“离线”时，它将为游戏的每一帧捕获一帧视频，从而确保视频流畅，不受场景的复杂性和明显的帧速率影响",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FrameRateHz": {
+      "v": 1,
+      "t": "帧率{0}赫兹",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FrameRateHz_Tip": {
+      "v": 1,
+      "t": "更改视频的帧速率",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ConfigureBitrate": {
+      "v": 1,
+      "t": "配置比特率",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ConfigureBitrate_Tip": {
+      "v": 1,
+      "t": "如果禁用，它将使用你的编解码器的默认值",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_AverageBitrate": {
+      "v": 1,
+      "t": "目标平均比特率{0}Mbps",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MaximumBitrateMbps": {
+      "v": 1,
+      "t": "最大比特率{0}Mbps",
+      "s": 0,
+      "d": ""
+    },
+    "Table_AudioSource": {
+      "v": 1,
+      "t": "音源",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AudioChannel": {
+      "v": 1,
+      "t": "选择你要录制的音频通道",
+      "s": 0,
+      "d": ""
+    },
+    "Table_StorageLocation": {
+      "v": 1,
+      "t": "存储位置",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Pick": {
+      "v": 1,
+      "t": "选择你想要保存视频的位置。",
+      "s": 0,
+      "d": ""
+    },
+    "Input_AbsolutePathDirectory": {
+      "v": 1,
+      "t": "绝对路径（目录应该存在）",
+      "s": 0,
+      "d": ""
+    },
+    "Input_AbsolutePath_Tip": {
+      "v": 1,
+      "t": "给出你想要保存视频的绝对路径。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ValidPath": {
+      "v": 1,
+      "t": "<color=green>有效路径</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_InvalidPath": {
+      "v": 1,
+      "t": "<color=red>路径无效</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Subfolder": {
+      "v": 1,
+      "t": "子文件夹",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Subfolder_Tip": {
+      "v": 1,
+      "t": "选择用于保存视频的子文件夹的名称",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CurrentlyTargetedDrive": {
+      "v": 1,
+      "t": "当前目标驱动器上剩余 {0} MB 以及当前位置的视频占用 {1} MB。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TakingUpMb": {
+      "v": 1,
+      "t": "当前位置的视频已占用 {0} MB。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BelowMbDiskSpace": {
+      "v": 1,
+      "t": "低于 {0} MB 磁盘空间时停止录制。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BelowMbDiskSpace_Tip": {
+      "v": 1,
+      "t": "避免填满磁盘。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_BrowseRecordedFiles": {
+      "v": 1,
+      "t": "浏览录制文件",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenLatestFile": {
+      "v": 1,
+      "t": "打开最新文件",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Triggering": {
+      "v": 1,
+      "t": "触发录制",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaximumRecordingLengthInOrder": {
+      "v": 1,
+      "t": "按下<color=magenta>{0}</color>可切换视频捕捉。你可以在“按键映射”选项卡中重新映射它。你可以限制最大录制长度以节省磁盘空间",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MaximumRecordingLengthSeconds": {
+      "v": 1,
+      "t": "最大录音长度{0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MaximumRecordingLengthSeconds_Tip": {
+      "v": 1,
+      "t": "更改录制的持续时间。对于避免意外录制可能会填满磁盘空间有用。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Record": {
+      "v": 1,
+      "t": "开始录制",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StopNow": {
+      "v": 1,
+      "t": "停止录制",
+      "s": 0,
+      "d": ""
+    },
+    "Linux": {
+      "v": 1,
+      "t": "非常抱歉，我们的内置视频捕捉软件不支持Linux。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RecordWWise": {
+      "v": 1,
+      "t": "录制 Wwise 音频",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

@@ -1,0 +1,149 @@
+{
+  "Items": {
+    "DropDown_Continuous": {
+      "v": 1,
+      "t": "Kontinuierlich",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ContinuousReverse": {
+      "v": 1,
+      "t": "Kontinuierlich (umgekehrt)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Continuous_Tip": {
+      "v": 1,
+      "t": "Dreht kontinuierlich im Uhrzeigersinn (bei positiver Geschwindigkeit) mit gleichbleibender Drehrate",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ContinuousReverse_Tip": {
+      "v": 1,
+      "t": "Dreht kontinuierlich GEGEN den Uhrzeigersinn (bei positiver Geschwindigkeit) mit gleichbleibender Drehrate",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Rotate": {
+      "v": 1,
+      "t": "Auf Winkel drehen",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Rotate_Tip": {
+      "v": 1,
+      "t": "In diesem Modus lässt sich der Winkel des Drehblocks fein steuern. Der Drehblock dreht sich langsam, bis er diesen Winkel erreicht.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RotateReverse": {
+      "v": 1,
+      "t": "Auf Winkel drehen (umgekehrt)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RotateReverse_Tip": {
+      "v": 1,
+      "t": "In diesem Modus lässt sich der Winkel des Drehblocks fein steuern. Der Drehblock dreht sich langsam, bis er diesen Winkel erreicht. Die Steuerung zum Ändern des Winkels ist umgekehrt.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Drehblockdaten",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Daten der Drehblöcke",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ModeOfOperation": {
+      "v": 2,
+      "t": "Wähle den Betriebsmodus. Der Drehblock kann auf einen bestimmten Winkel zeigen, sich mit fester Drehrate drehen oder sich sehr schnell drehen, wenn die Eingabe ausgelöst wird",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LockInputs": {
+      "v": 1,
+      "t": "Eingänge sperren",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LockInputs_Tip": {
+      "v": 1,
+      "t": "Verhindert Änderungen an Winkel und Drehgeschwindigkeit. Du kannst sie weiterhin manuell in den anderen Reitern dieser Oberfläche bearbeiten.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse": {
+      "v": 1,
+      "t": "Leistungsverbrauch (jetzt / max.)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip": {
+      "v": 1,
+      "t": "Was dieser Drehblock jetzt aus der Energieversorgung entnimmt und das Maximum, das er entnehmen könnte. Im Drehmodus sind die ersten {0}° pro Sekunde kostenlos, alles Schnellere kostet Leistung, auch bei Gelenken, die einem Laufzyklus folgen. Im kontinuierlichen Modus entstehen die Kosten durch den Motorantrieb.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TurningAt": {
+      "v": 1,
+      "t": "Dreht mit / max. mit Leistung",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TurningAt_Tip": {
+      "v": 1,
+      "t": "Wie schnell sich dieser Block jetzt dreht und das Schnellste, was mit Leistung möglich wäre. Ein Gelenk, das seine Geschwindigkeit nicht bezahlen kann, wird auf die kostenlose Geschwindigkeit gebremst, nicht angehalten. Liegen beide Werte weit auseinander und ist der Leistungsverbrauch am Maximum, kann sich das Fahrzeug die angeforderte Geschwindigkeit nicht leisten.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AngleRange": {
+      "v": 1,
+      "t": "Verhindert, dass sich der Drehblock über diese Winkel hinaus dreht. Gilt in den Modi \"Auf Winkel drehen\".",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip2": {
+      "v": 1,
+      "t": "Was dieser Drehblock jetzt aus der Energieversorgung entnimmt und das Maximum, das er entnehmen könnte. Im Drehmodus ist Drehen bis {0}° pro Sekunde kostenlos. Schneller kostet einen gleichbleibenden Betrag, abhängig vom getragenen Gewicht und der eingestellten Geschwindigkeit, nicht davon, wie weit er dreht. Im kontinuierlichen Modus entstehen die Kosten durch den Motorantrieb.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip3": {
+      "v": 1,
+      "t": "Was der Motorantrieb jetzt aus der Energieversorgung entnimmt und das Maximum, das er entnehmen könnte. Nur der kontinuierliche Modus verbraucht Leistung. Das Drehen auf einen Winkel ist kostenlos.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FastTurnCost": {
+      "v": 1,
+      "t": "Gewicht: {0}. Das Drehen auf einen Winkel schneller als {1} rad/s kostet {2} Leistung.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FastTurnCost_Tip": {
+      "v": 1,
+      "t": "Je schwerer die Last, desto niedriger die Geschwindigkeit, bei der er sich ohne Leistungsverbrauch dreht. Die Leistung ist ein fester Betrag, den das Gewicht bestimmt, und wird nur entnommen, solange er sich schneller dreht. Fehlt Leistung, wird er langsamer, bis hin zur leistungsfreien Geschwindigkeit.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip5": {
+      "v": 3,
+      "t": "Was der Motorantrieb jetzt von den Motoren an Leistung bezieht und das Maximum, das er beziehen könnte. Nur der kontinuierliche Modus hat einen Motorantrieb. Die Kosten für schnelles Drehen in der Zeile darüber zählen hier nicht mit.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SupportCost": {
+      "v": 1,
+      "t": "Das Fahrzeug zu tragen kostet beim Gehen {0} Leistung, aufgeteilt auf die Beine mit einem Fuß am Boden.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

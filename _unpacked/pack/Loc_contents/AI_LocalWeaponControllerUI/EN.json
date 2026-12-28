@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "WindowTitle": {
+      "v": 1,
+      "t": "Local weapon controller UI",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Display_LocalWeaponController": {
+      "v": 1,
+      "t": "You can stop the local weapon controller from shooting at particular enemies by configuring the sliders below:",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Display_AdjustFireFate": {
+      "v": 2,
+      "t": "You can adjust the fire rate, priority and type of the local weapon controller using the sliders below:",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Table_Statistics": {
+      "v": 1,
+      "t": "Statistics",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Button_Reset": {
+      "v": 1,
+      "t": "Reset",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Button_Reset_Tip": {
+      "v": 1,
+      "t": "Reset all the statistics",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Button_Copy": {
+      "v": 1,
+      "t": "Copy",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Button_Copy_Tip": {
+      "v": 1,
+      "t": "Copy the LWC settings",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Button_Paste": {
+      "v": 1,
+      "t": "Paste",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Button_Paste_Tip": {
+      "v": 1,
+      "t": "Paste the LWC settings you copied last",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Section_Controller": {
+      "v": 1,
+      "t": "Controller",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Section_Controller_Tip": {
+      "v": 1,
+      "t": "Adjust the local weapon controller",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "DropDown_Standard": {
+      "v": 1,
+      "t": "2 cells in each direction",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "DropDown_Standard_Tip": {
+      "v": 1,
+      "t": "LWC can control weapons in every direction, with a low range",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "DropDown_LeftRight": {
+      "v": 1,
+      "t": "4 cells left and right",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "DropDown_LeftRight_Tip": {
+      "v": 1,
+      "t": "LWC can only control weapons in 2 directions, but range is increased",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Button_SpreadToMatching": {
+      "v": 1,
+      "t": "Spread to other LWCs with matching weapons",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Button_SpreadToMatching_Tip": {
+      "v": 2,
+      "t": "Copies this LWC's settings to every other LWC on this vehicle with matching weapons: the same types, firepower and projectile speed. A turret counts as the weapon it aims with. Each keeps its connection type, failsafe, wireless channel and statistics.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Display_PerfectDetectionWarning": {
+      "v": 2,
+      "t": "<color=orange>Automatic detection is at 100%, so acceleration is worked out from unfiltered velocity and is very noisy. Both these options use it. Set automatic detection to 0.99 or less in the options menu before relying on them.</color>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Display_SpreadNoMatch": {
+      "v": 1,
+      "t": "No other LWC on this vehicle has matching weapons.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Display_SpreadNoWeapons": {
+      "v": 1,
+      "t": "This LWC controls no weapons, so there is nothing to match.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Display_SpreadToMany": {
+      "v": 1,
+      "t": "Settings copied to {0} other LWCs.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Display_SpreadToOne": {
+      "v": 1,
+      "t": "Settings copied to 1 other LWC.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcUi.cs"
+    },
+    "Section_Receiver": {
+      "v": 1,
+      "t": "Receiver",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\AioLwcBlock.cs"
+    },
+    "Section_Receiver_Tip": {
+      "v": 1,
+      "t": "Adjust the built-in AI wireless receiver",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\AioLwcBlock.cs"
+    }
+  },
+  "Language": 1
+}

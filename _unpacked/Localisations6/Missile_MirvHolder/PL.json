@@ -1,0 +1,203 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Kontroler kasetowy",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Ten pojemnik mieści mniejsze typy rakiet i uwalnia je w pewnym momencie lotu rakiety. Możesz zwiększyć jego długość i objętość, dodając przylegające rozszerzenia kasetowe.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DistToTarget": {
+      "v": 1,
+      "t": "Odległość do celu",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DistToTarget_Desc": {
+      "v": 2,
+      "t": "Rozpocznij procedurę uwalniania, gdy odległość do celu jest mniejsza niż ta wartość",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DistToTarget_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget": {
+      "v": 1,
+      "t": "Odległość do celu (inteligentna)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget_Desc": {
+      "v": 1,
+      "t": "Rozpocznij procedurę uwalniania, jeśli odległość do celu jest mniejsza niż ta wartość, ale rośnie",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime": {
+      "v": 1,
+      "t": "Uwolnij po czasie lotu",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime_Desc": {
+      "v": 1,
+      "t": "Rozpocznij uwalnianie po upływie tego czasu lotu",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger": {
+      "v": 1,
+      "t": "Odstęp zrzutu",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger_Desc": {
+      "v": 1,
+      "t": "Pozwala zrzucać przenoszone rakiety jedna po drugiej. Ustaw na zero, aby zrzucić wszystkie naraz.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff": {
+      "v": 1,
+      "t": "Różnica rozmiarów",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff_Desc": {
+      "v": 1,
+      "t": "Ile rozmiarów poniżej rozmiaru tej rakiety mogą mieć przenoszone pociski. Duża rakieta z tą wartością ustawioną na 1 wystrzeli tylko średnie rakiety.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_SameOnly": {
+      "v": 2,
+      "t": "Tylko ten sam poziom (H=H) (L=L) (M=M) (S=S)",
+      "s": 0,
+      "d": ""
+    },
+    "String_OneLevelBelow": {
+      "v": 2,
+      "t": "Jeden poziom niżej (H=H/L) (L=L/M) (M=M/S)",
+      "s": 0,
+      "d": ""
+    },
+    "String_TwoLevelsBelow": {
+      "v": 2,
+      "t": "Dwa poziomy niżej (H=H/L/M) (L=L/M/S) (M=M/S)",
+      "s": 0,
+      "d": ""
+    },
+    "String_ThreeLevelsBelow": {
+      "v": 2,
+      "t": "Trzy poziomy niżej (H=H/L/M/S) (L=L/M/S) (M=M/S)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt": {
+      "v": 1,
+      "t": "Zrzuć powyżej wysokości",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt_Desc": {
+      "v": 1,
+      "t": "Subamunicja zostanie uwolniona, gdy rakieta wzniesie się powyżej tej wysokości",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt": {
+      "v": 1,
+      "t": "Zrzuć poniżej wysokości",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt_Desc": {
+      "v": 1,
+      "t": "Subamunicja zostanie uwolniona, gdy rakieta zejdzie poniżej tej wysokości",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity": {
+      "v": 1,
+      "t": "Prędkość wyrzutu",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity_Desc": {
+      "v": 1,
+      "t": "Dodatkowa prędkość nadawana wyrzucanej subamunicji. Odpowiada 0–4 komponentom wyrzutnika rakiet. Wartość zależy od rozmiaru rakiety.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity_Format": {
+      "v": 1,
+      "t": "Wyrzutniki: {0:F1}x",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread": {
+      "v": 1,
+      "t": "Kąt rozrzutu wyrzutu",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread_Desc": {
+      "v": 1,
+      "t": "Losowy kąt rozrzutu (w stopniach) wokół ustawionego kierunku wyrzutu. Ustaw 0, aby używać tylko azymutu/kąta podniesienia wyrzutu wyrzutni. Wyższe wartości dają szerszy stożek rozrzutu.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread_Format": {
+      "v": 1,
+      "t": "{0}°",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

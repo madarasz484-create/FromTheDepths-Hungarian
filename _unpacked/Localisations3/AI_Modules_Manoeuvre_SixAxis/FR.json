@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Attribute_SixAxis": {
+      "v": 1,
+      "t": "Six axes",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SixAxis_desc": {
+      "v": 1,
+      "t": "Un contrôleur six axes qui commande le roulis, le tangage, le lacet, la sustentation, la translation et l'axe avant.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LookAhead": {
+      "v": 1,
+      "t": "Anticipation {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LookAhead_tip": {
+      "v": 1,
+      "t": "Le lacet et le tangage peuvent être commandés soit pour regarder dans la direction demandée, soit pour suivre la direction de déplacement demandée. Plus cette valeur est élevée, plus nous regardons dans la direction demandée.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Forward/BackwardControllerIsUsed": {
+      "v": 1,
+      "t": "Le contrôleur avant/arrière sert à nous déplacer pour atteindre notre point de passage. Une consigne fictive de 10 nous ferait viser 10 mètres au-delà du point de passage. Une sortie constante du contrôleur « aucun » fournirait une valeur constante pour l'axe de réponse avant/arrière",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProvideAConstantValue": {
+      "v": 1,
+      "t": "Le contrôleur de translation sert à nous déplacer pour atteindre notre point de passage. Une consigne fictive de 10 nous ferait viser 10 mètres à droite du point de passage. Une sortie constante du contrôleur « aucun » fournirait une valeur constante pour l'axe de réponse de translation",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ALookAheadDistanceOf": {
+      "v": 1,
+      "t": "Distance d'anticipation utilisée : {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReachOurWaypoint": {
+      "v": 1,
+      "t": "{0} sans <<translation>> rend difficile l'atteinte de notre point de passage, car nous ne serons pas orientés vers lui",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReverseOrders": {
+      "v": 1,
+      "t": "Le véhicule doit pouvoir <<reculer>>, car des ordres de marche arrière seront donnés",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NegativePropulsionOrders": {
+      "v": 1,
+      "t": "Le véhicule doit pouvoir <<rester immobile sans s'écraser>>, car des ordres de propulsion nulle ou négative seront donnés.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

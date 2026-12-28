@@ -1,0 +1,395 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Dowiedz się, jak budować systemy wykrywania AI",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Wykrywanie",
+      "s": 0,
+      "d": ""
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_extraNote": {
+      "v": 1,
+      "t": "Choć sprzęt wykrywający potrzebuje komputera głównego do działania, wszystkie wykrycia dokonane przez dowolny komputer główny pojazdu są wspólne dla wszystkich jego komputerów głównych. Jeśli więc używasz kilku komputerów głównych, nie potrzebujesz kilku zdublowanych zestawów sprzętu wykrywającego.",
+      "s": 0,
+      "d": ""
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_description": {
+      "v": 1,
+      "t": "Systemy wykrywania to komponenty AI i do działania wymagają połączenia z AI... zaczniemy więc od umieszczenia komputera głównego AI, do którego będzie należał cały nasz sprzęt wykrywający.",
+      "s": 0,
+      "d": ""
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_extraNote": {
+      "v": 1,
+      "t": "Ogólnie okręt potrzebuje sprzętu wykrywającego skierowanego w każdą stronę, część nad wodą (radar, IR, kamery, laser) i część pod wodą (sonar).",
+      "s": 0,
+      "d": ""
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_description": {
+      "v": 1,
+      "t": "Połączymy cały nasz sprzęt fizycznie, co pomaga zachować ukrycie (wróg może wykryć sygnały bezprzewodowe!).",
+      "s": 0,
+      "d": ""
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_extraNote": {
+      "v": 2,
+      "t": "Komponenty o szerokim polu obserwacji (jak ten radar 360 stopni) są mniej dokładne niż te o węższym polu (jak sprzęt 90 stopni i moduły śledzące).",
+      "s": 0,
+      "d": ""
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_description": {
+      "v": 1,
+      "t": "Zaczniemy od dodania radaru poszukiwawczego 360, który dzięki swojemu położeniu będzie widział cele nad wodą z przodu, z tyłu, z lewej, z prawej i w górze. Nie ma dużego zasięgu, ale sprawdzi się w większości sytuacji i wymaga tylko jednego komponentu.",
+      "s": 0,
+      "d": ""
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_extraNote": {
+      "v": 1,
+      "t": "Kamery optyczne mogą zostać wykryte przez wrogie czujniki retrorefleksyjne, więc są mniej skryte niż kamery IR.",
+      "s": 0,
+      "d": ""
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_description": {
+      "v": 1,
+      "t": "Kamery mają doskonałą „dokładność namiaru” (dużo lepszą niż radar). Mają za to bardzo słabą „dokładność odległości” (w przeciwieństwie do radaru). Wykrywają też wszelkie cele nad wodą z bardzo dużych odległości. Dodajemy trzy kamery 90 stopni... jedną skierowaną w lewo, jedną w prawo i jedną do przodu.",
+      "s": 0,
+      "d": ""
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_extraNote": {
+      "v": 1,
+      "t": "Wrogie okręty podwodne prawdopodobnie też używają sonaru aktywnego, więc zamiast sonaru aktywnego możemy umieścić pasywny i wykrywać ich „pingi”.",
+      "s": 0,
+      "d": ""
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_description": {
+      "v": 1,
+      "t": "Obecnie nie mamy niczego, co wykryje okręt podwodny. Dodajemy aktywny sonar 360 stopni i sonar 90 stopni skierowany do przodu.",
+      "s": 0,
+      "d": ""
+    },
+    "faeb569e-73ba-4fc0-a53d-00229e23f3f9_description": {
+      "v": 1,
+      "t": "Dalmierze koincydencyjne to świetna alternatywa dla kamer optycznych, bo dobrze szacują zarówno odległość, jak i namiar. Zastąpmy część naszych kamer 90 stopni dalmierzami koincydencyjnymi. ",
+      "s": 0,
+      "d": ""
+    },
+    "95484186-358e-497b-b481-effeabd7a788_extraNote": {
+      "v": 1,
+      "t": "Wszystkie moduły śledzące widzą we wszystkich kierunkach (są na gimbalach, więc mogą się obracać). Aby jednak śledzić cel, potrzebują do niego wolnej linii widzenia.",
+      "s": 0,
+      "d": ""
+    },
+    "95484186-358e-497b-b481-effeabd7a788_description": {
+      "v": 1,
+      "t": "Istnieją moduły śledzące radarowe, z dalmierzem laserowym, IR i optyczne. Moduły śledzące NIE MOGĄ wykryć nowego celu, ale każdemu można polecić śledzenie JEDNEGO istniejącego celu, a dostarczy o nim bardzo dokładnych danych.",
+      "s": 0,
+      "d": ""
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_extraNote": {
+      "v": 1,
+      "t": "Jeśli brakuje mocy obliczeniowej, tempo wykrywania całego sprzętu spada. Nigdy jednak nie zatrzyma się całkiem, bo komputer główny automatycznie zapewnia dwie jednostki mocy obliczeniowej.",
+      "s": 0,
+      "d": ""
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_description": {
+      "v": 1,
+      "t": "Cały ten sprzęt wykrywający wymaga dużej mocy obliczeniowej. Zapewnimy ją, dodając karty obliczeniowe (GPP). Każdy element sprzętu wykrywającego wymaga innej ilości mocy obliczeniowej.",
+      "s": 0,
+      "d": ""
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_name": {
+      "v": 1,
+      "t": "Komputer główny",
+      "s": 0,
+      "d": ""
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_name": {
+      "v": 1,
+      "t": "Połączenia",
+      "s": 0,
+      "d": ""
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_name": {
+      "v": 1,
+      "t": "Radar poszukiwawczy",
+      "s": 0,
+      "d": ""
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_name": {
+      "v": 1,
+      "t": "Kamery",
+      "s": 0,
+      "d": ""
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_name": {
+      "v": 1,
+      "t": "Sonary",
+      "s": 0,
+      "d": ""
+    },
+    "faeb569e-73ba-4fc0-a53d-00229e23f3f9_name": {
+      "v": 1,
+      "t": "Dalmierze",
+      "s": 0,
+      "d": ""
+    },
+    "95484186-358e-497b-b481-effeabd7a788_name": {
+      "v": 1,
+      "t": "Moduły śledzące",
+      "s": 0,
+      "d": ""
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_name": {
+      "v": 1,
+      "t": "Karty obliczeniowe (GPP)",
+      "s": 0,
+      "d": ""
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_name": {
+      "v": 1,
+      "t": "Przegląd",
+      "s": 0,
+      "d": ""
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_extraNote": {
+      "v": 1,
+      "t": "Domyślnie wbudowane światy mają automatyczną dokładność wykrywania 0.1, co oznacza, że AI nigdy nie jest całkiem ślepa na obecność wroga. Nowi gracze, którzy chcą budować i testować bez sprzętu wykrywającego, mogą zmienić suwak „Dokładność automatycznego wykrywania” w zakładce Konfiguracja menu Opcje.",
+      "s": 0,
+      "d": ""
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_description": {
+      "v": 1,
+      "t": "Wykrywanie jest niezbędne, aby projekty z AI mogły celnie mierzyć do wrogów. Służą do tego różne bloki, każdy z zaletami i wadami. Większość wymaga wolnej linii widzenia, a wszystkie muszą być w jakiś sposób połączone z AI. Ten poradnik omawia podstawy całego systemu.",
+      "s": 0,
+      "d": ""
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_name": {
+      "v": 1,
+      "t": "Karta obliczeniowa (GPP)",
+      "s": 0,
+      "d": ""
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_extraNote": {
+      "v": 1,
+      "t": "Dla orientacji: większość elementów wykrywania zużywa 1–3 jednostki mocy obliczeniowej. Niewystarczająca moc obliczeniowa obniża tempo wykrywania, co prowadzi do niedokładności. ",
+      "s": 0,
+      "d": ""
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_description": {
+      "v": 1,
+      "t": "Wszystkie formy wykrywania zależą od „mocy obliczeniowej” (General Purpose Processing Power, w skrócie GPPP). Każda karta obliczeniowa zwiększa tę wartość o 1; bez nich pojazd nie będzie miał wystarczających możliwości wykrywania. Łączą się z systemem AI głównie przez złącza. Projekty z wieloma komponentami wykrywania potrzebują dużo mocy obliczeniowej, więc przygotuj na nie sporo miejsca.",
+      "s": 0,
+      "d": ""
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_name": {
+      "v": 1,
+      "t": "Kamera optyczna",
+      "s": 0,
+      "d": ""
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_extraNote": {
+      "v": 1,
+      "t": "Większość aktywnych systemów wykrywania ma dwa warianty: jeden widzi tylko przed sobą (90 stopni), a drugi dookoła (360 stopni). Pierwszy ma ograniczone pole widzenia, ale zużywa mniej mocy obliczeniowej i daje dokładniejsze odczyty.",
+      "s": 0,
+      "d": ""
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_description": {
+      "v": 1,
+      "t": "Są dwa rodzaje wykrywania: „aktywne” i „pasywne”. Najpierw omówimy aktywne systemy wykrywania, które same szukają celów, zaczynając od kamery optycznej. To najbardziej uniwersalny komponent wykrywania – wykrywa pojazdy na wodzie i nad nią na podstawie ich powierzchni i orientacji, ale nie widzi pod wodą. Zapewnia doskonałą dokładność namiaru kątowego, ale słabo szacuje odległość. Kamery optyczne działają gorzej w nocy, a dym również ogranicza ich skuteczność.\n\nKamery optyczne wymagają wolnej linii widzenia, ale widzą przez szkło, iluminatory i relingi, co pozwala lepiej je chronić. Aby działać, muszą być nad wodą.\n\nWykrywanie optyczne udostępnia opcję „Celuj w skupiska bloków” na karcie wyboru punktu celowania.",
+      "s": 0,
+      "d": ""
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_name": {
+      "v": 1,
+      "t": "Radar aktywny",
+      "s": 0,
+      "d": ""
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_extraNote": {
+      "v": 1,
+      "t": "W przeciwieństwie do kamer optycznych radar nie widzi przez szkło, iluminatory ani relingi. Aby działać, musi być nad wodą.",
+      "s": 0,
+      "d": ""
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_description": {
+      "v": 1,
+      "t": "Radar aktywny to kolejna popularna forma wykrywania. Podobnie jak kamera optyczna wykrywa pojazdy na wodzie i nad nią na podstawie ich powierzchni, ale nie pod wodą. W odróżnieniu od niej zapewnia znacznie lepszą dokładność odległości kosztem nieco gorszej dokładności namiaru kątowego. Radar aktywny to świetna uniwersalna forma wykrywania, bo nie zależy od cyklu dnia i nocy, ale pojazdów używających wyrzutni dipoli nie da się dokładnie śledzić radarem, a niektóre materiały, np. stop lekki, są trudniejsze do wykrycia.\n\nWykrywanie radarowe udostępnia opcję „Celuj w skupiska bloków” na karcie wyboru punktu celowania.",
+      "s": 0,
+      "d": ""
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_name": {
+      "v": 1,
+      "t": "Kamera IR",
+      "s": 0,
+      "d": ""
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_extraNote": {
+      "v": 1,
+      "t": "W przeciwieństwie do kamer optycznych kamera IR nie widzi przez szkło, iluminatory ani relingi. Aby działać, musi być nad wodą.",
+      "s": 0,
+      "d": ""
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_description": {
+      "v": 1,
+      "t": "Kamera IR świetnie wykrywa pojazdy z gorącymi blokami, takimi jak silniki odrzutowe. Dzięki temu znacznie lepiej niż inne aktywne wykrywanie widzi większość małych samolotów, choć pojazdy prawie nieużywające silników, np. żaglowce, mogą uniknąć jej wzroku. Pod względem dokładności namiaru kątowego i odległości przypomina kamery optyczne.\n\nWykrywanie IR udostępnia opcję „Celuj w gorące bloki” na karcie wyboru punktu celowania.",
+      "s": 0,
+      "d": ""
+    },
+    "bd0aa0e6-5787-4de5-bd66-6e6c5b3d1cde_name": {
+      "v": 1,
+      "t": "Sonar aktywny",
+      "s": 0,
+      "d": ""
+    },
+    "bd0aa0e6-5787-4de5-bd66-6e6c5b3d1cde_description": {
+      "v": 1,
+      "t": "Sonar aktywny wykorzystuje impulsy dźwięku do wykrywania pojazdów pod wodą, takich jak okręty podwodne, i jest jedną z niewielu form wykrywania działających pod wodą. Ma świetną dokładność zarówno namiaru kątowego, jak i odległości, a lepiej widzi większe pojazdy o chropowatym, metalowym poszyciu. Wymaga wolnej linii widzenia i aby działać, musi być pod wodą.\n\nWykrywanie sonarowe udostępnia opcję „Celuj w skupiska bloków” na karcie wyboru punktu celowania.",
+      "s": 0,
+      "d": ""
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_name": {
+      "v": 1,
+      "t": "Dalmierz",
+      "s": 0,
+      "d": ""
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_extraNote": {
+      "v": 1,
+      "t": "Dalmierz występuje w wersji podstawowej i opancerzonej. Podstawowa ma więcej punktów połączeń dla innych bloków, a opancerzona jest wytrzymalsza i droższa.",
+      "s": 0,
+      "d": ""
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_description": {
+      "v": 1,
+      "t": "Dalmierz to duży blok wykrywania z kamerami optycznymi na końcach. Ma znakomitą dokładność namiaru kątowego i odległości, jeszcze lepszą w szerszych wariantach. Ze względu na kształt i to, że widzi tylko do przodu, często montuje się go na wieżach dział. Podobnie jak kamery optyczne wymaga wolnej linii widzenia, ale widzi przez szkło, iluminatory i relingi. Wolne pole potrzebne jest tylko na końcach dalmierza, gdzie są kamery.\n\nPonieważ dalmierz działa podobnie do kamery optycznej, jest mniej skuteczny w nocy i zakłóca go dym. Nie działa pod wodą.",
+      "s": 0,
+      "d": ""
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_name": {
+      "v": 1,
+      "t": "Moduły śledzące",
+      "s": 0,
+      "d": ""
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_extraNote": {
+      "v": 1,
+      "t": "Żaden moduł śledzący nie działa pod wodą.",
+      "s": 0,
+      "d": ""
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_description": {
+      "v": 1,
+      "t": "Moduły śledzące polegają na innym sprzęcie wykrywającym przy znajdowaniu celów, a potem śledzą te cele i dostarczają o nich dokładnych odczytów. Jest kilka rodzajów modułów śledzących opartych na innych aktywnych systemach wykrywania, każdy z zaletami i wadami.\n\nJedynym wyjątkiem bez aktywnego odpowiednika jest dalmierz laserowy śledzący, który śledzi wykryty cel za pomocą lasera. Podobnie jak kamery optyczne widzi przez szkło, iluminatory i relingi. Ponieważ używa lasera, zakłóca go dym.",
+      "s": 0,
+      "d": ""
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_name": {
+      "v": 1,
+      "t": "Uchwyt boi radarowej/sonarowej",
+      "s": 0,
+      "d": ""
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_extraNote": {
+      "v": 1,
+      "t": "Pojazd może wypuścić tyle boi rakietowych, ile ma uchwytów boi. Jeśli masz tylko jeden uchwyt boi radarowej, możesz naraz wystrzelić tylko jedną rakietę z boją radarową.",
+      "s": 0,
+      "d": ""
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_description": {
+      "v": 1,
+      "t": "Ostatnią formą aktywnego wykrywania są boje radarowe i sonarowe. Pozwalają używać na rakietach modułów boi radarowych/sonarowych, czyli zrzucanych środków wykrywania. Na przykład okręt podwodny, który zwykle nie wykrywa samolotów, bo pod wodą działa tylko sonar, może wypuścić boję radarową, która wypłynie na powierzchnię i posłuży jako radar, pozwalając okrętowi wykrywać samoloty. Działa to też w drugą stronę: samoloty mogą zrzucać boje sonarowe, aby wykrywać okręty podwodne.",
+      "s": 0,
+      "d": ""
+    },
+    "9838eb61-3094-45c1-852f-f1e5eaede4d7_name": {
+      "v": 1,
+      "t": "Czujnik retrorefleksyjny",
+      "s": 0,
+      "d": ""
+    },
+    "9838eb61-3094-45c1-852f-f1e5eaede4d7_description": {
+      "v": 1,
+      "t": "Po omówieniu aktywnych systemów wykrywania przejdźmy do pasywnych, które działają bardziej skrycie i znajdują wrogów na podstawie ich własnego sprzętu i zachowania.\n\nCzujnik retrorefleksyjny używa niewidzialnego lasera do lokalizowania wrogich elementów optycznych, takich jak kamery optyczne (ale nie kamery IR), i dostarcza wykryć tych pojazdów z dobrą dokładnością. Wróg nie widzi tego lasera, co pozwala skrycie wykryć pojazd, o ile czujnik widzi jego kamery optyczne. System retrorefleksyjny działa nawet przez szkło, iluminatory i relingi, ale nie działa pod wodą.",
+      "s": 0,
+      "d": ""
+    },
+    "0b69e50a-bd0e-45df-890e-2531ee3040c4_name": {
+      "v": 1,
+      "t": "Radar pasywny",
+      "s": 0,
+      "d": ""
+    },
+    "0b69e50a-bd0e-45df-890e-2531ee3040c4_description": {
+      "v": 1,
+      "t": "Radar pasywny nasłuchuje wrogich radarów aktywnych i dostarcza wykryć tych pojazdów z dość dobrą ogólną dokładnością. Skutecznie wykrywa też rakiety z radarową głowicą naprowadzającą i boje radarowe, aby systemy obronne mogły je zniszczyć, co czyni go świetnym wyborem dla dużych pojazdów, często będących celem rakiet radarowych. Widzi dookoła, o ile ma wolną linię widzenia i jest nad wodą.",
+      "s": 0,
+      "d": ""
+    },
+    "b79a37ad-d905-4fb8-bb00-800c07261986_name": {
+      "v": 1,
+      "t": "Sonar pasywny",
+      "s": 0,
+      "d": ""
+    },
+    "b79a37ad-d905-4fb8-bb00-800c07261986_description": {
+      "v": 1,
+      "t": "Sonar pasywny nasłuchuje dźwięków pod wodą, takich jak wrogie sonary aktywne, śruby i silniki, i dostarcza wykryć tych pojazdów z dobrą ogólną dokładnością. Skutecznie wykrywa też torpedy naprowadzane sonarem i boje sonarowe, aby systemy obronne mogły je zniszczyć. Widzi dookoła, o ile ma wolną linię widzenia i jest pod wodą.",
+      "s": 0,
+      "d": ""
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_name": {
+      "v": 1,
+      "t": "Podsłuch radiowy",
+      "s": 0,
+      "d": ""
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_extraNote": {
+      "v": 1,
+      "t": "Podsłuch radiowy nie wymaga linii widzenia i działa zarówno nad wodą, jak i pod nią, dlatego warto dodać go do większości pojazdów przy komputerze głównym AI jako ostatnią deskę ratunku dla wykrywania.",
+      "s": 0,
+      "d": ""
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_description": {
+      "v": 1,
+      "t": "Ostatnim pasywnym rodzajem wykrywania jest podsłuch radiowy. Nasłuchuje transmisji bezprzewodowych wrogich pojazdów, aby je wykrywać. Obejmuje to komunikację nadajników/odbiorników AI, nadajniki międzypojazdowe (omówione dalej) oraz boje sonarowe/radarowe. Im większa odległość i liczba emitowanych transmisji, tym lepiej podsłuch może je śledzić. Jego dokładność namiaru kątowego i odległości jest jednak dość słaba, więc do poprawy odczytów potrzebne są inne formy wykrywania, np. moduły śledzące.",
+      "s": 0,
+      "d": ""
+    },
+    "1ee27a9e-46b8-4584-bfaf-11c65d2b672b_name": {
+      "v": 1,
+      "t": "Nadajnik międzypojazdowy",
+      "s": 0,
+      "d": ""
+    },
+    "1ee27a9e-46b8-4584-bfaf-11c65d2b672b_description": {
+      "v": 1,
+      "t": "Po omówieniu wszystkich pasywnych i aktywnych form wykrywania zostaje jeszcze jeden niszowy blok systemów wykrywania: nadajnik międzypojazdowy. Każdy pojazd z tym nadajnikiem udostępnia swoje dane z wykrywania sojuszniczym pojazdom, dzięki czemu niektóre projekty mogą działać w ogóle bez wykrywania, o ile inne pojazdy przesyłają im dane. Użycie tego nadajnika automatycznie pozwala jednak wrogowi z podsłuchem radiowym wykryć użytkownika. Zagłuszacze sygnału ECM mogą też zagłuszyć nadajnik i całkowicie uniemożliwić jego działanie.",
+      "s": 0,
+      "d": ""
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_name": {
+      "v": 1,
+      "t": "Zaawansowany interfejs/parametry",
+      "s": 0,
+      "d": ""
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_extraNote": {
+      "v": 1,
+      "t": "Jeśli w konfiguracji gry automatyczne wykrywanie ustawiono na 1, ten interfejs jest wyłączony.",
+      "s": 0,
+      "d": ""
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_description": {
+      "v": 1,
+      "t": "Ta ostatnia strona omawia zaawansowane informacje o interfejsie wykrywania. Naciśnij 'Q' na bloku wykrywania, aby otworzyć menu pokazujące, jak dobrze każdy blok wykrywania widzi namierzonego wroga. Możesz też dostosować niektóre parametry, takie jak czasy uśredniania prędkości, namiaru i odległości, aby dostroić, jak AI celuje na podstawie tych wykryć. Domyślne parametry zwykle dobrze się sprawdzają, więc nie zaleca się ich zmiany, dopóki dobrze nie poznasz zasad działania wykrywania.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

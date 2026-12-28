@@ -1,0 +1,203 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Contrôleur de grappe",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Ce conteneur transporte des missiles plus petits et les libère à un moment du vol. Vous pouvez augmenter sa longueur et son volume en ajoutant des extensions de conteneur à sous-munitions adjacentes.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DistToTarget": {
+      "v": 1,
+      "t": "Distance à la cible",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DistToTarget_Desc": {
+      "v": 2,
+      "t": "Commence le largage quand la distance à la cible est inférieure à cette valeur",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DistToTarget_Format": {
+      "v": 1,
+      "t": "{0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget": {
+      "v": 1,
+      "t": "Distance à la cible (intelligente)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget_Desc": {
+      "v": 1,
+      "t": "Commence le largage si la distance à la cible est inférieure à cette valeur mais augmente",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget_Format": {
+      "v": 1,
+      "t": "{0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime": {
+      "v": 1,
+      "t": "Largage après temps de vol",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime_Desc": {
+      "v": 1,
+      "t": "Commence le largage une fois ce temps de vol écoulé",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime_Format": {
+      "v": 1,
+      "t": "{0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger": {
+      "v": 1,
+      "t": "Échelonnement du largage",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger_Desc": {
+      "v": 1,
+      "t": "Échelonne éventuellement le largage des sous-munitions. Réglez sur zéro pour tout larguer d'un coup.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger_Format": {
+      "v": 1,
+      "t": "{0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff": {
+      "v": 1,
+      "t": "Différence de taille",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff_Desc": {
+      "v": 1,
+      "t": "Nombre de tailles en dessous de celle de notre missile parmi lesquelles choisir les munitions. Un grand missile réglé sur 1 ne tirera que des missiles moyens.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_SameOnly": {
+      "v": 2,
+      "t": "Même niveau uniquement (H=H) (L=L) (M=M) (S=S)",
+      "s": 0,
+      "d": ""
+    },
+    "String_OneLevelBelow": {
+      "v": 2,
+      "t": "Un niveau en dessous (H=H/L) (L=L/M) (M=M/S)",
+      "s": 0,
+      "d": ""
+    },
+    "String_TwoLevelsBelow": {
+      "v": 2,
+      "t": "Deux niveaux en dessous (H=H/L/M) (L=L/M/S) (M=M/S)",
+      "s": 0,
+      "d": ""
+    },
+    "String_ThreeLevelsBelow": {
+      "v": 2,
+      "t": "Trois niveaux en dessous (H=H/L/M/S) (L=L/M/S) (M=M/S)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt": {
+      "v": 1,
+      "t": "Larguer au-dessus de l'altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt_Desc": {
+      "v": 1,
+      "t": "Les sous-munitions seront larguées si nous dépassons cette altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt_Format": {
+      "v": 1,
+      "t": "{0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt": {
+      "v": 1,
+      "t": "Larguer sous l'altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt_Desc": {
+      "v": 1,
+      "t": "Les sous-munitions seront larguées si nous descendons sous cette altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt_Format": {
+      "v": 1,
+      "t": "{0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity": {
+      "v": 1,
+      "t": "Vitesse d'éjection",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity_Desc": {
+      "v": 1,
+      "t": "Vitesse supplémentaire appliquée aux sous-munitions éjectées. Équivaut à 0-4 composants éjecteurs de missile. La valeur dépend de la taille du missile.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity_Format": {
+      "v": 1,
+      "t": "{0:F1}x éjecteurs",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread": {
+      "v": 1,
+      "t": "Angle de dispersion à l'éjection",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread_Desc": {
+      "v": 1,
+      "t": "Angle de dispersion aléatoire (en degrés) autour de la direction d'éjection réglée. Réglez sur 0 pour n'utiliser que l'azimut/élévation d'éjection du pas de tir. Des valeurs plus élevées créent un cône de dispersion plus large.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread_Format": {
+      "v": 1,
+      "t": "{0}°",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

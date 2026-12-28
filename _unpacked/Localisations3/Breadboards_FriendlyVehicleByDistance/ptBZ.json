@@ -1,0 +1,227 @@
+{
+  "Items": {
+    "Attribute_FriendlyVehicle": {
+      "v": 1,
+      "t": "Veículo aliado (dist.)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FriendlyVehicle_tip": {
+      "v": 1,
+      "t": "Informações sobre um veículo aliado da sua equipe, ordenados por distância.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SelectionMode": {
+      "v": 1,
+      "t": "Modo de seleção",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SelectionMode_tip": {
+      "v": 1,
+      "t": "Como escolher sobre qual veículo aliado obter informações",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleIndex": {
+      "v": 1,
+      "t": "Índice do veículo: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleIndex_tip": {
+      "v": 1,
+      "t": "Qual veículo aliado selecionar no modo Índice (0 = primeiro por distância, 1 = segundo por distância etc.)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter": {
+      "v": 1,
+      "t": "Filtro de nome",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter_tip": {
+      "v": 1,
+      "t": "Filtra veículos aliados pelo nome da planta (use ~ ou ! para inverter)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Envia informações sobre um veículo aliado da sua equipe. Os veículos são ordenados por distância (ordenação dinâmica).",
+      "s": 0,
+      "d": ""
+    },
+    "Return_FriendlyVehicle": {
+      "v": 1,
+      "t": "Aliado (dist.)\n{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_VehicleIndexInput": {
+      "v": 1,
+      "t": "Entrada de índice do veículo para a lista ordenada por distância (0 = mais próximo, 1 = segundo mais próximo etc. - muda automaticamente para o modo Índice quando conectada)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly": {
+      "v": 1,
+      "t": "Tem veículo aliado (0/1)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance": {
+      "v": 1,
+      "t": "Distância até o aliado (m)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude": {
+      "v": 1,
+      "t": "Altitude do aliado (m)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed": {
+      "v": 1,
+      "t": "Velocidade do aliado (m/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position": {
+      "v": 1,
+      "t": "Posição do aliado (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity": {
+      "v": 1,
+      "t": "Velocidade do aliado (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing": {
+      "v": 1,
+      "t": "Ângulo de marcação até o aliado (graus)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID": {
+      "v": 1,
+      "t": "UniqueID do veículo aliado",
+      "s": 0,
+      "d": ""
+    },
+    "Return_BlueprintName": {
+      "v": 1,
+      "t": "Nome da planta do aliado (texto)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoFriendly": {
+      "v": 1,
+      "t": "Sem aliado: N/D",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter": {
+      "v": 1,
+      "t": "Filtro de nome do veículo",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter_Tip": {
+      "v": 1,
+      "t": "Filtra pelo nome da planta (correspondência parcial). Use ~ ou ! para excluir.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Nearest": {
+      "v": 1,
+      "t": "Mais próximo",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Nearest_Tip": {
+      "v": 1,
+      "t": "Selecionar o veículo aliado mais próximo",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Index": {
+      "v": 1,
+      "t": "Índice",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Index_Tip": {
+      "v": 1,
+      "t": "Selecionar veículo aliado pelo índice (0, 1, 2, ...)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly2": {
+      "v": 1,
+      "t": "Tem aliado: Sim",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance2": {
+      "v": 1,
+      "t": "Distância: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude2": {
+      "v": 1,
+      "t": "Altitude: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed2": {
+      "v": 1,
+      "t": "Velocidade: {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position2": {
+      "v": 1,
+      "t": "Posição: ({0:F0}, {1:F0}, {2:F0})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity2": {
+      "v": 1,
+      "t": "Velocidade: ({0:F1}, {1:F1}, {2:F1})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID2": {
+      "v": 1,
+      "t": "UniqueID: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Blueprint2": {
+      "v": 1,
+      "t": "Planta: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Select_Tip": {
+      "v": 1,
+      "t": "Selecionar {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing2": {
+      "v": 1,
+      "t": "Marcação: {0:F1}°",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

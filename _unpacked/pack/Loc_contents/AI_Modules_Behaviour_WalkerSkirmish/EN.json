@@ -1,0 +1,185 @@
+{
+  "Items": {
+    "Attribute_ClosingSpeed": {
+      "v": 1,
+      "t": "Back off from anything closing at {0}m/s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_ClosingSpeed_tip": {
+      "v": 1,
+      "t": "How fast the enemy has to be heading towards the walker before it backs off. Only the enemy's own speed counts, not the walker's.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_GiveGround": {
+      "v": 1,
+      "t": "Give ground {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_GiveGround_tip": {
+      "v": 1,
+      "t": "When the walker should walk backwards to keep its range. It backs off without turning, so its armour and guns stay facing the enemy.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_OrbitReach": {
+      "v": 1,
+      "t": "Work round the enemy by {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_OrbitReach_tip": {
+      "v": 1,
+      "t": "How far to the side the walker aims while it fights, so it keeps circling the enemy while facing it. Bigger values circle faster and are harder to hit. 0 holds position instead.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_OrbitSide": {
+      "v": 1,
+      "t": "Work round to the {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_OrbitSide_tip": {
+      "v": 1,
+      "t": "Which way to circle the enemy. 'Both' swaps direction on a timer, which makes the walker harder to lead.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_PlantMargin": {
+      "v": 1,
+      "t": "Give the position up at {0} beyond that",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_PlantMargin_tip": {
+      "v": 1,
+      "t": "Once planted, how much further out of position the walker can get (in metres of range and degrees of facing) before it moves again. The gap stops it flicking between standing and walking.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_PlantToShoot": {
+      "v": 1,
+      "t": "Plant to shoot",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_PlantToShoot_tip": {
+      "v": 2,
+      "t": "Stand still once the walker is in range and facing the enemy, so it shoots more steadily. It moves again once it gets well out of position.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_PlantWithinAzimuth": {
+      "v": 1,
+      "t": "Plant within {0}° of facing",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_PlantWithinAzimuth_tip": {
+      "v": 1,
+      "t": "How close to facing the enemy the walker has to be before it plants.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_PlantWithinRange": {
+      "v": 1,
+      "t": "Plant within {0}m of the range",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_PlantWithinRange_tip": {
+      "v": 1,
+      "t": "How close to the combat distance the walker has to be before it plants.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_Skirmish": {
+      "v": 1,
+      "t": "Skirmish",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_Skirmish_desc": {
+      "v": 1,
+      "t": "For walkers. Keeps facing the enemy, side steps around it and stands still to shoot.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_StopsBackingOffAt": {
+      "v": 1,
+      "t": "Stop backing off below {0}m/s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_StopsBackingOffAt_tip": {
+      "v": 1,
+      "t": "The closing speed at which the walker stops backing off. Keep it below the back off speed so the walker doesn't keep starting and stopping.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_SwitchSidesEvery": {
+      "v": 1,
+      "t": "Swap sides every {0}s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Attribute_SwitchSidesEvery_tip": {
+      "v": 1,
+      "t": "How long to circle one way before swapping, when set to 'both'. Short times are less predictable but waste more time changing direction.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Issue_NeedsReverse": {
+      "v": 1,
+      "t": "Giving ground means walking backwards, which needs <<reverse>>. Walker movement's 'avoid reversing' setting doesn't stop this.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Issue_NeedsStrafe": {
+      "v": 1,
+      "t": "This behaviour circles the enemy without turning, so it needs <<strafing>>.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Issue_NeedsToSitStill": {
+      "v": 1,
+      "t": "'Plant to shoot' stops the walker dead, so it needs to <<sit stationary without crashing>>.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Message_Left": {
+      "v": 1,
+      "t": "left",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Message_Planted": {
+      "v": 1,
+      "t": "Planted and shooting",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Message_Right": {
+      "v": 1,
+      "t": "right",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Message_WorkingRound": {
+      "v": 1,
+      "t": "Working round to the {0} at {1}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "String_Skirmish": {
+      "v": 1,
+      "t": "Skirmish",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    }
+  },
+  "Language": 1
+}

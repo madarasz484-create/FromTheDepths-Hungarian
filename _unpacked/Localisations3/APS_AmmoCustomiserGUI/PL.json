@@ -1,0 +1,1271 @@
+{
+  "Items": {
+    "AreaTitle_ShellStatistics": {
+      "v": 2,
+      "t": "Statystyki pocisku",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FirePowerPerIntake_Tip": {
+      "v": 1,
+      "t": "Każdy w pełni wykorzystany podajnik amunicji dodaje tyle siły ognia (1 jednostka siły ognia = obrażenia 1 małej głowicy bojowej rakiety na sekundę).",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellPower_Tip": {
+      "v": 1,
+      "t": "Ilu małym głowicom bojowym rakiet odpowiadają w przybliżeniu obrażenia jednego pocisku.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellInaccuracy_Tip": {
+      "v": 3,
+      "t": "Części pocisku zmieniają bazowy rozrzut do tej wartości.\nPozycja „Długość lufy dla bazowego rozrzutu 0.3°” tego nie uwzględnia.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthFor0.3_Tip": {
+      "v": 3,
+      "t": "Przed zastosowaniem jakichkolwiek modyfikatorów pocisku.\nRozrzut wynosi 0.3 * (this_length / barrel_length)^0.4",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_lengthForFullBurn_Tip": {
+      "v": 1,
+      "t": "Lufa o tej długości spali cały ładunek miotający i zapewni pociskowi maksymalną prędkość wylotową. Wzór: 6 * propellantLength^0.75.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize_Tip": {
+      "v": 1,
+      "t": "Długość magazynka potrzebna, aby zmieścić ten pocisk przy tej średnicy.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost_Tip": {
+      "v": 2,
+      "t": "Ile materiałów kosztuje wytworzenie tego pocisku przy tym kalibrze.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime_Tip": {
+      "v": 1,
+      "t": "Czas przeniesienia pocisku z automatów ładowania do zamka oraz z podajników amunicji do automatów ładowania/magazynków.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CoolDown_Tip": {
+      "v": 1,
+      "t": "Czas chłodzenia wydłuża się, gdy zwiększa się objętość ładunku miotającego.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailDraw_Tip": {
+      "v": 1,
+      "t": "Maksymalna energia szyn, której można użyć bez zniszczenia pocisku. Dodaj łuski szynowe, aby ją zwiększyć.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedRecoil_Tip": {
+      "v": 1,
+      "t": "Siła odrzutu – modyfikowana przez niektóre rodzaje luf i zwiększana przez działa szynowe.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHEDamage_Tip": {
+      "v": 1,
+      "t": "Obrażenia wybuchowe ogólnego przeznaczenia zadawane, gdy pocisk zadziała.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHERadius_Tip": {
+      "v": 1,
+      "t": "Promień wybuchu ogólnego przeznaczenia, gdy pocisk zadziała.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakDamage_Tip": {
+      "v": 1,
+      "t": "Obrażenia wybuchu przeciwpociskowego (flak) zadawane, gdy pocisk zadziała.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakRadius_Tip": {
+      "v": 1,
+      "t": "Promień wybuchu przeciwpociskowego (flak), gdy pocisk zadziała.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHSpall_Tip": {
+      "v": 5,
+      "t": "Łączne obrażenia powstałych odłamków to ta wartość podzielona przez pierwiastek kwadratowy z sumy pancerza przebytych bloków.\nPrzebicie powstałych odłamków równa się średniej pancerza bloków, przez które przeszła fala uderzeniowa HESH, ważonej grubością, przy czym warstwa, z której odrywają się odłamki, liczy się trzykrotnie.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump_Tip": {
+      "v": 1,
+      "t": "Kinetyczne obrażenia udarowe zadawane przez wybuch HESH.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragCount_Tip": {
+      "v": 1,
+      "t": "Liczba odłamków powstających podczas wybuchu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragDamage_Tip": {
+      "v": 1,
+      "t": "Obrażenia odłamków. Im większy kąt stożka odłamków, tym większe obrażenia.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle_Tip": {
+      "v": 1,
+      "t": "Kąt, w jakim rozlecą się odłamki. To średnia ze wszystkich głowic bojowych w pocisku.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATFragCount": {
+      "v": 2,
+      "t": "{0} (obrażenia {1}/AP {2})",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EMPStrength_Tip": {
+      "v": 1,
+      "t": "Siła impulsu EMP.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction_Tip": {
+      "v": 1,
+      "t": "Mnożnikowo kumulujące się osłabienie bieżącej siły tarczy.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength": {
+      "v": 3,
+      "t": "{0} (intensywność lasera zmniejszona do {1}%)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange_Tip": {
+      "v": 1,
+      "t": "Odległość, poniżej której ostrzegacz o pociskach wykryje ten pocisk.",
+      "s": 0,
+      "d": ""
+    },
+    "DisplayAttribute_Health": {
+      "v": 4,
+      "t": "Wytrzymałość pocisku (pancerz {0})",
+      "s": 0,
+      "d": ""
+    },
+    "DisplayAttribute_Health_Desc": {
+      "v": 2,
+      "t": "Obrażenia, jakie pocisk może wytrzymać przed zniszczeniem. Zależy od objętości pocisku i od konkretnych modułów w pocisku.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_InvalidDesign": {
+      "v": 1,
+      "t": "Nieprawidłowy projekt",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Invalid": {
+      "v": 2,
+      "t": "Projekt pocisku jest nieprawidłowy. Czubki muszą być z przodu, łuska (ładunek miotający) z tyłu, a pocisk musi mieć co najmniej jeden komponent pocisku.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Detectability": {
+      "v": 1,
+      "t": "Współczynnik wykrywalności {0} (dla wrogich systemów ostrzegania)",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ShellHealth": {
+      "v": 1,
+      "t": "Wytrzymałość pocisku zmieniona o współczynnik {0} (ochrona przed laserowymi systemami przeciwpociskowymi)",
+      "s": 0,
+      "d": ""
+    },
+    "Box_MaxLength": {
+      "v": 1,
+      "t": "Maks. długość części {0}mm",
+      "s": 0,
+      "d": ""
+    },
+    "Box_SpeedModifier": {
+      "v": 1,
+      "t": "Modyfikator prędkości {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_APModifier": {
+      "v": 1,
+      "t": "Modyfikator przebicia pancerza {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_KineticModifier": {
+      "v": 1,
+      "t": "Modyfikator obrażeń kinetycznych {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_InaccuracyModifier": {
+      "v": 1,
+      "t": "Modyfikator rozrzutu {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_HealthModifier": {
+      "v": 1,
+      "t": "Modyfikator wytrzymałości {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_TimedFuse": {
+      "v": 2,
+      "t": "Zapalnik czasowy {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_TimedFuse_Tip": {
+      "v": 1,
+      "t": "Pocisk wybuchnie automatycznie po tylu sekundach od wystrzału.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeAbove": {
+      "v": 2,
+      "t": "Wybuch powyżej {0} m wys.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeAbove_Tip": {
+      "v": 1,
+      "t": "Pocisk wybuchnie automatycznie powyżej tej wysokości.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeBelow": {
+      "v": 2,
+      "t": "Wybuch poniżej {0} m wys.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeBelow_Tip": {
+      "v": 1,
+      "t": "Pocisk wybuchnie automatycznie poniżej tej wysokości.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle": {
+      "v": 2,
+      "t": "Kąt stożka odłamków {0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_Tip": {
+      "v": 1,
+      "t": "Połowa kąta stożka rozrzutu odłamków. Przy 180 odłamki rozlecą się w pełnej sferze.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset": {
+      "v": 2,
+      "t": "Pionowe przesunięcie odłamków {0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_Tip": {
+      "v": 1,
+      "t": "Przesunięcie stożka w pionie. Pozwala skierować odłamki w górę lub w dół.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_DepthDistance": {
+      "v": 2,
+      "t": "Głębokość {0} [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_DepthDistance_Tip": {
+      "v": 1,
+      "t": "Głębokość przebicia osiągnięta przed wybuchem pocisku. Jeśli pocisk straci energię kinetyczną przed osiągnięciem tej głębokości, wybuchnie automatycznie.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FirstSurface": {
+      "v": 2,
+      "t": "Czas od 1. powierzchni {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FirstSurface_Tip": {
+      "v": 2,
+      "t": "Pocisk wybuchnie po tylu sekundach od trafienia w pierwszą powierzchnię.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_AngleTolerance": {
+      "v": 2,
+      "t": "Tolerancja kąta {0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_AngleTolerance_Tip": {
+      "v": 1,
+      "t": "Kąt, o jaki pocisk może zostać odchylony, zanim zadziała zapalnik bezwładnościowy.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SpecialFactor": {
+      "v": 2,
+      "t": "Współczynnik specjalny HE {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SpecialFactor_Tip": {
+      "v": 3,
+      "t": "Gdy głowica HE znajduje się za głowicą specjalną (kumulacyjną lub HESH), jej siła wybuchu przechodzi do tej głowicy.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PropellantAmount": {
+      "v": 2,
+      "t": "Ilość ładunku miotającego {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PropellantAmount_Tip": {
+      "v": 1,
+      "t": "Zmniejsz ilość ładunku miotającego, aby spowolnić pocisk i skrócić jego długość.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SecPenFactor": {
+      "v": 2,
+      "t": "Wsp. przebicia HEAT (głowica pomocnicza) {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength_Tip": {
+      "v": 2,
+      "t": "Siła dymu i tarcz działających na laser jest sumowana przed obliczeniem zmniejszenia intensywności.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FirepowerPerIntake": {
+      "v": 2,
+      "t": "Siła ognia na podajnik",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellPower": {
+      "v": 2,
+      "t": "Siła rażenia pocisku",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellInaccuracy": {
+      "v": 2,
+      "t": "Modyfikator rozrzutu pocisku",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthFor0.3": {
+      "v": 2,
+      "t": "Długość lufy dla bazowego rozrzutu 0.3°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthForFullBurn": {
+      "v": 2,
+      "t": "Długość lufy dla pełnego spalenia ładunku",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost": {
+      "v": 3,
+      "t": "{0} ({1}/s na podajnik)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime": {
+      "v": 2,
+      "t": "{0}s ({1} strz./min na podajnik)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CoolDown": {
+      "v": 2,
+      "t": "Chłodzenie lufy",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailDraw": {
+      "v": 2,
+      "t": "Maks. energia szyn",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedRecoil": {
+      "v": 2,
+      "t": "Przewidywana siła odrzutu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHEDamage": {
+      "v": 3,
+      "t": "Przewidywane obrażenia wybuchowe",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHERadius": {
+      "v": 3,
+      "t": "Przewidywany promień wybuchu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakDamage": {
+      "v": 4,
+      "t": "Obrażenia przeciwpociskowe",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakRadius": {
+      "v": 4,
+      "t": "Promień wybuchu przeciwpociskowego",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHSpall": {
+      "v": 2,
+      "t": "Bazowe obrażenia odprysków HESH",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragCount": {
+      "v": 2,
+      "t": "Liczba odłamków",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragDamage": {
+      "v": 3,
+      "t": "Obrażenia na odłamek (AP {0})",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle": {
+      "v": 2,
+      "t": "Kąt stożka odłamków",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EMPStrength": {
+      "v": 2,
+      "t": "Siła EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction": {
+      "v": 1,
+      "t": "Siła tarczy zmniejszona do {0}% bieżącej wartości",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Width": {
+      "v": 3,
+      "t": "Mnożnik szerokości smugi {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Width_Tip": {
+      "v": 2,
+      "t": "Szerokość smugi względem standardowego pocisku.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ShellEditor": {
+      "v": 2,
+      "t": "Edytor pocisku",
+      "s": 0,
+      "d": ""
+    },
+    "Casing_Header": {
+      "v": 1,
+      "t": "Łuska",
+      "s": 0,
+      "d": ""
+    },
+    "Shell_Header": {
+      "v": 1,
+      "t": "Pocisk",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PriPenFactor": {
+      "v": 1,
+      "t": "Wsp. przebicia HEAT (głowica główna) {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Pick color button": {
+      "v": 1,
+      "t": "Wybierz kolor smugi",
+      "s": 0,
+      "d": ""
+    },
+    "TracerColor": {
+      "v": 1,
+      "t": "Wybór koloru smugi",
+      "s": 0,
+      "d": ""
+    },
+    "RightClick": {
+      "v": 1,
+      "t": "<color=magenta>Kliknij PPM, aby szybko przypisać tutaj <color=orange>„{0}”</color></color>",
+      "s": 0,
+      "d": ""
+    },
+    "SliderPurpose": {
+      "v": 3,
+      "t": "Wybierz kaliber i energię szyn do statystyk. Nie zmienia to samego działa.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDownExplanation": {
+      "v": 1,
+      "t": "Lista predefiniowanych kalibrów",
+      "s": 0,
+      "d": ""
+    },
+    "DropDownExplanation_Tip": {
+      "v": 1,
+      "t": "Użyj tej listy, aby wybrać kaliber używany przez jedną z twoich broni lub znaleźć kaliber, który idealnie wypełni długość magazynka.",
+      "s": 0,
+      "d": ""
+    },
+    "APS Key": {
+      "v": 1,
+      "t": "Pokaż statystyki dla zamka {0} ({1} mm)",
+      "s": 0,
+      "d": ""
+    },
+    "ApsStatView": {
+      "v": 1,
+      "t": "Pokaż statystyki pocisków przy kalibrze tej broni.",
+      "s": 0,
+      "d": ""
+    },
+    "OneMShell": {
+      "v": 1,
+      "t": "{0}mm (dla magazynka 1m)",
+      "s": 0,
+      "d": ""
+    },
+    "OneMShell_Tip": {
+      "v": 1,
+      "t": "Pokaż statystyki pocisku mieszczącego się w magazynku 1m.",
+      "s": 0,
+      "d": ""
+    },
+    "TwoMShell": {
+      "v": 1,
+      "t": "{0}mm (dla magazynka 2m)",
+      "s": 0,
+      "d": ""
+    },
+    "TwoMShell_Tip": {
+      "v": 1,
+      "t": "Pokaż statystyki pocisku mieszczącego się w magazynku 2m.",
+      "s": 0,
+      "d": ""
+    },
+    "ThreeMShell": {
+      "v": 1,
+      "t": "{0}mm (dla magazynka 3m)",
+      "s": 0,
+      "d": ""
+    },
+    "ThreeMShell_Tip": {
+      "v": 1,
+      "t": "Pokaż statystyki pocisku mieszczącego się w magazynku 3m.",
+      "s": 0,
+      "d": ""
+    },
+    "FourMShell": {
+      "v": 1,
+      "t": "{0}mm (dla magazynka 4m)",
+      "s": 0,
+      "d": ""
+    },
+    "FourMShell_Tip": {
+      "v": 1,
+      "t": "Pokaż statystyki pocisku mieszczącego się w magazynku 4m.",
+      "s": 0,
+      "d": ""
+    },
+    "SizMShell": {
+      "v": 1,
+      "t": "{0}mm (dla magazynka 6m)",
+      "s": 0,
+      "d": ""
+    },
+    "SixMShell_Tip": {
+      "v": 1,
+      "t": "Pokaż statystyki pocisku mieszczącego się w magazynku 6m.",
+      "s": 0,
+      "d": ""
+    },
+    "EightMShell": {
+      "v": 1,
+      "t": "{0}mm (dla magazynka 8m)",
+      "s": 0,
+      "d": ""
+    },
+    "EightMShell_Tip": {
+      "v": 1,
+      "t": "Pokaż statystyki pocisku mieszczącego się w magazynku 8m.",
+      "s": 0,
+      "d": ""
+    },
+    "StatsError": {
+      "v": 1,
+      "t": "Statystyki pocisku pojawią się po utworzeniu prawidłowego pocisku.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Basics": {
+      "v": 1,
+      "t": "Podstawy",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Speed_Modifier": {
+      "v": 1,
+      "t": "{0} [m/s] (modyfikator x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_LengthMeter": {
+      "v": 1,
+      "t": "{0} [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Time_Name": {
+      "v": 1,
+      "t": "Czas efektywny",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Time_Tip": {
+      "v": 1,
+      "t": "Czas, po którym opór zacznie działać na pocisk i go spowalniać.",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Seconds": {
+      "v": 1,
+      "t": "{0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Range_Name": {
+      "v": 1,
+      "t": "Zasięg skuteczny (szacunkowy)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Range_Tip": {
+      "v": 1,
+      "t": "Odległość (na podstawie prędkości wylotowej), po której opór zacznie działać na pocisk i go spowalniać.",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Percent": {
+      "v": 1,
+      "t": "{0} %",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Firepower": {
+      "v": 1,
+      "t": "Siła ognia",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Gun": {
+      "v": 1,
+      "t": "Wymagania działa",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize_Name": {
+      "v": 1,
+      "t": "Wymagana długość magazynka",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellAndCasingLength_Name": {
+      "v": 1,
+      "t": "Długość pocisku + łuski",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellAndCasingLength_Tip": {
+      "v": 1,
+      "t": "Długość pocisku wraz z łuską.",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_LengthMm": {
+      "v": 1,
+      "t": "{0} [mm]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellLength_Name": {
+      "v": 1,
+      "t": "Długość pocisku",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellLength_Tip": {
+      "v": 1,
+      "t": "Długość samego pocisku (bez łuski).",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Reload": {
+      "v": 1,
+      "t": "Przeładowanie",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost_Name": {
+      "v": 1,
+      "t": "Koszt materiałów",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime_Name": {
+      "v": 1,
+      "t": "Czas przeładowania",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Kinetic": {
+      "v": 1,
+      "t": "Kinetyczne",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Kinetic": {
+      "v": 1,
+      "t": "{0} (modyfikator x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP2": {
+      "v": 1,
+      "t": "{0} (modyfikator x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP2": {
+      "v": 1,
+      "t": "{0} (modyfikator x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Table_High_Explosive": {
+      "v": 1,
+      "t": "Burzący (HE)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Fragments": {
+      "v": 1,
+      "t": "Odłamkowe",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Degrees": {
+      "v": 1,
+      "t": "{0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Table_HESH": {
+      "v": 1,
+      "t": "Burzący plastyczny (HESH)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump_Name": {
+      "v": 1,
+      "t": "Obrażenia udarowe HESH (AP {0})",
+      "s": 0,
+      "d": ""
+    },
+    "Table_HEAT": {
+      "v": 1,
+      "t": "Przeciwpancerny kumulacyjny (HEAT)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATFragCount_Name": {
+      "v": 1,
+      "t": "Liczba odłamków HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATFragCount_Name": {
+      "v": 1,
+      "t": "Liczba wtórnych odłamków HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Table_EMP": {
+      "v": 1,
+      "t": "Impuls elektromagnetyczny (EMP)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Shield": {
+      "v": 1,
+      "t": "Zakłócanie tarcz",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction_Name": {
+      "v": 1,
+      "t": "Zmniejszenie siły tarczy",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Smoke": {
+      "v": 1,
+      "t": "Dym",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength_Name": {
+      "v": 1,
+      "t": "Siła dymu",
+      "s": 0,
+      "d": ""
+    },
+    "String_Casing": {
+      "v": 1,
+      "t": "ŁUSKA",
+      "s": 0,
+      "d": ""
+    },
+    "String_Rear": {
+      "v": 1,
+      "t": "TYŁ",
+      "s": 0,
+      "d": ""
+    },
+    "String_Body": {
+      "v": 1,
+      "t": "KORPUS",
+      "s": 0,
+      "d": ""
+    },
+    "String_Nose": {
+      "v": 1,
+      "t": "CZUBEK",
+      "s": 0,
+      "d": ""
+    },
+    "String_Propellant": {
+      "v": 1,
+      "t": "ŁADUNEK MIOTAJĄCY",
+      "s": 0,
+      "d": ""
+    },
+    "String_Cap": {
+      "v": 1,
+      "t": "CZEPIEC",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fuse": {
+      "v": 1,
+      "t": "ZAPALNIK",
+      "s": 0,
+      "d": ""
+    },
+    "String_Utility": {
+      "v": 1,
+      "t": "POMOCNICZE",
+      "s": 0,
+      "d": ""
+    },
+    "String_Warhead": {
+      "v": 1,
+      "t": "GŁOWICA BOJOWA",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyLastPart": {
+      "v": 1,
+      "t": "Dodaj {0} na pozycji {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyLastPart_Tip": {
+      "v": 1,
+      "t": "Dodaje kolejną taką samą część za ostatnio umieszczoną.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FillWithLastPart": {
+      "v": 1,
+      "t": "Wypełnij do głowicy: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FillWithLastPart_Tip": {
+      "v": 1,
+      "t": "Kopiuje ostatnio umieszczony moduł do każdego slotu aż do pozycji głowicy.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FixInvalid": {
+      "v": 1,
+      "t": "Napraw pocisk",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FixInvalid_Tip": {
+      "v": 1,
+      "t": "Przenosi moduły łuski z przodu na tył pocisku, a części głowicy/łuski w środku zastępuje najczęściej występującą głowicą bojową (HE, jeśli nie znaleziono głowic bojowych).",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactorShaped_Desc": {
+      "v": 1,
+      "t": "Zmień proporcję między objętością miedzi (liczbą odłamków) a głębokością przebicia. Wysoka wartość daje ogromną głębokość przebicia, ale mało odprysków. Niska wartość oznacza mniejszą głębokość przebicia, ale więcej odprysków.",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactorSec_Desc": {
+      "v": 1,
+      "t": "Zmień proporcję między objętością miedzi (liczbą odłamków) a głębokością przebicia. Wysoka wartość daje ogromną głębokość przebicia (która może uszkodzić, a nawet zniszczyć niektóre bloki), ale mało odprysków. Niska wartość oznacza mniejszą głębokość przebicia, ale więcej odprysków na wyjściu. Praktyczny przykład: niska wartość daje 100% emisji dużej ilości odprysków po 1 metrze pancerza, a wysoka – 100% emisji małej ilości odprysków po 4 metrach metalowego pancerza.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP": {
+      "v": 1,
+      "t": "Przewidywane KD * AP",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP_Tip": {
+      "v": 1,
+      "t": "Obrażenia kinetyczne pomnożone przez wartość przebicia pancerza.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP": {
+      "v": 1,
+      "t": "Przewidywane TD * AP",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP_Tip": {
+      "v": 1,
+      "t": "Obrażenia udarowe pomnożone przez wartość przebicia pancerza.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Length": {
+      "v": 1,
+      "t": "Mnożnik długości smugi {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Length_Tip": {
+      "v": 1,
+      "t": "Długość smugi względem standardowego pocisku.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryIntensity": {
+      "v": 1,
+      "t": "Intensywność pożaru {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryIntensity_Tip": {
+      "v": 1,
+      "t": "Intensywność pożaru wywołanego przez pocisk.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryOxidizer": {
+      "v": 1,
+      "t": "Utleniacz zapalający {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryOxidizer_Tip": {
+      "v": 1,
+      "t": "Ilość utleniacza w pocisku.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Fire": {
+      "v": 1,
+      "t": "Zapalające",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireFuel": {
+      "v": 1,
+      "t": "Paliwo zapalające",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireFuel_Tip": {
+      "v": 1,
+      "t": "Ilość paliwa zapalającego w pocisku.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireIntensity": {
+      "v": 1,
+      "t": "Intensywność pożaru",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireIntensity_Tip": {
+      "v": 1,
+      "t": "Pożary o wyższej intensywności szybciej spalają paliwo i zadają więcej obrażeń materiałom ognioodpornym.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireOxidizer": {
+      "v": 1,
+      "t": "Utleniacz zapalający",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireOxidizer_Tip": {
+      "v": 1,
+      "t": "Każda jednostka utleniacza pozwala spalić 1 jednostkę paliwa pod wodą.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange_v2": {
+      "v": 1,
+      "t": "Zasięg wykrywania",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_Tip_v2": {
+      "v": 1,
+      "t": "Wartość przebicia pancerza, wprost proporcjonalna do prędkości pocisku.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_v2": {
+      "v": 1,
+      "t": "Przewidywane przebicie pancerza (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_Tip_v2": {
+      "v": 1,
+      "t": "Obrażenia kinetyczne, wprost proporcjonalne do prędkości pocisku.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_v2": {
+      "v": 1,
+      "t": "Przewidywane obrażenia kinetyczne",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_Tip_v2": {
+      "v": 1,
+      "t": "Zadawane obrażenia udarowe, wprost proporcjonalne do prędkości pocisku",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_v2": {
+      "v": 1,
+      "t": "Przewidywane obrażenia udarowe",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_Tip_v2": {
+      "v": 1,
+      "t": "Prędkość wylotowa",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_v2": {
+      "v": 1,
+      "t": "Przewidywana prędkość wylotowa",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATPenMetric_v2": {
+      "v": 1,
+      "t": "Wskaźnik przebicia HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailCasingDraw": {
+      "v": 1,
+      "t": "Energia łusek szynowych",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailCasingDraw_Tip": {
+      "v": 1,
+      "t": "Ilość energii szyn, która daje {0}% odrzutu dzięki łuskom szynowym",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed": {
+      "v": 1,
+      "t": "Utrata obrażeń na metr",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed2": {
+      "v": 1,
+      "t": "{0}% pozostałej wartości",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed_Tip": {
+      "v": 2,
+      "t": "Podczas przebijania pocisk zużywa tę część pozostałych obrażeń kinetycznych na każdy metr przebytego bloku konstrukcyjnego. Te obrażenia trafiają na boki jako obrażenia udarowe z przebiciem pocisku i są odejmowane od jego puli kinetycznej. Dzięki temu pociski o zbyt dużym przebiciu nie przelatują gładko przez cały pojazd.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATPenMetric_v2": {
+      "v": 1,
+      "t": "Wskaźnik przebicia HEAT (głowica pomocnicza)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_Tip_v2": {
+      "v": 1,
+      "t": "Obrażenia udarowe ignorują premie za warstwy pancerza i kąt trafienia.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_v2": {
+      "v": 1,
+      "t": "Udarowe przebicie pancerza (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Box_FinInaccuracy": {
+      "v": 1,
+      "t": "Modyfikator rozrzutu maleje wraz z udziałem stateczników w korpusie pocisku, z malejącymi korzyściami: jedna piąta korpusu w statecznikach daje {0}, połowa daje {1}, a korpus w całości ze stateczników daje {2}. Najcenniejsze są pierwsze zamontowane stateczniki.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailChargeCapacity": {
+      "v": 1,
+      "t": "Pojemność ładunku szyn {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailChargeCapacity_Tip": {
+      "v": 1,
+      "t": "Dostosuj pojemność ładunku szyn. Zmniejsza maksymalny pobór energii szyn i długość łuski.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyShell": {
+      "v": 1,
+      "t": "Kopiuj pocisk",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyShell_Tip": {
+      "v": 1,
+      "t": "Kopiuje projekt tego pocisku, aby można go było wkleić do pocisku wbudowanego w dowolnym pojeździe",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell": {
+      "v": 1,
+      "t": "Wklej pocisk",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell_Tip": {
+      "v": 1,
+      "t": "Zastępuje projekt tego pocisku skopiowanym pociskiem <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell_TipEmpty": {
+      "v": 1,
+      "t": "Najpierw skopiuj pocisk",
+      "s": 0,
+      "d": ""
+    },
+    "Box_PayloadModifier": {
+      "v": 1,
+      "t": "Modyfikator obrażeń ładunku {0} (HE, odłamkowe, przeciwpociskowe, EMP, zapalające, HEAT i HESH)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold": {
+      "v": 1,
+      "t": "Jeden pocisk co {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold_Name": {
+      "v": 1,
+      "t": "Utrzymuje pełną chmurę",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold_Tip": {
+      "v": 1,
+      "t": "Jeśli jeden z tych pocisków trafia w tę samą chmurę tak często, każdy pocisk napełnia ją z powrotem do pełna. Chmura mieści najwyżej {0} i rzednie między pociskami.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_FinInaccuracy2": {
+      "v": 2,
+      "t": "Modyfikator rozrzutu maleje wraz z udziałem stateczników w korpusie pocisku, z malejącymi korzyściami: jedna piąta korpusu w statecznikach daje {0}, połowa daje {1}, a korpus w całości ze stateczników daje {2}. Korpus to wszystkie moduły oprócz głowicy i łusek.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

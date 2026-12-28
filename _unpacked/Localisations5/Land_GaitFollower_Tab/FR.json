@@ -1,0 +1,467 @@
+{
+  "Items": {
+    "Button_AutoConfigure": {
+      "v": 1,
+      "t": "Configurer toute la jambe d'après sa construction",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigure_Tip": {
+      "v": 1,
+      "t": "Mesure cette jambe et configure sa hanche, son genou, sa cheville et son pied. Appuyez une fois, sur n'importe quelle articulation de la jambe. Choisit une foulée et une hauteur de pas que les articulations peuvent gérer, nomme la jambe, et élargit la plage d'une articulation si elle ne peut pas tenir la pose construite. Détails dans le journal.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Opposite": {
+      "v": 1,
+      "t": "En faire la jambe opposée",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Opposite_Tip": {
+      "v": 1,
+      "t": "Décale cette articulation d'un demi-cycle et inverse son amplitude, transformant une jambe copiée en jambe opposée. Copiez une jambe terminée de l'autre côté, puis appuyez ici sur les copies.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Report": {
+      "v": 1,
+      "t": "Écrire un rapport de démarche dans le journal",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Report_Tip": {
+      "v": 2,
+      "t": "Consigne tout sur la démarche de ce marcheur : le générateur, le montage de chaque articulation, ce que demande chaque axe et quels pieds sont au sol. Envoyez-le quand un marcheur refuse de marcher.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ShapeToAll": {
+      "v": 1,
+      "t": "Appliquer cette forme à toutes les autres articulations",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ShapeToAll_Tip": {
+      "v": 1,
+      "t": "Copie le pilotage, le canal, l'amplitude, le centre, la courbe et l'appui de cette articulation sur toutes les autres articulations du véhicule. Les phases ne sont pas modifiées.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Sine": {
+      "v": 1,
+      "t": "Sinus",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Sine_Tip": {
+      "v": 1,
+      "t": "Va-et-vient régulier. Pour un balancement du corps, un contrepoids ou une articulation qui ne pose jamais de pied.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_StanceSwing": {
+      "v": 1,
+      "t": "Appui et balancement",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_StanceSwing_Tip": {
+      "v": 1,
+      "t": "Pour une articulation dont le pied touche le sol. Se déplace régulièrement pendant l'appui, puis revient rapidement en l'air.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_SwingLift": {
+      "v": 1,
+      "t": "Levée au balancement (genoux)",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_SwingLift_Tip": {
+      "v": 1,
+      "t": "Pour un genou. Tient la pose pendant l'appui, puis se plie une fois pour lever le pied pendant le balancement. Donnez-lui la même phase et le même appui que sa hanche.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Triangle": {
+      "v": 1,
+      "t": "Triangle",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Triangle_Tip": {
+      "v": 1,
+      "t": "Vitesse constante à l'aller et au retour, avec un virage net à chaque extrémité.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Ankle": {
+      "v": 1,
+      "t": "Placez une rotule en bas de la jambe, tournée vers le bas, avec le pied en dessous, et réglez-la sur « maintien du pied à plat ». Elle annule l'inclinaison des articulations supérieures pour que le pied reste à plat. Ceci utilise les deux axes : régler l'un règle l'autre.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Arrived": {
+      "v": 1,
+      "t": "ne cherche pas (le pied est déjà assez bas)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FootNow": {
+      "v": 1,
+      "t": "Le pied est à {0} m de haut, cette jambe est {1}, et elle {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_GroundSeek": {
+      "v": 2,
+      "t": "Permet à cette jambe de descendre quand son pied ne touche pas le sol, pour s'enfoncer dans un creux. Donnez le même nom de jambe au pied agrippant en dessous. Ne fait que descendre, et seulement pendant l'appui. Utilisez une articulation qui allonge la jambe, généralement le genou, pas la hanche.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMounting": {
+      "v": 1,
+      "t": "Une hanche doit être une rotule. Régler un axe pour placer le pied règle les deux.\n\nLa tige peut pointer vers le bas pour une jambe sous la machine, ou de côté pour une jambe à côté. L'articulation doit être orientée vers l'avant ou l'arrière du véhicule, sinon la jambe pagaie de côté. Tant que cet onglet est ouvert, la direction du pas est dessinée sur la machine, en rouge si l'articulation est trop tournée.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Choisissez ce qui pilote chaque axe : son propre contrôleur, le cycle de marche, la position que doit avoir le pied, ou le maintien du pied à plat. Seuls les réglages de ce choix sont affichés. La correction de mise à niveau s'ajoute à tous les modes sauf le maintien du pied à plat.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_KneeFit": {
+      "v": 1,
+      "t": "Activez « monté à l'envers » uniquement si cette articulation tourne dans le sens opposé à ce dont la jambe a besoin. Utilisez le centre pour compenser l'angle qu'elle a quand la jambe est droite.\n\nPour choisir un genou humain ou d'oiseau, utilisez « genou plié vers l'avant » sur la hanche. Inverser le genou replie plutôt la jambe en deux.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Levelling": {
+      "v": 2,
+      "t": "Ces réglages font corriger à cet axe l'inclinaison du marcheur. Les jambes avant et arrière nécessitent des signes avant-arrière opposés, et les jambes gauches et droites des signes latéraux opposés. Si un réglage empire les choses, inversez son signe.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoFoot": {
+      "v": 1,
+      "t": "Aucun pied agrippant ne s'appelle « {0} », il n'y a donc rien à chercher",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoLeg": {
+      "v": 1,
+      "t": "Pas de nom de jambe, cet axe ne cherche donc rien",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoReach": {
+      "v": 1,
+      "t": "<!Jambe complètement tendue, sans place pour avancer. Baissez la hauteur debout sous {0} m.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Now": {
+      "v": 1,
+      "t": "Cet axe est à {0} de son cycle",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PlaceFoot": {
+      "v": 1,
+      "t": "Cet axe est calculé d'après la position que doit avoir le pied : réglez la foulée et la hauteur de pas et les angles suivent. Réglez l'articulation supérieure de la jambe sur hanche et celle du dessous sur genou, avec le même nom de jambe sur les deux.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Planted": {
+      "v": 1,
+      "t": "au sol",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Reach": {
+      "v": 1,
+      "t": "Cette jambe peut faire une foulée jusqu'à {0} m à cette hauteur",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Reaching": {
+      "v": 1,
+      "t": "cherche {0} m plus bas",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Swinging": {
+      "v": 1,
+      "t": "en balancement",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TooLong": {
+      "v": 1,
+      "t": "<!Foulée de {0} m demandée, mais cette jambe ne peut atteindre que {1} m à cette hauteur. Le pied tombera trop court.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Trim": {
+      "v": 1,
+      "t": "Correction actuelle : {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Ankle": {
+      "v": 1,
+      "t": "Maintien du pied à plat",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Ankle_Tip": {
+      "v": 1,
+      "t": "Annule l'inclinaison que les articulations supérieures donnent à la jambe, gardant le pied à plat. Utilise les deux axes. Aucune correction de mise à niveau n'est ajoutée.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Controller": {
+      "v": 1,
+      "t": "Son propre contrôleur",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Controller_Tip": {
+      "v": 2,
+      "t": "Tient l'angle demandé par son contrôleur, comme un bloc rotatif normal. La correction de mise à niveau s'ajoute quand même.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Cycle": {
+      "v": 1,
+      "t": "Le cycle de marche",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Cycle_Tip": {
+      "v": 1,
+      "t": "Suit un cycle nommé avec une phase, une amplitude, un centre et une courbe, réglés à la main. Pour les jambes, « position du pied » est généralement meilleur et c'est ce qu'utilise le bouton de configuration. Utilisez ceci pour les queues, les balancements du corps et les articulations qui ne se posent jamais.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_PlaceFoot": {
+      "v": 1,
+      "t": "Position du pied",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_PlaceFoot_Tip": {
+      "v": 1,
+      "t": "Calculé d'après la trajectoire du pied : réglez la foulée et la hauteur de pas, et les angles de hanche et de genou suivent, sans régler les articulations l'une contre l'autre.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ankle": {
+      "v": 1,
+      "t": "Cheville",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ankle_Tip": {
+      "v": 1,
+      "t": "Faire de cette articulation celle qui garde le pied à plat pendant que le reste de la jambe bouge",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Swivel": {
+      "v": 1,
+      "t": "Axe de pivot",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Swivel_Tip": {
+      "v": 1,
+      "t": "L'axe autour duquel tourne un simple bloc rotatif",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Tilt": {
+      "v": 1,
+      "t": "Axe d'inclinaison",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Tilt_Tip": {
+      "v": 1,
+      "t": "Le second axe de la rotule, qui l'incline hors de son propre axe",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Gravity": {
+      "v": 1,
+      "t": "Gravité",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Gravity_Tip": {
+      "v": 1,
+      "t": "Garde le pied parallèle à l'horizon. Moins coûteux ; convient aux terrains plats.",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Ground": {
+      "v": 1,
+      "t": "Le sol en dessous",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Ground_Tip": {
+      "v": 1,
+      "t": "Pose le pied à plat sur la pente, pour que la semelle garde un contact complet à flanc de colline.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Hip": {
+      "v": 1,
+      "t": "Hanche, l'articulation supérieure",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Hip_Tip": {
+      "v": 1,
+      "t": "L'articulation supérieure de la jambe. Contient les mesures de la jambe et calcule toute la pose.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Knee": {
+      "v": 1,
+      "t": "Genou, l'articulation du dessous",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Knee_Tip": {
+      "v": 1,
+      "t": "L'articulation sous la hanche. Suit la hanche et n'a besoin que du même nom de jambe.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Laisser un cycle de marche piloter cette articulation au lieu d'un breadboard",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Démarche",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Roll": {
+      "v": 1,
+      "t": "Axe de roulis",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Roll_Tip": {
+      "v": 1,
+      "t": "Le troisième axe de la rotule. Le placement du pied et le maintien du pied à plat ne le déplacent jamais : il ne peut donc suivre que son propre contrôleur ou le cycle de marche.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FootStands": {
+      "v": 1,
+      "t": "Où le pied se tient par rapport à la hanche. Configurer la jambe le mesure d'après sa construction.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMountingQuarterTurn": {
+      "v": 1,
+      "t": "Une hanche doit être une rotule. Régler un axe pour placer le pied règle les deux.\n\nLa tige peut pointer vers le bas pour une jambe sous le marcheur, ou de côté pour une jambe à côté. Une hanche tournée vers l'extérieur du flanc écarte sa cuisse sur le côté, comme une patte de crabe. Tant que cet onglet est ouvert, la direction du pas est dessinée sur le marcheur, en rouge si l'articulation est trop tournée.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToLegJoints": {
+      "v": 1,
+      "t": "Copier vers les autres hanches ou genoux",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToLegJoints_Tip": {
+      "v": 1,
+      "t": "Configurez cette articulation comme hanche ou genou pour copier ses réglages vers les autres.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToHips": {
+      "v": 1,
+      "t": "Copier vers les autres hanches ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToKnees": {
+      "v": 1,
+      "t": "Copier vers les autres genoux ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToHips_Tip": {
+      "v": 1,
+      "t": "Copie les réglages de cette hanche sur toutes les autres hanches du véhicule. Chacune garde son nom de jambe, sa phase et ses mesures, et sa mise à niveau garde son sens.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToKnees_Tip": {
+      "v": 1,
+      "t": "Copie les réglages de ce genou sur tous les autres genoux du véhicule. Chacun garde son nom de jambe, sa phase et ses mesures, et sa mise à niveau garde son sens.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigureKeeping": {
+      "v": 1,
+      "t": "Configurer cette jambe en gardant mes réglages",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigureKeeping_Tip": {
+      "v": 1,
+      "t": "Pareil, mais les limites d'angle que vous avez modifiées sont conservées, et une jambe déjà configurée garde sa hauteur debout, hauteur de pas, sens du genou, écartement et décalage du pied. La foulée est raccourcie pour tenir dans les limites. Détails dans le journal.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMountingEitherJoint": {
+      "v": 2,
+      "t": "Une hanche est une rotule, ou un bloc rotatif dont l'axe sort par le côté du véhicule. Sur une rotule, régler un axe pour placer le pied règle les deux.\n\nLa tige peut pointer vers le bas pour une jambe sous le marcheur, ou sur le côté pour une jambe à côté de lui. Une hanche tournée vers le côté balance sa cuisse latéralement, comme une patte de crabe. Tant que cet onglet est ouvert, la direction du pas est dessinée sur le marcheur, en rouge si l'articulation est trop tournée sur elle-même.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToSecondKnees": {
+      "v": 1,
+      "t": "Copier vers les autres seconds genoux ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToSecondKnees_Tip": {
+      "v": 1,
+      "t": "Copie les réglages de ce second genou sur tous les autres seconds genoux du véhicule. Chacun garde son nom de jambe et son sens de rotation.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SecondKnee": {
+      "v": 1,
+      "t": "Cette articulation tourne quand le genou au-dessus se plie. Choisissez de combien avec « Suit le genou ». La configuration de la jambe depuis sa hanche règle le reste.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_SecondKnee": {
+      "v": 1,
+      "t": "Second genou, sous le genou",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_SecondKnee_Tip": {
+      "v": 1,
+      "t": "Une articulation sous le genou. Tourne quand le genou se plie et a besoin du même nom de jambe.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

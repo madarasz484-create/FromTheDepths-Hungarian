@@ -1,0 +1,203 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Cluster-Controller",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Dieser Behälter nimmt kleinere Raketen auf und setzt sie während des Flugs frei. Länge und Volumen lassen sich mit angrenzenden Cluster-Erweiterungen vergrößern.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DistToTarget": {
+      "v": 1,
+      "t": "Zielentfernung",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DistToTarget_Desc": {
+      "v": 2,
+      "t": "Freisetzung beginnen, wenn die Zielentfernung unter diesem Wert liegt",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DistToTarget_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget": {
+      "v": 1,
+      "t": "Zielentfernung (intelligent)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget_Desc": {
+      "v": 1,
+      "t": "Freisetzung beginnen, wenn die Zielentfernung unter diesem Wert liegt, aber zunimmt",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime": {
+      "v": 1,
+      "t": "Freisetzung nach Flugzeit",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime_Desc": {
+      "v": 1,
+      "t": "Freisetzung beginnen, wenn diese Flugzeit verstrichen ist",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger": {
+      "v": 1,
+      "t": "Abwurfstaffelung",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger_Desc": {
+      "v": 1,
+      "t": "Staffelt optional den Abwurf der mitgeführten Raketen. Auf 0 setzen, um alle gleichzeitig abzuwerfen.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff": {
+      "v": 1,
+      "t": "Größenunterschied",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff_Desc": {
+      "v": 1,
+      "t": "Die Anzahl der Größenstufen unter unserer Raketengröße, aus denen wir unsere Munition wählen. Eine große Rakete mit Wert 1 feuert nur mittlere Raketen ab.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_SameOnly": {
+      "v": 2,
+      "t": "Nur gleiche Stufe (H=H) (L=L) (M=M) (S=S)",
+      "s": 0,
+      "d": ""
+    },
+    "String_OneLevelBelow": {
+      "v": 2,
+      "t": "Eine Stufe darunter (H=H/L) (L=L/M) (M=M/S)",
+      "s": 0,
+      "d": ""
+    },
+    "String_TwoLevelsBelow": {
+      "v": 2,
+      "t": "Zwei Stufen darunter (H=H/L/M) (L=L/M/S) (M=M/S)",
+      "s": 0,
+      "d": ""
+    },
+    "String_ThreeLevelsBelow": {
+      "v": 2,
+      "t": "Drei Stufen darunter (H=H/L/M/S) (L=L/M/S) (M=M/S)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt": {
+      "v": 1,
+      "t": "Abwurf über Höhe",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt_Desc": {
+      "v": 1,
+      "t": "Die mitgeführten Raketen werden freigesetzt, wenn die Rakete über diese Höhe steigt",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt": {
+      "v": 1,
+      "t": "Abwurf unter Höhe",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt_Desc": {
+      "v": 1,
+      "t": "Die mitgeführten Raketen werden freigesetzt, wenn die Rakete unter diese Höhe sinkt",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity": {
+      "v": 1,
+      "t": "Auswurfgeschwindigkeit",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity_Desc": {
+      "v": 1,
+      "t": "Zusätzliche Geschwindigkeit für ausgeworfene Submunition. Entspricht 0-4 Raketenauswerfer-Komponenten. Der Wert hängt von der Raketengröße ab.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity_Format": {
+      "v": 1,
+      "t": "{0:F1}x Auswerfer",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread": {
+      "v": 1,
+      "t": "Auswurf-Streuwinkel",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread_Desc": {
+      "v": 1,
+      "t": "Zufälliger Streuwinkel (in Grad) um die eingestellte Auswurfrichtung. Auf 0 setzen, um nur Auswurf-Azimut und -Vertikalwinkel der Startrampe zu verwenden. Höhere Werte erzeugen einen breiteren Streukegel.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread_Format": {
+      "v": 1,
+      "t": "{0}°",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

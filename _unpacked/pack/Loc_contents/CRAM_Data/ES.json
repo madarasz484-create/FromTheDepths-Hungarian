@@ -1,0 +1,413 @@
+{
+  "Items": {
+    "Attribute_DesiredGauge": {
+      "v": 1,
+      "t": "Calibre deseado {0} mm",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DesiredGauge_tip": {
+      "v": 1,
+      "t": "Mantiene el calibre en este valor, aunque haya más aumentos de calibre disponibles",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinPackPercentage": {
+      "v": 3,
+      "t": "Empaquetado mínimo: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinPackPercentage_tip": {
+      "v": 1,
+      "t": "El cañón no dispara hasta alcanzar este porcentaje de la capacidad máxima",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AimType": {
+      "v": 1,
+      "t": "Tipo de puntería",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AimType_tip": {
+      "v": 1,
+      "t": "Cambiar el tipo de puntería",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxMuzzleVel": {
+      "v": 1,
+      "t": "Velocidad inicial máxima: {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxMuzzleVel_tip": {
+      "v": 1,
+      "t": "Si la velocidad inicial normal de este cañón es mayor, se reduce a este valor",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle": {
+      "v": 1,
+      "t": "Ángulo de fragmentación: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle_tip": {
+      "v": 1,
+      "t": "El semiángulo del cono de dispersión de los fragmentos. Con 180 los fragmentos salen en una esfera completa.",
+      "s": 0,
+      "d": ""
+    },
+    "RotateOnReload": {
+      "v": 1,
+      "t": "Rotar al recargar",
+      "s": 0,
+      "d": ""
+    },
+    "RotateOnReload_tip": {
+      "v": 1,
+      "t": "¿Debe rotar el tubo mientras recarga?",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "Elevación en reposo: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "Ajusta la elevación a la que vuelve el tubo en reposo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "Acimut en reposo: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "Ajusta el acimut al que vuelve el tubo en reposo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryIntensity": {
+      "v": 1,
+      "t": "Intensidad incendiaria: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryIntensity_tip": {
+      "v": 1,
+      "t": "Intensidad de los incendios provocados",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryOxidizer": {
+      "v": 1,
+      "t": "Oxidante incendiario: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryOxidizer_tip": {
+      "v": 1,
+      "t": "Fracción del combustible incendiario que se sustituye por oxidante",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseCustomTracerColor": {
+      "v": 1,
+      "t": "Usar color de trazadora personalizado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseCustomTracerColor_tip": {
+      "v": 1,
+      "t": "Habilita o deshabilita un color de trazadora personalizado para la estela del proyectil",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TracerColor": {
+      "v": 1,
+      "t": "Color de trazadora",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TracerColor_tip": {
+      "v": 1,
+      "t": "El color de la estela trazadora detrás del proyectil",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterAlignment": {
+      "v": 1,
+      "t": "Patrón alineado con",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterAlignment_tip": {
+      "v": 1,
+      "t": "A lo largo de qué se extiende la longitud del patrón antes de rotarlo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterBomblets": {
+      "v": 1,
+      "t": "Submuniciones: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterBomblets_tip": {
+      "v": 2,
+      "t": "En cuántas submuniciones divide el conducto de bombas cada proyectil. Cada una lleva una parte igual de la carga útil. Un proyectil con poca carga para tantas se divide en menos.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterLength": {
+      "v": 1,
+      "t": "Longitud del patrón: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterLength_tip": {
+      "v": 1,
+      "t": "La longitud de la zona que cubren las submuniciones, a lo largo de la línea de tiro o del rumbo del objetivo. Crece por sí sola si las submuniciones fueran a caer dentro del radio de explosión de otra.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterRotation": {
+      "v": 1,
+      "t": "Rotación del patrón: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterRotation_tip": {
+      "v": 1,
+      "t": "Gira el patrón en sentido horario, visto desde arriba, respecto a aquello con lo que está alineado. Con 90 una línea queda perpendicular a la línea de tiro.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterShape": {
+      "v": 1,
+      "t": "Forma del patrón",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterShape_tip": {
+      "v": 1,
+      "t": "La forma en la que caen las submuniciones del conducto de bombas, centrada en el punto de puntería",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterWidth": {
+      "v": 1,
+      "t": "Anchura del patrón: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterWidth_tip": {
+      "v": 1,
+      "t": "La anchura de la zona que cubren las submuniciones, transversal a la longitud del patrón. Crece por sí sola si las submuniciones fueran a caer dentro del radio de explosión de otra.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth": {
+      "v": 1,
+      "t": "Profundidad de capa de simplificación: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth_tip": {
+      "v": 1,
+      "t": "0 = desactivado. 1 simplifica todos los bloques interiores (solo la capa más externa conserva el detalle). Valores mayores conservan el detalle de más capas interiores. Reduce el número de vértices en cañones CRAM grandes.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterSpeedVariation": {
+      "v": 1,
+      "t": "Variación de velocidad de las submuniciones: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterSpeedVariation_tip": {
+      "v": 1,
+      "t": "Lanza algunas submuniciones hacia abajo con más fuerza que otras, para que caigan una tras otra. Cada una sigue cayendo en su propio punto. La primera cae antes que la última, con esta parte del tiempo de caída de adelanto. Con 0 caen todas a la vez.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers": {
+      "v": 1,
+      "t": "Ocultar interior, mantener capas exteriores: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers_tip": {
+      "v": 1,
+      "t": "0 = desactivado. 1 oculta los bloques del interior del cañón CRAM y mantiene solo su capa exterior. 2 mantiene dos capas, y así sucesivamente. Los bloques ocultos siguen funcionando. Los cañones CRAM grandes se dibujan más rápido.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterReleaseInterval": {
+      "v": 1,
+      "t": "Intervalo de lanzamiento de las submuniciones: {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterReleaseInterval_tip": {
+      "v": 1,
+      "t": "Suelta las submuniciones de una en una, con estos segundos entre cada una, empezando por el extremo cercano del patrón. Cada una sigue apuntando a su propio punto. El cañón no vuelve a disparar hasta que sale la última. Con 0 se sueltan todas a la vez.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunHorizontalSpread": {
+      "v": 1,
+      "t": "Dispersión horizontal: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunHorizontalSpread_tip": {
+      "v": 3,
+      "t": "Cuánto se dispersan los subproyectiles de lado a lado. El patrón crece con la distancia.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles": {
+      "v": 1,
+      "t": "Subproyectiles: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles_tip": {
+      "v": 1,
+      "t": "En cuántos subproyectiles dispara un tubo de escopeta cada proyectil. Cada uno lleva una parte igual del proyectil; un proyectil empaquetado con demasiado poco para tantos se dispara en menos.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape": {
+      "v": 1,
+      "t": "Forma de la dispersión",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape_tip": {
+      "v": 1,
+      "t": "La forma en que se dispersan los subproyectiles de un tubo de escopeta, centrada hacia donde apunta el tubo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunVerticalSpread": {
+      "v": 1,
+      "t": "Dispersión vertical: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunVerticalSpread_tip": {
+      "v": 3,
+      "t": "Cuánto se dispersan los subproyectiles hacia arriba y hacia abajo. El patrón crece con la distancia. Una línea no la usa.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunSpeedVariation": {
+      "v": 1,
+      "t": "Variación de velocidad de los subproyectiles: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunSpeedVariation_tip": {
+      "v": 1,
+      "t": "Dispara algunos subproyectiles más rápido que otros, para que lleguen uno tras otro. Cada uno sigue yendo a su propio lugar en la dispersión. El primero llega antes que el último, con esta parte del tiempo de vuelo de adelanto. Con 0 se disparan todos a la misma velocidad.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId": {
+      "v": 1,
+      "t": "ID del decorador de munición",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId_tip": {
+      "v": 1,
+      "t": "Viste los proyectiles de este cañón con las decoraciones de un bloque decorador de munición",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellsSpin": {
+      "v": 1,
+      "t": "Giro de los proyectiles",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellsSpin_tip": {
+      "v": 1,
+      "t": "Desactívalo para que los proyectiles no giren en vuelo y sus decoraciones se mantengan derechas",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail": {
+      "v": 1,
+      "t": "Estela de los proyectiles",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail_tip": {
+      "v": 1,
+      "t": "Desactívalo para disparar los proyectiles sin estela",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength": {
+      "v": 1,
+      "t": "Longitud de la estela {0}x",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength_tip": {
+      "v": 1,
+      "t": "La longitud de la estela detrás de cada proyectil. 1 es la longitud normal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunOn": {
+      "v": 1,
+      "t": "Escopeta",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunOn_tip": {
+      "v": 1,
+      "t": "Dispara cada proyectil como una dispersión de subproyectiles más pequeños, con el patrón ajustado abajo. Un conducto de bombas suelta sus submuniciones en su lugar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles_v2": {
+      "v": 1,
+      "t": "Subproyectiles: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles_v2_tip": {
+      "v": 2,
+      "t": "En cuántos subproyectiles dispara la escopeta cada proyectil. Cada uno lleva una parte igual del proyectil. Un proyectil con demasiado poco para tantos se dispara en menos.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape_v2": {
+      "v": 1,
+      "t": "Forma de la dispersión",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape_v2_tip": {
+      "v": 1,
+      "t": "La forma en que se dispersan los subproyectiles de la escopeta, centrada hacia donde apunta el tubo",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

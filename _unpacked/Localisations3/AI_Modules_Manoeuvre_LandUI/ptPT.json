@@ -1,0 +1,173 @@
+{
+  "Items": {
+    "Header_Arriving": {
+      "v": 1,
+      "t": "Chegada",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ground": {
+      "v": 1,
+      "t": "Terreno e curvas",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ground_Tip": {
+      "v": 1,
+      "t": "Como o veículo lida com inclinações e curvas.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Always": {
+      "v": 1,
+      "t": "Sempre parar para virar",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Auto": {
+      "v": 1,
+      "t": "Parar para virar quando as rodas permitirem",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Never": {
+      "v": 1,
+      "t": "Nunca parar para virar",
+      "s": 0,
+      "d": ""
+    },
+    "String_Slopes": {
+      "v": 1,
+      "t": "Alivia o acelerador em inclinações mais íngremes que {0}°.",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Movimento terrestre",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Para veículos com rodas, lagartas e aerodeslizadores em terra. A arfagem e o rolamento ficam com a suspensão.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arriving_Tip": {
+      "v": 1,
+      "t": "Como o veículo para no último ponto de rota da sua rota.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Always_Tip": {
+      "v": 1,
+      "t": "Sempre para e pivota. Para veículos manobrados por propulsores, blocos giratórios ou uma breadboard. Não use com rodas direcionais, ou o veículo vai parar e não conseguirá virar.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Auto_Tip": {
+      "v": 1,
+      "t": "Decide pelas rodas. Veículos com direção por derrapagem param para virar, veículos com rodas direcionais não.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Never_Tip": {
+      "v": 1,
+      "t": "Continua em movimento nas curvas, como um carro. Seguro para qualquer veículo.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverController": {
+      "v": 1,
+      "t": "Usa o controlador de pairar para manter a altura do colchão de ar.",
+      "s": 0,
+      "d": ""
+    },
+    "String_KeepsWayOn": {
+      "v": 1,
+      "t": "Continua em movimento nas curvas em vez de parar para pivotar.",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoRunIn": {
+      "v": 1,
+      "t": "Anda com o acelerador no máximo até estar a {0}m do ponto de rota final e então para.",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoSlopes": {
+      "v": 1,
+      "t": "Anda com o acelerador no máximo, seja qual for a inclinação.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Rollover": {
+      "v": 1,
+      "t": " Deve tombar a cerca de {0}m/s² lateralmente, então mantém a velocidade nas curvas abaixo da fração disso que definiu.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RunIn": {
+      "v": 1,
+      "t": "Desacelera nos últimos {0}m até ao ponto de rota final e para de andar a {1}m dele.",
+      "s": 0,
+      "d": ""
+    },
+    "String_SingleTrack": {
+      "v": 1,
+      "t": " As suas rodas estão em linha, como numa bicicleta. Veículos de duas rodas ainda não são suportados, então espere comportamentos estranhos.",
+      "s": 0,
+      "d": ""
+    },
+    "String_StopToTurn": {
+      "v": 1,
+      "t": "Desacelera bastante e pivota em direção a pontos de rota que estão bem para um lado.",
+      "s": 0,
+      "d": ""
+    },
+    "String_TurningCircleSeen": {
+      "v": 1,
+      "t": "\n\nEste veículo fez curvas em cerca de {0}m. A definição do raio de curva é {1}m.",
+      "s": 0,
+      "d": ""
+    },
+    "String_TurningCircleTooTight": {
+      "v": 1,
+      "t": "\n\nO raio de curva está definido em {0}m, mas este veículo só conseguiu cerca de {1}m. O cálculo de rota vai planear curvas que ele não consegue fazer, o que geralmente causa avisos de <<IA fora de controlo>>. Aumente o raio de curva no separador Ajustes para perto de {1}m.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSkid": {
+      "v": 1,
+      "t": "\n\nEste veículo tem direção por derrapagem, então pode girar no lugar.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSteered": {
+      "v": 1,
+      "t": "\n\nEste veículo tem rodas direcionais, então não pode girar no lugar. O seu menor raio de curva tem cerca de {0}m de diâmetro.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSteeredNoCircle": {
+      "v": 1,
+      "t": "\n\nEste veículo tem rodas direcionais, então não pode girar no lugar.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsUnknown": {
+      "v": 1,
+      "t": "\n\nNenhuma roda foi encontrada, então ele é tratado como incapaz de girar no lugar. No pior caso, faz as curvas um pouco abertas.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ArrivingBrakes": {
+      "v": 1,
+      "t": "O veículo desacelera ao aproximar-se do último ponto de rota, ou do lugar que um comportamento como 'Apontar para' escolhe. Dentro da distância de parada, trava até parar e vira para onde foi mandado.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

@@ -1,0 +1,191 @@
+{
+  "Items": {
+    "Attribute_IdleThrust": {
+      "v": 2,
+      "t": "Ciąg w oczekiwaniu: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleThrust_tip": {
+      "v": 1,
+      "t": "Używa takiego ciągu, gdy nie walczy i nie zmierza do punktu trasy.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance": {
+      "v": 2,
+      "t": "Odległość krążenia w oczekiwaniu: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance_tip": {
+      "v": 1,
+      "t": "Bez rozkazów i bez wroga krąży w tej odległości wokół ostatniego punktu trasy.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Pitch": {
+      "v": 1,
+      "t": "Utrzymywanie pochylenia 0",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchDemandOf": {
+      "v": 2,
+      "t": "Żądane pochylenie: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AdjustYaw": {
+      "v": 1,
+      "t": "Pochylanie w celu korekty odchylenia",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Pitching": {
+      "v": 1,
+      "t": "Pochylanie w kierunku punktu trasy",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ReachWaypointAltitude": {
+      "v": 1,
+      "t": "Pochylanie, aby osiągnąć wysokość punktu trasy",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingUp": {
+      "v": 1,
+      "t": "{0}. Podnoszenie dziobu ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingDown": {
+      "v": 1,
+      "t": "{0}. Opuszczanie dziobu ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Roll": {
+      "v": 1,
+      "t": "Utrzymywanie przechylenia 0",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AchievingRollDemandOf": {
+      "v": 2,
+      "t": "Osiąganie żądanego przechylenia: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Banking": {
+      "v": 2,
+      "t": "Przechylanie do {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingRight": {
+      "v": 1,
+      "t": "{0}. Przechylanie w prawo ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingLeft": {
+      "v": 1,
+      "t": "{0}. Przechylanie w lewo ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ControlPitch": {
+      "v": 1,
+      "t": "Odchylanie w celu kontroli pochylenia",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Yawing": {
+      "v": 1,
+      "t": "Odchylanie w kierunku punktu trasy",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingRight": {
+      "v": 1,
+      "t": "{0}. Odchylanie w prawo ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingLeft": {
+      "v": 1,
+      "t": "{0}. Odchylanie w lewo ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "String_SetPointIs": {
+      "v": 1,
+      "t": "Wartość zadana to docelowe pochylenie, wartość mierzona to bieżące pochylenie. Podczas zakrętu z przechyleniem wartością mierzoną jest błąd kąta odchylenia, a wartość zadana wynosi 0.",
+      "s": 0,
+      "d": ""
+    },
+    "String_BringVehiclePitchControlVariable": {
+      "v": 1,
+      "t": "W zakręcie z przechyleniem ten moduł doprowadza pochylenie pojazdu (wartość mierzoną) do żądanej wartości zadanej. W przeciwnym razie sprowadza błąd odchylenia do 0.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurRoll": {
+      "v": 1,
+      "t": "Wartość zadana to docelowe przechylenie, wartość mierzona to nasze przechylenie. Steruje wyposażeniem osi przechylenia",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurAltitude": {
+      "v": 1,
+      "t": "Wartość zadana to nasza docelowa wysokość, wartość mierzona to nasza wysokość. Wyjście steruje wyposażeniem osi ruchu pionowego. Wyjście służy też do wyznaczenia wartości zadanej pochylenia dla modułu odchylenia podczas zakrętu z przechyleniem. W trybie „Pochylaj, aby osiągnąć docelową wysokość” wyjście ruchu pionowego (pomnożone przez maks. pochylenie) jest podawane do regulatora pochylenia jako wartość zadana.",
+      "s": 0,
+      "d": ""
+    },
+    "String_VehicleRolledAbove45Strafing": {
+      "v": 1,
+      "t": "Gdy pojazd jest przechylony o więcej niż 45°, do osiągnięcia żądanej wysokości używany jest ruch boczny przez sterowanie wyposażeniem osi ruchu bocznego.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Unused": {
+      "v": 1,
+      "t": "Nieużywany",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_CannotSitStationary": {
+      "v": 1,
+      "t": "{0} spowoduje rozbicie się, jeśli nie można <<stać w miejscu bez rozbicia się>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReliesOnHoverPid": {
+      "v": 1,
+      "t": "{0} wymaga <<PID ruchu pionowego>> oraz regulatora pochylenia.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_BankingTurnsBenefit": {
+      "v": 1,
+      "t": "Zakręty z przechyleniem korzystają z dobrego <<PID ruchu pionowego>>, który pomaga kontrolować pochylenie (za pomocą regulatora odchylenia) podczas zakrętu",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_OptionalFeatureOfThisAi": {
+      "v": 1,
+      "t": "<<Kontrola wysokości>> to przydatna (opcjonalna) funkcja tej AI.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_InForwardMotionOnly": {
+      "v": 1,
+      "t": "Jeśli pojazd potrafi <<cofać>>, rozważ manewr „Sześć osi” lub „Ruch w zawisie”. Ten manewr utrzymuje cię wyłącznie w ruchu do przodu.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

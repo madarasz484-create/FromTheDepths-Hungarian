@@ -1,0 +1,485 @@
+{
+  "Items": {
+    "Toggle_ShowBuildMarker_Tip": {
+      "v": 1,
+      "t": "ビルドマーカーの座標（x, y, z）をHUDの右下に表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ShowBuildMarker": {
+      "v": 1,
+      "t": "HUDにビルドマーカーの座標を表示する",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_TurnOffPumps_Tip": {
+      "v": 1,
+      "t": "ブロックが設置 / 破壊されるたびにエアポンプは再計算を行います。これは処理に膨大なリソースを使用するため大きなビークルを製作している場合パフォーマンスが低下する可能性があります。このオプションがついていればビークルがフリーズ(デフォルトはCapsLock) している場合エアポンプの計算は止まります。",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_TurnOffPumps": {
+      "v": 1,
+      "t": "ビークルが固定されている場合エアポンプの計算を止める。",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HoldBuildSpeed": {
+      "v": 1,
+      "t": "マウスを長押しした時の設置 / 破壊速度{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_UnhidePrompts_Tip": {
+      "v": 1,
+      "t": "ビルドモードでは、もう慣れた（またはもっと効率よくアクセスする方法が見つかった）キープロンプトを、右クリックして隠すことができます。このボタンはそれらをまた表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_UnhidePrompts": {
+      "v": 1,
+      "t": "隠したキープロンプトをすべて表示し直す",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Orentation": {
+      "v": 1,
+      "t": "方向操作: ",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_LeftBuildRightRemove_Tip": {
+      "v": 1,
+      "t": "左クリックでブロックを設置しビルドマーカーをカメラから遠ざけるように動かす。右クリックでビルドマーカーの下にあるブロックを破壊する。",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_LeftBuildRightRemove": {
+      "v": 1,
+      "t": "左で設置、右で破壊",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_LeftBuildRightBuild_Tip": {
+      "v": 1,
+      "t": "左クリックでブロックを設置、そしてビルドマーカーはカメラから離れるように動きます。右クリックでブロックを設置、そしてビルドマーカーはカメラに近づくように動きます。ビルドマーカーがブロックの上にある場合、それは破壊されます(右 / 左クリック関係なしに)。",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_LeftBuildRightBuild": {
+      "v": 1,
+      "t": "設置と削除を左右ボタンで行う (デフォルト)",
+      "s": 0,
+      "d": ""
+    },
+    "Section_MouseControls": {
+      "v": 1,
+      "t": "マウス操作: ",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_UpDownRelative_Tip": {
+      "v": 1,
+      "t": "ビルドマーカーがカメラの向きではなくビークルの向きに対して動く",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_UpDownRelative": {
+      "v": 1,
+      "t": "上下はビークルに対して",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RelativeToCamera_Tip": {
+      "v": 1,
+      "t": "これが一番いい",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RelativeToCamera": {
+      "v": 1,
+      "t": "カメラの向きに対して <<(おすすめ)>>",
+      "s": 0,
+      "d": ""
+    },
+    "Section_KeyControls": {
+      "v": 1,
+      "t": "キー操作",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MouseBased_Tip": {
+      "v": 1,
+      "t": "マウスを使って操作する方法です。他の有名な建築ゲームと似た操作方法、ただ自分はもう片方の方法と比べると少し遅く正確度が低いと思っています。",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MouseBased": {
+      "v": 1,
+      "t": "マウスベース (他のゲーム同様)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_KeyBased_Tip": {
+      "v": 1,
+      "t": "キーボードのキーを使う操作方法。この方法はこのゲーム(FTD) 特有な操作方法で使うことをおすすめします。",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_KeyBased": {
+      "v": 1,
+      "t": "キーボードベース (このゲームに丁度いい)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildStyle_Tip": {
+      "v": 1,
+      "t": "ビークルの建造方法を変更する",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildStyle": {
+      "v": 1,
+      "t": "建造スタイル（{0} を押して切り替え）",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HoldBuildSpeed_Tip": {
+      "v": 1,
+      "t": "マウスが長押しされたときにブロックを設置／破壊する速度",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "ビルドモードをどうコントロールするかの設定を変更する。",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 2,
+      "t": "建造オプション",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildBoostCameraSpeed_Tip": {
+      "v": 1,
+      "t": "加速キー（<<{0}>>）が押されている間のビルドカメラの移動速度。",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildBoostCameraSpeed": {
+      "v": 1,
+      "t": "ブースト速度 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildCameraSpeed_Tip": {
+      "v": 1,
+      "t": "ビルドカメラの移動速度",
+      "s": 0,
+      "d": ""
+    },
+    "Display_BuildCameraSpeed": {
+      "v": 1,
+      "t": "ビルドカメラ速度：",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ShowDecorationWireframe": {
+      "v": 1,
+      "t": "デコレーションのワイヤーフレームを表示する",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BuildMarkerOpacity": {
+      "v": 1,
+      "t": "ビルドマーカーの不透明度 {0:P}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DoubleTapSpeed": {
+      "v": 1,
+      "t": "ダブルタップ時の速度 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CursorSpeed": {
+      "v": 1,
+      "t": "カーソル速度:",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_NormalSpeed": {
+      "v": 1,
+      "t": "通常速度 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HideWireFrame_Toggle": {
+      "v": 1,
+      "t": "ビルドモードで選択されているミミック及びデコレーションのワイヤーフレームを全て表示または非表示にする",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildMarkerOpacity_Value": {
+      "v": 1,
+      "t": "ビルドマーカーの不透明度。不透明度が高いほど透明度が少なくなる",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_DoubleTapSpeed": {
+      "v": 1,
+      "t": "ダブルタップ＋キーを押している間のカーソルの速度。(ブロック数 / 毎秒)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NormalSpeed_Value": {
+      "v": 1,
+      "t": "キーを押している間のカーソルの速度.(ブロック数 / 毎秒)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildCameraSpeed": {
+      "v": 1,
+      "t": "通常速度 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BuildOverlayGrid": {
+      "v": 1,
+      "t": "グリッドの濃さ {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BuildOverlayGridWidth": {
+      "v": 1,
+      "t": "グリッド線の太さ {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FieldOfFireOpacity": {
+      "v": 1,
+      "t": "射界の不透明度 {0:P}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MirrorOpacity": {
+      "v": 1,
+      "t": "ミラー面の不透明度 {0:P}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ResetOverlayColours": {
+      "v": 1,
+      "t": "オーバーレイ色をリセット",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ResetOverlayColours_Tip": {
+      "v": 1,
+      "t": "3つのオーバーレイ色をデフォルトに戻します。",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_FieldOfFire": {
+      "v": 1,
+      "t": "武器の射界",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_FieldOfFire_Tip": {
+      "v": 1,
+      "t": "武器が射撃できる範囲を示す半透明の立体の色。",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_MirrorPrimary": {
+      "v": 1,
+      "t": "ミラー面（メイン）",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_MirrorPrimary_Tip": {
+      "v": 1,
+      "t": "ミラーキーで設置するメインの対称面の色。",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_MirrorSecondary": {
+      "v": 1,
+      "t": "ミラー面（水平）",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_MirrorSecondary_Tip": {
+      "v": 2,
+      "t": "常に水平な2つ目の対称面の色。メインの面の色とははっきり異なる色を選んでください。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_OverlayColours": {
+      "v": 2,
+      "t": "オーバーレイ色。自分が作るビークルで見やすい色を選んでください。",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildOverlayGridWidth_Value": {
+      "v": 2,
+      "t": "グリッド線の太さ。ピクセル単位なので、近くでも遠くでも線は同じ細さで表示されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildOverlayGrid_Value": {
+      "v": 1,
+      "t": "描画先のオーバーレイに対して、グリッド線をどれだけ目立たせるか。",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FieldOfFireOpacity_Value": {
+      "v": 1,
+      "t": "武器の射界の立体をどれだけ不透明に描画するか。",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MirrorOpacity_Value": {
+      "v": 2,
+      "t": "対称面をどれだけ不透明に描画するか。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BuildOverlayGrid": {
+      "v": 1,
+      "t": "ビルドオーバーレイにグリッドを表示",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BuildOverlayGrid_Tip": {
+      "v": 1,
+      "t": "大きく平らなオーバーレイに遠近感を与えます。ミラー面では1マスがちょうど1ブロックなので、マスを数えればビークルの寸法を測れます。武器の射界では1マスが10度です。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorIntersectionLine": {
+      "v": 1,
+      "t": "2つのミラー面の交線を表示",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorIntersectionLine_Tip": {
+      "v": 2,
+      "t": "2つの対称面が交差する位置に線を描きます。これは4つのミラーコピーすべてが接する位置です。これがないと、面が交わる位置がわかりません。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorOnEnteringBuildMode": {
+      "v": 1,
+      "t": "ビルドモード開始時に中心線ミラーをオン",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorOnEnteringBuildMode_Tip": {
+      "v": 2,
+      "t": "ビルドモードに入ったときに、垂直のミラーを中心線上に設置します。適用されるのは入るときだけです。ミラーをオフにすればオフのままで、ビークルとタレットの間を行き来しても元には戻りません。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorSeeThrough": {
+      "v": 1,
+      "t": "ミラー面を船体越しに表示",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorSeeThrough_Tip": {
+      "v": 1,
+      "t": "対称面はほとんどの時間ビークルの内部に埋まっているため、手前のブロック越しに表示するのが通常は望ましいです。オフにすると、対称面は通常のジオメトリと同様に船体で隠れるため、見ている対象に重なる半透明の面がずっと少なくなります。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorSparkles": {
+      "v": 1,
+      "t": "ミラー面に旧式のきらめき表示を使用",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorSparkles_Tip": {
+      "v": 2,
+      "t": "対称面を、半透明の板ではなく、以前のように漂うきらめきとして描画します。きらめきは各面の色のままで、2つの面が交差する位置の線は描画されません。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorSeeThrough_Tip2": {
+      "v": 2,
+      "t": "手前のブロック越しにミラー面を表示し、ビークル内部の面も見えるようにします。オフにすると、ブロックで隠れます。",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SimpleLeftBuildRightRemove": {
+      "v": 1,
+      "t": "左で設置、右で破壊 (デフォルト)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SimpleRightBuildLeftRemove": {
+      "v": 1,
+      "t": "右で設置、左で破壊",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SimpleLeftBuildRightRemove_Tip": {
+      "v": 1,
+      "t": "左クリックでブロックを設置する。右クリックでマウスの下にあるブロックを破壊する。",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SimpleRightBuildLeftRemove_Tip": {
+      "v": 1,
+      "t": "右クリックでブロックを設置する。左クリックでマウスの下にあるブロックを破壊する。",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_SubObjectMirrorPrimary": {
+      "v": 1,
+      "t": "サブオブジェクトのミラー面（メイン）",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_SubObjectMirrorPrimary_Tip": {
+      "v": 1,
+      "t": "タレットやスピンブロックのメインのミラー面で、その上で建造中にミラーキーで設置します。ビークル自体の面の色は変わりません。",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_SubObjectMirrorSecondary": {
+      "v": 1,
+      "t": "サブオブジェクトのミラー面（水平）",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_SubObjectMirrorSecondary_Tip": {
+      "v": 1,
+      "t": "タレットやスピンブロックの水平のミラー面。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ResetAllOverlayColours_Tip": {
+      "v": 1,
+      "t": "すべてのオーバーレイ色をデフォルトに戻します。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorCentredByBlockCount": {
+      "v": 1,
+      "t": "ブロック数でミラーを中央に配置",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorCentredByBlockCount_Tip": {
+      "v": 1,
+      "t": "中心線ミラーを、ビークルの左右のブロック数がほぼ同じになる位置に設置します。オフにすると、ビークルの幅の中央に設置します。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

@@ -1,0 +1,167 @@
+{
+  "Items": {
+    "Attribute_UseVelocity": {
+      "v": 1,
+      "t": "Usar velocidade em vez da frente",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WanderDistance": {
+      "v": 1,
+      "t": "Distância de vagar {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrderCompleteDistance": {
+      "v": 1,
+      "t": "Distância de ordem concluída {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnsAboveAngle": {
+      "v": 2,
+      "t": "Curvas inclinadas acima do ângulo: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Forward/BackwardsMovement": {
+      "v": 3,
+      "t": "Arfagem máx. para movimento para a frente/trás: +/-{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchType": {
+      "v": 2,
+      "t": "Tipo de arfagem {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnorePitchLock": {
+      "v": 1,
+      "t": "Ignorar demanda de arfagem do comportamento",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseVelocity_tip": {
+      "v": 2,
+      "t": "Devemos manobrar com base na velocidade da plataforma em vez do vetor frontal? Isto muitas vezes ajuda a impedir que um avião caia na água. Só entra em ação acima de 10m/s de velocidade.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WanderDistance_tip": {
+      "v": 2,
+      "t": "Quando fora de combate e em repouso em torno de um ponto de rota concluído, até que distância devemos afastar-nos dele (ou circulá-lo, no caso do Avião 2.0) antes de dar a volta para mirar nele de novo? É útil definir um valor alto para aviões, para que não fiquem em espiral sem fim.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrderCompleteDistance_tip": {
+      "v": 1,
+      "t": "A distância entre nós e o nosso ponto de rota para considerá-lo atingido e seguir para o próximo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch": {
+      "v": 2,
+      "t": "Arfagem máx. para controlo de altitude: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch_tip": {
+      "v": 1,
+      "t": "Quanta arfagem pode ser usada para controlar a altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnsAboveAngle_tip": {
+      "v": 1,
+      "t": "Usar curvas inclinadas quando a curva for mais fechada que este ângulo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRoll": {
+      "v": 2,
+      "t": "Rolamento máximo para curvas inclinadas: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRoll_tip": {
+      "v": 1,
+      "t": "O rolamento máximo a usar ao fazer curvas inclinadas",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Forward/BackwardsMovement_tip": {
+      "v": 2,
+      "t": "Magnitude máxima de arfagem para ajudar no movimento para a frente/trás. Ao mover-se para trás, a arfagem oposta será usada.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Left/RightMovement": {
+      "v": 3,
+      "t": "Rolamento para movimento esquerda/direita: +/-{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Left/RightMovement_tip": {
+      "v": 1,
+      "t": "Magnitude máxima de rolamento para ajudar no movimento lateral",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnGradualRollIncrease": {
+      "v": 2,
+      "t": "Aumento gradual de rolamento da curva inclinada ao longo de: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnGradualRollIncrease_tip": {
+      "v": 1,
+      "t": "O ângulo de rolamento da curva inclinada vai de 0° no ângulo mínimo até o máximo em mínimo+este ângulo",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollControlModuleNotUsed": {
+      "v": 1,
+      "t": "Módulo de controlo de rolamento não usado",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchControlModuleNotUsed": {
+      "v": 1,
+      "t": "Módulo de controlo de arfagem não usado",
+      "s": 0,
+      "d": ""
+    },
+    "String_YawControlModuleNotUsed": {
+      "v": 1,
+      "t": "Módulo de controlo de guinada não usado",
+      "s": 0,
+      "d": ""
+    },
+    "String_Forward/BackControlModuleNotUsed": {
+      "v": 1,
+      "t": "Módulo de controlo de frente/trás não usado",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeControlModuleNotUsed": {
+      "v": 1,
+      "t": "Módulo de controlo de deslocamento lateral não usado",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverControlModuleNotUsed": {
+      "v": 1,
+      "t": "Módulo de controlo de pairar não usado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnorePitchLock_tip": {
+      "v": 1,
+      "t": "Alguns comportamentos tentam forçar-nos a arfar num certo ângulo. Ative isto para ignorar esses comandos. Pode ser útil para helicópteros que precisam de arfar para se mover.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

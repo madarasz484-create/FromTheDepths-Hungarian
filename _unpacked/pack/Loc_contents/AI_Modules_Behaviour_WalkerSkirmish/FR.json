@@ -1,0 +1,185 @@
+{
+  "Items": {
+    "Attribute_ClosingSpeed": {
+      "v": 1,
+      "t": "Reculer devant tout ce qui approche à {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClosingSpeed_tip": {
+      "v": 1,
+      "t": "Vitesse à laquelle l'ennemi doit se diriger vers le marcheur pour que celui-ci recule. Seule la vitesse propre de l'ennemi compte, pas celle du marcheur.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GiveGround": {
+      "v": 1,
+      "t": "Céder du terrain {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GiveGround_tip": {
+      "v": 1,
+      "t": "Quand le marcheur doit marcher à reculons pour garder sa distance. Il recule sans se retourner, si bien que son blindage et ses canons restent face à l'ennemi.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitReach": {
+      "v": 1,
+      "t": "Contourner l'ennemi de {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitReach_tip": {
+      "v": 1,
+      "t": "Décalage latéral visé par le marcheur pendant le combat, pour continuer à tourner autour de l'ennemi tout en lui faisant face. Plus la valeur est grande, plus il tourne vite et plus il est difficile à toucher. 0 le fait tenir sa position.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitSide": {
+      "v": 1,
+      "t": "Contourner par : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitSide_tip": {
+      "v": 1,
+      "t": "Sens dans lequel tourner autour de l'ennemi. « Les deux » change de sens à intervalles réguliers, ce qui rend l'anticipation du tir sur le marcheur plus difficile.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantMargin": {
+      "v": 1,
+      "t": "Quitter la position à {0} au-delà",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantMargin_tip": {
+      "v": 1,
+      "t": "Une fois arrêté, de combien le marcheur peut s'écarter de sa position (en mètres de distance et en degrés d'orientation) avant de repartir. Cette marge l'empêche d'alterner sans cesse entre arrêt et marche.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantToShoot": {
+      "v": 1,
+      "t": "S'arrêter pour tirer",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantToShoot_tip": {
+      "v": 2,
+      "t": "S'immobilise une fois le marcheur à portée et face à l'ennemi, pour tirer de façon plus stable. Il repart dès qu'il s'est nettement écarté de sa position.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinAzimuth": {
+      "v": 1,
+      "t": "S'arrêter à moins de {0}° d'orientation",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinAzimuth_tip": {
+      "v": 1,
+      "t": "À quel point le marcheur doit faire face à l'ennemi avant de s'arrêter.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinRange": {
+      "v": 1,
+      "t": "S'arrêter à moins de {0} m de la distance",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinRange_tip": {
+      "v": 1,
+      "t": "À quel point le marcheur doit être proche de la distance de combat avant de s'arrêter.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Skirmish": {
+      "v": 1,
+      "t": "Escarmouche",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Skirmish_desc": {
+      "v": 1,
+      "t": "Pour les marcheurs. Reste face à l'ennemi, le contourne en pas latéraux et s'immobilise pour tirer.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopsBackingOffAt": {
+      "v": 1,
+      "t": "Cesser de reculer sous {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopsBackingOffAt_tip": {
+      "v": 1,
+      "t": "Vitesse de rapprochement à laquelle le marcheur cesse de reculer. Gardez-la sous la vitesse de recul pour que le marcheur n'enchaîne pas départs et arrêts.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SwitchSidesEvery": {
+      "v": 1,
+      "t": "Changer de côté toutes les {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SwitchSidesEvery_tip": {
+      "v": 1,
+      "t": "Durée de contournement dans un sens avant de changer, avec « les deux ». Des durées courtes sont moins prévisibles mais font perdre plus de temps à changer de direction.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsReverse": {
+      "v": 1,
+      "t": "Céder du terrain signifie marcher à reculons, ce qui nécessite la <<marche arrière>>. Le réglage « éviter la marche arrière » du mouvement de marcheur ne l'empêche pas.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsStrafe": {
+      "v": 1,
+      "t": "Ce comportement contourne l'ennemi sans se retourner : il nécessite donc la <<translation>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsToSitStill": {
+      "v": 1,
+      "t": "« S'arrêter pour tirer » immobilise net le marcheur : il doit donc pouvoir <<rester immobile sans s'écraser>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Left": {
+      "v": 1,
+      "t": "la gauche",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Planted": {
+      "v": 1,
+      "t": "À l'arrêt, en train de tirer",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Right": {
+      "v": 1,
+      "t": "la droite",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WorkingRound": {
+      "v": 1,
+      "t": "Contournement par {0} à {1} m",
+      "s": 0,
+      "d": ""
+    },
+    "String_Skirmish": {
+      "v": 1,
+      "t": "Escarmouche",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

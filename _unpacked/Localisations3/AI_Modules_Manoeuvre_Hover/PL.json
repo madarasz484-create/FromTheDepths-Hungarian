@@ -1,0 +1,143 @@
+{
+  "Items": {
+    "Attribute_HoverMovement": {
+      "v": 1,
+      "t": "Ruch w zawisie",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoverMovement_desc": {
+      "v": 2,
+      "t": "Dobry wybór dla pojazdów zawisających i śmigłowców. Najbardziej przydatny, gdy pojazd może poruszać się w pionie, w bok, pochylać się i przechylać.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance": {
+      "v": 2,
+      "t": "Odległość nakierowania na punkt: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance_tip": {
+      "v": 1,
+      "t": "Poza walką, w tej odległości od punktu trasy, przestaje używać odchylenia do sterowania i używa tylko ruchu do przodu/w bok. Na końcu obróci się do kierunku podanego w rozkazie ruchu.",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeUsage": {
+      "v": 1,
+      "t": "DODATNIA wartość sterująca oznacza ruch boczny w prawo. Wartość zadana zawsze wynosi 0. Dalej niż „Odległość nakierowania na punkt” wygaszamy prędkość boczną (prędkość boczna jest wartością mierzoną). Bliżej niż ta odległość wartością mierzoną jest przesunięcie w lewo/prawo względem punktu trasy.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 2,
+      "t": "Wartość zadana to pochylenie, którego chcemy, a wartość mierzona to bieżące pochylenie pojazdu. DODATNIA wartość sterująca oznacza polecenie pochylenia w dół, a UJEMNA – pochylenia w górę. Przy ruchu do przodu lub do tyłu powyżej 20% wartość zadana pochylenia pochodzi z ustawienia „Maks. pochylenie dla ruchu do przodu/do tyłu” pomnożonego przez napęd do przodu. Niektóre zachowania podają pochylenie jako wartość zadaną i wtedy ten manewr się do tego stosuje.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollUsage": {
+      "v": 2,
+      "t": "Wartość zadana to przechylenie, którego chcemy, a wartość mierzona to bieżące przechylenie pojazdu. DODATNIA wartość sterująca oznacza polecenie przechylenia w prawo, a UJEMNA – w lewo. Podczas ruchu bocznego wartość zadana przechylenia pochodzi z ustawienia „Przechylenie dla ruchu w lewo/prawo” pomnożonego przez napęd boczny. Niektóre zachowania podają przechylenie jako wartość zadaną i wtedy ten manewr się do tego stosuje.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WaypointYawLock": {
+      "v": 1,
+      "t": "Azymut sterowany w celu skierowania na punkt trasy (nakierowanie na punkt)",
+      "s": 0,
+      "d": ""
+    },
+    "Message_DesiredRotation": {
+      "v": 1,
+      "t": "Azymut sterowany w celu obrotu do żądanego kierunku",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AzimuthTooHigh": {
+      "v": 1,
+      "t": "Brak ruchu bocznego. Za duży azymut.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Move": {
+      "v": 1,
+      "t": "aby dotrzeć do punktu trasy",
+      "s": 0,
+      "d": ""
+    },
+    "Message_CancelLateralSpeedYawLock": {
+      "v": 1,
+      "t": "aby wygasić prędkość boczną (nakierowanie na punkt)",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StrafingRight": {
+      "v": 1,
+      "t": "Ruch boczny w prawo {0}: {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StrafingLeft": {
+      "v": 1,
+      "t": "Ruch boczny w lewo {0}: {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReachAWaypointSuccessfully": {
+      "v": 1,
+      "t": "{0} wymaga <<ruchu bocznego>>, aby skutecznie dotrzeć do punktu trasy.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_TurnOn": {
+      "v": 1,
+      "t": "{0} korzysta z <<obrotu w miejscu>>, inaczej pojazd może być zbyt wolny, aby skutecznie skręcać.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_StrafingIsRequired": {
+      "v": 1,
+      "t": "<<Ruch boczny>> jest wymagany, aby podążać za punktami trasy, gdy jesteśmy skierowani na cel.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverAxisIsRequired": {
+      "v": 1,
+      "t": "<<Sterowanie ruchem pionowym>> przy użyciu osi ruchu pionowego jest wymagane do jakiejkolwiek kontroli wysokości.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStationary": {
+      "v": 1,
+      "t": "<<Stanie w miejscu bez rozbicia się>> będzie wymagane, ponieważ napęd do przodu będzie wyłączany/odwracany.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForwardsPropulsion": {
+      "v": 1,
+      "t": "<<Cofanie>> będzie wymagane, ponieważ napęd do przodu będzie odwracany.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReduceForwardWhileStillTurning": {
+      "v": 1,
+      "t": "Zmniejsz ruch do przodu i wyłącz ruch boczny przy obrocie o ponad: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReduceForwardWhileStillTurning_tip": {
+      "v": 1,
+      "t": "Dopóki pojazdowi pozostaje do obrotu więcej niż ten kąt, porusza się do przodu z mocą zaledwie 30% i nie wykonuje ruchu bocznego, aby szybciej się obrócić.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage2": {
+      "v": 1,
+      "t": "Odległość jest podawana do modułu sterowania jako wartość mierzona, a wartość zadana zawsze wynosi 0. UJEMNA wartość sterująca oznacza polecenie ruchu do przodu, a DODATNIA – do tyłu. Wartość sterująca jest zmniejszana do 30%, dopóki pojazdowi pozostaje do obrotu więcej niż kąt z ustawienia „Zmniejsz ruch do przodu i wyłącz ruch boczny przy obrocie o ponad”.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

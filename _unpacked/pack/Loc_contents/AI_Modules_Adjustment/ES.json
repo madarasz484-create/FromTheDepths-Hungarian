@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "Attribute_AltitudeAboveLand": {
+      "v": 1,
+      "t": "Altitud mín. sobre tierra {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveLand_tip": {
+      "v": 2,
+      "t": "El mínimo limita lo bajo que podemos ir sobre tierra.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater": {
+      "v": 1,
+      "t": "Altitud mín. sobre el agua {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater_tip": {
+      "v": 2,
+      "t": "El mínimo limita lo bajo que podemos ir sobre el agua. Un valor negativo permite desplazarse bajo el agua.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max": {
+      "v": 1,
+      "t": "Altitud máx. {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max_tip": {
+      "v": 1,
+      "t": "Altitud máxima sobre el nivel del mar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired": {
+      "v": 1,
+      "t": "Profundidad de agua necesaria {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired_tip": {
+      "v": 1,
+      "t": "Si pones un valor negativo podrás subir a la orilla (-2 = orilla de 2m de altura)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired": {
+      "v": 1,
+      "t": "Altura de tierra necesaria {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired_tip": {
+      "v": 1,
+      "t": "La altura de tierra que necesitas. Si pones -2 podrás trazar rutas por agua de 2 metros de profundidad.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse": {
+      "v": 1,
+      "t": "Permitir marcha atrás",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse_tip": {
+      "v": 1,
+      "t": "Desmarca esta casilla si tu vehículo no puede ir marcha atrás.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding": {
+      "v": 1,
+      "t": "Permitir rutas contra el viento",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding_tip": {
+      "v": 1,
+      "t": "Los veleros a menudo no pueden navegar contra el viento. Desmarca esta casilla si tu vehículo depende mucho de las velas.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle": {
+      "v": 1,
+      "t": "Radio de giro {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle_tip": {
+      "v": 3,
+      "t": "El círculo más cerrado en el que este vehículo puede girar de verdad. El buscador de rutas planifica sus rutas en función de él.\n\nReducirlo no hará que el vehículo gire más rápido. Solo obtendrá rutas con curvas que no puede tomar, y eso suele aparecer como una advertencia de <<fuera de control>>. Si un barco grande recibe esa advertencia a menudo, prueba primero a aumentar este valor. Movimiento de barco y Movimiento terrestre muestran el círculo en el que el vehículo ha girado realmente.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime": {
+      "v": 1,
+      "t": "Tiempo de predicción de altura del terreno {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime_tip": {
+      "v": 1,
+      "t": "El tiempo usado para estimar la altura futura del terreno. Por ejemplo, si lo pones en 2 segundos, sondeará la altura del terreno bajo el vehículo 2 segundos en el futuro y la usará para ajustar la altitud del punto de ruta y evitar chocar con el terreno.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimited": {
+      "v": 1,
+      "t": "Los puntos de ruta tienen la altitud <<limitada a {0}m>>. Después se ajustan para que estén <<al menos {1}m sobre tierra>> y finalmente se ajustan para que estén <<{2}m {3} el nivel de las olas>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Above": {
+      "v": 1,
+      "t": "por encima de",
+      "s": 0,
+      "d": ""
+    },
+    "String_Below": {
+      "v": 1,
+      "t": "por debajo de",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConverted": {
+      "v": 1,
+      "t": "<<Los puntos de ruta se convierten a la altura del océano/terreno por la búsqueda de rutas en superficie>>. Después los puntos de ruta tienen la altitud <<limitada a {0}m>>. A continuación se ajustan para que estén <<al menos {1}m sobre tierra>> y finalmente se ajustan para que estén <<{2}m {3} el nivel de las olas>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TurningCircle": {
+      "v": 1,
+      "t": "El vehículo tiene un radio de giro de {0} metros. Usará una cuadrícula de búsqueda de rutas de {1}m, que equivale a un paso de {2} elementos en la cuadrícula de resolución completa.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLand": {
+      "v": 1,
+      "t": "El tanque permanecerá en tierra con una altura sobre el agua superior a {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLandAndShallowWater": {
+      "v": 1,
+      "t": "El tanque puede desplazarse por tierra <<y por agua de no más de {0}m de profundidad>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_StayOnWater": {
+      "v": 1,
+      "t": "El barco permanecerá en el agua con una profundidad superior a {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ShipStayOnWaterAndShallowLand": {
+      "v": 1,
+      "t": "El barco permanecerá en el agua <<y en tierra de no más de {0}m de profundidad>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_xzAdjustedSea": {
+      "v": 1,
+      "t": "Prevención de colisiones (rumbo)",
+      "s": 0,
+      "d": ""
+    },
+    "String_seaSurfacePathfinding": {
+      "v": 1,
+      "t": "Búsqueda de rutas en la superficie del mar",
+      "s": 0,
+      "d": ""
+    },
+    "String_colissionAdjusted": {
+      "v": 1,
+      "t": "Prevención de colisiones (vertical)",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedSea": {
+      "v": 1,
+      "t": "Ajuste de altitud",
+      "s": 0,
+      "d": ""
+    },
+    "String_xZAdjustedLand": {
+      "v": 1,
+      "t": "Prevención de colisiones (rumbo)",
+      "s": 0,
+      "d": ""
+    },
+    "String_landSurfacePathfinding": {
+      "v": 1,
+      "t": "Búsqueda de rutas en la superficie terrestre",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAdjustedLand": {
+      "v": 1,
+      "t": "Prevención de colisiones (vertical)",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedLand": {
+      "v": 1,
+      "t": "Ajuste de altitud",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAvoidanceXz": {
+      "v": 1,
+      "t": "Prevención de colisiones (rumbo)",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin": {
+      "v": 1,
+      "t": "Punto de ruta acercado a menos de {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin2": {
+      "v": 1,
+      "t": "Punto de ruta acercado a menos de {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "String_caVertical": {
+      "v": 1,
+      "t": "Prevención de colisiones (vertical)",
+      "s": 0,
+      "d": ""
+    },
+    "String_caAltAdj": {
+      "v": 1,
+      "t": "Ajuste de altitud",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Tiempo de anticipación altitud {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Las colisiones previstas dentro de este tiempo activarán las rutinas de evasión por cambio de altitud",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Tiempo de anticipación rumbo {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Las colisiones previstas dentro de este tiempo activarán las rutinas de evasión por cambio de rumbo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel": {
+      "v": 1,
+      "t": "Medir desde el nivel medio del mar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel_tip": {
+      "v": 2,
+      "t": "La altitud mín. sobre el agua se mide desde el nivel medio del mar en lugar de desde las olas bajo el vehículo, para que las olas no hagan que el control vertical dé tirones al volar bajo y rápido. Pon el mínimo lo bastante alto para librar las olas. Activado por defecto.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimitedMeanSea": {
+      "v": 1,
+      "t": "Los puntos de ruta tienen la altitud <<limitada a {0}m>>. Después se ajustan para que estén <<al menos {1}m sobre tierra>> y finalmente se ajustan para que estén <<{2}m {3} el nivel medio del mar>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConvertedMeanSea": {
+      "v": 1,
+      "t": "<<Los puntos de ruta se convierten a la altura del océano/terreno por la búsqueda de rutas en superficie>>. Después los puntos de ruta tienen la altitud <<limitada a {0}m>>. A continuación se ajustan para que estén <<al menos {1}m sobre tierra>> y finalmente se ajustan para que estén <<{2}m {3} el nivel medio del mar>>.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

@@ -1,0 +1,539 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "그래픽",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "그래픽 옵션을 변경합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoWaterReflections": {
+      "v": 1,
+      "t": "수면 반사 없음",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoWaterReflections_Tip": {
+      "v": 1,
+      "t": "성능 향상을 위해 수면 반사를 비활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ScreenSpaceWaterReflections": {
+      "v": 1,
+      "t": "화면 공간 수면 반사",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ScreenSpaceWaterReflections_Tip": {
+      "v": 1,
+      "t": "수면 반사에 SSR을 사용합니다. 수상함에서는 반사가 안정적으로 보이지만 하늘이나 육지는 제대로 반사하지 못합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_PlanarWaterReflections": {
+      "v": 1,
+      "t": "수면 평면 반사",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_PlanarWaterReflections_Tip": {
+      "v": 1,
+      "t": "수면에 평면 반사를 사용합니다. 그래픽 처리 부담이 큽니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_GPUWaterOptions": {
+      "v": 1,
+      "t": "GPU 수면 옵션",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderShoreFoam": {
+      "v": 1,
+      "t": "해안 거품 렌더링",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderShoreFoam_Tip": {
+      "v": 1,
+      "t": "해안 주변의 얕은 파도 거품을 렌더링합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_VertexDensityFactor_Tip": {
+      "v": 1,
+      "t": "물 표면의 정점 수를 줄이거나 늘립니다. 값이 낮을수록 성능이 향상됩니다. 가능한 한 낮게 유지하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ClarityFactor_Tip": {
+      "v": 1,
+      "t": "수중 가시거리를 조절합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_BloomOptions": {
+      "v": 1,
+      "t": "블룸 옵션",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomIntensityFactor_Tip": {
+      "v": 1,
+      "t": "블룸 강도를 줄이거나 높입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomThresholdFactor_Tip": {
+      "v": 1,
+      "t": "블룸 임계값을 낮추거나 높입니다. 임계값 미만의 빛에는 블룸이 적용되지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoReflectionProbe": {
+      "v": 1,
+      "t": "반사 프로브 없음",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoReflectionProbe_Tip": {
+      "v": 1,
+      "t": "반사 프로브를 완전히 끕니다. 광택 블록에 주변 환경의 반사가 표시되지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_InfreqProbeUpdates": {
+      "v": 2,
+      "t": "반사 프로브 저빈도 업데이트",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_InfreqProbeUpdates_Tip": {
+      "v": 1,
+      "t": "광택 블록의 반사는 드물게 업데이트됩니다. 반사에는 주변 환경만 보이며 기체의 다른 부분은 보이지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullReflectionProbe": {
+      "v": 1,
+      "t": "전체 반사 프로브",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullReflectionProbe_Tip": {
+      "v": 2,
+      "t": "반사 프로브를 사용해 광택 블록이 주변을 반사하게 합니다. 그래픽 처리 부담이 큽니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Advanced": {
+      "v": 1,
+      "t": "고급 옵션",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableAmbientOcc": {
+      "v": 1,
+      "t": "주변광 차폐 활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableAmbientOcc_Tip": {
+      "v": 1,
+      "t": "주변광 차폐를 활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableBloom": {
+      "v": 1,
+      "t": "블룸 활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableBloom_Tip": {
+      "v": 1,
+      "t": "블룸을 활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ExtraShadows": {
+      "v": 1,
+      "t": "추가 그림자 광원 활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ExtraShadows_Tip": {
+      "v": 1,
+      "t": "기체 조명이 그림자를 생성하도록 허용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_CannotChangeOceanInMP": {
+      "v": 1,
+      "t": "멀티플레이 게임에서는 해양 렌더링 방식을 변경할 수 없습니다. 모든 참가자는 호스트와 같은 방식을 사용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableGPUOcean": {
+      "v": 1,
+      "t": "GPU 해양 렌더링 활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableGPUOcean_Tip": {
+      "v": 1,
+      "t": "비활성화하면 2.2.0 이전 바다 렌더링을 강제로 사용합니다. CPU 부담은 커지지만 GPU 부담은 줄어듭니다. 일반적으로 저사양 기기에 더 적합합니다. 반사가 없으며 큰 파도를 생성할 수 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePBR": {
+      "v": 1,
+      "t": "PBR 셰이더 활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePBR_Tip": {
+      "v": 2,
+      "t": "이 기능을 비활성화하면 기체 블록 셰이더 품질이 크게 낮아집니다. 컴퓨터 성능이 매우 낮거나 기체에 10만 개 블록을 추가하려는 경우가 아니라면 활성화 상태를 유지하는 것이 좋습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePostProcessing": {
+      "v": 1,
+      "t": "색상 후처리 활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePostProcessing_Tip": {
+      "v": 1,
+      "t": "색상 증폭 후처리 방식을 활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HeadTorch": {
+      "v": 1,
+      "t": "헤드 램프 활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HeadTorch_Tip": {
+      "v": 1,
+      "t": "카메라 장착식 헤드 램프를 활성화합니다. 기본 명령 Shift+L로 언제든 켜거나 끌 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ReflectionIntensityFactor_Tip": {
+      "v": 2,
+      "t": "반사 강도를 줄이거나 높입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_AmbientIntensityFactor_Tip": {
+      "v": 2,
+      "t": "주변광 밝기를 줄이거나 높입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SunIntensityFactor_Tip": {
+      "v": 2,
+      "t": "태양광 밝기를 줄이거나 높입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Resolutions": {
+      "v": 1,
+      "t": "해상도",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Resolution": {
+      "v": 1,
+      "t": "{0} x {1} @ {2} Hz",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Resolution_Tip": {
+      "v": 1,
+      "t": "해상도를 {0} x {1}(으)로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_SwitchRes": {
+      "v": 1,
+      "t": "{0}x{1}에서 {2}로 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ToggleFullscreen": {
+      "v": 1,
+      "t": "<<전체 화면>> 전환",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ToggleFullscreen_Tip": {
+      "v": 1,
+      "t": "전체 화면을 활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ToggleFullscreen_Desc": {
+      "v": 1,
+      "t": "전체 화면을 켜거나 끕니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fullscreen": {
+      "v": 1,
+      "t": "전체 화면",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Presets": {
+      "v": 1,
+      "t": "프리셋",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_BoostPerformance": {
+      "v": 1,
+      "t": "성능 우선",
+      "s": 0,
+      "d": ""
+    },
+    "Prset_BoostPerformance_Tip": {
+      "v": 1,
+      "t": "오래된 하드웨어 또는 매우 복잡한 기체·전투를 위해 그래픽을 대폭 단순화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Simple": {
+      "v": 1,
+      "t": "단순",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Simple_Tip": {
+      "v": 1,
+      "t": "그래픽을 단순화하여 더 큰 기체나 전투를 처리할 수 있게 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Mid": {
+      "v": 1,
+      "t": "중간 품질",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Mid_Tip": {
+      "v": 2,
+      "t": "시각 효과를 약간 추가합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Max": {
+      "v": 1,
+      "t": "최대 품질",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Max_Tip": {
+      "v": 1,
+      "t": "모든 그래픽 옵션을 사용합니다. 프레임 속도가 저하됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Quality": {
+      "v": 1,
+      "t": "품질 옵션",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HalfRes": {
+      "v": 1,
+      "t": "텍스처 해상도 절반",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HalfRes_Tip": {
+      "v": 1,
+      "t": "가장 단순한 그래픽 옵션입니다. 텍스처 해상도를 절반으로 사용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Simple": {
+      "v": 1,
+      "t": "단순",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Simple_Tip": {
+      "v": 1,
+      "t": "간단한 설정을 사용하지만 텍스처 해상도는 전체로 유지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Full": {
+      "v": 1,
+      "t": "전체(그림자 제외)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Full_Tip": {
+      "v": 1,
+      "t": "그림자를 제외한 전체 설정입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullShadows": {
+      "v": 1,
+      "t": "전체(그림자 포함)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullShadows_Tip": {
+      "v": 1,
+      "t": "그림자를 포함한 전체 설정입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_VertexDensityFactor": {
+      "v": 1,
+      "t": "정점 밀도 계수 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ClarityFactor": {
+      "v": 1,
+      "t": "명료도 계수 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomIntensityFactor": {
+      "v": 1,
+      "t": "블룸 강도 계수 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomThresholdFactor": {
+      "v": 1,
+      "t": "블룸 임계값 계수 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ReflectionIntensityFactor": {
+      "v": 1,
+      "t": "반사 강도 계수 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_AmbientLightIntensityFactor": {
+      "v": 1,
+      "t": "주변광 강도 계수 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SunIntensityFactor": {
+      "v": 1,
+      "t": "태양 강도 계수 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableEdgeDetection": {
+      "v": 1,
+      "t": "엣지 감지 활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EdgeDetection_Tip": {
+      "v": 1,
+      "t": "엣지 감지 후처리 효과를 활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Lighting": {
+      "v": 1,
+      "t": "조명 옵션",
+      "s": 0,
+      "d": ""
+    },
+    "ResetLighting": {
+      "v": 1,
+      "t": "권장 조명 강도 사용",
+      "s": 0,
+      "d": ""
+    },
+    "ReflectionsOffDefault": {
+      "v": 1,
+      "t": "반사 프로브가 꺼져 있을 때는 {0} 값이 적절합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ReflectionsOnDefault": {
+      "v": 1,
+      "t": "반사 프로브가 켜져 있을 때는 {0} 값이 적절합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Displays": {
+      "v": 1,
+      "t": "디스플레이",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Display": {
+      "v": 1,
+      "t": "디스플레이 {0} ({1} x {2})",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Display_Tip": {
+      "v": 1,
+      "t": "디스플레이 {0} ({1} x {2})로 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_SwitchDisplay": {
+      "v": 1,
+      "t": "디스플레이 {0} ({1} x {2})로 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "test": {
+      "v": 1,
+      "t": "반사 프로브 허용",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderWaterRefraction": {
+      "v": 1,
+      "t": "수면 굴절",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderWaterRefraction_Tip": {
+      "v": 1,
+      "t": "얕은 곳의 해저처럼 수면 아래에 있는 것을 물을 통해 보여 줍니다. 위에서 볼 때 바다가 너무 어두워 보이면 끄세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullReflectionProbe_Tip3": {
+      "v": 1,
+      "t": "광택 블록이 바다와 지형을 반사합니다. 반사는 계속 업데이트되며, 그래픽 처리 부담이 더 큽니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_InfreqProbeUpdates_Tip2": {
+      "v": 1,
+      "t": "광택 블록이 바다와 지형을 반사합니다. 반사는 약 1초에 한 번 업데이트됩니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

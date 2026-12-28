@@ -1,0 +1,89 @@
+{
+  "Items": {
+    "Attribute_SkipMainRuleset": {
+      "v": 1,
+      "t": "Omitir las reglas principales para el objetivo fijado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SkipMainRuleset_tip": {
+      "v": 1,
+      "t": "Si está activado, solo se aplicarán al objetivo actual sus reglas específicas.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TakeTargetAcceleration": {
+      "v": 1,
+      "t": "Tener en cuenta la aceleración del objetivo al apuntar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TakeTargetAcceleration_tip": {
+      "v": 1,
+      "t": "Puede ayudar si siempre fallas el objetivo por poco.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAim": {
+      "v": 1,
+      "t": "Puntería en reposo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAim_tip": {
+      "v": 1,
+      "t": "Dirección a la que apuntar cuando no hay ningún objetivo disponible.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPreventionPercent": {
+      "v": 1,
+      "t": "Disparar hasta destruir el {0}% de los PV del objetivo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPreventionPercent_tip": {
+      "v": 1,
+      "t": "Opción para infligir al objetivo más o menos daño del necesario (puede ser útil con algunos tipos de arma)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction": {
+      "v": 1,
+      "t": "Predecir la curva de los objetivos que giran",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction_tip": {
+      "v": 1,
+      "t": "Requiere 'Tener en cuenta la aceleración del objetivo'. Sigue el arco que describe un objetivo que gira en lugar de extrapolar en línea recta según su aceleración.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillMinimumDiameter": {
+      "v": 1,
+      "t": "No aplicar a proyectiles de menos de {0} mm de diámetro",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillMinimumDiameter_tip": {
+      "v": 1,
+      "t": "'Evitar fuego excesivo' no se aplica a los proyectiles por debajo de este diámetro. Un misil pequeño mide 250 mm, uno mediano 500, uno grande 1000 y uno enorme 2000. En 0 abarca todos los proyectiles.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v4": {
+      "v": 1,
+      "t": "Evitar fuego excesivo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v4_tip": {
+      "v": 1,
+      "t": "Pasa a otro misil cuando el daño que las armas CIWS de este vehículo tienen en camino hacia él basta para destruirlo tal como está ahora; el control deslizante ajusta cuánto. Un disparo deja de contar cuando su proyectil impacta, estalla o falla. Cuentan los cañones avanzados, los CRAM y el plasma, estén o no en una torreta, y los interceptores de misiles solo con 'Contar como daño entrante' activado. Los láseres impactan en cuanto disparan, así que nunca retienen el fuego.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

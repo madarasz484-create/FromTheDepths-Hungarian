@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Attribute_SixAxis": {
+      "v": 1,
+      "t": "Seis eixos",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LookAhead": {
+      "v": 1,
+      "t": "Olhar à frente {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SixAxis_desc": {
+      "v": 1,
+      "t": "Um controlador de seis eixos para controlar os eixos de rolamento, arfagem, guinada, pairar, deslocamento lateral e frente.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LookAhead_tip": {
+      "v": 1,
+      "t": "A guinada e a arfagem podem ser controladas olhando na direção que nos mandaram olhar ou na direção em que nos mandaram mover. Quanto maior este valor, mais olharemos na direção que nos mandaram olhar.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Forward/BackwardControllerIsUsed": {
+      "v": 1,
+      "t": "O controlador de frente/trás é usado para nos mover até ficarmos sobre o ponto de rota. Um ponto de ajuste falso de 10 far-nos-ia mirar 10 metros além do ponto de rota. Uma saída constante do controlador \"nenhum\" forneceria um valor constante para o eixo de resposta de frente/trás",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProvideAConstantValue": {
+      "v": 1,
+      "t": "O controlador de deslocamento lateral é usado para nos mover até ficarmos sobre o ponto de rota. Um ponto de ajuste falso de 10 far-nos-ia mirar 10 metros à direita do ponto de rota. Uma saída constante do controlador \"nenhum\" forneceria um valor constante para o eixo de resposta de deslocamento lateral",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ALookAheadDistanceOf": {
+      "v": 1,
+      "t": "A usar uma distância de olhar à frente de {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReachOurWaypoint": {
+      "v": 1,
+      "t": "{0} sem <<deslocamento lateral>> dificulta atingir o nosso ponto de rota, pois não estaremos a apontar para ele",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReverseOrders": {
+      "v": 1,
+      "t": "O veículo deve conseguir fazer <<marcha-atrás>>, pois ordens de marcha-atrás serão dadas",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NegativePropulsionOrders": {
+      "v": 1,
+      "t": "O veículo deve conseguir <<ficar parado sem cair>>, pois ordens de propulsão zero/negativa serão dadas.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

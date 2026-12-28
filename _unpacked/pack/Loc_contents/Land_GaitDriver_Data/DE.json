@@ -1,0 +1,305 @@
+{
+  "Items": {
+    "Attribute_AlwaysRun": {
+      "v": 1,
+      "t": "Immer laufen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AlwaysRun_tip": {
+      "v": 1,
+      "t": "Lässt den Zyklus mit voller Geschwindigkeit laufen und ignoriert das Gas. Zum Prüfen des Gangs, bevor du die Maschine steuerst.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChannelName": {
+      "v": 1,
+      "t": "Kanalname",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChannelName_tip": {
+      "v": 1,
+      "t": "Name dieses Gangzyklus. Gelenke und Füße mit demselben Namen folgen ihm.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DeadZone": {
+      "v": 1,
+      "t": "Totzone {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DeadZone_tip": {
+      "v": 1,
+      "t": "Nötige Eingabe, bevor sich die Beine bewegen. Verhindert Trippeln, wenn der Stick fast mittig ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FullStrideAt": {
+      "v": 1,
+      "t": "Volle Schrittlänge bei {0} der Höchstgeschwindigkeit",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FullStrideAt_tip": {
+      "v": 2,
+      "t": "Der Anteil der Höchstgeschwindigkeit, bei dem der Läufer volle Schrittlänge und Schrittfrequenz erreicht. Bei niedrigem Wert geschieht das fast sofort, bei hohem dauert es länger. Null schaltet die Übersetzung ab. Das Diagramm zeigt, wo der Läufer gerade auf der Kurve steht.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Haftung an jedem Fuß {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "Schub am Boden pro Newton Anpresskraft, etwa die höchste Beschleunigung in g, die der Läufer erreichen kann. Die Einrichtungsschaltfläche kopiert sie auf jeden Klemmfuß. Erhöhe sie, wenn die Füße rutschen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoldRideHeight": {
+      "v": 1,
+      "t": "Fahrhöhe halten",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoldRideHeight_tip": {
+      "v": 2,
+      "t": "Beine auf diesem Kanal halten den Läufer auf der Fahrhöhe. Der Gangart-Reiter jedes Beins legt fest, wie viel es dazu beiträgt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegCount": {
+      "v": 1,
+      "t": "Beine {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegCount_tip": {
+      "v": 2,
+      "t": "Wie viele Beine dieser Läufer hat. Wird von der Einrichtungsschaltfläche ausgefüllt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LongestStride": {
+      "v": 1,
+      "t": "Längster Schritt {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LongestStride_tip": {
+      "v": 2,
+      "t": "Anteil der gemessenen Schrittlänge bei hohem Tempo. Eins ist die volle Reichweite des Beins. Senke den Wert, wenn der Läufer bei hohem Tempo über die eigenen Füße stolpert.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pattern": {
+      "v": 1,
+      "t": "Gangart",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pattern_tip": {
+      "v": 1,
+      "t": "Wie die Beine über den Zyklus verteilt sind. Wird mit 'Ganze Maschine zum Laufen einrichten' angewendet. Manuell lässt eingetippte Phasen unverändert.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerBudget": {
+      "v": 1,
+      "t": "Leistung fürs Laufen {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerBudget_tip": {
+      "v": 1,
+      "t": "Höchste Leistung pro Sekunde, die alle Beine zusammen ziehen dürfen. Wird nach Bedarf aufgeteilt; reicht sie nicht, werden alle Beine gemeinsam langsamer. Null bedeutet keine Begrenzung.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RideHeight": {
+      "v": 1,
+      "t": "Fahrhöhe {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RideHeight_tip": {
+      "v": 1,
+      "t": "Höhe des Schwerpunkts über dem Boden. Höher überwindet unebenes Gelände; niedriger ist stabiler.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShortestStride": {
+      "v": 1,
+      "t": "Kürzester Schritt {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShortestStride_tip": {
+      "v": 2,
+      "t": "Anteil der Schrittlänge aus dem Stand. Folgt der tatsächlichen Geschwindigkeit, nicht dem Gas, sodass ein an einer Wand festhängender Läufer kurze Schritte behält. Setze den Wert gleich 'Längster Schritt', um dies abzuschalten.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowestCadence": {
+      "v": 1,
+      "t": "Langsamste Schrittfrequenz {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowestCadence_tip": {
+      "v": 1,
+      "t": "Anteil der vollen Zyklusrate aus dem Stand. Wird mit 'Kürzester Schritt' multipliziert, beide niedrig bedeutet also einen langsamen Start. Drehen auf der Stelle wird nicht übersetzt. Setze den Wert auf eins, um nur die Schrittlänge zu übersetzen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Speed": {
+      "v": 1,
+      "t": "Volle Geschwindigkeit {0} Zyklen/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Speed_tip": {
+      "v": 2,
+      "t": "Gangzyklen pro Sekunde bei Vollgas. Jedes Bein macht pro Zyklus einen Schritt, große langsame Läufer brauchen also einen niedrigen Wert.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandFraction": {
+      "v": 1,
+      "t": "Stehen bei {0} der Beinreichweite",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandFraction_tip": {
+      "v": 2,
+      "t": "Standhöhe als Anteil der Beinreichweite. Nahe der vollen Reichweite bleibt kein Platz für Schritte, und der Läufer zittert bei hoher Schrittfrequenz. Beginne bei etwa 0.75. Null behält die gebaute Höhe.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StrideRamp": {
+      "v": 1,
+      "t": "Schrittlänge wächst mit Gas {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StrideRamp_tip": {
+      "v": 1,
+      "t": "Wie viel kürzer die Schritte bei wenig Gas sind. Null behält die volle Schrittlänge bei jeder Geschwindigkeit; eins macht kaum Schritte, bis Gas gegeben wird. Geschwindigkeit ist Schrittlänge mal Schrittfrequenz, daher wird wenig Gas dadurch viel langsamer.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnAuthority": {
+      "v": 1,
+      "t": "Mit den Beinen lenken {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnAuthority_tip": {
+      "v": 1,
+      "t": "Schrittgröße beim Drehen: Eine Seite tritt vor, die andere zurück, sodass eine reine Drehung auf der Stelle erfolgt. Niedrig ergibt viele kleine Schritte und eine langsame Drehung; hoch weniger lange Schritte und eine schnelle. Null schaltet das Lenken mit den Beinen ab.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke": {
+      "v": 1,
+      "t": "Hüftbewegung",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke_tip": {
+      "v": 1,
+      "t": "Wie Hüften mit seitlich abgespreizten Füßen den Fuß vor und zurück führen. Wird mit 'Ganze Maschine zum Laufen einrichten' angewendet.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAcross": {
+      "v": 1,
+      "t": "Versatz zwischen den Seiten {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAcross_tip": {
+      "v": 1,
+      "t": "Wie weit die Schritte der beiden Seiten auseinanderliegen. 0.5 setzt sie gegenläufig, wie Insekten und Hundertfüßer laufen. 0 hält jedes Paar zusammen, wie Tausendfüßer laufen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAlongASide": {
+      "v": 1,
+      "t": "Versatz entlang einer Seite {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAlongASide_tip": {
+      "v": 1,
+      "t": "Wie weit jedes Bein hinter seinem Nachbarn tritt, als Anteil des Zyklus. 0.5 ist der Dreifußgang eines Insekts, 0.33 sein Tetrapod-Gang, kleine Werte eine langsame Welle.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveRunsForwards": {
+      "v": 1,
+      "t": "Welle läuft von hinten nach vorne",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveRunsForwards_tip": {
+      "v": 1,
+      "t": "An: Jede Seite tritt von ihrem hinteren Bein aus nach vorne, wie Insekten und Tausendfüßer. Aus: von vorne nach hinten, wie Hundertfüßer.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandTallWhenStopped": {
+      "v": 1,
+      "t": "Im Stand aufrecht stehen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandTallWhenStopped_tip": {
+      "v": 1,
+      "t": "Streckt die Beine, wenn der Läufer anhält. Beim Loslaufen beugen sie sich wieder.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandLowWhenStopped": {
+      "v": 1,
+      "t": "Im Stand in die Hocke gehen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandLowWhenStopped_tip": {
+      "v": 1,
+      "t": "Beugt die Beine, um den Läufer abzusenken, wenn er anhält. Beim Loslaufen strecken sie sich wieder. Drücke nach dem Einschalten die Einrichtungsschaltfläche, damit sich die Gelenke weit genug beugen können.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PauseOnEachStep": {
+      "v": 1,
+      "t": "Pause bei jedem Schritt {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PauseOnEachStep_tip": {
+      "v": 1,
+      "t": "Für einen schweren Gang: Jeder Fuß setzt sanft auf, der Läufer verharrt darauf und stößt sich dann ab. Null ist ein gleichmäßiger Gang. Die Füße brauchen Haftung, um den Läufer bei jedem Schritt anzuhalten; reicht sie nicht, rutschen sie. Keine Pause beim Seitschritt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_On": {
+      "v": 1,
+      "t": "Gangart-Taktgeber an",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_On_tip": {
+      "v": 1,
+      "t": "Ausschalten, damit die Beine anhalten und der Läufer steht, egal was die Steuerung verlangt. Eine Steckplatine kann das schalten.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

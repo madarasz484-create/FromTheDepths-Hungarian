@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "Attribute_WeaponSlot": {
+      "v": 1,
+      "t": "Weapon slot",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FireControlComputers\\FireControlWeaponData.cs"
+    },
+    "Attribute_WeaponSlot_tip": {
+      "v": 2,
+      "t": "Weapon slot flags",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FireControlComputers\\FireControlWeaponData.cs"
+    },
+    "Attribute_FiringDelaySeconds": {
+      "v": 1,
+      "t": "Firing delay {0} seconds",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponData.cs"
+    },
+    "Attribute_FiringDelaySeconds_tip": {
+      "v": 1,
+      "t": "Set a pause between receiving the firing trigger and actually firing",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponData.cs"
+    },
+    "Attribute_ReloadTime": {
+      "v": 1,
+      "t": "Reload time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponData.cs"
+    },
+    "Attribute_ReloadTime_tip": {
+      "v": 1,
+      "t": "The reload time in seconds.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponData.cs"
+    },
+    "Info_HoldingFireDueToFailsafe": {
+      "v": 1,
+      "t": " holding fire due to failsafe",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\ConstructableWeapon.cs"
+    },
+    "String_WeaponSlot": {
+      "v": 1,
+      "t": "Weapon slot: <b>{0}</b>\n",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\ConstructableWeapon.cs"
+    },
+    "String_NoAvatarItem": {
+      "v": 2,
+      "t": "<b>{0}</b> to fire (as long as no avatar item (e.g. binoculars) are bound to the same key)\n",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\ConstructableWeapon.cs"
+    },
+    "String_SelectControlledWeaponSlot": {
+      "v": 1,
+      "t": "<b>Mouse</b> to aim and <b>Mouse wheel</b> to select controlled weapon slot",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\ConstructableWeapon.cs"
+    },
+    "Tip_Press0ToModify": {
+      "v": 1,
+      "t": "Press <<{0}>> to modify the weapon",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\ConstructableWeapon.cs"
+    },
+    "Warning_NotControlled": {
+      "v": 1,
+      "t": "Not controlled by AI",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\ConstructableWeapon.cs"
+    },
+    "Attribute_RequiredAccuracy": {
+      "v": 1,
+      "t": "Required accuracy {0}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponData.cs"
+    },
+    "Attribute_RequiredAccuracy_tip": {
+      "v": 1,
+      "t": "The aiming inaccuracy below which the gun will fire",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponData.cs"
+    },
+    "Attribute_MinAmmoPercentBeforeFiring": {
+      "v": 6,
+      "t": "Don't fire/reload below {0}% (materials/energy/fuel)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponData.cs"
+    },
+    "Attribute_MinAmmoPercentBeforeFiring_tip": {
+      "v": 4,
+      "t": "Set a required minimum materials (or energy, or fuel, depending on the weapon) stored before actually firing/reloading",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponData.cs"
+    },
+    "String_WeaponIdIsFor": {
+      "v": 1,
+      "t": "weapon ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\ConstructableWeapon.cs"
+    },
+    "SyncedWeapon": {
+      "v": 1,
+      "t": "Weapon to wait for",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponSyncData.cs"
+    },
+    "SyncedWeapon_tip": {
+      "v": 1,
+      "t": "The weapon this one will fire after",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponSyncData.cs"
+    },
+    "SyncMinDelay": {
+      "v": 1,
+      "t": "Minimum delay {0}s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponSyncData.cs"
+    },
+    "SyncMinDelay_tip": {
+      "v": 1,
+      "t": "Will try to fire this much time after the synced weapon",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponSyncData.cs"
+    },
+    "SyncMaxDelay": {
+      "v": 1,
+      "t": "Maximum delay {0}s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponSyncData.cs"
+    },
+    "SyncMaxDelay_tip": {
+      "v": 1,
+      "t": "Wait for the next firing cycle if more than this time has passed since the synced weapon fired",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponSyncData.cs"
+    },
+    "SyncMaxWaitTime": {
+      "v": 1,
+      "t": "Maximum waiting time {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponSyncData.cs"
+    },
+    "SyncMaxWaitTime_tip": {
+      "v": 1,
+      "t": "Ignore sync and fire anyway if sync has been blocking the next shot for more than this time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Weapons\\WeaponSyncData.cs"
+    }
+  },
+  "Language": 1
+}

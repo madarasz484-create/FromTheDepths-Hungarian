@@ -1,0 +1,59 @@
+{
+  "Items": {
+    "Body_Cone": {
+      "v": 1,
+      "t": "Beam width trades coverage for strength: four times the area puts a quarter of the aim error on each missile in it. Narrow beams hit hard but the head must keep a missile inside them. One jammer can add at most {0}m of error to a missile.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerTab.cs"
+    },
+    "Display_State": {
+      "v": 1,
+      "t": "Jamming {0} missile(s), drawing {1} of {2} power",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerTab.cs"
+    },
+    "Display_Strength": {
+      "v": 1,
+      "t": "Strength x{0} of a {1}° half angle beam. One jammer adds at most {2}m of error to a missile. Reach {3}m.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerTab.cs"
+    },
+    "Header_Jammer": {
+      "v": 1,
+      "t": "Jammer",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerTab.cs"
+    },
+    "Body_Controller2": {
+      "v": 2,
+      "t": "The controller turns the head to the best missile on its list that the jammer can jam: one with remote guidance, a Lua receiver or a breadboard receiver, within reach. The usual weapon rules apply: linked to a mainframe, firing switched on, and the missile inside the jammer's field of fire. It can share a controller with guns.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerTab.cs"
+    },
+    "Body_Sight": {
+      "v": 2,
+      "t": "The beam needs a clear line to each missile. Terrain and vehicle blocks stop it, including this vehicle's, so mount the jammer where it can see the sky.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerTab.cs"
+    },
+    "Body_Breadboard": {
+      "v": 1,
+      "t": "With nothing aiming it the head rests at the idle angles. A breadboard can turn the head by setting them, and switch the beam on with 'Fire command now'.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerTab.cs"
+    },
+    "Body_PowerWhileAimed3": {
+      "v": 2,
+      "t": "Power is only drawn while the beam is on, when a controller has it aimed at a missile it can jam or a breadboard is firing it. The beam then interferes with every detected missile in its cone that has remote guidance, a Lua receiver or a breadboard receiver.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerTab.cs"
+    },
+    "Header_Jammer_Tip2": {
+      "v": 1,
+      "t": "Adjust the jammer's power, beam width and idle angles",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsJammerTab.cs"
+    }
+  },
+  "Language": 1
+}

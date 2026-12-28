@@ -1,0 +1,773 @@
+{
+  "Items": {
+    "Option_Health": {
+      "v": 1,
+      "t": "生命值",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Salvage/RepairFraction": {
+      "v": 1,
+      "t": "回收/维修比例",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Salvage/RepairFraction_Tip": {
+      "v": 1,
+      "t": "修复块时支付的材料价格的一部分，在块被破坏时被您的敌人回收。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockPathfinding": {
+      "v": 1,
+      "t": "阻止寻路",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockPathfinding_Tip": {
+      "v": 1,
+      "t": "除门外的所有其他块当前都阻止寻路。 非玩家角色和维修机器人可以寻路并穿过门。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Health_Tip": {
+      "v": 1,
+      "t": "块的生命值",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DefaultDragModifiersHelperTool": {
+      "v": 1,
+      "t": "默认阻力系数帮助工具",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ThisComponentIsStructurallySound": {
+      "v": 3,
+      "t": "结构稳固，为其他结构性区块增加装甲",
+      "s": 0,
+      "d": ""
+    },
+    "Option_HeatDamage": {
+      "v": 1,
+      "t": "HEAT伤害",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HorizontalMirrorReplacement_Tip": {
+      "v": 1,
+      "t": "将另一物的全球识别码粘贴到此处，当此物被镜像时，它将放置此物",
+      "s": 0,
+      "d": ""
+    },
+    "Display_VerticalMirrorReplacement_Tip": {
+      "v": 1,
+      "t": "将另一物的全球识别码粘贴到此处，当此物被镜像时，它将放置此物",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Weight": {
+      "v": 1,
+      "t": "重量",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PreviewThisItem_Tip": {
+      "v": 1,
+      "t": "创建并渲染此项目",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ItemSizeInformation_Tip": {
+      "v": 1,
+      "t": "显示物品尺寸",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Identifier": {
+      "v": 1,
+      "t": "标识号",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Identifier_Tip": {
+      "v": 1,
+      "t": "该方块的唯一标识号",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Material": {
+      "v": 1,
+      "t": "使用的材质",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingBlockPlacingSurfaces": {
+      "v": 1,
+      "t": "更换块放置表面",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaterialCost_Tip": {
+      "v": 1,
+      "t": "该项的材料成本",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaterialCost": {
+      "v": 1,
+      "t": "材料成本",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mesh_Tip": {
+      "v": 1,
+      "t": "粘贴网格ID。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mesh": {
+      "v": 1,
+      "t": "使用的网格",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Material_Tip": {
+      "v": 1,
+      "t": "粘贴材质ID。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingBlockPlacingSurfaces_Tip": {
+      "v": 1,
+      "t": "该块可以连接到载具上其他块以便放置的表面",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Exhaust_Tip": {
+      "v": 1,
+      "t": "如果为真，则不会阻塞排气。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Exhaust": {
+      "v": 1,
+      "t": "允许排气通过",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BeamHealthBonus": {
+      "v": 1,
+      "t": "{0}米长度的额外生命值：",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StructuralBonusValue": {
+      "v": 1,
+      "t": "+{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StructuralBonus": {
+      "v": 2,
+      "t": "最大结构性装甲提升：",
+      "s": 0,
+      "d": ""
+    },
+    "String_RelativeBuoyancyOf": {
+      "v": 2,
+      "t": "相对浮力：{2}{0}（空白空间为+{1}）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FullyLoaded": {
+      "v": 1,
+      "t": "完全装满，内容成本：<b> {0} </b>材料",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Health": {
+      "v": 1,
+      "t": "<i>生命值：</i><b>{0}</b><i> |装甲：</i><b>{1}</b> | <i>重量：</i><b>{2}</b> | {3}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MaterialCost": {
+      "v": 1,
+      "t": "材料成本：<b> {0} </b>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AssignPresets_Tip": {
+      "v": 1,
+      "t": "根据预设大小设置网格，项目尺寸，体积因数和阻力。不设置成本或质量。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AssignPresets": {
+      "v": 1,
+      "t": "为方块几何指派预设：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GeometricPresetSelection_Tip": {
+      "v": 1,
+      "t": "使用以下选项设置预设形状",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GeometricPresetSelection": {
+      "v": 1,
+      "t": "几何预设选择",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_HighlightColor": {
+      "v": 1,
+      "t": "突出显示颜色",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LowLevelOfDetailColor_Tip": {
+      "v": 1,
+      "t": "选择用于低细节渲染的基础颜色",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LowLevelOfDetailColor": {
+      "v": 1,
+      "t": "低细节（LOD）颜色",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PreviewThisItem": {
+      "v": 1,
+      "t": "预览此项目",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show_Tip2": {
+      "v": 1,
+      "t": "显示项目尺寸编辑选项",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ItemSizeInformation": {
+      "v": 1,
+      "t": "项目尺寸信息",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show_Tip": {
+      "v": 1,
+      "t": "显示代码和块组选项",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show": {
+      "v": 1,
+      "t": "显示这些值",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BlockGroupOptions_Tip": {
+      "v": 1,
+      "t": "显示可调整的变量和与块组有关的东西",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BlockGroupOptions": {
+      "v": 1,
+      "t": "编码和块组选项",
+      "s": 0,
+      "d": ""
+    },
+    "Display_VerticalMirrorReplacement": {
+      "v": 1,
+      "t": "垂直镜像替换",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HorizontalMirrorReplacement": {
+      "v": 1,
+      "t": "水平镜像替换",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewDragSettings_Tip": {
+      "v": 1,
+      "t": "切换阻力选项的视图",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewDragSettings": {
+      "v": 1,
+      "t": "查看阻力设置",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DragOptions_Tip": {
+      "v": 1,
+      "t": "按下面的切换按钮以允许编辑阻力选项",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DragOptions": {
+      "v": 1,
+      "t": "阻力选项",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DefaultDragModifiersHelperTool_Tip": {
+      "v": 1,
+      "t": "使用下面的工具为常见的几何形状应用默认阻力",
+      "s": 0,
+      "d": ""
+    },
+    "Option_HeatDamage_Tip": {
+      "v": 1,
+      "t": "当HEAT射流穿过方块时遭受的伤害。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpResistivity_Tip": {
+      "v": 1,
+      "t": "电磁脉冲阻抗会随着电磁脉冲穿过块体而消耗电磁脉冲势能。块不会因此受到任何伤害。木材具有高阻抗。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpResistivity": {
+      "v": 1,
+      "t": "电磁脉冲阻抗",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpDamageFactor_Tip": {
+      "v": 1,
+      "t": "电磁脉冲伤害因数让你可以通过将易感性设置为高而将伤害因数设置为低来制作保护块。该块会消耗电磁脉冲，但遭受的伤害很小。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpDamageFactor": {
+      "v": 1,
+      "t": "电磁脉冲伤害因数",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpSusceptability_Tip": {
+      "v": 1,
+      "t": "电磁脉冲易感性决定了此块能被多少电磁脉冲攻击伤害。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpSusceptability": {
+      "v": 1,
+      "t": "电磁脉冲易感性",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SonarBandTransmission_Tip": {
+      "v": 1,
+      "t": "如果为真，则不会遮挡声纳波段传感器的视线。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SonarBandTransmission": {
+      "v": 1,
+      "t": "允许声纳波段传输",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RadarBandTransmission_Tip": {
+      "v": 1,
+      "t": "如果为真，则不会遮挡雷达波段传感器的视线。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RadarBandTransmission": {
+      "v": 1,
+      "t": "允许雷达波段传输",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IrBandTransmission_Tip": {
+      "v": 1,
+      "t": "如果为真，则不会遮挡红外波段传感器的视线。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IrBandTransmission": {
+      "v": 1,
+      "t": "允许红外波段传输",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VisibleBandTransmission_Tip": {
+      "v": 1,
+      "t": "如果为真，则不会遮挡可见波段传感器的视线。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VisibleBandTransmission": {
+      "v": 1,
+      "t": "允许可见波段传输",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ImportantComponentView_Tip": {
+      "v": 1,
+      "t": "构建模式有设置仅显示“重要组件”。将其切换为真在该模式下显示。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ImportantComponentView": {
+      "v": 1,
+      "t": "在“重要组件视图”中显示",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LowerLevelOfDetail_Tip": {
+      "v": 1,
+      "t": "对于不属于常规渲染过程的炮管和其他东西，请禁用此功能",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LowerLevelOfDetail": {
+      "v": 1,
+      "t": "可用时，以较低的细节级别渲染。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_CustomizableName_Tip": {
+      "v": 2,
+      "t": "命令块获得一个唯一的ID整数，并放入块的IdSet.Id属性中。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_CustomizableName": {
+      "v": 2,
+      "t": "获取唯一的ID？",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ListInEntireBlockCatalogue_Tip": {
+      "v": 1,
+      "t": "如果你勾选此框，MainConstruct.iBlockTypeStorage.EntireBlockCatalogue和GetConstructableOrSubConstructable().iBlockTypeStorageSpecific.EntireBlockCatalogue将保留所有已放置的此类型的块的记录",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ListInEntireBlockCatalogue": {
+      "v": 1,
+      "t": "在EntireBlockCatalogue中列出这些？",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StructuralComponent_Tip": {
+      "v": 1,
+      "t": "堆叠时，结构性组件会增加装甲等级。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StructuralComponent": {
+      "v": 1,
+      "t": "结构性组件？",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AutomaticallyGenerate_Tip": {
+      "v": 1,
+      "t": "游戏生成碰撞体覆盖所有被选中的块。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AutomaticallyGenerate": {
+      "v": 1,
+      "t": "自动生成碰撞体",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnVehicle_Tip": {
+      "v": 1,
+      "t": "允许或禁止将其放置在载具上。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnVehicle": {
+      "v": 1,
+      "t": "可放置在载具上",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnStructure_Tip": {
+      "v": 1,
+      "t": "允许或禁止在结构体上放置。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnStructure": {
+      "v": 1,
+      "t": "可放置在结构体上",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnSkyFortress_Tip": {
+      "v": 1,
+      "t": "允许或禁止在要塞上放置。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnSkyFortress": {
+      "v": 1,
+      "t": "可放置在天空要塞",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PointForward_Tip": {
+      "v": 1,
+      "t": "始终将块在载具上向前指。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PointForward": {
+      "v": 1,
+      "t": "始终指向前",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewMesh_Tip": {
+      "v": 1,
+      "t": "放置块时，查看块的网格，而不是方块。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewMesh": {
+      "v": 1,
+      "t": "放置时查看网格",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WaterTight_Tip": {
+      "v": 1,
+      "t": "防水块形成了密封的空间，供气泵可以在其中工作。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WaterTight": {
+      "v": 1,
+      "t": "防水",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewExtraSettings_Tip": {
+      "v": 1,
+      "t": "切换其他选项的显示",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewExtraSettings": {
+      "v": 1,
+      "t": "查看其他设置",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ExtendedOptions_Tip": {
+      "v": 1,
+      "t": "按下面的切换按钮以允许编辑扩展选项",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ExtendedOptions": {
+      "v": 1,
+      "t": "扩展选项",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Radar&SonarWeighting": {
+      "v": 1,
+      "t": "雷达和声纳加权",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CalcRadar_Tip": {
+      "v": 1,
+      "t": "计算网格的平均雷达回波",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CalcRadar": {
+      "v": 1,
+      "t": "从网格计算雷达",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ArmourClass_Tip": {
+      "v": 1,
+      "t": "块的装甲等级。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ArmourClass": {
+      "v": 1,
+      "t": "装甲等级",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Weight_Tip": {
+      "v": 1,
+      "t": "块的重量。",
+      "s": 0,
+      "d": ""
+    },
+    "GUI_OnThisBlock": {
+      "v": 1,
+      "t": "可以将其他块放置在该块的{0}表面上",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingBlockPlaceableOnSurfaces_Tip": {
+      "v": 1,
+      "t": "此块上的可以让其他块连接以便放置的表面。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingBlockPlaceableOnSurfaces": {
+      "v": 1,
+      "t": "更换块的可放置表面",
+      "s": 0,
+      "d": ""
+    },
+    "GUI_AnotherBlockInIn": {
+      "v": 2,
+      "t": "{0}个表面可以连接到其他方块",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ActiveBlock_Tip": {
+      "v": 1,
+      "t": "粘贴活跃方块标识号，以便子构造体知道要生成哪个方块。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ActiveBlock": {
+      "v": 1,
+      "t": "活跃块链接",
+      "s": 0,
+      "d": ""
+    },
+    "GUI_SupportOtherBlocks": {
+      "v": 1,
+      "t": "{0}个表面可以支撑其他方块",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingSupportSurfaces_Tip": {
+      "v": 1,
+      "t": "支撑表面可实现连接，而忽略连接方块的限制。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingSupportSurfaces": {
+      "v": 1,
+      "t": "更换支撑表面",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableInPrefab": {
+      "v": 1,
+      "t": "是否可在预制件中使用？",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableInPrefab_Tip": {
+      "v": 1,
+      "t": "设为禁用，则不能将该块保存到预制件中，也不能从旧的预制件中放置该块。可以用来淘汰旧的块。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Flammability": {
+      "v": 1,
+      "t": "易燃性",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Flammability_Tip": {
+      "v": 1,
+      "t": "燃烧时，材料会向火中添加一定量的燃料，每受到的一点伤害都会对火产生影响",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FireResistance": {
+      "v": 1,
+      "t": "耐火性",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FireResistance_Tip": {
+      "v": 1,
+      "t": "高耐火性材料在低强度火灾中受到的损害较小（或根本不受损害）。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StoppingPower": {
+      "v": 1,
+      "t": "阻挡力",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StoppingPower_Tip": {
+      "v": 1,
+      "t": "方块在射弹穿过之前，能从单次命中承受的伤害量。（为负值时使用生命值）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LimitedStoppingPowerWarning": {
+      "v": 2,
+      "t": "超过此方块阻挡力的穿透性攻击会对其造成伤害并穿过。",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PoleAirgapWarning": {
+      "v": 1,
+      "t": "由于呈圆形，柱在与其他方块相连的区域附近无法提供足够的气隙来触发破甲/碎甲",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StoppingPower": {
+      "v": 1,
+      "t": "<i>阻挡力：</i><b>{0}</b><i>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ArmourForHeatAndHesh": {
+      "v": 1,
+      "t": "破甲和碎甲会像穿过装甲一样穿过此方块。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ArmourForHeatAndHesh": {
+      "v": 1,
+      "t": "对破甲和碎甲视为装甲？",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ArmourForHeatAndHesh_Tip": {
+      "v": 1,
+      "t": "破甲和碎甲会像穿过装甲一样穿过此方块，而不会消耗在它上面。适用于生命值很高的大型方块。结构性组件本来就被破甲和碎甲视为装甲。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MirrorSymmetry": {
+      "v": 1,
+      "t": "镜像对称：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MirrorSymmetry_Tip": {
+      "v": 1,
+      "t": "此方块在镜像中看起来相同的方向。建造镜像会旋转副本，使差异不可见。点击更改。仅在没有镜像替换时使用。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

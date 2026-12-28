@@ -1,0 +1,305 @@
+{
+  "Items": {
+    "Attribute_AlwaysRun": {
+      "v": 1,
+      "t": "Sempre rodar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AlwaysRun_tip": {
+      "v": 1,
+      "t": "Roda o ciclo em velocidade máxima, ignorando o acelerador. Serve para conferir a caminhada antes de pilotar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChannelName": {
+      "v": 1,
+      "t": "Nome do canal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChannelName_tip": {
+      "v": 1,
+      "t": "Nome deste ciclo de caminhada. Articulações e pés com o mesmo nome o seguem.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DeadZone": {
+      "v": 1,
+      "t": "Zona morta {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DeadZone_tip": {
+      "v": 1,
+      "t": "Entrada necessária antes que as pernas se movam. Evita que a máquina fique arrastando os pés quando o manche está quase centralizado.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FullStrideAt": {
+      "v": 1,
+      "t": "Passada completa a {0} da velocidade máxima",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FullStrideAt_tip": {
+      "v": 2,
+      "t": "A fração da velocidade máxima em que o andador atinge a passada e a cadência completas. Baixo chega lá quase de imediato, alto demora mais. Zero desativa o escalonamento. O gráfico mostra onde o andador está na curva.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Aderência em todos os pés {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "Empurrão ao longo do chão por newton de força para baixo, aproximadamente o máximo de g com que o andador pode acelerar. O botão de configuração o copia para todos os pés de fixação. Aumente se os pés escorregarem.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoldRideHeight": {
+      "v": 1,
+      "t": "Manter altura de rodagem",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoldRideHeight_tip": {
+      "v": 2,
+      "t": "As pernas neste canal mantêm o andador na altura de rodagem. A aba Marcha de cada perna define quanto ela ajuda.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegCount": {
+      "v": 1,
+      "t": "Pernas {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegCount_tip": {
+      "v": 2,
+      "t": "Quantas pernas este andador tem. Preenchido pelo botão de configuração.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LongestStride": {
+      "v": 1,
+      "t": "Passada mais longa {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LongestStride_tip": {
+      "v": 2,
+      "t": "Fração da passada medida usada em velocidade. Um é o alcance total da perna. Reduza se o andador tropeçar em si mesmo em velocidade.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pattern": {
+      "v": 1,
+      "t": "Padrão das pernas",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pattern_tip": {
+      "v": 1,
+      "t": "Como as pernas se distribuem ao longo do ciclo. Aplicado por 'Configurar a máquina inteira para andar'. Manual mantém as fases digitadas.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerBudget": {
+      "v": 1,
+      "t": "Energia para caminhar {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerBudget_tip": {
+      "v": 1,
+      "t": "Máximo de energia por segundo que todas as pernas juntas podem consumir. Dividida conforme a demanda; quando falta, todas as pernas desaceleram juntas. Zero significa sem limite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RideHeight": {
+      "v": 1,
+      "t": "Altura de rodagem {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RideHeight_tip": {
+      "v": 1,
+      "t": "Altura do centro de massa acima do chão. Mais alto supera terreno acidentado; mais baixo é mais estável.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShortestStride": {
+      "v": 1,
+      "t": "Passada mais curta {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShortestStride_tip": {
+      "v": 2,
+      "t": "Fração da passada usada a partir da parada. Segue a velocidade real, não o acelerador, então um andador preso contra uma parede mantém passos curtos. Defina igual a Passada mais longa para desativar isto.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowestCadence": {
+      "v": 1,
+      "t": "Cadência mais lenta {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowestCadence_tip": {
+      "v": 1,
+      "t": "Fração da taxa total do ciclo usada a partir da parada. Multiplica-se com Passada mais curta, então os dois baixos significam uma partida lenta. Girar no lugar não é escalonado. Defina como um para escalonar só a passada.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Speed": {
+      "v": 1,
+      "t": "Velocidade máxima {0} ciclos/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Speed_tip": {
+      "v": 2,
+      "t": "Ciclos de caminhada por segundo com o acelerador no máximo. Cada perna dá um passo por ciclo, então andadores grandes e lentos pedem um número baixo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandFraction": {
+      "v": 1,
+      "t": "Ficar de pé a {0} do alcance da perna",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandFraction_tip": {
+      "v": 2,
+      "t": "Altura em pé como fração do alcance da perna. Perto do alcance total não sobra espaço para dar passos, então o andador treme em cadência alta. Comece por volta de 0.75. Zero mantém a altura construída.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StrideRamp": {
+      "v": 1,
+      "t": "Passada cresce com o acelerador {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StrideRamp_tip": {
+      "v": 1,
+      "t": "Quanto os passos encurtam com o acelerador baixo. Zero mantém a passada completa em qualquer velocidade; um quase não dá passos até ser acelerado. Velocidade é passada vezes cadência, então isto deixa o acelerador baixo bem mais lento.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnAuthority": {
+      "v": 1,
+      "t": "Esterçar com as pernas {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnAuthority_tip": {
+      "v": 1,
+      "t": "Tamanho do passo para virar: um lado dá passos para frente e o outro para trás, então uma curva pura acontece no lugar. Baixo dá muitos passos pequenos e uma curva lenta; alto dá menos passos longos e uma curva rápida. Zero desativa o esterçamento pelas pernas.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke": {
+      "v": 1,
+      "t": "Movimento do quadril",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke_tip": {
+      "v": 1,
+      "t": "Como os quadris com os pés para os lados levam o pé para frente e para trás. Aplicado por 'Configurar a máquina inteira para andar'.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAcross": {
+      "v": 1,
+      "t": "Espaçamento entre os lados {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAcross_tip": {
+      "v": 1,
+      "t": "Quão separados no ciclo os dois lados dão o passo. 0.5 os deixa opostos, como andam insetos e centopeias. 0 mantém cada par junto, como andam os piolhos-de-cobra.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAlongASide": {
+      "v": 1,
+      "t": "Espaçamento ao longo de um lado {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAlongASide_tip": {
+      "v": 1,
+      "t": "Quanto depois da vizinha cada perna dá o passo, como fração do ciclo. 0.5 é o tripé de um inseto, 0.33 sua marcha tetrápode, valores pequenos uma onda lenta.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveRunsForwards": {
+      "v": 1,
+      "t": "Onda vai de trás para frente",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveRunsForwards_tip": {
+      "v": 1,
+      "t": "Ligado: cada lado dá os passos da perna traseira para frente, como insetos e piolhos-de-cobra. Desligado: da frente para trás, como centopeias.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandTallWhenStopped": {
+      "v": 1,
+      "t": "Ficar ereto ao parar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandTallWhenStopped_tip": {
+      "v": 1,
+      "t": "Estica as pernas quando o andador para. Elas dobram de novo quando ele parte.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandLowWhenStopped": {
+      "v": 1,
+      "t": "Abaixar-se ao parar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandLowWhenStopped_tip": {
+      "v": 1,
+      "t": "Dobra as pernas para abaixar o andador quando ele para. Elas se esticam de novo quando ele parte. Pressione o botão de configuração depois de ativar isto para que as articulações possam dobrar o suficiente.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PauseOnEachStep": {
+      "v": 1,
+      "t": "Pausa a cada passo {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PauseOnEachStep_tip": {
+      "v": 1,
+      "t": "Para uma caminhada pesada: cada pé desce suavemente, o andador se apoia nele e depois dá impulso. Zero é uma caminhada regular. Os pés precisam de aderência para parar o andador a cada passo; sem o suficiente, eles escorregam. Sem pausa nos passos laterais.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_On": {
+      "v": 1,
+      "t": "Acionador de marcha ligado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_On_tip": {
+      "v": 1,
+      "t": "Desligue para parar as pernas e ficar de pé, não importa o que os controles peçam. Uma protoboard pode alternar isto.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

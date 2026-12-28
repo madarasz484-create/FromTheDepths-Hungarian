@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Attribute_Circle": {
+      "v": 1,
+      "t": "Cirkla",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Circle_desc": {
+      "v": 1,
+      "t": "Cirkla runt fienden på ett givet avstånd",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll": {
+      "v": 2,
+      "t": "Max roll mot målet: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll_tip": {
+      "v": 1,
+      "t": "Minsta/största vinkel farkosten rollar för att vända sidan mot målet.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll": {
+      "v": 2,
+      "t": "Rolla mot målet inom azimut: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll_tip": {
+      "v": 1,
+      "t": "Rolla bara mot målet när girvinkeln är inom denna vinkel från vinkelrät. Att rolla in i svängar är inaktiverat inom detta intervall om rollen mot målet är > 0°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle": {
+      "v": 2,
+      "t": "Minsta närmandevinkel: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle_tip": {
+      "v": 2,
+      "t": "Håll alltid fienden minst i denna vinkel från fören när vi närmar oss. Hjälper till att undvika inkommande projektiler. Allt över 90° räknas som 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Höjdförskjutning för undanmanöver uppåt: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "När värdet inte är 0 rör sig fordonet uppåt med full effekt tills det når stridshöjden + detta värde, och växlar sedan till rörelse nedåt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Höjdförskjutning för undanmanöver nedåt: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "När värdet inte är 0 rör sig fordonet nedåt med full effekt tills det når stridshöjden + detta värde, och växlar sedan till rörelse uppåt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion": {
+      "v": 2,
+      "t": "Undanmanöver inom azimut: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion_tip": {
+      "v": 1,
+      "t": "Använd bara undanmanöver när vi är inom denna vinkel från att stå i 90° mot målet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferredSide": {
+      "v": 1,
+      "t": "Föredragen sida",
+      "s": 0,
+      "d": ""
+    },
+    "String_CircleAtDistance": {
+      "v": 1,
+      "t": "Cirkla på avstånd",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_IsNeeded": {
+      "v": 2,
+      "t": "<<Höjdkontroll>> krävs för att använda undanmanöversystemet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle": {
+      "v": 1,
+      "t": "Största reträttvinkel: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle_tip": {
+      "v": 2,
+      "t": "När avståndet ökas igen, vänd aldrig längre än så här från målet. 90° ökar inte avståndet alls och 180° flyr rakt bort. 0 använder minsta närmandevinkeln. Andra värden under 90° räknas som 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift": {
+      "v": 1,
+      "t": "Byt sida när skrovets tyngdpunkt ligger mer än {0}m åt ena sidan",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift_tip": {
+      "v": 1,
+      "t": "En sida som förlorar block blir lättare, så tyngdpunkten flyttar sig bort från den. Bortom detta avstånd vänder fordonet sin andra sida mot fienden för att sprida skadan. 0 är av. Används inte när bara en sida är tillåten. Delkonstruktioner räknas inte.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

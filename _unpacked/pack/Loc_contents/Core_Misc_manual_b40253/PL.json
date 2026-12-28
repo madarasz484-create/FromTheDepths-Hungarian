@@ -1,0 +1,137 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Jak używać kontrolera złożonego.",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Kontroler złożony",
+      "s": 0,
+      "d": ""
+    },
+    "7ed34ce2-16d5-4a93-901e-0f0cc9327c97_header": {
+      "v": 1,
+      "t": "Kontroler złożony",
+      "s": 0,
+      "d": ""
+    },
+    "7ed34ce2-16d5-4a93-901e-0f0cc9327c97_paragraph": {
+      "v": 1,
+      "t": "Komponent <<kontroler złożony>> czeka na naciśnięcia klawiszy [T], [G], [Y], [H], [U], [J], [I], [K], [O], [L], [Up Arrow] [Down Arrow], [Left Arrow] i [Right Arrow] i używa ich do sterowania <<sterowalnymi komponentami>> zgodnie z tym, jak gracz skonfigurował <<wejścia>> tych <<sterowalnych komponentów>>",
+      "s": 0,
+      "d": ""
+    },
+    "a0423dff-d336-4816-be49-f96cbc53256e_header": {
+      "v": 1,
+      "t": "Sterowalne komponenty",
+      "s": 0,
+      "d": ""
+    },
+    "a0423dff-d336-4816-be49-f96cbc53256e_paragraph": {
+      "v": 1,
+      "t": "Istnieje wiele <<sterowalnych komponentów>>, m.in. śruby, stery, silniki odrzutowe, silniki jonowe, pompy powietrza, wyrzutniki balonów i bloki obrotowe. Każdy można skonfigurować tak, by odbierał wejścia od <<gracza>> przez <<kontroler złożony>>",
+      "s": 0,
+      "d": ""
+    },
+    "98a8f49a-e8bc-4e8f-8275-6af478b3c1d2_header": {
+      "v": 1,
+      "t": "Wejścia sterowalnych komponentów",
+      "s": 0,
+      "d": ""
+    },
+    "60a8898a-577a-4f8c-a0b3-69ae0d43f1cb_header": {
+      "v": 1,
+      "t": "Bodziec dodatni",
+      "s": 0,
+      "d": ""
+    },
+    "60a8898a-577a-4f8c-a0b3-69ae0d43f1cb_paragraph": {
+      "v": 1,
+      "t": "<<Bodziec dodatni>> wypuści balon, zwiększy wypór pompy powietrza lub uruchomi śrubę do przodu",
+      "s": 0,
+      "d": ""
+    },
+    "a286e7b5-bdb8-45f0-b943-b1ec09893f83_header": {
+      "v": 1,
+      "t": "Bodziec ujemny",
+      "s": 0,
+      "d": ""
+    },
+    "a286e7b5-bdb8-45f0-b943-b1ec09893f83_paragraph": {
+      "v": 1,
+      "t": "<<Bodziec ujemny>> odetnie balon, zmniejszy wypór pompy powietrza lub uruchomi śrubę do tyłu",
+      "s": 0,
+      "d": ""
+    },
+    "165cd058-881a-4731-95d6-ea2e1e52715e_header": {
+      "v": 1,
+      "t": "Zmienny bodziec analogowy",
+      "s": 0,
+      "d": ""
+    },
+    "496510fd-1a92-45c2-acd4-23f2757f122e_header": {
+      "v": 1,
+      "t": "Zmienny bodziec analogowy",
+      "s": 0,
+      "d": ""
+    },
+    "496510fd-1a92-45c2-acd4-23f2757f122e_paragraph": {
+      "v": 1,
+      "t": "<<Zmienny bodziec analogowy>> można uzyskać, używając komponentu <<blok utrzymania napędu>> z <<kontrolerem złożonym>>. Pozwala to na przykład silnikom odrzutowym pod spodem statku kosmicznego płynnie zwiększać i zmniejszać ciąg, aby utrzymać wysokość",
+      "s": 0,
+      "d": ""
+    },
+    "016f9349-9d7b-4d8e-a3c5-0f7c13721dff_header": {
+      "v": 1,
+      "t": "Napęd główny, pomocniczy, trzeciorzędny",
+      "s": 0,
+      "d": ""
+    },
+    "016f9349-9d7b-4d8e-a3c5-0f7c13721dff_paragraph": {
+      "v": 1,
+      "t": "<<Zmienny bodziec analogowy>> uzyskuje się, podłączając <<sterowalne komponenty>> do <<wejścia>> napędu <<głównego>>, <<pomocniczego>> lub <<trzeciorzędnego>>. Te napędy mogą płynnie zmieniać się w zakresie od -5 do 5.",
+      "s": 0,
+      "d": ""
+    },
+    "cc0951f2-1f62-4115-81b7-1a0b531180eb_header": {
+      "v": 1,
+      "t": "Zmiana napędu głównego, pomocniczego i trzeciorzędnego",
+      "s": 0,
+      "d": ""
+    },
+    "cc0951f2-1f62-4115-81b7-1a0b531180eb_paragraph": {
+      "v": 1,
+      "t": "Napędami <<głównym>>, <<pomocniczym>> i <<trzeciorzędnym>> steruje się <<blokiem utrzymania napędu>>. Każdy <<blok utrzymania napędu>> można ustawić na sterowanie jednym z napędów. <<Blok utrzymania napędu>> używa <<wejść>> <<kontrolera złożonego>> do zmiany sterowanego napędu.",
+      "s": 0,
+      "d": ""
+    },
+    "29408c95-478a-4e63-8da7-6e8f1e9ea636_header": {
+      "v": 1,
+      "t": "Przykład",
+      "s": 0,
+      "d": ""
+    },
+    "29408c95-478a-4e63-8da7-6e8f1e9ea636_paragraph": {
+      "v": 1,
+      "t": "Umieść <<kontroler złożony>>, <<blok utrzymania napędu>> i <<silnik odrzutowy>> skierowany w górę. Ustaw <<wejście>> <<bloku utrzymania napędu>> na [Up Arrow] dla <<bodźca dodatniego>> i [Down Arrow] dla <<bodźca ujemnego>>. Ustaw <<blok utrzymania napędu>> na sterowanie <<napędem głównym>>. Naciśnięcie [Up arrow] zwiększy teraz <<napęd główny>> dzięki <<bodźcowi dodatniemu>> dla <<bloku utrzymania napędu>>, a naciśnięcie [Down Arrow] zmniejszy <<napęd główny>> dzięki <<bodźcowi ujemnemu>> dla <<bloku utrzymania napędu>>. Ustaw <<silnik odrzutowy>> tak, by otrzymywał <<bodziec dodatni>> z <<napędu głównego>>. Masz teraz <<płynną analogową>> kontrolę nad ciągiem silnika skierowanego w górę.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systemy",
+      "s": 0,
+      "d": ""
+    },
+    "98a8f49a-e8bc-4e8f-8275-6af478b3c1d2_paragraph": {
+      "v": 1,
+      "t": "Naciśnij [Q] na <<sterowalnym komponencie>>, aby otworzyć menu wyboru <<wejść>>. Kliknij przyciski, które chcesz powiązać ze <<sterowalnym komponentem>>. <color=green>ZIELONE</color> <<wejście>> oznacza, że po jego naciśnięciu zostanie zastosowany <<bodziec dodatni>>, a <color=red>CZERWONE</color> <<wejście>> – że po naciśnięciu tego <<wejścia>> zostanie zastosowany <<bodziec ujemny>>.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

@@ -1,0 +1,395 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Lär dig bygga sensorsystem för AI",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Upptäckt",
+      "s": 0,
+      "d": ""
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_extraNote": {
+      "v": 1,
+      "t": "Sensorer behöver en centraldator för att fungera, men alla upptäckter som görs av alla centraldatorer på ett fordon delas av alla centraldatorer på fordonet. Om du använder flera centraldatorer behöver du alltså inte flera dubbla uppsättningar sensorer.",
+      "s": 0,
+      "d": ""
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_description": {
+      "v": 1,
+      "t": "Sensorsystem är AI-komponenter och kräver en AI-anslutning för att fungera ... så vi börjar med att placera AI-centraldatorn som alla våra sensorer ska höra till.",
+      "s": 0,
+      "d": ""
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_extraNote": {
+      "v": 1,
+      "t": "Generellt vill ett fartyg ha sensorer riktade åt alla håll, med en del utrustning ovanför vattnet (radar, IR, synligt ljus, laser) och en del under vattnet (sonar).",
+      "s": 0,
+      "d": ""
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_description": {
+      "v": 1,
+      "t": "Vi ansluter all vår utrustning fysiskt, vilket hjälper oss att vara mer dolda (trådlösa signaler kan upptäckas av fienden!).",
+      "s": 0,
+      "d": ""
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_extraNote": {
+      "v": 2,
+      "t": "Komponenter med brett bevakningsområde (som den här 360-gradersradarn) har sämre noggrannhet än de med smalare bevakningsområde (som 90-gradersutrustning och ”målföljare”).",
+      "s": 0,
+      "d": ""
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_description": {
+      "v": 1,
+      "t": "Vi börjar med att lägga till en 360-graders spaningsradar som tack vare sin placering kan se mål ovanför vattnet framåt, bakåt, åt vänster, åt höger och uppåt. Den har inte särskilt lång räckvidd, men den fungerar i de flesta situationer och kräver bara en komponent.",
+      "s": 0,
+      "d": ""
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_extraNote": {
+      "v": 1,
+      "t": "Kameror för synligt ljus kan upptäckas av fiendens retroreflexsensorer, så de är mindre dolda än IR-kameror.",
+      "s": 0,
+      "d": ""
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_description": {
+      "v": 1,
+      "t": "Kameror har fantastisk ”bäringsnoggrannhet” (mycket bättre än radar). De har mycket dålig ”avståndsnoggrannhet” (till skillnad från radarn). De upptäcker också alla slags mål ovanför vattnet på mycket långa avstånd. Vi lägger till tre 90-graderskameror ... en åt vänster, en åt höger och en framåt.",
+      "s": 0,
+      "d": ""
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_extraNote": {
+      "v": 1,
+      "t": "Fiendens ubåtar använder troligen också aktiv sonar, så vi skulle kunna placera en passiv sonar i stället för en aktiv och upptäcka deras ”pingar”.",
+      "s": 0,
+      "d": ""
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_description": {
+      "v": 1,
+      "t": "Just nu har vi inget som kan upptäcka en ubåt. Vi lägger till en aktiv 360-graderssonar och en 90-graderssonar som tittar framåt.",
+      "s": 0,
+      "d": ""
+    },
+    "faeb569e-73ba-4fc0-a53d-00229e23f3f9_description": {
+      "v": 1,
+      "t": "Koincidensavståndsmätare är ett utmärkt alternativ till kameror för synligt ljus, eftersom de ger utmärkta uppskattningar av både avstånd och bäring. Vi byter ut några av våra 90-graderskameror mot koincidensavståndsmätare. ",
+      "s": 0,
+      "d": ""
+    },
+    "95484186-358e-497b-b481-effeabd7a788_extraNote": {
+      "v": 1,
+      "t": "Alla målföljare kan se åt alla håll (de sitter kardanupphängda och kan vrida sig). Målföljare behöver dock fri sikt till målet för att kunna följa det.",
+      "s": 0,
+      "d": ""
+    },
+    "95484186-358e-497b-b481-effeabd7a788_description": {
+      "v": 1,
+      "t": "Det finns målföljare för radar, laseravståndsmätning, IR och synligt ljus. Målföljare KAN INTE upptäcka nya mål, men varje målföljare kan få i uppdrag att följa ETT befintligt mål och ger då upptäckter av mycket hög kvalitet på just det målet.",
+      "s": 0,
+      "d": ""
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_extraNote": {
+      "v": 1,
+      "t": "Om du inte har tillräckligt med processorkraft går upptäcktstakten för all din utrustning ned. Den stannar aldrig helt, eftersom centraldatorn automatiskt ger två enheter processorkraft.",
+      "s": 0,
+      "d": ""
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_description": {
+      "v": 1,
+      "t": "All den här sensorutrustningen kräver mycket processorkraft. Vi lägger till allmänna processorkort för att få det. Varje sensor kräver olika mycket processorkraft.",
+      "s": 0,
+      "d": ""
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_name": {
+      "v": 1,
+      "t": "Centraldatorn",
+      "s": 0,
+      "d": ""
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_name": {
+      "v": 1,
+      "t": "Anslutningar",
+      "s": 0,
+      "d": ""
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_name": {
+      "v": 1,
+      "t": "Spaningsradar",
+      "s": 0,
+      "d": ""
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_name": {
+      "v": 1,
+      "t": "Kameror",
+      "s": 0,
+      "d": ""
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_name": {
+      "v": 1,
+      "t": "Sonarer",
+      "s": 0,
+      "d": ""
+    },
+    "faeb569e-73ba-4fc0-a53d-00229e23f3f9_name": {
+      "v": 1,
+      "t": "Avståndsmätare",
+      "s": 0,
+      "d": ""
+    },
+    "95484186-358e-497b-b481-effeabd7a788_name": {
+      "v": 1,
+      "t": "Målföljare",
+      "s": 0,
+      "d": ""
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_name": {
+      "v": 1,
+      "t": "Allmänna processorkort",
+      "s": 0,
+      "d": ""
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_name": {
+      "v": 1,
+      "t": "Översikt",
+      "s": 0,
+      "d": ""
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_extraNote": {
+      "v": 1,
+      "t": "Som standard har de inbyggda världarna en automatisk upptäcktsnoggrannhet på 0,1, vilket betyder att AI:n aldrig är helt blind för fiender. Nya spelare som vill bygga och testa utan att behöva sensorer kan justera reglaget ”automatisk upptäcktsnoggrannhet” under fliken Konfiguration i menyn Alternativ.",
+      "s": 0,
+      "d": ""
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_description": {
+      "v": 1,
+      "t": "Upptäckt är nödvändigt för att AI-designer ska kunna sikta noggrant på fiender. Det finns flera block för detta, alla med sina för- och nackdelar. De flesta kräver fri sikt för att fungera, och alla måste på något sätt vara anslutna till AI:n. Den här guiden går igenom grunderna i systemet som helhet.",
+      "s": 0,
+      "d": ""
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_name": {
+      "v": 1,
+      "t": "Allmänt processorkort",
+      "s": 0,
+      "d": ""
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_extraNote": {
+      "v": 1,
+      "t": "Som referens använder de flesta sensorer 1-3 enheter processorkraft. Otillräcklig processorkraft sänker upptäcktstakten, vilket leder till sämre noggrannhet. ",
+      "s": 0,
+      "d": ""
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_description": {
+      "v": 1,
+      "t": "All upptäckt bygger på ”allmän processorkraft”, förkortat GPPP. Allmänna processorkort ökar detta värde med 1 per kort och är nödvändiga för att ha tillräckligt med sensorer på en farkost. De ansluts till AI-systemet främst via anslutningsblock. Designer med många sensorkomponenter behöver mycket processorkraft, så avsätt gott om plats för dem.",
+      "s": 0,
+      "d": ""
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_name": {
+      "v": 1,
+      "t": "Kamera för synligt ljus",
+      "s": 0,
+      "d": ""
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_extraNote": {
+      "v": 1,
+      "t": "De flesta aktiva sensorsystem finns i två varianter: en som bara ser framåt (90 grader) och en som ser runt om sig (360 grader). Den förra har ett begränsat synfält, men använder mindre processorkraft och ger noggrannare värden.",
+      "s": 0,
+      "d": ""
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_description": {
+      "v": 1,
+      "t": "Det finns två typer av upptäckt: ”aktiv” och ”passiv”. Vi går först igenom de aktiva sensorsystemen som aktivt söker efter mål, och börjar med kameran för synligt ljus. Den är den mest allsidiga sensorkomponenten och kan upptäcka farkoster på och ovanför vattnet utifrån deras yta och orientering, men kan inte se under vattnet. Den ger utmärkt noggrannhet i vinkelbäring men dåliga avståndsuppskattningar. Kameror för synligt ljus fungerar sämre på natten, och rök kan också försämra dem.\n\nKameror för synligt ljus kräver fri sikt, men kan ändå se genom glas, ventiler och räcken, så att de kan skyddas bättre. De måste vara ovanför vattnet för att fungera.\n\nVisuell upptäckt aktiverar alternativet ”sikta på blockkluster” på kortet för val av siktpunkt.",
+      "s": 0,
+      "d": ""
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_name": {
+      "v": 1,
+      "t": "Aktiv radar",
+      "s": 0,
+      "d": ""
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_extraNote": {
+      "v": 1,
+      "t": "Till skillnad från kameror för synligt ljus kan radarn inte se genom glas, ventiler eller räcken. Den måste vara ovanför vattnet för att fungera.",
+      "s": 0,
+      "d": ""
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_description": {
+      "v": 1,
+      "t": "Den aktiva radarn är en annan vanlig form av upptäckt. Precis som kameran för synligt ljus kan den upptäcka farkoster på och ovanför vattnet utifrån deras yta, men inte under vattnet. Däremot ger den mycket bättre avståndsnoggrannhet på bekostnad av lite noggrannhet i vinkelbäring. Den aktiva radarn är en utmärkt allsidig sensor eftersom den inte påverkas av dygnets växlingar, men farkoster med remsutkastare kan inte följas noggrant av en radar, och vissa material, som legering, är svårare att upptäcka.\n\nRadarupptäckt aktiverar alternativet ”sikta på blockkluster” på kortet för val av siktpunkt.",
+      "s": 0,
+      "d": ""
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_name": {
+      "v": 1,
+      "t": "IR-kamera",
+      "s": 0,
+      "d": ""
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_extraNote": {
+      "v": 1,
+      "t": "Till skillnad från kameror för synligt ljus kan IR-kameran inte se genom glas, ventiler eller räcken. Den måste vara ovanför vattnet för att fungera.",
+      "s": 0,
+      "d": ""
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_description": {
+      "v": 1,
+      "t": "IR-kameran är utmärkt för att upptäcka farkoster med heta block, som jetmotorer. Det gör den mycket bättre på att se de flesta små flygplan än andra aktiva sensorer, men farkoster som knappt använder motorer, som segelfartyg, kan undgå att ses av en IR-kamera. Den liknar kameror för synligt ljus när det gäller noggrannhet i vinkel och avstånd.\n\nIR-upptäckt aktiverar alternativet ”sikta på heta block” på kortet för val av siktpunkt.",
+      "s": 0,
+      "d": ""
+    },
+    "bd0aa0e6-5787-4de5-bd66-6e6c5b3d1cde_name": {
+      "v": 1,
+      "t": "Aktiv sonar",
+      "s": 0,
+      "d": ""
+    },
+    "bd0aa0e6-5787-4de5-bd66-6e6c5b3d1cde_description": {
+      "v": 1,
+      "t": "Den aktiva sonaren använder ljudpulser för att upptäcka farkoster under vattnet, som ubåtar, och är en av få former av upptäckt som fungerar under vattnet. Den har utmärkt noggrannhet i både vinkel och avstånd och ser större farkoster med grova metallytor bättre. Den kräver fri sikt och måste vara under vattnet för att fungera.\n\nSonarupptäckt aktiverar alternativet ”sikta på blockkluster” på kortet för val av siktpunkt.",
+      "s": 0,
+      "d": ""
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_name": {
+      "v": 1,
+      "t": "Avståndsmätare",
+      "s": 0,
+      "d": ""
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_extraNote": {
+      "v": 1,
+      "t": "Avståndsmätaren finns både i en enkel och en pansrad variant. Den enkla har fler anslutningspunkter för andra block, medan den pansrade är tåligare och dyrare.",
+      "s": 0,
+      "d": ""
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_description": {
+      "v": 1,
+      "t": "Avståndsmätaren är ett stort sensorblock med kameror för synligt ljus i ändarna. Den har enastående noggrannhet i vinkel och avstånd, som blir ännu bättre med de bredare varianterna. På grund av sin form och att den bara ser framåt monteras den ofta på kanontorn. Precis som kameror för synligt ljus kräver den fri sikt, men kan se genom glas, ventiler och räcken. Bara avståndsmätarens ändar, där kamerorna sitter, behöver fri sikt.\n\nEftersom avståndsmätaren fungerar ungefär som kameran för synligt ljus är den sämre på natten och störs av rök. Den fungerar inte under vattnet.",
+      "s": 0,
+      "d": ""
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_name": {
+      "v": 1,
+      "t": "Målföljare",
+      "s": 0,
+      "d": ""
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_extraNote": {
+      "v": 1,
+      "t": "Ingen av målföljarna fungerar under vattnet.",
+      "s": 0,
+      "d": ""
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_description": {
+      "v": 1,
+      "t": "Målföljare förlitar sig på andra sensorer för att hitta mål, och följer sedan dessa mål och ger noggranna upptäcktsvärden på dem. Det finns flera typer av målföljare baserade på andra aktiva sensorsystem, alla med sina för- och nackdelar.\n\nDen enda målföljaren som saknar en aktiv motsvarighet är laseravståndsmätaren med målföljning, som använder en laser för att följa ett upptäckt mål. Den kan se genom glas, ventiler och räcken, precis som kameror för synligt ljus. Eftersom den använder en laser störs den av rök.",
+      "s": 0,
+      "d": ""
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_name": {
+      "v": 1,
+      "t": "Hållare för radar-/sonarboj",
+      "s": 0,
+      "d": ""
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_extraNote": {
+      "v": 1,
+      "t": "En farkost kan bara sätta ut lika många missilbojar som den har bojhållare. Om du bara har en hållare för radarbojar kan du bara avfyra en missil med radarboj åt gången.",
+      "s": 0,
+      "d": ""
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_description": {
+      "v": 1,
+      "t": "Den sista formen av aktiv upptäckt är radar- och sonarbojar. De gör det möjligt att använda radar-/sonarbojmoduler på missiler, som är utsättbara sensorer. Till exempel kan en ubåt, som normalt inte kan upptäcka flygplan eftersom bara sonar fungerar under vattnet, sätta ut en radarboj som flyter upp till ytan och fungerar som en radar, så att ubåten kan upptäcka flygplanet. Det fungerar också åt andra hållet: flygplan kan sätta ut sonarbojar för att upptäcka ubåtar.",
+      "s": 0,
+      "d": ""
+    },
+    "9838eb61-3094-45c1-852f-f1e5eaede4d7_name": {
+      "v": 1,
+      "t": "Retroreflexsensor",
+      "s": 0,
+      "d": ""
+    },
+    "9838eb61-3094-45c1-852f-f1e5eaede4d7_description": {
+      "v": 1,
+      "t": "Nu när de aktiva sensorsystemen är genomgångna går vi vidare till de passiva typerna, som arbetar mer dolt och hittar fiender utifrån deras egen utrustning och beteende.\n\nRetroreflexsensorn använder en osynlig laser för att lokalisera fiendens optiska komponenter, som kameror för synligt ljus (men inte IR-kameror), och ger upptäckter av dessa farkoster med god noggrannhet. Fienden kan inte se lasern, så du kan upptäcka en farkost i smyg så länge sensorn ser dess kameror. Retroreflexsystemet fungerar till och med genom glas, ventiler och räcken, men inte under vattnet.",
+      "s": 0,
+      "d": ""
+    },
+    "0b69e50a-bd0e-45df-890e-2531ee3040c4_name": {
+      "v": 1,
+      "t": "Passiv radar",
+      "s": 0,
+      "d": ""
+    },
+    "0b69e50a-bd0e-45df-890e-2531ee3040c4_description": {
+      "v": 1,
+      "t": "Den passiva radarn lyssnar efter fiendens aktiva radarer och ger upptäckter av dessa farkoster med ganska god total noggrannhet. Den upptäcker också effektivt missiler med radarmålsökare och radarbojar som försvarssystemen kan förstöra, vilket gör den till ett utmärkt val för stora farkoster som ofta blir mål för radarmissiler. Den ser runt hela sig själv, så länge den har fri sikt och är ovanför vattnet.",
+      "s": 0,
+      "d": ""
+    },
+    "b79a37ad-d905-4fb8-bb00-800c07261986_name": {
+      "v": 1,
+      "t": "Passiv sonar",
+      "s": 0,
+      "d": ""
+    },
+    "b79a37ad-d905-4fb8-bb00-800c07261986_description": {
+      "v": 1,
+      "t": "Den passiva sonaren lyssnar efter ljud under vattnet, som fientliga aktiva sonarer, propellrar och motorer, och ger upptäckter av dessa farkoster med god total noggrannhet. Den upptäcker också effektivt sonarstyrda torpeder och sonarbojar som försvarssystemen kan förstöra. Den ser runt hela sig själv, så länge den har fri sikt och är under vattnet.",
+      "s": 0,
+      "d": ""
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_name": {
+      "v": 1,
+      "t": "Trådlös avlyssnare",
+      "s": 0,
+      "d": ""
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_extraNote": {
+      "v": 1,
+      "t": "Den trådlösa avlyssnaren kräver inte fri sikt och fungerar både ovanför och under vattnet, vilket gör den utmärkt att placera nära AI-centraldatorn på de flesta farkoster som en sista utväg för upptäckt.",
+      "s": 0,
+      "d": ""
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_description": {
+      "v": 1,
+      "t": "Den sista av de passiva typerna av upptäckt är den trådlösa avlyssnaren. Den lyssnar efter trådlösa sändningar från fiendens farkoster för att upptäcka dem. Det gäller kommunikation med AI-sändare/-mottagare, sändare mellan fordon (förklaras härnäst) och sonar-/radarbojar. Ju större avstånd och ju fler trådlösa aktiviteter som sänds ut, desto bättre kan avlyssnaren följa dem. Dess noggrannhet i vinkel och avstånd är dock ganska dålig, så andra sensorer, som målföljare, behövs för att förbättra värdena.",
+      "s": 0,
+      "d": ""
+    },
+    "1ee27a9e-46b8-4584-bfaf-11c65d2b672b_name": {
+      "v": 1,
+      "t": "Sändare mellan fordon",
+      "s": 0,
+      "d": ""
+    },
+    "1ee27a9e-46b8-4584-bfaf-11c65d2b672b_description": {
+      "v": 1,
+      "t": "Med alla passiva och aktiva former av upptäckt genomgångna finns det fortfarande ett nischblock för sensorsystem: sändaren mellan fordon. En farkost med den här sändaren delar sina upptäcktsdata med allierade farkoster, så vissa designer kan fungera helt utan egna sensorer så länge andra farkoster skickar upptäcktsinformation till dem. Om du använder sändaren kan dock en fiende med trådlös avlyssnare automatiskt upptäcka dig. ECM-signalstörare kan också störa sändaren så att den inte fungerar alls.",
+      "s": 0,
+      "d": ""
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_name": {
+      "v": 1,
+      "t": "Avancerat gränssnitt/parametrar",
+      "s": 0,
+      "d": ""
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_extraNote": {
+      "v": 1,
+      "t": "Om den automatiska upptäckten är inställd på 1 i spelkonfigurationen är det här gränssnittet inaktiverat.",
+      "s": 0,
+      "d": ""
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_description": {
+      "v": 1,
+      "t": "Den här sista sidan går igenom avancerad information om sensorgränssnittet. Tryck 'Q' på ett sensorblock för att öppna en meny där du ser hur bra varje sensorblock ser den valda fienden, och där du också kan justera vissa parametrar, som medelvärdestider för hastighet, bäring och avstånd, för att finjustera hur AI:n siktar utifrån upptäckterna. Standardvärdena fungerar oftast bra, så vi rekommenderar inte att du ändrar inställningarna förrän du har god erfarenhet av hur upptäckt fungerar i sin helhet.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

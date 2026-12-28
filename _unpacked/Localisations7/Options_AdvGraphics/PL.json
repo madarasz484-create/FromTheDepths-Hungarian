@@ -1,0 +1,533 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "Grafika",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Zmień opcje graficzne",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoWaterReflections": {
+      "v": 1,
+      "t": "Brak odbić w wodzie",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoWaterReflections_Tip": {
+      "v": 1,
+      "t": "Wyłącza odbicia w wodzie, aby poprawić wydajność",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ScreenSpaceWaterReflections": {
+      "v": 1,
+      "t": "Odbicia w wodzie w przestrzeni ekranu",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ScreenSpaceWaterReflections_Tip": {
+      "v": 1,
+      "t": "Używa SSR do odbić w wodzie. Wyglądają spójnie na okrętach, ale słabo odbijają niebo i ląd.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_PlanarWaterReflections": {
+      "v": 1,
+      "t": "Odbicia planarne na  wodzie",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_PlanarWaterReflections_Tip": {
+      "v": 1,
+      "t": "Używa odbić planarnych dla wody. Są dość wymagające graficznie.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_GPUWaterOptions": {
+      "v": 1,
+      "t": "Opcje wody GPU",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderShoreFoam": {
+      "v": 1,
+      "t": "Renderuj pianę przybrzeżną",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderShoreFoam_Tip": {
+      "v": 1,
+      "t": "Renderuje fale rozbijające się na płyciznach przy brzegu",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_VertexDensityFactor_Tip": {
+      "v": 1,
+      "t": "Zmniejsza lub zwiększa liczbę wierzchołków wody. Niższe wartości dają wyższą wydajność. Utrzymuj tę wartość jak najniżej.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ClarityFactor_Tip": {
+      "v": 1,
+      "t": "Zmienia zasięg widzenia przez wodę.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_BloomOptions": {
+      "v": 1,
+      "t": "Opcje poświaty",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomIntensityFactor_Tip": {
+      "v": 1,
+      "t": "Zmniejsza lub zwiększa intensywność poświaty",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomThresholdFactor_Tip": {
+      "v": 1,
+      "t": "Zmniejsza lub zwiększa próg poświaty. Światło poniżej progu nie będzie emitować poświaty.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoReflectionProbe": {
+      "v": 1,
+      "t": "Brak sondy odbić",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoReflectionProbe_Tip": {
+      "v": 1,
+      "t": "Całkowicie wyłącza sondę odbić – w błyszczących blokach nie będzie widać odbić otoczenia.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_InfreqProbeUpdates": {
+      "v": 2,
+      "t": "Rzadkie aktualizacje sondy odbić",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_InfreqProbeUpdates_Tip": {
+      "v": 1,
+      "t": "Odbicia w błyszczących blokach będą rzadko aktualizowane i będzie w nich widać tylko otoczenie, bez innych części pojazdu",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullReflectionProbe": {
+      "v": 1,
+      "t": "Pełna sonda odbić",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullReflectionProbe_Tip": {
+      "v": 2,
+      "t": "Sonda odbić sprawi, że błyszczące bloki będą odbijać otoczenie. Jest to wymagające graficznie.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Advanced": {
+      "v": 1,
+      "t": "Opcje zaawansowane",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableAmbientOcc": {
+      "v": 1,
+      "t": "Włącz okluzję otoczenia",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableAmbientOcc_Tip": {
+      "v": 1,
+      "t": "Włącza okluzję otoczenia",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableBloom": {
+      "v": 1,
+      "t": "Włącz poświatę",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableBloom_Tip": {
+      "v": 1,
+      "t": "Włącza poświatę",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ExtraShadows": {
+      "v": 1,
+      "t": "Włącz dodatkowe źródła cieni",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ExtraShadows_Tip": {
+      "v": 1,
+      "t": "Czy światła pojazdów mają rzucać cienie?",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_CannotChangeOceanInMP": {
+      "v": 1,
+      "t": "W grze wieloosobowej nie można zmienić typu oceanu. Wszyscy podłączeni gracze używają tego samego typu wody co host.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableGPUOcean": {
+      "v": 1,
+      "t": "Włącz ocean GPU",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableGPUOcean_Tip": {
+      "v": 1,
+      "t": "Wyłącz, aby wymusić użycie oceanu sprzed wersji 2.2.0. Bardziej obciąża CPU, a mniej GPU. Zwykle lepiej sprawdza się na słabszych komputerach. Nie ma odbić i nie może tworzyć dużych fal.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePBR": {
+      "v": 1,
+      "t": "Włącz shadery PBR",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePBR_Tip": {
+      "v": 2,
+      "t": "Wyłączenie tej opcji cofa shadery bloków pojazdów do średniowiecza. Nie rób tego, chyba że twój komputer to ziemniak albo lubisz dodawać do pojazdów 100 tys. bloków.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePostProcessing": {
+      "v": 1,
+      "t": "Włącz postprocessing kolorów",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePostProcessing_Tip": {
+      "v": 1,
+      "t": "Włącza metodę postprocessingu wzmacniającą kolory",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HeadTorch": {
+      "v": 1,
+      "t": "Włącz latarkę czołową",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HeadTorch_Tip": {
+      "v": 1,
+      "t": "Włącza „latarkę czołową” zamocowaną na kamerze. Opcję można w każdej chwili przełączyć domyślnym skrótem shift+L",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ReflectionIntensityFactor_Tip": {
+      "v": 2,
+      "t": "Zmniejsza lub zwiększa intensywność odbić. ",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_AmbientIntensityFactor_Tip": {
+      "v": 2,
+      "t": "Zmniejsza lub zwiększa jasność oświetlenia otoczenia. ",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SunIntensityFactor_Tip": {
+      "v": 2,
+      "t": "Zmniejsza lub zwiększa jasność światła słonecznego. ",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Resolutions": {
+      "v": 1,
+      "t": "Rozdzielczości",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Resolution": {
+      "v": 1,
+      "t": "{0} x {1} @ {2} Hz",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Resolution_Tip": {
+      "v": 1,
+      "t": "Wybierz rozdzielczość {0} x {1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_SwitchRes": {
+      "v": 1,
+      "t": "Zmień z {0}x{1} na {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ToggleFullscreen": {
+      "v": 1,
+      "t": "Przełącz <<pełny ekran>>",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ToggleFullscreen_Tip": {
+      "v": 1,
+      "t": "Włącza pełny ekran",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ToggleFullscreen_Desc": {
+      "v": 1,
+      "t": "Włącza i wyłącza pełny ekran",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fullscreen": {
+      "v": 1,
+      "t": "pełny ekran",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Presets": {
+      "v": 1,
+      "t": "Ustawienia wstępne",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_BoostPerformance": {
+      "v": 1,
+      "t": "Zwiększ wydajność",
+      "s": 0,
+      "d": ""
+    },
+    "Prset_BoostPerformance_Tip": {
+      "v": 1,
+      "t": "Mocno upraszcza grafikę dla starego sprzętu lub bardzo złożonych konstrukcji / bitew",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Simple": {
+      "v": 1,
+      "t": "Prosta",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Simple_Tip": {
+      "v": 1,
+      "t": "Upraszcza grafikę, aby umożliwić większe konstrukcje / bitwy.",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Mid": {
+      "v": 1,
+      "t": "Średnia",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Mid_Tip": {
+      "v": 2,
+      "t": "Dodaje nieco efektów wizualnych",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Max": {
+      "v": 1,
+      "t": "Maksymalna jakość",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Max_Tip": {
+      "v": 1,
+      "t": "Używa wszystkich opcji graficznych – liczba klatek na sekundę spadnie.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Quality": {
+      "v": 1,
+      "t": "Opcje jakości",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HalfRes": {
+      "v": 1,
+      "t": "Połowa rozdzielczości tekstur",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HalfRes_Tip": {
+      "v": 1,
+      "t": "Najprostsza opcja graficzna. Używa połowy rozdzielczości tekstur",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Simple": {
+      "v": 1,
+      "t": "Prosta",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Simple_Tip": {
+      "v": 1,
+      "t": "Proste ustawienia, ale pełna rozdzielczość tekstur",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Full": {
+      "v": 1,
+      "t": "Pełna",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Full_Tip": {
+      "v": 1,
+      "t": "Pełne ustawienia... ale bez cieni",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullShadows": {
+      "v": 1,
+      "t": "Pełna z cieniami",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullShadows_Tip": {
+      "v": 1,
+      "t": "Pełne ustawienia... i z cieniami",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_VertexDensityFactor": {
+      "v": 1,
+      "t": "Współczynnik gęstości wierzchołków {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ClarityFactor": {
+      "v": 1,
+      "t": "Współczynnik przejrzystości {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomIntensityFactor": {
+      "v": 1,
+      "t": "Współczynnik intensywności poświaty {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomThresholdFactor": {
+      "v": 1,
+      "t": "Współczynnik progu poświaty {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ReflectionIntensityFactor": {
+      "v": 1,
+      "t": "Współczynnik intensywności odbić {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_AmbientLightIntensityFactor": {
+      "v": 1,
+      "t": "Współczynnik intensywności światła otoczenia {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SunIntensityFactor": {
+      "v": 1,
+      "t": "Współczynnik intensywności słońca {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableEdgeDetection": {
+      "v": 1,
+      "t": "Włącz wykrywanie krawędzi",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EdgeDetection_Tip": {
+      "v": 1,
+      "t": "Włącza efekt postprocessingu wykrywania krawędzi",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Lighting": {
+      "v": 1,
+      "t": "Opcje oświetlenia",
+      "s": 0,
+      "d": ""
+    },
+    "ResetLighting": {
+      "v": 1,
+      "t": "Użyj zalecanych intensywności oświetlenia",
+      "s": 0,
+      "d": ""
+    },
+    "ReflectionsOffDefault": {
+      "v": 1,
+      "t": "Uważamy, że {0} to dobra wartość, gdy sonda odbić jest wyłączona",
+      "s": 0,
+      "d": ""
+    },
+    "ReflectionsOnDefault": {
+      "v": 1,
+      "t": "Uważamy, że {0} to dobra wartość, gdy sonda odbić jest włączona",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Displays": {
+      "v": 1,
+      "t": "Ekrany",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Display": {
+      "v": 1,
+      "t": "Ekran {0} ({1} x {2})",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Display_Tip": {
+      "v": 1,
+      "t": "Przełącz na ekran {0} ({1} x {2})",
+      "s": 0,
+      "d": ""
+    },
+    "String_SwitchDisplay": {
+      "v": 1,
+      "t": "Przełącz na ekran {0} ({1} x {2})",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderWaterRefraction": {
+      "v": 1,
+      "t": "Załamanie światła w wodzie",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderWaterRefraction_Tip": {
+      "v": 1,
+      "t": "Pokazuje przez wodę to, co znajduje się pod powierzchnią, np. dno morskie na płyciznach. Wyłącz, jeśli morze z góry wygląda na zbyt ciemne.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullReflectionProbe_Tip3": {
+      "v": 1,
+      "t": "Błyszczące bloki odbijają morze i teren. Odbicie aktualizuje się bez przerwy, co jest bardziej wymagające graficznie.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_InfreqProbeUpdates_Tip2": {
+      "v": 1,
+      "t": "Błyszczące bloki odbijają morze i teren. Odbicie aktualizuje się mniej więcej raz na sekundę.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

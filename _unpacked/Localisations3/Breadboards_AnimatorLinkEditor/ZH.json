@@ -1,0 +1,107 @@
+{
+  "Items": {
+    "Attribute": {
+      "v": 2,
+      "t": "动画链接编辑",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DisplayStringNone": {
+      "v": 2,
+      "t": "开关链接\n{0}\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DisplayStringTriggerOff": {
+      "v": 2,
+      "t": "停用\n{0}\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DisplayStringTriggerOn": {
+      "v": 2,
+      "t": "激活\n{0}\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DisplayStringSignal": {
+      "v": 2,
+      "t": "激活或停用\n{0}\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DisplayStringBoth": {
+      "v": 2,
+      "t": "{1}触发时\n激活或停用\n{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_OwnACharacterPackDlc": {
+      "v": 1,
+      "t": "<color=orange>你需要拥有一个角色包DLC才能使用这个功能</color>",
+      "s": 0,
+      "d": ""
+    },
+    "LinkName_TextTip": {
+      "v": 1,
+      "t": "将肢体指向一个不同的链接。",
+      "s": 0,
+      "d": ""
+    },
+    "LinkName_Text": {
+      "v": 1,
+      "t": "链接名称（空白则忽略）",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LinkName": {
+      "v": 1,
+      "t": "链接名称: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NotChangeLink": {
+      "v": 1,
+      "t": "触发时不改变链接",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Description": {
+      "v": 2,
+      "t": "打开或关闭动画块肢体链接。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ActivationSignal": {
+      "v": 1,
+      "t": "激活信号。任何大于0的信号都会激活链接（并应用链接名称）。如果同时使用触发脉冲输入以及这个输入，那么在收到触发脉冲之前不会发生任何事情。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TriggerPulse": {
+      "v": 1,
+      "t": "触发脉冲。除0以外的任何信息都会变更链接激活状态，以及链接名称（如果不是空的）。如果使用激活信号输入，则不需要这个输入。",
+      "s": 0,
+      "d": ""
+    },
+    "LinkActivation_tip": {
+      "v": 1,
+      "t": "仅在只连接了触发脉冲输入（并且收到大于0的触发脉冲）时使用。",
+      "s": 0,
+      "d": ""
+    },
+    "LinkActivation": {
+      "v": 1,
+      "t": "链接激活",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_tip": {
+      "v": 1,
+      "t": "控制动画块的肢体装备联动。需要DLC才能使用。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

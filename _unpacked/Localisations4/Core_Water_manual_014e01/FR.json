@@ -1,0 +1,203 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Les sous-marins, leurs composants, comment les construire et des astuces.",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Sous-marins",
+      "s": 0,
+      "d": ""
+    },
+    "58c0cff6-7828-457e-8d1c-72a49999ad48_header": {
+      "v": 1,
+      "t": "Bases",
+      "s": 0,
+      "d": ""
+    },
+    "58c0cff6-7828-457e-8d1c-72a49999ad48_paragraph": {
+      "v": 1,
+      "t": "Créez une coque à flottabilité négative. (Pas faite d'un matériau qui flotte, comme l'alliage.)",
+      "s": 0,
+      "d": ""
+    },
+    "8240b2c4-b9da-42a8-b0e8-eded8978035c_header": {
+      "v": 1,
+      "t": "IMG[manuals/airpumpresponsesub]",
+      "s": 0,
+      "d": ""
+    },
+    "8240b2c4-b9da-42a8-b0e8-eded8978035c_paragraph": {
+      "v": 1,
+      "t": "Ajoutez une <<pompe à air>>. Appuyez sur Q sur la <<pompe à air>>. Elle doit obéir à l'axe <<Sustentation>>. Cochez donc <<translation et sustentation>> dans l'onglet <<Réponse de la pompe à air>> et réglez <<Sustentation>> sur <<Haut>> avec une valeur de <<1>>. On la règle aussi sur 1 pour que, si l'IA est désactivée, le sous-marin remonte. (En supposant que votre flottabilité est positive.) Pour contrôler le tangage, placez un hydrofoil orienté vers l'avant à l'extérieur de la coque, devant le << centre de masse >>, de chaque côté du véhicule. Il devrait prendre automatiquement son réglage de tangage. Pour le lacet, placez une hélice sur le côté, à 90 degrés, à l'arrière et au même niveau que le <<centre de masse.>> Elle devrait prendre automatiquement son réglage de lacet.",
+      "s": 0,
+      "d": ""
+    },
+    "ae41ae58-69f6-4fca-af1f-d59c92727791_header": {
+      "v": 1,
+      "t": "Comportements, réglages et manœuvres de l'IA",
+      "s": 0,
+      "d": ""
+    },
+    "ae41ae58-69f6-4fca-af1f-d59c92727791_paragraph": {
+      "v": 1,
+      "t": "Comportements - Plusieurs comportements peuvent convenir à un sous-marin. Pour l'instant, utilisez <<Naval>> et allongez les distances si vous le souhaitez. Ici, la bordée est l'angle que prend l'engin lorsqu'il est à portée de bordée.",
+      "s": 0,
+      "d": ""
+    },
+    "ec5f8c96-b350-4306-be92-ab707035a2ad_header": {
+      "v": 1,
+      "t": "IMG[manuals/AIadjustmentssub]",
+      "s": 0,
+      "d": ""
+    },
+    "ec5f8c96-b350-4306-be92-ab707035a2ad_paragraph": {
+      "v": 1,
+      "t": "Réglages - L'onglet des réglages de l'IA doit être bien utilisé pour que le sous-marin cherche à rester sous l'eau. C'est important pour un sous-marin ; en voici un exemple. Notez qu'ici l'altitude au-dessus du terrain se mesure au-dessus du fond marin, donc ne la réglez pas sur 0 ! Souvenez-vous aussi qu'en eau peu profonde, le sous-marin fera très probablement surface à cause de cette valeur.",
+      "s": 0,
+      "d": ""
+    },
+    "0e1a9908-0c0a-412c-903f-978665f2aaed_header": {
+      "v": 1,
+      "t": "IMG[manuals/AImanoeuvresub]",
+      "s": 0,
+      "d": ""
+    },
+    "0e1a9908-0c0a-412c-903f-978665f2aaed_paragraph": {
+      "v": 1,
+      "t": "Manœuvres - L'onglet des manœuvres de l'IA. Là encore, de nombreuses IA conviennent, mais pour rester simple je montre quelques réglages de la manœuvre <<Navire ou char>>. D'importants réglages supplémentaires peuvent vous aider à mieux contrôler le tangage et la sustentation avec cette IA. Voyez les cases à cocher sous <<réglages spécifiques>>.",
+      "s": 0,
+      "d": ""
+    },
+    "4d7673ee-2a69-4c79-afef-c868f1eef028_header": {
+      "v": 1,
+      "t": "Placement en bataille de campagne",
+      "s": 0,
+      "d": ""
+    },
+    "4d7673ee-2a69-4c79-afef-c868f1eef028_paragraph": {
+      "v": 1,
+      "t": "En campagne, les sous-marins ne peuvent pas commencer sous 0 pendant la phase de préparation de la bataille. ",
+      "s": 0,
+      "d": ""
+    },
+    "575f8677-8e12-4428-a02a-124df5a6474a_header": {
+      "v": 1,
+      "t": "Pompes à air",
+      "s": 0,
+      "d": ""
+    },
+    "575f8677-8e12-4428-a02a-124df5a6474a_paragraph": {
+      "v": 1,
+      "t": "Les <<pompes à air>> peuvent être contrôlées pour plonger et faire surface à l'aide d'<<ACB>> ou d'un <<PID>>. Elles peuvent aussi être réglées pour contrôler le tangage via leurs propriétés (appuyez sur Q en regardant le bloc). Il faut alors une pompe à l'avant de l'engin réglée pour cabrer et une à l'arrière réglée pour piquer.",
+      "s": 0,
+      "d": ""
+    },
+    "668ae02f-3c18-4119-9e6e-4a564f7fca9a_header": {
+      "v": 1,
+      "t": "Blocs de contrôle automatisés",
+      "s": 0,
+      "d": ""
+    },
+    "668ae02f-3c18-4119-9e6e-4a564f7fca9a_paragraph": {
+      "v": 1,
+      "t": "Les <<blocs de contrôle automatisés>> peuvent contrôler les <<pompes à air>>, l'angle des <<hydrofoils>> et toute autre forme de contrôle ou de propulsion, via des déclencheurs et des commandes. Pour les sous-marins, on règle souvent la fraction de la pompe à air lorsque la profondeur n'est pas comprise entre x et y. Un contrôle d'urgence anticollision avec le fond s'obtient aussi en faisant changer une hélice orientée vers le haut ou des pompes à air lorsque l'altitude au-dessus du terrain passe sous une certaine valeur.",
+      "s": 0,
+      "d": ""
+    },
+    "8aa75d65-da9f-49fc-9115-da747528b341_header": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "8aa75d65-da9f-49fc-9115-da747528b341_paragraph": {
+      "v": 1,
+      "t": "Un <<PID>> peut être réglé pour contrôler le lacet, le tangage, la sustentation, le roulis, la translation et la marche avant/arrière, à l'aide d'un <<ACB>>, d'un <<breadboard>> ou de réglages spécifiques du comportement de votre IA. Vous pouvez agir sur les <<hélices>>, les <<hydrofoils>>, les <<propulseurs à ions>>, les <<gouvernes>>, les <<pompes à air et à hélium>> et les <<dediblades>> pour manœuvrer le sous-marin. Les PID doivent être finement réglés pour équilibrer un véhicule. Consultez la page dédiée aux PID pour une explication détaillée de leur fonctionnement.",
+      "s": 0,
+      "d": ""
+    },
+    "c67dcc04-f8b7-4321-b611-c47d4b7c93a4_header": {
+      "v": 1,
+      "t": "Hélices",
+      "s": 0,
+      "d": ""
+    },
+    "c67dcc04-f8b7-4321-b611-c47d4b7c93a4_paragraph": {
+      "v": 1,
+      "t": "Les <<hélices>> peuvent agir sur la direction de propulsion, l'altitude, le roulis et le tangage d'un sous-marin, via des touches manuelles près d'un <<contrôleur de véhicule>> ou via des <<ACB>>, un <<breadboard>> ou l'<<IA>>.",
+      "s": 0,
+      "d": ""
+    },
+    "5e4cf801-f593-4d19-b9d4-c215ad260d55_header": {
+      "v": 1,
+      "t": "Propulseurs à ions",
+      "s": 0,
+      "d": ""
+    },
+    "5e4cf801-f593-4d19-b9d4-c215ad260d55_paragraph": {
+      "v": 1,
+      "t": "Les <<propulseurs à ions>> peuvent agir sur la direction de propulsion, l'altitude, le roulis et le tangage d'un sous-marin, via des touches manuelles près d'un <<contrôleur de véhicule>> ou via des <<ACB>>, un <<breadboard>> ou l'<<IA>>. Les <<propulseurs à ions>> fournissent une faible poussée sous l'eau, dans l'air et dans l'espace, mais sont moins efficaces que les <<hélices>> sous l'eau.",
+      "s": 0,
+      "d": ""
+    },
+    "c2e9eb89-da2a-4703-a8ed-69a2d3530e92_header": {
+      "v": 1,
+      "t": "Hydrofoils",
+      "s": 0,
+      "d": ""
+    },
+    "c2e9eb89-da2a-4703-a8ed-69a2d3530e92_paragraph": {
+      "v": 1,
+      "t": "Les hydrofoils peuvent agir sur le roulis et le tangage d'un sous-marin, via des touches manuelles près d'un <<contrôleur de véhicule>> ou à l'aide d'<<ACB>> ou d'un <<PID>>. Avec l'hydrofoil orienté vers l'avant, un angle positif fait cabrer et un angle négatif fait piquer.",
+      "s": 0,
+      "d": ""
+    },
+    "93d8c17a-9472-43d0-84f0-8da0a5befb5b_header": {
+      "v": 1,
+      "t": "Dediblades",
+      "s": 0,
+      "d": ""
+    },
+    "93d8c17a-9472-43d0-84f0-8da0a5befb5b_paragraph": {
+      "v": 1,
+      "t": "Les <<rotors à dediblades>> peuvent agir sur la propulsion, l'altitude, le roulis et le tangage d'un sous-marin à l'aide d'<<ACB>> ou d'un <<PID>>.",
+      "s": 0,
+      "d": ""
+    },
+    "742dda74-95cc-4067-9b9e-e4fe79d4292d_header": {
+      "v": 1,
+      "t": "Détection",
+      "s": 0,
+      "d": ""
+    },
+    "742dda74-95cc-4067-9b9e-e4fe79d4292d_paragraph": {
+      "v": 1,
+      "t": "Les sous-marins entièrement immergés ne peuvent pas utiliser le radar ni les autres détecteurs de surface. Le <<sonar>> est donc le détecteur le plus utilisé. Vous pouvez aussi garder une partie hors de l'eau pour y monter un détecteur de surface, ou lancer des bouées radar et sonar à l'aide de composants de missiles.",
+      "s": 0,
+      "d": ""
+    },
+    "63872003-d6a3-4e6e-9dcf-68993972c18d_header": {
+      "v": 1,
+      "t": "Furtivité",
+      "s": 0,
+      "d": ""
+    },
+    "63872003-d6a3-4e6e-9dcf-68993972c18d_paragraph": {
+      "v": 1,
+      "t": "Un sous-marin devient plus furtif en réduisant sa taille, en utilisant une production d'énergie et une propulsion peu chaudes, et un blindage en caoutchouc ou en alliage. Câbler l'IA en dur permet aussi d'échapper aux écouteurs sans fil. Notez que sans modifier les paramètres du monde, aucun engin ne peut être indétectable à 100 %.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Types d'unités",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

@@ -1,0 +1,161 @@
+{
+  "Items": {
+    "Attribute_ConeHalfAngle": {
+      "v": 1,
+      "t": "Demi-angle du faisceau {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ConeHalfAngle_tip": {
+      "v": 2,
+      "t": "Jusqu'où le faisceau s'étend de chaque côté de la direction de la tête. Un faisceau étroit est bien plus fort sur chaque missile mais plus difficile à garder sur la cible. Un faisceau large couvre davantage mais gêne à peine chacun d'eux.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerToUse": {
+      "v": 1,
+      "t": "Énergie pendant le brouillage {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerToUse_tip": {
+      "v": 1,
+      "t": "Énergie consommée tant que le brouilleur a une cible. Elle détermine la force des interférences.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription_Weapon": {
+      "v": 2,
+      "t": "Pointe un faisceau de brouillage étroit vers les missiles téléguidés en approche, choisis par un contrôleur CIWS",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Brouilleur ECM directionnel",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Beam": {
+      "v": 1,
+      "t": "N'affecte que les missiles téléguidés et guidés par Lua détectés dans son faisceau",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Cable": {
+      "v": 1,
+      "t": "Les missiles filoguidés sont immunisés, et les processeurs de signal réduisent l'effet de moitié",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Controller": {
+      "v": 2,
+      "t": "Pointé par un contrôleur CIWS, qui choisit le missile selon ses règles",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Power": {
+      "v": 1,
+      "t": "Ne consomme de l'énergie que lorsqu'il est pointé vers un missile qu'il peut brouiller",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Beam": {
+      "v": 1,
+      "t": "Faisceau : cône <<{0}{1}>>, portée <<{2} m>>, pivote à <<{3}{1}/s>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Concentration": {
+      "v": 1,
+      "t": "Force <<x{0}>> d'un faisceau de demi-angle {1}{2} (plafonnée à {3} m d'erreur)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Engaging": {
+      "v": 1,
+      "t": "Engagé, missiles dans le faisceau : <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_IdleNoController": {
+      "v": 1,
+      "t": "Au repos : aucun contrôleur CIWS ne le pointe vers un missile qu'il peut brouiller",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MissileError": {
+      "v": 1,
+      "t": "Erreur max. du missile à {0} m : <<{1} m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetPowerUse": {
+      "v": 1,
+      "t": "Énergie pendant le brouillage : {0}, énergie actuelle : {1}",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Beam2": {
+      "v": 1,
+      "t": "N'affecte que les missiles détectés à guidage à distance, à récepteur Lua ou à récepteur breadboard dans son faisceau",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Sight": {
+      "v": 1,
+      "t": "Nécessite une ligne de visée dégagée vers chaque missile : les blocs de véhicule et le terrain arrêtent le faisceau",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_OutOfSight": {
+      "v": 1,
+      "t": "Missiles dans le faisceau cachés par un véhicule ou le terrain : <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "Azimut au repos {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "Où la tête se place quand rien ne la pointe : degrés à droite de l'avant du bloc.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "Élévation au repos {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "Où la tête se place quand rien ne la pointe : degrés au-dessus de l'horizontale du bloc.",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Breadboard": {
+      "v": 1,
+      "t": "Un breadboard peut tourner la tête avec les angles de repos et allumer le faisceau avec l'ordre de tir",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Power2": {
+      "v": 1,
+      "t": "Ne consomme de l'énergie que lorsqu'un contrôleur le pointe vers un missile qu'il peut brouiller, ou qu'un breadboard le fait tirer",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_IdleNoController2": {
+      "v": 1,
+      "t": "Au repos : aucun contrôleur CIWS ne le pointe vers un missile qu'il peut brouiller, et aucun breadboard ne le fait tirer",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

@@ -1,0 +1,185 @@
+{
+  "Items": {
+    "Attribute_ClosingSpeed": {
+      "v": 1,
+      "t": "Recuar de qualquer coisa se aproximando a {0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClosingSpeed_tip": {
+      "v": 1,
+      "t": "Quão rápido o inimigo precisa estar vindo em direção ao andador para que ele recue. Só conta a velocidade do próprio inimigo, não a do andador.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GiveGround": {
+      "v": 1,
+      "t": "Ceder terreno {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GiveGround_tip": {
+      "v": 1,
+      "t": "Quando o andador deve andar para trás para manter a distância. Ele recua sem virar, para que a blindagem e as armas continuem voltadas para o inimigo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitReach": {
+      "v": 1,
+      "t": "Contornar o inimigo em {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitReach_tip": {
+      "v": 1,
+      "t": "Quão para o lado o andador mira enquanto luta, para continuar circulando o inimigo de frente para ele. Valores maiores circulam mais rápido e são mais difíceis de acertar. 0 mantém a posição.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitSide": {
+      "v": 1,
+      "t": "Contornar pela {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitSide_tip": {
+      "v": 1,
+      "t": "Para que lado circular o inimigo. 'Ambos' alterna a direção com um temporizador, o que torna o andador mais difícil de antecipar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantMargin": {
+      "v": 1,
+      "t": "Abandonar a posição a {0} além disso",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantMargin_tip": {
+      "v": 1,
+      "t": "Depois de firmado, quanto mais fora de posição o andador pode ficar (em metros de distância e graus de orientação) antes de se mover de novo. Essa margem evita que ele fique alternando entre parar e andar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantToShoot": {
+      "v": 1,
+      "t": "Firmar para disparar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantToShoot_tip": {
+      "v": 2,
+      "t": "Fica parado quando o andador está ao alcance e voltado para o inimigo, para atirar com mais firmeza. Volta a se mover quando fica bem fora de posição.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinAzimuth": {
+      "v": 1,
+      "t": "Firmar a até {0}° de orientação",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinAzimuth_tip": {
+      "v": 1,
+      "t": "Quão perto de estar voltado para o inimigo o andador precisa estar antes de se firmar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinRange": {
+      "v": 1,
+      "t": "Firmar a até {0}m da distância",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinRange_tip": {
+      "v": 1,
+      "t": "Quão perto da distância de combate o andador precisa estar antes de se firmar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Skirmish": {
+      "v": 1,
+      "t": "Escaramuça",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Skirmish_desc": {
+      "v": 1,
+      "t": "Para andadores. Fica voltado para o inimigo, desloca-se lateralmente ao redor dele e para para disparar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopsBackingOffAt": {
+      "v": 1,
+      "t": "Parar de recuar abaixo de {0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopsBackingOffAt_tip": {
+      "v": 1,
+      "t": "A velocidade de aproximação em que o andador para de recuar. Mantenha-a abaixo da velocidade de recuo para que o andador não fique parando e recomeçando.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SwitchSidesEvery": {
+      "v": 1,
+      "t": "Trocar de lado a cada {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SwitchSidesEvery_tip": {
+      "v": 1,
+      "t": "Quanto tempo circular para um lado antes de trocar, quando definido como 'ambos'. Tempos curtos são menos previsíveis, mas desperdiçam mais tempo mudando de direção.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsReverse": {
+      "v": 1,
+      "t": "Ceder terreno significa andar para trás, o que exige <<ré>>. A opção 'evitar ré' do movimento do andador não impede isso.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsStrafe": {
+      "v": 1,
+      "t": "Este comportamento circula o inimigo sem girar, então precisa de <<deslocamento lateral>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsToSitStill": {
+      "v": 1,
+      "t": "\"Plantar para atirar\" faz o andador parar totalmente, então ele precisa <<ficar parado sem cair>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Left": {
+      "v": 1,
+      "t": "esquerda",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Planted": {
+      "v": 1,
+      "t": "Plantado e atirando",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Right": {
+      "v": 1,
+      "t": "direita",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WorkingRound": {
+      "v": 1,
+      "t": "Contornando pela {0} a {1}m",
+      "s": 0,
+      "d": ""
+    },
+    "String_Skirmish": {
+      "v": 1,
+      "t": "Escaramuça",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

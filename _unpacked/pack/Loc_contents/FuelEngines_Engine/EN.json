@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Warning_CylinderHasProblem": {
+      "v": 1,
+      "t": "A cylinder has a problem",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "Attribute_Priority": {
+      "v": 2,
+      "t": "Power Priority {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BlockModules\\PowerCreating\\PowerCreating.cs"
+    },
+    "Attribute_Priority_tip": {
+      "v": 3,
+      "t": "Power creators with higher priority are used first. Fuel engines take a priority from -1 to 1, and fuel engines at the same priority share one RPM, each capped at its own Maximum RPM. Other power creators (-50 to 50) at the same priority share the load in proportion to their maximum power.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BlockModules\\PowerCreating\\PowerCreating.cs"
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Fuel Engine and Generator",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "SpecialDescription": {
+      "v": 3,
+      "t": "The master block for fuel engines. Also generates energy to be stored in batteries.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "Tip_RpmLimit": {
+      "v": 1,
+      "t": "RPM limit: <<{0}%>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "Tip_Fuel/Second": {
+      "v": 2,
+      "t": "Materials/second: {0}/{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "Tip_AverageCylinderTemp": {
+      "v": 1,
+      "t": "Average cylinder temp: {0}{1}C",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "Tip_CurrentPower": {
+      "v": 1,
+      "t": "Current power: <<{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "Tip_Power/Fuel": {
+      "v": 2,
+      "t": "Power/material: <<{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "Tip_StablePower": {
+      "v": 1,
+      "t": "Stable power: <<{0}>> (<<{1}{2}C>> average temp)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "Tip_StablePower2": {
+      "v": 1,
+      "t": "Stable power: <#{0}#> (<#{1}{2}C#> average temp)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "Tip_Radiators": {
+      "v": 1,
+      "t": "Radiators: <<{0}m²>> (<<-{1}{2}C/s>> per cylinder)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "String_Overheated": {
+      "v": 1,
+      "t": " (<!{0} overheated!>)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "Tip_Cylinders": {
+      "v": 1,
+      "t": "Cylinders: <<{0}>>{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "Tip_Injectors": {
+      "v": 1,
+      "t": "Injectors: <<{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "String_Supercharger": {
+      "v": 2,
+      "t": "<<{0}>> superchargers",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "String_Turbo": {
+      "v": 2,
+      "t": "<<{0}>> turbos",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "Tip_Carbs": {
+      "v": 1,
+      "t": "Carbs: <<{0}>>{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\FuelEngines\\EngineModelBlock.cs"
+    },
+    "Attribute_Priority2": {
+      "v": 2,
+      "t": "Power usage priority {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BlockModules\\PowerRequesting\\PowerRequesting.cs"
+    },
+    "Attribute_Priority2_tip": {
+      "v": 1,
+      "t": "Requests from users with higher priority will be satisfied before lower priority ones. Requests with same priority will share the power proportionally.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BlockModules\\PowerRequesting\\PowerRequesting.cs"
+    }
+  },
+  "Language": 1
+}

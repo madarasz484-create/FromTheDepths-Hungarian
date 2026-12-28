@@ -1,0 +1,167 @@
+{
+  "Items": {
+    "Section_Controller": {
+      "v": 1,
+      "t": "Controller",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Section_Controller_Tip": {
+      "v": 1,
+      "t": "Adjust the CIWS controller",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Header_WeaponControllerSettings": {
+      "v": 1,
+      "t": "Weapon controller settings",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Header_TargetEvaluationSettings": {
+      "v": 1,
+      "t": "Target evaluation settings",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Header_AimingSettings": {
+      "v": 1,
+      "t": "Aiming settings",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Header_Visualization": {
+      "v": 1,
+      "t": "Visualization",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Display_ACircleIsDrawn": {
+      "v": 1,
+      "t": "A circle is drawn around each detected projectile. Projectiles with grey circles are ignored. The projectile with the highest weight has a red circle, while the projectile with the lowest weight has a green circle. Other projectiles have colors in-between that represent their relative weight. A line is drawn from the weapon to the currently targeted projectile (the one with the highest weight).",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Button_SetPersistent": {
+      "v": 1,
+      "t": "Set as persistent",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Button_SetPersistent_Tip": {
+      "v": 1,
+      "t": "Keep visualizing this controller even after closing the UI.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Button_ClearPersistent": {
+      "v": 1,
+      "t": "Clear persistent",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Button_ClearPersistent_Tip": {
+      "v": 1,
+      "t": "Stop the visualization of the persistent controller.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Button_Copy": {
+      "v": 1,
+      "t": "Copy",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Button_Copy_Tip": {
+      "v": 1,
+      "t": "Copy all settings to the clipboard",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Button_Paste": {
+      "v": 1,
+      "t": "Paste",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Button_Paste_Tip": {
+      "v": 1,
+      "t": "Paste all settings from the clipboard to this controller",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Button_OtherCiwsControllers": {
+      "v": 1,
+      "t": "Spread to other CIWS controllers with similar weapons",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "Button_OtherCiwsControllers_Tip": {
+      "v": 1,
+      "t": "Similarity is determined by comparing the type, firepower and projectile speed of the weapon a controller uses to aim.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "DropDown_NoIdleAim": {
+      "v": 1,
+      "t": "No idle aim",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "DropDown_NoIdleAim_Tip": {
+      "v": 1,
+      "t": "Let weapons rotate back to their idle direction when no target is available.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "DropDown_IdleAimEnemy": {
+      "v": 1,
+      "t": "Idle aim at enemy",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "DropDown_IdleAimEnemy_Tip": {
+      "v": 1,
+      "t": "Aim weapons at enemy construct when no target is available.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "DropDown_IdleAimCurrentWeaponDirection": {
+      "v": 1,
+      "t": "Idle aim at current weapon direction",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "DropDown_IdleAimCurrentWeaponDirection_Tip": {
+      "v": 1,
+      "t": "Keep the direction of weapons when enemy is present but no target is available.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "DropDown_LeftRight": {
+      "v": 1,
+      "t": "4 cells left and right",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "DropDown_LeftRight_Tip": {
+      "v": 1,
+      "t": "LWC can only control weapons in 2 directions, but range is increased",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "DropDown_Standard": {
+      "v": 1,
+      "t": "2 cells in each direction",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    },
+    "DropDown_Standard_Tip": {
+      "v": 1,
+      "t": "LWC can control weapons in every direction, with a low range",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsControllerTab.cs"
+    }
+  },
+  "Language": 1
+}

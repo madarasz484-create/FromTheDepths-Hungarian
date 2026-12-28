@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Virage unique",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Ce module oriente le missile sur le cap que regardait le joueur au moment du lancement. Si l'IA contrôle le missile, il se tourne vers la cible définie par le contrôleur d'armes. Dès qu'une tête chercheuse, un laser, etc. fournit un « vrai » point de visée, le virage unique se désactive définitivement. Le virage unique fonctionne indépendamment du délai de guidage.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DownRangeAimDist": {
+      "v": 1,
+      "t": "Distance de visée en aval",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DownRangeAimDist_Desc": {
+      "v": 2,
+      "t": "Distance visée le long de la ligne de visée. Des valeurs élevées donnent un vol plus régulier mais une convergence plus lente ; des valeurs faibles peuvent produire un vol sinueux après une convergence rapide.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DownRangeAimDist_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ActDelay": {
+      "v": 1,
+      "t": "Délai d'activation",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ActDelay_Desc": {
+      "v": 1,
+      "t": "Le virage unique ne s'activera pas avant ce délai après le lancement.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ActDelay_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Target_AimingViaOneTurn": {
+      "v": 1,
+      "t": "Visée via le virage unique",
+      "s": 0,
+      "d": ""
+    },
+    "Target_WaitingForOneTurn": {
+      "v": 1,
+      "t": "En attente d'activation du virage unique",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

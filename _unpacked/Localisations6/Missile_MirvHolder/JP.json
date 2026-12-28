@@ -1,0 +1,203 @@
+{
+  "Items": {
+    "Param_DistToTarget_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime_Format": {
+      "v": 1,
+      "t": "{0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger_Format": {
+      "v": 1,
+      "t": "{0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 2,
+      "t": "クラスタコントローラ",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt_Desc": {
+      "v": 1,
+      "t": "この高度を下回ると、クラスターが解放されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropBelowAlt": {
+      "v": 1,
+      "t": "投下下限高度",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt_Desc": {
+      "v": 1,
+      "t": "この高度を超えると、クラスターが解放されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropAboveAlt": {
+      "v": 1,
+      "t": "投下上限高度",
+      "s": 0,
+      "d": ""
+    },
+    "String_ThreeLevelsBelow": {
+      "v": 2,
+      "t": "3レベル下（H=H/L/M/S）（L=L/M/S）（M=M/S）",
+      "s": 0,
+      "d": ""
+    },
+    "String_TwoLevelsBelow": {
+      "v": 2,
+      "t": "２レベル下(H=H/L/M) (L=L/M/S) (M=M/S)",
+      "s": 0,
+      "d": ""
+    },
+    "String_OneLevelBelow": {
+      "v": 2,
+      "t": "１レベル下(H=H/L) (L=L/M) (M=M/S)",
+      "s": 0,
+      "d": ""
+    },
+    "String_SameOnly": {
+      "v": 2,
+      "t": "同じレベルのみ(H=H) (L=L) (M=M) (S=S)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff_Desc": {
+      "v": 1,
+      "t": "弾薬を選択するミサイルサイズより下のサイズの数。 これを1に設定した大型ミサイルは、中型ミサイルのみを発射します。",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SizeDiff": {
+      "v": 1,
+      "t": "サイズ差",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger_Desc": {
+      "v": 1,
+      "t": "オプションで、クラスターミサイルの投下をずらします。 一度に投下する場合は、0に設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DropStagger": {
+      "v": 1,
+      "t": "投下時差",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime_Desc": {
+      "v": 1,
+      "t": "この飛行時間が経過した後に放出を開始します。",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ReleaseAfterTime": {
+      "v": 1,
+      "t": "飛翔開始後放出時間",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget_Desc": {
+      "v": 1,
+      "t": "ターゲットとの距離がこの値より低く、かつ増加している場合、放出を開始します。",
+      "s": 0,
+      "d": ""
+    },
+    "Param_SmartDistToTarget": {
+      "v": 1,
+      "t": "ターゲットまでの距離（スマート）",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DistToTarget_Desc": {
+      "v": 2,
+      "t": "ターゲットとの距離がこの値を下回ったとき放出を開始します。",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DistToTarget": {
+      "v": 1,
+      "t": "ターゲットまでの距離",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "このコンテナは、より小さなミサイルを内蔵し、飛行中のある時点でそれらを解放します。 隣接する拡張クラスターコンテナを追加することで、長さと容量を拡張できます。",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity": {
+      "v": 1,
+      "t": "射出速度",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity_Desc": {
+      "v": 1,
+      "t": "射出されたサブミュニションに適用される追加速度。0-4ミサイル射出装置コンポーネントに相当します。値はミサイルのサイズに依存します。",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionVelocity_Format": {
+      "v": 1,
+      "t": "{0:F1}x 射出装置",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread": {
+      "v": 1,
+      "t": "射出拡散角度",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread_Desc": {
+      "v": 1,
+      "t": "設定された射出方向の周りのランダムな拡散角度（度単位）。0に設定すると、発射台の射出方位角/射出仰角のみを使用します。値が高いほど、広い拡散コーンが作成されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectionSpread_Format": {
+      "v": 1,
+      "t": "{0}%",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

@@ -1,0 +1,83 @@
+{
+  "Items": {
+    "WindowTitle2": {
+      "v": 1,
+      "t": "Navigation à Voile",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle": {
+      "v": 2,
+      "t": "Interface utilisateur de navigation à voile",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailRoll_Tip": {
+      "v": 1,
+      "t": "Lisez ceci pour savoir comment régler vos treuils pour tenir compte du roulis du véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailRoll": {
+      "v": 1,
+      "t": "La requête appelée \"sailroll\" est mise à 1 lorsque le véhicule est à niveau et passe à 0 lorsque le roulis du véhicule dépasse 45 degrés. Les treuils de voile peuvent écouter cela et doivent être réglés sur « instantané ». En réduisant la taille de la voile lorsque le roulis devient trop élevé, nous pouvons nous assurer que le navire ne chavire pas.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailPosition_Tip": {
+      "v": 1,
+      "t": "Lisez ceci pour savoir comment régler la position de votre voile",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailPosition": {
+      "v": 3,
+      "t": "La demande nommée « sailposition » vaut -1 lorsque nous naviguons avec les voiles du côté gauche du navire, et 1 lorsqu'elles sont du côté droit. 0 signifie que nous remontons au vent : les voiles doivent alors être bordées au plus près (dans l'axe du navire). L'écouteur doit être réglé sur « instantané » pour répondre à cette demande. ",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailingAiSends_Tip": {
+      "v": 1,
+      "t": "Lisez ceci pour en savoir plus sur les demandes personnalisées",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailingAiSends": {
+      "v": 2,
+      "t": "L'IA de navigation à voile envoie des demandes au véhicule sous forme de demandes de contrôle nommées. Les équipements comme les blocs rotatifs et les treuils de voile peuvent écouter ces demandes nommées. ",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_AvoidRollsAbove_Tip": {
+      "v": 1,
+      "t": "Lorsque le bateau se panche autant, les voiles seront complètement enroulées.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_AvoidRollsAbove": {
+      "v": 1,
+      "t": "Évite le roulis au-dessus de {0} °",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IgnoreRollsBelow_Tip": {
+      "v": 1,
+      "t": "Les voiles seront totalement treuillées jusqu'à ce que le bateau se panche latéralement d'autant.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IgnoreRollsBelow": {
+      "v": 1,
+      "t": "Ignorer le roulis inférieur à {0} °",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ControlsSailWinches": {
+      "v": 1,
+      "t": "Contrôle les treuils de voile et les blocs rotatifs portant des voiles. Les blocs rotatifs doivent être placés de façon à ce qu'ils soient orientés vers l'avant du véhicule. Les voiles triangulaires doivent être placées le long de l'axe avant / arrière tandis que les voiles carrées doivent être placées le long de l'axe gauche / droite.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

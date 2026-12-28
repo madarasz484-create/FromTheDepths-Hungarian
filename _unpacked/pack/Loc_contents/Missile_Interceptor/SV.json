@@ -1,0 +1,107 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Avfångningsmissil",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Bekämpar missiler och CRAM-skott. Avfångningsmissilen får sitt mål från AI:ns missilvarningskameror. När den kommer tillräckligt nära målet detonerar den och mättar området med små splitter, vilket kan förstöra flera närliggande fientliga projektiler. Större projektiler träffas av fler splitter.",
+      "s": 0,
+      "d": ""
+    },
+    "Target_MissileToIntercept": {
+      "v": 2,
+      "t": "Projektil att avfånga",
+      "s": 0,
+      "d": ""
+    },
+    "Param_InterceptorType": {
+      "v": 2,
+      "t": "Mål",
+      "s": 0,
+      "d": ""
+    },
+    "Param_InterceptorType_Desc": {
+      "v": 1,
+      "t": "Avgör vilken sorts projektiler avfångningsmissilerna ska bekämpa",
+      "s": 0,
+      "d": ""
+    },
+    "String_AllProjectiles": {
+      "v": 1,
+      "t": "missiler och CRAM-skott",
+      "s": 0,
+      "d": ""
+    },
+    "String_MissilesOnly": {
+      "v": 1,
+      "t": "bara missiler",
+      "s": 0,
+      "d": ""
+    },
+    "String_CramsOnly": {
+      "v": 1,
+      "t": "bara CRAM-skott",
+      "s": 0,
+      "d": ""
+    },
+    "String_ACiwsTargetIsUnavailable": {
+      "v": 1,
+      "t": "Målprojektilen att sikta på. Samordning används om inget CIWS-mål finns.",
+      "s": 0,
+      "d": ""
+    },
+    "String_AvoidOverkill": {
+      "v": 1,
+      "t": "Samordna avfångningsmissilerna för att undvika överdödning och dåliga mål",
+      "s": 0,
+      "d": ""
+    },
+    "PreferCiwsControllerTarget_String": {
+      "v": 2,
+      "t": "Föredra CIWS-styrenhetens mål vid avfyrning (rekommenderas inte)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage": {
+      "v": 1,
+      "t": "Räkna som inkommande skada",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage_Desc": {
+      "v": 1,
+      "t": "Räknar skadan som den här avfångningsmissilen kommer att göra som inkommande skada på projektilen den låser på, där CIWS:ets skydd mot överdödning kan se den. Den förblir räknad när avfångningsmissilen detonerar, träff eller miss, och dras tillbaka om avfångningsmissilen byter mål eller förstörs innan den detonerar.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Off": {
+      "v": 1,
+      "t": "av",
+      "s": 0,
+      "d": ""
+    },
+    "String_On": {
+      "v": 1,
+      "t": "på",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_InterceptorHasDamageModules": {
+      "v": 2,
+      "t": "<b><color=red>Avfångningsmissilen behöver inga andra skademoduler - bara dess egna splitter skjuts mot den avfångade projektilen.</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage_Desc_v2": {
+      "v": 1,
+      "t": "Räknar skadan som den här avfångningsmissilen kommer att göra som inkommande skada på projektilen den låser på, där CIWS:ets skydd mot överdödning kan se den. Den räknas medan avfångningsmissilen flyger mot projektilen, och dras tillbaka när den detonerar, byter mål eller förstörs.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

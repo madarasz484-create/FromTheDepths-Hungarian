@@ -1,0 +1,413 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Jet controller <color=white>{0}</color>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Primary component of the custom jet engine.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_TotalCombusters": {
+      "v": 1,
+      "t": "Total combusters: <<{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_TotalCompressors": {
+      "v": 1,
+      "t": "Total compressors: <<{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_Thrust/Fuel": {
+      "v": 2,
+      "t": "Thrust/material: <<{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_Efficiency": {
+      "v": 1,
+      "t": "Efficiency: <<{0}%>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_CompressionEfficiencyBonus": {
+      "v": 1,
+      "t": "Compression efficiency bonus: <<x{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_IntakeAddonEfficiencyBonus": {
+      "v": 1,
+      "t": "Intake addon efficiency bonus: <<x{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_ExhaustEfficiencyBonus": {
+      "v": 1,
+      "t": "Exhaust efficiency bonus: <<x{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_NoIntakeEfficiencyPenalty": {
+      "v": 1,
+      "t": "No intake efficiency penalty: <<x{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_BlockedIntakeEfficiency": {
+      "v": 1,
+      "t": "Blocked intake efficiency: <<x{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_Combusters": {
+      "v": 1,
+      "t": "Combusters: <<{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_Compressors": {
+      "v": 1,
+      "t": "Compressors: <<{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_Temperature": {
+      "v": 1,
+      "t": "Temperature: <<{0}{1}C>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_Thrust": {
+      "v": 1,
+      "t": "Thrust: {0}/{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_FuelUse": {
+      "v": 2,
+      "t": "Materials/second: {0}/{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_WaterWarning": {
+      "v": 1,
+      "t": "Flooded and disabled",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_PartialWaterWarning": {
+      "v": 1,
+      "t": "Flooded, output reduced to {0}%",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tip_Power": {
+      "v": 1,
+      "t": "{0}: {1}/{2}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Tab_Stats": {
+      "v": 1,
+      "t": "Stats",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_Tip": {
+      "v": 1,
+      "t": "Cost, volume and other stats",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_Header": {
+      "v": 1,
+      "t": "Cost and volume stats",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_Header_Tip": {
+      "v": 1,
+      "t": "Basic materials cost and volume stats",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_Materials": {
+      "v": 1,
+      "t": "Material cost",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_Volume": {
+      "v": 1,
+      "t": "Total volume",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_Weight": {
+      "v": 1,
+      "t": "Total weight",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_MaterialPerSec": {
+      "v": 1,
+      "t": "Max material/s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_MaxThrust": {
+      "v": 1,
+      "t": "Maximum thrust",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_ThrustPerMat": {
+      "v": 1,
+      "t": "Thrust/material",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_ThrustPerVol": {
+      "v": 1,
+      "t": "Thrust/volume",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_MaxPower": {
+      "v": 1,
+      "t": "Maximum power",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_PowerPerMat": {
+      "v": 1,
+      "t": "Power/material",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_PowerPerVol": {
+      "v": 1,
+      "t": "Power/volume",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_MaxEnergy": {
+      "v": 1,
+      "t": "Maximum energy/s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_EnergyPerMat": {
+      "v": 1,
+      "t": "Energy/material",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_EnergyPerVol": {
+      "v": 1,
+      "t": "Energy/volume",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Tab_Stats_PowerFraction": {
+      "v": 1,
+      "t": "Generator output",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics": {
+      "v": 1,
+      "t": "Cost and volume, including materials burned in X minutes",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_ThrustPerMaterial_Tip": {
+      "v": 1,
+      "t": "Thrust, divided by the summed cost of the jet parts and materials burned over X minutes",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_ThrustPerMaterial": {
+      "v": 1,
+      "t": "Thrust/material",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_ThrustPerVolume_Tip": {
+      "v": 1,
+      "t": "Thrust, divided by the summed volume of the jet parts and materials burned over X minutes",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_ThrustPerVolume": {
+      "v": 1,
+      "t": "Thrust/volume",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_PowerPerMaterial": {
+      "v": 1,
+      "t": "Power/material",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_PowerPerVolume": {
+      "v": 1,
+      "t": "Power/volume",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_PowerPerMaterial_Tip": {
+      "v": 1,
+      "t": "Power output, divided by the summed cost of the jet parts and materials burned over X minutes",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_PowerPerVolume_Tip": {
+      "v": 1,
+      "t": "Power output, divided by the summed volume of the jet parts and materials burned over X minutes",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_EnergyPerMaterial": {
+      "v": 1,
+      "t": "Energy/material",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_EnergyPerVolume": {
+      "v": 1,
+      "t": "Energy/volume",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_EnergyPerMaterial_Tip": {
+      "v": 1,
+      "t": "Energy/s, divided by the summed cost of the jet parts and materials burned over X minutes",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_EnergyPerVolume_Tip": {
+      "v": 1,
+      "t": "Energy/s, divided by the summed volume of the jet parts and materials burned over X minutes",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_Materials_Tip": {
+      "v": 1,
+      "t": "Total cost of the jet parts and materials burned over X minutes",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_Materials": {
+      "v": 1,
+      "t": "Material cost",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_Volume_Tip": {
+      "v": 1,
+      "t": "Total volume occupied by the jet parts and materials burned over X minutes",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "Header_OverTimeStatistics_Volume": {
+      "v": 1,
+      "t": "Volume",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\Ui\\StatsTab.cs"
+    },
+    "CustomSmokeColor": {
+      "v": 1,
+      "t": "Thruster custom smoke color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Popup_ColorPreview": {
+      "v": 1,
+      "t": "Color preview",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Popup_SmokeColorPreview_Tip": {
+      "v": 1,
+      "t": "The color of the thruster smoke",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "CustomSmokeColor_Tip": {
+      "v": 1,
+      "t": "Enable/disable thruster custom smoke color (set to (0 ; 0 ; 0) to disable the smoke emission)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "CustomJetColor": {
+      "v": 1,
+      "t": "Thruster custom colour (alpha controls intensity)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "CustomJetColor_Tip": {
+      "v": 1,
+      "t": "Enable/disable thruster custom colour (set to (0 ; 0 ; 0) to disable)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Popup_JetColorPreview": {
+      "v": 1,
+      "t": "Colour preview",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Popup_JetColorPreview_Tip": {
+      "v": 1,
+      "t": "The colour of the thruster",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "CustomLightColor": {
+      "v": 1,
+      "t": "Engine light custom colour",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "CustomLightColor_Tip": {
+      "v": 1,
+      "t": "Enable/disable engine light custom colour",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Popup_LightColorPreview": {
+      "v": 1,
+      "t": "Engine light colour preview",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Popup_LightColorPreview_Tip": {
+      "v": 1,
+      "t": "The colour of the engine light",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Header_FaceCulling": {
+      "v": 1,
+      "t": "Face culling",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    },
+    "Header_FaceCulling_Tip": {
+      "v": 1,
+      "t": "Hide interior components from rendering to improve performance",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\CustomJet\\JetController.cs"
+    }
+  },
+  "Language": 1
+}

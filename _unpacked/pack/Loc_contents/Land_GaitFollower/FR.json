@@ -1,0 +1,467 @@
+{
+  "Items": {
+    "Attribute_Amplitude": {
+      "v": 1,
+      "t": "Amplitude {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Amplitude_tip": {
+      "v": 1,
+      "t": "Jusqu'où cet axe oscille de chaque côté du centre. Une valeur négative l'inverse, comme le veulent généralement les jambes de l'autre côté.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Centre": {
+      "v": 1,
+      "t": "Centre {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Centre_tip": {
+      "v": 1,
+      "t": "L'angle autour duquel l'oscillation est centrée : la position debout.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Channel": {
+      "v": 1,
+      "t": "Nom du canal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Channel_tip": {
+      "v": 1,
+      "t": "Cycle de marche à suivre. Doit correspondre au nom de canal d'un générateur de démarche.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Curve": {
+      "v": 1,
+      "t": "Courbe",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Curve_tip": {
+      "v": 1,
+      "t": "Forme décrite au cours du cycle. Appui et balancement pour une jambe qui touche le sol ; sinus pour un balancement du corps ou une articulation qui ne se pose jamais.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Driver": {
+      "v": 1,
+      "t": "Piloté par",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Driver_tip": {
+      "v": 1,
+      "t": "Ce qui décide de l'orientation de cet axe. La correction de mise à niveau s'ajoute à tous les modes sauf le maintien du pied à plat.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundClearance": {
+      "v": 1,
+      "t": "Garde au sol {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundClearance_tip": {
+      "v": 1,
+      "t": "À quelle hauteur au-dessus du sol un pied posé doit se trouver. Un peu évite les frottements ; trop, et le pied n'atteint jamais le sol.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundSeek": {
+      "v": 1,
+      "t": "Recherche du sol {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundSeek_tip": {
+      "v": 1,
+      "t": "Degrés de mouvement de cet axe par mètre où son pied est au-dessus du sol. Nécessite le même nom de jambe sur le pied. Ne fait que descendre : utilisez une articulation qui allonge la jambe, généralement le genou.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HeightResponse": {
+      "v": 1,
+      "t": "Maintien de hauteur {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HeightResponse_tip": {
+      "v": 1,
+      "t": "Degrés de mouvement de cet axe par mètre au-dessus de la hauteur de caisse. Le signe dépend du sens dans lequel l'articulation déplie la jambe. Nécessite une hauteur de caisse sur le générateur de démarche.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KneeForward": {
+      "v": 1,
+      "t": "Genou plié vers l'avant - humain, pas oiseau",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KneeForward_tip": {
+      "v": 1,
+      "t": "Activé : un genou humain, plié vers l'avant. Désactivé : celui d'un oiseau, ou la patte arrière d'un chien. Correspond à la construction de la jambe. Différent de « monté à l'envers » sur l'articulation du genou, qui indique dans quel sens tourne cette charnière.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegIndex": {
+      "v": 1,
+      "t": "Numéro de jambe {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegIndex_tip": {
+      "v": 1,
+      "t": "Sur quelle jambe se trouve cet axe, en comptant à partir de un. Seuls les modes Alterné et Vague le lisent, et il remplace alors la phase. Zéro utilise la phase.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Nom de la jambe",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "La jambe à laquelle appartient cet axe. Donnez le même nom au pied agrippant en dessous pour que cet axe puisse chercher le sol.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Phase": {
+      "v": 1,
+      "t": "Phase {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Phase_tip": {
+      "v": 1,
+      "t": "Où cet axe commence dans le cycle, en fraction. Deux jambes alternées sont à 0 et 0,5.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchResponse": {
+      "v": 1,
+      "t": "Niveau avant-arrière {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchResponse_tip": {
+      "v": 2,
+      "t": "Degrés de mouvement de cet axe par degré où le marcheur pique du nez. Les jambes avant et arrière nécessitent des signes opposés. Inversez-le si cela empire.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Raked": {
+      "v": 1,
+      "t": "Cuisse construite inclinée {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Raked_tip": {
+      "v": 1,
+      "t": "De combien la cuisse est construite hors de l'axe propre de l'articulation, dans le plan d'oscillation. Zéro est droit. Si c'est faux, le pied manque sa cible. La configuration de la jambe le mesure.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reverse": {
+      "v": 1,
+      "t": "Ce genou est monté à l'envers",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reverse_tip": {
+      "v": 1,
+      "t": "Activez uniquement si cette articulation de genou tourne dans le sens opposé à ce dont la jambe a besoin. Pour un genou humain, utilisez plutôt « genou plié vers l'avant » sur la hanche, sinon la jambe se replie en deux.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RollResponse": {
+      "v": 1,
+      "t": "Niveau latéral {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RollResponse_tip": {
+      "v": 2,
+      "t": "Degrés de mouvement de cet axe par degré où le marcheur penche à gauche. Les jambes gauches et droites nécessitent des signes opposés.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Segment": {
+      "v": 1,
+      "t": "Partie de la jambe",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Segment_tip": {
+      "v": 1,
+      "t": "Quelle partie de la jambe cet axe déplace. Réglez l'articulation du haut sur hanche et celle du dessous sur genou, avec le même nom de jambe.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shin": {
+      "v": 1,
+      "t": "Genou au pied {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shin_tip": {
+      "v": 1,
+      "t": "Distance entre l'articulation sous celle-ci et le pied.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stance": {
+      "v": 1,
+      "t": "Appui {0} du cycle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWidth": {
+      "v": 1,
+      "t": "Écartement {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWidth_tip": {
+      "v": 2,
+      "t": "À quelle distance de sa hanche chaque pied se tient. Négatif le place vers l'intérieur, sous le marcheur. Plus large dans un sens ou dans l'autre laisse moins d'allonge pour la foulée.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stance_tip": {
+      "v": 1,
+      "t": "Part du cycle pendant laquelle cette jambe est au sol. Réglez le pied agrippant en dessous de la même façon.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandHeight": {
+      "v": 1,
+      "t": "Hauteur debout {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandHeight_tip": {
+      "v": 2,
+      "t": "À quelle distance sous cette articulation se trouve le pied posé. Détermine la hauteur du marcheur et l'allonge restante pour une foulée.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StepHeight": {
+      "v": 1,
+      "t": "Hauteur de pas {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StepHeight_tip": {
+      "v": 1,
+      "t": "De combien le pied se lève pendant son balancement. Assez pour dégager le sol, pas plus.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stride": {
+      "v": 1,
+      "t": "Foulée {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stride_tip": {
+      "v": 1,
+      "t": "Distance parcourue par le pied le long du sol à chaque pas. L'onglet avertit si la jambe ne peut pas l'atteindre.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Thigh": {
+      "v": 1,
+      "t": "Hanche au genou {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Thigh_tip": {
+      "v": 1,
+      "t": "Distance entre cette articulation et celle du dessous. Une valeur approximative suffit.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrimLimit": {
+      "v": 1,
+      "t": "Limite de correction {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrimLimit_tip": {
+      "v": 2,
+      "t": "Mouvement maximal de cet axe pour corriger le marcheur. Gardez-le bien dans la plage de l'articulation.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WideStance": {
+      "v": 1,
+      "t": "Position écartée",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WideStance_tip": {
+      "v": 2,
+      "t": "Les pieds se tiennent sur le côté des hanches selon l'écartement : vers l'extérieur, les jambes formant un V, ou vers l'intérieur sous le marcheur. Hanches à rotule uniquement.",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_Driver": {
+      "v": 1,
+      "t": "Piloté par : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_Following": {
+      "v": 1,
+      "t": "Suit « {0} » en phase {1}, amplitude {2}° autour de {3}°",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_NoDriver": {
+      "v": 1,
+      "t": "En attente du canal « {0} » (aucun générateur ne l'exécute)",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_FullStretch": {
+      "v": 1,
+      "t": "Cette jambe est complètement tendue : elle n'a pas de place pour avancer et le pied ne bougera pas. Baissez la hauteur debout sous {0} m.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipAxisNotAcross": {
+      "v": 2,
+      "t": "L'axe de cette hanche n'est pas transversal au marcheur : la jambe oscille latéralement et le marcheur pagaie au lieu de marcher. Tournez l'articulation pour que son axe sorte du flanc du véhicule. L'onglet Démarche affiche la direction du pas en rouge tant que ce n'est pas correct.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipNeedsTwoAxes": {
+      "v": 1,
+      "t": "Cette jambe pend au bout de l'axe de l'articulation, ce qui demande deux axes pour la faire osciller, et un bloc rotatif n'en a qu'un. Utilisez une rotule, ou montez celui-ci de côté pour que la jambe pende à côté.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipNotHanging": {
+      "v": 1,
+      "t": "La jambe de cette hanche ne pend pas vers le bas. Tournez l'articulation vers le bas hors de la coque, ou montez-la de côté pour que la jambe pende à côté.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRange": {
+      "v": 1,
+      "t": "Cette jambe a besoin que la hanche s'incline entre {0} et {1} degrés, mais elle n'est autorisée qu'entre {2} et {3}, donc la foulée sera trop courte. Élargissez la plage d'inclinaison ou raccourcissez la foulée.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRolled": {
+      "v": 2,
+      "t": "Cette hanche est tournée sur elle-même : la jambe oscille latéralement et le marcheur pagaie au lieu de marcher. Faites pivoter l'articulation d'un quart de tour autour de sa tige pour qu'elle soit orientée dans l'axe du véhicule, ou utilisez le curseur de rotation de jambe. L'onglet Démarche affiche la direction du pas en rouge tant que ce n'est pas correct.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_KneeRange": {
+      "v": 1,
+      "t": "La jambe « {0} » a besoin que ce genou bouge entre {1} et {2} degrés, mais il n'est autorisé qu'entre {3} et {4}, donc le pied n'atteindra pas le sol. Élargissez la plage de cette articulation ou baissez la hauteur de pas sur la hanche.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_KneeWithNoHip": {
+      "v": 1,
+      "t": "Ce genou est sur la jambe « {0} », mais aucune hanche ne porte ce nom de jambe, donc il ne sait pas de combien plier. La hanche est l'articulation supérieure de la jambe.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoLegName": {
+      "v": 1,
+      "t": "Cette articulation est réglée pour placer un pied mais n'a pas de nom de jambe, donc elle reste immobile. Donnez-lui un nom de jambe, et utilisez le même nom sur le genou en dessous.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NothingHoldsTheNose": {
+      "v": 2,
+      "t": "Cette jambe n'est qu'à {0} m du centre de masse dans l'axe du marcheur, trop près pour tenir l'avant, et son niveau avant-arrière est à zéro. Rien ne maintient le tangage du marcheur, il va lentement basculer. Réglez « niveau avant-arrière » sur cette hanche, appuyez sur le bouton de configuration, ou écartez davantage les jambes le long du véhicule.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_StrideTooLong": {
+      "v": 1,
+      "t": "Cette jambe doit faire une foulée de {0} m mais ne peut atteindre que {1} m à cette hauteur debout, donc le pied racle à chaque extrémité du pas. Raccourcissez la foulée ou baissez la hauteur debout.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_TwoHips": {
+      "v": 1,
+      "t": "Plusieurs articulations sont la hanche de la jambe « {0} ». Seule la première est utilisée. Donnez à chaque jambe son propre nom.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FootForward": {
+      "v": 1,
+      "t": "Pied en avant {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FootForward_tip": {
+      "v": 1,
+      "t": "À quelle distance devant la hanche le pied se tient. Négatif, c'est derrière. Laisse moins d'allonge pour la foulée.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SpreadMeetsTheOtherSide": {
+      "v": 1,
+      "t": "Ce pied est écarté si loin vers l'intérieur qu'il atteint le milieu du marcheur, où il rencontre le pied de l'autre côté. Rendez l'écartement moins négatif.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke": {
+      "v": 1,
+      "t": "Mouvement de hanche",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke_tip": {
+      "v": 1,
+      "t": "Comment cette hanche porte le pied vers l'avant et l'arrière. Réglé par le bouton de réglage du générateur de démarche.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipSwivelRange": {
+      "v": 1,
+      "t": "Cette jambe a besoin que la hanche pivote entre {0} et {1} degrés, mais elle n'est autorisée qu'entre {2} et {3}, donc la foulée sera trop courte. Élargissez la plage de pivotement ou raccourcissez la foulée.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRollRange": {
+      "v": 1,
+      "t": "Cette jambe a besoin que la hanche roule entre {0} et {1} degrés, mais elle n'est autorisée qu'entre {2} et {3}, donc la foulée sera trop courte. Élargissez la plage de roulis ou raccourcissez la foulée.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FollowsTheKnee": {
+      "v": 1,
+      "t": "Suit le genou {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FollowsTheKnee_tip": {
+      "v": 1,
+      "t": "De combien cette articulation tourne pour chaque degré de flexion du genou au-dessus. -1 garde le bas de la jambe dans l'alignement de la cuisse. 0 la laisse immobile. 1 s'enroule avec le genou.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SecondKneeRange": {
+      "v": 1,
+      "t": "La jambe « {0} » a besoin que ce second genou bouge entre {1} et {2} degrés, mais il n'est autorisé qu'entre {3} et {4}. Élargissez la plage de cette articulation ou baissez « Suit le genou ».",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

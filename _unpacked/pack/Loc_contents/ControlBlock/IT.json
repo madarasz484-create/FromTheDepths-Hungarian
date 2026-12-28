@@ -1,0 +1,209 @@
+{
+  "Items": {
+    "Status_Disabled": {
+      "v": 1,
+      "t": "<color=red><b>Disabilitato</b></color>",
+      "s": 0,
+      "d": ""
+    },
+    "Status_Executing": {
+      "v": 1,
+      "t": "<color=lime><b>In esecuzione</b></color>",
+      "s": 0,
+      "d": ""
+    },
+    "Status_DelayedExecution": {
+      "v": 1,
+      "t": "<color=cyan><i>Esecuzione ritardata in corso</i></color>",
+      "s": 0,
+      "d": ""
+    },
+    "Status_TooSoon": {
+      "v": 1,
+      "t": "<color=grey>Impossibile eseguire così presto</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Status_Enabled": {
+      "v": 1,
+      "t": "Abilitato",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Name": {
+      "v": 1,
+      "t": "Blocco di controllo Automatico",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Description": {
+      "v": 1,
+      "t": "Permette l'automazione di blocchi controllabili",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Disabled": {
+      "v": 1,
+      "t": "<!Disabilitato!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Priority": {
+      "v": 1,
+      "t": "Priorità:",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SlaveCondition": {
+      "v": 1,
+      "t": "Questo è un BCA a condizione dipendente",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SlaveAction": {
+      "v": 1,
+      "t": "Questo è un BCA ad azione dipendente",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Activate": {
+      "v": 1,
+      "t": "Attiva",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Executing": {
+      "v": 1,
+      "t": "<*In esecuzione*>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_DelayedExecution": {
+      "v": 1,
+      "t": "<<Esecuzione ritardata in corso>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TooSoon": {
+      "v": 1,
+      "t": "<&Impossibile eseguire così presto&>",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Modes": {
+      "v": 4,
+      "t": "I BCA hanno 3 modalità:\\n\\t. BCA Normale (condizione ed azione configurata=\\n\\t. Azione subordinata (solo l'azione è configurata)\\n\\t. Configurazione subordinata (è impostata solo la configurazione)",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ConnectionMultiple": {
+      "v": 1,
+      "t": "Nota che un BCA subordinato può essere collegato ad altri BCA normali",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ConnectionRequirements": {
+      "v": 1,
+      "t": "Per poter essere collegato, un BCA subordinato deve toccare un altro BCA e così via, fino a quando non raggiunge un BCA normale.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ConnectionRequired": {
+      "v": 1,
+      "t": "Un BCA \"subordinato\" deve essere \"connesso\" ad almeno un BCA normale",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SlaveAction": {
+      "v": 1,
+      "t": "Un'azione subordinata sarà eseguita quando il BCA a cui è collegato sarà eseguito",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SlaveCondition": {
+      "v": 1,
+      "t": "Una condizione subordinata aggiungerà la propria condizione al BCA normale a cui è connessa usando una porta logica di tipo \"AND\", quindi entrambe le condizioni dovranno essere soddisfatte per poter eseguire il BCA normale.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Premi <<Q>> per configurare le opzioni",
+      "s": 0,
+      "d": ""
+    },
+    "Description_OrIf": {
+      "v": 1,
+      "t": "o se",
+      "s": 0,
+      "d": ""
+    },
+    "Description_If": {
+      "v": 1,
+      "t": "se",
+      "s": 0,
+      "d": ""
+    },
+    "Description_Or": {
+      "v": 1,
+      "t": "o",
+      "s": 0,
+      "d": ""
+    },
+    "Description_Pressed": {
+      "v": 1,
+      "t": "è premuto",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Priority": {
+      "v": 1,
+      "t": "Priorità {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Priority_Tip": {
+      "v": 1,
+      "t": "I BCA saranno eseguiti nel loro ordine di priorità, nel caso in cui due BCA avessero la stessa priorità quello piazzato prima sarà eseguito prima",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Enabled": {
+      "v": 1,
+      "t": "E' Abilitato",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Enabled_Tip": {
+      "v": 1,
+      "t": "Attiva o disattiva il Blocco di Controllo Automatico",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EffectDelay": {
+      "v": 1,
+      "t": "Ritardo Effetto {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EffectDelay_Tip": {
+      "v": 1,
+      "t": "Il ritardo (in secondi) fra l'impulso di attivazione e l'avvenimento dell'effetto",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AffectRange": {
+      "v": 1,
+      "t": "Raggio di effetto {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AffectRange_Tip": {
+      "v": 1,
+      "t": "Cambia il raggio al di sotto del quale i blocchi saranno influenzati. Quando questo slider è al massimo, tutti i blocchi nel veicolo ne sarano influenzati. La distanza è misurata in blocchi, usando la distanza Manhattan, non quella Euclidea",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 4
+}

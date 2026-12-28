@@ -1,0 +1,143 @@
+{
+  "Items": {
+    "Attribute_HoverMovement": {
+      "v": 1,
+      "t": "Movimiento en vuelo estacionario",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoverMovement_desc": {
+      "v": 2,
+      "t": "Una buena opción para aerodeslizadores y helicópteros. Es más útil cuando el vehículo puede moverse en vertical, en lateral, cabecear y alabear.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance": {
+      "v": 2,
+      "t": "Distancia de bloqueo de guiñada: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance_tip": {
+      "v": 1,
+      "t": "Fuera de combate, dentro de esta distancia al punto de ruta deja de usar la guiñada para dirigirse y solo usa el movimiento adelante/lateral. Terminará girando hasta la rotación indicada en la orden de movimiento.",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeUsage": {
+      "v": 1,
+      "t": "Una variable de control POSITIVA es lateral a la derecha. La consigna es siempre 0. Por encima de la \"Distancia de bloqueo de guiñada\" anulamos nuestra velocidad lateral (usando la velocidad lateral como variable de proceso). Por debajo de la \"Distancia de bloqueo de guiñada\", la variable de proceso es el desplazamiento izquierda/derecha respecto al punto de ruta.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 2,
+      "t": "La consigna es el cabeceo que queremos y la variable de proceso es el cabeceo actual del vehículo. Una variable de control POSITIVA significa una orden de morro abajo y una variable de control NEGATIVA significa morro arriba. Al moverse hacia delante o hacia atrás más de un 20%, la consigna de cabeceo vendrá de la variable \"Cabeceo para adelante...\" multiplicada por la propulsión hacia delante. Algunos comportamientos especifican el cabeceo que se debe usar como consigna y, en ese caso, esta maniobra lo respetará.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollUsage": {
+      "v": 2,
+      "t": "La consigna es el alabeo que queremos y la variable de proceso es el alabeo actual del vehículo. Una variable de control POSITIVA significa una orden de alabeo a la derecha y una variable de control NEGATIVA significa alabeo a la izquierda. Al desplazarse lateralmente, la consigna de alabeo vendrá de la variable \"Alabeo para izquierda/derecha....\" multiplicada por la propulsión lateral. Algunos comportamientos especifican el alabeo que se debe usar como consigna y, en ese caso, esta maniobra lo respetará.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WaypointYawLock": {
+      "v": 1,
+      "t": "Controlando el acimut para apuntar al punto de ruta (bloqueo de guiñada)",
+      "s": 0,
+      "d": ""
+    },
+    "Message_DesiredRotation": {
+      "v": 1,
+      "t": "Controlando el acimut para girar hasta la rotación deseada",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AzimuthTooHigh": {
+      "v": 1,
+      "t": "Sin movimiento lateral. Acimut demasiado alto.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Move": {
+      "v": 1,
+      "t": "para moverse al punto de ruta",
+      "s": 0,
+      "d": ""
+    },
+    "Message_CancelLateralSpeedYawLock": {
+      "v": 1,
+      "t": "para anular la velocidad lateral (bloqueo de guiñada)",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StrafingRight": {
+      "v": 1,
+      "t": "Lateral a la derecha {0}: {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StrafingLeft": {
+      "v": 1,
+      "t": "Lateral a la izquierda {0}: {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReachAWaypointSuccessfully": {
+      "v": 1,
+      "t": "{0} requiere <<movimiento lateral>> para llegar bien a un punto de ruta.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_TurnOn": {
+      "v": 1,
+      "t": "{0} se beneficia de <<girar sobre sí mismo>>; si no, el vehículo puede volverse demasiado lento para girar con eficacia.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_StrafingIsRequired": {
+      "v": 1,
+      "t": "Se requiere <<movimiento lateral>> para seguir puntos de ruta mientras apuntamos a nuestro objetivo.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverAxisIsRequired": {
+      "v": 1,
+      "t": "Se requiere <<control vertical>> con el eje vertical para cualquier control de altitud.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStationary": {
+      "v": 1,
+      "t": "Se requerirá <<quedarse inmóvil sin estrellarse>>, ya que la propulsión hacia delante se cortará o invertirá.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForwardsPropulsion": {
+      "v": 1,
+      "t": "Se requerirá <<marcha atrás>>, ya que la propulsión hacia delante se invertirá.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReduceForwardWhileStillTurning": {
+      "v": 1,
+      "t": "Reducir avance y quitar lateral al girar más de: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReduceForwardWhileStillTurning_tip": {
+      "v": 1,
+      "t": "Mientras al vehículo le quede por girar más de este ángulo, avanza solo al 30% de potencia y deja de moverse en lateral, para girar más rápido.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage2": {
+      "v": 1,
+      "t": "La distancia se introduce en el módulo de control como variable de proceso y se mantiene siempre una consigna de 0. Un valor de control NEGATIVO será una orden hacia delante y un valor de control POSITIVO será una orden hacia atrás. El valor de control se reduce al 30% mientras al vehículo le quede por girar más del ángulo de \"Reducir avance y quitar lateral al girar más de\".",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

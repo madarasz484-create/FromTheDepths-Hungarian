@@ -1,0 +1,89 @@
+{
+  "Items": {
+    "Attribute_TimePerSample": {
+      "v": 1,
+      "t": "Tiempo por muestra {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimePerSample_tip": {
+      "v": 1,
+      "t": "El tiempo dedicado a medir la aceleración en cada paso. Cuanto mayor sea, más precisa será la medición, pero si todo el proceso tarda demasiado, puede salir todo mal...",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Steps": {
+      "v": 1,
+      "t": "Pasos {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Steps_tip": {
+      "v": 1,
+      "t": "El número de pasos en que se mide (entre -1 y 1)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RampingPoint": {
+      "v": 1,
+      "t": "Punto de rampa {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RampingPoint_tip": {
+      "v": 1,
+      "t": "El sistema de ajuste subirá progresivamente hasta esta cantidad y luego bajará hasta menos esta cantidad. Para alabeo, cabeceo y guiñada, un valor de 30 (grados) sería adecuado. Para el eje vertical, un valor de 50 (metros) sería adecuado.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ErrorWeighting": {
+      "v": 1,
+      "t": "Ponderación del error {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ErrorWeighting_tip": {
+      "v": 1,
+      "t": "La herramienta mide el error sumando el (tiempo de rampa en segundos) a la (integral del error absoluto de posición multiplicada por este término). Si quieres dar más importancia al tiempo de rampa, pon un valor bajo. Si quieres dar más importancia a la estabilidad en reposo, pon un valor alto.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Gain": {
+      "v": 1,
+      "t": "Ganancia {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Gain_tip": {
+      "v": 1,
+      "t": "La kP (ganancia)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DerivativeTime": {
+      "v": 1,
+      "t": "Tiempo derivativo {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DerivativeTime_tip": {
+      "v": 1,
+      "t": "El kD (tiempo derivativo) en segundos",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IntegralTime": {
+      "v": 1,
+      "t": "Tiempo integral {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IntegralTime_tip": {
+      "v": 1,
+      "t": "El kI (tiempo integral) en segundos",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

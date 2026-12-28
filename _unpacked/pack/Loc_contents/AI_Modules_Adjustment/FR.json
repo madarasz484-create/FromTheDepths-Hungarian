@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "Attribute_AltitudeAboveLand": {
+      "v": 1,
+      "t": "Altitude min. au-dessus du sol {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ShipStayOnWaterAndShallowLand": {
+      "v": 1,
+      "t": "Le navire restera sur l'eau <<et sur les terres ne dépassant pas {0} m de hauteur>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_StayOnWater": {
+      "v": 1,
+      "t": "Le navire restera sur l'eau à une profondeur supérieure à {0} m.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLandAndShallowWater": {
+      "v": 1,
+      "t": "Le char peut voyager sur terre <<et dans des eaux d'une profondeur inférieure à {0} m>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLand": {
+      "v": 1,
+      "t": "Le char restera sur une terre dont la hauteur au-dessus du niveau de la mer est supérieure à {0} m.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TurningCircle": {
+      "v": 1,
+      "t": "Le véhicule a un rayon de braquage de {0} mètres. Il utilisera une taille de grille de recherche de chemin de {1} m qui équivaut à une taille de pas sur la grille pleine résolution de {2} éléments.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConverted": {
+      "v": 1,
+      "t": "<<Les points de passage sont convertis en hauteur de l'océan / du terrain en raison de la recherche de trajectoire en surface>>. Les points de passage ont alors leur altitude <<limitée à {0} m>>. Ensuite, ils sont ajustés pour qu'ils soient <<au moins {1} m au-dessus de la terre>> et finalement ajustés pour qu'ils soient <<{2} m {3} le niveau de la mer (vagues incluses)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Below": {
+      "v": 1,
+      "t": "au-dessous",
+      "s": 0,
+      "d": ""
+    },
+    "String_Above": {
+      "v": 1,
+      "t": "au-dessus",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimited": {
+      "v": 1,
+      "t": "Les points de passage ont leur altitude <<limitée à {0} m>>. Ensuite, ils sont ajustés pour qu'ils soient <<au moins {1} m au-dessus de la terre>> et finalement ajustés pour qu'ils soient <<{2} m {3} le niveau de la mer (vagues incluses)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime_tip": {
+      "v": 1,
+      "t": "Le temps utilisé pour estimer la hauteur du terrain dans le futur. Par exemple, si vous définissez ce paramètre sur 2 secondes, il sondera la hauteur du terrain sous le véhicule 2 secondes plus tard et l'utilisera pour régler l'altitude du point de passage afin d'éviter de heurter le terrain.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime": {
+      "v": 1,
+      "t": "Temps de prédiction de la hauteur du terrain {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle_tip": {
+      "v": 3,
+      "t": "Le cercle le plus serré dans lequel ce véhicule peut réellement tourner. La recherche de chemin planifie ses itinéraires en fonction de lui.\n\nLe réduire ne fera pas tourner le véhicule plus vite. Il recevra seulement des itinéraires avec des virages impossibles, ce qui se traduit généralement par un avertissement <<hors de contrôle>>. Si un grand navire reçoit souvent cet avertissement, essayez d'abord d'augmenter cette valeur. Les déplacements navals et terrestres affichent le cercle dans lequel le véhicule a réellement tourné.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle": {
+      "v": 1,
+      "t": "Rayon de braquage {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding_tip": {
+      "v": 1,
+      "t": "Les bateaux à voiles ne peuvent souvent pas remonter au vent. Décochez cette case si votre véhicule dépend fortement des voiles.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding": {
+      "v": 1,
+      "t": "Autoriser la recherche de chemin face au vent",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse_tip": {
+      "v": 1,
+      "t": "Décochez cette case si votre véhicule ne peut pas reculer.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse": {
+      "v": 1,
+      "t": "Autoriser la marche arrière",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired_tip": {
+      "v": 1,
+      "t": "La hauteur du terrain dont vous avez besoin. Si vous réglez ce paramètre sur -2, vous pourrez trouver un chemin dans une masse d'eau de 2 mètres de profondeur.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired": {
+      "v": 1,
+      "t": "{0} m de hauteur de terrain requise",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired_tip": {
+      "v": 1,
+      "t": "Si vous réglez ce paramètre sur une valeur négative, vous pourrez monter sur le rivage (-2 = rivage de 2 m de haut)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired": {
+      "v": 1,
+      "t": "{0} m de profondeur d'eau requise",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max_tip": {
+      "v": 1,
+      "t": "Altitude maximale au-dessus du niveau de la mer",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max": {
+      "v": 1,
+      "t": "Altitude max. {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater_tip": {
+      "v": 2,
+      "t": "Limite minimale de l'altitude au-dessus de l'eau. Une valeur négative permet de naviguer sous l'eau.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater": {
+      "v": 1,
+      "t": "Altitude min. au-dessus du niveau de la mer {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveLand_tip": {
+      "v": 2,
+      "t": "Limite minimale de l'altitude au-dessus de la terre ferme.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Temps d'anticipation en relèvement {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Les collisions prévues dans ce délai déclencheront les routines d'évitement par changement de relèvement",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Temps d'anticipation en alt. {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Les collisions prévues dans ce délai déclencheront les routines d'évitement par changement d'altitude",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin": {
+      "v": 1,
+      "t": "Point de passage ramené à moins de {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin2": {
+      "v": 1,
+      "t": "Point de passage ramené à moins de {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedLand": {
+      "v": 1,
+      "t": "Ajustement d'alt.",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedSea": {
+      "v": 1,
+      "t": "Ajustement d'alt.",
+      "s": 0,
+      "d": ""
+    },
+    "String_caAltAdj": {
+      "v": 1,
+      "t": "Ajustement d'alt.",
+      "s": 0,
+      "d": ""
+    },
+    "String_caVertical": {
+      "v": 1,
+      "t": "Évitement de collision (vertical)",
+      "s": 0,
+      "d": ""
+    },
+    "String_colissionAdjusted": {
+      "v": 1,
+      "t": "Évitement de collision (vertical)",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAdjustedLand": {
+      "v": 1,
+      "t": "Évitement de collision (vertical)",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAvoidanceXz": {
+      "v": 1,
+      "t": "Évitement de collision (relèvement)",
+      "s": 0,
+      "d": ""
+    },
+    "String_landSurfacePathfinding": {
+      "v": 1,
+      "t": "Recherche d'itinéraire terrestre",
+      "s": 0,
+      "d": ""
+    },
+    "String_seaSurfacePathfinding": {
+      "v": 1,
+      "t": "Recherche d'itinéraire maritime",
+      "s": 0,
+      "d": ""
+    },
+    "String_xZAdjustedLand": {
+      "v": 1,
+      "t": "Évitement de collision (relèvement)",
+      "s": 0,
+      "d": ""
+    },
+    "String_xzAdjustedSea": {
+      "v": 1,
+      "t": "Évitement de collision (relèvement)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel": {
+      "v": 1,
+      "t": "Mesurer depuis le niveau moyen de la mer",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel_tip": {
+      "v": 2,
+      "t": "L'altitude min. au-dessus de l'eau est mesurée depuis le niveau moyen de la mer plutôt que depuis les vagues sous le véhicule, afin que les vagues ne rendent pas le contrôle de sustentation nerveux en vol bas et rapide. Réglez le minimum assez haut pour passer au-dessus des vagues. Activé par défaut.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimitedMeanSea": {
+      "v": 1,
+      "t": "L'altitude des points de passage est <<limitée à {0} m>>. Ils sont ensuite ajustés pour être <<au moins {1} m au-dessus du sol>>, puis enfin pour être <<{2} m {3} du niveau moyen de la mer>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConvertedMeanSea": {
+      "v": 1,
+      "t": "<<Les points de passage sont convertis à la hauteur de l'océan/du terrain en raison de la recherche de chemin en surface>>. L'altitude des points de passage est ensuite <<limitée à {0} m>>. Ils sont ensuite ajustés pour être <<au moins {1} m au-dessus du sol>>, puis enfin pour être <<{2} m {3} du niveau moyen de la mer>>.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

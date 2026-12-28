@@ -1,0 +1,137 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "How to use the complex controller component.",
+      "s": 300,
+      "d": "Complex controller"
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Complex controller",
+      "s": 300,
+      "d": "Complex controller"
+    },
+    "7ed34ce2-16d5-4a93-901e-0f0cc9327c97_header": {
+      "v": 1,
+      "t": "Complex Controller",
+      "s": 300,
+      "d": "Info 0 (header)"
+    },
+    "7ed34ce2-16d5-4a93-901e-0f0cc9327c97_paragraph": {
+      "v": 1,
+      "t": "The <<Complex Controller>> Component waits for key presses of [T], [G], [Y], [H], [U], [J], [I], [K], [O], [L], [Up Arrow] [Down Arrow], [Left Arrow] and [Right Arrow] and uses them to control <<Controllable Components>> based on how the player has setup the <<Inputs>> to those <<Controllable Components>>",
+      "s": 300,
+      "d": "Info 0 (para)"
+    },
+    "a0423dff-d336-4816-be49-f96cbc53256e_header": {
+      "v": 1,
+      "t": "Controllable Components",
+      "s": 300,
+      "d": "Info 1 (header)"
+    },
+    "a0423dff-d336-4816-be49-f96cbc53256e_paragraph": {
+      "v": 1,
+      "t": "There are many <<Controllable Components>> including propellers, rudders, jets, ion thrusters, air pumps, balloon deployers and spin blocks. Each can be set up to receive inputs coming from the <<Player>> via the <<Complex Controller>>",
+      "s": 300,
+      "d": "Info 1 (para)"
+    },
+    "98a8f49a-e8bc-4e8f-8275-6af478b3c1d2_header": {
+      "v": 1,
+      "t": "Controllable Component Inputs",
+      "s": 300,
+      "d": "Info 2 (header)"
+    },
+    "98a8f49a-e8bc-4e8f-8275-6af478b3c1d2_paragraph": {
+      "v": 1,
+      "t": "Press [Q] on a <<Controllable Component>> to bring up its <<Input>> selection menu. Click the buttons you want to associate to the <<Controllable Component>>. A <color=green>GREEN</color> <<Input>> means it will apply a <<Positive Stimulus>> and a <color=red>RED</color> <<Input>> means it will apply a <<Negative Stimulus>> when that <<Input>> is pressed.",
+      "s": 300,
+      "d": "Info 2 (para)"
+    },
+    "60a8898a-577a-4f8c-a0b3-69ae0d43f1cb_header": {
+      "v": 1,
+      "t": "Positive Stimulus",
+      "s": 300,
+      "d": "Info 3 (header)"
+    },
+    "60a8898a-577a-4f8c-a0b3-69ae0d43f1cb_paragraph": {
+      "v": 1,
+      "t": "A <<Positive Stimulus>> will deploy a balloon or increase air pump buoyancy or fire a propeller forwards",
+      "s": 300,
+      "d": "Info 3 (para)"
+    },
+    "a286e7b5-bdb8-45f0-b943-b1ec09893f83_header": {
+      "v": 1,
+      "t": "Negative Stimulus",
+      "s": 300,
+      "d": "Info 4 (header)"
+    },
+    "a286e7b5-bdb8-45f0-b943-b1ec09893f83_paragraph": {
+      "v": 1,
+      "t": "A <<Negative Stimulus>> will sever a balloon or decrease air pump buoyancy or fire a propeller backwards",
+      "s": 300,
+      "d": "Info 4 (para)"
+    },
+    "165cd058-881a-4731-95d6-ea2e1e52715e_header": {
+      "v": 1,
+      "t": "Variable Analogue Stimulus",
+      "s": 300,
+      "d": "Info 5 (header)"
+    },
+    "496510fd-1a92-45c2-acd4-23f2757f122e_header": {
+      "v": 1,
+      "t": "Variable analogue Stimulus",
+      "s": 300,
+      "d": "Info 6 (header)"
+    },
+    "496510fd-1a92-45c2-acd4-23f2757f122e_paragraph": {
+      "v": 1,
+      "t": "A <<Variable Analogue Stimulus>> can be achieved using a <<Drive Maintainer>> Component with a <<Complex Controller>>. This allows, for example, jets on the underside of a space ship to increase and decrease thrust slowly to maintain altitude",
+      "s": 300,
+      "d": "Info 6 (para)"
+    },
+    "016f9349-9d7b-4d8e-a3c5-0f7c13721dff_header": {
+      "v": 1,
+      "t": "Primary, Secondary, Tertiary Drive",
+      "s": 300,
+      "d": "Info 7 (header)"
+    },
+    "016f9349-9d7b-4d8e-a3c5-0f7c13721dff_paragraph": {
+      "v": 1,
+      "t": "<<Variable Analogue Stimulus>> is achieved by connecting <<Controllable Components>> to the <<Input>> of <<Primary>>, <<Secondary>> or <<Tertiary>> Drive. These drives can vary continuously between -5 and 5.",
+      "s": 300,
+      "d": "Info 7 (para)"
+    },
+    "cc0951f2-1f62-4115-81b7-1a0b531180eb_header": {
+      "v": 1,
+      "t": "Changing Primary, Secondary and Tertiary Drive",
+      "s": 300,
+      "d": "Info 8 (header)"
+    },
+    "cc0951f2-1f62-4115-81b7-1a0b531180eb_paragraph": {
+      "v": 1,
+      "t": "<<Primary>>, <<Secondary>> and <<Tertiary>> drives are controlled with a <<Drive Maintainer>>. Each <<Drive Maintainer>> can be set to control one of the drives. The <<Drive Maintainer>> uses <<Complex Controller>> <<Inputs>> to vary the drive it is controlling.",
+      "s": 300,
+      "d": "Info 8 (para)"
+    },
+    "29408c95-478a-4e63-8da7-6e8f1e9ea636_header": {
+      "v": 1,
+      "t": "Example",
+      "s": 300,
+      "d": "Info 9 (header)"
+    },
+    "29408c95-478a-4e63-8da7-6e8f1e9ea636_paragraph": {
+      "v": 1,
+      "t": "Place a <<Complex Controller>> and a <<Drive Maintainer>> and a <<Jet>> facing upwards. Set the <<Input>> of the <<Drive Maintainer>> to be [Up Arrow] for <<Positive Stimulus>> and [Down Arrow] for <<Negative Stimulus>>. Set the <<Drive Maintainer>> to control <<Primary Drive>>. Pressing [Up arrow] will now increase <<Primary Drive>> due to a <<Positive Stimulus>> to the <<Drive Maintainer>> and pressing [Down Arrow] will now decrease <<Primary Drive>> due to a <<Negative Stimulus>> to the <<Drive Maintainer>>. Set the <<Jet>> to have <<Positive Stimulus>> from the <<Primary Drive>>. You now have <<Variable Analogue>> control over the thrust of the upwards facing jet.",
+      "s": 300,
+      "d": "Info 9 (para)"
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systems",
+      "s": 300,
+      "d": "Complex controller"
+    }
+  },
+  "Language": 1
+}

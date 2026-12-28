@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Jak bloki otrzymują obrażenia i jak je ograniczyć.",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Pancerz i obrażenia",
+      "s": 0,
+      "d": ""
+    },
+    "7ab358fa-de63-4773-b4bc-1cdbdf824c4f_header": {
+      "v": 1,
+      "t": "Najważniejsze cechy",
+      "s": 0,
+      "d": ""
+    },
+    "7ab358fa-de63-4773-b4bc-1cdbdf824c4f_paragraph": {
+      "v": 1,
+      "t": "Każdy z <<bloków>> w grze ma własną wytrzymałość, która w różny sposób wpływa na różne rodzaje <<obrażeń>>.",
+      "s": 0,
+      "d": ""
+    },
+    "aa02d1df-34a5-497f-bddd-ae0b928a30ef_header": {
+      "v": 1,
+      "t": "Wytrzymałość bloków",
+      "s": 0,
+      "d": ""
+    },
+    "987eabfc-60cf-45db-8b2e-03a2ae36bcc6_header": {
+      "v": 1,
+      "t": "Punkty wytrzymałości",
+      "s": 0,
+      "d": ""
+    },
+    "987eabfc-60cf-45db-8b2e-03a2ae36bcc6_paragraph": {
+      "v": 1,
+      "t": "Każdy blok ma określoną liczbę <<punktów wytrzymałości>>, które w zasadzie są jego zdrowiem. Gdy spadną do zera, blok zostaje zniszczony.",
+      "s": 0,
+      "d": ""
+    },
+    "3d972fc7-f00e-4356-bba4-fab7337c657c_header": {
+      "v": 1,
+      "t": "Pancerz",
+      "s": 0,
+      "d": ""
+    },
+    "3d972fc7-f00e-4356-bba4-fab7337c657c_paragraph": {
+      "v": 1,
+      "t": "Każdy blok ma <<wartość pancerza.>> Im wyższa wartość, tym większa <<redukcja obrażeń>> i szansa na <<odbicie pocisków kinetycznych>>. Jeśli coś ma 10 AC, potrzebujesz 10 AP, aby to pokonać.",
+      "s": 0,
+      "d": ""
+    },
+    "a81f1f86-30da-48d0-8c82-0237cf4165f8_header": {
+      "v": 1,
+      "t": "Szansa na odbicie (kinetyczne)",
+      "s": 0,
+      "d": ""
+    },
+    "a81f1f86-30da-48d0-8c82-0237cf4165f8_paragraph": {
+      "v": 1,
+      "t": "Zależnie od <<kąta>>, pod jakim pocisk kinetyczny trafia w blok, może on <<zrykoszetować>>. Im wyższa klasa pancerza względem przebicia pancerza i im większe odchylenie od trafienia prostopadłego, tym większa szansa na rykoszet. Im większy kąt, tym większa też szansa na odbicie. Rykoszet uszkadza blok i może dalej uszkodzić kolejne.",
+      "s": 0,
+      "d": ""
+    },
+    "2f4d6662-f016-4a1d-a2e6-122f53ae2646_header": {
+      "v": 1,
+      "t": "Premia konstrukcyjna",
+      "s": 0,
+      "d": ""
+    },
+    "2f4d6662-f016-4a1d-a2e6-122f53ae2646_paragraph": {
+      "v": 1,
+      "t": "Możesz zyskać <<dodatkową premię>> do klasy pancerza, wzmacniając warstwę kolejną warstwą umieszczoną bezpośrednio za nią, złożoną z innego <<bloku konstrukcyjnego.>> Tylko jedna warstwa wzmacnia sąsiednią warstwę. <<Bloki konstrukcyjne>> znajdziesz w zakładce Bloki – należą do nich drewno, stop lekki, metal itd.",
+      "s": 0,
+      "d": ""
+    },
+    "9cfa68af-7483-46e9-b92e-a2928a65f599_header": {
+      "v": 1,
+      "t": "Rodzaje obrażeń",
+      "s": 0,
+      "d": ""
+    },
+    "a2a0f736-6ba6-47e3-8fe8-589357061b59_header": {
+      "v": 1,
+      "t": "Kinetyczne",
+      "s": 0,
+      "d": ""
+    },
+    "a2a0f736-6ba6-47e3-8fe8-589357061b59_paragraph": {
+      "v": 1,
+      "t": "Obrażenia <<kinetyczne>> występują w dwóch postaciach: zwykłe obrażenia kinetyczne i obrażenia <<udarowe>>. Obrażenia <<kinetyczne>> są zadawane wzdłuż <<toru lotu>> pocisku i dobrze nadają się do <<przebijania pancerza>>, aby dotrzeć do wrażliwych bloków wewnątrz. Obrażenia <<udarowe>> rozchodzą się na boki od punktu trafienia i dobrze zdzierają warstwy pancerza ze słabszych pojazdów. W systemie CIWS obrażenia kinetyczne są podwójne wobec rakiet i pocisków CRAM.",
+      "s": 0,
+      "d": ""
+    },
+    "bad812c8-a63b-4281-9dc9-1edeb2fd7021_header": {
+      "v": 1,
+      "t": "Wybuchowe",
+      "s": 0,
+      "d": ""
+    },
+    "bad812c8-a63b-4281-9dc9-1edeb2fd7021_paragraph": {
+      "v": 1,
+      "t": "<<Obrażenia wybuchowe>> są zadawane w <<obszarze działania>>. Obrażenia bloku to potencjalne obrażenia podzielone przez klasę pancerza bloku. Dzięki temu mocno opancerzone bloki znacznie ograniczają obrażenia od wybuchu (zwłaszcza warstwowe bloki konstrukcyjne). Promień wybuchu to maksymalny obszar, który może zostać uszkodzony. Im większy wybuch, tym większy obszar, na którym obrażenia rozkładają się na wiele bloków. W ciasnych przestrzeniach wybuchy zadają dodatkowe obrażenia, do 200% łącznych obrażeń. Obrażenia wybuchowe zadają podwójne obrażenia rakietom i pociskom CRAM w ramach systemu CIWS. Wybuchy mają wiele wariantów, więc najlepiej samemu to wypróbować!",
+      "s": 0,
+      "d": ""
+    },
+    "54e7cd54-3a43-4c39-b614-7c09ca2d4883_header": {
+      "v": 1,
+      "t": "Odłamkowe",
+      "s": 0,
+      "d": ""
+    },
+    "54e7cd54-3a43-4c39-b614-7c09ca2d4883_paragraph": {
+      "v": 1,
+      "t": "<<Odłamki (szrapnele) >>to małe pociski kinetyczne pochodzące z różnych źródeł. Choć działają jak małe pociski kinetyczne, warto pamiętać, że dzięki <<śrutowemu charakterowi>> rażenia są bardzo wszechstronne. Można ich używać przeciwlotniczo, do rażenia dużego obszaru, a nawet przeciwpancernie, jeśli skupi się je w wąski strumień. Przebicie pancerza odłamka wynosi 4. Odłamki HESH zależą od rodzaju pocisku.",
+      "s": 0,
+      "d": ""
+    },
+    "492ca322-d935-4e88-8448-7361ad107427_header": {
+      "v": 1,
+      "t": "EMP",
+      "s": 0,
+      "d": ""
+    },
+    "492ca322-d935-4e88-8448-7361ad107427_paragraph": {
+      "v": 1,
+      "t": "<<Obrażenia EMP>> działają w praktyce jak piorun trafiający w pojazd. Szukają w nim drogi najmniejszego oporu, <<uszkadzając lub niszcząc komponenty elektroniczne>>. Mogą je powstrzymywać bloki nieprzewodzące lub pochłaniać ochronniki przepięciowe.",
+      "s": 0,
+      "d": ""
+    },
+    "a012a883-0a51-4964-be13-8f425f41f86c_header": {
+      "v": 1,
+      "t": "Energetyczne (laser)",
+      "s": 0,
+      "d": ""
+    },
+    "a012a883-0a51-4964-be13-8f425f41f86c_paragraph": {
+      "v": 1,
+      "t": "<<Obrażenia laserowe>> działają w dużej mierze jak kinetyczne, ale bez szansy na rykoszet i bez utraty obrażeń przez premię konstrukcyjną. Osłona dymna i tarcze przeciwlaserowe znacznie ograniczają potencjał obrażeń lasera.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Mechanika",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

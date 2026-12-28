@@ -1,0 +1,1025 @@
+{
+  "Items": {
+    "WindowTitle": {
+      "v": 1,
+      "t": "Statistiques du missile",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle_Tip": {
+      "v": 1,
+      "t": "Caractéristiques de base du missile",
+      "s": 0,
+      "d": ""
+    },
+    "Table_ClusterMunition": {
+      "v": 1,
+      "t": "Sous-munition",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLengthReq": {
+      "v": 1,
+      "t": "Longueur de conteneur requise",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLengthReq_Tip": {
+      "v": 1,
+      "t": "Un conteneur à sous-munitions (et ses extensions) doit avoir cette longueur pour tirer cette munition",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolReq": {
+      "v": 1,
+      "t": "Volume de conteneur requis",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolReq_Tip": {
+      "v": 1,
+      "t": "Un conteneur à sous-munitions (et ses extensions) consommera ce volume en éjectant ce missile",
+      "s": 0,
+      "d": ""
+    },
+    "Table_ClusterLaunching": {
+      "v": 1,
+      "t": "Lancement de sous-munitions",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLength": {
+      "v": 1,
+      "t": "Longueur du conteneur",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLength_Tip": {
+      "v": 1,
+      "t": "Chaque contrôleur et extension de conteneur ajoute cette longueur à la longueur maximale d'une sous-munition",
+      "s": 0,
+      "d": ""
+    },
+    "Return_MPerModule": {
+      "v": 1,
+      "t": "{0} m par module ({1} modules = {2} m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolume": {
+      "v": 1,
+      "t": "Volume du conteneur",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolume_Tip": {
+      "v": 1,
+      "t": "Chaque contrôleur et extension de conteneur ajoute ce volume",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolume_Return": {
+      "v": 1,
+      "t": "{0} m³ par module ({1} modules = {2} m³)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Basics": {
+      "v": 1,
+      "t": "Généralités",
+      "s": 0,
+      "d": ""
+    },
+    "String_MissileCount": {
+      "v": 1,
+      "t": "x{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Health": {
+      "v": 1,
+      "t": "Points de vie",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Health_Tip": {
+      "v": 2,
+      "t": "Points de vie du missile. Les missiles subissent {0}X dégâts cinétiques et explosifs de toute source",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ReloadTime": {
+      "v": 1,
+      "t": "Temps de rechargement",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ReloadTime_Tip": {
+      "v": 1,
+      "t": "Temps de rechargement en secondes",
+      "s": 0,
+      "d": ""
+    },
+    "Row_AmmoCost": {
+      "v": 2,
+      "t": "Coût en matériaux",
+      "s": 0,
+      "d": ""
+    },
+    "Row_AmmoCost_Tip": {
+      "v": 2,
+      "t": "Coût en matériaux par rechargement",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Ammo/Sec": {
+      "v": 2,
+      "t": "Matériaux/s du lanceur",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Ammo/Sec_Tip": {
+      "v": 2,
+      "t": "Un tir continu consomme cette quantité de matériaux par seconde",
+      "s": 0,
+      "d": ""
+    },
+    "Row_GPPUsed": {
+      "v": 1,
+      "t": "Puissance de calcul générale utilisée",
+      "s": 0,
+      "d": ""
+    },
+    "Row_GPPUsed_Tip": {
+      "v": 1,
+      "t": "Une GPP insuffisante ajoute de l'imprécision",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInAir": {
+      "v": 2,
+      "t": "Portée de détection passive dans l'air",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInAir_Tip": {
+      "v": 2,
+      "t": "Le missile peut être détecté par des capteurs passifs à cette distance au-dessus de l'eau",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInWater": {
+      "v": 2,
+      "t": "Portée de détection passive dans l'eau",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInWater_Tip": {
+      "v": 2,
+      "t": "La torpille peut être détectée par des capteurs passifs à cette distance sous l'eau",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Lifetime": {
+      "v": 1,
+      "t": "Durée de vie",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Lifetime_Tip": {
+      "v": 1,
+      "t": "Le missile s'autodétruira une fois ce temps écoulé",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FreeVolume": {
+      "v": 1,
+      "t": "Volume interne libre",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FreeVolume_Tip": {
+      "v": 1,
+      "t": "Le missile dispose d'un volume interne libre équivalent à ce nombre de composants",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableLength": {
+      "v": 1,
+      "t": "Longueur du câble de harpon",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableLength_Tip": {
+      "v": 1,
+      "t": "Le harpon peut s'étendre jusqu'à cette distance",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableStrength": {
+      "v": 1,
+      "t": "Résistance du câble de harpon",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableStrength_Tip": {
+      "v": 3,
+      "t": "Le câble de harpon supporte cette force avant de rompre.\n1 de puissance de treuil = 2 de force.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Firepower": {
+      "v": 1,
+      "t": "Puissance de feu",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Firepower": {
+      "v": 1,
+      "t": "Puissance de feu",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Firepower_Tip": {
+      "v": 2,
+      "t": "Puissance de feu du pas de tir",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEDamage": {
+      "v": 1,
+      "t": "Dégâts HE",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEDamage_Tip": {
+      "v": 1,
+      "t": "Dégâts explosifs totaux",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HERadius": {
+      "v": 1,
+      "t": "Rayon HE",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HERadius_Tip": {
+      "v": 1,
+      "t": "Rayon de l'explosion",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragCount": {
+      "v": 1,
+      "t": "Nombre de fragments",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragCount_Tip": {
+      "v": 1,
+      "t": "Nombre de fragments libérés",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragDamage": {
+      "v": 1,
+      "t": "Dégâts des fragments",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragDamage_Tip": {
+      "v": 1,
+      "t": "Dégâts de chaque fragment",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragConeAngle": {
+      "v": 1,
+      "t": "Angle du cône de fragmentation",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragConeAngle_Tip": {
+      "v": 1,
+      "t": "Le cône dans lequel les fragments sont projetés",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragAP": {
+      "v": 1,
+      "t": "AP des fragments",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragAP_Tip": {
+      "v": 1,
+      "t": "Valeur AP des fragments",
+      "s": 0,
+      "d": ""
+    },
+    "Row_EMPDamage": {
+      "v": 1,
+      "t": "Dégâts EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Row_EMPDamage_Tip": {
+      "v": 1,
+      "t": "Dégâts EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATPenMetric": {
+      "v": 1,
+      "t": "Indice de pénétration HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragCount": {
+      "v": 1,
+      "t": "Nombre de fragments HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragDamage": {
+      "v": 1,
+      "t": "Dégâts des fragments HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragDamage_Tip": {
+      "v": 1,
+      "t": "Dégâts de chaque fragment HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragDamage_Format": {
+      "v": 1,
+      "t": "{0} ({1} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactDamPerM/S": {
+      "v": 1,
+      "t": "Dégâts d'impact par m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactDamPerM/S_Tip": {
+      "v": 1,
+      "t": "Le missile inflige ces dégâts d'impact pour chaque m/s de vitesse",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactAP": {
+      "v": 1,
+      "t": "AP d'impact",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactAP_Tip": {
+      "v": 1,
+      "t": "AP des dégâts d'impact infligés par le missile",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptRange": {
+      "v": 1,
+      "t": "Portée de l'intercepteur",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptRange_Tip": {
+      "v": 1,
+      "t": "Distance que peut atteindre chaque charge d'intercepteur",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDam": {
+      "v": 3,
+      "t": "Dégâts aux missiles S/M/L/H",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDam_Tip": {
+      "v": 3,
+      "t": "Dégâts de l'intercepteur aux missiles S/M/L/H",
+      "s": 0,
+      "d": ""
+    },
+    "Table_FlightCharacteristics": {
+      "v": 1,
+      "t": "Caractéristiques de vol",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed0": {
+      "v": 1,
+      "t": "Vitesse max. (0 m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed0_Tip": {
+      "v": 1,
+      "t": "Vitesse max. au niveau du sol",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed_Format": {
+      "v": 1,
+      "t": "{0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed300": {
+      "v": 1,
+      "t": "Vitesse max. (300 m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed300_Tip": {
+      "v": 1,
+      "t": "Vitesse max. à 300 m d'altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed300_Format": {
+      "v": 1,
+      "t": "{0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate0": {
+      "v": 1,
+      "t": "Vitesse de virage (0 m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate0_Tip": {
+      "v": 1,
+      "t": "Vitesse de virage max. à vitesse max. et au niveau du sol",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate0_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate300": {
+      "v": 1,
+      "t": "Vitesse de virage (300 m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate300_Tip": {
+      "v": 1,
+      "t": "Vitesse de virage max. à vitesse maximale et à 300 m d'altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate300_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters0": {
+      "v": 1,
+      "t": "Vitesse de virage avec propulseurs (0 m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters0_Tip": {
+      "v": 1,
+      "t": "Vitesse de virage max. avec tous les propulseurs de virage, à vitesse maximale et au niveau du sol",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters300": {
+      "v": 1,
+      "t": "Vitesse de virage avec propulseurs (300 m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters300_Tip": {
+      "v": 1,
+      "t": "Vitesse de virage max. avec tous les propulseurs de virage, à vitesse maximale et à 300 m d'altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters300_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeedWater": {
+      "v": 1,
+      "t": "Vitesse max. (eau)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeedWater_Tip": {
+      "v": 1,
+      "t": "Vitesse maximale dans l'eau",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeedWater_Format": {
+      "v": 1,
+      "t": "{0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWater": {
+      "v": 1,
+      "t": "Vitesse de virage (eau)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWater_Tip": {
+      "v": 1,
+      "t": "Vitesse de virage max. à vitesse maximale, dans l'eau",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWater_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_BaseTurnrate": {
+      "v": 1,
+      "t": "Vitesse de virage de base",
+      "s": 0,
+      "d": ""
+    },
+    "Row_BaseTurnrate_Tip": {
+      "v": 1,
+      "t": "Vitesse de virage de base",
+      "s": 0,
+      "d": ""
+    },
+    "Row_BaseTurnrate_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel": {
+      "v": 1,
+      "t": "Carburant",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel_Tip": {
+      "v": 1,
+      "t": "Quantité de carburant emportée par le missile",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel/s": {
+      "v": 1,
+      "t": "Carburant/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel/s_Tip": {
+      "v": 1,
+      "t": "Quantité de carburant consommée par le propulseur",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ThrustDur": {
+      "v": 1,
+      "t": "Durée de poussée",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ThrustDur_Tip": {
+      "v": 1,
+      "t": "Durée pendant laquelle le carburant emporté par le missile suffit",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ThrustDur_Format": {
+      "v": 1,
+      "t": "{0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterFuel/s": {
+      "v": 1,
+      "t": "Carburant/s (eau)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterFuel/s_Tip": {
+      "v": 1,
+      "t": "Quantité de carburant consommée par l'hélice",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterThrustDur": {
+      "v": 1,
+      "t": "Durée de poussée (eau)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterThrustDur_Tip": {
+      "v": 1,
+      "t": "Durée pendant laquelle le carburant emporté par la torpille suffit dans l'eau",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterThrustDur_Format": {
+      "v": 1,
+      "t": "{0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel": {
+      "v": 1,
+      "t": "Carburant des propulseurs de virage",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel_Tip": {
+      "v": 2,
+      "t": "Carburant total disponible pour les propulseurs de virage",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel/s": {
+      "v": 1,
+      "t": "Carburant/s des propulseurs de virage",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel/s_Tip": {
+      "v": 2,
+      "t": "Quantité de carburant consommée par seconde par les propulseurs de virage",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Detection": {
+      "v": 1,
+      "t": "Détection",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetectedSignals": {
+      "v": 1,
+      "t": "Signaux détectés",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetectedSignals_Tip": {
+      "v": 2,
+      "t": "Type de signal sur lequel la tête chercheuse se verrouille.\nVous pouvez vérifier la signature de détection de votre engin en mode construction, en faisant défiler les différentes vues de détection (touche par défaut : « point-virgule »).",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinDetecAngle": {
+      "v": 1,
+      "t": "Angle de détection minimal",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinDetecAngle_Tip": {
+      "v": 1,
+      "t": "La tête chercheuse ne voit pas les objets situés à un angle inférieur à celui-ci par rapport à son axe avant",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxDetecAngle": {
+      "v": 1,
+      "t": "Angle de détection maximal",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxDetecAngle_Tip": {
+      "v": 1,
+      "t": "La tête chercheuse ne voit pas les objets situés à un angle supérieur à celui-ci par rapport à son axe avant",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq": {
+      "v": 1,
+      "t": "Seuil minimal d'intensité du signal",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq_Tip": {
+      "v": 1,
+      "t": "Les signaux doivent avoir au moins cette intensité pour être détectés par la tête chercheuse.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq_Tip_2": {
+      "v": 2,
+      "t": "\nLa signature de détection de votre engin s'affiche en mode construction, en faisant défiler les différentes vues de détection (touche par défaut : « point-virgule »).",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq_Tip_3": {
+      "v": 2,
+      "t": "\nVous pouvez aussi utiliser la compétence « Visualiseur de détection » de l'avatar, dans « Objets de l'avatar » sur la fiche du personnage.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigReqStrength_Tip_4": {
+      "v": 2,
+      "t": "\n1 m de portée de détection = 1 d'intensité de signal à bout portant sous cet angle.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_SigStrengthMod": {
+      "v": 1,
+      "t": "Modificateur d'intensité du signal à 500/1000/2000/5000 m",
+      "s": 0,
+      "d": ""
+    },
+    "Row_SigStrengthMod_Tip": {
+      "v": 1,
+      "t": "L'intensité du signal d'une cible diminue à mesure qu'elle s'éloigne du missile",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod": {
+      "v": 1,
+      "t": "Modificateur de priorité de cible à angle 0/moitié/max.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod_Tip": {
+      "v": 1,
+      "t": "Le missile se verrouille sur la cible de plus haute priorité qu'il trouve",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod_Tip_2": {
+      "v": 2,
+      "t": "\nPriorité de la cible = SIGNAL_STRENGTH_AT_CURRENT_RANGE * ANGLE_MODIFIER",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod_Tip_3": {
+      "v": 2,
+      "t": "\nL'angle ne modifie que la priorité : si l'intensité du signal à cette distance dépasse le seuil, la cible est détectée sous n'importe quel angle compris dans le champ de vision de la tête chercheuse",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxHeatDecoyStrength": {
+      "v": 1,
+      "t": "Intensité max. du signal des leurres thermiques",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxHeatDecoyStrength_Tip": {
+      "v": 2,
+      "t": "Signature thermique si tous les leurres thermiques sont actifs.\n800 équivaut à un énorme réacteur atteignant son maximum de 800 C° ou à un véhicule affichant une portée de détection thermique de 800 m dans la vue de construction.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxRadarSimStrength": {
+      "v": 1,
+      "t": "Intensité max. du signal des simulateurs radar",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxRadarSimStrength_Tip": {
+      "v": 2,
+      "t": "Signature radar si tous les simulateurs de cible radar et bouées sont actifs.\n250 équivaut à un véhicule affichant une portée de détection radar de 250 m dans la vue de construction.\nÀ titre de référence, c'est un mur de métal de 10x10 m vu sous un angle de 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSonarSimStrength": {
+      "v": 1,
+      "t": "Intensité max. du signal des simulateurs sonar",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSonarSimStrength_Tip": {
+      "v": 2,
+      "t": "Signature sonar si tous les simulateurs de cible sonar et bouées sont actifs.\n500 équivaut à un véhicule affichant une portée de détection sonar de 500 m dans la vue de construction.\nÀ titre de référence, c'est un mur de métal de 10x10 m vu sous un angle de 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeActive": {
+      "v": 1,
+      "t": "Portée de détection active",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeActive_Tip": {
+      "v": 1,
+      "t": "Le missile peut être détecté à cette distance par des capteurs actifs (par ex. sonar et radar)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDamCram": {
+      "v": 1,
+      "t": "Dégâts aux projectiles CRAM de 1-2 m",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDamCram_Tip": {
+      "v": 1,
+      "t": "Dégâts infligés aux projectiles CRAM. Les dégâts sont directement proportionnels au diamètre du projectile",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDamCram_Format": {
+      "v": 1,
+      "t": "{0}-{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HealthWithArmorValue": {
+      "v": 2,
+      "t": "{0} (blindage : {1})",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptAp": {
+      "v": 2,
+      "t": "Pénétration de blindage de l'intercepteur",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptAp_Tip": {
+      "v": 1,
+      "t": "Pénétration de blindage de la tête d'interception",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteBaseError": {
+      "v": 1,
+      "t": "Erreur max. du guidage à distance",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteBaseError_Tip": {
+      "v": 1,
+      "t": "Le missile peut s'écarter de la cible jusqu'à cette marge",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxError": {
+      "v": 1,
+      "t": "Erreur max. du guidage à distance à 0 GPP",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxError_Tip": {
+      "v": 1,
+      "t": "Un missile à 0 GPP peut s'écarter de la cible jusqu'à cette marge",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteInterferenceFactor": {
+      "v": 1,
+      "t": "Multiplicateur d'erreur par interférence ECM",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteInterferenceFactor_Tip": {
+      "v": 1,
+      "t": "L'erreur supplémentaire ajoutée par les brouilleurs de capteurs est multipliée par ce nombre",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLockDistance": {
+      "v": 1,
+      "t": "Distance max. de verrouillage laser",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLockDistance_Tip": {
+      "v": 1,
+      "t": "Distance maximale entre le point d'arrivée du laser et le missile permettant un verrouillage",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamSeenDistanceNoLimit": {
+      "v": 1,
+      "t": "Aucune limite",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLength": {
+      "v": 1,
+      "t": "Longueur du faisceau de l'émetteur laser",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLength_Tip": {
+      "v": 1,
+      "t": "Le faisceau laser du bloc émetteur porte jusqu'à cette distance",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxStabilityError": {
+      "v": 1,
+      "t": "Erreur max. du guidage à distance à 0 % de stabilité",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxStabilityError_Tip": {
+      "v": 1,
+      "t": "Si la stabilité du véhicule est de 0 %, le missile peut s'écarter de la cible jusqu'à cette marge",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireFuel": {
+      "v": 1,
+      "t": "Combustible incendiaire",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireFuel_Tip": {
+      "v": 1,
+      "t": "Combustible disponible pour l'incendie allumé",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireIntensity": {
+      "v": 1,
+      "t": "Intensité incendiaire",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireIntensity_Tip": {
+      "v": 1,
+      "t": "Intensité de l'incendie allumé",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireOxidizer": {
+      "v": 1,
+      "t": "Comburant incendiaire",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireOxidizer_Tip": {
+      "v": 1,
+      "t": "Comburant disponible pour l'incendie allumé",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection": {
+      "v": 1,
+      "t": "Rejet des leurres, tiré une fois par missile",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection_Tip": {
+      "v": 2,
+      "t": "Au lancement, chaque missile tire une fois au hasard, dans cette plage, la part du signal d'un leurre à laquelle il croit, et garde cette valeur pendant tout son vol. Chaque leurre rencontré est réduit d'autant, si bien que certains missiles d'une salve sont trompés et d'autres non. Plus de leurres n'améliore pas les chances contre un missile donné. ",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection_Tip_2": {
+      "v": 1,
+      "t": "Ajouter un processeur de signal décale toute la plage vers le bas. ",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection_Tip_3": {
+      "v": 1,
+      "t": "Par ailleurs, les leurres volant à moins de {0} m les uns des autres partagent un seul signal, donc les leurres sont plus efficaces dispersés.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxRadarSimStrength_Tip_Fade": {
+      "v": 2,
+      "t": "\nUn simulateur de cible radar n'émet cette intensité que pendant ses {0} s d'activité initiales. Ensuite, son signal est divisé par deux toutes les {1} s. Les bouées radar ne s'affaiblissent pas.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSonarSimStrength_Tip_Fade": {
+      "v": 2,
+      "t": "\nUn simulateur de cible sonar n'émet cette intensité que pendant ses {0} s d'activité initiales. Ensuite, son signal est divisé par deux toutes les {1} s. Les bouées sonar ne s'affaiblissent pas.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

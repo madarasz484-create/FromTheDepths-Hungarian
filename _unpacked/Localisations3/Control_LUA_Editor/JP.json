@@ -1,0 +1,6635 @@
+{
+  "Items": {
+    "!!!NOTE_TO_TRANSLATORS!!!": {
+      "v": 1,
+      "t": "「word: [word2] text」または「[word] text」形式のFieldの文字列では、wordとword2は翻訳せず、textのみを翻訳してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Area_LUAEditor": {
+      "v": 1,
+      "t": "Luaエディター {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Area_LuaEditor_Desc": {
+      "v": 1,
+      "t": "（他のプレイヤーが行っている変更を見るには「前回の内容をロード」を押す必要があります）",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Options": {
+      "v": 1,
+      "t": "オプション",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Ai": {
+      "v": 1,
+      "t": "AI",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Ai_Tip": {
+      "v": 1,
+      "t": "AIの操作",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Awareness": {
+      "v": 1,
+      "t": "自己認識",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Awareness_Tip": {
+      "v": 1,
+      "t": "自ビークルの情報を調べる関数を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Basics": {
+      "v": 1,
+      "t": "基本",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Basics_Tip": {
+      "v": 1,
+      "t": "動作するLuaコードを組むための基本を学びます。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ClearLog": {
+      "v": 1,
+      "t": "ログをクリア",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Components": {
+      "v": 1,
+      "t": "コンポーネント",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Components_Tip": {
+      "v": 1,
+      "t": "ビークルのコンポーネントを扱う関数を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Exit": {
+      "v": 1,
+      "t": "終了（変更は保存されません）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FleetAwareness": {
+      "v": 1,
+      "t": "艦隊認識",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FleetAwareness_Tip": {
+      "v": 1,
+      "t": "艦隊の情報を取得する方法を学びます。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Friendlies": {
+      "v": 1,
+      "t": "友軍",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Friendlies_Tip": {
+      "v": 1,
+      "t": "友軍ビークルの位置を調べる関数を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_GenericBlockTargeter": {
+      "v": 1,
+      "t": "GenericBlockTargeter",
+      "s": 0,
+      "d": ""
+    },
+    "Button_GenericBlockTargeter_Tip": {
+      "v": 1,
+      "t": "GenericBlockGetterとGenericBlockSetterの関数を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Libraries": {
+      "v": 1,
+      "t": "ライブラリ",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Libraries_Tip": {
+      "v": 1,
+      "t": "使用できる数学ライブラリの情報を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LoadPrevious": {
+      "v": 1,
+      "t": "変更を取り消し（前回の内容をロード）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Misc": {
+      "v": 1,
+      "t": "その他",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Misc_Tip": {
+      "v": 1,
+      "t": "その他の関数を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ProjectileWarning": {
+      "v": 1,
+      "t": "発射体警告",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ProjectileWarning_Tip": {
+      "v": 1,
+      "t": "メインフレームの発射体警告データベースにアクセスする関数を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Propulsion": {
+      "v": 1,
+      "t": "推進",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Propulsion_Tip": {
+      "v": 1,
+      "t": "推進リクエストのインターフェース関数を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Resources": {
+      "v": 1,
+      "t": "リソース",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Resources_Tip": {
+      "v": 1,
+      "t": "リソースの情報を取得する方法を学びます。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RestartRunning": {
+      "v": 1,
+      "t": "実行を再開",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SaveF8": {
+      "v": 1,
+      "t": "変更を適用（保存）（F8）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SelectAllCtrla": {
+      "v": 1,
+      "t": "すべて選択（CTRL+A）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpinBlocks": {
+      "v": 1,
+      "t": "スピンブロックとピストン",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpinBlocks_Tip": {
+      "v": 1,
+      "t": "スピンブロックとピストンを制御する関数を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StopRunning": {
+      "v": 1,
+      "t": "実行を停止",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Subconstructs": {
+      "v": 1,
+      "t": "サブオブジェクト",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Subconstructs_Tip": {
+      "v": 1,
+      "t": "サブオブジェクト（タレット、ピストン、スピンブロック）を制御する関数を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Syntax": {
+      "v": 1,
+      "t": "構文",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Syntax_Tip": {
+      "v": 1,
+      "t": "Luaの基本的な構文を学びます。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_TargetInfo": {
+      "v": 1,
+      "t": "ターゲット情報",
+      "s": 0,
+      "d": ""
+    },
+    "Button_TargetInfo_Tip": {
+      "v": 1,
+      "t": "ターゲット情報リクエストのインターフェース関数を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Weapons": {
+      "v": 1,
+      "t": "武器",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Weapons_Tip": {
+      "v": 1,
+      "t": "武器の照準と発射を行う関数を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AIMode_Functionality": {
+      "v": 1,
+      "t": "AIメインフレームのモードを返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AIMode_Outputs": {
+      "v": 1,
+      "t": "[string] AIのモードを返します。取り得るモード：off、on",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AddPropulsionRequest_Functionality": {
+      "v": 1,
+      "t": "指定した軸に推進リクエストを追加します。同じフレームでその軸に対して行われた他のリクエストに加算され、-1から1の範囲に制限されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AddPropulsionRequest_Inputs": {
+      "v": 1,
+      "t": "type: Main = 0, Secondary = 1, Tertiary = 2 , Roll = 3, Pitch = 4, Yaw = 5, Forwards = 6, Up = 7, Right = 8, A = 9, B = 10, C = 11, D = 12, E = 13]\ndrive: [float] 軸に加算する量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWEaponInDirectionOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "タレット自体は動かさずに、タレット上の特定の武器を照準します。x,y,zの各成分の代わりに単一のVector3を渡すオーバーロードも使用できます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "AimWeaponInDirectionと同じ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnTurretOrSpinner_Functionality": {
+      "v": 1,
+      "t": "タレット自体は動かさずに、タレット上の特定の武器を照準します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnTurretOrSpinner_Inputs": {
+      "v": 1,
+      "t": "第1引数はタレット／スピナーのインデックスになります。それ以外は「AimWeaponInDirection」を参照してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnTurretOrSpinner_Outputs": {
+      "v": 1,
+      "t": "AimWeaponInDirectionと同じ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirection_Functionality": {
+      "v": 1,
+      "t": "武器を特定の方向に向けます。タレットの場合は、タレット自体とタレット上のすべての武器を照準します。x,y,zの各成分の代わりに単一のVector3を渡すオーバーロードも使用できます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirection_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 0が最初の武器。\nx,y,z: [floats] 向ける方向のワールド座標系での各成分。正規化する必要はありません。\nweaponSlot: [int] 0ですべて、それ以外は1から5。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirection_Outputs": {
+      "v": 1,
+      "t": "[int] この方向に発射できる武器の数。なければ0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_CustomName": {
+      "v": 1,
+      "t": "CustomName:[string] ブロックに付けられたカスタム名",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_Forwards": {
+      "v": 1,
+      "t": "Forwards:[Vector3] ワールド座標（東、上、北）における前方向",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_LocalForwards": {
+      "v": 1,
+      "t": "LocalForwards:[Vector3] ビークル座標（右、上、前）における前方向",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_LocalPosition": {
+      "v": 1,
+      "t": "LocalPosition:[Vector3] ビークル座標（右、上、前）における位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_LocalPositionRelativeToCom": {
+      "v": 1,
+      "t": "LocalPositionRelativeToCom:[Vector3] 重心を基準としたローカル位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_LocalRotation": {
+      "v": 1,
+      "t": "LocalRotation:[Quaternion] ビークル（またはタレット）の座標系におけるブロックの回転。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_Position": {
+      "v": 1,
+      "t": "Position:[Vector3] ワールド座標（東、上、北）における位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_Rotation": {
+      "v": 1,
+      "t": "Rotation:[Quaternion] ワールド座標におけるブロックの回転",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_Valid": {
+      "v": 1,
+      "t": "Valid:[bool] falseの場合、このBlockInfoパケットは使用できません",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ClearLogs_Functionality": {
+      "v": 1,
+      "t": "ログを消去します。特に害はありません！",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponenGetFloatLogic_Outputs": {
+      "v": 1,
+      "t": "[float] このコンポーネントの最初の浮動小数点ロジック。浮動小数点ロジックを持たないコンポーネントや、存在しないブロックインデックスの場合は0を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBlockInfo_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの詳細なBlockInfoオブジェクトを返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBlockInfo_Inputs": {
+      "v": 1,
+      "t": "type: [int] 情報を取得したいコンポーネントの種類。\nindex: [int] ブロック情報を取得したいコンポーネントのインデックス。\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBlockInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] コンポーネントに関するBlockInfo構造体。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic1_Functionality": {
+      "v": 1,
+      "t": "コンポーネントのブール値（true/false）を返します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。デフォルトの戻り値はfalseです。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] ブールロジックを取得したいコンポーネントの種類。\nblockIndex: [int] ブールロジックを取得したいコンポーネントのインデックス。\npropertyIndex: [int] 取得したいブールロジックのインデックス。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic1_Outputs": {
+      "v": 1,
+      "t": "[bool] このコンポーネントの指定したブールロジック。ブールロジックを持たないコンポーネントや、存在しないインデックスの場合はfalseを返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic_Functionality": {
+      "v": 1,
+      "t": "コンポーネントのブール値（true/false）を返します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。デフォルトの戻り値はfalseです。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] ブールロジックを取得したいコンポーネントの種類。\nblockIndex: [int] ブールロジックを取得したいコンポーネントのインデックス。\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic_Outputs": {
+      "v": 1,
+      "t": "[bool] このコンポーネントの最初のブールロジック。ブールロジックを持たないコンポーネントや、存在しないブロックインデックスの場合はfalseを返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetCount_Functionality": {
+      "v": 1,
+      "t": "この種類のコンポーネントの数を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetCount_Outputs": {
+      "v": 1,
+      "t": "[int] この種類のコンポーネントの数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetCount_Type": {
+      "v": 1,
+      "t": "type: [int] 数を取得したいコンポーネントの種類。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetFloatLogic1_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの浮動小数点値を返します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。デフォルトの戻り値は0です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetFloatLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 浮動小数点ロジックを取得したいコンポーネントの種類。\nblockIndex: [int] 浮動小数点ロジックを取得したいコンポーネントのインデックス。\npropertyIndex: [int] 取得したい浮動小数点ロジックのインデックス。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetFloatLogic1_Outputs": {
+      "v": 1,
+      "t": "[float] このコンポーネントの指定した浮動小数点ロジック。浮動小数点ロジックを持たないコンポーネントや、存在しないインデックスの場合は0を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetFloatLogic_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの浮動小数点値を返します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。デフォルトの戻り値は0です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic1_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの整数値を返します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。デフォルトの戻り値は0です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 整数ロジックを取得したいコンポーネントの種類。\nblockIndex: [int] 整数ロジックを取得したいコンポーネントのインデックス。\npropertyIndex: [int] 取得したい整数ロジックのインデックス。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic1_Outputs": {
+      "v": 1,
+      "t": "[int] このコンポーネントの指定した整数ロジック。整数ロジックを持たないコンポーネントや、存在しないインデックスの場合は0を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの整数値を返します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。デフォルトの戻り値は0です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 整数ロジックを取得したいコンポーネントの種類。\nblockIndex: [int] 整数ロジックを取得したいコンポーネントのインデックス。\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic_Outputs": {
+      "v": 1,
+      "t": "[int] このコンポーネントの最初の整数ロジック。整数ロジックを持たないコンポーネントや、存在しないブロックインデックスの場合は0を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetLocalPosition_Functionality": {
+      "v": 1,
+      "t": "このコンポーネントのビークル内でのローカル位置を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetLocalPosition_inputs": {
+      "v": 1,
+      "t": "type: [int] ローカル位置を取得したいコンポーネントの種類。\nindex: [int] 位置を取得したいコンポーネントのインデックス。\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic1_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの指定したブールロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] ブールロジックを設定したいコンポーネントの種類。\nblockIndex: [int] ブールロジックを設定したいコンポーネントのインデックス。\npropertyIndex1: [int] 設定したいブールロジックのインデックス。\nbool1: [bool] 設定したいtrue/false値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic2_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの指定した2つのブールロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic2_Inputs": {
+      "v": 1,
+      "t": "type: [int] ブールロジックを設定したいコンポーネントの種類。\nblockIndex: [int] ブールロジックを設定したいコンポーネントのインデックス。\npropertyIndex1: [int] 設定したい1つ目のブールロジックのインデックス。\nbool1: [bool] 1つ目のロジックに設定するtrue/false値。\npropertyIndex2: [int] 設定したい2つ目のブールロジックのインデックス。\nbool2: [bool] 2つ目のロジックに設定するtrue/false値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic3_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの指定した3つのブールロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic3_Inputs": {
+      "v": 1,
+      "t": "type: [int] ブールロジックを設定したいコンポーネントの種類。\nblockIndex: [int] ブールロジックを設定したいコンポーネントのインデックス。\npropertyIndex1: [int] 設定したい1つ目のブールロジックのインデックス。\nbool1: [bool] 1つ目のロジックに設定するtrue/false値。\npropertyIndex2: [int] 設定したい2つ目のブールロジックのインデックス。\nbool2: [bool] 2つ目のロジックに設定するtrue/false値。\npropertyIndex3: [int] 設定したい3つ目のブールロジックのインデックス。\nbool3: [bool] 3つ目のロジックに設定するtrue/false値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll1_Functionality": {
+      "v": 1,
+      "t": "特定の種類のすべてのコンポーネントについて、指定したブールロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll1_Inputs": {
+      "v": 1,
+      "t": "type: [int] ブールロジックを設定したいコンポーネントの種類。\nblockIndex: [int] ブールロジックを設定したいコンポーネントのインデックス。\npropertyIndex1: [int] 設定したいブールロジックのインデックス。\nbool1: [bool] 設定したいtrue/false値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll2_Functionality": {
+      "v": 1,
+      "t": "特定の種類のすべてのコンポーネントについて、指定した2つのブールロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll2_Inputs": {
+      "v": 1,
+      "t": "type: [int] ブールロジックを設定したいコンポーネントの種類。\npropertyIndex1: [int] 設定したい1つ目のブールロジックのインデックス。\nbool1: [bool] 1つ目のロジックに設定するtrue/false値。\npropertyIndex2: [int] 設定したい2つ目のブールロジックのインデックス。\nbool2: [bool] 2つ目のロジックに設定するtrue/false値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll3_Functionality": {
+      "v": 1,
+      "t": "特定の種類のすべてのコンポーネントについて、指定した3つのブールロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll3_Inputs": {
+      "v": 1,
+      "t": "type: [int] ブールロジックを設定したいコンポーネントの種類。\npropertyIndex1: [int] 設定したい1つ目のブールロジックのインデックス。\nbool1: [bool] 1つ目のロジックに設定するtrue/false値。\npropertyIndex2: [int] 設定したい2つ目のブールロジックのインデックス。\nbool2: [bool] 2つ目のロジックに設定するtrue/false値。\npropertyIndex3: [int] 設定したい3つ目のブールロジックのインデックス。\nbool3: [bool] 3つ目のロジックに設定するtrue/false値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll_Functionality": {
+      "v": 1,
+      "t": "特定の種類のすべてのコンポーネントについて、最初のブールロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll_Inputs": {
+      "v": 1,
+      "t": "type: [int] ブールロジックを設定したいコンポーネントの種類。\bool [bool] 設定したいbool値（true/false）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの最初のブールロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] ブールロジックを設定したいコンポーネントの種類。\nindex: [int] ブールロジックを設定したいコンポーネントのインデックス。\nbool: [bool] 設定したいtrue/false値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic1_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの指定した浮動小数点ロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 浮動小数点ロジックを設定したいコンポーネントの種類。\nblockIndex: [int] 浮動小数点ロジックを設定したいコンポーネントのインデックス。\npropertyIndex1: [int] 設定したい浮動小数点ロジックのインデックス。\nfloat1: [float] 設定したい浮動小数点値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic2_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの指定した2つの浮動小数点ロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 浮動小数点ロジックを設定したいコンポーネントの種類。\nblockIndex: [int] 浮動小数点ロジックを設定したいコンポーネントのインデックス。\npropertyIndex1: [int] 設定したい1つ目の浮動小数点ロジックのインデックス。\nfloat1: [float] 1つ目のロジックに設定する浮動小数点値。\npropertyIndex2: [int] 設定したい2つ目の浮動小数点ロジックのインデックス。\nfloat2: [float] 2つ目のロジックに設定する浮動小数点値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic3_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの指定した3つの浮動小数点ロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 浮動小数点ロジックを設定したいコンポーネントの種類。\nblockIndex: [int] 浮動小数点ロジックを設定したいコンポーネントのインデックス。\npropertyIndex1: [int] 設定したい1つ目の浮動小数点ロジックのインデックス。\nfloat1: [float] 1つ目のロジックに設定する浮動小数点値。\npropertyIndex2: [int] 設定したい2つ目の浮動小数点ロジックのインデックス。\nfloat2: [float] 2つ目のロジックに設定する浮動小数点値。\npropertyIndex3: [int] 設定したい3つ目の浮動小数点ロジックのインデックス。\nfloat3: [float] 3つ目のロジックに設定する浮動小数点値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll1_Functionality": {
+      "v": 1,
+      "t": "特定の種類のすべてのコンポーネントについて、指定した浮動小数点ロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll2_Functionality": {
+      "v": 1,
+      "t": "特定の種類のすべてのコンポーネントについて、指定した2つの浮動小数点ロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 浮動小数点ロジックを設定したいコンポーネントの種類。\npropertyIndex1: [int] 設定したい1つ目の浮動小数点ロジックのインデックス。\nfloat1: [float] 1つ目のロジックに設定する浮動小数点値。\npropertyIndex2: [int] 設定したい2つ目の浮動小数点ロジックのインデックス。\nfloat2: [float] 2つ目のロジックに設定する浮動小数点値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll3_Functionality": {
+      "v": 1,
+      "t": "特定の種類のすべてのコンポーネントについて、指定した3つの浮動小数点ロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 浮動小数点ロジックを設定したいコンポーネントの種類。\npropertyIndex1: [int] 設定したい1つ目の浮動小数点ロジックのインデックス。\nfloat1: [float] 1つ目のロジックに設定する浮動小数点値。\npropertyIndex2: [int] 設定したい2つ目の浮動小数点ロジックのインデックス。\nfloat2: [float] 2つ目のロジックに設定する浮動小数点値。\npropertyIndex3: [int] 設定したい3つ目の浮動小数点ロジックのインデックス。\nfloat3: [float] 3つ目のロジックに設定する浮動小数点値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll_Functionality": {
+      "v": 1,
+      "t": "特定の種類のすべてのコンポーネントについて、最初の浮動小数点ロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll_Inputs": {
+      "v": 1,
+      "t": "type: [int] 浮動小数点ロジックを設定したいコンポーネントの種類。\nfloat [float] 設定したい浮動小数点数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの最初の浮動小数点ロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 浮動小数点ロジックを設定したいコンポーネントの種類。\nindex: [int] 浮動小数点ロジックを設定したいコンポーネントのインデックス。\nfloat: [float] 設定したい浮動小数点値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic1_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの指定した整数ロジックを設定します。その意味はコンポーネントの種類によって異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 整数ロジックを設定したいコンポーネントの種類。\nblockIndex: [int] 整数ロジックを設定したいコンポーネントのインデックス。\npropertyIndex1: [int] 設定したい整数ロジックのインデックス。\nint1: [int] 設定したい整数値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic2_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの指定した2つの整数ロジックを設定します。コンポーネントのタイプによって意味が異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 整数ロジックを設定するコンポーネントのタイプ。\nblockIndex: [int] 整数ロジックを設定するコンポーネントのインデックス。\npropertyIndex1: [int] 設定する1つ目の整数ロジックのインデックス。\nint1: [int] 1つ目のロジックに設定する整数値。\npropertyIndex2: [int] 設定する2つ目の整数ロジックのインデックス。\nint2: [int] 2つ目のロジックに設定する整数値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic3_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの指定した3つの整数ロジックを設定します。コンポーネントのタイプによって意味が異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 整数ロジックを設定するコンポーネントのタイプ。\nblockIndex: [int] 整数ロジックを設定するコンポーネントのインデックス。\npropertyIndex1: [int] 設定する1つ目の整数ロジックのインデックス。\nint1: [int] 1つ目のロジックに設定する整数値。\npropertyIndex2: [int] 設定する2つ目の整数ロジックのインデックス。\nint2: [int] 2つ目のロジックに設定する整数値。\npropertyIndex3: [int] 設定する3つ目の整数ロジックのインデックス。\nint3: [int] 3つ目のロジックに設定する整数値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll1_Functionality": {
+      "v": 1,
+      "t": "特定のタイプのすべてのコンポーネントに、指定した整数ロジックを設定します。コンポーネントのタイプによって意味が異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 整数ロジックを設定するコンポーネントのタイプ。\npropertyIndex1: [int] 設定する整数ロジックのインデックス。\nint1: [int] 設定する整数値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll2_Functionality": {
+      "v": 1,
+      "t": "特定のタイプのすべてのコンポーネントに、指定した2つの整数ロジックを設定します。コンポーネントのタイプによって意味が異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 整数ロジックを設定するコンポーネントのタイプ。\npropertyIndex1: [int] 設定する1つ目の整数ロジックのインデックス。\nint1: [int] 1つ目のロジックに設定する整数値。\npropertyIndex2: [int] 設定する2つ目の整数ロジックのインデックス。\nint2: [int] 2つ目のロジックに設定する整数値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll3_Functionality": {
+      "v": 1,
+      "t": "特定のタイプのすべてのコンポーネントに、指定した3つの整数ロジックを設定します。コンポーネントのタイプによって意味が異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 整数ロジックを設定するコンポーネントのタイプ。\npropertyIndex1: [int] 設定する1つ目の整数ロジックのインデックス。\nint1: [int] 1つ目のロジックに設定する整数値。\npropertyIndex2: [int] 設定する2つ目の整数ロジックのインデックス。\nint2: [int] 2つ目のロジックに設定する整数値。\npropertyIndex3: [int] 設定する3つ目の整数ロジックのインデックス。\nint3: [int] 3つ目のロジックに設定する整数値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll_Functionality": {
+      "v": 1,
+      "t": "特定のタイプのすべてのコンポーネントに、1つ目の整数ロジックを設定します。コンポーネントのタイプによって意味が異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll_Inputs": {
+      "v": 1,
+      "t": "type: [int] 整数ロジックを設定するコンポーネントのタイプ。\nfloat [int] 設定する整数値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic_Functionality": {
+      "v": 1,
+      "t": "コンポーネントの1つ目の整数ロジックを設定します。コンポーネントのタイプによって意味が異なります（何の意味も持たない場合もあります）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 整数ロジックを設定するコンポーネントのタイプ。\nindex: [int] 整数ロジックを設定するコンポーネントのインデックス。\nint: [int] 設定する整数値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponmentGetFloatLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 浮動小数点ロジックを取得するコンポーネントのタイプ。\nblockIndex: [int] 浮動小数点ロジックを取得するコンポーネントのインデックス。\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ConstructType_Functionality": {
+      "v": 1,
+      "t": "この船がどのタイプのビークルかについての、AIの認識。取り得るタイプ：none",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ConstructType_Outputs": {
+      "v": 1,
+      "t": "[string] ビークルのタイプ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DetonateLuaControlledMissile_Functionality": {
+      "v": 1,
+      "t": "ミサイルを爆発させます。動作させるには、ミサイル自体にLua受信機コンポーネントが必要です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DetonateLuaControlledMissile_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] 上記と同じ。\nmissileIndex:[int] 上記と同じ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DrawToHud_Functionality": {
+      "v": 1,
+      "t": "指定した位置に、指定した半径とRGBカラーで円を描画します。色には0から1の値を使用します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DrawToHud_Inputs": {
+      "v": 1,
+      "t": "position: [Vector3] 円を描画する座標。x,y,zに分けても、まとめたVector3としても渡せます\nradius: [float] 描画する円の半径\nRed: [float] 赤成分の値\nGreen: [float] 緑成分の値\nBlue: [float] 青成分の値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilterSpecifiedGenericBlockGetter_Functionality": {
+      "v": 1,
+      "t": "ブロックの指定したプロパティについて、[GenericBlockInfo]構造体を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilterSpecifiedGenericBlockGetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] ブロックの主名称。\nNameFilter:[string] 絞り込みに使うブロックのカスタム名。\nReadableId:[int] プロパティのreadableId。\nPropertyId:[int] プロパティのpropertyId。\nSetId:[int] プロパティのセットID。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilterSpecifiedGenericBlockGetter_Outputs": {
+      "v": 1,
+      "t": "[GenericBlockInfo]",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockGetter_Functionality": {
+      "v": 1,
+      "t": "カスタム名にNameFilterを含むブロックの各プロパティについて、[GenericBlockInfo]構造体を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockGetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] ブロックの主名称。\nNameFilter:[string] 絞り込みに使うブロックのカスタム名",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockGetter_Outputs": {
+      "v": 1,
+      "t": "[table] 一致したブロックの各プロパティのGenericBlockInfo",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Functionality": {
+      "v": 1,
+      "t": "指定したプロパティ値をブロックに設定します。色のように、GBGには表示されないものの書き込み可能なプロパティもあります。これらは通常、PropertyID 0、SetID 0です",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] ブロックの主名称。\nNameFilter:[string] 絞り込みに使うブロックのカスタム名。\nPropertyId:[int] プロパティのpropertyId。\nSetId:[int] プロパティのセットID。\nValue: 新たに割り当てるプロパティの値。複数の値を持つプロパティでは、カンマ区切りで最大4つの値を指定できます。Vector3はそのまま渡すことも、カンマで区切って渡すこともできます。boolは0/1として扱われます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Outputs": {
+      "v": 1,
+      "t": "[bool] 1つ以上のブロックに値が設定された場合はtrue",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "特定の武器を発射します。ほとんどの武器は照準している方向に発射できない場合は発射しないため、先に照準を合わせておくことが重要です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[bool] いずれかの武器が発射されたか。発射された場合はtrue。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnTurretOrSpinner_Functionality": {
+      "v": 1,
+      "t": "特定の武器を発射します。ほとんどの武器は照準している方向に発射できない場合は発射しないため、先に照準を合わせておくことが重要です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnTurretOrSpinner_Inputs": {
+      "v": 1,
+      "t": "第1引数がタレット／スピンブロックのインデックスになる点以外は、「FireWeapon」を参照",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnTurretOrSpinner_Outputs": {
+      "v": 1,
+      "t": "[bool] いずれかの武器が発射されたか。発射された場合はtrue。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeapon_Functionality": {
+      "v": 1,
+      "t": "特定の武器を発射します。ほとんどの武器は照準している方向に発射できない場合は発射しないため、先に照準を合わせておくことが重要です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeapon_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 0が最初の武器。\nweaponSlot: [int] 0ですべての武器を制御。\nmainframeIndex: [int] GPP使用時に関連付けるAIメインフレームのインデックス。\nInteractWithProjectiles: [bool] trueにすると、武器が発射体（ミサイルやCRAM砲弾）に命中できるようになります",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeapon_Outputs": {
+      "v": 1,
+      "t": "[bool] いずれかの武器が発射されたか。発射された場合はtrue。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetIndex_Functionality": {
+      "v": 1,
+      "t": "艦隊内でのこの船のインデックスを返します。0から始まります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetIndex_Outputs": {
+      "v": 1,
+      "t": "[int] 艦隊内での船の位置。0から始まります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetInfo_Flagship": {
+      "v": 1,
+      "t": "Flagship: [FriendlyInfo] 艦隊の旗艦に関する情報。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetInfo_ID": {
+      "v": 1,
+      "t": "ID:[int] 艦隊の固有ID。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetInfo_Members": {
+      "v": 1,
+      "t": "Members: [FriendlyInfo[]] 艦隊のメンバーに関する情報のテーブル。nilを含む場合があります！",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetInfo_Name": {
+      "v": 1,
+      "t": "Name:[string] 艦隊の名前。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Fleet_Functionality": {
+      "v": 1,
+      "t": "艦隊の現在の状態を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Fleet_Outputs": {
+      "v": 1,
+      "t": "[FleetInfo] 艦隊に関する情報",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_AmmoFraction": {
+      "v": 1,
+      "t": "AmmoFraction: [float] 弾薬残量の割合。弾薬庫がない場合は1を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_AxisAlignedBoundingBoxMaximum": {
+      "v": 1,
+      "t": "AxisAlignedBoundingBoxMaximum: [Vector3] ワールドの東・上・北座標系における、ビークルの範囲の最大値",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_AxisAlignedBoundingBoxMinimum": {
+      "v": 1,
+      "t": "AxisAlignedBoundingBoxMinimum: [Vector3] ワールドの東・上・北座標系における、ビークルの範囲の最小値",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_BlueprintName": {
+      "v": 1,
+      "t": "BlueprintName: [string] 名前",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_CenterOfMass": {
+      "v": 1,
+      "t": "CenterOfMass: [Vector3] ワールドの東・上・北座標系におけるビークルの重心",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_EnergyFraction": {
+      "v": 1,
+      "t": "EnergyFraction: [float] 電力残量の割合。バッテリーがない場合は1を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_ForwardVector": {
+      "v": 1,
+      "t": "ForwardVector: [Vector3] ワールドの東・上・北座標系における前方向ベクトル",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_FuelFraction": {
+      "v": 1,
+      "t": "FuelFraction: [float] 燃料残量の割合。燃料タンクがない場合は1を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_HealthFraction": {
+      "v": 1,
+      "t": "HealthFraction: [float] 耐久値の割合（タレットなどを含む）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_ID": {
+      "v": 1,
+      "t": "Id: [int] ビークルの固有ID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_NegativeSize": {
+      "v": 1,
+      "t": "NegativeSize: [Vector3] ReferencePositionを基準とした、左・下・後方向へのビークルの広がり",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_PositiveSize": {
+      "v": 1,
+      "t": "PositiveSize: [Vector3] ReferencePositionを基準とした、右・上・前方向へのビークルの広がり",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_PowerFraction": {
+      "v": 1,
+      "t": "PowerFraction: [float] 出力の割合。燃料タンクがない場合は1を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_PowerQuantity": {
+      "v": 1,
+      "t": "PowerQuantity: [float] 現在の出力量を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_ReferencePosition": {
+      "v": 1,
+      "t": "ReferencePosition: [Vector3] PositiveSizeとNegativeSizeの基準となるビークルの位置（ワールドの東・上・北座標系）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_RightVector": {
+      "v": 1,
+      "t": "RightVector: [Vector3] ワールドの東・上・北座標系における右方向ベクトル",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_Rotation": {
+      "v": 1,
+      "t": "Rotation:[Quaternion] 友軍ビークルの回転",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_UpVector": {
+      "v": 1,
+      "t": "UpVector: [Vector3] ワールドの東・上・北座標系における上方向ベクトル",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_Valid": {
+      "v": 1,
+      "t": "Valid:[bool] FriendlyInfoを取得できなかった場合はfalse",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] ワールドの東・上・北座標系におけるビークルの速度",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockGetter_Functionality": {
+      "v": 1,
+      "t": "GenericBlockInfoには、対象ブロックに関する複数の変数が含まれます",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockGetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] ブロックの主名称",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockGetter_Outputs": {
+      "v": 1,
+      "t": "[table] ブロックの各プロパティのGenericBlockInfo",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Functionality": {
+      "v": 1,
+      "t": "指定したプロパティ値をブロックに設定します。色のように、GBGには表示されないものの書き込み可能なプロパティもあります。これらは通常、PropertyID 0、SetID 0です",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] ブロックの主名称。\nPropertyId:[int] プロパティのpropertyId。\nSetId:[int] プロパティのセットID。\nValue: 新たに割り当てるプロパティの値。複数の値を持つプロパティでは、カンマ区切りで最大4つの値を指定できます。Vector3はそのまま渡すことも、カンマで区切って渡すこともできます。boolは0/1として扱われます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Outputs": {
+      "v": 1,
+      "t": "[bool] 1つ以上のブロックに値が設定された場合はtrue",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIBehaviourMode_Functionality": {
+      "v": 1,
+      "t": "そのAIメインフレームで現在有効なビヘイビアを返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIBehaviourMode_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] AIメインフレームのインデックス",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIBehaviourMode_Outputs": {
+      "v": 1,
+      "t": "[string] 現在選択されているビヘイビアモードの名前と、それに対応するID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIFiringMode_Functionality": {
+      "v": 1,
+      "t": "インデックスで指定したAIメインフレームの発射モードを返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIFiringMode_Inputs": {
+      "v": 1,
+      "t": "index: [int] AIメインフレームのインデックス",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIFiringMode_Outputs": {
+      "v": 1,
+      "t": "[string] AIメインフレームの発射モード。取り得るモード：Off、On",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIManeouvreMode_Functionality": {
+      "v": 1,
+      "t": "そのAIメインフレームで現在有効なマニューバを返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIManeouvreMode_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] AIメインフレームのインデックス",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIManeouvreMode_Outputs": {
+      "v": 1,
+      "t": "[string] 現在選択されているマニューバモードの名前と、それに対応するID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIMovementMode_Functionality": {
+      "v": 1,
+      "t": "インデックスで指定したAIメインフレームの移動モードを返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIMovementMode_Inputs": {
+      "v": 1,
+      "t": "index: [int] AIメインフレームのインデックス",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIMovementMode_Outputs": {
+      "v": 1,
+      "t": "[string] AIメインフレームの移動モード。取り得るモード：Off、Manual、Automatic、Fleet",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIPosition_Functionality": {
+      "v": 1,
+      "t": "ワールド内でのメインフレームの位置を返します。該当するメインフレームが存在しない場合はVector3(0,0,0)を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIPosition_Inputs": {
+      "v": 1,
+      "t": "mainframeindex: [int] 0が最初のメインフレーム。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIPosition_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 位置（Vector3はx、y、zのメンバーを持ちます）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAirDensityForAltitude_Functionality": {
+      "v": 1,
+      "t": "この高度での空気密度を、0から100%を表す0から1のfloat値で返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAirDensityForAltitude_Inputs": {
+      "v": 1,
+      "t": "alt: [float] 高度（0が海面）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAirDensityForAltitude_Outputs": {
+      "v": 1,
+      "t": "[float] 空気密度の割合",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAllSubConstructsCount_Functionality": {
+      "v": 1,
+      "t": "ビークル上のサブオブジェクトの数を返します。サブオブジェクト上のサブオブジェクトも含みます",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAllSubConstructsCount_Outputs": {
+      "v": 1,
+      "t": "[int] ビークル上のサブオブジェクトの総数",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAmmoFraction_Functionality": {
+      "v": 1,
+      "t": "自ビークルの残り弾薬の割合を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAmmoFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 割合。0から1。弾薬庫がない場合は1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAngularVelocity_Functionality": {
+      "v": 1,
+      "t": "自ビークルの角速度を返します。xは東→西軸周りの回転速度、yは鉛直軸周り、zは南北軸周りの回転速度です。おそらく、この関数よりも次の関数の方が役に立つでしょう...",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAngularVelocity_Outputs": {
+      "v": 1,
+      "t": "[Vector3] ワールド空間における自ビークルの角速度",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetBlueprintName_Functionality": {
+      "v": 1,
+      "t": "このブループリントの名前を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetBlueprintName_Outputs": {
+      "v": 1,
+      "t": "[string] ブループリントの名前。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructCenterOfMass_Functionality": {
+      "v": 1,
+      "t": "ワールド内でのビークルの重心位置を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructCenterOfMass_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 位置（Vector3はx、y、zのメンバーを持ちます）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructForwardVector_Functionality": {
+      "v": 1,
+      "t": "ビークルの前方を指すベクトルを返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructForwardVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] ビークルの前方を指すベクトル（長さは1）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructLocalCenterOfMass_Functionality": {
+      "v": 1,
+      "t": "ビークル内でのビークルの重心位置を返します。バランスを取りやすくするため、通常は50cm単位に丸められていますが、これは「V」メニューで変更できます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructLocalCenterOfMass_Outputs": {
+      "v": 1,
+      "t": "[Vector3] ローカル位置（Vector3はx、y、zのメンバーを持ちます）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructMaxDimensions_Functionality": {
+      "v": 1,
+      "t": "原点（GetConstructPosition()）を基準とした、ビークルの「正方向」のサイズ（右・上・前）を返します。座標はローカル空間です。この値からGetConstructMinDimensions()を引くと、ビークル全体のサイズが得られます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructMaxDimensions_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 原点から右・上・前方向へのビークルのサイズ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructMinDimensions_Functionality": {
+      "v": 1,
+      "t": "原点（GetConstructPosition()）を基準とした、ビークルの「負方向」のサイズ（左・下・後）を返します。座標はローカル空間です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructMinDimensions_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 原点から左・下・後方向へのビークルのサイズ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructPitch_Functionality": {
+      "v": 1,
+      "t": "ピッチ角を度単位で返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructPitch_Outputs": {
+      "v": 1,
+      "t": "[float] ピッチ角（度）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructPosition_Functionality": {
+      "v": 1,
+      "t": "ビークルの位置を返します。ビークルの位置とは、基本的に最初に設置されたブロックの位置、または建造の起点となった初期イカダの中心です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructPosition_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 位置（Vector3はx、y、zのメンバーを持ちます）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructRightVector_Functionality": {
+      "v": 1,
+      "t": "ビークルの右方向を指すベクトルを返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructRightVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] ビークルの右方向を指すベクトル（長さは1）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructRoll_Functionality": {
+      "v": 1,
+      "t": "ロール角を度単位で返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructRoll_Outputs": {
+      "v": 1,
+      "t": "[float] ロール角（度）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructUpVector_Functionality": {
+      "v": 1,
+      "t": "ビークルの上方向を指すベクトルを返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructUpVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] ビークルの上方向を指すベクトル（長さは1）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructYaw_Functionality": {
+      "v": 1,
+      "t": "ヨー角を度単位で返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructYaw_Outputs": {
+      "v": 1,
+      "t": "[float] ヨー角（度）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetCustomAxis_Inputs": {
+      "v": 1,
+      "t": "axisName [string]: 値を取得する軸の名前。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetCustomAxis_Outputs": {
+      "v": 1,
+      "t": "軸の値（float）。軸がまだ作成されていない場合は0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeCount_Functionality": {
+      "v": 1,
+      "t": "デディブレード（ヘリコプター専用スピナー）の数を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeCount_Outputs": {
+      "v": 1,
+      "t": "[int] デディブレードの数",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeInfo_Functionality": {
+      "v": 1,
+      "t": "デディブレードのブロック情報を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeInfo_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0が最初のデディブレード",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] デディブレードのブロック情報オブジェクト。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEnergyFraction_Functionality": {
+      "v": 1,
+      "t": "自ビークルの残り電力の割合を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEnergyFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 割合。0から1。バッテリーがない場合は1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetForwardsVelocityMagnitude_Functionality": {
+      "v": 1,
+      "t": "前方向の速度の大きさをメートル毎秒で返します。負の値は、主に後方へ進んでいることを意味します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetForwardsVelocityMagnitude_Outputs": {
+      "v": 1,
+      "t": "[float] 前方向の速度の大きさ（メートル毎秒）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyCount_Functionality": {
+      "v": 1,
+      "t": "友軍ビークルの数を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyCount_Outputs": {
+      "v": 1,
+      "t": "[int] ワールドにスポーンしている友軍の数",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfoByID_Functionality": {
+      "v": 1,
+      "t": "IDに対応する友軍情報オブジェクトを返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfoByID_Inputs": {
+      "v": 1,
+      "t": "Id: [int] 対象のID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfoByID_Outputs": {
+      "v": 1,
+      "t": "[FriendlyInfo] FriendlyInfoオブジェクト",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfo_Functionality": {
+      "v": 1,
+      "t": "友軍ビークルの友軍情報オブジェクトを返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfo_Inputs": {
+      "v": 1,
+      "t": "index: [int] 0が最初のビークル",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfo_Outputs": {
+      "v": 1,
+      "t": "[FriendlyInfo] FriendlyInfoオブジェクト",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFuelFraction_Functionality": {
+      "v": 1,
+      "t": "自ビークルの残り燃料の割合を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFuelFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 割合。0から1。燃料タンクがない場合は1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGameTime_Functionality": {
+      "v": 1,
+      "t": "インスタンス開始からの経過時間を秒単位で返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGameTime_Outputs": {
+      "v": 1,
+      "t": "[float] インスタンス開始からの経過時間（秒）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGravityForAltitude_Functionality": {
+      "v": 1,
+      "t": "指定した高度での重力ベクトルを返します。重要なのはgravity.y成分です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGravityForAltitude_Inputs": {
+      "v": 1,
+      "t": "alt: [float] 高度（0が海面）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGravityForAltitude_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 重力ベクトル",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFractionDifference_Functionality": {
+      "v": 1,
+      "t": "指定した計測時間における耐久値の差を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFractionDifference_Inputs": {
+      "v": 1,
+      "t": "time[float]: 差を計測する時間。時間は1から30の範囲に制限されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFractionDifference_Outputs": {
+      "v": 1,
+      "t": "[float] 割合で表した耐久値の差（0から1）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFraction_Functionality": {
+      "v": 1,
+      "t": "自ビークルの耐久値の割合を返します（タレットなどを含む）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 割合。0～1。耐久値が最大なら1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLocalAngularVelocity_Functionality": {
+      "v": 1,
+      "t": "自ビークルの角速度を返します。xはピッチ、yはヨー、zはロールです。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLocalAngularVelocity_Outputs": {
+      "v": 1,
+      "t": "[Vector3] ローカル空間における自ビークルの角速度",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileCount_Functionality": {
+      "v": 1,
+      "t": "そのLua送受信機と通信リンクがつながっているミサイルの数を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileCount_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] Lua送受信機のインデックス。0が1つ目",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileCount_Outputs": {
+      "v": 1,
+      "t": "[int] そのLua送受信機に関連付けられたミサイルの数",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileInfo_Functionality": {
+      "v": 1,
+      "t": "自ビークルのミサイルのMissileWarningInfo構造体を返します。これでミサイルの位置と速度がわかります",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] 0が1つ目。\nmissileIndex: [int] 0が最初のミサイル。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileInfo_Outputs": {
+      "v": 1,
+      "t": "[MissileWarningInfo] 自ビークルのミサイルのMissileWarningInfoオブジェクトを取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTransceiverInfo_Functionality": {
+      "v": 1,
+      "t": "Lua送受信機の発射台のBlockInfoオブジェクトを返します。発射台がない場合は、Lua送受信機自体のBlockInfoを返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTransceiverInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] Lua送受信機のインデックス。0が1つ目",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTransceiverInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] Lua送受信機の発射台のBlockInfoオブジェクト",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTranscieverCount_Functionality": {
+      "v": 1,
+      "t": "Lua送受信機の数を返します。各送受信機は、制御可能なミサイルを複数持つことができます",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTranscieverCount_Outputs": {
+      "v": 1,
+      "t": "[int] Lua送受信機の数",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileInfo_Functionality": {
+      "v": 1,
+      "t": "MissileInfoオブジェクトを返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0が1つ目\r\nmissileIndex:[int] 0が1つ目。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileInfo_Outputs": {
+      "v": 1,
+      "t": "[MissileInfo]",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileWarning_Functionality": {
+      "v": 1,
+      "t": "特定のミサイル警告の情報を要求します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileWarning_Inputs": {
+      "v": 1,
+      "t": "missileIndex: [int] ミサイルのインデックス",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileWarning_Outputs": {
+      "v": 1,
+      "t": "[MissileWarningInfo] ミサイルの情報。存在しないミサイルインデックスを要求した場合、MissileWarningInfo.Valid = falseになります",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfMainframes_Functionality": {
+      "v": 1,
+      "t": "自ビークルのメインフレーム数は、ターゲットを要求する際に役立ちます",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfMainframes_Outputs": {
+      "v": 1,
+      "t": "自ビークルにあるメインフレームの数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfTargets_Functionality": {
+      "v": 1,
+      "t": "ターゲット数は、GetTarget(mainframeIndex, targetIndex)を呼び出す際に重要です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfTargets_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: 0が最初のメインフレーム。いくつあるかはGetNumberOfMainframes()で確認できます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfTargets_Outputs": {
+      "v": 1,
+      "t": "このメインフレームにあるターゲットの数。該当するメインフレームが存在しない場合は0を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfWarnings_Functionality": {
+      "v": 1,
+      "t": "ビークルが警告を受けている発射体の数を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfWarnings_Outputs": {
+      "v": 1,
+      "t": "[int] 警告対象となっている発射体の数",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetParent_Functionality": {
+      "v": 1,
+      "t": "指定したサブオブジェクトの親サブオブジェクトの永続インデックスを返します。親がメインビークルの場合は0、見つからない場合は-1を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetParent_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続識別子",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetParent_Outputs": {
+      "v": 1,
+      "t": "[int] 指定したサブオブジェクトの親サブオブジェクトの永続インデックス。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonExtension_Functionality": {
+      "v": 1,
+      "t": "ピストンの伸長量を取得します。見つからない場合は-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonExtension_Outputs": {
+      "v": 1,
+      "t": "[float] ピストンの伸長距離（メートル）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonVelocity_Functionality": {
+      "v": 1,
+      "t": "ピストンの速度（常に正の値）を取得します。見つからない場合は-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonVelocity_Outputs": {
+      "v": 1,
+      "t": "[float] ピストンの速度（メートル毎秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPowerFraction_Functionality": {
+      "v": 1,
+      "t": "自ビークルに残っている出力の割合を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPowerFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 割合。0～1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPowerQuantity_Functionality": {
+      "v": 1,
+      "t": "ビークルが使用できる出力の量を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPowerQuantity_Outputs": {
+      "v": 1,
+      "t": "[float] 現在の出力量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetProjectileWarning_Functionality": {
+      "v": 1,
+      "t": "特定の発射体警告の情報を要求します。ミサイルとCRAM砲弾を含みます",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetProjectileWarning_Inputs": {
+      "v": 1,
+      "t": "projectileIndex: [int] 発射体のインデックス",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetProjectileWarning_Outputs": {
+      "v": 1,
+      "t": "[ProjectileWarningInfo] 発射体の情報。存在しない発射体インデックスを要求した場合、ProjectileWarningInfo.Valid = falseになります",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPropulsionRequest_Functionality": {
+      "v": 1,
+      "t": "指定した軸に対して前のフレームで行われたすべての要求の合計を取得します。typeがメイン、セカンド、サードの場合は、そのドライブに設定されている値を読み取ります",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPropulsionRequest_Inputs": {
+      "v": 1,
+      "t": "type: メイン = 0、セカンド = 1、サード = 2、ロール = 3、ピッチ = 4、ヨー = 5、前進 = 6、上昇 = 7、右 = 8、A = 9、B = 10、C = 11、D = 12、E = 13]",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerCount_Functionality": {
+      "v": 1,
+      "t": "スピンブロックと専用ヘリスピナーの数を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerCount_Outputs": {
+      "v": 1,
+      "t": "[int] スピンブロックの数。「専用ヘリスピナー」も含まれます。専用ヘリスピナーは通常のスピンブロックの上に搭載されている場合もあります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerInfo_Functionality": {
+      "v": 1,
+      "t": "スピンブロックのブロック情報を返します。通常のスピンブロックの場合、返されるブロック情報のローカル位置と回転は、ブロック自体ではなく実際に回転する部分のものです。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerInfo_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0が最初のスピンブロック",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] スピンブロックのブロック情報オブジェクト。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructIdleRotation_Functionality": {
+      "v": 1,
+      "t": "設置された時点での、親サブオブジェクト内におけるブロックの向きを表すQuaternionを返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructIdleRotation_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続識別子",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructIdleRotation_Outputs": {
+      "v": 1,
+      "t": "[Quaternion] 最初に設置された時点での、親に対するサブオブジェクトの回転。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructInfo_Functionality": {
+      "v": 1,
+      "t": "サブオブジェクトのアクティブブロックのBlockInfoオブジェクトを返します。サブオブジェクトが見つからない場合は無効なBlockInfoを返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructInfo_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続識別子",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] サブオブジェクトのアクティブブロック（スピンブロック、ピストン、タレットブロック）のBlockInfoオブジェクト",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructChildIdentifier_Functionality": {
+      "v": 1,
+      "t": "親サブオブジェクト上に設置された子サブオブジェクトの識別子を返します。インデックスは0から始まり、順序は特に決まっていません",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructChildIdentifier_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 親サブオブジェクトの永続識別子\nindex:[int] 0が最初の子サブオブジェクト",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructChildIdentifier_Outputs": {
+      "v": 1,
+      "t": "[int] サブオブジェクトの永続識別子",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructIdentifier_Functionality": {
+      "v": 1,
+      "t": "サブオブジェクトの識別子を返します。インデックスは0から始まり、順序は特に決まっていません",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructIdentifier_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0が最初のサブオブジェクト",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructIdentifier_Outputs": {
+      "v": 1,
+      "t": "[int] サブオブジェクトの永続識別子",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructsChildrenCount_Functionality": {
+      "v": 1,
+      "t": "指定したサブオブジェクト上にあるサブオブジェクトの数を返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructsChildrenCount_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続識別子",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructsChildrenCount_Outputs": {
+      "v": 1,
+      "t": "[int] 指定したサブオブジェクト上に直接設置されたサブオブジェクトの総数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetInfo_Functionality": {
+      "v": 1,
+      "t": "TargetInfoオブジェクトには、ターゲットに関する多くの有用な変数が含まれています。ターゲットが撃破されたものの、AIがまだそれを消去していない場合、Validはfalseになります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetInfo_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: 0が最初のメインフレーム。いくつあるかはGetNumberOfMainframes()で確認できます。\ntargetIndex: 0が最初のターゲット。ターゲット優先順位付けカードを使用している場合は、0が最も優先度の高いターゲットです。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetInfo_Outputs": {
+      "v": 1,
+      "t": "TargetInfoオブジェクト",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfoForPosition_Functionality": {
+      "v": 1,
+      "t": "TargetPositionInfoオブジェクトには、ターゲットに関する多くの有用な変数が含まれています。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfoForPosition_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] 0が最初のメインフレーム。いくつあるかはGetNumberOfMainframes()で確認できます。\nx: [float] 東西方向（メートル）。\ny: [float] 上下方向（メートル、0が海面）。\nz: 南北方向（メートル）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfoForPosition_Outputs": {
+      "v": 1,
+      "t": "空間内のこの地点のTargetPositionInfoオブジェクト。Velocityは0になります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfo_Functionality": {
+      "v": 1,
+      "t": "TargetPositionInfoオブジェクトには、ターゲットに関する多くの有用な変数が含まれています。ターゲットが撃破されたものの、AIがまだそれを消去していない場合、Validはfalseになります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfo_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: 0が最初のメインフレーム。いくつあるかはGetNumberOfMainframes()で確認できます。\ntargetIndex: 0が最初のターゲット。ターゲット優先順位付けカードを使用している場合は、0が最も優先度の高いターゲットです。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfo_Outputs": {
+      "v": 1,
+      "t": "TargetPositionInfoオブジェクト",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForLocalPosition_Functionality": {
+      "v": 1,
+      "t": "ビークルを基準とした相対位置における地形の高度を返します。x,y,zの各成分の代わりに、Vector3を1つ渡すオーバーロードもあります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForLocalPosition_Inputs": {
+      "v": 1,
+      "t": "x: [float] ビークルの位置からの右方向のオフセット（メートル）。\ny: [float] ビークルの位置からの上方向のオフセット（メートル）\nz: ビークルの位置からの前方向のオフセット（メートル）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForLocalPosition_Outputs": {
+      "v": 1,
+      "t": "[float] 地形の高度（メートル、0が海面）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForPosition_Functionality": {
+      "v": 1,
+      "t": "ワールド内の位置における地形の高度を返します。x,y,zの各成分の代わりに、Vector3を1つ渡すオーバーロードもあります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForPosition_Inputs": {
+      "v": 1,
+      "t": "x: [float] ゲームワールドの東西方向の位置（メートル）。\ny: [float] ゲームワールドの垂直方向（重要ではありません）\nz: ゲームワールドの南北方向の位置（メートル）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForPosition_Outputs": {
+      "v": 1,
+      "t": "[float] 地形の高度（メートル、0が海面）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTimeSinceSpawn_Functionality": {
+      "v": 1,
+      "t": "ビークルがスポーンしてからの経過時間を秒で返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTimeSinceSpawn_Outputs": {
+      "v": 1,
+      "t": "[float] ビークルがスポーンしてからの経過時間（秒）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTime_Functionality": {
+      "v": 1,
+      "t": "任意のオフセットが加わった時間を返します（つまり、時間が0になることはほとんどありません）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTime_Outputs": {
+      "v": 1,
+      "t": "[float] 時間（秒）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTurretSpinnerCount_Functionality": {
+      "v": 1,
+      "t": "ビークル上のタレットとスピンブロックの数を返します。タレットやスピンブロックに搭載された武器を個別に制御したい場合は、この関数が必要です",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTurretSpinnerCount_Outputs": {
+      "v": 1,
+      "t": "[int] ビークル上のタレットとスピンブロックの数",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetUniqueID_Functionality": {
+      "v": 1,
+      "t": "このビークルのユニークIDを返します。同じIDを持つビークルは他に存在しません。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetUniqueID_Outputs": {
+      "v": 1,
+      "t": "[int] ユニークID。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityMagnitude_Functionality": {
+      "v": 1,
+      "t": "自ビークルの速度の大きさをメートル毎秒で返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityMagnitude_Outputs": {
+      "v": 1,
+      "t": "[float] 自ビークルの速度の大きさ（メートル毎秒）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityVectorNormalized_Functionality": {
+      "v": 1,
+      "t": "ワールド空間における自ビークルの速度ベクトルをメートル毎秒で返します。xは東西、yは上下、zは南北です。長さが1になるよう正規化されています。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityVectorNormalized_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 自ビークルの速度ベクトル（メートル毎秒）。長さが1になるよう正規化されています。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityVector_Functionality": {
+      "v": 1,
+      "t": "ワールド空間における自ビークルの速度ベクトルをメートル毎秒で返します。xは東西、yは上下、zは南北です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 自ビークルの速度ベクトル（メートル毎秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfoOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "特定の武器のブロック情報を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfoOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier: [int] この識別子はブループリント内で変化しません。「サブオブジェクト」関連の関数で取得してください。\nweaponIndex: [int] 武器のインデックス。0が1つ目。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfoOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] 武器のメインコンポーネントのブロック情報。BlockInfoについては「コンポーネント」を参照してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfo_Functionality": {
+      "v": 1,
+      "t": "特定の武器のブロック情報を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfo_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 情報を取得したい武器のインデックス。0が最初の武器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] 武器のメインコンポーネントのブロック情報。BlockInfoについては「コンポーネント」を参照してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraintsOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "特定の武器の射界制限の情報を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraintsOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier: [int] この識別子はブループリント内で変化しません。「サブオブジェクト」関連の関数で取得してください。\nweaponIndex: [int] 武器のインデックス。0が1つ目。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraintsOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[WeaponConsraints] 武器の射界制限に関する情報。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraints_Functionality": {
+      "v": 1,
+      "t": "特定の武器の射界制限の情報を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraints_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 制限を取得したい武器のインデックス。0が最初の武器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraints_Outputs": {
+      "v": 1,
+      "t": "[WeaponConsraints] 武器の射界制限に関する情報。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "タレットまたはスピンブロック上の武器の数を返します。タレット自体を制御したい場合、タレットは船体に搭載された武器として扱われることに注意してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier: [int] この識別子はブループリント内で変化しません。「サブオブジェクト」関連の関数で取得してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[int] このタレットまたはスピンブロック上の武器の数（タレット自体は含みません）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnTurretOrSpinner_Functionality": {
+      "v": 1,
+      "t": "タレットまたはスピンブロック上の武器の数を返します。タレット自体を制御したい場合、タレットは船体に搭載された武器として扱われることに注意してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnTurretOrSpinner_Inputs": {
+      "v": 1,
+      "t": "turretSpinnerIndex: [int] 0が最初のタレットまたはスピンブロック",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnTurretOrSpinner_Outputs": {
+      "v": 1,
+      "t": "[int] このタレットまたはスピンブロック上の武器の数（タレット自体は含みません）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCount_Functionality": {
+      "v": 1,
+      "t": "船体上の武器の数を取得します。この数は、GetWeaponInfo(i)を呼び出して武器情報を調べたいときに役立ちます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCount_Outputs": {
+      "v": 1,
+      "t": "[int] 船体上の武器の数。タレット上の武器は含みませんが、タレット自体は含みます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "タレットまたはスピンブロック上にある武器の武器情報を取得します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier: [int] この識別子はブループリント内で変化しません。「サブオブジェクト」関連の関数で取得してください。\nweaponIndex: [int] 武器のインデックス。0が1つ目。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[WeaponInfo] WeaponInfoオブジェクト。この構造体の定義は上記を参照してください。Lua内でこの構造体を変更しても、武器自体には影響しないことに注意してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnTurretOrSpinner_Functionality": {
+      "v": 1,
+      "t": "タレットまたはスピンブロック上にある武器の武器情報を取得します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnTurretOrSpinner_Inputs": {
+      "v": 1,
+      "t": "turretSpinnerIndex: [int] タレットまたはスピンブロックのインデックス。0が1つ目。\nweaponIndex: [int] 武器のインデックス。0が1つ目。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnTurretOrSpinner_Outputs": {
+      "v": 1,
+      "t": "[WeaponInfo] WeaponInfoオブジェクト。この構造体の定義は上記を参照してください。Lua内でこの構造体を変更しても、武器自体には影響しないことに注意してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfo_Functionality": {
+      "v": 1,
+      "t": "特定の武器の武器情報を取得します。どの種類の武器があるかを調べるのに役立ちます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfo_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 情報を取得したい武器のインデックス。0が最初の武器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfo_Outputs": {
+      "v": 1,
+      "t": "[WeaponInfo] 武器の情報。無効なweaponIndexを指定した場合、weaponInfo.Validはfalseになります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWindDirectionAndMagnitude_Functionality": {
+      "v": 1,
+      "t": "現在の風の向きと強さを取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWindDirectionAndMagnitude_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 風の向きと強さを表すベクトル。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsAlive_Functionality": {
+      "v": 1,
+      "t": "サブオブジェクトが破壊されているかどうかを示します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsAlive_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続識別子",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsAlive_Outputs": {
+      "v": 1,
+      "t": "[bool] サブオブジェクトが完全には破壊されていなければtrue。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDedibladeOnHull_Functionality": {
+      "v": 1,
+      "t": "専用ヘリスピナーが船体上にあるか、サブオブジェクト上にあるかを返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDedibladeOnHull_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0が最初の専用ヘリスピナー",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDedibladeOnHull_Outputs": {
+      "v": 1,
+      "t": "[bool] 船体上にあればtrue",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDocked_Functionality": {
+      "v": 1,
+      "t": "ビークルがドッキングしていればtrueを返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDocked_Outputs": {
+      "v": 1,
+      "t": "[bool] ドッキングしているか。している場合はtrue。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsFlagship_Functionality": {
+      "v": 1,
+      "t": "その船が艦隊の旗艦かどうかを判定するために使用します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsFlagship_Outputs": {
+      "v": 1,
+      "t": "[bool] このビークルが艦隊の旗艦か？",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsLuaControlledMissileAnInterceptor_Functionality": {
+      "v": 1,
+      "t": "ミサイルが迎撃能力を持つかどうかを調べます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsLuaControlledMissileAnInterceptor_Inputs": {
+      "v": 1,
+      "t": "luaTranceiverIndex:[int] 0が1つ目\r\nmissileIndex:[int] 0が1つ目",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsLuaControlledMissileAnInterceptor_Outputs": {
+      "v": 1,
+      "t": "[bool]: ミサイルにインターセプターモジュールがあればtrue、なければfalseを返します。ミサイルにLua受信機がない場合もfalseを返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsPiston_Functionality": {
+      "v": 1,
+      "t": "サブオブジェクトがピストンかどうかを示します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsPiston_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続識別子",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsPiston_Outputs": {
+      "v": 1,
+      "t": "[bool] サブオブジェクトがピストンならtrue、それ以外ならfalse。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinBlock_Functionality": {
+      "v": 1,
+      "t": "サブオブジェクトがスピンブロックかどうかを示します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinBlock_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続識別子",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinBlock_Outputs": {
+      "v": 1,
+      "t": "[bool] サブオブジェクトがスピンブロックならtrue、それ以外ならfalse。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerDedicatedHelispinner_Functionality": {
+      "v": 1,
+      "t": "対象のスピンブロックが専用ヘリスピナーかどうかを返します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerDedicatedHelispinner_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0が最初のスピンブロック。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerDedicatedHelispinner_Outputs": {
+      "v": 1,
+      "t": "[bool] スピンブロックが専用ヘリスピナーならtrue。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerOnHull_Functionality": {
+      "v": 1,
+      "t": "スピンブロックが船体上にあるか、別のスピンブロック上にあるかを返します。これは専用ヘリスピナーにのみ当てはまります",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerOnHull_Outputs": {
+      "v": 1,
+      "t": "[bool] 船体上にあればtrue",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSubConstructOnHull_Functionality": {
+      "v": 1,
+      "t": "サブオブジェクトが船体上にあるかどうかを示します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSubConstructOnHull_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続識別子",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSubConstructOnHull_Outputs": {
+      "v": 1,
+      "t": "[bool] サブオブジェクトが船体上にあればtrue。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsTurret_Functionality": {
+      "v": 1,
+      "t": "サブオブジェクトがタレットかどうかを示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsTurret_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続的な識別子",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsTurret_Outputs": {
+      "v": 1,
+      "t": "[bool] サブオブジェクトがタレットならtrue、そうでなければfalse。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_LogToHud_Functionality": {
+      "v": 1,
+      "t": "HUDにメッセージを書き込みます。HUDメッセージは通常プレイ中とマップ表示中に表示されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_LogToHud_Inputs": {
+      "v": 1,
+      "t": "message: [string] HUDに書き込むメッセージ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Log_Inputs": {
+      "v": 1,
+      "t": "message: [string] ログに書き込むメッセージ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsAngleBetweenVectors_Functionality": {
+      "v": 1,
+      "t": "2つのベクトルv1とv2の間の角度を返します。2つのVector3構造体を受け取るオーバーロードもあります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsAngleBetweenVectors_Inputs": {
+      "v": 1,
+      "t": "[floats] 正規化を気にする必要はありません",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsAngleBetweenVectors_Outputs": {
+      "v": 1,
+      "t": "[float] v1とv2の間の角度（度）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateQuaternion_Functionality": {
+      "v": 1,
+      "t": "ベクトルの回転に使用できるクォータニオンを返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateQuaternion_Inputs": {
+      "v": 1,
+      "t": "forwards: [Vector3] この回転の前方ベクトル\nup:[Vector3] この回転の上方ベクトル",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateQuaternion_Outputs": {
+      "v": 1,
+      "t": "[Quaternion] 回転に使用できるクォータニオン構造体",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateVector_Functionality": {
+      "v": 1,
+      "t": "一部の関数の入力として必要になる「正式な」Vector3を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateVector_Inputs": {
+      "v": 1,
+      "t": "x,y,z: [floats] Vector3オブジェクトのx、y、zの値",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 作成したVector3が返されます",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsRotateVector3_Functionality": {
+      "v": 1,
+      "t": "ベクトルを指定した回転で回転させます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsRotateVector3_Inputs": {
+      "v": 1,
+      "t": "vector:[Vector3] 回転させるベクトル。\nquaternion:[Quaternion] 回転を表すクォータニオン",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsRotateVector3_Outputs": {
+      "v": 1,
+      "t": "[Vecotr3] 回転後のベクトル",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileInfo_Parts": {
+      "v": 1,
+      "t": "Parts: [array] ミサイルのパーツとそのプロパティを格納した配列。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Azimuth": {
+      "v": 1,
+      "t": "Azimuth :[float] 自ビークルの前方方向とミサイルとの間の方位角（度）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Diameter": {
+      "v": 1,
+      "t": "Diameter : [float] 発射体の大きさ（m）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Elevation": {
+      "v": 1,
+      "t": "Elevation: [float] 自ビークルの前方方向とミサイルとの間の仰俯角（度）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Health": {
+      "v": 1,
+      "t": "Health : [float] 発射体の現在の耐久値",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_ID": {
+      "v": 1,
+      "t": "Id: [int] ミサイルのユニークID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Position": {
+      "v": 1,
+      "t": "Position: [Vector3] ミサイルの位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Range": {
+      "v": 1,
+      "t": "Range : [float] 自ビークルの重心からミサイルまでの距離",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_TimeSinceLaunch": {
+      "v": 1,
+      "t": "TimeSinceLaunch: [float] ミサイルの発射からの経過時間。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Valid": {
+      "v": 1,
+      "t": "Valid: [bool] インデックスが正しくないために警告が無効なデータである場合はfalse。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] ミサイルの速度（メートル毎秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MoveFortress_Functionality": {
+      "v": 1,
+      "t": "フォートレスを任意の方向に移動させます。移動は1メートルまでに制限されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MoveFortress_Inputs": {
+      "v": 1,
+      "t": "direction [Vector3]:  フォートレスを移動させる方向。移動は1メートルまでに制限されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Azimuth": {
+      "v": 1,
+      "t": "Azimuth :[float] 自ビークルの前方方向と発射体との間の方位角（度）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Diameter": {
+      "v": 1,
+      "t": "Diameter : [float] 発射体の大きさ（m）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Elevation": {
+      "v": 1,
+      "t": "Elevation: [float] 自ビークルの前方方向と発射体との間の仰俯角（度）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Health": {
+      "v": 1,
+      "t": "Health : [float] 発射体の現在の耐久値",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_ID": {
+      "v": 1,
+      "t": "Id: [int] 発射体のユニークID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Position": {
+      "v": 1,
+      "t": "Position: [Vector3] 発射体の位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Range": {
+      "v": 1,
+      "t": "Range : [float] 自ビークルの重心から発射体までの距離",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_TimeSinceLaunch": {
+      "v": 1,
+      "t": "TimeSinceLaunch: [float] 発射体の発射からの経過時間。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Type": {
+      "v": 1,
+      "t": "Type : [int] 検知した発射体の種類。1はミサイル、2はCRAM砲弾",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Valid": {
+      "v": 1,
+      "t": "Valid: [bool] インデックスが正しくないために警告が無効なデータである場合はfalse。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] 発射体の速度（メートル毎秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_QuaternionToEulerAngles_Functionality": {
+      "v": 1,
+      "t": "クォータニオンのオイラー角を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_QuaternionToEulerAngles_Inputs": {
+      "v": 1,
+      "t": "quaternion:[Quaternion] オイラー角を求めるクォータニオン",
+      "s": 0,
+      "d": ""
+    },
+    "Field_QuaternionToEulerAngles_Outputs": {
+      "v": 1,
+      "t": "[Vector3] オイラー角（ピッチ、ヨー、ロール）(x,y,z)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_RequestComplexControllerStimulus_Functionality": {
+      "v": 1,
+      "t": "コンプレックスコントローラーブロックと同じように刺激を要求します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_RequestComplexControllerStimulus_Inputs": {
+      "v": 1,
+      "t": "stim: なし = 0,T =1,G =2 ,Y =3,H =4,U =5,J =6,I =7,K =8,O= 9,L =10,上=11,下=12,左=13,右=14",
+      "s": 0,
+      "d": ""
+    },
+    "Field_RequestCustomAxis_Functionality": {
+      "v": 1,
+      "t": "指定した名前の軸が前のフレームで持っていた値を返します。軸がまだ作成されていない場合は0を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceInfo_NaturalMax": {
+      "v": 1,
+      "t": "NaturalMax [float]: ビークルのマテリアルの最大容量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceInfo_NaturalTotal": {
+      "v": 1,
+      "t": "NaturalTotal [float]: ビークルの現在のマテリアル量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_ID": {
+      "v": 1,
+      "t": "Id [int]: リソースゾーンのユニークID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_Name": {
+      "v": 1,
+      "t": "Name [string]: リソースゾーンの名前",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_Position": {
+      "v": 1,
+      "t": "Position [Vector3]: リソースゾーンの位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_Radius": {
+      "v": 1,
+      "t": "Radius [float]: リソースゾーンの半径",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_Resources": {
+      "v": 1,
+      "t": "Resources [ResourceInfo]: リソースゾーンで利用可能なリソース",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZones_Functionality": {
+      "v": 1,
+      "t": "既知のリソースゾーンのリストを格納したLuaテーブルを返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZones_Outputs": {
+      "v": 1,
+      "t": "[ResourceZoneInfo[]] リソースゾーンのリスト",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Resources_Functionality": {
+      "v": 1,
+      "t": "ビークルで利用可能なリソースの情報を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Resources_Outputs": {
+      "v": 1,
+      "t": "[ResourceInfo] ビークルのリソースデータ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetAIBehaviourMode_Functionality": {
+      "v": 1,
+      "t": "指定したAIメインフレームで有効にするビヘイビアモードを設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetAIBehaviourMode_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] AIメインフレームのインデックス\nbehaviourId: [int] そのメインフレームで使用可能なビヘイビアモードのID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetAIManeouvreMode_Functionality": {
+      "v": 1,
+      "t": "指定したAIメインフレームで有効にするマニューバモードを設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetAIManeouvreMode_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] AIメインフレームのインデックス\nmanoeuvreId: [int] そのメインフレームで使用可能なマニューバモードのID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeContinuousSpeed_Functionality": {
+      "v": 1,
+      "t": "回転速度を設定します。デディブレードを連続モードに切り替えます。「ContinuouseReverse」モードはこのインターフェースからは使用できないため、逆回転させるには速度を負の値に設定してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeContinuousSpeed_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0が1つ目のデディブレードです。\nspeed:[float] 回転速度。最大値は30なので、-30から30までの値が有効です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeInstaSpin_Functionality": {
+      "v": 1,
+      "t": "magnitudeAndDirectionで決まる方向と速度でブレードを回転させます。デディブレードを瞬間旋回（正転）モードに切り替え、デディブレードの速度係数の変数にも影響します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeInstaSpin_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0が1つ目のデディブレードです。\r\nmagnitudeAndDirection:[float] -1は全速で逆回転、1は全速で正回転",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladePowerDrive_Functionality": {
+      "v": 1,
+      "t": "パワードライブを設定します。これによりヘリブレードがより大きな力を生み出せます。エンジン出力が必要です。0ではエンジンを使用せず、10で出力使用量が最大になります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladePowerDrive_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0が1つ目のデディブレードです。\r\ndrive:[float] デディブレードの相対的な出力使用量（0～10）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeSpeedFactor_Functionality": {
+      "v": 1,
+      "t": "速度係数を設定します。連続モードでは一部のブレードを他のブレードより遅く回転させることができ、瞬間旋回モードではブレードの回転速度に関係し（1が最高速度、0が速度なし）、回転モードでは何の効果もありません。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeSpeedFactor_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0が1つ目のデディブレードです。\r\nspeedFactor:[float] 0から1、出力の割合",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeUpFraction_Functionality": {
+      "v": 1,
+      "t": "ブレードの向きに関係なく、真上に加えられる力の割合を設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeUpFraction_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0が1つ目のデディブレードです。\nupFraction:[float] 0から1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedicatedHelispinnerUpFraction_Functionality": {
+      "v": 1,
+      "t": "デディブレードでのみ機能します。ブレードの向きに関係なく、真上に加えられる力の割合を設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedicatedHelispinnerUpFraction_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0が1つ目のスピンブロックです。\nupFraction:[float] 0から1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetFloatLogicAll1_Inputs": {
+      "v": 1,
+      "t": "type: [int] floatロジックを設定するコンポーネントの種類。\npropertyIndex1: [int] 設定するfloatロジックのインデックス。\nfloat1: [float] 設定する浮動小数点値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetHologramProjectorURL_Functionality": {
+      "v": 1,
+      "t": "指定したホログラムプロジェクターのURLを設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetHologramProjectorURL_Inputs": {
+      "v": 1,
+      "t": "type: [int] ホログラムプロジェクターのインデックス。\nurl: [string] ホログラムプロジェクターに設定するURL（文字列）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileAimPoint_Functionality": {
+      "v": 1,
+      "t": "照準点を設定します。この照準点への到達はどの誘導モジュールも補助しないため、予測誘導は自分で行ってください。動作にはミサイル上にLua受信機コンポーネントが必要です。x,y,zの各成分の代わりに単一のVector3を渡すオーバーロードも使用できます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileAimPoint_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] 上記と同じ。\nmissileIndex:[int] 上記と同じ。\n x,y,z: [floats] 照準点のグローバル座標",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorStandardGuidanceOnOff_Functionality": {
+      "v": 1,
+      "t": "ミサイルの標準誘導をオン／オフします。ミサイルを自分で誘導する場合はオフにしてください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorStandardGuidanceOnOff_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0が1つ目\r\nmissileIndex:[int] 0が1つ目\r\nonOff:[bool] trueでは標準のミサイル誘導を使用してインターセプターのターゲットを狙い、falseでは照準座標をSetLuaControlledMissileAimPointに委ねます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorTarget_Functionality": {
+      "v": 1,
+      "t": "インターセプターミサイルのターゲットを、警告が出ている特定の発射体に設定します。これだけでインターセプターミサイルは通常どおり動作しますが、実際に自分で誘導したい場合はSetLuaControlledMissileInterceptorStandardGuidanceOnOffを使用して誘導をオフにしてください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorTarget_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0が1つ目\r\nmissileIndex:[int] 0が1つ目、\r\ntargetIndex:[int] 0は、そのメインフレームが警告を出している最初の発射体です（番号はGetProjectileWarningの番号付けに従います）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPistonExtension_Functionality": {
+      "v": 1,
+      "t": "ピストンの伸長を設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPistonVelocity_Functionality": {
+      "v": 1,
+      "t": "ピストンの速度を設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPistonVelocity_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続識別子。\r\nExtensionVelocity:[float] ピストンの速度（メートル毎秒、0.1～6）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPosterHolderURL_Functionality": {
+      "v": 1,
+      "t": "指定したポスターホルダーのURLを設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPosterHolderURL_Inputs": {
+      "v": 1,
+      "t": "type: [int] ポスターホルダーのインデックス。\nurl: [string] ポスターホルダーに設定するURL（文字列）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPropulsionRequest_Functionality": {
+      "v": 1,
+      "t": "指定した軸に推進要求を設定します。同じフレーム内でその軸に対して行われた他の要求はすべて上書きされ、値は-1から1の範囲に制限されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPropulsionRequest_Inputs": {
+      "v": 1,
+      "t": "type: メイン = 0, セカンド = 1, サード = 2 , ロール = 3, ピッチ = 4, ヨー = 5, 前進 = 6, 上 = 7, 右 = 8, A = 9, B = 10, C = 11, D = 12, E = 13]\ndrive: [float] 軸に設定する量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockContinuousSpeed_Functionality": {
+      "v": 1,
+      "t": "回転速度を設定します。スピンブロックを連続モードに切り替えます。「ContinuouseReverse」モードはこのインターフェースからは使用できないため、逆回転させるには速度を負の値に設定してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockContinuousSpeed_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続的な識別子。\nspeed:[float] 回転速度。最大値は30なので、-30から30までの値が有効です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockInstaSpin_Functionality": {
+      "v": 1,
+      "t": "magnitudeAndDirectionで決まる方向と速度でブレードを回転させます。スピンブロックを瞬間旋回（正転）モードに切り替え、スピンブロックの速度係数の変数にも影響します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockInstaSpin_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続的な識別子。\r\nmagnitudeAndDirection:[float] -1は全速で逆回転、1は全速で正回転",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockPowerDrive_Functionality": {
+      "v": 1,
+      "t": "パワードライブを設定します。これによりヘリブレードがより大きな力を生み出せます。エンジン出力が必要です。0ではエンジンを使用せず、10で出力使用量が最大になります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockPowerDrive_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続的な識別子。\r\n\t\t\t\t\t\tdrive:[float] スピンブロックの相対的な出力使用量（0～10）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockRotationAngle_Functionality": {
+      "v": 1,
+      "t": "回転角度を設定します。スピンブロックを回転モードに切り替えます。「Rotatebackwards」はこのインターフェースからは使用できませんが、必要になることはないはずです。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockRotationAngle_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続的な識別子。\nangle:[float] 回転させる目標角度（度）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockSpeedFactor_Functionality": {
+      "v": 1,
+      "t": "速度係数を設定します。連続モードのスピンブロックでは一部のブレードを他のブレードより遅く回転させることができ、瞬間旋回のブレードでは回転速度に関係し（1が最高速度、0が速度なし）、回転モードのスピンブロックでは何の効果もありません。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockSpeedFactor_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続的な識別子。\r\nspeedFactor:[float] 0から1、出力の割合",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerContinuousSpeed_Functionality": {
+      "v": 1,
+      "t": "回転速度を設定します。スピンブロックを連続モードに切り替えます。「ContinuouseReverse」モードはこのインターフェースからは使用できないため、逆回転させるには速度を負の値に設定してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerContinuousSpeed_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0が1つ目のスピンブロックです。\nspeed:[float] 回転速度。最大値は30なので、-30から30までの値が有効です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerInstaSpin_Functionality": {
+      "v": 1,
+      "t": "magnitudeAndDirectionで決まる方向と速度でブレードを回転させます。スピンブロックを瞬間旋回（正転）モードに切り替え、スピンブロックの速度係数の変数にも影響します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerInstaSpin_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0が1つ目のスピンブロックです。\r\nmagnitudeAndDirection:[float] -1は全速で逆回転、1は全速で正回転",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerPowerDrive_Functionality": {
+      "v": 1,
+      "t": "パワードライブを設定します。これによりヘリブレードがより大きな力を生み出せます。エンジン出力が必要です。0ではエンジンを使用せず、10で出力使用量が最大になります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerPowerDrive_Inputs": {
+      "v": 1,
+      "t": "index[int] スピンブロックのインデックス。0が1つ目です。\r\n\t\t\t\t\t\tdrive:[float] スピンブロックの相対的な出力使用量（0～10）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerRotationAngle_Functionality": {
+      "v": 1,
+      "t": "回転角度を設定します。スピンブロックを回転モードに切り替えます。「Rotatebackwards」はこのインターフェースからは使用できませんが、必要になることはないはずです。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerRotationAngle_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0が1つ目のスピンブロックです。\nangle:[float] 回転させる目標角度（度）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerSpeedFactor_Functionality": {
+      "v": 1,
+      "t": "速度係数を設定します。連続モードのスピンブロックでは一部のブレードを他のブレードより遅く回転させることができ、瞬間旋回のブレードでは回転速度に関係し（1が最高速度、0が速度なし）、回転モードのスピンブロックでは何の効果もありません。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerSpeedFactor_Inputs": {
+      "v": 1,
+      "t": "index:[int] スピンブロックのインデックス。\r\n\t\t\t\t\t\tspeedFactor:[float] 0から1、出力の割合",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SpecifiedGenericBlockGetter_Functionality": {
+      "v": 1,
+      "t": "ブロックの指定したプロパティについての[GenericBlockInfo]構造体を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SpecifiedGenericBlockGetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 対象ブロックの基本名。\nReadableId:[int] プロパティのreadableId。\nPropertyId:[int] プロパティのpropertyId。\nSetId:[int] プロパティのセットID。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SpecifiedGenericBlockGetter_Outputs": {
+      "v": 1,
+      "t": "[GenericBlockInfo]",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_AimPointPosition": {
+      "v": 1,
+      "t": "AimPointPosition: [Vector3] ゲームワールド内での照準点の位置（狙っているブロックの現在位置）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_ID": {
+      "v": 1,
+      "t": "Id: [int] ターゲットのユニークな整数ID。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Position": {
+      "v": 1,
+      "t": "Position: [Vector3] ゲームワールド内でのターゲットオブジェクトの重心の位置。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Protected": {
+      "v": 1,
+      "t": "Protected: [bool] サルベージかどうか。サルベージの場合はfalseになります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Score": {
+      "v": 1,
+      "t": "Score: [float] 高いほど良いスコア。ターゲット優先順位付けカードから取得",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Team": {
+      "v": 1,
+      "t": "Team: [int] ターゲットのチーム",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Valid": {
+      "v": 1,
+      "t": "Valid: [bool] ターゲットが正しく返された場合はtrue",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] ゲームワールド内での速度（メートル毎秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Volume": {
+      "v": 1,
+      "t": "Volume: [float] ターゲットの現在の体積",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_playerTargetChoice": {
+      "v": 1,
+      "t": "PlayerTargetChoice: [bool] プレイヤーがこれをターゲットに設定したかどうか",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_AltitudeAboveSeaLevel": {
+      "v": 1,
+      "t": "AltitudeAboveSeaLevel: [float] 単位はメートル。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Azimuth": {
+      "v": 1,
+      "t": "Azimuth: [float] 自ビークルの機首方向からの角度（度）。時計回りが正",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Direction": {
+      "v": 1,
+      "t": "Direction: [Vector3] ターゲットへの方向（絶対方向、正規化されていない）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Elevation": {
+      "v": 1,
+      "t": "Elevation: [float] 自ビークルの機首方向からの角度（度）。下向きが正。この値は信頼できないことがよくあります",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_ElevationForAltitudeComponentOnly": {
+      "v": 1,
+      "t": "ElevationForAltitudeComponentOnly: [float] ターゲットの高度に対する機首方向からの仰俯角。安定して計算されます",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_GroundDistance": {
+      "v": 1,
+      "t": "GroundDistance: [float] ターゲットまでの地表に沿った距離（垂直成分は無視）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Position": {
+      "v": 1,
+      "t": "Position: [Vector3] ターゲットの位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Range": {
+      "v": 1,
+      "t": "Range: [float] ターゲットまでの距離",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Valid": {
+      "v": 1,
+      "t": "Valid: [bool] ターゲットの位置情報が正しく返された場合はtrue。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] メートル毎秒",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TellAIThatWeAreTakingControl_Functionality": {
+      "v": 1,
+      "t": "今後1秒間、AIが推進コマンドを出さないようにします。その後、AIは再び制御を引き継ぎます。これは、AI制御のビークルでプレイヤーが操作キーを押したときに起こることとまったく同じです。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types": {
+      "v": 1,
+      "t": "コンポーネントの種類とそのロジック。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIAimpointSelectionCard": {
+      "v": 1,
+      "t": "24 = AI照準位置選択カード",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIAimpointSelectionCard_1": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t照準位置選択タイプを取得／設定（0 = ランダム、1 = クラスター、2 = ホットブロック）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIAimpointSelectionCard_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \tターゲット再選択時間を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe": {
+      "v": 1,
+      "t": "26 = AIメインフレーム",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_1": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \tAI移動モード（0 = オフ、1 = マニュアル、2 = 自動、3 = 艦隊）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_2": {
+      "v": 1,
+      "t": "\tint 1   \tget/set \tAI発射モード（0 = オフ、1 = オン）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIWirelessReceiver": {
+      "v": 1,
+      "t": "23 = AI無線受信機",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIWirelessReceiver_1": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \tチャンネルを取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIWirelessTransmitter": {
+      "v": 1,
+      "t": "22 = AI無線送信機",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmOIntake": {
+      "v": 1,
+      "t": "20 = アドバンスドキャノン弾薬供給機",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoController": {
+      "v": 1,
+      "t": "21 = アドバンスドキャノン弾薬設計器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoController_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \tユニークIDを取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t関連付けられた弾薬設計器のユニークIDを取得。ない場合は-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_2": {
+      "v": 1,
+      "t": "           \t \tset     \tユニークIDで弾薬設計器を選択。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_3": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t関連付けられた弾薬設計器のコンポーネントインデックスを取得。ない場合は-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_4": {
+      "v": 1,
+      "t": "           \t \tset     \tコンポーネントインデックスで弾薬設計器を選択します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_5": {
+      "v": 1,
+      "t": "\tint 2   \tget     \t接続先の発砲装置の武器インデックスを取得します。接続されていない場合は-1です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter": {
+      "v": 1,
+      "t": "13 = アドバンスドキャノン用レーザー照準器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t接続先の発砲装置の武器インデックスを取得します。接続されていない場合は-1です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t時限信管の時間を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t高度信管の「低」高度を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_4": {
+      "v": 1,
+      "t": "           \t \tset     \t高度信管の高度を設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t高度信管の「高」高度を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AiBreadboardStore": {
+      "v": 1,
+      "t": " 39 = AIブレッドボード",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AiBreadboardStore_1": {
+      "v": 1,
+      "t": "\t編集可能なプロパティはありません",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AiWirelessTransmitter_1": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \tチャンネルを取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump": {
+      "v": 1,
+      "t": " 37 = エアポンプ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \tエアポンプがオンかどうかを取得します（浮力割合 > 0）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump_2": {
+      "v": 1,
+      "t": "           \t \tset     \tfalseで浮力割合を0に、trueで浮力割合を1に設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t浮力割合を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t体積のうち浸水している割合を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump": {
+      "v": 1,
+      "t": " 2 = すべてのポンプ（ヘリウムポンプとエアポンプ）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \tポンプがオンかどうかを取得します（浮力割合 > 0）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump_2": {
+      "v": 1,
+      "t": "           \t \tset     \tfalseで浮力割合を0に、trueで浮力割合を1に設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t浮力割合を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t体積のうち浸水している割合を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer": {
+      "v": 1,
+      "t": " 0 = バルーン展開機",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \tバルーンが展開されているかどうかを取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_2": {
+      "v": 1,
+      "t": "           \t \tset     \ttrueでバルーンを展開します。falseでバルーンを切り離します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_3": {
+      "v": 1,
+      "t": " 1 = ドライブ維持装置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_4": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \tドライブ維持装置のチャンネルを取得／設定します（0 = プライマリードライブ、1 = セカンドドライブ、2 = サードドライブ）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_5": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \tドライブ維持装置に設定されたドライブ値を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BreadboardStore": {
+      "v": 1,
+      "t": " 40 = ブレッドボード",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BreadboardStore_1": {
+      "v": 1,
+      "t": "\t編集可能なプロパティはありません",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter": {
+      "v": 1,
+      "t": "14 = CRAM砲用レーザー照準器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t接続先の発砲装置の武器インデックスを取得します。接続されていない場合は-1です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t時限信管の時間を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t高度信管の「低」高度を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_4": {
+      "v": 1,
+      "t": "           \t \tset     \t高度信管の高度を設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t高度信管の「高」高度を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_DetectionComponent": {
+      "v": 1,
+      "t": "25 = 検知コンポーネント",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_DetectionComponent_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \tオン／オフ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ElectricEngine": {
+      "v": 1,
+      "t": "35 = 電気エンジン",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ElectricEngine_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t出力割合を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator": {
+      "v": 1,
+      "t": "18 = 燃料エンジンジェネレーター",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t最大相対RPMを取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \tバッテリー充電ドライブを取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t現在の相対RPM。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_4": {
+      "v": 1,
+      "t": "\tfloat 3 \tget     \t最大出力の推定値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_5": {
+      "v": 1,
+      "t": "\tfloat 4 \tget     \t毎秒の燃料消費量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery": {
+      "v": 1,
+      "t": " 6 = 燃料精製装置。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \tオン／オフ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget     \t危険なガスの量を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t精製効率を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery_4": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t1バッチあたりの時間を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump": {
+      "v": 1,
+      "t": "11 = ヘリウムポンプ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \tポンプがオンかどうかを取得します（浮力割合 > 0）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump_2": {
+      "v": 1,
+      "t": "           \t \tset     \tfalseで浮力割合を0に、trueで浮力割合を1に設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t浮力割合を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t体積のうち浸水している割合を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector": {
+      "v": 1,
+      "t": "33 = ホログラムプロジェクター",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \tオン／オフ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_10": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t回転を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t画像を左右反転するかどうかを取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t幅を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t高さを取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t距離を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t右方向の平行移動量を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t上方向の平行移動量を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t方位角を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t仰俯角を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Hydrofoils": {
+      "v": 1,
+      "t": " 8 = 水中翼",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Hydrofoils_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t角度を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserColorer": {
+      "v": 1,
+      "t": "27 = レーザー色変更装置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserColorer_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t赤成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserColorer_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t緑成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserColorer_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t青成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence": {
+      "v": 1,
+      "t": "28 = レーザー対ミサイル防衛",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t赤成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t緑成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t青成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting": {
+      "v": 1,
+      "t": "30 = 照明器具",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t強度を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t範囲を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t赤成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_4": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t緑成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_5": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t青成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon": {
+      "v": 1,
+      "t": "29 = 粒子砲",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t赤成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t緑成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t青成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore": {
+      "v": 1,
+      "t": " 38 = プラズマ防盾",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_1": {
+      "v": 1,
+      "t": "\t編集可能なプロパティはありません",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PosterHolder": {
+      "v": 1,
+      "t": "34 = ポスターホルダー",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PosterHolder_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t幅を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PosterHolder_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t高さを取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion": {
+      "v": 1,
+      "t": " 9 = 推進",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \tドライブ割合を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \tこのフレームでこれまでにこのコンポーネントへ送られた推進要求を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_3": {
+      "v": 1,
+      "t": "           \t \tset     \tこのコンポーネントに推進要求を追加します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_4": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t前のフレームでこのコンポーネントへ送られた推進要求の合計を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_5": {
+      "v": 1,
+      "t": "\tfloat 3 \tget     \tこのコンポーネントが出せる最大の力。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ResourceGatehrer_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \tオン／オフ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ResourceGatherer": {
+      "v": 1,
+      "t": " 3 = リソース収集機",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailAttachmentNewStore": {
+      "v": 1,
+      "t": " 41 = 帆アタッチメント",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailAttachmentNewStore_1": {
+      "v": 1,
+      "t": "\t編集可能なプロパティはありません",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock": {
+      "v": 1,
+      "t": "19 = 帆メインブロック",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t帆の種類を取得します（0 = 三角帆、1 = 四角帆）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget     \tマストのウインチ設定値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_3": {
+      "v": 1,
+      "t": "           \t \tset     \tこの設定値に向けてマストをウインチで動かします。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \tブームのウインチ設定値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_5": {
+      "v": 1,
+      "t": "           \t \tset     \tこの設定値に向けてブームをウインチで動かします。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainTypes_6": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \tマストの高さ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainTypes_7": {
+      "v": 1,
+      "t": "\tfloat 3 \tget     \tブームの長さ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector": {
+      "v": 1,
+      "t": "10 = シールドプロジェクター",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_10": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t赤成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_11": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t緑成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_12": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t青成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \tシールドタイプを取得／設定します（0 = オフ、1 = 反射、2 = 撹乱、3 = レーザー吸収）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t強度を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t方位角を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t仰俯角を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t距離を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t幅を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t高さを取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \tアルファ値を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShielfProjector_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \tシールドが機能しているかどうかを取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SimpleLaser": {
+      "v": 1,
+      "t": "31 = シンプルレーザー",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SimpleLaser_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t赤成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SimpleLaser_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t緑成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SimpleLaser_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t青成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator": {
+      "v": 1,
+      "t": "32 = 煙生成器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \tパーティクルの速度を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \tパーティクルのサイズを取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t赤成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_4": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t緑成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_5": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t青成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight": {
+      "v": 1,
+      "t": "12 = スポットライト",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t円錐角を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t方位角を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t仰俯角を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_4": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t強度を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_5": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t範囲を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_6": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t赤成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_7": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t緑成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_8": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t青成分を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController": {
+      "v": 1,
+      "t": "17 = 蒸気ボイラーコントローラー",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t燃焼率を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t接続されたボイラーの体積。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t接続されたボイラーの圧力。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_4": {
+      "v": 1,
+      "t": "36 = 蒸気ボイラーコントローラー",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_5": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t燃焼率を取得／設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_6": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \tストレージモジュールの圧力を取得します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams": {
+      "v": 1,
+      "t": " 7 = トラクタービーム",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \tオン／オフ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_2": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t選択中のビークルのユニークIDを取得。何も選択されていない場合は-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_3": {
+      "v": 1,
+      "t": "           \t \tset     \t指定したユニークIDのビークルを選択。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_4": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t保持距離を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_5": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t保持方位角を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_6": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t保持仰俯角を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive": {
+      "v": 1,
+      "t": "15 = ワープドライブ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \tチャージ中かどうか。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_10": {
+      "v": 1,
+      "t": "\tfloat 7 \tget     \tチャージ時間。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_2": {
+      "v": 1,
+      "t": "\tint 0   \tset     \t0 = チャージ開始、1 = ワープ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget     \t右方向のジャンプ距離。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t上方向のジャンプ距離。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t前方向のジャンプ距離。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget     \tビークルのサイズとワープロッドのサイズに基づく右方向のジャンプ係数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget     \t上方向のジャンプ係数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget     \t前方向のジャンプ係数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget     \t接続されたチャージャーの合計の長さ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_FlipAzimuth": {
+      "v": 1,
+      "t": "FlipAzimuth [bool]: 「方位角制限の反転」トグルが選択されている場合はtrue。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_InParentConstructSpace": {
+      "v": 1,
+      "t": "InParentConstructSpace [bool]: 「メインオブジェクト基準で制限を設定」トグルが選択されている場合はtrue。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_MaxAzimuth": {
+      "v": 1,
+      "t": "MaxAzimuth [float]: 最大方位角（度単位）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_MaxElevation": {
+      "v": 1,
+      "t": "MaxElevation [float]: 最大仰角（度単位）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_MinAzimuth": {
+      "v": 1,
+      "t": "MinAzimuth [float]: 最小方位角（度単位）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_MinElevation": {
+      "v": 1,
+      "t": "MinElevation [float]: 最小仰角（度単位）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_Valid": {
+      "v": 1,
+      "t": "Valid [bool]: falseの場合、このWeaponConstraintsパケットは使用できません。次の有効なパケットに進んでください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_CurrentDirection": {
+      "v": 1,
+      "t": "CurrentDirection [Vector3]: 武器が向いている方向（グローバル座標系）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_Firepower": {
+      "v": 1,
+      "t": "Firepower [float]: 武器が報告する火力。タレットは火力を0と報告します",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_GlobalFirePoint": {
+      "v": 1,
+      "t": "GlobalFirePoint [Vector3]: 発射体またはレーザーが生成される、ワールド内のグローバル位置。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_GlobalPosition": {
+      "v": 1,
+      "t": "GlobalPosition [Vector3]: 武器のグローバル位置。xが東、yが上、Zが北。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_LocalFirePoint": {
+      "v": 1,
+      "t": "LocalFirePoint [Vector3]: 発射体またはレーザーが生成される、ビークル内のローカル位置。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_LocalPosition": {
+      "v": 1,
+      "t": "LocalPosition [Vector3]: ビークル内での武器のローカル位置。xが右、yが上、zが前方。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_PlayerCurrentlyControllingIt": {
+      "v": 1,
+      "t": "PlayerCurrentlyControllingIt [bool]: プレイヤーが現在この武器を操作している場合はtrue",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_Speed": {
+      "v": 1,
+      "t": "Speed [float]: 武器の速度（メートル毎秒）。ほとんどの武器タイプでおおよそ正確です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_Valid": {
+      "v": 1,
+      "t": "Valid [bool]: falseの場合、このWeaponInfoパケットは使用できません。次の有効なパケットに進んでください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_WeaponSlot": {
+      "v": 1,
+      "t": "WeaponSlot [int]: 武器自体の武器スロット。0 -> 5。- 廃止済み、WeaponSlotMaskを使用してください",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_WeaponSlotMask": {
+      "v": 1,
+      "t": "WeaponSlotMask [int]: 武器スロットのビットマスク。右端のビットは「すべて」を表して常にオンで、その次のビットがスロット1を表します（以下同様）。（例：100111はスロット「すべて」、1、2、5に反応します）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_WeaponType": {
+      "v": 1,
+      "t": "WeaponType [int]: 武器のタイプ。砲 = 0、ミサイル = 1、レーザー = 2、爆弾 = 3、魚雷 = 4、レーザーポインター = 5、タレット = 6、ミサイルコントローラー = 7、プラズマ = 8、粒子砲 = 9、火炎放射器 = 10",
+      "s": 0,
+      "d": ""
+    },
+    "Field_isSpinnerOnHull_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0が最初のスピンブロック",
+      "s": 0,
+      "d": ""
+    },
+    "Header_CallingFunctions": {
+      "v": 1,
+      "t": "関数の呼び出し",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Comments": {
+      "v": 1,
+      "t": "コメント",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GlobalVariables": {
+      "v": 1,
+      "t": "グローバル変数",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Loops": {
+      "v": 1,
+      "t": "forループ",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Statements": {
+      "v": 1,
+      "t": "if文",
+      "s": 0,
+      "d": ""
+    },
+    "Header_StringConcatenation": {
+      "v": 1,
+      "t": "文字列の連結",
+      "s": 0,
+      "d": ""
+    },
+    "NA": {
+      "v": 1,
+      "t": "N/A",
+      "s": 0,
+      "d": ""
+    },
+    "RequestCustomAxis": {
+      "v": 1,
+      "t": "axisName [string]: 作成／使用する軸の名前。32文字まで。\ndrive [float]: このフレームで軸に加算する値。",
+      "s": 0,
+      "d": ""
+    },
+    "RequestCustomAxis_Functionality": {
+      "v": 1,
+      "t": "カスタム名の軸を作成または使用し、その軸に値を加算します。軸の値は-1～1の範囲に制限されます。軸の名前は32文字までです。",
+      "s": 0,
+      "d": ""
+    },
+    "String_AFunctionCalledUpdate": {
+      "v": 1,
+      "t": "基本のコードファイルには、Iという入力を受け取るUpdateという関数が必要です。次のような形になります：",
+      "s": 0,
+      "d": ""
+    },
+    "String_AIsGreater": {
+      "v": 1,
+      "t": "条件に応じてコードを実行するには、if文を使用します。この例では、「a」が0より大きい場合にのみその行を実行します：",
+      "s": 0,
+      "d": ""
+    },
+    "String_AUniquePersistentIndex": {
+      "v": 1,
+      "t": "サブオブジェクト（タレットとスピンブロック）には、積み重なったサブオブジェクトを扱うための専用のインターフェースがあります。どのサブオブジェクトも、ブループリント内で変更されることのない固有の永続インデックスを持っています（このインデックスは1から始まります）",
+      "s": 0,
+      "d": ""
+    },
+    "String_CodeInUpdate": {
+      "v": 1,
+      "t": "Update内のコードは物理ステップごとに毎回実行されます（ゲームはゲーム内時間1秒あたり40物理ステップで動作します）",
+      "s": 0,
+      "d": ""
+    },
+    "String_ComponentsTab": {
+      "v": 1,
+      "t": "BlockInfo構造体については「コンポーネント」タブを参照してください",
+      "s": 0,
+      "d": ""
+    },
+    "String_CreatesAComment": {
+      "v": 1,
+      "t": "-- はコメントを作成します。つまりこの行は、Luaではコメントになります",
+      "s": 0,
+      "d": ""
+    },
+    "String_CreatesACommentLine": {
+      "v": 1,
+      "t": "-- はコメント行を作成するので、「-- put your code here」という行がゲームで実行されることはありません。コメントはコードの働きを説明するためのものです。",
+      "s": 0,
+      "d": ""
+    },
+    "String_DedicatedHelicopterSpinners": {
+      "v": 1,
+      "t": "デディブレード（ヘリコプター専用スピンブロック）は独自のインデックス方式を持つため、専用のインターフェースがあります",
+      "s": 0,
+      "d": ""
+    },
+    "String_FindOutMore": {
+      "v": 1,
+      "t": "UnityのQuaternionライブラリもすべて利用できます。詳しくはGoogleで検索してください",
+      "s": 0,
+      "d": ""
+    },
+    "String_FunctionCalls": {
+      "v": 1,
+      "t": "「I」はゲームへのインターフェースで、これらのヘルプページにあるすべての関数呼び出しを含んでいます。",
+      "s": 0,
+      "d": ""
+    },
+    "String_FunctionIsStaticallyCalled": {
+      "v": 1,
+      "t": "Mathfライブラリには、Googleで調べられる関数が数多くあります。各関数は静的に呼び出すため、Mathf:Min(1,2)ではなくMathf.Min(1,2)を使用してください。",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter": {
+      "v": 1,
+      "t": "GenericBlockTargeterを使うと、GenericBlockGetter関数とGenericBlockSetter関数を通じて多くのブロックのプロパティを読み取り、変更できます\nBlockInternalNamesを調べるには、ブレッドボードのブロック属性ゲッターモジュールを使用してください。モジュール内では名前の後に(#番号)が付いて表示されます\n外部から変更することを想定していないプロパティはロックされています。ロックされていなくても、PropertyId/SetIdが999999のプロパティは外部から編集できません",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_BlockCount": {
+      "v": 1,
+      "t": "BlockCount: [int] 条件に一致する、破壊されていないブロックの数",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_First": {
+      "v": 1,
+      "t": "First: [float] 最初に一致したブロックの値を返します",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Locked": {
+      "v": 1,
+      "t": "Locked: [bool] プロパティがロックされており、GenericBlockSetterでは変更できません",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Max": {
+      "v": 1,
+      "t": "Max: [float] 一致したブロックの値の最大値を返します",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Mean": {
+      "v": 1,
+      "t": "Mean: [float] 一致したブロックの値の平均値を返します",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Min": {
+      "v": 1,
+      "t": "Min: [float] 一致したブロックの値の最小値を返します",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_PropertyId": {
+      "v": 1,
+      "t": "PropertyId: [int] プロパティのプロパティID。PropertyIdが999999のものはGenericBlockSetterで変更できません",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_PropertyName": {
+      "v": 1,
+      "t": "PropertyName: [string] プロパティに付けられた名前",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_ReadableId": {
+      "v": 1,
+      "t": "ReadableId: [int] プロパティの可読ID",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_SetId": {
+      "v": 1,
+      "t": "SetId: [int] プロパティのセットID。SetIdが999999のものはGenericBlockSetterで変更できません",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_StringValue": {
+      "v": 1,
+      "t": "StringValue: [string] 現在のプロパティの値（文字列）",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Sum": {
+      "v": 1,
+      "t": "Sum: [float] 一致したすべてのブロックの値の合計を返します",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Value": {
+      "v": 1,
+      "t": "Value: [string] 現在のプロパティの値",
+      "s": 0,
+      "d": ""
+    },
+    "String_IsASimple": {
+      "v": 1,
+      "t": "インターフェース関数の1つを使ってHUDに「Hello」と書き込む関数の簡単な例です",
+      "s": 0,
+      "d": ""
+    },
+    "String_IsUsed": {
+      "v": 1,
+      "t": "コロン（:）は関数の呼び出しに使用します。そのため、インターフェースへの呼び出しはすべてI:で始まります（例：I:RequestWaterForwards(5)）",
+      "s": 0,
+      "d": ""
+    },
+    "String_LoopsInThis": {
+      "v": 1,
+      "t": "forループ（この例では0から10まで1ずつ増やしながらループ）は次のように書きます：",
+      "s": 0,
+      "d": ""
+    },
+    "String_MoreInformationOnThisLibrary": {
+      "v": 1,
+      "t": "UnityのVector3ライブラリはすべて利用できます。v =  Vector3(x,y,z)で新しいVector3を作成でき、Vector3.Angle(v1,v2)などの関数を呼び出せます。このライブラリについて詳しくは「Unity Vector3」でGoogle検索してください",
+      "s": 0,
+      "d": ""
+    },
+    "String_PositionsOfFriendlyVehiclesIn": {
+      "v": 1,
+      "t": "以下のAPIは、友軍ビークルの位置を同様の方法で提供します。",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProjectileWarningTab": {
+      "v": 1,
+      "t": "MissileWarningInfo構造体については「発射体警告」タブを参照してください",
+      "s": 0,
+      "d": ""
+    },
+    "String_RequireADetector": {
+      "v": 1,
+      "t": "スクリプトは以下のフィールドを使用して、既知のリソースゾーンの情報を取得できます。将来、検出器が必要になるよう変更される可能性があります。",
+      "s": 0,
+      "d": ""
+    },
+    "String_ScriptsBasicInformation": {
+      "v": 1,
+      "t": "艦隊認識APIは、ビークルが所属している艦隊の基本情報をスクリプトに提供します。",
+      "s": 0,
+      "d": ""
+    },
+    "String_SpinBlocksSpinners": {
+      "v": 1,
+      "t": "スピンブロックは「SubConstruct」識別子を使用するため、専用のインターフェースがあります",
+      "s": 0,
+      "d": ""
+    },
+    "String_StringConcatenationIsDone": {
+      "v": 1,
+      "t": "文字列の連結は .. で行います。例：'Hello' .. ' Player' で 'Hello Player' になります。数値は自動的に文字列に変換されます。",
+      "s": 0,
+      "d": ""
+    },
+    "String_SubconstructsSetOfFunctions": {
+      "v": 1,
+      "t": "これらの関数は廃止されました。「SubConstructs」の関数群を使用してください",
+      "s": 0,
+      "d": ""
+    },
+    "String_UseSubconstructIdentifiers": {
+      "v": 1,
+      "t": "ピストンは「SubConstruct」識別子を使用するため、専用のインターフェースがあります",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_AccessingTargetInfo": {
+      "v": 1,
+      "t": "ターゲット情報の取得",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Ai": {
+      "v": 1,
+      "t": "AI",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Awareness": {
+      "v": 1,
+      "t": "自己認識",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Basics": {
+      "v": 1,
+      "t": "基本",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Components": {
+      "v": 1,
+      "t": "コンポーネント",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Editor": {
+      "v": 1,
+      "t": "エディター",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Editor_Tip": {
+      "v": 1,
+      "t": "Luaコードを編集",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Fleet": {
+      "v": 1,
+      "t": "艦隊",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Friendlies": {
+      "v": 1,
+      "t": "友軍",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_GenericBlockTargeter": {
+      "v": 1,
+      "t": "GenericBlockTargeter",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Help": {
+      "v": 1,
+      "t": "ヘルプ",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Help_Tip": {
+      "v": 1,
+      "t": "ヘルプドキュメントを表示",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Libraries": {
+      "v": 1,
+      "t": "ライブラリ",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_LuaSyntax": {
+      "v": 1,
+      "t": "Lua構文",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Maths": {
+      "v": 1,
+      "t": "数学",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_MiscFunctions": {
+      "v": 1,
+      "t": "その他の関数",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_ProjectileWarning": {
+      "v": 1,
+      "t": "発射体警告",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Propulsion": {
+      "v": 1,
+      "t": "推進の使用",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Resources": {
+      "v": 1,
+      "t": "リソース",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Spinners": {
+      "v": 1,
+      "t": "スピンブロック",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Subconstructs": {
+      "v": 1,
+      "t": "サブオブジェクト",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Weapons": {
+      "v": 1,
+      "t": "武器",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ClickToCopyFunction": {
+      "v": 1,
+      "t": "クリックして関数呼び出しをクリップボードにコピー",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ClickToCopyReference": {
+      "v": 1,
+      "t": "クリックしてフィールド参照をクリップボードにコピー",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorTargetID_Functionality": {
+      "v": 1,
+      "t": "インターセプターミサイルのターゲットを、警告が存在するこのIdの発射体に設定します。SetLuaControlledMissileInterceptorTargetと異なり、他の警告が発生・終了してもIdは同じ発射体を指し続けます。ミサイルを自分で誘導したい場合は、SetLuaControlledMissileInterceptorStandardGuidanceOnOffでガイダンスをオフにしてください。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorTargetID_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0が最初のもの\r\nmissileIndex:[int] 0が最初のもの、\r\ntargetId:[int] ProjectileWarningInfo.Idで得られる発射体のId",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIAimpointSelectionCard_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t照準位置の滞留時間を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_3": {
+      "v": 1,
+      "t": "\tint 2   \tget/set \tトラッカーの割り当て（0 = すべて主目標、1 = 目標ごとに2つ）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_4": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t速度の平均化を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_5": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t方位の平均化を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_6": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t距離の平均化を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_7": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t必要な最小検知ポイントを取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_6": {
+      "v": 1,
+      "t": "\tint 3   \tget     \t接続レベルを取得（-1 = なし、0 = 自ビークル上の弾薬設計器、1 = メインビークル上の弾薬設計器、2以上 = 組み込みの砲弾のインデックス + 2）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_7": {
+      "v": 1,
+      "t": "           \t \tset     \t-1で切断、2以上でその組み込みの砲弾を使用。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t信管の時間オフセットを取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t信管の高度オフセットを取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t信管の安全距離を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore": {
+      "v": 1,
+      "t": " 44 = アドバンスドキャノンの発砲装置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t希望口径を強制。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_10": {
+      "v": 2,
+      "t": "\tint 2   \tget     \t発射エフェクトを取得（0 = 標準、1 = 火薬、2 = レールガン、3 = 両方、4 = なし）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_11": {
+      "v": 1,
+      "t": "\tint 3   \tget     \t武器インデックスを取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_12": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t発射に必要なマテリアル%を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_13": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t待機時の仰俯角を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_14": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t待機時の方位角を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_15": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t希望する砲弾口径（m）を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_16": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t毎分の最大発射速度を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_17": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t砲身の間隔を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_18": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \tレールガンの使用しない電力の割合を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_19": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \tレールガンの1発あたりの最大電力を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t砲身の回転を許可。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_20": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \tレールガンの精度に使う電力の割合を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_3": {
+      "v": 1,
+      "t": "\tbool 2  \tget/set \tレールガンマグネットの回転を許可。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_4": {
+      "v": 1,
+      "t": "\tbool 3  \tget/set \t砲身の後座運動を無効化。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_5": {
+      "v": 1,
+      "t": "\tbool 4  \tget/set \t回転方向を反転。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_6": {
+      "v": 1,
+      "t": "\tbool 5  \tget/set \tレールガンの部分チャージでの発射を許可。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_7": {
+      "v": 1,
+      "t": "\tbool 6  \tset     \ttrueでクリップを空にします。読み取り値は常にfalse。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_8": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t砲身の数を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_9": {
+      "v": 1,
+      "t": "\tint 1   \tget/set \t照準タイプを取得／設定（0 = 低伸のみ、1 = 低伸優先、2 = 曲射優先、3 = 曲射のみ、4 = 直線）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore": {
+      "v": 1,
+      "t": " 50 = レーザー発振器と短射程レーザー発振器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t発振器のタイプを取得（0 = レーザー発振器、1 = 短射程レーザー発振器）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_10": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \tビームの青を取得／設定。発振器にレーザー色変更装置があると、float 4〜7は上書きされます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_2": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t武器インデックスを取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t発射に必要なマテリアル%を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t射撃を控える電力%を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t過熱の割合を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t焦点距離を取得／設定。短距離発振器のみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \tビーム幅の倍率を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \tビームの赤を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \tビームの緑を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t信管の時間オフセットを取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t信管の高度オフセットを取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t信管の安全距離を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore": {
+      "v": 1,
+      "t": " 45 = CRAM砲の発砲装置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \tリロード中も旋回。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_10": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t待機時の方位角を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_11": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t焼夷の強度を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_12": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t焼夷の酸化剤を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_13": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t曳光弾の赤を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_14": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t曳光弾の緑を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_15": {
+      "v": 1,
+      "t": "\tfloat 10\tget/set \t曳光弾の青を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t曳光弾のカスタム色を使用。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_3": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t照準タイプを取得／設定（0 = 低伸のみ、1 = 低伸優先、2 = 曲射優先、3 = 曲射のみ、4 = 直線）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_4": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t武器インデックスを取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_5": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t発射に必要なマテリアル%を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_6": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t最小充填%を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_7": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t最大初速を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_8": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t希望口径を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_9": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t待機時の仰俯角を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore": {
+      "v": 1,
+      "t": " 47 = CRAM砲の信管ボックス",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \tホローポイント。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_10": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t高高度（この上で爆発）を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_11": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t爆発までの時間を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_12": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t爆発する角度を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_13": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t爆発する貫通深度を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_14": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t最初の表面から爆発までの時間を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t低高度信管。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_3": {
+      "v": 1,
+      "t": "\tbool 2  \tget/set \t高高度信管。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_4": {
+      "v": 1,
+      "t": "\tbool 3  \tget/set \t発射後経過時間信管。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_5": {
+      "v": 1,
+      "t": "\tbool 4  \tget/set \t慣性信管。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_6": {
+      "v": 1,
+      "t": "\tbool 5  \tget/set \t貫通深度信管。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_7": {
+      "v": 1,
+      "t": "\tbool 6  \tget/set \t最初の表面からの経過時間信管。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_8": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t取り付けられた発砲装置の武器インデックスを取得。それ以外は-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_9": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t低高度（この下で爆発）を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_DetectionComponent_2": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t検知タイプを取得（0 = その他、1 = 光学、2 = IR、3 = レーダー、4 = ソナー）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ElectricEngine_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t電力の優先度を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore": {
+      "v": 1,
+      "t": " 52 = 火炎放射器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t武器インデックスを取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t射撃を控える燃料%（これを下回ると）を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t出力使用率%を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_4": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t待機時の仰俯角を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_5": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t待機時の方位角を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_6": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t炎の赤を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_7": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t炎の緑を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_8": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t炎の青を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_6": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t電力の優先度を取得／設定（-1〜1）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_10": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t交戦する距離（これ未満）を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_11": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t交戦する角度（これ未満）を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_4": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t煙幕越しに射撃。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_5": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t高度ルール（0 = すべて、1 = 水上のみ、-1 = 水中のみ）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_6": {
+      "v": 1,
+      "t": "\tint 1   \tget     \tターゲットルール（0 = すべて、1 = ミサイルのみ、2 = 砲弾のみ）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_7": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t交戦する最小直径（mm）を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_8": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t交戦する最大直径（mm）を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_9": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t直径による優先度の倍率を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserOutputRegulatorStore": {
+      "v": 1,
+      "t": " 51 = レーザー出力調整装置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserOutputRegulatorStore_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t共振器の放電率%を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserOutputRegulatorStore_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \tバースト開始前の最小チャージ%を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserOutputRegulatorStore_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t1発の最小ダメージを取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore": {
+      "v": 1,
+      "t": " 53 = 武器コントローラー（武器制御機とCIWSコントローラー）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \tターゲットの加速度を使用。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_10": {
+      "v": 1,
+      "t": "\tint 3   \tget/set \t待機時の照準を取得／設定（0 = なし、1 = 敵の方向、2 = 最後の方向）。CIWSのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_11": {
+      "v": 1,
+      "t": "\tint 4   \tget     \tコントローラーのタイプを取得（0 = LWC、1 = AIO LWC、2 = CIWS、3 = AIO CIWS）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_12": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t距離範囲の最小値を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_13": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t距離範囲の最大値を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_14": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t高度範囲の最小値を取得／設定。LWCのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_15": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t高度範囲の最大値を取得／設定。LWCのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_16": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t速度範囲の最小値を取得／設定。LWCのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_17": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t速度範囲の最大値を取得／設定。LWCのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_18": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \tブロック数範囲の最小値を取得／設定。LWCのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_19": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \tブロック数範囲の最大値を取得／設定。LWCのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t旋回予測を使用。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_20": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t交戦する最大検知誤差を取得／設定。LWCのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_21": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t検知シグネチャー範囲の最小値を取得／設定。LWCのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_22": {
+      "v": 1,
+      "t": "\tfloat 10\tget/set \t検知シグネチャー範囲の最大値を取得／設定。LWCのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_23": {
+      "v": 1,
+      "t": "\tfloat 11\tget/set \tシグネチャーフィルターを取得／設定（-1 = なし、0 = 熱、1 = 可視、2 = レーダー、3 = パッシブレーダー、4 = ソナー、5 = パッシブソナー、6 = 無線傍受器）。LWCのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_24": {
+      "v": 1,
+      "t": "\tfloat 12\tget/set \tオーバーキルの余裕を取得／設定。CIWSのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_25": {
+      "v": 1,
+      "t": "\tfloat 13\tget/set \t最大発射速度を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_26": {
+      "v": 1,
+      "t": "\tコントローラーが持たない値はfalse、-1またはNaNとして読み取られ、設定しても何も起こりません。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_3": {
+      "v": 1,
+      "t": "\tbool 2  \tget/set \t重複しないターゲットを優先。LWCのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_4": {
+      "v": 1,
+      "t": "\tbool 3  \tget/set \tロックオン中のターゲットはメインのルールセットを省略。CIWSのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_5": {
+      "v": 1,
+      "t": "\tbool 4  \tget/set \tオーバーキル防止。CIWSのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_6": {
+      "v": 1,
+      "t": "\tbool 5  \tget     \tターゲットがあるか。LWCのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_7": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t優先度を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_8": {
+      "v": 1,
+      "t": "\tint 1   \tget/set \t武器の方向探索を取得／設定（0 = 標準、1 = 左右）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_9": {
+      "v": 1,
+      "t": "\tint 2   \tget/set \t無線チャンネルを取得／設定。AIOコントローラーのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore": {
+      "v": 1,
+      "t": " 48 = ミサイルコントローラー",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t必要精度を使用。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t発射モードを取得／設定（0 = 連続、1 = 斉射、2 = 全弾斉射）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_3": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t接続された発射台の数を取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_4": {
+      "v": 1,
+      "t": "\tint 2   \tget     \tコントローラーの固有IDを取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_5": {
+      "v": 1,
+      "t": "\tint 3   \tget     \t武器インデックスを取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_6": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t発射に必要なマテリアル%を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore": {
+      "v": 1,
+      "t": " 49 = ミサイル発射台",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t発射台が装填済みかを取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_10": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t煙の緑を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_11": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t煙の青を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_12": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t煙のアルファを取得／設定。0.01以下では既定の煙の色が使われます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_13": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t炎の赤を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_14": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t炎の緑を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_15": {
+      "v": 1,
+      "t": "\tfloat 10\tget/set \t炎の青を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_16": {
+      "v": 1,
+      "t": "\tfloat 11\tget/set \t炎のアルファを取得／設定。0.01以下では既定の炎の色が使われます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_17": {
+      "v": 1,
+      "t": "\tfloat 12\tget     \tリロード完了までの秒数を取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_18": {
+      "v": 1,
+      "t": "\tfloat 13\tget     \tミサイルの直径（m）を取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_19": {
+      "v": 1,
+      "t": "\tfloat 14\tget     \tミサイルの長さ（m）を取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t弾薬デコレーターのIDを取得／設定（-1 = なし）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_3": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t接続されたミサイルコントローラーの固有IDを取得。それ以外は-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_4": {
+      "v": 1,
+      "t": "\tint 2   \tget     \t接続されたミサイルコントローラーの武器インデックスを取得。それ以外は-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_5": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t弾頭の起爆準備遅延を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_6": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \tガイダンス起動遅延を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_7": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t射出時の仰俯角を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_8": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t射出時の方位角を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_9": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t煙の赤を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_4": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t攻撃属性を取得／設定（0 = 貫通、1 = 衝撃、2 = EMP、3 = 爆発）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_5": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t武器インデックスを取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t発射に必要なマテリアル%を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \tチャージ時間を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \tオーバークロックを取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget     \t収束を取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_10": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \tRPM制限を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_11": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t温度制限を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_12": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t待機時の仰俯角を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_13": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t待機時の方位角を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_14": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t赤を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_15": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t緑を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_16": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t青を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t発射体1発あたりのチャージ使用数を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_3": {
+      "v": 1,
+      "t": "\tint 1   \tget/set \t精度向上に使う電力を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_4": {
+      "v": 1,
+      "t": "\tint 2   \tget/set \t冷却に使う電力を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_5": {
+      "v": 1,
+      "t": "\tint 3   \tget/set \tバーストサイズを取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_6": {
+      "v": 1,
+      "t": "\tint 4   \tget     \t武器インデックスを取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_7": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t発射に必要なマテリアル%を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_8": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \tスプリッターの不正確さを取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_9": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \tチャージあたりの加速器電力を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_10": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \tパーティクル数の倍率を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_6": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t放出タイプを取得／設定（0 = 煙、1 = 炎、2 = 停止、3 = 蒸気）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_7": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t寿命を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_8": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t重力を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_9": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t抵抗を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_7": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t取り付けられたボイラーの圧力。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_11": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \tワープドライブがワープ可能かを取得。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_12": {
+      "v": 1,
+      "t": "           \t \tset     \ttrueで目標ワープ距離へ即座にワープします。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_13": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \tロッドの電力使用量を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_14": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t目標ワープ距離を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_15": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t前回のワープ後の最小遅延を取得／設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Inputs2": {
+      "v": 1,
+      "t": "BlockInternalName:[string] ブロックの主名称。\nPropertyId:[int] プロパティのpropertyId。\nSetId:[int] プロパティのセットID。\nValue: 新たに割り当てるプロパティの値。複数の値を持つプロパティでは、カンマ区切りで最大4つの値を指定できます。Vector3はそのまま渡すことも、カンマで区切って渡すこともできます。boolは0/1として扱われます。テキストのプロパティには文字列を渡せます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Inputs2": {
+      "v": 1,
+      "t": "BlockInternalName:[string] ブロックの主名称。\nNameFilter:[string] 絞り込みに使うブロックのカスタム名。\nPropertyId:[int] プロパティのpropertyId。\nSetId:[int] プロパティのセットID。\nValue: 新たに割り当てるプロパティの値。複数の値を持つプロパティでは、カンマ区切りで最大4つの値を指定できます。Vector3はそのまま渡すことも、カンマで区切って渡すこともできます。boolは0/1として扱われます。テキストのプロパティには文字列を渡せます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_16": {
+      "v": 1,
+      "t": "\tint 2   \tget/set \t砲弾が使う弾薬デコレーターのIDを取得／設定（-1 = なし）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_21": {
+      "v": 1,
+      "t": "\tint 4   \tget/set \t砲弾が使う弾薬デコレーターのIDを取得／設定（-1 = なし）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructStability_Outputs": {
+      "v": 1,
+      "t": "[float] ビークルの安定性（0～100）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructStability_Functionality": {
+      "v": 1,
+      "t": "ビークルの安定性をパーセントで返します。小数第1位に丸められています。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheck_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 0が最初の武器。\nrange: [float] 武器の前方どこまで障害物を調べるか。\nradius: [float] 各レイの間隔。レーザーの場合、0より大きくする必要はありません",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheck_Outputs": {
+      "v": 1,
+      "t": "[bool] 障害物が見つからなければtrue、見つかればfalse",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheck_Functionality": {
+      "v": 1,
+      "t": "武器の照準方向が現在遮られていて、自分のビークルを傷つける恐れがないかを確認します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckOnSubobject_Outputs": {
+      "v": 1,
+      "t": "WeaponFailsafeCheckと同じ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckOnSubobject_Functionality": {
+      "v": 1,
+      "t": "武器の照準方向が現在遮られていて、自分のビークルを傷つける恐れがないかを確認します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendlies_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 0が最初の武器。\nmargin: [float] 味方のビークルからどれだけ離れていれば安全とみなすか。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendlies_Outputs": {
+      "v": 1,
+      "t": "[bool] 障害物が見つからなければtrue、見つかればfalse",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendlies_Functionality": {
+      "v": 1,
+      "t": "武器の照準方向が味方への誤射にならないかを確認します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendliesOnSubobject_Outputs": {
+      "v": 1,
+      "t": "WeaponFailsafeCheckForFriendliesと同じ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "'SubConstructIdentifier'はサブオブジェクトの識別子です。その他のパラメーターについては'AimWeaponInDirection'を参照してください",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "'SubConstructIdentifier'はサブオブジェクトの識別子です。その他のパラメーターについては'FireWeapon'を参照してください",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckOnSubobject_Inputs": {
+      "v": 1,
+      "t": "'SubConstructIdentifier'はサブオブジェクトの識別子です。その他のパラメーターについては'WeaponFailsafeCheck'を参照してください",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendliesOnSubobject_Inputs": {
+      "v": 1,
+      "t": "'SubConstructIdentifier'はサブオブジェクトの識別子です。その他のパラメーターについては'WeaponFailsafeCheckForFriendlies'を参照してください",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonExtension_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続識別子。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonVelocity_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続識別子。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPistonExtension_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] サブオブジェクトの永続識別子。\r\nExtensionDistance:[float]ピストンの伸長距離（メートル、必要に応じて範囲内に制限されます）",
+      "s": 0,
+      "d": ""
+    },
+    "String_ConnectLuaTransceivers": {
+      "v": 2,
+      "t": "ミサイルブロックにLUA送受信機を接続すると、そのブロックのミサイルにLuaの誘導点を送信できます",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Types": {
+      "v": 1,
+      "t": "タイプ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_SubConstructIdentifier": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] そのブロックが属するサブオブジェクトの識別子。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_InterfaceFunctions": {
+      "v": 1,
+      "t": "インターフェース関数／メソッド",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetLocalPosition_Outputs": {
+      "v": 1,
+      "t": "[Vector3i] Vector3iは、.x .y .zが整数のVector3です。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Log_Functionality": {
+      "v": 2,
+      "t": "ログにメッセージを書き込みます。ログはLuaボックスの編集中に「エラー／ログ」パネルに表示されます。最新の100件が保持されます。ベクトルを出力するには、文字列に変換するか、単独で渡す必要があります。",
+      "s": 0,
+      "d": ""
+    },
+    "String_DeclareAVariableOutside": {
+      "v": 1,
+      "t": "Update関数の外で変数を宣言すると、呼び出しをまたいで値が保持されます。次の例では、カウンターをログに書き込み続けます（1,2,3,4,5など）。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Logging_Tip": {
+      "v": 1,
+      "t": "ログとメッセージ書き込みのインターフェース関数を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Logging": {
+      "v": 1,
+      "t": "ログとメッセージ",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MissileGuidance_Tip": {
+      "v": 1,
+      "t": "ミサイルを誘導する関数を表示します",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_MissileGuidance": {
+      "v": 1,
+      "t": "ミサイル誘導",
+      "s": 0,
+      "d": ""
+    },
+    "Label_Inputs": {
+      "v": 1,
+      "t": "入力：",
+      "s": 0,
+      "d": ""
+    },
+    "Label_Outputs": {
+      "v": 1,
+      "t": "出力：",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Logging": {
+      "v": 1,
+      "t": "ログ／デバッグ",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MissileGuidance": {
+      "v": 1,
+      "t": "ミサイル誘導",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Errors": {
+      "v": 1,
+      "t": "エラー／ログ",
+      "s": 0,
+      "d": ""
+    },
+    "Reference_ReadOnly": {
+      "v": 1,
+      "t": "（読み取り専用）",
+      "s": 0,
+      "d": ""
+    },
+    "Note_Obsolete": {
+      "v": 1,
+      "t": "廃止済み",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteSeeSubConstructs": {
+      "v": 1,
+      "t": "廃止済み、「サブオブジェクト」の関数群を参照してください",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteSeeEither": {
+      "v": 1,
+      "t": "廃止済み、'{0}'または'{1}'関数を参照してください",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteUseFunction": {
+      "v": 1,
+      "t": "廃止済み、'{0}'関数を使用してください",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteUseInstead": {
+      "v": 1,
+      "t": "廃止済み、代わりに'{0}'を使用してください",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteReplacedBy": {
+      "v": 1,
+      "t": "廃止済み。{0}に置き換えられました",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Inputs3": {
+      "v": 1,
+      "t": "BlockInternalName:[string] ブロックの主名称。\nPropertyId:[int] プロパティのpropertyId。\nSetId:[int] プロパティのセットID。\nValue: 新たに割り当てるプロパティの値。複数の値を持つプロパティでは、カンマ区切りで最大4つの値を指定できます。Vector3はそのまま渡すことも、カンマで区切って渡すこともできます。boolは0/1として扱われます。テキストのプロパティには文字列を渡せます。Vector2のプロパティにはVector2、またはxとyだけが使われるVector3を渡せます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Inputs3": {
+      "v": 1,
+      "t": "BlockInternalName:[string] ブロックの主名称。\nNameFilter:[string] 絞り込みに使うブロックのカスタム名。\nPropertyId:[int] プロパティのpropertyId。\nSetId:[int] プロパティのセットID。\nValue: 新たに割り当てるプロパティの値。複数の値を持つプロパティでは、カンマ区切りで最大4つの値を指定できます。Vector3はそのまま渡すことも、カンマで区切って渡すこともできます。boolは0/1として扱われます。テキストのプロパティには文字列を渡せます。Vector2のプロパティにはVector2、またはxとyだけが使われるVector3を渡せます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartName_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0が1つ目\nmissileIndex:[int] 0が1つ目\npartIndex:[int] 0がミサイルの最初のパーツ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0が1つ目\nmissileIndex:[int] 0が1つ目\npartIndex:[int] 0がミサイルの最初のパーツ\npropertyIndex:[int] 0がそのパーツの最初の設定",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissilePartInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0が1つ目\nmissileIndex:[int] 0が1つ目\npartIndex:[int] 0がミサイルの最初のパーツ\npropertyIndex:[int] 0がそのパーツの最初の設定\nvalue:[float] 新しい値",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartName_Outputs": {
+      "v": 1,
+      "t": "[string] パーツの名前（ゲームの言語）。該当するパーツがなければ\"NA\"。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartName_Functionality": {
+      "v": 1,
+      "t": "ミサイルのパーツ1つの名前を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartInfo_Outputs": {
+      "v": 1,
+      "t": "[float] 設定の値。該当するパーツや設定がなければ0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartInfo_Functionality": {
+      "v": 1,
+      "t": "ミサイルのパーツ1つの設定を1つ返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissilePartInfo_Functionality": {
+      "v": 1,
+      "t": "飛行中のミサイルのパーツ1つの設定を1つ変更します。値は設定の範囲内に収められます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInputNames_Outputs": {
+      "v": 1,
+      "t": "[table] ビークルのイベント名。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInputNames_Functionality": {
+      "v": 1,
+      "t": "GetEventInputに渡せる名前を返します。ブレッドボードの「イベント入力」にあるイベントです。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInput_Inputs": {
+      "v": 1,
+      "t": "eventName:[string] GetEventInputNamesの名前。\ndestructive:[bool] trueなら読み取り後にカウントを0に戻します。省略するとfalseです。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInput_Outputs": {
+      "v": 1,
+      "t": "[float] 前回のリセット付き読み取り以降、または最初の読み取り以降に積み上がった値。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInput_Functionality": {
+      "v": 1,
+      "t": "CramFireやBlockLostなどのビークルイベントを読み取ります。あるイベントを最初に読み取るとカウントが始まり、0を返します。HealthFractionはカウントではなく、常にその値を返します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_IgnoreTargetAltitude": {
+      "v": 1,
+      "t": "\tbool 6  \tget/set \t距離範囲で高度差を無視。LWCのみ。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Inputs4": {
+      "v": 1,
+      "t": "BlockInternalName:[string] ブロックの主名称。\nNameFilter:[string] 絞り込みに使うブロックのカスタム名。\nPropertyId:[int] プロパティのpropertyId。\nSetId:[int] プロパティのセットID。\nValue: 新たに割り当てるプロパティの値。複数の値を持つプロパティでは、カンマ区切りで最大4つの値を指定できます。Vector3はそのまま渡すことも、カンマで区切って渡すこともできます。boolは0/1として扱われます。テキストのプロパティには文字列を渡せます。Vector2のプロパティにはVector2、またはxとyだけが使われるVector3を渡せます。回転には、度単位の角度として3つの値、またはクォータニオンとして4つの値を渡せます。3つの値で指定した色のアルファは0になります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_ForceId": {
+      "v": 1,
+      "t": "ForceId: [int] ビークルの部隊のID。部隊がない場合は-1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Inputs4": {
+      "v": 1,
+      "t": "BlockInternalName:[string] ブロックの主名称。\nPropertyId:[int] プロパティのpropertyId。\nSetId:[int] プロパティのセットID。\nValue: 新たに割り当てるプロパティの値。複数の値を持つプロパティでは、カンマ区切りで最大4つの値を指定できます。Vector3はそのまま渡すことも、カンマで区切って渡すこともできます。boolは0/1として扱われます。テキストのプロパティには文字列を渡せます。Vector2のプロパティにはVector2、またはxとyだけが使われるVector3を渡せます。回転には、度単位の角度として3つの値、またはクォータニオンとして4つの値を渡せます。3つの値で指定した色のアルファは0になります。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetForceId_Functionality": {
+      "v": 1,
+      "t": "このビークルが属する部隊のIDを返します。味方ビークルについてはFriendlyInfo.ForceIdで同じ値が得られます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetForceId_Outputs": {
+      "v": 1,
+      "t": "[int] ビークルの部隊のID。部隊がない場合は-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Maths": {
+      "v": 1,
+      "t": "数学",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Maths_Tip": {
+      "v": 1,
+      "t": "簡単な数学関数を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_HoldTime": {
+      "v": 1,
+      "t": "HoldTime: [float] スポナーの最小保持時間（秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_IsSpawning": {
+      "v": 1,
+      "t": "IsSpawning: [bool] スポナーがスポーンしたビークルを保持している間はtrue",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_MaxAllowedActive": {
+      "v": 1,
+      "t": "MaxAllowedActive: [int] このスポナーのビークルを同時に維持する最大数",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_MaxAllowedLifetime": {
+      "v": 1,
+      "t": "MaxAllowedLifetime: [int] このスポナーが通算でスポーンできるビークルの最大数",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_Spawn": {
+      "v": 1,
+      "t": "Spawn(): スポナーのブループリントをスポーンします",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_SpawnName": {
+      "v": 1,
+      "t": "SpawnName: [string] スポナーがスポーンするブループリント。'ACBスポーンのブループリント名'の設定から取得",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawners_Functionality": {
+      "v": 1,
+      "t": "ビークル上のブループリントスポナーを返します。項目のSpawn()を呼ぶと、そのブループリントをスポーンします。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawners_Outputs": {
+      "v": 1,
+      "t": "[BlueprintSpawnerInfo[]] ビークル上のブループリントスポナーごとに1項目",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DeployAllBalloons_Functionality": {
+      "v": 1,
+      "t": "ビークルのすべてのバルーンを展開します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IdealFleetPosition_Functionality": {
+      "v": 1,
+      "t": "旗艦を基準として船が位置を保つ場所を取得または設定します。旗艦ではゼロが読み取られ、設定しても何も起こりません。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IdealFleetPosition_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 旗艦を基準とした、編隊内での船の位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IdealFleetRotation_Functionality": {
+      "v": 1,
+      "t": "旗艦を基準とした、編隊内での船の回転を取得または設定します。旗艦では単位回転が読み取られ、設定しても何も起こりません。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IdealFleetRotation_Outputs": {
+      "v": 1,
+      "t": "[Quaternion] 旗艦を基準とした、編隊内での船の回転",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SeverAllBalloons_Functionality": {
+      "v": 1,
+      "t": "ビークルのすべてのバルーンを切り離します。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Waypoint_Functionality": {
+      "v": 1,
+      "t": "船の向かう先を、ワールドの東・上・北座標系で返します。旗艦には艦隊の次のウェイポイントが返されます。その他の船には編隊内での自分の位置が返されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Waypoint_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 船が向かっている位置",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

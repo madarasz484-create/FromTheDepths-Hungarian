@@ -1,0 +1,251 @@
+{
+  "Items": {
+    "Tip_ContinuousMode": {
+      "v": 1,
+      "t": "Modus: Kontinuierlich",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ConstructMass": {
+      "v": 1,
+      "t": "Konstruktgewicht",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MotorDrive": {
+      "v": 1,
+      "t": "Motorantrieb",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MotorDrive_tip": {
+      "v": 2,
+      "t": "Der Motorantrieb verbraucht Motorleistung proportional zu Drehgeschwindigkeit und Masse.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsForceFraction": {
+      "v": 1,
+      "t": "Anteil Aufwärtskraft",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsForceFraction_tip": {
+      "v": 1,
+      "t": "Der Anteil der Kraft, der direkt nach oben wirkt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AdvControllerInstaspinFactor": {
+      "v": 1,
+      "t": "Sofortdreh-Faktor (Komplexcontroller)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AdvControllerInstaspinFactor_tip": {
+      "v": 1,
+      "t": "Wenn nicht null, lösen Befehle vom Komplexcontroller und vom Drehblock-Controller eine sofortige Änderung der Drehrate aus, statt wie üblich die Ruhe-Drehrate zu erhöhen oder zu verringern.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedDetermined": {
+      "v": 1,
+      "t": "\"Auf Winkel drehen\" mit der Geschwindigkeit der Drehratensteuerung",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedDetermined_tip": {
+      "v": 1,
+      "t": "In den Modi 'Auf Winkel drehen' ist die Drehgeschwindigkeit fest, außer du aktivierst diese Einstellung; dann wird die aktuell in der Drehratensteuerung eingestellte Geschwindigkeit verwendet",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Drehblock",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Ein Subkonstrukt, das darauf gebaute Blöcke drehen kann",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToChange": {
+      "v": 1,
+      "t": "Drücke <<Q>>, um die Einstellungen des Drehblocks zu ändern",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ReversedContinuousMode": {
+      "v": 1,
+      "t": "Modus: Kontinuierlich (UMGEKEHRT!)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RotatableMode": {
+      "v": 1,
+      "t": "Modus: Auf Winkel drehen",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RotationValue": {
+      "v": 1,
+      "t": "Drehung: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ReversedRotatableMode": {
+      "v": 1,
+      "t": "Modus: Auf Winkel drehen (UMGEKEHRT)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MotorFactorAdjusted": {
+      "v": 1,
+      "t": "Motorfaktor auf {0} eingestellt",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_UpFractionAdjusted": {
+      "v": 1,
+      "t": "Aufwärtsanteil auf {0} eingestellt",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Locked": {
+      "v": 1,
+      "t": "<!Gesperrt!!>",
+      "s": 0,
+      "d": ""
+    },
+    "Return_XRadiansPerSecond": {
+      "v": 1,
+      "t": "Geschwindigkeit: {0} x {1} = {2} Radiant pro Sekunde",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PowerScaleIs0": {
+      "v": 1,
+      "t": "Geschwindigkeit 0, da der Leistungsfaktor 0 ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_RadiansPerSecond": {
+      "v": 1,
+      "t": "Geschwindigkeit: {0} Radiant pro Sekunde",
+      "s": 0,
+      "d": ""
+    },
+    "Return_XRadiansPerSecond2": {
+      "v": 1,
+      "t": "Geschwindigkeit: {0} x {1} = {2} Radiant pro Sekunde",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReverseRotationInReverse": {
+      "v": 1,
+      "t": "Drehwinkel bei Rückwärtsfahrt umkehren",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReverseRotationInReverse_tip": {
+      "v": 1,
+      "t": "Kehrt den Drehwinkel um, wenn das Fahrzeug rückwärts fährt. Nützlich bei großen Rudern.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Power": {
+      "v": 1,
+      "t": "Leistungsverbrauch: {0}/{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MaxRotationSpeed": {
+      "v": 1,
+      "t": "Max. Drehgeschwindigkeit",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IsLocked": {
+      "v": 1,
+      "t": "Gesperrt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedBudget": {
+      "v": 1,
+      "t": "Leistung für Geschwindigkeit {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedBudget_tip": {
+      "v": 1,
+      "t": "Wie viel Leistung dieses Gelenk aufwenden darf, um schneller zu drehen. Gelenke drehen 45° pro Sekunde kostenlos; schneller kostet Leistung, mehr bei schwereren Lasten, bis zum Dreifachen der Geschwindigkeit ohne Leistung.\n\nBei 1 nimmt es, was es braucht, was zu Läuferbeinen passt, da die Beingeschwindigkeit die Laufgeschwindigkeit bestimmt. Bei 0 bleibt es bei den kostenlosen 45°/s. Nicht dasselbe wie der Motorantrieb, der nur kontinuierliches Drehen betrifft.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShortOfPower": {
+      "v": 1,
+      "t": "<color=orange>Durch Leistung gebremst.</color> Dieses Gelenk will {0}°/s, bekommt aber {1}. Alles über den kostenlosen {2}°/s braucht Leistung, also füge mehr hinzu oder erhöhe die Leistungspriorität dieses Gelenks.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SpeedNow": {
+      "v": 1,
+      "t": "Dreht mit / kostenlos / max. mit Leistung",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AngleRange": {
+      "v": 1,
+      "t": "Winkelbereich {0}° bis {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AngleRange_tip": {
+      "v": 1,
+      "t": "Wie weit sich der Drehblock in den Modi \"Auf Winkel drehen\" drehen darf. Lass -180 bis 180 stehen, damit er sich ganz herumdrehen kann.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AngleRange": {
+      "v": 1,
+      "t": "Winkelbereich: {0}° bis {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedBudget2": {
+      "v": 1,
+      "t": "Leistung für Geschwindigkeit {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedBudget2_tip": {
+      "v": 1,
+      "t": "Wie viel Leistung dieses Gelenk aufwenden darf, um schneller zu drehen. Drehen bis 172° (3 Radiant) pro Sekunde ist kostenlos. Schneller kostet einen gleichbleibenden Betrag, mehr bei schwereren Lasten, bis zum Dreifachen der Geschwindigkeit ohne Leistung.\n\nBei 1 nimmt es, was es braucht, was zu Läuferbeinen passt, da die Beingeschwindigkeit die Laufgeschwindigkeit bestimmt. Bei 0 bleibt es bei der kostenlosen Geschwindigkeit. Nicht dasselbe wie der Motorantrieb, der nur kontinuierliches Drehen betrifft.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FlatRate": {
+      "v": 1,
+      "t": "Verbraucht {0} Leistung/s, solange es schneller als {1}°/s dreht. Senke die Ratensteuerung, um weniger zu verbrauchen.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FastTurnCost": {
+      "v": 1,
+      "t": "Das Drehen auf einen Winkel schneller als {0} rad/s kostet {1} Leistung",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SupportCost": {
+      "v": 1,
+      "t": "Das Fahrzeug zu tragen kostet beim Gehen {0} Leistung, aufgeteilt auf die Beine mit einem Fuß am Boden",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

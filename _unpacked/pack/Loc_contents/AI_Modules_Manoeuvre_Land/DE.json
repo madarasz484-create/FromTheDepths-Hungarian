@@ -1,0 +1,221 @@
+{
+  "Items": {
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "Schweben erlauben",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "Für Schwebefahrzeuge. Nutzt Ausrüstung, die auf die 'Schwebeachse' hört, um eine Höhe über dem Boden zu halten, die du im Reiter Anpassungen einstellst. Bei Rädern und Ketten ausgeschaltet lassen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CorneringMargin": {
+      "v": 1,
+      "t": "Kurven mit {0} der Kippgrenze fahren",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CorneringMargin_tip": {
+      "v": 1,
+      "t": "Wie viel seiner Kippgrenze das Fahrzeug in einer Kurve ausnutzt. Die Grenze ergibt sich aus der Spurweite der Räder und der Höhe des Schwerpunkts. Das verhindert nur das Umkippen, nicht das Rutschen. Setze den Wert auf 0, um so schnell durch Kurven zu fahren, wie das Gas es zulässt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Land": {
+      "v": 1,
+      "t": "Landbewegung",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Land_desc": {
+      "v": 1,
+      "t": "Für Rad-, Ketten- und Schwebefahrzeuge an Land. Bremst bei Annäherung an den letzten Wegpunkt ab und überlässt Nicken und Rollen der Aufhängung.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Wieder losfahren {0}m darüber hinaus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Wie weit das Fahrzeug über den Halteabstand hinaus geschoben werden oder rollen kann, bevor es wieder losfährt. Dieser Puffer verhindert, dass es an der Grenze ständig anfährt und wieder anhält.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shunt": {
+      "v": 1,
+      "t": "Zurücksetzen bei zu engen Kurven",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shunt_tip": {
+      "v": 1,
+      "t": "Lässt ein Fahrzeug mit gelenkten Rädern zurücksetzen, wenn der Wegpunkt zu nah seitlich liegt, um direkt darauf einzulenken, wie beim Wenden in drei Zügen. Ohne diese Option kann es endlos um den Wegpunkt kreisen. Wirkungslos bei Fahrzeugen, die auf der Stelle drehen können.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowOnSlopes": {
+      "v": 1,
+      "t": "Gas wegnehmen ab {0}° Hangneigung",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowOnSlopes_tip": {
+      "v": 1,
+      "t": "Nimmt Gas weg, wenn das Fahrzeug stärker als dieser Wert nach oben oder unten nickt, damit es sich an steilen Hängen nicht überschlägt oder bergab davonrollt. Die Nickachse wird dafür nicht verwendet. Setze den Wert auf 0, um Hänge zu ignorieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast": {
+      "v": 1,
+      "t": "Abbremsen auf den letzten {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast_tip": {
+      "v": 1,
+      "t": "Wie weit vor dem letzten Wegpunkt das Fahrzeug abzubremsen beginnt. Seine Zielgeschwindigkeit sinkt bei der Annäherung und erreicht beim Halteabstand null. Landfahrzeuge bremsen gut, daher kann diese Strecke kurz sein, schnelle brauchen aber trotzdem etwas. Setze den Wert auf 0, um mit Vollgas bis ans Ziel zu fahren.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopToTurn": {
+      "v": 1,
+      "t": "Zum Drehen anhalten {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopToTurn_tip": {
+      "v": 1,
+      "t": "Ob das Fahrzeug stark abbremst und sich auf der Stelle zu einem Wegpunkt dreht, der weit seitlich liegt. Panzer drehen im Stand am engsten, Autos können dagegen nur in Bewegung lenken.\n\n'Wenn die Räder es erlauben' ermittelt es anhand der Räder: Fahrzeuge mit Panzerlenkung drehen auf der Stelle, Fahrzeuge mit gelenkten Rädern nicht.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Innerhalb von {0}m anhalten",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "Ab welcher Nähe zum letzten Wegpunkt das Fahrzeug als angekommen gilt. Innerhalb davon hört es ganz auf zu fahren, statt zu versuchen, Geschwindigkeit null zu halten, damit es nicht vor- und zurückkriecht.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "Wenn wir <<stillstehen können, ohne abzustürzen>>, brauchen wir {0} nicht (das verschwendet Treibstoff).",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForcedPivot": {
+      "v": 1,
+      "t": "Zum Drehen anhalten steht auf 'immer', aber dieses Fahrzeug hat gelenkte Räder. Sobald es anhält, kann es nicht mehr drehen und bleibt einfach stehen. Stelle es auf 'wenn die Räder es erlauben'.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "<<Schwebesteuerung>> wird für {0} benötigt. Lass die Option bei allem auf Rädern oder Ketten ausgeschaltet.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStill": {
+      "v": 1,
+      "t": "Wegen {0} hört das Fahrzeug bei der Ankunft auf zu fahren, daher muss es <<stillstehen können, ohne abzustürzen>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_EasingForTheCorner": {
+      "v": 1,
+      "t": "Gas weg: diese Kurve verträgt {0}m/s und ich fahre {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Reversing": {
+      "v": 1,
+      "t": "Rückwärts befohlen - setze zurück",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RunningIn": {
+      "v": 1,
+      "t": "Bremse ab: Ziel {0}m/s bei {1}m Entfernung",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Shunting": {
+      "v": 1,
+      "t": "Setze zurück: der Wegpunkt liegt in meinem Wendekreis",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Stopped": {
+      "v": 1,
+      "t": "Am Wegpunkt angehalten",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Wird beim Abbremsen vor dem letzten Wegpunkt verwendet. Der Sollwert ist eine Geschwindigkeit in m/s, die beim Halteabstand auf null sinkt, der Istwert ist unsere Vorwärtsgeschwindigkeit. Weiter entfernt wird das Gas direkt gesetzt, und nach dem Anhalten wird nichts angefordert.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverUsage": {
+      "v": 1,
+      "t": "Wird nur verwendet, wenn 'Schweben erlauben' aktiviert ist. Hält die Höhe des Wegpunkts, die im Reiter Anpassungen eingestellt wird.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 1,
+      "t": "Nicht verwendet. Landfahrzeuge überlassen das Nicken ihrer Aufhängung. Das Gaswegnehmen an Hängen liest den Winkel stattdessen direkt aus.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollUsage": {
+      "v": 1,
+      "t": "Nicht verwendet. Landfahrzeuge überlassen das Rollen ihrer Aufhängung.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SettingOff": {
+      "v": 1,
+      "t": "Fährt los: noch {0}m aus dem Stand",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithinAndBrake": {
+      "v": 1,
+      "t": "Innerhalb von {0}m anhalten",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithinAndBrake_tip": {
+      "v": 1,
+      "t": "Ab welcher Nähe zum letzten Wegpunkt oder zu der Stelle, die ein Verhalten wie 'Auf Ziel ausrichten' wählt, das Fahrzeug als angekommen gilt. Innerhalb davon bremst es bis zum Stillstand und hört dann auf zu fahren, damit es nicht vor- und zurückkriecht.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Braking": {
+      "v": 1,
+      "t": "Angekommen: bremse aus {0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StoppedFacing": {
+      "v": 1,
+      "t": "An meiner Stelle angehalten, ausgerichtet, wie das Verhalten es verlangt",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

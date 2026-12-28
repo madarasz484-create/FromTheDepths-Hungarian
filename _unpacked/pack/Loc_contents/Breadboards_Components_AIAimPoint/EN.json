@@ -1,0 +1,95 @@
+{
+  "Items": {
+    "Attribute_AIBehaviourInput": {
+      "v": 1,
+      "t": "AI Behaviour Input",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    },
+    "Attribute_AIBehaviourInput_tip": {
+      "v": 1,
+      "t": "Sends steerpoint information to Breadboard Behaviour Link AI modules",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    },
+    "Attribute_Filter": {
+      "v": 1,
+      "t": "Filter String",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Sends steerpoint information to Breadboard Behaviour Link AI behaviours",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    },
+    "Return_AimPointInput": {
+      "v": 1,
+      "t": "The aimpoint to pass to the UI (Vector3)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    },
+    "Return_ImpliedDistanceInput": {
+      "v": 1,
+      "t": "The total distance of the trip (float)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    },
+    "Return_LookAtInputOffset": {
+      "v": 2,
+      "t": "[Optional] An amount to offset the rotation of the craft to relative to the point to look at, useful for broadsiding. Vectors are treated as a pitch/yaw/roll set of euler angles (Quaternion/Vector3)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    },
+    "Return_PriorityInput": {
+      "v": 1,
+      "t": "[Optional] The priority of this module, used for picking the module to supply to the AI. Lower is higher priority.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    },
+    "String_Displayed": {
+      "v": 2,
+      "t": "Filter: {0}\n{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    },
+    "Input_FilterString": {
+      "v": 1,
+      "t": "Filter String",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    },
+    "Input_FilterString_Tip": {
+      "v": 1,
+      "t": "Enter a keyword the AI can use to search for this module",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    },
+    "Return_HasNoOutputs": {
+      "v": 1,
+      "t": "Has no outputs",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    },
+    "Return_FullRotation": {
+      "v": 1,
+      "t": "[Optional] The desired end rotation of the craft if using a quaternion, or if using a vector, the euler angles for such a quaternion rotation. Only one direction input is required. (Quaternion/Vector3)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    },
+    "Return_LookDirection": {
+      "v": 1,
+      "t": "[Optional] The direction in which to look. Only one direction input is required. (Vector3)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    },
+    "Return_LookCoordinate": {
+      "v": 1,
+      "t": "[Optional] The coordinate to look at. Only one direction input is required. (Vector3)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\BreadboardLink\\AIBehaviourInput.cs"
+    }
+  },
+  "Language": 1
+}

@@ -1,0 +1,83 @@
+{
+  "Items": {
+    "Body_Cone": {
+      "v": 1,
+      "t": "La largeur du faisceau échange couverture contre force : quatre fois la surface donne un quart de l'erreur de visée à chaque missile qui s'y trouve. Les faisceaux étroits frappent fort, mais la tête doit garder un missile à l'intérieur. Un brouilleur peut ajouter au plus {0} m d'erreur à un missile.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Controller": {
+      "v": 2,
+      "t": "Le contrôleur choisit le missile selon ses règles et tourne la tête vers lui, aux mêmes conditions que ses autres armes : relié à un mainframe, tir activé, et dans le propre secteur de tir du brouilleur. Il ne prend que les missiles téléguidés ou guidés par Lua à sa portée ; il peut donc partager un contrôleur avec des canons, et reçoit le meilleur missile de la liste qu'il peut brouiller.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_PowerWhileAimed": {
+      "v": 1,
+      "t": "L'énergie n'est consommée que lorsqu'un contrôleur le pointe vers un missile qu'il peut brouiller. Le faisceau perturbe alors tous les missiles téléguidés ou guidés par Lua détectés dans son cône, pas seulement celui-là.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_State": {
+      "v": 1,
+      "t": "Missiles brouillés : {0}, consommation de {1} sur {2} d'énergie",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Strength": {
+      "v": 1,
+      "t": "Force x{0} d'un faisceau de demi-angle {1}°. Un brouilleur ajoute au plus {2} m d'erreur à un missile. Portée {3} m.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Jammer": {
+      "v": 1,
+      "t": "Brouilleur",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Jammer_Tip": {
+      "v": 1,
+      "t": "Régler l'énergie et la largeur du faisceau du brouilleur",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Controller2": {
+      "v": 2,
+      "t": "Le contrôleur tourne la tête vers le meilleur missile de sa liste que le brouilleur peut brouiller : un missile à guidage à distance, à récepteur Lua ou à récepteur breadboard, à portée. Les règles habituelles des armes s'appliquent : relié à un mainframe, tir activé, et le missile dans le secteur de tir du brouilleur. Il peut partager un contrôleur avec des canons.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_PowerWhileAimed2": {
+      "v": 1,
+      "t": "L'énergie n'est consommée que lorsqu'un contrôleur le pointe vers un missile qu'il peut brouiller. Le faisceau perturbe alors tous les missiles détectés à guidage à distance, à récepteur Lua ou à récepteur breadboard dans son cône, pas seulement celui-là.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Sight": {
+      "v": 2,
+      "t": "Le faisceau a besoin d'une ligne de visée dégagée vers chaque missile. Le terrain et les blocs de véhicule l'arrêtent, y compris ceux de ce véhicule : montez donc le brouilleur là où il voit le ciel.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Breadboard": {
+      "v": 1,
+      "t": "Quand rien ne la pointe, la tête se place aux angles de repos. Un breadboard peut tourner la tête en les réglant, et allumer le faisceau avec 'Ordre de tir immédiat'.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_PowerWhileAimed3": {
+      "v": 2,
+      "t": "L'énergie n'est consommée que lorsque le faisceau est allumé, quand un contrôleur le pointe vers un missile qu'il peut brouiller ou qu'un breadboard le fait tirer. Le faisceau perturbe alors tous les missiles détectés dans son cône à guidage à distance, à récepteur Lua ou à récepteur breadboard.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Jammer_Tip2": {
+      "v": 1,
+      "t": "Régler l'énergie, la largeur du faisceau et les angles de repos du brouilleur",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

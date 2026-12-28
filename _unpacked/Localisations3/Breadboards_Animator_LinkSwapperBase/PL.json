@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Return_Description": {
+      "v": 1,
+      "t": "Zmienia sterowany element: {0}.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TriggerPulse": {
+      "v": 1,
+      "t": "<color=orange>Impuls wyzwalający</color>. Każda wartość różna od 0 sprawia, że zostaje wybrana {0} wskazana w menu rozwijanym. To wejście nie jest potrzebne, jeśli używasz <<sygnału przełączania>> lub <<sygnału wyboru>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_CyclingSignal": {
+      "v": 1,
+      "t": "<color=orange>Sygnał przełączania</color>. Zaokrąglany do liczby całkowitej; zmienia, która {0} jest wybrana. Np. przy wartości 1 wybrana zostanie następna {0} na liście, a przy -1 poprzednia {0} na liście. Jeśli podłączony jest <<impuls wyzwalający>>, nastąpi to tylko przy impulsie > 0. To wejście jest ignorowane, jeśli podłączony jest <<sygnał wyboru>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_SelectionSignal": {
+      "v": 1,
+      "t": "<color=orange>Sygnał wyboru</color>. Zaokrąglany do liczby całkowitej; wskazuje, która {0} ma zostać wybrana. Np. przy wartości 1 wybrana zostanie pierwsza {0} na liście. Wartość poniżej 1 nic nie robi. Jeśli wartość wynosi 3, a na liście są tylko 2 pozycje ({0}), wybór wraca na początek i wybrana zostaje pierwsza {0}. Jeśli podłączony jest <<impuls wyzwalający>>, nastąpi to tylko przy impulsie > 0. To wejście ma pierwszeństwo przed <<sygnałem przełączania>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IndexSelect": {
+      "v": 1,
+      "t": "{0} – wybór indeksu\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IndexCycle": {
+      "v": 1,
+      "t": "{0} – przełączanie indeksu\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IDSelect": {
+      "v": 1,
+      "t": "{0} – wybór ID\n{1}\nID: {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Changer": {
+      "v": 1,
+      "t": "{0} – zmiana\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_WhatClickingDoes": {
+      "v": 1,
+      "t": "Ta {0} zostanie wybrana po odebraniu <<impulsu wyzwalającego>> > 0 (jeśli nie podłączono innego wejścia)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_OwnACharacterPackDlc": {
+      "v": 1,
+      "t": "<color=orange>Aby użyć tej funkcji, potrzebujesz DLC z pakietem postaci</color>",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

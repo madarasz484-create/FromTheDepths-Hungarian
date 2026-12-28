@@ -1,0 +1,137 @@
+{
+  "Items": {
+    "Attribute_IdleDistance": {
+      "v": 1,
+      "t": "闲置距离{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "String_AllowHoverToggleIsSelected": {
+      "v": 1,
+      "t": "如果选择了允许悬停切换，则悬停控制器将用于实现高于海/陆的高度（修改“调节器”以确保航路点位于地面/海平面以上）。如果提供了假的设定点，它将被用作要达到的高于平均海平面的固定高度。",
+      "s": 0,
+      "d": ""
+    },
+    "String_IdealPitchValue": {
+      "v": 1,
+      "t": "如果选中了“使用俯仰控制”开关，则将使用俯仰控制器通过使用俯仰响应轴来达到理想的俯仰值。如果未切换，它将用于确定适当的速度以阻止船翻转。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleDistance_tip": {
+      "v": 2,
+      "t": "小于此距离载具将降速至零以停在最终航路点。距航路点的距离开始增加后，它才会停止。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePitchControls_tip": {
+      "v": 1,
+      "t": "如果切换，则AI将通过使用听命于“俯仰轴”的设备来尝试达到理想的俯仰。如果未选择，它将仅调节油门以努力将俯仰保持在极限范围内。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePitchControls": {
+      "v": 1,
+      "t": "使用俯仰控制",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdealPitchAngle_tip": {
+      "v": 1,
+      "t": "选择一个要达到的俯仰角。如果未选择“使用俯仰控制”，则当角度太大时，载具将减速。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdealPitchAngle": {
+      "v": 1,
+      "t": "理想俯仰角{0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "如果切换，则AI将使用听命于“悬停轴”的设备悬停在地形/海的上方。在AI界面的“调节”选项卡中更改海拔高度设置，以得到一致的高度请求。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "允许悬停",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoverHeight_tip": {
+      "v": 1,
+      "t": "如果启用了悬停，请选择一个悬停高度，然后指派设备听命于“悬停轴”。",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ThrustingBackwards": {
+      "v": 1,
+      "t": "被告知要倒退..向后推进。",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawRight": {
+      "v": 1,
+      "t": "倒退期间向右偏航",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawLeft": {
+      "v": 1,
+      "t": "倒退期间向左偏航",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "如果我们可以<<静止而不坠落>>，那么我们就不需要{0}(这是浪费燃料)。",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SpotIsNeeded": {
+      "v": 1,
+      "t": "{0}需要<<原地转向>>以控制偏航。",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "{0}需要<<悬停控制>>",
+      "s": 0,
+      "d": ""
+    },
+    "Message_BringSpeed2": {
+      "v": 1,
+      "t": "倒退使速度为0",
+      "s": 0,
+      "d": ""
+    },
+    "Message_BringSpeed": {
+      "v": 1,
+      "t": "加速使速度达到0",
+      "s": 0,
+      "d": ""
+    },
+    "Message_EndOf": {
+      "v": 1,
+      "t": "在路的尽头闲置",
+      "s": 0,
+      "d": ""
+    },
+    "String_BringForwardsVelocity": {
+      "v": 1,
+      "t": "用于闲置期间以使前进速度为零",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoverHeight": {
+      "v": 1,
+      "t": "悬停高度",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

@@ -1,0 +1,551 @@
+{
+  "Items": {
+    "Attribute_DesiredGauge": {
+      "v": 1,
+      "t": "Żądany kaliber {0} mm",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DesiredGauge_tip": {
+      "v": 1,
+      "t": "Żądany kaliber. Pozwala ograniczyć działo do kalibru mniejszego, niż teoretycznie może obsłużyć",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyUsed": {
+      "v": 1,
+      "t": "{0}% energii na poprawę celności",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyUsed_tip": {
+      "v": 1,
+      "t": "Procent energii używanej do poprawy celności. Ta energia nie zostanie użyta do zwiększenia prędkości. Moduły łuski szynowej pomagają uzyskać większą celność tą metodą.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DontFireUntil": {
+      "v": 1,
+      "t": "Nie strzelaj, dopóki bateria nie ma {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DontFireUntil_tip": {
+      "v": 1,
+      "t": "Działo nie wystrzeli, dopóki bateria nie będzie naładowana w takim stopniu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reserve": {
+      "v": 1,
+      "t": "Nienaruszalna rezerwa energii {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reserve_tip": {
+      "v": 1,
+      "t": "Tej części energii pojazdu działo szynowe nigdy nie użyje.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxEnergy": {
+      "v": 1,
+      "t": "Maks. energia na strzał: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxEnergy_tip": {
+      "v": 1,
+      "t": "Zużywaj tyle energii na każdy strzał lub maksimum możliwe dla załadowanego pocisku (mniejszą z tych wartości)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ArcType": {
+      "v": 1,
+      "t": "Rodzaj toru lotu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ArcType_tip": {
+      "v": 1,
+      "t": "Rodzaj toru lotu pocisku",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireWhenPartiallyCharged": {
+      "v": 1,
+      "t": "Pozwól działu szynowemu strzelać przy częściowym naładowaniu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireWhenPartiallyCharged_tip": {
+      "v": 1,
+      "t": "Gdy odznaczone, działo strzela tylko po zakończeniu ładowania.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanMagnetsSpin": {
+      "v": 1,
+      "t": "Pozwól magnesom szynowym się obracać",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanMagnetsSpin_tip": {
+      "v": 2,
+      "t": "Włącza wizualne obracanie działa szynowego",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsSpin": {
+      "v": 1,
+      "t": "Pozwól lufom się obracać",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsSpin_tip": {
+      "v": 2,
+      "t": "Włącza wizualne obracanie lufy",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "Spoczynkowy kąt podniesienia: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "Ustaw spoczynkowy kąt podniesienia broni w stopniach",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM": {
+      "v": 1,
+      "t": "Maks. szybkostrzelność {0} na minutę",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM_tip": {
+      "v": 1,
+      "t": "Ustaw maksymalną liczbę strzałów na minutę. Wpływa to także na prędkość obracania luf, gdy obracanie jest włączone.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BarrelSpacing": {
+      "v": 1,
+      "t": "Odstęp luf {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BarrelSpacing_tip": {
+      "v": 1,
+      "t": "Możesz zmniejszyć odstęp luf w broni wielolufowej, zmniejszając tę liczbę. Ustaw zero, a lufy będą jak najbliżej siebie; ustaw 0.5m, a będą jak najdalej od siebie. W pozostałych przypadkach eksperymentuj!",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ForceGauge": {
+      "v": 1,
+      "t": "Wymuś żądany kaliber",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ForceGauge_tip": {
+      "v": 1,
+      "t": "Działo zawsze używa żądanego kalibru ustawionego suwakiem. Nie opróżnia magazynków i nie strzela, jeśli brakuje powiększaczy kalibru",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoIntakeAssigned": {
+      "v": 1,
+      "t": "Nie przypisano podajnika amunicji",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoShellLoaded": {
+      "v": 2,
+      "t": "Nie załadowano pocisku",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Slot": {
+      "v": 1,
+      "t": "Slot uzbrojenia: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoShellLoaded": {
+      "v": 1,
+      "t": "<!NIE ZAŁADOWANO POCISKU!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellsAvailable": {
+      "v": 1,
+      "t": "Dostępne pociski: <<{0}/{1}>> (materiały: <<{2}>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellSpeed_Rails": {
+      "v": 1,
+      "t": "Prędkość pocisku: <<{0}m/s>> (w tym <<{1}m/s>> z szyn)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellSpeed": {
+      "v": 1,
+      "t": "Prędkość pocisku: <<{0}m/s>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Inaccuracy": {
+      "v": 1,
+      "t": "<<{0}{1}>> od odrzutu",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Inaccuracy_Multibarrel": {
+      "v": 1,
+      "t": "<<{0}{1}>> od wielu luf",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Extra_Inaccuracy_Existing": {
+      "v": 1,
+      "t": "{0}, {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Extra_Inacccuracy_New": {
+      "v": 1,
+      "t": " ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FinalAccuracy": {
+      "v": 1,
+      "t": "Rozrzut: <<{0}{1}>>{2}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_InaccuracyAfterTracer": {
+      "v": 1,
+      "t": "Rozrzut po smugaczu: <<{0}%>> (<<-{1}°>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CannonUsingMaxComponents": {
+      "v": 2,
+      "t": "Działo używa elementów: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RecoilDisplay": {
+      "v": 1,
+      "t": "Odrzut: <<{0}>> ({1}/s). Pochłanianie: <<{2}>>/{3} ({4}/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RailDisplay": {
+      "v": 1,
+      "t": "Pobór energii szyn: <<{0}>> ({1}/s). Pojemność: <<{2}>>/{3} ({4}/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CantFireOverMaxGauge": {
+      "v": 1,
+      "t": "<!Nie można strzelać, maks. kaliber przy lufach: {0} to {1}mm!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetGauge": {
+      "v": 1,
+      "t": "Docelowy kaliber: <<{0}mm>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NotEnoughGaugeIncreases": {
+      "v": 2,
+      "t": "<!Za mało powiększaczy kalibru, nie można strzelać!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetGauge_NonForced": {
+      "v": 2,
+      "t": "Docelowy kaliber: <<{0}mm>> (dostępne powiększacze kalibru: <<{1}/{2}>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Gauge": {
+      "v": 2,
+      "t": "Kaliber: <<{0}mm>> (dostępne powiększacze kalibru: <<{1}>>)",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Główny element działa APS",
+      "s": 0,
+      "d": ""
+    },
+    "Stats_SustainedFirepower": {
+      "v": 1,
+      "t": " (ciągła: <<{0}>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Stats_SustainedAmmo": {
+      "v": 1,
+      "t": " (ciągłe: <<{0}/s>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedFirepower": {
+      "v": 1,
+      "t": "Siła ognia: <<{0}>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellPower": {
+      "v": 1,
+      "t": "Siła rażenia pocisku: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedAmmo": {
+      "v": 2,
+      "t": "Zużycie materiałów: <<{0}/s>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedROF": {
+      "v": 1,
+      "t": "Szybkostrzelność: <<{0} strz./min>> ({1}s/strzał)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AutoloaderLimit": {
+      "v": 1,
+      "t": "Limit automatu ładowania: {0} strz./min",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_IntakeLimit": {
+      "v": 1,
+      "t": "Limit podajników amunicji: {0} strz./min",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CoolingLimit": {
+      "v": 1,
+      "t": "Limit chłodzenia: {0} strz./min (+{1} strz./min na chłodnicę)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BarrelCooldown": {
+      "v": 3,
+      "t": "\nCzas chłodzenia lufy: {0}s (chłodnice: {1})",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MultibarrelMultiplier": {
+      "v": 3,
+      "t": "\nWiele luf: mnożnik czasu chłodzenia {0}X",
+      "s": 0,
+      "d": ""
+    },
+    "BarrelCount": {
+      "v": 1,
+      "t": "Liczba luf {0}",
+      "s": 0,
+      "d": ""
+    },
+    "BarrelCount_tip": {
+      "v": 1,
+      "t": "Liczba luf.",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Azimuth_Value": {
+      "v": 2,
+      "t": "Zakres azymutu: od <<{0}{1}>> do <<{2}{3}>> ",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Elevation_Value": {
+      "v": 2,
+      "t": "Zakres podniesienia: od <<{0}{1}>> do <<{2}{3}>> ",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughMaterialToReload": {
+      "v": 1,
+      "t": "Za mało materiałów, aby przeładować",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughEnergyToReload": {
+      "v": 1,
+      "t": "Za mało energii, aby przeładować",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsRetract": {
+      "v": 2,
+      "t": "Wyłącz cofanie luf",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsRetract_tip": {
+      "v": 1,
+      "t": "Zapobiega cofaniu się luf przy strzale",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "Azymut spoczynkowy: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "Ustaw spoczynkowy kąt azymutu broni w stopniach",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_RotationIsOdd": {
+      "v": 1,
+      "t": "Zamek i jarzmo są obrócone w różne strony",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_InvertSpinDirection": {
+      "v": 1,
+      "t": "Odwróć kierunek obrotu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_InvertSpinDirection_tip": {
+      "v": 1,
+      "t": "Odwraca kierunek obrotu luf",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClearClips": {
+      "v": 1,
+      "t": "Polecenie opróżnienia wszystkich magazynków",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClearClips_tip": {
+      "v": 1,
+      "t": "Uruchamia je każda wartość wejściowa różna od 0",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth": {
+      "v": 1,
+      "t": "Głębokość uproszczenia powłoki: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth_tip": {
+      "v": 1,
+      "t": "0 = wył. 1 upraszcza wszystkie bloki wewnętrzne (szczegółowa pozostaje tylko zewnętrzna powłoka). Wyższe wartości zachowują więcej szczegółowych warstw wewnętrznych. Zmniejsza liczbę wierzchołków w dużych systemach APS.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName_v2": {
+      "v": 1,
+      "t": "Zamek działa APS",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AutoloaderKeptUp": {
+      "v": 1,
+      "t": "Średnio z przeładowaniem taśmowym: {0} strz./min",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers": {
+      "v": 1,
+      "t": "Ukryj wnętrze, zostaw zewnętrzne warstwy: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers_tip": {
+      "v": 1,
+      "t": "0 = wył. 1 ukrywa bloki wewnątrz działa zaawansowanego i zostawia tylko zewnętrzną warstwę. 2 zostawia dwie warstwy i tak dalej. Ukryte bloki nadal działają. Duże działa zaawansowane są dzięki temu szybciej rysowane.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowRailgunElectricity": {
+      "v": 1,
+      "t": "Pokaż elektryczność działa szynowego",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowRailgunElectricity_tip": {
+      "v": 1,
+      "t": "Pokazuje elektryczną poświatę wzdłuż magnesów szynowych podczas ładowania. Wyłącz ją, jeśli zasłania twoje dekoracje.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RecoilPush": {
+      "v": 1,
+      "t": "Pchnięcie pojazdu przez odrzut: <<{0}%>>. Szybkie pociski i ładunek miotający, którego lufa nie zdąży spalić, pchają słabiej.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId": {
+      "v": 1,
+      "t": "ID dekoratora pocisków",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId_tip": {
+      "v": 1,
+      "t": "Ozdabia pociski tego działa dekoracjami bloku dekoratora pocisków",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail": {
+      "v": 1,
+      "t": "Smuga pocisków",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail_tip": {
+      "v": 1,
+      "t": "Wyłącz, aby strzelać pociskami bez smugi",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength": {
+      "v": 1,
+      "t": "Długość smugi {0}x",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength_tip": {
+      "v": 1,
+      "t": "Długość smugi za każdym pociskiem. 1 to normalna długość. Długość smugacza ustawiona w edytorze pocisku nadal obowiązuje",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM2": {
+      "v": 1,
+      "t": "Maks. szybkostrzelność {0} na minutę",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM2_tip": {
+      "v": 1,
+      "t": "Ustaw maksymalną liczbę strzałów na minutę.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

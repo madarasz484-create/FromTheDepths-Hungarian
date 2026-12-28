@@ -1,0 +1,197 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Cómo construir una IA que controle tus construcciones.",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "IA",
+      "s": 0,
+      "d": ""
+    },
+    "1cbb051e-3466-4ad1-8b90-3e8bfb80e285_header": {
+      "v": 1,
+      "t": "¿Qué es?",
+      "s": 0,
+      "d": ""
+    },
+    "1cbb051e-3466-4ad1-8b90-3e8bfb80e285_paragraph": {
+      "v": 1,
+      "t": "La <<IA>> es una <<inteligencia artificial>> controlable que permite que tus vehículos se controlen solos (y reciban órdenes de movimiento y de objetivo del jugador).",
+      "s": 0,
+      "d": ""
+    },
+    "994884f1-aaf8-4ccf-9e22-eb77452619b0_header": {
+      "v": 1,
+      "t": "Funciones principales",
+      "s": 0,
+      "d": ""
+    },
+    "994884f1-aaf8-4ccf-9e22-eb77452619b0_paragraph": {
+      "v": 1,
+      "t": "<<Diseña>> tu <<IA>> con <<tarjetas de IA>>, <<controladores de armas locales>> y <<equipo de detección>> para que tu <<IA>> tenga cerebro, control de armas y ojos.",
+      "s": 0,
+      "d": ""
+    },
+    "d68042f5-e16c-4852-a028-df14ebf7e83c_header": {
+      "v": 1,
+      "t": "Componentes y mecánicas principales de la IA",
+      "s": 0,
+      "d": ""
+    },
+    "a336eab5-fb56-4ef3-a8d4-749e73d383f4_header": {
+      "v": 1,
+      "t": "Mainframe de IA",
+      "s": 0,
+      "d": ""
+    },
+    "a336eab5-fb56-4ef3-a8d4-749e73d383f4_paragraph": {
+      "v": 1,
+      "t": "El <<mainframe de IA>> es el núcleo de la IA de un vehículo.",
+      "s": 0,
+      "d": ""
+    },
+    "d0cf71fe-03c9-4c69-be0a-b0bbe222b817_header": {
+      "v": 1,
+      "t": "Enlace inalámbrico",
+      "s": 0,
+      "d": ""
+    },
+    "d0cf71fe-03c9-4c69-be0a-b0bbe222b817_paragraph": {
+      "v": 1,
+      "t": "Conecta un <<transmisor inalámbrico>> al mainframe. Los <<receptores inalámbricos>> de cualquier parte del barco quedarán conectados a ese mainframe.",
+      "s": 0,
+      "d": ""
+    },
+    "734b2cf8-7427-47f0-b270-63e616fa32c8_header": {
+      "v": 1,
+      "t": "Controlador de armas local de IA",
+      "s": 0,
+      "d": ""
+    },
+    "734b2cf8-7427-47f0-b270-63e616fa32c8_paragraph": {
+      "v": 1,
+      "t": "Un <<controlador de armas local>> puede usar las armas colocadas a 2 bloques o menos de él  (no en diagonal). Si está conectado al mainframe, atacará los objetivos del mainframe.",
+      "s": 0,
+      "d": ""
+    },
+    "fab1b7e4-680c-4f01-8d92-1c99d26c059f_header": {
+      "v": 1,
+      "t": "Ranuras para tarjetas de IA",
+      "s": 0,
+      "d": ""
+    },
+    "fab1b7e4-680c-4f01-8d92-1c99d26c059f_paragraph": {
+      "v": 1,
+      "t": "Las <<ranuras para tarjetas de IA>> permiten añadir comportamientos de IA avanzados en forma de <<tarjetas de IA>>.",
+      "s": 0,
+      "d": ""
+    },
+    "0d02bf5d-d7e0-4676-9ed3-ccaba63b269d_header": {
+      "v": 1,
+      "t": "Tarjetas de IA",
+      "s": 0,
+      "d": ""
+    },
+    "0d02bf5d-d7e0-4676-9ed3-ccaba63b269d_paragraph": {
+      "v": 1,
+      "t": "Algunas <<tarjetas de IA>> contienen comportamientos de IA avanzados (como la priorización de objetivos). Otras permiten usar más <<rutinas de comportamiento>> y <<rutinas adicionales>>. Todas las tarjetas se colocan en las <<ranuras para tarjetas de IA>>. ",
+      "s": 0,
+      "d": ""
+    },
+    "c722d738-9ce1-4809-b6cf-cb11556c072f_header": {
+      "v": 1,
+      "t": "Comportamientos",
+      "s": 0,
+      "d": ""
+    },
+    "c722d738-9ce1-4809-b6cf-cb11556c072f_paragraph": {
+      "v": 1,
+      "t": "Los comportamientos son rutinas que necesitan una tarjeta libre para añadirse. En última instancia, determinan QUÉ va a intentar hacer el vehículo (vuelo estacionario, andanada, embestida, pasada de bombardeo, etc.). Pasan órdenes a la rutina de <<maniobra>> activa a través del módulo <<ajustador>>. Solo puede haber un comportamiento activo a la vez, pero puedes tener varios configurados y listos. Puedes alternar entre ellos pulsando <<C>> o usando algo como una placa de pruebas.",
+      "s": 0,
+      "d": ""
+    },
+    "67b93f67-7ec7-4793-9271-4bfa6d91c775_header": {
+      "v": 1,
+      "t": "Ajustador",
+      "s": 0,
+      "d": ""
+    },
+    "67b93f67-7ec7-4793-9271-4bfa6d91c775_paragraph": {
+      "v": 1,
+      "t": "El ajustador se añadió en abril de 2019 y se encarga de la búsqueda de rutas (en tierra y en el agua), las restricciones de altitud y la prevención de colisiones (con otros vehículos). Es crucial configurar bien el ajustador si quieres que tu vehículo funcione correctamente.",
+      "s": 0,
+      "d": ""
+    },
+    "e0eefcc0-8411-4be1-92c5-9d98a3ab27c5_header": {
+      "v": 1,
+      "t": "Maniobra",
+      "s": 0,
+      "d": ""
+    },
+    "e0eefcc0-8411-4be1-92c5-9d98a3ab27c5_paragraph": {
+      "v": 1,
+      "t": "La rutina de maniobra toma la orden <<ajustada>> del comportamiento y determina CÓMO cumplirá el vehículo esa orden. Algunas rutinas son principalmente para aviones y otras para barcos o vehículos terrestres. Cada una usa de forma distinta los componentes PID de la IA.",
+      "s": 0,
+      "d": ""
+    },
+    "731c2532-9e1a-406e-b24d-fae133ecf9dc_header": {
+      "v": 1,
+      "t": "Adicionales",
+      "s": 0,
+      "d": ""
+    },
+    "731c2532-9e1a-406e-b24d-fae133ecf9dc_paragraph": {
+      "v": 1,
+      "t": "Las rutinas adicionales quedan fuera del ciclo comportamiento -> ajustador -> maniobra y ejecutan código independiente. Entre ellas están el control de velas o la esquiva de proyectiles.",
+      "s": 0,
+      "d": ""
+    },
+    "63ac6eda-40d0-4128-bdbb-e5ae2aa6de13_header": {
+      "v": 1,
+      "t": "Objetos objetivo de la IA",
+      "s": 0,
+      "d": ""
+    },
+    "63ac6eda-40d0-4128-bdbb-e5ae2aa6de13_paragraph": {
+      "v": 1,
+      "t": "El <<mainframe de IA>> guarda una lista de todos los objetos objetivo detectados. La tarjeta de priorización de objetivos ordena esta lista según a qué objetivos se debe disparar primero.",
+      "s": 0,
+      "d": ""
+    },
+    "168f4bb5-ab54-4ada-aa62-3b6015eccd2d_header": {
+      "v": 1,
+      "t": "Equipo de detección",
+      "s": 0,
+      "d": ""
+    },
+    "168f4bb5-ab54-4ada-aa62-3b6015eccd2d_paragraph": {
+      "v": 1,
+      "t": "Hay una página de ayuda completa sobre el equipo de detección que permite a tu IA detectar objetivos.",
+      "s": 0,
+      "d": ""
+    },
+    "7820093d-8a23-4625-a6da-3bfb084589e1_header": {
+      "v": 1,
+      "t": "Configuración",
+      "s": 0,
+      "d": ""
+    },
+    "7820093d-8a23-4625-a6da-3bfb084589e1_paragraph": {
+      "v": 1,
+      "t": "Algunos componentes de la IA se configuran mirándolos y pulsando la tecla <<Q>>. La IA en conjunto (<<comportamientos, maniobras y rutinas adicionales>>) se personaliza desde una interfaz principal que puede abrirse de varias formas (por ejemplo, mirando el sistema de IA y pulsando <<Q>>, o pulsando <<C>>).",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Sistemas",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

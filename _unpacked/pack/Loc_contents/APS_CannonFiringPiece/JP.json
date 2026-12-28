@@ -1,0 +1,581 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "APS発砲装置",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Elevation_Value": {
+      "v": 2,
+      "t": "俯仰射界：<<{0}{1}>> ～ <<{2}{3}>> ",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Azimuth_Value": {
+      "v": 2,
+      "t": "方位射界：<<{0}{1}>> ～ <<{2}{3}>> ",
+      "s": 0,
+      "d": ""
+    },
+    "BarrelCount_tip": {
+      "v": 1,
+      "t": "砲身の数。",
+      "s": 0,
+      "d": ""
+    },
+    "BarrelCount": {
+      "v": 1,
+      "t": "砲身数 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BarrelCooldown": {
+      "v": 3,
+      "t": "\n砲身冷却：{0}秒（{1}冷却器）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MultibarrelMultiplier": {
+      "v": 3,
+      "t": "\n多砲身：冷却時間{0}倍",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CoolingLimit": {
+      "v": 1,
+      "t": "冷却速度：{0}RPM（+{1}RPM／冷却）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_IntakeLimit": {
+      "v": 1,
+      "t": "弾薬供給機の最大供給速度：{0}RPM",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AutoloaderLimit": {
+      "v": 1,
+      "t": "オートローダーの最大装填速度：{0}RPM",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedROF": {
+      "v": 1,
+      "t": "発射速度：<<{0}RPM>>（1発あたり{1}秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedAmmo": {
+      "v": 2,
+      "t": "弾薬（マテリアル）の使用量：<<{0}／秒>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellPower": {
+      "v": 1,
+      "t": "砲弾火力：<<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedFirepower": {
+      "v": 1,
+      "t": "毎秒火力：<<{0}>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Stats_SustainedAmmo": {
+      "v": 1,
+      "t": "（継続射撃時：<<{0}／秒>>）",
+      "s": 0,
+      "d": ""
+    },
+    "Stats_SustainedFirepower": {
+      "v": 1,
+      "t": "（継続射撃時：<<{0}>>）",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "アドバンスドキャノン（APS）の主要な部品",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Gauge": {
+      "v": 2,
+      "t": "口径：<<{0}mm>> （口径増加器<<{1}>>個が利用可能）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetGauge_NonForced": {
+      "v": 2,
+      "t": "目標の口径：<<{0}mm>>（口径増加器<<{1}/{2}>>個が利用可能）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NotEnoughGaugeIncreases": {
+      "v": 2,
+      "t": "<!口径増加器が足りないため、発射出来ません!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetGauge": {
+      "v": 1,
+      "t": "目標の口径：<<{0}mm>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CantFireOverMaxGauge": {
+      "v": 1,
+      "t": "<!発射出来ません、{0} 砲身の最大口径：{1}mm!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RailDisplay": {
+      "v": 1,
+      "t": "レールの使用量：<<{0}>>（{1}／秒）。容量（充電速度）：<<{2}>>／{3} （{4}／秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RecoilDisplay": {
+      "v": 1,
+      "t": "反動：<<{0}>> ({1}/s)。 吸収：<<{2}>>/{3} ({4}/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CannonUsingMaxComponents": {
+      "v": 2,
+      "t": "{0}個のコンポーネントを使用しています。",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_InaccuracyAfterTracer": {
+      "v": 1,
+      "t": "曳光弾発射後の誤差：<<{0}%>> (<<-{1}°>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FinalAccuracy": {
+      "v": 1,
+      "t": "誤差：<<{0}{1}>>{2}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Extra_Inacccuracy_New": {
+      "v": 1,
+      "t": " ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Extra_Inaccuracy_Existing": {
+      "v": 1,
+      "t": "{0}, {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Inaccuracy_Multibarrel": {
+      "v": 1,
+      "t": "複数砲身の影響 <<{0}{1}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Inaccuracy": {
+      "v": 1,
+      "t": "反動の影響 <<{0}{1}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellSpeed": {
+      "v": 1,
+      "t": "砲弾速度：<<{0}m/s>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellSpeed_Rails": {
+      "v": 1,
+      "t": "砲弾速度：<<{0}m/s>>（レールガンによる<<{1}m/s>> を含む）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellsAvailable": {
+      "v": 1,
+      "t": "利用可能な砲弾：<<{0}/{1}>> （<<{2}>>マテリアル）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoShellLoaded": {
+      "v": 1,
+      "t": "<!砲弾が装填されていません!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Slot": {
+      "v": 1,
+      "t": "武器スロット：<<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoShellLoaded": {
+      "v": 2,
+      "t": "砲弾が装填されていません（砲弾の長さが収納スペースを超過している可能性があります）",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoIntakeAssigned": {
+      "v": 1,
+      "t": "弾薬供給機に砲弾が指定されていません",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ForceGauge_tip": {
+      "v": 1,
+      "t": "常にスライダーで設定した口径を使用します。 口径増加器が足りない場合でもクリップは空にせず、発射もしません。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ForceGauge": {
+      "v": 1,
+      "t": "設定口径を強制",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BarrelSpacing_tip": {
+      "v": 1,
+      "t": "この数を減らすことにより、複数砲身武器の砲身間隔を減らすことができます。 ゼロに設定すると、それらはできるだけ近くになり、0.5mに設定すると、可能な限り離れます。 それ以外の値は、いろいろ試してみてください！",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BarrelSpacing": {
+      "v": 1,
+      "t": "砲身の間隔 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM_tip": {
+      "v": 1,
+      "t": "1分あたりの最速連射速度を設定します。 砲身が回転エフェクトがついている場合、砲身の回転速度も変化します",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM": {
+      "v": 1,
+      "t": "1分あたりの連射速度 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "武器の待機時の仰角を度単位で設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "待機仰角 {0}度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsSpin_tip": {
+      "v": 2,
+      "t": "砲身を回転させるエフェクトを付けるかどうか",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsSpin": {
+      "v": 1,
+      "t": "砲身の回転エフェクト",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanMagnetsSpin_tip": {
+      "v": 2,
+      "t": "レールガンが回転するエフェクトを付けるかどうか",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanMagnetsSpin": {
+      "v": 1,
+      "t": "レールガンマグネットの回転エフェクト",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireWhenPartiallyCharged_tip": {
+      "v": 1,
+      "t": "オフの場合砲はレールガンの充電が完了したときにのみ発射します",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireWhenPartiallyCharged": {
+      "v": 1,
+      "t": "部分的に充電されたレールガンの発砲を許可",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ArcType_tip": {
+      "v": 1,
+      "t": "照準弧線のタイプ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ArcType": {
+      "v": 1,
+      "t": "照準弧線タイプ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxEnergy_tip": {
+      "v": 1,
+      "t": "発射ごとに使用する電力量、ただし砲弾の最大チャージ量を超えての発射はできません",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxEnergy": {
+      "v": 1,
+      "t": "1発あたりの最大電力：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reserve_tip": {
+      "v": 1,
+      "t": "ビークルの保持する電力のこの割合は、レールガンに使用されません。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reserve": {
+      "v": 1,
+      "t": "使用することのできないバッテリーの予備設定：{0}％",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DontFireUntil_tip": {
+      "v": 1,
+      "t": "バッテリーがこの割合まで充電されるまで、砲は発射しません。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DontFireUntil": {
+      "v": 1,
+      "t": "バッテリーが{0}%以上になるまで発射しない",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Overclocking_tip": {
+      "v": 1,
+      "t": "オーバークロック時間により、冷却期間が終了する前に発砲できます。 適切に冷却される前に発射すると、精度が低下し、反動が増加します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Overclocking": {
+      "v": 1,
+      "t": "オーバークロック {0} 秒",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyUsed_tip": {
+      "v": 1,
+      "t": "精度を向上させるために使用される電力の割合。 この電力は速度を上げるためには使用されません。 レールガン装薬のモジュールを使うと、この方法でより高い精度が得られます。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyUsed": {
+      "v": 1,
+      "t": "精度バフに使用される電力量 {0}％",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChargerOverclock_tip": {
+      "v": 1,
+      "t": "レールシステムのオーバークロック：有効な数のレールマグネットとレールチャージャーをこの数で乗算し、エネルギー消費もこの数で乗算します。これを高い値を設定すると、エネルギー使用に関しては非効率的ですが、コンポーネントが少ないレールガンになります。 各レールシステムには上限があり、それを超えるとパフォーマンスが低下し始めます。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChargerOverclock": {
+      "v": 1,
+      "t": "充電器オーバークロック {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DesiredGauge_tip": {
+      "v": 1,
+      "t": "設定する口径。 設定可能な口径よりも小さい口径を設定したいときにこれで制限できます",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DesiredGauge": {
+      "v": 1,
+      "t": "口径 {0} mm",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughEnergyToReload": {
+      "v": 1,
+      "t": "リロードに十分な電力がありません",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughMaterialToReload": {
+      "v": 1,
+      "t": "リロードに十分なマテリアルがありません",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsRetract": {
+      "v": 2,
+      "t": "砲身の後退を無効化",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsRetract_tip": {
+      "v": 1,
+      "t": "発射時に砲身が後退しないようにします",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "待機方位角 {0}度",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_RotationIsOdd": {
+      "v": 1,
+      "t": "発砲装置と防盾が異なる角度で配置されています",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "武器の待機時の方位角を度単位で設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_InvertSpinDirection_tip": {
+      "v": 1,
+      "t": "砲身の回転する方向を反転する",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_InvertSpinDirection": {
+      "v": 1,
+      "t": "回転方向を反転",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClearClips_tip": {
+      "v": 1,
+      "t": "0以外の入力でこれをトリガーします",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClearClips": {
+      "v": 1,
+      "t": "全クリップを空にするコマンド",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth": {
+      "v": 1,
+      "t": "簡略化スキン深度：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth_tip": {
+      "v": 1,
+      "t": "0 = オフ。1にすると内部のブロックをすべて簡略化します（最も外側の外皮のみ詳細のまま）。値を大きくすると、より多くの内側の層が詳細のまま残ります。大型のAPSの頂点数を削減します。",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName_v2": {
+      "v": 1,
+      "t": "APS発砲装置",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AutoloaderKeptUp": {
+      "v": 1,
+      "t": "ベルト式リロードで維持できる発射速度：{0} RPM",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers": {
+      "v": 1,
+      "t": "内部を隠し、外側の層を残す：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers_tip": {
+      "v": 1,
+      "t": "0 = オフ。1ではアドバンスドキャノン内部のブロックを隠し、最も外側の層だけを残します。2では2層を残し、以降も同様です。隠れたブロックも通常どおり機能します。大型のアドバンスドキャノンの描画が速くなります。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowRailgunElectricity": {
+      "v": 1,
+      "t": "レールガンの電気エフェクトを表示",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowRailgunElectricity_tip": {
+      "v": 1,
+      "t": "充電中のレールガンマグネットに沿って電気の光を表示します。デコレーションが隠れる場合はオフにしてください。",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RecoilPush": {
+      "v": 1,
+      "t": "ビークルへの反動の押す力：<<{0}%>>。高速の砲弾や、砲身が燃焼しきれない推進剤は押す力が小さくなります。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId": {
+      "v": 1,
+      "t": "弾薬デコレーターのID",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId_tip": {
+      "v": 1,
+      "t": "この砲の砲弾を弾薬デコレーターブロックのデコレーションで装飾します",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail": {
+      "v": 1,
+      "t": "砲弾の軌跡",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail_tip": {
+      "v": 1,
+      "t": "オフにすると軌跡のない砲弾を発射します",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength": {
+      "v": 1,
+      "t": "軌跡の長さ ×{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength_tip": {
+      "v": 1,
+      "t": "各砲弾の後ろに残る軌跡の長さです。1 が通常の長さです。弾薬設計器カスタマイザーで設定した曳光の長さも引き続き適用されます",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM2": {
+      "v": 1,
+      "t": "1分あたりの連射速度 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM2_tip": {
+      "v": 1,
+      "t": "1分あたりの最速連射速度を設定します。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

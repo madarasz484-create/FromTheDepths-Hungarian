@@ -1,0 +1,581 @@
+{
+  "Items": {
+    "Button_Configure": {
+      "v": 1,
+      "t": "Przygotuj całą maszynę do chodu",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Configure_Tip": {
+      "v": 1,
+      "t": "Znajduje, mierzy i ustawia fazę każdej nogi dla powyższego chodu oraz kopiuje przyczepność do każdej stopy. Nadpisuje ręcznie dostrojone nogi, więc naciśnij przed strojeniem, nie po. Szczegóły trafiają do logu.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace": {
+      "v": 1,
+      "t": "Nagraj chód przez {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace_Tip": {
+      "v": 1,
+      "t": "Zapisuje do logu {0} s każdej nogi, dla każdej osi w każdym kroku fizyki: pozycję w cyklu, fazę, podparcie oraz gdzie stopa ma być w porównaniu z tym, gdzie jest. W odróżnieniu od nagrania stopy z zaciskiem obejmuje też stopy w powietrzu. Idź, zatrzymaj się i pozwól nagraniu trwać.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Attitude": {
+      "v": 1,
+      "t": "Pochylony {0}° przodem w dół i przechylony {1}° na lewy bok, wysokość {2}m",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Channel": {
+      "v": 1,
+      "t": "Steruje kanałem „{0}”",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Clash": {
+      "v": 1,
+      "t": "<!Generatory ustawione na „{1}”: {0}!> Działa tylko pierwszy. Nadaj każdemu własną nazwę.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Grip": {
+      "v": 2,
+      "t": "Przyczepność ogranicza przyspieszenie: mniej więcej tyle g przy wszystkich stopach na ziemi. Przycisk konfiguracji kopiuje ją do każdej stopy z zaciskiem. Jeśli pojazd kroczący porusza się wolniej, niż kroczą nogi, stopy się ślizgają: zwiększ ją.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HeightError": {
+      "v": 1,
+      "t": ", czyli {0}m od zadanego prześwitu",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HowTo": {
+      "v": 1,
+      "t": "Konfiguracja ręczna: wybierz „Ręczny” i włącz „Działaj zawsze”. Na zakładce „Chód” każdego przegubu nadaj jednej stronie fazę 0, a drugiej 0.5, i ustaw podparcie każdej stopy z zaciskiem na część cyklu, którą zakreśla jej noga. Po skończeniu wyłącz „Działaj zawsze”.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Prowadzi jeden cykl chodu na nazwanym kanale. Każdy przegub kulowy, blok obrotowy i stopa z zaciskiem na tym kanale podąża za nim z własną fazą.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Left": {
+      "v": 1,
+      "t": "w lewo",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoChannel": {
+      "v": 1,
+      "t": "Nie ustawiono nazwy kanału, więc nic nie może podążać za tym generatorem",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoSidestep": {
+      "v": 1,
+      "t": "Brak żądania kroku w bok.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Pattern": {
+      "v": 2,
+      "t": "Wybierz chód, a potem naciśnij „Przygotuj całą maszynę do chodu”. Znajduje każdą nogę (przegub, przegub pod nim, stopa z zaciskiem na dole), mierzy ją i ustawia fazę wg jej położenia na pojeździe kroczącym.\n\nKłus pasuje do większości pojazdów kroczących. Fala utrzymuje najwięcej stóp na ziemi, więc użyj jej, jeśli pojazd kroczący się przewraca. Naciśnij ponownie po zmianie chodu albo dodaniu lub utracie nogi.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Position": {
+      "v": 1,
+      "t": "Pozycja w cyklu {0} z 1",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Power": {
+      "v": 1,
+      "t": "Przeguby obracają się 45°/s za darmo i płacą mocą za każdą większą prędkość, więcej przy cięższych nogach. To ogranicza pobór mocy na chód; gdy brakuje, wszystkie nogi zwalniają razem. Zero oznacza brak limitu. Ustaw, aby chód nie głodził tarcz ani silników.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerDraw": {
+      "v": 1,
+      "t": "Pobór mocy nóg: {0} z dozwolonych {1}/s.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerDrawNoLimit": {
+      "v": 1,
+      "t": "Pobór mocy nóg: {0}/s, bez limitu.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerNotStarved": {
+      "v": 1,
+      "t": " Każda noga ma moc, aby obracać się tak szybko, jak trzeba.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerSomeStarved": {
+      "v": 1,
+      "t": " <!Niektórym nogom brakuje mocy i obracają się wolniej, niż trzeba.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Rate": {
+      "v": 1,
+      "t": "Cykle na sekundę: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Right": {
+      "v": 1,
+      "t": "w prawo",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Sidestep": {
+      "v": 1,
+      "t": "Krok w bok {1}: {0}; nogi odchylone o {2}° od kierunku na wprost.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepHinged": {
+      "v": 1,
+      "t": " Biodra bez kroku w bok: {0} z {1} – ich nogi zwisają z zawiasu, który nie może skierować kroku w bok. Nogi na przegubie kulowym mogą.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepNotAiming": {
+      "v": 1,
+      "t": " Nogi nie są odchylone, więc maszyna nie przesunie się w bok.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed": {
+      "v": 1,
+      "t": "Prędkość to częstotliwość cyklu razy krok, więc zwiększ częstotliwość cyklu, aby iść szybciej. Szybszy cykl kosztuje moc: przeguby mogą kupić do trzykrotności prędkości bez zasilania. Pojawi się ostrzeżenie, jeśli nogi nie mogą obracać się dość szybko lub nie stać ich na to.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit": {
+      "v": 1,
+      "t": " To limit nóg. Aby iść szybciej, daj im więcej mocy, lżejsze lub dłuższe nogi – sam dłuższy krok nie pomoże.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedCould": {
+      "v": 2,
+      "t": " Nogi nadążyłyby za {0} cykli/s (ok. {1}m/s). Zwiększ częstotliwość cyklu.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedNow": {
+      "v": 1,
+      "t": "Pełna przepustnica: ok. {0}m/s ({1}m na cykl przy {2} cykli/s).",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StandHeight": {
+      "v": 2,
+      "t": "Wysokość postawy jako część zasięgu nogi. Przy zbyt wysokiej postawie nogi nie mają miejsca na krok, więc pojazd kroczący trzęsie się przy wysokiej kadencji. Zacznij od ok. 0.75. Zero zachowuje wysokość, na jakiej zbudowano nogi.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Stride": {
+      "v": 1,
+      "t": "Krok każdej nogi jest mierzony z jej zasięgu przy konfiguracji. To ustawienie określa, ile z niego nogi oddają przy małej przepustnicy; zero zachowuje pełny krok przy każdej prędkości. Prędkość to krok razy kadencja, więc im wyższa wartość, tym wolniej pojazd idzie przy małej przepustnicy.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Legs": {
+      "v": 1,
+      "t": "Nogi na tym kanale",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Legs_Tip": {
+      "v": 1,
+      "t": "Każda oś podążająca za tym kanałem i jej miejsce w cyklu. Włącz „Działaj zawsze”, aby sprawdzić rozłożenie",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Now": {
+      "v": 1,
+      "t": "Stan bieżący",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Now_Tip": {
+      "v": 1,
+      "t": "Co cykl robi w tej chwili",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Pattern": {
+      "v": 1,
+      "t": "Jak chodzi ta maszyna",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Pattern_Tip": {
+      "v": 1,
+      "t": "Wybierz chód, a potem naciśnij przycisk konfiguracji, aby dopasować do niego każdą nogę",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_None": {
+      "v": 1,
+      "t": "Nic jeszcze nie podąża za tym kanałem. Wpisz nazwę tego kanału na zakładce „Chód” przegubu.",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Numbered": {
+      "v": 1,
+      "t": "Noga {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Planted": {
+      "v": 1,
+      "t": "podparta",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Row": {
+      "v": 1,
+      "t": "{0} {1}: faza {2}, w punkcie {3} cyklu, {4}",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Swinging": {
+      "v": 1,
+      "t": "w przenoszeniu",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Swivel": {
+      "v": 1,
+      "t": "obrót",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Tilt": {
+      "v": 1,
+      "t": "nachylenie",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Unnumbered": {
+      "v": 1,
+      "t": "Noga bez numeru",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Alternating": {
+      "v": 1,
+      "t": "Naprzemienny (wg numeru nogi)",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Alternating_Tip": {
+      "v": 2,
+      "t": "Stary wzór: najpierw kroczą nogi nieparzyste, potem parzyste. Zachowany dla starszych pojazdów kroczących. Zamiast niego użyj kłusa.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Amble": {
+      "v": 1,
+      "t": "Inochód łamany",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Amble_Tip": {
+      "v": 2,
+      "t": "Inochód z nogami każdej strony lekko przesuniętymi w fazie, więc pojazd kroczący nigdy nie stoi tylko na jednej stronie. Dużo stabilniejszy niż inochód.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Bound": {
+      "v": 1,
+      "t": "Skoki",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Bound_Tip": {
+      "v": 1,
+      "t": "Przednie nogi razem, potem tylne nogi razem.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_FrontThenBack": {
+      "v": 1,
+      "t": "Przód, potem tył",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_FrontThenBack_Tip": {
+      "v": 2,
+      "t": "Najpierw krok przedniej połowy, potem tylnej, bez względu na strony. Dla pojazdów kroczących bez dwóch pasujących stron, np. trójnogów.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Gallop": {
+      "v": 1,
+      "t": "Galop",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Gallop_Tip": {
+      "v": 2,
+      "t": "Tylne nogi, potem przednie, jedna strona prowadzi. Najszybszy i najmniej stabilny, często na dwóch stopach lub mniej.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Manual": {
+      "v": 1,
+      "t": "Ręczny",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Manual_Tip": {
+      "v": 1,
+      "t": "Zostawia fazę każdego przegubu taką, jak wpisano.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Pace": {
+      "v": 1,
+      "t": "Inochód",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Pace_Tip": {
+      "v": 2,
+      "t": "Obie nogi jednej strony razem. Pojazd kroczący kołysze się na boki.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Ripple": {
+      "v": 1,
+      "t": "Fala wokół maszyny",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Ripple_Tip": {
+      "v": 1,
+      "t": "Po jednej nodze naraz wokół maszyny, każda przekazuje krok sąsiedniej. Najstabilniejszy chód dla nieparzystej liczby nóg.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot": {
+      "v": 1,
+      "t": "Kłus",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot_Tip": {
+      "v": 1,
+      "t": "Pary po przekątnej razem. Dobry dla większości maszyn. Na sześciu nogach to naprzemienny trójpodpór; na dwóch – zwykły chód.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition": {
+      "v": 1,
+      "t": "Fala",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition_Tip": {
+      "v": 1,
+      "t": "Po jednej stopie naraz, od tyłu do przodu. Najwolniejszy i najstabilniejszy – najlepszy dla ciężkich lub wielonożnych maszyn.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Zegar cyklu chodu",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Generator chodu",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Roll": {
+      "v": 1,
+      "t": "przechylenie",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Power2": {
+      "v": 1,
+      "t": "Przeguby obracają się do {0}°/s za darmo. Szybszy obrót kosztuje stałą ilość mocy, więcej przy cięższych nogach i szybszym cyklu. Zakładka „Moc nóg” pokazuje każdą nogę. To ogranicza pobór mocy na chód; gdy brakuje, wszystkie nogi zwalniają razem. Zero oznacza brak limitu.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Stroke": {
+      "v": 1,
+      "t": "Ruch biodra: jak biodra ze stopami wysuniętymi na bok przenoszą stopę do przodu i do tyłu. „Odchylenie” i „Oba” wymagają biodra z przegubu kulowego z trzonem skierowanym w dół. Pozostałe nogi zachowują „Przechylenie”.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Wave": {
+      "v": 1,
+      "t": "Trójpodpór owada: 0.5 i 0.5. Czteropodpór: 0.33 i 0.33. Krocionóg: 0.1 i 0. Parecznik: 0.1 i 0.5, od przodu do tyłu.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Metachronal": {
+      "v": 1,
+      "t": "Fala metachronalna",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Metachronal_Tip": {
+      "v": 1,
+      "t": "Fala kroków wzdłuż każdego boku, rozłożona tak, jak ustawisz poniżej. Obejmuje owady, krocionogi i pareczniki.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Tetrapod": {
+      "v": 1,
+      "t": "Czteropodpór",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Tetrapod_Tip": {
+      "v": 1,
+      "t": "Nogi przenoszone są parami po przekątnej, trzy takty na cykl, więc cztery stopy są zawsze na ziemi. Tak powoli chodzą owady.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot_Tip2": {
+      "v": 1,
+      "t": "Pary po przekątnej razem. Dobry dla większości pojazdów kroczących. Na sześciu nogach to trójpodpór owada, na ośmiu – chód pająka lub skorpiona, na dwóch – zwykły chód.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition_Tip2": {
+      "v": 1,
+      "t": "Po jednej stopie naraz, od tyłu do przodu. Najwolniejszy i najstabilniejszy. Na czterech nogach to chód jaszczurki, na sześciu – powolnego owada.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Both": {
+      "v": 1,
+      "t": "Oba",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Both_Tip": {
+      "v": 1,
+      "t": "Odchylenie i przechylenie razem, tak jak porusza się udo jaszczurki.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Roll": {
+      "v": 1,
+      "t": "Przechylenie",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Roll_Tip": {
+      "v": 1,
+      "t": "Noga obraca się wokół własnej osi podłużnej i przenosi stopę pod sobą jak wahadło.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Yaw": {
+      "v": 1,
+      "t": "Odchylenie",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Yaw_Tip": {
+      "v": 1,
+      "t": "Cała noga wychyla się do przodu i do tyłu wokół biodra, tak jak kroczą owady, pająki i raki. Używa osi przechylenia przegubu kulowego.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit2": {
+      "v": 1,
+      "t": " To limit nóg. Aby iść szybciej, zbuduj lżejsze lub dłuższe nogi – sam dłuższy krok nie pomoże.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed2": {
+      "v": 1,
+      "t": "Prędkość to częstotliwość cyklu razy krok, więc zwiększ częstotliwość cyklu, aby iść szybciej. Pojawi się ostrzeżenie, jeśli nogi nie mogą obracać się dość szybko, by nadążyć.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Cycle": {
+      "v": 1,
+      "t": "Cykl chodu",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Cycle_Tip": {
+      "v": 1,
+      "t": "Jak szybko biegnie cykl i na co reaguje",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed3": {
+      "v": 1,
+      "t": "Prędkość to częstotliwość cyklu razy krok, więc zwiększ częstotliwość cyklu, aby iść szybciej. Pojawi się ostrzeżenie, gdy nogi potrzebują mocy, by nadążyć.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit3": {
+      "v": 1,
+      "t": " Tak szybko nogi nadążają bez poboru mocy. Szybszy ruch kosztuje moc, pokazaną na każdym przegubie.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WalkingCost": {
+      "v": 1,
+      "t": " Utrzymanie pojazdu podczas chodzenia kosztuje {0} mocy.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConfigureKeeping": {
+      "v": 1,
+      "t": "Przygotuj, zachowując moje ustawienia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConfigureKeeping_Tip": {
+      "v": 1,
+      "t": "To samo, ale zmienione przez ciebie limity kątów zostają bez zmian, a już skonfigurowane nogi zachowują wysokość postawy, wysokość kroku, kierunek kolana, rozstaw i przesunięcie stopy. Krok jest skracany tak, aby zmieścił się w limitach. Szczegóły trafiają do logu.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepSpinBlocks": {
+      "v": 1,
+      "t": " Biodra bez kroku w bok: {0} z {1} – biodro na bloku obrotowym wychyla nogę tylko w jednej płaszczyźnie. Biodra na przegubach kulowych mogą.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip": {
+      "v": 1,
+      "t": "Przyczepność wszystkich stóp",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip_Applied": {
+      "v": 1,
+      "t": "Ustawiana na każdej stopie z zaciskiem podczas przesuwania suwaka.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

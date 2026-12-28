@@ -1,0 +1,179 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Aprenda neste guia a construir motores a jato personalizados, normalmente chamados de CJEs.",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 2,
+      "t": "Motores a jato personalizados",
+      "s": 0,
+      "d": ""
+    },
+    "e6b4001a-30ad-44c8-b9c3-a9b96d0ccb87_extraNote": {
+      "v": 1,
+      "t": "O motor a jato personalizado pequeno é construído da mesma forma que a variante grande. Ele tem menor potência, mas seu tamanho permite que caiba em espaços menores.",
+      "s": 0,
+      "d": ""
+    },
+    "e6b4001a-30ad-44c8-b9c3-a9b96d0ccb87_description": {
+      "v": 1,
+      "t": "Os jatos personalizados (também chamados de CJEs) são sistemas de vários blocos que geram grandes quantidades de força propulsora para mover até os maiores veículos. Eles consomem apenas combustível para a propulsão, o que permite desviar a potência do motor para outros sistemas. Este guia mostra como construir um jato personalizado básico.",
+      "s": 0,
+      "d": ""
+    },
+    "1ac5230b-427a-434b-8ac8-c71dd16d0d3c_extraNote": {
+      "v": 1,
+      "t": "Você pode pressionar 'Q' no controlador de jato para ajustar a escala de potência e o comportamento do CJE como um todo.",
+      "s": 0,
+      "d": ""
+    },
+    "1ac5230b-427a-434b-8ac8-c71dd16d0d3c_description": {
+      "v": 1,
+      "t": "Vamos começar pelo controlador de jato, já que ele é a peça principal do jato personalizado. É nele que você conecta as entradas de ar, câmaras de combustão e compressores. Ele também mostra a força e o consumo de combustível do jato a 100% de potência.",
+      "s": 0,
+      "d": ""
+    },
+    "5fca51c2-6870-4057-adf8-37b1198e9c02_description": {
+      "v": 1,
+      "t": "Em seguida, vamos adicionar a câmara de combustão do jato, posicionada atrás do controlador de jato ou dos compressores (explicados mais adiante.) Esta é a peça que fornece a força bruta do jato, junto com seu consumo de combustível. Quanto mais câmaras de combustão, mais força será fornecida e mais combustível será consumido.",
+      "s": 0,
+      "d": ""
+    },
+    "f00ebfb9-43c1-4b1f-bbb4-897777c6f9c6_extraNote": {
+      "v": 1,
+      "t": "Em um CJE grande, uma câmara de combustão cercada por 4 câmaras de combustão extras fornece 40% mais força e consumo de combustível do que uma câmara de combustão sozinha. Em um CJE pequeno, fornece 80% a mais.",
+      "s": 0,
+      "d": ""
+    },
+    "f00ebfb9-43c1-4b1f-bbb4-897777c6f9c6_description": {
+      "v": 1,
+      "t": "A câmara de combustão extra se conecta ao topo, à base e às laterais de uma câmara de combustão e serve para aumentar um pouco a força, aumentando também levemente o consumo de combustível.",
+      "s": 0,
+      "d": ""
+    },
+    "95acc5ec-5270-4067-b123-a7c913d09ae7_extraNote": {
+      "v": 1,
+      "t": "Em um CJE grande, uma câmara de combustão conectada a 4 injetores de combustível fornece 80% mais empuxo e consumo de combustível do que uma câmara de combustão sozinha. Em um CJE pequeno, fornece 160% a mais.",
+      "s": 0,
+      "d": ""
+    },
+    "95acc5ec-5270-4067-b123-a7c913d09ae7_description": {
+      "v": 1,
+      "t": "O injetor de combustível funciona como o compressor extra, mas fornece o dobro de força e consome o dobro de combustível. Ele custa mais que o dobro de um compressor extra, então use-o apenas se precisar da potência adicional.",
+      "s": 0,
+      "d": ""
+    },
+    "7581b537-0049-4ae7-93b6-3a7dcdd8f4bf_description": {
+      "v": 1,
+      "t": "Os compressores se conectam à frente ou à traseira do controlador de jato e aumentam a eficiência da força fornecida pelas câmaras de combustão sem aumentar o consumo de combustível. O bônus de eficiência depende de quantas câmaras de combustão existem; quanto mais câmaras de combustão, menor o bônus de eficiência que o compressor fornece. Assim como as câmaras de combustão, você pode ter quantos compressores quiser.",
+      "s": 0,
+      "d": ""
+    },
+    "4b66ce67-c0ee-43dc-90ce-d5aab046d17d_extraNote": {
+      "v": 1,
+      "t": "Em um CJE grande, uma câmara de combustão cercada por 4 câmaras de combustão extras fornece 40% mais eficiência do que um compressor sozinho. Em um CJE pequeno, fornece 80% a mais.",
+      "s": 0,
+      "d": ""
+    },
+    "4b66ce67-c0ee-43dc-90ce-d5aab046d17d_description": {
+      "v": 1,
+      "t": "Os compressores extras funcionam como as câmaras de combustão extras e os compressores; eles se conectam ao topo, à base e às laterais de um compressor para reforçar o compressor ao qual estão ligados.",
+      "s": 0,
+      "d": ""
+    },
+    "cfc3098d-6fd5-4843-b7e5-8863a188b321_extraNote": {
+      "v": 1,
+      "t": "Você pode usar um duto de ar na frente do CJE sem prejudicar a eficácia da entrada de ar. Isso é útil para reforçar a frente do CJE.",
+      "s": 0,
+      "d": ""
+    },
+    "cfc3098d-6fd5-4843-b7e5-8863a188b321_description": {
+      "v": 1,
+      "t": "A entrada de ar se conecta à extremidade frontal do CJE e é importante para manter 100% de eficiência base. Ela precisa de 8 metros (ou blocos) de espaço livre à frente para manter a eficiência máxima. Sem espaço livre ou sem entrada de ar, a eficiência do CJE é de 70%. Apenas uma entrada de ar pode ser usada de forma produtiva. Um espaço livre parcial (como 4 ou 6 blocos de espaço aberto à frente da entrada de ar) gera ganhos parciais de eficiência.",
+      "s": 0,
+      "d": ""
+    },
+    "104d8837-53c2-40b4-8839-e3d89eb806c1_extraNote": {
+      "v": 1,
+      "t": "Tanto no CJE pequeno quanto no grande, uma entrada de ar cercada por 4 complementos fornece 10% a mais de eficiência. Isso é independente do multiplicador de eficiência da entrada principal.",
+      "s": 0,
+      "d": ""
+    },
+    "104d8837-53c2-40b4-8839-e3d89eb806c1_description": {
+      "v": 1,
+      "t": "O complemento de entrada de ar funciona como os complementos das outras peças do CJE; ele se conecta ao topo, à base e às laterais da entrada de ar e aumenta ainda mais a eficiência geral do CJE. Assim como a entrada de ar principal, eles precisam de 8 metros (ou blocos) de espaço livre para fornecer o bônus máximo.",
+      "s": 0,
+      "d": ""
+    },
+    "2c8c12ca-0dab-42bb-ae93-170cf99e1f3a_description": {
+      "v": 1,
+      "t": "O escapamento é a última peça do CJE. Ele fica na traseira do jato e fornece 10% a mais de eficiência ao CJE. Embora não seja realmente necessário, ele protege as peças centrais do jato e dá um bônus de eficiência gratuito.",
+      "s": 0,
+      "d": ""
+    },
+    "e6b4001a-30ad-44c8-b9c3-a9b96d0ccb87_name": {
+      "v": 1,
+      "t": "Visão geral",
+      "s": 0,
+      "d": ""
+    },
+    "1ac5230b-427a-434b-8ac8-c71dd16d0d3c_name": {
+      "v": 1,
+      "t": "Controlador de jato",
+      "s": 0,
+      "d": ""
+    },
+    "5fca51c2-6870-4057-adf8-37b1198e9c02_name": {
+      "v": 1,
+      "t": "Câmara de combustão do jato",
+      "s": 0,
+      "d": ""
+    },
+    "f00ebfb9-43c1-4b1f-bbb4-897777c6f9c6_name": {
+      "v": 1,
+      "t": "Câmara de combustão extra",
+      "s": 0,
+      "d": ""
+    },
+    "95acc5ec-5270-4067-b123-a7c913d09ae7_name": {
+      "v": 1,
+      "t": "Injetor de combustível",
+      "s": 0,
+      "d": ""
+    },
+    "7581b537-0049-4ae7-93b6-3a7dcdd8f4bf_name": {
+      "v": 1,
+      "t": "Compressor",
+      "s": 0,
+      "d": ""
+    },
+    "4b66ce67-c0ee-43dc-90ce-d5aab046d17d_name": {
+      "v": 1,
+      "t": "Compressor extra",
+      "s": 0,
+      "d": ""
+    },
+    "cfc3098d-6fd5-4843-b7e5-8863a188b321_name": {
+      "v": 1,
+      "t": "Entrada de ar",
+      "s": 0,
+      "d": ""
+    },
+    "104d8837-53c2-40b4-8839-e3d89eb806c1_name": {
+      "v": 1,
+      "t": "Complemento de entrada de ar",
+      "s": 0,
+      "d": ""
+    },
+    "2c8c12ca-0dab-42bb-ae93-170cf99e1f3a_name": {
+      "v": 1,
+      "t": "Escapamento",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

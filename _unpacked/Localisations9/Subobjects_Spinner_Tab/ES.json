@@ -1,0 +1,149 @@
+{
+  "Items": {
+    "DropDown_Continuous": {
+      "v": 1,
+      "t": "Continuo",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Continuous_Tip": {
+      "v": 1,
+      "t": "Gira continuamente en sentido horario (si la velocidad es positiva) a velocidad constante",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ContinuousReverse": {
+      "v": 1,
+      "t": "Continuo (inverso)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ContinuousReverse_Tip": {
+      "v": 1,
+      "t": "Gira continuamente en sentido ANTIHORARIO (si la velocidad es positiva) a velocidad constante",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Rotate": {
+      "v": 1,
+      "t": "Rotar a un ángulo",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Rotate_Tip": {
+      "v": 1,
+      "t": "Este modo permite un control preciso del ángulo del bloque giratorio. El bloque giratorio girará lentamente hasta alcanzar ese ángulo.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RotateReverse": {
+      "v": 1,
+      "t": "Rotar a un ángulo (inverso)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RotateReverse_Tip": {
+      "v": 1,
+      "t": "Este modo permite un control preciso del ángulo del bloque giratorio. El bloque giratorio girará lentamente hasta alcanzar ese ángulo. Los controles para cambiar el ángulo están invertidos.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Datos del bloque giratorio",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Datos de los bloques giratorios",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ModeOfOperation": {
+      "v": 2,
+      "t": "Elige el modo de funcionamiento. El bloque giratorio puede apuntar a un ángulo concreto, girar a una velocidad fija o girar muy rápido cuando se activa la entrada",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LockInputs": {
+      "v": 1,
+      "t": "Bloquear entradas",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LockInputs_Tip": {
+      "v": 1,
+      "t": "Impide cambios en el ángulo y la velocidad de rotación. Aún podrás editarlos manualmente en las otras pestañas de esta interfaz.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse": {
+      "v": 1,
+      "t": "Consumo de potencia (ahora / máx.)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip": {
+      "v": 1,
+      "t": "Lo que este bloque giratorio consume ahora de la planta de potencia y lo máximo que podría consumir. En el modo de rotación los primeros {0}° por segundo de giro son gratis y cualquier velocidad mayor cuesta potencia, también en las articulaciones que siguen un ciclo de marcha. En el modo continuo el coste viene de la propulsión del motor.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TurningAt": {
+      "v": 1,
+      "t": "Girando a / máx. con potencia",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TurningAt_Tip": {
+      "v": 1,
+      "t": "Lo rápido que gira ahora este bloque y lo más rápido que podría ir con potencia. Una articulación que no puede pagar su velocidad se frena a la velocidad gratuita, no se detiene. Si estos dos valores están muy separados y el consumo de potencia está al máximo, el vehículo no puede permitirse la velocidad que pide.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AngleRange": {
+      "v": 1,
+      "t": "Impide que el bloque giratorio gire más allá de estos ángulos. Se usa en los modos \"Rotar a un ángulo\".",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip2": {
+      "v": 1,
+      "t": "Lo que este bloque giratorio consume ahora de la planta de potencia y lo máximo que podría consumir. En el modo de rotación girar hasta {0}° por segundo es gratis. Más rápido cuesta una cantidad constante, según el peso que carga y la velocidad fijada, no según cuánto gira. En el modo continuo el coste viene de la propulsión del motor.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip3": {
+      "v": 1,
+      "t": "Lo que la propulsión del motor consume ahora de la planta de potencia y lo máximo que podría consumir. Solo el modo continuo usa potencia. Girar hasta un ángulo es gratis.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FastTurnCost": {
+      "v": 1,
+      "t": "Peso: {0}. Girar hasta un ángulo a más de {1} rad/s cuesta {2} de potencia.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FastTurnCost_Tip": {
+      "v": 1,
+      "t": "Cuanto más pesada es la carga, menor es la velocidad a la que gira gratis. La potencia es una cantidad fija que depende del peso y solo se consume mientras gira más rápido que eso. Si falta potencia, se frena hacia la velocidad gratuita.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip5": {
+      "v": 3,
+      "t": "Lo que la propulsión del motor consume ahora de la planta de potencia y lo máximo que podría consumir. Solo el modo continuo tiene propulsión del motor. El coste de girar rápido de la línea de arriba no se cuenta aquí.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SupportCost": {
+      "v": 1,
+      "t": "Sostener el vehículo cuesta {0} de potencia al caminar, repartida entre las patas con un pie en el suelo.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

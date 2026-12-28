@@ -1,0 +1,41 @@
+{
+  "Items": {
+    "WindowTitle": {
+      "v": 2,
+      "t": "Sailing UI",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Additional\\FtdSailing\\SailingUi.cs"
+    },
+    "Display_ControlsSailWinches": {
+      "v": 1,
+      "t": "Controls sail winches and spin blocks with sails on them. The spin blocks should be placed so that they face towards the front of the vehicle. Trianglular sails should be placed along the forwards/backwards axis whilst square rig sails should be placed along the left/right axis.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Additional\\FtdSailing\\SailingUi.cs"
+    },
+    "WindowTitle2": {
+      "v": 1,
+      "t": "Sailing",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Additional\\Examples\\Uis\\SailingUi.cs"
+    },
+    "Display_SailingAiSends": {
+      "v": 2,
+      "t": "The sailing AI sends out requests to the vehicle by named control requests. Equipment such as spin blocks and sail winches can listen to these named requests. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Additional\\Examples\\Uis\\SailingUi.cs"
+    },
+    "Display_SailPosition": {
+      "v": 3,
+      "t": "The request called \"sailposition\" is set to -1 when we are running with sails on the left side of the ship and 1 when we are running with sails on the right side of the ship. 0 means we are beating which means the sails should be close hauled (in line with the ship). The listener should be set to 'instantaneous' when responding to this. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Additional\\Examples\\Uis\\SailingUi.cs"
+    },
+    "Display_SailRoll": {
+      "v": 1,
+      "t": "The request called \"sailroll\" is set to 1 when the vehicle is level and goes to 0 when the roll of the vehicle exceeds 45 degrees. Sail winches can listen to this and should be set to 'instantaneous'. By reducing sail size when roll gets too high we can ensure the ship does not capsize.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Additional\\Examples\\Uis\\SailingUi.cs"
+    }
+  },
+  "Language": 1
+}

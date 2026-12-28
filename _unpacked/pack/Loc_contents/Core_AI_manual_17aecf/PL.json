@@ -1,0 +1,299 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Dowiedz się, jak działa sprzęt do wykrywania",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Wykrywanie",
+      "s": 0,
+      "d": ""
+    },
+    "bba8ee90-aceb-4e32-99a5-7b26e1597df8_header": {
+      "v": 1,
+      "t": "Podstawy",
+      "s": 0,
+      "d": ""
+    },
+    "0bd7b53a-ad38-4bad-b14f-727cadb8fddd_header": {
+      "v": 1,
+      "t": "Kiedy potrzebne jest wykrywanie?",
+      "s": 0,
+      "d": ""
+    },
+    "0bd7b53a-ad38-4bad-b14f-727cadb8fddd_paragraph": {
+      "v": 1,
+      "t": "W niektórych trybach gry i na niektórych planetach komputery główne automatycznie wykrywają wszystkie inne pojazdy z bardzo dużą dokładnością. Większość planet i trybów gry zapewnia wykrycia o niskiej dokładności, a niektóre nie zapewniają ich wcale. Jeśli automatyczne wykrycia są słabej jakości, potrzebujesz sprzętu do wykrywania, który dostarczy dokładnych szacunków pozycji i prędkości wroga.",
+      "s": 0,
+      "d": ""
+    },
+    "68e8fe02-9798-42a2-bde7-b202f3f4d875_header": {
+      "v": 1,
+      "t": "Odległość",
+      "s": 0,
+      "d": ""
+    },
+    "68e8fe02-9798-42a2-bde7-b202f3f4d875_paragraph": {
+      "v": 1,
+      "t": "Jednym z dwóch parametrów mierzonych przez sprzęt do wykrywania jest odległość. Dobrze szacują ją dalmierze laserowe, radary, sonary i dalmierze koincydencyjne.",
+      "s": 0,
+      "d": ""
+    },
+    "c994c61b-86cc-4268-a12f-915270fc785a_header": {
+      "v": 1,
+      "t": "Namiar",
+      "s": 0,
+      "d": ""
+    },
+    "c994c61b-86cc-4268-a12f-915270fc785a_paragraph": {
+      "v": 1,
+      "t": "Drugim parametrem mierzonym przez sprzęt do wykrywania jest namiar. Największą dokładność namiaru mają kamery. ",
+      "s": 0,
+      "d": ""
+    },
+    "fb7e2e80-a91a-478a-89b0-1cab95bcb3f4_header": {
+      "v": 1,
+      "t": "Pozycja",
+      "s": 0,
+      "d": ""
+    },
+    "fb7e2e80-a91a-478a-89b0-1cab95bcb3f4_paragraph": {
+      "v": 1,
+      "t": "Pozycja wroga jest wyznaczana na podstawie jego namiaru i odległości. Namiar i odległość użyte do obliczeń mogą być uśredniane przez komputer główny AI z wielu różnych wykryć. Szacowana pozycja jest zapisywana, aby można było obliczyć prędkość wroga.",
+      "s": 0,
+      "d": ""
+    },
+    "1f18ebaa-7fb1-4f7d-a37f-45d6c6384c1f_header": {
+      "v": 1,
+      "t": "Prędkość",
+      "s": 0,
+      "d": ""
+    },
+    "1f18ebaa-7fb1-4f7d-a37f-45d6c6384c1f_paragraph": {
+      "v": 1,
+      "t": "Prędkość wroga jest obliczana na podstawie wcześniejszych szacunków pozycji. Możesz wskazać komputerowi głównemu AI okres, z którego ma obliczać prędkość.",
+      "s": 0,
+      "d": ""
+    },
+    "d8b527af-463c-41fc-8695-104846fdfb39_header": {
+      "v": 1,
+      "t": "Częstotliwość wykrywania",
+      "s": 0,
+      "d": ""
+    },
+    "d8b527af-463c-41fc-8695-104846fdfb39_paragraph": {
+      "v": 1,
+      "t": "Każdy czujnik ma częstotliwość wykrywania, czyli liczbę okazji do wykrycia celów w każdej sekundzie. Rzeczywistą częstotliwość wykrywania dodatkowo modyfikuje szansa wykrycia, która zależy od sygnatury celu i odległości do niego. Czujnik o częstotliwości wykrywania 20 da średnio 10 wykryć na sekundę wobec celu z szansą wykrycia 50%.",
+      "s": 0,
+      "d": ""
+    },
+    "8c01af03-e32b-49eb-acd4-635d44a348a7_header": {
+      "v": 1,
+      "t": "Sygnatury wykrywania",
+      "s": 0,
+      "d": ""
+    },
+    "8c01af03-e32b-49eb-acd4-635d44a348a7_paragraph": {
+      "v": 1,
+      "t": "Pojazd ma sygnaturę wykrywania dla każdego rodzaju wykrywania. Można ją zobaczyć w trybie budowania albo po włączeniu widoku wykrywania, wybraniu interesującego rodzaju wykrywania i najechaniu myszą na pojazd. Ta nominalna sygnatura to odległość, z której wrogie czujniki mają 50% szansy wykrycia; szansa ta maleje powoli i spada do zera przy 25-krotności odległości nominalnej.",
+      "s": 0,
+      "d": ""
+    },
+    "fa2d4ad3-5b75-4d78-8c80-408cee3b0295_header": {
+      "v": 1,
+      "t": "Moc obliczeniowa",
+      "s": 0,
+      "d": ""
+    },
+    "fa2d4ad3-5b75-4d78-8c80-408cee3b0295_paragraph": {
+      "v": 1,
+      "t": "Każdy przyrząd wymaga określonej mocy obliczeniowej. Aby ją zapewnić, umieść <<karty obliczeniowe (GPP)>>, w przeciwnym razie częstotliwość wykrywania spadnie.",
+      "s": 0,
+      "d": ""
+    },
+    "1edfaa9e-43fb-4607-b94c-4b5a478a3d23_header": {
+      "v": 1,
+      "t": "Udostępnianie wykryć",
+      "s": 0,
+      "d": ""
+    },
+    "1edfaa9e-43fb-4607-b94c-4b5a478a3d23_paragraph": {
+      "v": 1,
+      "t": "Komputery główne AI tej samej drużyny na różnych pojazdach mogą udostępniać sobie szacunki pozycji. Wymaga to <<nadajnika międzypojazdowego>> na komputerze głównym, który WYSYŁA wykrycia. Komputer główny ODBIERAJĄCY używa najdokładniejszego szacunku pozycji. Dzięki udostępnianiu szacunków pozycji każdy komputer główny nadal może wybrać najlepszy czas szacowania prędkości. Udostępniane są tylko wykrycia pojazdów, a nie rakiet i pocisków.",
+      "s": 0,
+      "d": ""
+    },
+    "9f07447f-9509-4c8d-8e3f-a510e3cb09cf_header": {
+      "v": 1,
+      "t": "Rodzaje wykrywania",
+      "s": 0,
+      "d": ""
+    },
+    "8a395d23-8777-4cae-9630-ce98f6f6fc3d_header": {
+      "v": 1,
+      "t": "Optyczne",
+      "s": 0,
+      "d": ""
+    },
+    "8a395d23-8777-4cae-9630-ce98f6f6fc3d_paragraph": {
+      "v": 1,
+      "t": "Czujniki optyczne (kamery) widzą przez szkło i wykrywają cele nad wodą. Systemy retrorefleksyjne mogą jednak wykryć te czujniki. Dym zakłóca wykrywanie optyczne – pojazdy wytwarzające dym są widoczne z większej odległości (chmura dymu jest dobrze widoczna), ale czujniki optyczne mają słabą dokładność, jeśli między czujnikiem a celem jest dym.",
+      "s": 0,
+      "d": ""
+    },
+    "e5c3ff21-13a3-42d1-ac15-974bfab6a7b5_header": {
+      "v": 1,
+      "t": "Podczerwień",
+      "s": 0,
+      "d": ""
+    },
+    "e5c3ff21-13a3-42d1-ac15-974bfab6a7b5_paragraph": {
+      "v": 1,
+      "t": "Czujniki podczerwieni wykrywają cele nad wodą i nie mogą zostać wykryte przez retrorefleksję. Cele muszą być gorące. Czujniki IR widzą przez dym. Ponieważ szybkie cele zwykle są gorące z powodu napędu i nagrzewania przez opór, IR doskonale nadaje się do dokładnego wykrywania szybkich celów.",
+      "s": 0,
+      "d": ""
+    },
+    "2475b13c-10db-4176-96c5-4276c6ba3f76_header": {
+      "v": 1,
+      "t": "Radar",
+      "s": 0,
+      "d": ""
+    },
+    "2475b13c-10db-4176-96c5-4276c6ba3f76_paragraph": {
+      "v": 1,
+      "t": "Radar wykrywa cele nad wodą, ale zdradza twoją pozycję wrogim pasywnym radarom. Dipole zakłócają dokładność aktywnych radarów, tak jak dym zakłóca wykrywanie optyczne.",
+      "s": 0,
+      "d": ""
+    },
+    "452c3193-da42-4854-8bd1-b91e76e78707_header": {
+      "v": 1,
+      "t": "Sonar",
+      "s": 0,
+      "d": ""
+    },
+    "452c3193-da42-4854-8bd1-b91e76e78707_paragraph": {
+      "v": 1,
+      "t": "Sonar wykrywa cele pod wodą, ale zdradza twoją pozycję wrogim pasywnym sonarom",
+      "s": 0,
+      "d": ""
+    },
+    "6e86ea35-4d2d-4431-b856-5d0fe120b048_header": {
+      "v": 1,
+      "t": "Podsłuch radiowy",
+      "s": 0,
+      "d": ""
+    },
+    "6e86ea35-4d2d-4431-b856-5d0fe120b048_paragraph": {
+      "v": 1,
+      "t": "Możesz wykrywać sygnały bezprzewodowe wrogiej AI, jeśli są wystarczająco blisko i masz podsłuch radiowy.",
+      "s": 0,
+      "d": ""
+    },
+    "041878c2-774e-4874-b3c4-3bfd618b83d2_header": {
+      "v": 1,
+      "t": "Filtrowanie i szacowanie",
+      "s": 0,
+      "d": ""
+    },
+    "5de292cf-b311-463a-83e8-12cbff6d5541_header": {
+      "v": 1,
+      "t": "Filtrowanie namiaru",
+      "s": 0,
+      "d": ""
+    },
+    "5de292cf-b311-463a-83e8-12cbff6d5541_paragraph": {
+      "v": 1,
+      "t": "Komputer główny może ustawić przedział czasu filtrowania namiaru. Jeśli ustawisz go na przykład na 3 sekundy, każdy szacunek namiaru z ostatnich 3 sekund zostanie użyty do obliczenia bieżącego namiaru celu. Stare wykrycia są przesuwane w przód do bieżącej chwili, aby zmniejszyć (ale nie usunąć) opóźnienie, którego można się przy tym spodziewać. Ogólnie im więcej szacunków namiaru filtrujesz, tym dokładniejszy będzie namiar. Dla bardzo zwrotnych celów na krótkim dystansie warto skrócić czas filtrowania namiaru, aby namiar szybciej reagował na gwałtowne zwroty wroga. Gra automatycznie waży te obserwacje według ich dokładności, więc dodanie niedokładnego czujnika nie psuje średniej.",
+      "s": 0,
+      "d": ""
+    },
+    "6bf1e0a6-7a36-4977-ad54-91073929973f_header": {
+      "v": 1,
+      "t": "Filtrowanie odległości",
+      "s": 0,
+      "d": ""
+    },
+    "6bf1e0a6-7a36-4977-ad54-91073929973f_paragraph": {
+      "v": 1,
+      "t": "To, co jest możliwe (i opisane wyżej) dla namiaru, jest możliwe również dla odległości.",
+      "s": 0,
+      "d": ""
+    },
+    "3896a5ee-09dc-45d9-9eda-69149798c455_header": {
+      "v": 1,
+      "t": "Pozycja",
+      "s": 0,
+      "d": ""
+    },
+    "3896a5ee-09dc-45d9-9eda-69149798c455_paragraph": {
+      "v": 1,
+      "t": "Pozycja obliczana przez komputer główny AI to połączenie namiaru wroga i odległości do wroga.",
+      "s": 0,
+      "d": ""
+    },
+    "ba96a11e-e4e0-48f1-84a8-e52461b85e3a_header": {
+      "v": 1,
+      "t": "Szacowanie prędkości",
+      "s": 0,
+      "d": ""
+    },
+    "ba96a11e-e4e0-48f1-84a8-e52461b85e3a_paragraph": {
+      "v": 1,
+      "t": "Prędkość jest obliczana z pozycji bieżącej i pozycji sprzed X sekund, gdzie X to przedział szacowania prędkości (konfigurowalny). Długi przedział szacowania prędkości pomaga odfiltrować chaotyczny ruch celu i uzyskać dobry szacunek prędkości przy wykryciach stosunkowo słabej jakości. Krótki przedział pomaga śledzić cel, który wykonuje zwrot lub lata po okręgu.",
+      "s": 0,
+      "d": ""
+    },
+    "3b9c99a0-87fb-4c6c-a059-4d84c8f0b69d_header": {
+      "v": 1,
+      "t": "Wykrywanie rakiet i pocisków",
+      "s": 0,
+      "d": ""
+    },
+    "40ff1aa2-56f5-4aea-a27c-277fcabe6061_header": {
+      "v": 1,
+      "t": "Sygnatury",
+      "s": 0,
+      "d": ""
+    },
+    "40ff1aa2-56f5-4aea-a27c-277fcabe6061_paragraph": {
+      "v": 1,
+      "t": "Rakiety i pociski mają zarówno aktywną, jak i pasywną sygnaturę wykrywania. Sygnatura aktywna zależy od rozmiaru pocisku, a pasywna od ciągu. (Sygnatura pasywna wynosi więc zero dla pocisków artyleryjskich, rakiet szybujących, min magnetycznych itp. – sygnaturę mają tylko rakiety i torpedy z napędem.)",
+      "s": 0,
+      "d": ""
+    },
+    "35d4d503-8d60-4497-a9ba-289c17e3f489_header": {
+      "v": 1,
+      "t": "Czujniki",
+      "s": 0,
+      "d": ""
+    },
+    "35d4d503-8d60-4497-a9ba-289c17e3f489_paragraph": {
+      "v": 1,
+      "t": "Radar aktywny wykrywa rakiety i pociski nad wodą dzięki ich sygnaturze aktywnej. Czujniki IR i optyczne (z wyjątkiem modułów śledzących, dalmierzy koincydencyjnych i boi) wykrywają rakiety dzięki ich sygnaturze pasywnej. Pod wodą sonar aktywny wykrywa wszystkie rakiety (w tym dryfujące miny), a sonar pasywny wykrywa torpedy. Czujniki 360° również działają, ale mają znacznie mniejszy zasięg.",
+      "s": 0,
+      "d": ""
+    },
+    "0a28b920-4bf8-4e78-8c58-f819f48dd6d7_header": {
+      "v": 1,
+      "t": "Ostrzegacze o pociskach",
+      "s": 0,
+      "d": ""
+    },
+    "0a28b920-4bf8-4e78-8c58-f819f48dd6d7_paragraph": {
+      "v": 1,
+      "t": "Ostrzegacze o pociskach wykrywają zarówno sygnatury aktywne, jak i pasywne, ale nie wykrywają pojazdów. Dlatego zwykle są zbędne na pojazdach z wszechstronnym zestawem czujników.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systemy",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

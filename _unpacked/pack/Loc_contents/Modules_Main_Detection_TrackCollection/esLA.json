@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "Attribute_BearingAveragingTime": {
+      "v": 1,
+      "t": "Tiempo de promediado del rumbo {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RangeAveragingTime": {
+      "v": 1,
+      "t": "Tiempo de promediado de la distancia {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedAveragingTime": {
+      "v": 1,
+      "t": "Tiempo de promediado de la velocidad {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumDetectionPoints": {
+      "v": 1,
+      "t": "Puntos de detección mínimos {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingAveragingTime_tip": {
+      "v": 2,
+      "t": "El intervalo de tiempo sobre el que se promedian las estimaciones de rumbo. Por ejemplo, si lo ajustas a cinco, todas las mediciones de rumbo de los últimos cinco segundos se usarán para calcular el rumbo filtrado actual. Los valores bajos dan menos latencia pero más imprecisión. Los valores altos dan mediciones más precisas contra objetivos lentos pero más latencia contra objetivos rápidos. Las mediciones de rumbo antiguas se corrigen con tu posición actual y la velocidad del enemigo antes de usarse, así que puedes ajustar este valor bastante alto. 1s debería funcionar en la mayoría de situaciones.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RangeAveragingTime_tip": {
+      "v": 2,
+      "t": "El intervalo de tiempo sobre el que se promedian las estimaciones de distancia. Por ejemplo, si lo ajustas a cinco, todas las mediciones de distancia de los últimos cinco segundos se usarán para calcular la distancia filtrada actual. Los valores bajos dan menos latencia pero más imprecisión. Los valores altos dan mediciones más precisas contra objetivos lentos pero más latencia contra objetivos rápidos. Las mediciones de rumbo antiguas se corrigen con tu posición actual y la velocidad del enemigo antes de usarse, así que puedes ajustar este valor bastante alto. 1s debería funcionar en la mayoría de situaciones.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedAveragingTime_tip": {
+      "v": 2,
+      "t": "La velocidad se calcula midiendo el cambio en la posición filtrada del enemigo durante los últimos segundos de 'Tiempo de cálculo de velocidad'. Los valores altos pueden ignorar oscilaciones rápidas del movimiento del objetivo, pero se recuperan mal cuando el enemigo gira. 2s debería funcionar en la mayoría de situaciones.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumDetectionPoints_tip": {
+      "v": 1,
+      "t": "El número mínimo de puntos de detección que se usarán, por encima de los tiempos de promediado de rumbo y distancia; permite usar tiempos de promediado más bajos sin perder un objetivo ni volver a la autodetección cuando la frecuencia de detección es baja. Por ejemplo, si recibes 5 detecciones por segundo, ajustas los tiempos de promediado a 1s y esto a 10, se promediarán 2s de detecciones.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

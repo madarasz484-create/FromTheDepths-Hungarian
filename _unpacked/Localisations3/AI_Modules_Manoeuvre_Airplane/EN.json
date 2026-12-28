@@ -1,0 +1,191 @@
+{
+  "Items": {
+    "Attribute_IdleThrust": {
+      "v": 2,
+      "t": "Idle thrust: {0}%",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Attribute_IdleThrust_tip": {
+      "v": 1,
+      "t": "Uses this much thrust when not in combat and not moving towards a waypoint.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Attribute_IdleCirclingDistance": {
+      "v": 2,
+      "t": "Idle circling distance: {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Attribute_IdleCirclingDistance_tip": {
+      "v": 1,
+      "t": "When idling circles at this distance around the last waypoint.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_Maintaining0Pitch": {
+      "v": 1,
+      "t": "Maintaining 0 pitch",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_PitchDemandOf": {
+      "v": 2,
+      "t": "Pitch demand of {0}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_AdjustYaw": {
+      "v": 1,
+      "t": "Pitching to adjust yaw",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_Pitching": {
+      "v": 1,
+      "t": "Pitching to point at waypoint",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_ReachWaypointAltitude": {
+      "v": 1,
+      "t": "Pitching to reach waypoint altitude",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_PitchingUp": {
+      "v": 1,
+      "t": "{0}. Pitching up ({1})",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_PitchingDown": {
+      "v": 1,
+      "t": "{0}. Pitching down ({1})",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_Maintaining0Roll": {
+      "v": 1,
+      "t": "Maintaining 0 roll",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_AchievingRollDemandOf": {
+      "v": 2,
+      "t": "Achieving roll demand of {0}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_Banking": {
+      "v": 2,
+      "t": "Banking to {0}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_RollingRight": {
+      "v": 1,
+      "t": "{0}. Rolling right ({1})",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_RollingLeft": {
+      "v": 1,
+      "t": "{0}. Rolling left ({1})",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_ControlPitch": {
+      "v": 1,
+      "t": "Yawing to control pitch",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_Yawing": {
+      "v": 1,
+      "t": "Yawing to waypoint",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_YawingRight": {
+      "v": 1,
+      "t": "{0}. Yawing right ({1})",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Message_YawingLeft": {
+      "v": 1,
+      "t": "{0}. Yawing left ({1})",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "String_SetPointIs": {
+      "v": 1,
+      "t": "Set point is the target pitch, control variable is the current pitch. During a banking turn the control value is the yaw angle error and the set point is 0.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "String_BringVehiclePitchControlVariable": {
+      "v": 1,
+      "t": "In a banking turn this module is used to bring vehicle pitch (control variable) to the desired set point. Otherwise it's used to bring the yaw error to 0.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "String_ControlVariableIsOurRoll": {
+      "v": 1,
+      "t": "Set point is a target roll. control variable is our roll. Controls roll-axis equipment",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "String_ControlVariableIsOurAltitude": {
+      "v": 1,
+      "t": "Set point is our target altitude, control variable is our altitude. Output controls hover-axis equipment. Output also used to determine the pitch set point of the yaw module during a banking turn. In 'pitch to reach target altitude mode' the hover output (multiplied by max pitch value) is fed into the pitch controller as a set point.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "String_VehicleRolledAbove45Strafing": {
+      "v": 1,
+      "t": "When vehicle rolled above 45° strafing shall be used to reach the desired altitude by controlling strafe-axis equipment.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "String_Unused": {
+      "v": 1,
+      "t": "Unused",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Issue_CannotSitStationary": {
+      "v": 1,
+      "t": "{0} will result in crashing if you cannot <<sit stationary without crashing>>.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Issue_ReliesOnHoverPid": {
+      "v": 1,
+      "t": "{0} relies on <<hover PID>> as well as the pitch controller.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Issue_BankingTurnsBenefit": {
+      "v": 1,
+      "t": "Banking turns benefit from good <<hover PID>> to help control pitch (using yaw controller) during the turn",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Issue_OptionalFeatureOfThisAi": {
+      "v": 1,
+      "t": "<<altitude control>> is a useful (optional) feature of this AI.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    },
+    "Issue_InForwardMotionOnly": {
+      "v": 1,
+      "t": "If vehicle has <<reverse>> consider six axis or hover manoeuvres. This manoeuvre will keep you in forward motion only.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAirplane.cs"
+    }
+  },
+  "Language": 1
+}

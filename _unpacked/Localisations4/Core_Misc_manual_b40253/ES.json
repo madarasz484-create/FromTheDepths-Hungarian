@@ -1,0 +1,137 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Cómo usar el componente controlador complejo.",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Controlador complejo",
+      "s": 0,
+      "d": ""
+    },
+    "7ed34ce2-16d5-4a93-901e-0f0cc9327c97_header": {
+      "v": 1,
+      "t": "Controlador complejo",
+      "s": 0,
+      "d": ""
+    },
+    "7ed34ce2-16d5-4a93-901e-0f0cc9327c97_paragraph": {
+      "v": 1,
+      "t": "El componente <<controlador complejo>> espera pulsaciones de [T], [G], [Y], [H], [U], [J], [I], [K], [O], [L], [Up Arrow] [Down Arrow], [Left Arrow] y [Right Arrow] y las usa para controlar los <<componentes controlables>> según cómo haya configurado el jugador las <<entradas>> de esos <<componentes controlables>>",
+      "s": 0,
+      "d": ""
+    },
+    "a0423dff-d336-4816-be49-f96cbc53256e_header": {
+      "v": 1,
+      "t": "Componentes controlables",
+      "s": 0,
+      "d": ""
+    },
+    "a0423dff-d336-4816-be49-f96cbc53256e_paragraph": {
+      "v": 1,
+      "t": "Hay muchos <<componentes controlables>>, como hélices, timones, reactores, propulsores de iones, bombas de aire, desplegadores de globos y bloques giratorios. Cada uno puede configurarse para recibir entradas del <<jugador>> a través del <<controlador complejo>>",
+      "s": 0,
+      "d": ""
+    },
+    "98a8f49a-e8bc-4e8f-8275-6af478b3c1d2_header": {
+      "v": 1,
+      "t": "Entradas de los componentes controlables",
+      "s": 0,
+      "d": ""
+    },
+    "98a8f49a-e8bc-4e8f-8275-6af478b3c1d2_paragraph": {
+      "v": 1,
+      "t": "Pulsa [Q] sobre un <<componente controlable>> para abrir su menú de selección de <<entradas>>. Haz clic en los botones que quieras asociar al <<componente controlable>>. Una <<entrada>> <color=green>VERDE</color> significa que aplicará un <<estímulo positivo>> y una <<entrada>> <color=red>ROJA</color> significa que aplicará un <<estímulo negativo>> cuando se pulse esa <<entrada>>.",
+      "s": 0,
+      "d": ""
+    },
+    "60a8898a-577a-4f8c-a0b3-69ae0d43f1cb_header": {
+      "v": 1,
+      "t": "Estímulo positivo",
+      "s": 0,
+      "d": ""
+    },
+    "60a8898a-577a-4f8c-a0b3-69ae0d43f1cb_paragraph": {
+      "v": 1,
+      "t": "Un <<estímulo positivo>> despliega un globo, aumenta la flotabilidad de una bomba de aire o hace girar una hélice hacia delante",
+      "s": 0,
+      "d": ""
+    },
+    "a286e7b5-bdb8-45f0-b943-b1ec09893f83_header": {
+      "v": 1,
+      "t": "Estímulo negativo",
+      "s": 0,
+      "d": ""
+    },
+    "a286e7b5-bdb8-45f0-b943-b1ec09893f83_paragraph": {
+      "v": 1,
+      "t": "Un <<estímulo negativo>> suelta un globo, reduce la flotabilidad de una bomba de aire o hace girar una hélice hacia atrás",
+      "s": 0,
+      "d": ""
+    },
+    "165cd058-881a-4731-95d6-ea2e1e52715e_header": {
+      "v": 1,
+      "t": "Estímulo analógico variable",
+      "s": 0,
+      "d": ""
+    },
+    "496510fd-1a92-45c2-acd4-23f2757f122e_header": {
+      "v": 1,
+      "t": "Estímulo analógico variable",
+      "s": 0,
+      "d": ""
+    },
+    "496510fd-1a92-45c2-acd4-23f2757f122e_paragraph": {
+      "v": 1,
+      "t": "Se puede conseguir un <<estímulo analógico variable>> usando un componente <<mantenedor de propulsión>> con un <<controlador complejo>>. Esto permite, por ejemplo, que los reactores de la parte inferior de una nave espacial aumenten y reduzcan el empuje poco a poco para mantener la altitud",
+      "s": 0,
+      "d": ""
+    },
+    "016f9349-9d7b-4d8e-a3c5-0f7c13721dff_header": {
+      "v": 1,
+      "t": "Propulsión principal, secundaria y terciaria",
+      "s": 0,
+      "d": ""
+    },
+    "016f9349-9d7b-4d8e-a3c5-0f7c13721dff_paragraph": {
+      "v": 1,
+      "t": "El <<estímulo analógico variable>> se consigue conectando los <<componentes controlables>> a la <<entrada>> de la propulsión <<principal>>, <<secundaria>> o <<terciaria>>. Estas propulsiones pueden variar de forma continua entre -5 y 5.",
+      "s": 0,
+      "d": ""
+    },
+    "cc0951f2-1f62-4115-81b7-1a0b531180eb_header": {
+      "v": 1,
+      "t": "Cambiar la propulsión principal, secundaria y terciaria",
+      "s": 0,
+      "d": ""
+    },
+    "cc0951f2-1f62-4115-81b7-1a0b531180eb_paragraph": {
+      "v": 1,
+      "t": "Las propulsiones <<principal>>, <<secundaria>> y <<terciaria>> se controlan con un <<mantenedor de propulsión>>. Cada <<mantenedor de propulsión>> puede configurarse para controlar una de las propulsiones. El <<mantenedor de propulsión>> usa las <<entradas>> del <<controlador complejo>> para variar la propulsión que controla.",
+      "s": 0,
+      "d": ""
+    },
+    "29408c95-478a-4e63-8da7-6e8f1e9ea636_header": {
+      "v": 1,
+      "t": "Ejemplo",
+      "s": 0,
+      "d": ""
+    },
+    "29408c95-478a-4e63-8da7-6e8f1e9ea636_paragraph": {
+      "v": 1,
+      "t": "Coloca un <<controlador complejo>>, un <<mantenedor de propulsión>> y un <<reactor>> orientado hacia arriba. Configura la <<entrada>> del <<mantenedor de propulsión>> con [Up Arrow] para el <<estímulo positivo>> y [Down Arrow] para el <<estímulo negativo>>. Configura el <<mantenedor de propulsión>> para que controle la <<propulsión principal>>. Ahora, pulsar [Up arrow] aumentará la <<propulsión principal>> gracias a un <<estímulo positivo>> al <<mantenedor de propulsión>>, y pulsar [Down Arrow] reducirá la <<propulsión principal>> gracias a un <<estímulo negativo>> al <<mantenedor de propulsión>>. Configura el <<reactor>> para que reciba un <<estímulo positivo>> de la <<propulsión principal>>. Ya tienes control <<analógico variable>> sobre el empuje del reactor orientado hacia arriba.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Sistemas",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Attribute_KeepDistance": {
+      "v": 1,
+      "t": "거리 유지",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KeepDistance_desc": {
+      "v": 1,
+      "t": "거리를 벌리며 싸우는 행동에 사용하는 기본 루틴입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CombatDistance": {
+      "v": 2,
+      "t": "전투 거리: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CombatDistance_tip": {
+      "v": 1,
+      "t": "표적으로부터 이 거리를 유지하려고 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekHillCover": {
+      "v": 1,
+      "t": "언덕 뒤에 엄폐",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekHillCover_tip": {
+      "v": 1,
+      "t": "목표의 직사 사격을 막아 주는 가까운 언덕 뒤에 멈춰 서서 언덕 너머로 사격합니다.\n\n언덕 너머로 쏠 수 있는 무장이 필요합니다. 유도 미사일이나 포탄을 충분히 높이 쏘아 올릴 수 있는 포입니다. 그런 무장이 없거나 범위 안에 언덕이 없으면 평소대로 싸웁니다. 기본값은 꺼짐입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HillCoverSearchRadius": {
+      "v": 1,
+      "t": "최대 {0}m 거리에서 엄폐물 탐색",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HillCoverSearchRadius_tip": {
+      "v": 1,
+      "t": "엄폐하기 위해 기체가 이동하는 최대 거리입니다. 넓게 탐색할수록 살펴보는 위치 사이의 간격이 넓어집니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NoHillCover": {
+      "v": 1,
+      "t": "{0}m 이내에 엄폐하고 너머로 사격할 수 있는 언덕이 없음",
+      "s": 0,
+      "d": ""
+    },
+    "Message_LookingForHillCover": {
+      "v": 1,
+      "t": "엄폐할 언덕을 찾는 중",
+      "s": 0,
+      "d": ""
+    },
+    "Message_MovingToHillCover": {
+      "v": 1,
+      "t": "언덕 뒤에 엄폐하기 위해 {0}m 이동 중",
+      "s": 0,
+      "d": ""
+    },
+    "Message_HoldingHillCover": {
+      "v": 1,
+      "t": "언덕 뒤에 엄폐 중",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekFiringPosition": {
+      "v": 1,
+      "t": "지형을 피해 사격하도록 이동",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekFiringPosition_tip": {
+      "v": 1,
+      "t": "언덕 같은 지형이 무장 사격 대부분을 막으면 전투 거리에서 기다리지 않고 사선이 확보된 가장 가까운 곳으로 이동합니다. 그곳에서도 사격이 막히면 다른 곳을 시도합니다.\n\n육상이나 수상에서 싸우는 기체용입니다. 기본값은 꺼짐입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BlockedSecondsBeforeMoving": {
+      "v": 1,
+      "t": "{0}s 동안 막히면 이동",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BlockedSecondsBeforeMoving_tip": {
+      "v": 1,
+      "t": "기체가 이동하기 전에 무장이 지형에 끊김 없이 막혀 있어야 하는 시간입니다. 너무 짧으면 거친 지형이 사격을 막을 때마다 기체가 이리저리 움직입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FiringPositionSearchRadius": {
+      "v": 1,
+      "t": "최대 {0}m 거리에서 사격 위치 탐색",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FiringPositionSearchRadius_tip": {
+      "v": 1,
+      "t": "사선을 확보하기 위해 기체가 이동하는 최대 거리입니다. 항상 조건에 맞는 가장 가까운 위치를 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NoFiringPosition": {
+      "v": 1,
+      "t": "지형이 사격을 막고 있으며 {0}m 이내에 사선이 확보된 곳이 없음",
+      "s": 0,
+      "d": ""
+    },
+    "Message_MovingToFiringPosition": {
+      "v": 1,
+      "t": "지형이 사격을 막고 있음. 사격 위치로 {0}m 이동 중",
+      "s": 0,
+      "d": ""
+    },
+    "Message_HoldingFiringPosition": {
+      "v": 1,
+      "t": "사선이 확보된 사격 위치 유지 중",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

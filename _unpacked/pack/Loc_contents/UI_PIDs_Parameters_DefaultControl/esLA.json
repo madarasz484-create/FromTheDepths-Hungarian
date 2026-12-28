@@ -1,0 +1,17 @@
+{
+  "Items": {
+    "Attribute_ResponseWidth": {
+      "v": 1,
+      "t": "Anchura de respuesta {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ResponseWidth_tip": {
+      "v": 1,
+      "t": "Con 0, el controlador devuelve 1 si la consigna está por encima de la variable de proceso y -1 si está por debajo. Si ajustas la anchura de respuesta a 5, el controlador devolverá 1 cuando la variable de proceso esté 5 puntos por debajo de la consigna y -1 cuando esté 5 puntos por encima, e interpolará linealmente para que la salida sea 0 cuando la variable de proceso coincida con la consigna. Esto suaviza un poco el sistema de control.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

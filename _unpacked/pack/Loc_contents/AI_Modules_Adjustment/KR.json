@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "Attribute_AltitudeAboveLand": {
+      "v": 1,
+      "t": "지면 기준 최저 고도 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveLand_tip": {
+      "v": 2,
+      "t": "지면 위에서 유지할 최저 고도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater": {
+      "v": 1,
+      "t": "수면 기준 최저 고도 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater_tip": {
+      "v": 2,
+      "t": "수면에서 유지할 최저 고도를 설정합니다. 음수로 설정하면 수중 이동이 가능합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max": {
+      "v": 1,
+      "t": "최대 고도 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max_tip": {
+      "v": 1,
+      "t": "해수면을 기준으로 상승할 수 있는 최고 고도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired": {
+      "v": 1,
+      "t": "최소 요구 수심 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired_tip": {
+      "v": 1,
+      "t": "음수로 설정하면 해안까지 이동할 수 있습니다(-2 = 높이 2m인 해안).",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired": {
+      "v": 1,
+      "t": "최소 지면 높이 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired_tip": {
+      "v": 1,
+      "t": "경로 탐색에 필요한 지면의 최소 높이입니다. -2로 설정하면 수심 2m인 물도 통과 경로로 탐색할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse": {
+      "v": 1,
+      "t": "후진 허용",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse_tip": {
+      "v": 1,
+      "t": "기체가 후진할 수 없다면 이 옵션을 해제하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding": {
+      "v": 1,
+      "t": "풍상 경로 탐색 허용",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding_tip": {
+      "v": 1,
+      "t": "범선은 풍상 방향으로 항해하기 어려운 경우가 많습니다. 기체가 돛 추진에 크게 의존한다면 이 옵션을 해제하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle": {
+      "v": 1,
+      "t": "선회 원 크기 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle_tip": {
+      "v": 3,
+      "t": "이 기체가 실제로 선회할 수 있는 가장 작은 선회 원입니다. 경로 탐색은 이 값을 기준으로 경로를 계획합니다.\n\n값을 작게 설정해도 기체가 더 빨리 선회하지는 않습니다. 돌 수 없는 모서리가 있는 경로를 받게 될 뿐이며, 보통 <<제어 불능>> 경고로 나타납니다. 대형 선박에 이 경고가 계속 뜬다면 먼저 이 값을 높여 보세요. 선박 이동과 육상 이동에는 기체가 실제로 선회한 원이 표시됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime": {
+      "v": 1,
+      "t": "지형 높이 예측 시간 {0}초",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime_tip": {
+      "v": 1,
+      "t": "미래 지형 고도를 추산하는 데 사용할 시간입니다. 예를 들어 2초로 설정하면 2초 뒤 기체 아래의 지형 고도를 조사하고, 이를 사용해 웨이포인트 고도를 조정하여 지형 충돌을 피합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimited": {
+      "v": 1,
+      "t": "웨이포인트의 고도는 <<{0}m로 제한>>됩니다. 이어서 <<지면에서 최소 {1}m 위>>가 되도록 조정되고, 마지막으로 <<파도 높이보다 {2}m {3}>>가 되도록 조정됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Above": {
+      "v": 1,
+      "t": "위",
+      "s": 0,
+      "d": ""
+    },
+    "String_Below": {
+      "v": 1,
+      "t": "아래",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConverted": {
+      "v": 1,
+      "t": "<<표면 경로 탐색을 위해 웨이포인트를 해수면/지형 높이로 변환합니다>>. 이어서 고도를 <<{0}m로 제한>>하고, <<지면에서 최소 {1}m 위>>가 되도록 조정한 뒤, 마지막으로 <<파도 높이보다 {2}m {3}>>가 되도록 조정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TurningCircle": {
+      "v": 1,
+      "t": "기체의 선회 원 크기는 {0}m입니다. 경로 탐색 격자 크기는 {1}m이며, 전체 해상도 격자에서는 {2}칸의 간격에 해당합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLand": {
+      "v": 1,
+      "t": "전차는 수면보다 {0}m 이상 높은 지상에 머뭅니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLandAndShallowWater": {
+      "v": 1,
+      "t": "전차는 지상과 <<수심 {0}m 이내의 수역>>을 이동할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_StayOnWater": {
+      "v": 1,
+      "t": "수상함은 수심이 {0}m 이상인 수역에 머뭅니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ShipStayOnWaterAndShallowLand": {
+      "v": 1,
+      "t": "수상함은 수면과 <<수면 기준 높이가 {0}m 이하인 지상>>을 따라 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_xzAdjustedSea": {
+      "v": 1,
+      "t": "충돌 회피(방위)",
+      "s": 0,
+      "d": ""
+    },
+    "String_seaSurfacePathfinding": {
+      "v": 1,
+      "t": "해상 경로 탐색",
+      "s": 0,
+      "d": ""
+    },
+    "String_colissionAdjusted": {
+      "v": 1,
+      "t": "충돌 회피(수직)",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedSea": {
+      "v": 1,
+      "t": "고도 조정",
+      "s": 0,
+      "d": ""
+    },
+    "String_xZAdjustedLand": {
+      "v": 1,
+      "t": "충돌 회피(방위)",
+      "s": 0,
+      "d": ""
+    },
+    "String_landSurfacePathfinding": {
+      "v": 1,
+      "t": "지상 경로 탐색",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAdjustedLand": {
+      "v": 1,
+      "t": "충돌 회피(수직)",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedLand": {
+      "v": 1,
+      "t": "고도 조정",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAvoidanceXz": {
+      "v": 1,
+      "t": "충돌 회피(방위)",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin": {
+      "v": 1,
+      "t": "웨이포인트를 {0}m 이내로 이동",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin2": {
+      "v": 1,
+      "t": "웨이포인트를 {0}m 이내로 이동",
+      "s": 0,
+      "d": ""
+    },
+    "String_caVertical": {
+      "v": 1,
+      "t": "충돌 회피(수직)",
+      "s": 0,
+      "d": ""
+    },
+    "String_caAltAdj": {
+      "v": 1,
+      "t": "고도 조정",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "고도 충돌 예측 시간 {0}초",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "이 시간 안에 충돌이 예상되면 고도 변경 회피 루틴을 실행합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "방위 충돌 예측 시간 {0}초",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "이 시간 안에 충돌이 예상되면 방위 변경 회피 루틴을 실행합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel": {
+      "v": 1,
+      "t": "평균 해수면 기준으로 측정",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel_tip": {
+      "v": 2,
+      "t": "수면 기준 최저 고도를 기체 아래의 파도 대신 평균 해수면에서 측정하므로, 낮고 빠르게 비행할 때 파도 때문에 호버 제어기가 불안정해지지 않습니다. 최저 고도는 파도를 넘을 만큼 충분히 높게 설정하세요. 기본값은 켜짐입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimitedMeanSea": {
+      "v": 1,
+      "t": "웨이포인트의 고도는 <<{0}m로 제한>>됩니다. 그다음 <<지면에서 최소 {1}m 위>>가 되도록 조정되고, 마지막으로 <<평균 해수면 {3} {2}m>>가 되도록 조정됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConvertedMeanSea": {
+      "v": 1,
+      "t": "<<지표면 경로 탐색으로 인해 웨이포인트가 바다/지형 높이로 변환됩니다>>. 그다음 웨이포인트의 고도는 <<{0}m로 제한>>됩니다. 이어서 <<지면에서 최소 {1}m 위>>가 되도록 조정되고, 마지막으로 <<평균 해수면 {3} {2}m>>가 되도록 조정됩니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

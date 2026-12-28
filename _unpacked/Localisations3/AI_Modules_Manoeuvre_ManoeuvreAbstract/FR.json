@@ -1,0 +1,167 @@
+{
+  "Items": {
+    "Attribute_UseVelocity": {
+      "v": 1,
+      "t": "Utiliser la vitesse au lieu de l'avant",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseVelocity_tip": {
+      "v": 2,
+      "t": "Faut-il manœuvrer selon le vecteur vitesse de la plateforme plutôt que selon son vecteur avant ? Cela aide souvent à empêcher un avion de tomber à l'eau. Ne s'active qu'au-dessus de 10 m/s.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WanderDistance": {
+      "v": 1,
+      "t": "Distance d'errance {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WanderDistance_tip": {
+      "v": 2,
+      "t": "Hors combat et au repos autour d'un point de passage atteint, jusqu'où s'en éloigner (ou tourner autour, dans le cas d'Avion 2.0) avant de faire demi-tour pour le viser à nouveau ? Il est utile de régler cette valeur haut pour les avions afin qu'ils ne tournent pas en spirale sans fin.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrderCompleteDistance": {
+      "v": 1,
+      "t": "Distance d'ordre accompli {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrderCompleteDistance_tip": {
+      "v": 1,
+      "t": "Distance entre nous et notre point de passage à laquelle il est considéré comme atteint, pour passer au suivant",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch": {
+      "v": 2,
+      "t": "Tangage max. pour le contrôle d'altitude : {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch_tip": {
+      "v": 1,
+      "t": "Tangage utilisable pour contrôler l'altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnsAboveAngle": {
+      "v": 2,
+      "t": "Virages inclinés au-delà de l'angle : {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnsAboveAngle_tip": {
+      "v": 1,
+      "t": "Utilise des virages inclinés quand le virage est plus serré que cet angle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRoll": {
+      "v": 2,
+      "t": "Roulis max. pour les virages inclinés : {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRoll_tip": {
+      "v": 1,
+      "t": "Roulis maximal utilisé lors des virages inclinés",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Forward/BackwardsMovement": {
+      "v": 3,
+      "t": "Tangage max. pour le mouvement avant/arrière : +/-{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Forward/BackwardsMovement_tip": {
+      "v": 2,
+      "t": "Amplitude de tangage maximale pour aider au mouvement avant/arrière. En marche arrière, le tangage opposé est utilisé.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Left/RightMovement": {
+      "v": 3,
+      "t": "Roulis pour le mouvement gauche/droite : +/-{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Left/RightMovement_tip": {
+      "v": 1,
+      "t": "Amplitude de roulis maximale pour aider au mouvement latéral",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnGradualRollIncrease": {
+      "v": 2,
+      "t": "Augmentation progressive du roulis en virage incliné sur : {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnGradualRollIncrease_tip": {
+      "v": 1,
+      "t": "L'angle de roulis en virage incliné passe de 0° à l'angle minimal jusqu'au maximum à l'angle minimal + cet angle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchType": {
+      "v": 2,
+      "t": "Type de tangage {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollControlModuleNotUsed": {
+      "v": 1,
+      "t": "Module de contrôle du roulis inutilisé",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchControlModuleNotUsed": {
+      "v": 1,
+      "t": "Module de contrôle du tangage inutilisé",
+      "s": 0,
+      "d": ""
+    },
+    "String_YawControlModuleNotUsed": {
+      "v": 1,
+      "t": "Module de contrôle du lacet inutilisé",
+      "s": 0,
+      "d": ""
+    },
+    "String_Forward/BackControlModuleNotUsed": {
+      "v": 1,
+      "t": "Module de contrôle avant/arrière inutilisé",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeControlModuleNotUsed": {
+      "v": 1,
+      "t": "Module de contrôle de la translation inutilisé",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverControlModuleNotUsed": {
+      "v": 1,
+      "t": "Module de contrôle de la sustentation inutilisé",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnorePitchLock": {
+      "v": 1,
+      "t": "Ignorer le tangage demandé par le comportement",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnorePitchLock_tip": {
+      "v": 1,
+      "t": "Certains comportements tentent de nous imposer un angle de tangage. Activez cette option pour ignorer ces ordres. Utile pour les hélicoptères qui doivent s'incliner pour se déplacer.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

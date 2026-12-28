@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "Tillåt svävning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "Använd utrustning som lyssnar på ”svävningsaxeln”, som ubåtsbarlast eller svävarlyft, för att hålla djup eller höjd. Ställ in önskad höjd på fliken Justeringar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdealPitch": {
+      "v": 1,
+      "t": "Ideal trimvinkel {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdealPitch_tip": {
+      "v": 1,
+      "t": "Tippningsvinkeln som ska hållas. Med ”använd tippningsreglage” på används tippningsaxeln för att nå den. Med det av minskar fartyget gaspådraget när det tippar förbi den här vinkeln.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Gå igen {0}m bortom det",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Hur långt förbi avståndet för att ligga still fartyget kan driva innan det rör sig igen. Marginalen hindrar det från att starta och stanna om och om igen vid gränsen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Ship": {
+      "v": 1,
+      "t": "Fartygsrörelse",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Ship_desc": {
+      "v": 1,
+      "t": "För farkoster på eller under vattnet. Saktar in när den närmar sig sin sista vägpunkt så att den stannar där i stället för att köra förbi.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast": {
+      "v": 1,
+      "t": "Sakta in under de sista {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast_tip": {
+      "v": 1,
+      "t": "Hur långt från den sista vägpunkten fartyget börjar sakta in. Målhastigheten sjunker ju närmare det kommer och når noll vid avståndet för att ligga still.\n\nÖka det här om fartyget ändå kör förbi. Snabba eller tunga fartyg behöver mer utrymme. Ställ på 0 för att köra med full effekt hela vägen in.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Ligg still inom {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "Hur nära den sista vägpunkten som räknas som framme. Fartyget siktar på att ha stannat när det kommer så här nära, så var generös med stora fartyg.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePitchControls": {
+      "v": 1,
+      "t": "Använd tippningsreglage",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePitchControls_tip": {
+      "v": 1,
+      "t": "Använd utrustning på ”tippningsaxeln”, som dykroder eller dysor, för att hålla trimvinkeln. När det är av avgör vinkeln bara när gaspådraget ska minskas.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "Om vi kan <<stå still utan att krascha>> behöver vi inte {0} (det slösar bränsle).",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "<<svävningskontroll>> behövs för {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReverseHelpsTheRunIn": {
+      "v": 1,
+      "t": "Inbromsning mot en vägpunkt använder <<backa>> för att bromsa. Utan det kan fartyget bara glida till stopp, så höj {0} för att ge det mer utrymme.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SpotIsNeeded": {
+      "v": 1,
+      "t": "<<svänga på stället>> behövs för att {0} ska kunna styra girningen medan fartyget ligger still.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Astern": {
+      "v": 1,
+      "t": "Order att backa - går akterut",
+      "s": 0,
+      "d": ""
+    },
+    "Message_HoldingStation": {
+      "v": 1,
+      "t": "Ligger still vid vägpunkten",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RunningIn": {
+      "v": 1,
+      "t": "Saktar in: siktar på {0}m/s vid {1}m kvar",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Används vid inbromsning mot den sista vägpunkten och när fartyget ligger still. Börvärdet är en hastighet i m/s som sjunker till noll vid avståndet för att ligga still, och styrvariabeln är vår hastighet framåt. Längre ut ställs gaspådraget in direkt.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverUsage": {
+      "v": 1,
+      "t": "Används bara när ”tillåt svävning” är ikryssat. Börvärdet är vägpunktens höjd (inställd på fliken Justeringar) och styrvariabeln är vår höjd. Ett falskt börvärde håller i stället en fast höjd över havsytan.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 1,
+      "t": "När ”använd tippningsreglage” är ikryssat driver tippningsregulatorn tippningsaxeln för att hålla trimvinkeln. Annars avgör tippningen bara hur mycket gaspådraget minskas.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SettingOff": {
+      "v": 1,
+      "t": "Ger sig av: {0}m kvar och ingen fart än",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

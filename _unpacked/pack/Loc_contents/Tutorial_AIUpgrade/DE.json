@@ -1,0 +1,257 @@
+{
+  "Items": {
+    "Info_Goal": {
+      "v": 1,
+      "t": "In diesem Tutorial erfährst du, wie du ein Fahrzeug mit KI-Komponenten ausrüsten kannst, die dessen Bewegung und Waffen steuern.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_FellOff": {
+      "v": 1,
+      "t": "<color=red>Sieht aus, als wärst du von Bord gefallen, also habe ich dich zurück in deinen Sitz teleportiert!</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Completed": {
+      "v": 1,
+      "t": "Gut gemacht! Dieses Tutorial ist abgeschlossen! In deinem nächsten Tutorial werden wir lernen, wie du deine KI kommandieren und steuern kannst.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_KillNessie_Completed": {
+      "v": 1,
+      "t": "Gut gemacht!",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_KillNessie": {
+      "v": 1,
+      "t": "Zerstöre die <<Nessie>>!",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_ReleaseControl_Completed": {
+      "v": 1,
+      "t": "Gut gemacht, du hast nicht länger die Kontrolle über Waffen in deiner Nähe.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_ReleaseControl": {
+      "v": 3,
+      "t": "Gib die Kontrolle über Waffen in der Nähe auf. Benutze <<mouse wheel>> oder <<{0}>> und <<{1}>> um \"KI\" auszuwählen.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ReleaseControl": {
+      "v": 1,
+      "t": "... aber warte! Wir müssen die Kontrolle über die Waffen aufgeben, damit wir sicher sind, dass die KI sie alle kontrollieren wird. Stelle sicher, dass 'KI' unten links ausgewählt ist. Die entsprechende Option wird jetzt im HUD hervorgehoben, du findest sie in der unteren linken Ecke deines Bildschirms.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GoodThing": {
+      "v": 1,
+      "t": "Gut, dass wir unsere KI integriert haben! Lehn dich zurück und hoffe aufs Beste!",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Pirates": {
+      "v": 1,
+      "t": "Verflixt! Die Deepwater Guard ist zurück!",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OhNo": {
+      "v": 1,
+      "t": "Oh nein... was rieche ich da?",
+      "s": 0,
+      "d": ""
+    },
+    "Info_BuildCompleted": {
+      "v": 1,
+      "t": "Der Bau ist abgeschlossen! Unser Boot kann jetzt vollkommen selbstständig fahren und feuern.",
+      "s": 0,
+      "d": ""
+    },
+    "Set_BrainOf": {
+      "v": 1,
+      "t": "Das Gehirn des Systems",
+      "s": 0,
+      "d": ""
+    },
+    "Set_InASafePlaceOn": {
+      "v": 1,
+      "t": "Der KI-Mainframe steuert alle Teile, die wir dem System hinzufügen werden. Wird er zerstört, funktioniert die KI nicht mehr! Platziere ihn an einer sicheren Stelle deines Fahrzeugs.",
+      "s": 0,
+      "d": ""
+    },
+    "Set_AiCardSlot": {
+      "v": 1,
+      "t": "KI-Kartensteckplatz",
+      "s": 0,
+      "d": ""
+    },
+    "Set_BasicNavigationSetUpFirst": {
+      "v": 1,
+      "t": "Da wir zuerst eine einfache Navigation einrichten wollen, fügen wir einen KI-Kartensteckplatz hinzu, damit wir die einfache KI einsetzen können. KI-Kartensteckplätze werden auch für andere KI-Karten wie Zielpriorisierung und Zielpunktauswahl benötigt.",
+      "s": 0,
+      "d": ""
+    },
+    "Set_BasicAiCard": {
+      "v": 1,
+      "t": "Einfache KI-Karte",
+      "s": 0,
+      "d": ""
+    },
+    "Set_ConfigureAisIn": {
+      "v": 1,
+      "t": "Normalerweise kannst du KIs im Mainframe selbst einstellen, aber in diesem Tutorial nutzen wir die einfache KI-Karte \"Kreisende Schiffs-KI\", damit das Boot um sein Ziel navigieren kann. Es ist eine einfache \"Plug-and-Play\"-Karte, die für deine ersten Designs nützlich ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Set_Time": {
+      "v": 1,
+      "t": "Zeit für Waffen!",
+      "s": 0,
+      "d": ""
+    },
+    "Set_WeaponsAutomatedLocalWeaponControllers": {
+      "v": 1,
+      "t": "Da das Schiff jetzt ein einfaches Verhalten hat, automatisieren wir die Waffen! Dafür werden Lokale Waffencontroller benötigt, die sowohl Turmblöcke als auch Hauptwaffenblöcke steuern. Fügen wir einen neben dem Geschützturm und einen vor der Raketen-Steuereinheit hinzu, damit die KI beide übernimmt.",
+      "s": 0,
+      "d": ""
+    },
+    "Set_AiConnectors": {
+      "v": 1,
+      "t": "KI-Verbinder",
+      "s": 0,
+      "d": ""
+    },
+    "Set_ConnectALocalWeaponController": {
+      "v": 1,
+      "t": "Es gibt zwei Wege, einen Lokalen Waffencontroller mit dem KI-Mainframe zu verbinden. Der erste ist eine Kabelverbindung über KI-Verbinder zum Mainframe. Das ist vor allem für Verbindungen auf kurze Distanz nützlich.",
+      "s": 0,
+      "d": ""
+    },
+    "Set_Transmission": {
+      "v": 1,
+      "t": "Übertragung!",
+      "s": 0,
+      "d": ""
+    },
+    "Set_RequiresAWirelessTransmitterConnected": {
+      "v": 1,
+      "t": "Der andere Weg ist die Funkübertragung. Dafür braucht es einen Funksender am KI-Mainframe und einen Funkempfänger am Lokalen Waffencontroller. Wir platzieren zuerst den Sender an der KI.",
+      "s": 0,
+      "d": ""
+    },
+    "Set_TransmissionContinued": {
+      "v": 1,
+      "t": "Übertragung! (Fortsetzung)",
+      "s": 0,
+      "d": ""
+    },
+    "Set_OnlyACoupleOfParts": {
+      "v": 1,
+      "t": "Jetzt platzieren wir einen Funkempfänger am Lokalen Waffencontroller. Funkübertragung ist der effektivste Weg, Lokale Waffencontroller mit dem KI-Mainframe zu verbinden, da sie überall am Fahrzeug mit nur wenigen Teilen möglich ist!",
+      "s": 0,
+      "d": ""
+    },
+    "Set_ABat": {
+      "v": 1,
+      "t": "Blind wie ein Maulwurf",
+      "s": 0,
+      "d": ""
+    },
+    "Set_FourOnTopOf": {
+      "v": 1,
+      "t": "Die Waffen sind jetzt eingerichtet, können aber noch nicht gut zielen, also müssen wir die Erfassung einrichten. Fügen wir weitere KI-Verbinder hinzu: vier oben auf dem Schiff, einen unten und einen auf dem Geschützturm.",
+      "s": 0,
+      "d": ""
+    },
+    "Set_ABatContinued": {
+      "v": 1,
+      "t": "Blind wie ein Maulwurf (Fortsetzung)",
+      "s": 0,
+      "d": ""
+    },
+    "Set_AWirelessReceiverThese": {
+      "v": 1,
+      "t": "Jetzt fügen wir den KI-Verbindern einige Funkempfänger hinzu. Genau wie beim Lokalen Waffencontroller mit Funkempfänger verbinden diese die Teile mit dem KI-Mainframe.",
+      "s": 0,
+      "d": ""
+    },
+    "Set_VisualSense": {
+      "v": 1,
+      "t": "Sehsinn",
+      "s": 0,
+      "d": ""
+    },
+    "Set_Basic360DegreeCameras": {
+      "v": 1,
+      "t": "Als Nächstes fügen wir einige einfache 360-Grad-Kameras hinzu. Farbkameras sehen fast alles über Wasser problemlos, schätzen Entfernungen aber recht schlecht. Sie dienen als unsere wichtigsten \"Augen\" für die weitere Erfassung, die wir hinzufügen.",
+      "s": 0,
+      "d": ""
+    },
+    "Set_ComputerOverload": {
+      "v": 1,
+      "t": "Computerüberlastung",
+      "s": 0,
+      "d": ""
+    },
+    "Set_MainframesProcessingPower": {
+      "v": 1,
+      "t": "Die Kameras übersteigen die Rechenleistung des Mainframes, daher funktionieren sie schlechter. Fügen wir den mit dem Mainframe verbundenen KI-Verbindern einige Allzweck-Prozessorkarten hinzu, um die zusätzliche Erfassung zu unterstützen.",
+      "s": 0,
+      "d": ""
+    },
+    "Set_LaserTracker": {
+      "v": 1,
+      "t": "Laser-Zielverfolger",
+      "s": 0,
+      "d": ""
+    },
+    "Set_UseALaserTracker": {
+      "v": 1,
+      "t": "Um das Problem der schlechten Entfernungsschätzung zu lösen, können wir einen Laser-Zielverfolger nutzen. Er verfolgt ein bereits erfasstes Ziel und liefert genaue Entfernungsschätzungen, wodurch die Kanone genauer feuern kann.",
+      "s": 0,
+      "d": ""
+    },
+    "Set_RadarGimbalTracker": {
+      "v": 1,
+      "t": "Kardanischer Radar-Zielverfolger",
+      "s": 0,
+      "d": ""
+    },
+    "Set_TargetIsCoveredInSmoke": {
+      "v": 1,
+      "t": "Für den Fall, dass der Laser-Zielverfolger zerstört wird oder das Ziel in Rauch gehüllt ist, fügen wir auch einen kardanischen Radar-Zielverfolger hinzu. Wie der Laser-Zielverfolger liefert er genaue Daten über ein Ziel, aber es muss in Reichweite des Radars sein.",
+      "s": 0,
+      "d": ""
+    },
+    "Set_Sonar": {
+      "v": 1,
+      "t": "Sonar",
+      "s": 0,
+      "d": ""
+    },
+    "Set_OurDetectionIsIneffective": {
+      "v": 1,
+      "t": "Im Moment ist unsere Erfassung gegen alles unter Wasser wie U-Boote wirkungslos. Das 360-Grad-Sonar löst das. Es liefert allein gute Schätzungen und braucht keine weitere Unterstützung. Es muss aber unter Wasser platziert werden.",
+      "s": 0,
+      "d": ""
+    },
+    "Set_Rangefinder": {
+      "v": 1,
+      "t": "Entfernungsmesser",
+      "s": 0,
+      "d": ""
+    },
+    "Set_FinallyLetsAddARangefinder": {
+      "v": 1,
+      "t": "Zum Schluss fügen wir dem Geschützturm einen Entfernungsmesser hinzu. Damit lässt sich die Entfernung zum Ziel recht genau schätzen, ohne Zielverfolger zu benötigen.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

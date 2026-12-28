@@ -1,0 +1,107 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "Schildgenerator",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_IonPipe": {
+      "v": 1,
+      "t": "Das \"Ionenrohr\" auf der Oberseite des Generators muss innerhalb der Ringfläche liegen, da sonst die Ringfläche nicht korrekt berechnet wird",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_BrokenShieldRing": {
+      "v": 1,
+      "t": "Gebrochene oder unvollständige Schildringe sorgen für keine Verstärkung",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_ShieldProjectorExists": {
+      "v": 1,
+      "t": "Schildprojektoren werden ausgeschaltet, wenn auf dem Fahrzeug ein Schildring existiert - sie können nicht gleichzeitig existieren.",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_ShieldBuffDepends": {
+      "v": 1,
+      "t": "Die Schildverstärkung hängt von dem Bereich ab, der im Schildring enthalten ist. Die Länge des Rings trägt zur Fläche bei.",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_ProjectileIsComing": {
+      "v": 2,
+      "t": "Trifft ein Projektil genau entlang einer dieser Achsen ein, wird seine AC vollständig über diese Achse verstärkt, andernfalls ergibt sich die Verstärkung aus einer gewichteten Kombination aller drei (je nach Richtung)",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_ShieldingIsSplit": {
+      "v": 1,
+      "t": "Die Schildstärke ist in drei Achsen unterteilt: vorwärts/rückwärts, rechts/links, oben/unten",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_ShieldingRingsContribute": {
+      "v": 1,
+      "t": "Schildringe tragen zur Panzerungsklasse von Blöcken gegen Projektile und Laser bei",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToEdit": {
+      "v": 1,
+      "t": "Drücke <<Q>>, um die Schildstärke dieses Rings zu bearbeiten",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Der Schildgenerator ist der Kernblock des Schildrings. Schildringe verstärken die Panzerungsklasse der Blöcke im Fahrzeug.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription_v2": {
+      "v": 1,
+      "t": "Der Kernblock eines Ringschilds. Strukturelle Blöcke zwischen zwei Rohren des Rings wandeln einen Teil jedes durchschlagenden Treffers in Einschlagsschaden um, der sich seitlich ausbreitet.",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_RingShedsPiercingHits": {
+      "v": 1,
+      "t": "Strukturelle Blöcke zwischen zwei Rohren des Rings wandeln bis zu {0}% jedes durchschlagenden Treffers aus jeder Richtung in Einschlagsschaden um, der sich seitlich ausbreitet. Das wirkt gegen Geschosse, Laser und Partikelkanonen.",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_ShedScalesWithDrive": {
+      "v": 1,
+      "t": "Der umgewandelte Anteil wächst mit dem Quadrat der Schildstärke, bei halber Stärke wird also nur ein Viertel umgewandelt. Er baut sich in etwa {0} Sekunden auf, nachdem der Ring Leistung erhält.",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_RingPower": {
+      "v": 1,
+      "t": "Bei voller Stärke verbraucht ein Ring {0} Leistung für jeden Quadratmeter, den er umschließt. Bei zu wenig Leistung wandelt er weniger um.",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_BrokenRingProtectsNothing": {
+      "v": 1,
+      "t": "Ein unterbrochener oder unvollständiger Ring schützt nichts.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AreaColour": {
+      "v": 1,
+      "t": "Ringfarbe",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AreaColour_tip": {
+      "v": 1,
+      "t": "Die Farbe der angezeigten Ringfläche",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

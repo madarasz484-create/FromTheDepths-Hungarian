@@ -1,0 +1,455 @@
+{
+  "Items": {
+    "Area_Pages": {
+      "v": 1,
+      "t": "Strony pomocy",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetFundamentals": {
+      "v": 1,
+      "t": "Podstawy planet, zapis i wczytywanie",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetFundamentals_Tip": {
+      "v": 1,
+      "t": "Dowiedz się, jak zapisywać i wczytywać planety. Zanim zaczniesz, musisz zrozumieć kilka podstawowych pojęć.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetCoreSettings": {
+      "v": 1,
+      "t": "Główne ustawienia planety",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetCoreSettings_Tip": {
+      "v": 1,
+      "t": "Dowiedz się o ustawieniach określających podstawy planety. Warto je dobrze ustawić, zanim stworzysz dużo zawartości dla swojej planety.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_InstanceFleets&Forces": {
+      "v": 1,
+      "t": "Floty i jednostki instancji",
+      "s": 0,
+      "d": ""
+    },
+    "Button_InstanceFleets&Forces_Tip": {
+      "v": 1,
+      "t": "Dowiedz się, jak określić floty i jednostki w instancji.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Back": {
+      "v": 1,
+      "t": "Wstecz",
+      "s": 0,
+      "d": ""
+    },
+    "Area_LoadingPlanets": {
+      "v": 1,
+      "t": "Zapisywanie i wczytywanie planet",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Identifiers": {
+      "v": 1,
+      "t": "Identyfikatory",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Filename": {
+      "v": 1,
+      "t": "Nazwa pliku",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Filename_Tip": {
+      "v": 1,
+      "t": "Tę samą planetę można zapisać pod wieloma różnymi nazwami plików. Pozwala to tworzyć własne kopie zapasowe lub system wersji.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Planet": {
+      "v": 1,
+      "t": "Nazwa planety",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Planet_Tip": {
+      "v": 1,
+      "t": "Planety mają atrybut <<Nazwa>> w swoim <<pliku nagłówkowym>>. NIE identyfikuje on jednoznacznie planety i możesz go dowolnie zmieniać. Nie musi być zgodny z <<nazwą pliku>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier": {
+      "v": 1,
+      "t": "Unikalny identyfikator – i do czego służy.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2": {
+      "v": 1,
+      "t": "Unikalny identyfikator",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2_Tip": {
+      "v": 1,
+      "t": "<<Plik nagłówkowy>> zawiera <<GUID>> (unikalny kod), którego <<FtD>> używa do rozpoznawania widocznych <<planet>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Sharing": {
+      "v": 1,
+      "t": "Wspólny identyfikator",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Sharing_Tip": {
+      "v": 1,
+      "t": "Jeśli Neter1.planet i Neter2.planet mają ten sam <<unikalny identyfikator>>, będą współdzielić ten sam obiekt <<InstancePersistentStorage>> oraz tę samą pulę zapisów gry. Oznacza to, że możesz zapisać grę rozpoczętą w Neter1 i wczytać ją w Neter2. Oznacza to też, że postęp w misjach w Neter1 jest wspólny z Neter2. Jest to w pełni w porządku, jeśli Neter1 jest po prostu kopią zapasową lub wcześniejszym stanem Neter2.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_ChangingIdentifier": {
+      "v": 1,
+      "t": "Zmiana identyfikatora",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_ChangingIdentifier_Tip": {
+      "v": 1,
+      "t": "Jeśli na bazie Neter2.planet tworzysz HistoricalBattlesOfThe19thCentry.planet, najpewniej NIE chcesz zachować tego samego <<unikalnego identyfikatora>>. W Ustawienia->Edytuj jest przycisk do tworzenia nowego unikalnego identyfikatora. Planeta utworzy wtedy nowy <<InstancePersistenceStoreage>> i będzie zapisywać oraz wczytywać stany kampanii z innego katalogu.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier": {
+      "v": 1,
+      "t": "Unikalny identyfikator wersji – i do czego służy.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier2": {
+      "v": 1,
+      "t": "Unikalny identyfikator wersji",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier2_Tip": {
+      "v": 1,
+      "t": "<<Plik nagłówkowy>> zawiera drugi <<GUID>> (unikalny kod), którego <<FtD>> używa do rozpoznawania wersji widocznych <<planet>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_VersionIdentifier": {
+      "v": 1,
+      "t": "Zapisywanie i identyfikator wersji",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_VersionIdentifier_Tip": {
+      "v": 1,
+      "t": "Przy każdym zapisie planety, nawet bez zmian, <<GUID>> wersji się zmienia. W grze wieloosobowej z własnymi planetami wszyscy gracze muszą korzystać z planet o tym samym identyfikatorze GUID i tym samym identyfikatorze wersji GUID.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FileStructureOf": {
+      "v": 1,
+      "t": "Struktura plików zapisanej planety",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_HeaderFile": {
+      "v": 1,
+      "t": "Plik nagłówkowy",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_HeaderFile_Tip": {
+      "v": 1,
+      "t": "Ma nazwę <<NazwaPliku>>.planet. Gra szuka tych plików podczas przeglądania zainstalowanych planet. Zawiera proste informacje o planecie, które można wczytać i wyświetlić w przeglądarce planet.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldFile": {
+      "v": 1,
+      "t": "Plik świata",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldFile_Tip": {
+      "v": 1,
+      "t": "Ma nazwę <<NazwaPliku>>.world. Zawiera teren, fazy, pogodę, obszary i ustawienia fizyki",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FactionFile": {
+      "v": 1,
+      "t": "Plik frakcji",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FactionFile_Tip": {
+      "v": 1,
+      "t": "Ma nazwę <<NazwaPliku>>.faction. Zawiera informacje o frakcjach na planecie: projekty, floty specjalne, floty ogólne, grafiki, kolory, opisy itp.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_CampaignFile": {
+      "v": 1,
+      "t": "Plik kampanii",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_CampaignFile_Tip": {
+      "v": 1,
+      "t": "Ma nazwę <<NazwaPliku>>.campaign. Zawiera <<specyfikację instancji>> kampanii",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_MissionFile": {
+      "v": 1,
+      "t": "Plik misji",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_MissionFile_Tip": {
+      "v": 1,
+      "t": "Ma nazwę <<NazwaPliku>>.mission. Zawiera <<specyfikacje instancji>> misji",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DesignerFile": {
+      "v": 1,
+      "t": "Plik trybu projektanta",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DesignerFile_Tip": {
+      "v": 1,
+      "t": "Ma nazwę <<NazwaPliku>>.designer. Zawiera <<specyfikacje instancji>> trybu projektanta",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification": {
+      "v": 1,
+      "t": "Planeta, specyfikacja instancji i instancja",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Planet": {
+      "v": 1,
+      "t": "Planeta",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Planet_Tip": {
+      "v": 1,
+      "t": "Przechowuje informacje niezależne od trybu gry. Pogoda, fazy, obszary mapy, tereny, fizyka itp. są zapisane w planecie tylko raz.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification2": {
+      "v": 1,
+      "t": "Specyfikacja instancji",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification2_Tip": {
+      "v": 1,
+      "t": "Kampanie, misje, światy trybu projektanta i mapy gry wieloosobowej są określone w specyfikacjach instancji, które są w dużej mierze identyczne. Zmienia się je w edytorze, ale nigdy podczas rozgrywki.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Instance": {
+      "v": 1,
+      "t": "Instancja",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Instance_Tip": {
+      "v": 1,
+      "t": "Kampanie, misje, światy trybu projektanta i mapy gry wieloosobowej działają na pełnej kopii wybranej specyfikacji instancji. Kopia przeznaczona do modyfikacji nazywa się instancją. W kampanii możesz zapisywać instancję na dysk i ją wczytywać.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_CoreSettings": {
+      "v": 1,
+      "t": "Główne ustawienia",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FtdWorldWorks": {
+      "v": 1,
+      "t": "Jak działa świat FtD",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSections": {
+      "v": 1,
+      "t": "Sektory",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSections_Tip": {
+      "v": 1,
+      "t": "Sektory zawierają siatki n na n <<sekcji terenu>>. Sektory to obiekty przejmowane przez frakcje, należące do określonych <<obszarów mapy>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainSections": {
+      "v": 1,
+      "t": "Sekcje terenu",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainSections_Tip": {
+      "v": 1,
+      "t": "Sekcje terenu określają mapę wysokości i biom świata.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldDimensions": {
+      "v": 1,
+      "t": "Wymiary świata",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSectionCount": {
+      "v": 1,
+      "t": "Liczba sektorów mapy",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSectionCount_Tip": {
+      "v": 1,
+      "t": "Liczba sektorów mapy na wschód i na północ określa nie tylko wielkość planety, ale też liczbę odrębnych sektorów mapy, które można przypisać różnym obszarom lub frakcjom. Domyślnie 15.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainsPerBoardSection": {
+      "v": 1,
+      "t": "Tereny na sektor",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainsPerBoardSection_Tip": {
+      "v": 1,
+      "t": "Zwykle wzdłuż każdego boku sektora mapy jest 5 terenów o boku 1024 metrów (łącznie 25 terenów). Sektor mapy ma więc zwykle około 5 km.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary": {
+      "v": 1,
+      "t": "Nazwa, opis, identyfikator",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Name": {
+      "v": 1,
+      "t": "Nazwa",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Name_Tip": {
+      "v": 1,
+      "t": "Nadaj nazwę swojej planecie. Nie musi jej jednoznacznie identyfikować i jej zmiana nie ma znaczenia.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary2": {
+      "v": 1,
+      "t": "Opis",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary2_Tip": {
+      "v": 1,
+      "t": "Dodaj opis swojej planety. Będzie widoczny w przeglądarce planet, aby przed wczytaniem było wiadomo, czego dotyczy planeta.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2_Tip2": {
+      "v": 1,
+      "t": "Upewnij się, że dobrze rozumiesz znaczenie tego identyfikatora. Więcej informacji znajdziesz w zakładce <<Podstawy planet, zapis i wczytywanie>> tego okna pomocy. .",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DefaultOrigin": {
+      "v": 1,
+      "t": "Domyślny punkt początkowy",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseOne": {
+      "v": 1,
+      "t": "Zastosowanie 1",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseOne_Tip": {
+      "v": 1,
+      "t": "Gdy uruchamiasz podstawowy tryb projektanta, samouczek lub menu główne, wszystko spawnuje się w tym punkcie początkowym.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseTwo": {
+      "v": 1,
+      "t": "Zastosowanie 2",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseTwo_Tip": {
+      "v": 1,
+      "t": "Gdy polecisz edytorowi mapy zespawnować i ponownie zapisać wszystkie pojazdy, zespawnuje je tutaj.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Requirements": {
+      "v": 1,
+      "t": "Wymagania",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Requirements_Tip": {
+      "v": 1,
+      "t": "Powinien to być duży obszar wody z łagodną pogodą. Punkt startowy powinien być na poziomie wody (wysokość 0).",
+      "s": 0,
+      "d": ""
+    },
+    "Area_InstanceFleets&Forces": {
+      "v": 1,
+      "t": "Floty i jednostki instancji",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceFleets": {
+      "v": 1,
+      "t": "Czym są floty i jednostki instancji",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets&Forces": {
+      "v": 1,
+      "t": "Floty i jednostki",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets&Forces_Tip": {
+      "v": 1,
+      "t": "Określają jednostki startowe każdej frakcji w instancji (kampania, misja, tryb projektanta, mapa gry wieloosobowej). Mogą spawnować się z opóźnieniem. To jedyny sposób na ustawienie kwater głównych frakcji w kampanii.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets": {
+      "v": 1,
+      "t": "Floty",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

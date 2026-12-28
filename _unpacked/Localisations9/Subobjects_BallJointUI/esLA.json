@@ -1,0 +1,149 @@
+{
+  "Items": {
+    "Header_RateController": {
+      "v": 1,
+      "t": "Controlador de velocidad de giro",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SwivelController": {
+      "v": 1,
+      "t": "Controlador del ángulo de giro",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SwivelController_Tip": {
+      "v": 1,
+      "t": "El ángulo al que gira la articulación sobre su propio eje, igual que un bloque giratorio. Solo se usa en los dos modos 'rotar a ángulo'.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_TiltController": {
+      "v": 1,
+      "t": "Controlador del ángulo de inclinación",
+      "s": 0,
+      "d": ""
+    },
+    "Header_TiltController_Tip": {
+      "v": 1,
+      "t": "El ángulo que se inclina la articulación respecto a su propio eje. Este eje funciona en todos los modos, así que una articulación que gira de forma continua puede mantenerse inclinada.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRate": {
+      "v": 1,
+      "t": "<<Velocidad>> en reposo {0}rad/sec, <<velocidad>> actual {1}rad/sec",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRate_Tip": {
+      "v": 1,
+      "t": "Ajusta la velocidad de rotación en radianes por segundo. La velocidad en reposo cambia al mover este control deslizante y con entradas 'no instantáneas'. La velocidad actual puede ser anulada por entradas 'instantáneas'.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingSwivel": {
+      "v": 1,
+      "t": "<<Giro>> en reposo {0}°, <<giro>> actual {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingSwivel_Tip": {
+      "v": 1,
+      "t": "Ajusta el ángulo de giro en grados. El valor pedido se limita al intervalo de giro establecido en la primera pestaña.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingTilt": {
+      "v": 1,
+      "t": "<<Inclinación>> en reposo {0}°, <<inclinación>> actual {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingTilt_Tip": {
+      "v": 1,
+      "t": "Ajusta el ángulo de inclinación en grados. La inclinación positiva se inclina hacia el frente de la propia articulación. El valor pedido se limita al intervalo de inclinación establecido en la primera pestaña.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_AdvControllerOptions": {
+      "v": 1,
+      "t": "Opciones avanz. del controlador",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_SpinRateControl": {
+      "v": 1,
+      "t": "Control de velocidad de giro",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_SwivelControl": {
+      "v": 1,
+      "t": "Control de giro",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_TiltControl": {
+      "v": 1,
+      "t": "Control de inclinación",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Interfaz de la rótula",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RollController": {
+      "v": 1,
+      "t": "Controlador del ángulo de alabeo",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RollController_Tip": {
+      "v": 1,
+      "t": "El ángulo al que alabea la articulación después de girar e inclinarse. Funciona en todos los modos. La configuración de las patas nunca lo mueve.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRoll": {
+      "v": 1,
+      "t": "<<Alabeo>> en reposo {0}°, <<alabeo>> actual {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRoll_Tip": {
+      "v": 1,
+      "t": "Ajusta el ángulo de alabeo en grados. El valor pedido se limita al intervalo de alabeo establecido en la primera pestaña.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_RollControl": {
+      "v": 1,
+      "t": "Control de alabeo",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AxisIsTheWalkCycles": {
+      "v": 1,
+      "t": "<!El ciclo de marcha mueve este eje, así que este ángulo no se usa.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SwivelIsTheHips": {
+      "v": 1,
+      "t": "<!El ciclo de marcha mueve este eje, así que este ángulo no se usa.!> Para separar más los pies, usa 'Postura abierta' en la pestaña Marcha de esta articulación, o 'Separación de pies' en la pestaña Ciclo de marcha del generador de marcha.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RateController_Tip2": {
+      "v": 1,
+      "t": "La velocidad a la que la articulación gira sobre su propio eje en los modos continuos. Con '\"Rotar\" a una velocidad determinada por el controlador de velocidad' activado, también es lo rápido que la articulación gira, se inclina y alabea hacia sus ángulos en los modos 'Rotar a un ángulo'.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

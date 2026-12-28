@@ -1,0 +1,581 @@
+{
+  "Items": {
+    "Attribute_DesiredGauge_tip": {
+      "v": 1,
+      "t": "你想要的口径。用这个将大炮限制为小于其理论可处理的口径的某特定口径",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireWhenPartiallyCharged": {
+      "v": 1,
+      "t": "允许磁轨炮在未完全充满时射击",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DesiredGauge": {
+      "v": 1,
+      "t": "所需口径 {0} 毫米",
+      "s": 0,
+      "d": ""
+    },
+    "BarrelCount_tip": {
+      "v": 1,
+      "t": "炮管数目。",
+      "s": 0,
+      "d": ""
+    },
+    "BarrelCount": {
+      "v": 1,
+      "t": "炮管数目 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MultibarrelMultiplier": {
+      "v": 3,
+      "t": "\n多管: {0}X 冷却时间倍数",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BarrelCooldown": {
+      "v": 3,
+      "t": "\n炮管冷却：{0}秒（{1}个冷却器）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CoolingLimit": {
+      "v": 1,
+      "t": "冷却极限：每分钟{0}发 (+每分钟{1}发/冷却器）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_IntakeLimit": {
+      "v": 1,
+      "t": "弹药输入器极限: 每分钟{0}发",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DontFireUntil": {
+      "v": 1,
+      "t": "电池充满{0}％之前不要射击",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AutoloaderLimit": {
+      "v": 1,
+      "t": "自动装弹机极限: 每分钟{0}发",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedROF": {
+      "v": 1,
+      "t": "射速: <<每分钟{0}发>>（{1}秒/发）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedAmmo": {
+      "v": 2,
+      "t": "材料使用: <<{0}/秒>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellPower": {
+      "v": 1,
+      "t": "炮弹威力: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Stats_SustainedAmmo": {
+      "v": 1,
+      "t": "(可持续: <<{0}/秒>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Stats_SustainedFirepower": {
+      "v": 1,
+      "t": "(可持续: <<{0}>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Gauge": {
+      "v": 2,
+      "t": "口径: <<{0}毫米>> (已有<<{1}>>个口径扩张器）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetGauge_NonForced": {
+      "v": 2,
+      "t": "目标口径: <<{0}毫米>> (已有<<{1}/{2}>>个口径扩张器）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetGauge": {
+      "v": 1,
+      "t": "目标口径: <<{0}毫米>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CantFireOverMaxGauge": {
+      "v": 1,
+      "t": "<!无法射击, {0}个炮管的最大口径是: {1}毫米!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RecoilDisplay": {
+      "v": 1,
+      "t": "后坐力: <<{0}>> ({1}/秒)。吸收: <<{2}>>/{3} ({4}/秒)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CannonUsingMaxComponents": {
+      "v": 2,
+      "t": "使用{0}个组件的大炮",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_InaccuracyAfterTracer": {
+      "v": 1,
+      "t": "曳光弹后的误差: <<{0}%>> (<<-{1}°>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FinalAccuracy": {
+      "v": 1,
+      "t": "误差: <<{0}{1}>>{2}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Extra_Inacccuracy_New": {
+      "v": 1,
+      "t": "({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Extra_Inaccuracy_Existing": {
+      "v": 1,
+      "t": "{0}, {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Inaccuracy_Multibarrel": {
+      "v": 1,
+      "t": "<<{0}{1}>>来自于多管",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Inaccuracy": {
+      "v": 1,
+      "t": "<<{0}{1}>> 来自于后坐力",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellSpeed": {
+      "v": 1,
+      "t": "弹速: <<{0}米/秒>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellSpeed_Rails": {
+      "v": 1,
+      "t": "弹速 <<{0}米/秒>> (包括来自导轨的<<{1}米/秒>> )",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellsAvailable": {
+      "v": 1,
+      "t": "可用炮弹: <<{0}/{1}>> (<<{2}>> 材料)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoShellLoaded": {
+      "v": 1,
+      "t": "<!未装填炮弹!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Slot": {
+      "v": 1,
+      "t": "武器卡槽: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoShellLoaded": {
+      "v": 2,
+      "t": "未装载炮弹",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoIntakeAssigned": {
+      "v": 1,
+      "t": "有弹药输入器未指派炮弹",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ForceGauge": {
+      "v": 1,
+      "t": "强制所需口径",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BarrelSpacing_tip": {
+      "v": 1,
+      "t": "减少此数字可减少多管武器的管距。设为0时管距最近，设为0.5米时则相距最远。至于其他的，自己体验吧！",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BarrelSpacing": {
+      "v": 1,
+      "t": "炮管间距为{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM_tip": {
+      "v": 1,
+      "t": "设置每分钟最大射击次数。也会影响切换到允许旋转模式下时炮管的转速。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM": {
+      "v": 1,
+      "t": "每分钟最大射速是{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "闲置仰角是{0}度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsSpin_tip": {
+      "v": 2,
+      "t": "启用炮管的视觉旋转",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsSpin": {
+      "v": 1,
+      "t": "允许炮管旋转",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanMagnetsSpin_tip": {
+      "v": 2,
+      "t": "启用磁轨炮的视觉旋转",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanMagnetsSpin": {
+      "v": 1,
+      "t": "允许磁轨炮磁铁旋转",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireWhenPartiallyCharged_tip": {
+      "v": 1,
+      "t": "如果未选中，则磁轨炮仅在充满后才可射击。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ArcType_tip": {
+      "v": 1,
+      "t": "瞄准角度的类型",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ArcType": {
+      "v": 1,
+      "t": "瞄准角度类型",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxEnergy_tip": {
+      "v": 1,
+      "t": "单发射击都要使用这么多的能量，或对于所装填的炮弹的最大可能(更低的那个）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxEnergy": {
+      "v": 1,
+      "t": "单发射击最大能量：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reserve_tip": {
+      "v": 1,
+      "t": "你的载具能量的这么多百分比将永远不会被磁轨炮触及。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reserve": {
+      "v": 1,
+      "t": "不可触的能量储备{0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DontFireUntil_tip": {
+      "v": 1,
+      "t": "磁轨炮在电池这么满之前将拒绝射击。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Overclocking_tip": {
+      "v": 1,
+      "t": "超频时间允许在冷却结束之前射击。正确冷却之前就射击会降低精度且增加后坐力。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Overclocking": {
+      "v": 1,
+      "t": "超频{0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyUsed_tip": {
+      "v": 1,
+      "t": "被用于提高精度的能量比例。此能量不被用于提速。磁轨炮推进部模块使用此方法有助于提供更高的精度。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyUsed": {
+      "v": 1,
+      "t": "{0}％的能量被用于精度增益",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedFirepower": {
+      "v": 1,
+      "t": "火力: <<{0}>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "先进加农的主要组件",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NotEnoughGaugeIncreases": {
+      "v": 2,
+      "t": "<!口径扩张器不够，无法射击!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RailDisplay": {
+      "v": 1,
+      "t": "轨道使用: <<{0}>> ({1}/秒). 容量: <<{2}>>/{3} ({4}/秒)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ForceGauge_tip": {
+      "v": 1,
+      "t": "始终使用滑块上的口径设置。口径增大不够将不会清空弹夹且不会射击。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChargerOverclock": {
+      "v": 1,
+      "t": "充电器超频{0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "设置武器的静止仰角，用度数",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChargerOverclock_tip": {
+      "v": 1,
+      "t": "超频运行你的轨道系统。轨道磁铁和轨道充电器的有效数字乘以此数-能量汲取也要乘以此数。设置较高的值会导致轨道炮在能源使用方面效率低下但包含更少组件。每个轨道系统都有一个上限，超过此上限后性能开始降低。",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Azimuth_Value": {
+      "v": 2,
+      "t": "方位角范围: <<{0}{1}>>至<<{2}{3}>>",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Elevation_Value": {
+      "v": 2,
+      "t": "俯仰角范围: <<{0}{1}>>至<<{2}{3}>>",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 2,
+      "t": "先进加农发射器",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughMaterialToReload": {
+      "v": 1,
+      "t": "没有足够的材料再装填",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughEnergyToReload": {
+      "v": 1,
+      "t": "能量不足，无法再装填",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsRetract": {
+      "v": 2,
+      "t": "禁止炮管往复运动",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsRetract_tip": {
+      "v": 1,
+      "t": "防止开火时炮管后缩",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "闲置方位角{0}度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "设置武器的闲置方位角，单位为度",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_RotationIsOdd": {
+      "v": 1,
+      "t": "发射器与炮盾以不同的旋转方式放置。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_InvertSpinDirection": {
+      "v": 1,
+      "t": "逆反旋转方向",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_InvertSpinDirection_tip": {
+      "v": 1,
+      "t": "逆转炮管的旋转方向",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClearClips": {
+      "v": 1,
+      "t": "清除所有clip命令",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClearClips_tip": {
+      "v": 1,
+      "t": "任何0以外的输入都会触发",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth": {
+      "v": 1,
+      "t": "简化外层深度：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth_tip": {
+      "v": 1,
+      "t": "0 = 关闭。1 会简化所有内部方块（仅最外层保留细节）。数值越高，保留细节的内层越多。可减少大型先进加农炮系统的顶点数。",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName_v2": {
+      "v": 1,
+      "t": "先进加农炮发射器",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AutoloaderKeptUp": {
+      "v": 1,
+      "t": "链式装填可维持的射速：{0} RPM",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers": {
+      "v": 1,
+      "t": "隐藏内部，保留外层：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers_tip": {
+      "v": 1,
+      "t": "0 = 关闭。1会隐藏先进加农炮内部的方块，只保留最外层。2保留两层，依此类推。被隐藏的方块仍然正常工作。可让大型先进加农炮绘制得更快。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowRailgunElectricity": {
+      "v": 1,
+      "t": "显示磁轨炮电光效果",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowRailgunElectricity_tip": {
+      "v": 1,
+      "t": "在磁轨炮磁铁充能时沿其显示电光。如果遮挡了你的装饰块，就将其关闭。",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RecoilPush": {
+      "v": 1,
+      "t": "后坐力对载具的推力: <<{0}%>>。高速炮弹和炮管来不及燃烧的推进剂推力更小。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId": {
+      "v": 1,
+      "t": "弹药装饰块ID",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId_tip": {
+      "v": 1,
+      "t": "用弹药装饰块的装饰来装扮此炮的炮弹",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail": {
+      "v": 1,
+      "t": "炮弹轨迹",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail_tip": {
+      "v": 1,
+      "t": "关闭后发射的炮弹没有轨迹",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength": {
+      "v": 1,
+      "t": "轨迹长度 {0}x",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength_tip": {
+      "v": 1,
+      "t": "每发炮弹后方轨迹的长度。1 为正常长度。弹药定制器中曳光弹自身的长度仍然有效",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM2": {
+      "v": 1,
+      "t": "每分钟最大射速是{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM2_tip": {
+      "v": 1,
+      "t": "设置每分钟最大射击次数。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

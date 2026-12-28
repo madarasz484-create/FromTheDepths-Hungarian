@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "Videoinspelning",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Alternativ för videoinspelning",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoMicrophoneRecording": {
+      "v": 1,
+      "t": "<b>Offline:</b> behåll bildfrekvens och spelhastighet. Tappar aldrig bildrutor. Ingen mikrofoninspelning.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoMicrophoneRecording_Tip": {
+      "v": 1,
+      "t": "Spelar in en videobildruta för varje fysikbildruta. Kan inte spela in mikrofonen eftersom videon inte spelas in i realtid och därför inte kan hantera mikrofonljud i realtid (t.ex. tal).",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SlowsGameSpeed": {
+      "v": 1,
+      "t": "<b>Realtid:</b> tappar bildrutor och saktar ned spelhastigheten vid behov. Kan spela in mikrofon.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SlowsGameSpeed_Tip": {
+      "v": 1,
+      "t": "Mikrofoninspelning är tillåten men videons bildfrekvens och spelhastigheten blir ”som de syns”",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAudioCapture": {
+      "v": 1,
+      "t": "Ingen ljudinspelning",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAudioCapture_Tip": {
+      "v": 1,
+      "t": "Spela bara in spelljud",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RecordMicrophoneIncludesOptions": {
+      "v": 1,
+      "t": "Spela in mikrofon (inklusive alternativ för att spela in alla systemljud via ”loop back”)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_StoreRelative": {
+      "v": 1,
+      "t": "Spara relativt mappen ”Videor”",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_StoreRelative2": {
+      "v": 1,
+      "t": "Spara relativt mappen ”Skrivbord”",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AbsolutePath": {
+      "v": 1,
+      "t": "Absolut sökväg",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DontLimitVideoLength": {
+      "v": 1,
+      "t": "Begränsa inte videolängden",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LimitVideoLength": {
+      "v": 1,
+      "t": "Begränsa efter videolängd",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RealWorldDurationOfCapture": {
+      "v": 1,
+      "t": "Begränsa efter verklig inspelningstid",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RealWorldDurationOfCapture_Tip": {
+      "v": 1,
+      "t": "T.ex. 10 sekunder på ditt armbandsur. I offlineläge kan detta ge en video som är kortare än 10 sekunder.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_CaptureModes": {
+      "v": 1,
+      "t": "Inspelningslägen",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CaptureOneFrameOfVideo": {
+      "v": 1,
+      "t": "From the Depths har inbyggd videoinspelning. I läget ”realtid” kan den spela in din mikrofon, men i läget ”offline” spelar den in en videobildruta för varje bildruta av spelet, vilket ger silkeslen video oavsett hur komplex scenen är och vilken bildfrekvens du ser",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FrameRateHz": {
+      "v": 1,
+      "t": "Bildfrekvens {0} Hz",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FrameRateHz_Tip": {
+      "v": 1,
+      "t": "Ändra videons bildfrekvens",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ConfigureBitrate": {
+      "v": 1,
+      "t": "Ställ in bithastighet",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ConfigureBitrate_Tip": {
+      "v": 1,
+      "t": "Om inaktiverad används din codecs standardvärde",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_AverageBitrate": {
+      "v": 1,
+      "t": "Önskad genomsnittlig bithastighet {0} Mbps",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MaximumBitrateMbps": {
+      "v": 1,
+      "t": "Maximal bithastighet {0} Mbps",
+      "s": 0,
+      "d": ""
+    },
+    "Table_AudioSource": {
+      "v": 1,
+      "t": "Ljudkälla",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AudioChannel": {
+      "v": 1,
+      "t": "Välj vilken ljudkanal du vill spela in",
+      "s": 0,
+      "d": ""
+    },
+    "Table_StorageLocation": {
+      "v": 1,
+      "t": "Lagringsplats",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Pick": {
+      "v": 1,
+      "t": "Välj var du vill att dina videor sparas.",
+      "s": 0,
+      "d": ""
+    },
+    "Input_AbsolutePathDirectory": {
+      "v": 1,
+      "t": "Absolut sökväg (mappen måste finnas)",
+      "s": 0,
+      "d": ""
+    },
+    "Input_AbsolutePath_Tip": {
+      "v": 1,
+      "t": "Ange den absoluta sökvägen där du vill att videor sparas.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ValidPath": {
+      "v": 1,
+      "t": "<color=green>Giltig sökväg</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_InvalidPath": {
+      "v": 1,
+      "t": "<color=red>Ogiltig sökväg</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Subfolder": {
+      "v": 1,
+      "t": "Undermapp",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Subfolder_Tip": {
+      "v": 1,
+      "t": "Välj ett namn på undermappen som videor sparas i",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CurrentlyTargetedDrive": {
+      "v": 1,
+      "t": "Du har {0} Mb kvar på den valda enheten och dina videor på den aktuella platsen tar upp {1}Mb.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TakingUpMb": {
+      "v": 1,
+      "t": "Dina videor på den aktuella platsen tar upp {0}Mb.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BelowMbDiskSpace": {
+      "v": 1,
+      "t": "Stoppa inspelningar när diskutrymmet är under {0} Mb.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BelowMbDiskSpace_Tip": {
+      "v": 1,
+      "t": "Undvik att fylla disken.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_BrowseRecordedFiles": {
+      "v": 1,
+      "t": "Bläddra bland inspelade filer",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenLatestFile": {
+      "v": 1,
+      "t": "Öppna senaste filen",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Triggering": {
+      "v": 1,
+      "t": "Starta inspelningen",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaximumRecordingLengthInOrder": {
+      "v": 1,
+      "t": "Videoinspelning slås på/av genom att trycka <color=magenta>{0}</color>. Du kan ändra detta på fliken ”Tangentbindningar”. Du kan begränsa den maximala inspelningslängden för att spara diskutrymme",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MaximumRecordingLengthSeconds": {
+      "v": 1,
+      "t": "Maximal inspelningslängd {0} sekunder",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MaximumRecordingLengthSeconds_Tip": {
+      "v": 1,
+      "t": "Ändra hur länge inspelningen pågår. Användbart för att undvika oavsiktliga inspelningar som kan fylla disken.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Record": {
+      "v": 1,
+      "t": "Spela in nu",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StopNow": {
+      "v": 1,
+      "t": "Stoppa nu",
+      "s": 0,
+      "d": ""
+    },
+    "Linux": {
+      "v": 1,
+      "t": "Tyvärr stöds vår inbyggda videoinspelning inte på Linux.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RecordWWise": {
+      "v": 1,
+      "t": "Spela in WWise-ljud",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Attribute_Circle": {
+      "v": 1,
+      "t": "盘旋",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferredSide": {
+      "v": 1,
+      "t": "首选面",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion_tip": {
+      "v": 1,
+      "t": "仅当我们离与目标成90°角的角度在此范围内时才使用躲避",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion": {
+      "v": 2,
+      "t": "在此方位角度内躲避：{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "当不是0时，载具将以全部输出向下走，直到它达到战斗高度+此值，然后切换为向上运动。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset": {
+      "v": 2,
+      "t": "向下躲避高度偏移：{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "当不是0时，载具将以全部输出向上走，直到达到战斗高度+此值，然后切换为向下运动。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset": {
+      "v": 2,
+      "t": "向上躲避高度偏移：{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle_tip": {
+      "v": 2,
+      "t": "接近敌人时，始终使它们与我们的前端保持至少这个角度。有助于躲避来袭的射弹。超过90°的值均按90°计算。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle": {
+      "v": 2,
+      "t": "最小接近角度：{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll_tip": {
+      "v": 1,
+      "t": "仅当偏航角与垂直方向的偏差在此角度内时才滚转以匹配目标。如果滚转到目标>0°，则倾斜转弯在此范围内被禁用。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll": {
+      "v": 2,
+      "t": "在此方位角内向目标滚转：{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll_tip": {
+      "v": 1,
+      "t": "载具将滚转以使侧面指向目标的最小/最大角度。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll": {
+      "v": 2,
+      "t": "至目标最大滚转：{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Circle_desc": {
+      "v": 1,
+      "t": "在给定距离处盘旋敌人",
+      "s": 0,
+      "d": ""
+    },
+    "String_CircleAtDistance": {
+      "v": 1,
+      "t": "定距盘旋",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_IsNeeded": {
+      "v": 2,
+      "t": "使用逃避系统需要<<高度控制>>",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle": {
+      "v": 1,
+      "t": "最大撤退角度：{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle_tip": {
+      "v": 2,
+      "t": "重新拉开距离时，转向偏离目标的角度绝不超过此值。90°完全不会拉开距离，180°则径直逃离。设为0则使用最小接近角度。其他低于90°的值均按90°计算。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift": {
+      "v": 1,
+      "t": "当主体质心偏向一侧超过{0}米时切换侧面",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift_tip": {
+      "v": 1,
+      "t": "失去方块的一侧会变轻，质心因此远离该侧。超过此距离后，载具会将另一侧转向敌人，以分散伤害。0为关闭。仅允许单侧时不使用。子对象不计入。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

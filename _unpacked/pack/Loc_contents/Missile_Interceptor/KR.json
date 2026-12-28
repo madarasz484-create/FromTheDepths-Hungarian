@@ -1,0 +1,107 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "미사일 요격 탄두",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "미사일과 CRAM 포탄을 표적으로 삼습니다. 요격 미사일은 AI에 연결된 투사체 경보기에서 표적 정보를 받습니다. 표적에 충분히 가까워지면 기폭해 작은 파편으로 주변을 뒤덮으며, 근처의 적 투사체 여러 개를 파괴할 수 있습니다. 큰 투사체일수록 더 많은 파편에 맞습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Target_MissileToIntercept": {
+      "v": 2,
+      "t": "요격할 발사체",
+      "s": 0,
+      "d": ""
+    },
+    "Param_InterceptorType": {
+      "v": 2,
+      "t": "표적",
+      "s": 0,
+      "d": ""
+    },
+    "Param_InterceptorType_Desc": {
+      "v": 1,
+      "t": "요격 미사일이 표적으로 삼을 투사체 유형을 정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_AllProjectiles": {
+      "v": 1,
+      "t": "미사일 및 CRAM",
+      "s": 0,
+      "d": ""
+    },
+    "String_MissilesOnly": {
+      "v": 1,
+      "t": "미사일만",
+      "s": 0,
+      "d": ""
+    },
+    "String_CramsOnly": {
+      "v": 1,
+      "t": "CRAM만",
+      "s": 0,
+      "d": ""
+    },
+    "String_ACiwsTargetIsUnavailable": {
+      "v": 1,
+      "t": "조준할 표적 발사체입니다. CIWS 표적을 사용할 수 없으면 협조 표적을 사용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_AvoidOverkill": {
+      "v": 1,
+      "t": "요격 미사일 간 조율로 과잉 공격과 부적절한 표적을 피합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "PreferCiwsControllerTarget_String": {
+      "v": 2,
+      "t": "발사 시 CIWS 제어기 표적 우선(권장하지 않음)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage": {
+      "v": 1,
+      "t": "예정 피해로 집계",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage_Desc": {
+      "v": 1,
+      "t": "이 요격기가 가할 피해를 록온한 발사체에 대한 예정 피해로 집계하여, CIWS의 과잉 공격 방지 기능이 이를 볼 수 있게 합니다. 요격기가 기폭하면 명중 여부와 관계없이 집계가 유지되며, 기폭 전에 요격기가 표적을 바꾸거나 파괴되면 집계에서 빠집니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Off": {
+      "v": 1,
+      "t": "꺼짐",
+      "s": 0,
+      "d": ""
+    },
+    "String_On": {
+      "v": 1,
+      "t": "켜짐",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_InterceptorHasDamageModules": {
+      "v": 2,
+      "t": "<b><color=red>요격기에는 다른 피해 모듈이 필요하지 않습니다 - 요격 대상 발사체에는 요격기 자체의 파편만 발사됩니다.</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage_Desc_v2": {
+      "v": 1,
+      "t": "이 요격기가 가할 피해를 록온한 발사체에 대한 예정 피해로 집계하여, CIWS의 과잉 공격 방지 기능이 이를 볼 수 있게 합니다. 요격기가 발사체를 향해 날아가는 동안 집계되며, 요격기가 기폭하거나 표적을 바꾸거나 파괴되면 집계에서 빠집니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

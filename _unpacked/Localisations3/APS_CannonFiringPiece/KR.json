@@ -1,0 +1,581 @@
+{
+  "Items": {
+    "Attribute_DesiredGauge": {
+      "v": 1,
+      "t": "목표 구경 {0}mm",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DesiredGauge_tip": {
+      "v": 1,
+      "t": "원하는 구경입니다. 이 값을 사용해 포를 이론적으로 처리 가능한 구경보다 작은 특정 구경으로 제한할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChargerOverclock": {
+      "v": 1,
+      "t": "레일 충전기 오버클록 {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChargerOverclock_tip": {
+      "v": 1,
+      "t": "레일 시스템을 오버클록합니다. 레일 자석과 레일 충전기의 유효 개수에 이 값을 곱하지만, 에너지 소비량에도 이 값을 곱합니다. 높게 설정하면 부품 수는 줄지만 에너지 효율이 낮은 레일건이 됩니다. 각 레일 시스템에는 성능 저하가 시작되는 상한이 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyUsed": {
+      "v": 1,
+      "t": "명중률 향상을 위해 에너지 {0}%를 사용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyUsed_tip": {
+      "v": 1,
+      "t": "정확도 향상에 사용할 에너지 비율입니다. 이 에너지는 속도 증가에는 사용되지 않습니다. 이 방식에서는 레일건 장약 모듈로 정확도를 더 높일 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Overclocking": {
+      "v": 1,
+      "t": "오버클록 시간 {0}초",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Overclocking_tip": {
+      "v": 1,
+      "t": "오버클록 시간은 냉각 시간이 끝나기 전 발사를 허용합니다. 충분히 냉각되기 전에 발사하면 정확도가 감소하고 반동이 증가합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DontFireUntil": {
+      "v": 1,
+      "t": "배터리가 {0}% 충전되기 전까지 발사하지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DontFireUntil_tip": {
+      "v": 1,
+      "t": "배터리가 이 수준까지 충전될 때까지 발사하지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reserve": {
+      "v": 1,
+      "t": "레일건 미사용 에너지 예비량 {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reserve_tip": {
+      "v": 1,
+      "t": "기체 에너지 중 이 비율은 레일건이 사용하지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxEnergy": {
+      "v": 1,
+      "t": "발당 최대 에너지: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxEnergy_tip": {
+      "v": 1,
+      "t": "각 발사마다 이만큼의 에너지를 사용합니다. 단, 장전된 포탄의 최대 허용 에너지가 더 낮으면 그 값을 사용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ArcType": {
+      "v": 1,
+      "t": "조준각 유형",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ArcType_tip": {
+      "v": 1,
+      "t": "조준각의 유형입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireWhenPartiallyCharged": {
+      "v": 1,
+      "t": "부분 충전 상태에서도 레일건 발사 허용",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireWhenPartiallyCharged_tip": {
+      "v": 1,
+      "t": "선택하지 않으면 포는 충전이 완료되었을 때만 발사합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanMagnetsSpin": {
+      "v": 1,
+      "t": "레일건 자석 회전 허용",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanMagnetsSpin_tip": {
+      "v": 2,
+      "t": "레일건의 시각적 회전을 활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsSpin": {
+      "v": 1,
+      "t": "포신 회전 허용",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsSpin_tip": {
+      "v": 2,
+      "t": "포신의 시각적 회전을 활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "대기 고각 {0}도",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "무장의 대기 고각을 도 단위로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM": {
+      "v": 1,
+      "t": "최대 발사 속도 {0}회/분",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM_tip": {
+      "v": 1,
+      "t": "분당 최대 발사 횟수를 설정합니다. 포신 회전이 활성화된 경우 포신의 회전 속도에도 영향을 줍니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BarrelSpacing": {
+      "v": 1,
+      "t": "포신 간 간격 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BarrelSpacing_tip": {
+      "v": 1,
+      "t": "이 값을 낮추면 다포신 무장의 포신 간격을 줄일 수 있습니다. 0으로 설정하면 가능한 한 가까워지고, 0.5m로 설정하면 가능한 한 멀어집니다. 나머지 값은 직접 조정해 보세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ForceGauge": {
+      "v": 1,
+      "t": "목표 구경 고정",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ForceGauge_tip": {
+      "v": 1,
+      "t": "항상 슬라이더에 설정된 목표 구경을 사용합니다. 클립을 비우지 않으며, 사용 가능한 구경 증가기 수가 부족하면 발사하지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoIntakeAssigned": {
+      "v": 1,
+      "t": "탄약 급탄기가 할당되지 않았습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoShellLoaded": {
+      "v": 2,
+      "t": "포탄이 장전되지 않았습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Slot": {
+      "v": 1,
+      "t": "무장 슬롯: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoShellLoaded": {
+      "v": 1,
+      "t": "<!포탄이 장전되지 않았습니다!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellsAvailable": {
+      "v": 1,
+      "t": "사용 가능 포탄: <<{0}/{1}>> (<<{2}>> 자재)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellSpeed_Rails": {
+      "v": 1,
+      "t": "포탄 속도: <<{0}m/s>> (레일에서 얻은 <<{1}m/s>> 포함)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellSpeed": {
+      "v": 1,
+      "t": "포탄 속도: <<{0}m/s>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Inaccuracy": {
+      "v": 1,
+      "t": "반동에 의한 부정확도 <<{0}{1}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Inaccuracy_Multibarrel": {
+      "v": 1,
+      "t": "다포신에 의한 부정확도 <<{0}{1}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Extra_Inaccuracy_Existing": {
+      "v": 1,
+      "t": "{0}, {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Extra_Inacccuracy_New": {
+      "v": 1,
+      "t": "({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FinalAccuracy": {
+      "v": 1,
+      "t": "부정확도: <<{0}{1}>>{2}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_InaccuracyAfterTracer": {
+      "v": 1,
+      "t": "예광탄 발사 후 부정확도: <<{0}%>> (<<-{1}°>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CannonUsingMaxComponents": {
+      "v": 2,
+      "t": "포가 구성 요소 {0}개를 사용 중입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RecoilDisplay": {
+      "v": 1,
+      "t": "반동: <<{0}>> ({1}/s). 흡수: <<{2}>>/{3} ({4}/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RailDisplay": {
+      "v": 1,
+      "t": "레일 사용량: <<{0}>> ({1}/s). 용량: <<{2}>>/{3} ({4}/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CantFireOverMaxGauge": {
+      "v": 1,
+      "t": "<!발사할 수 없습니다. 포신 {0}개의 최대 구경은 {1}mm입니다!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetGauge": {
+      "v": 1,
+      "t": "목표 구경: <<{0}mm>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NotEnoughGaugeIncreases": {
+      "v": 2,
+      "t": "<!구경 증가기가 부족하여 발사할 수 없습니다!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetGauge_NonForced": {
+      "v": 2,
+      "t": "목표 구경: <<{0}mm>> (<<{1}/{2}>> 개의 구경 증가기 연결됨)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Gauge": {
+      "v": 2,
+      "t": "구경: <<{0}mm>> (구경 증가기 <<{1}>>개 사용 가능)",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "APS의 핵심 구성요소입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Stats_SustainedFirepower": {
+      "v": 1,
+      "t": "(지속 사격: <<{0}>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Stats_SustainedAmmo": {
+      "v": 1,
+      "t": "(지속 사격: <<{0}/s>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedFirepower": {
+      "v": 1,
+      "t": "화력: <<{0}>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellPower": {
+      "v": 1,
+      "t": "포탄 화력: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedAmmo": {
+      "v": 2,
+      "t": "자재 사용량: <<{0}/s>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedROF": {
+      "v": 1,
+      "t": "연사 속도: <<{0} RPM>> (발당 {1}s)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AutoloaderLimit": {
+      "v": 1,
+      "t": "자동장전기 한도: {0} RPM",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_IntakeLimit": {
+      "v": 1,
+      "t": "급탄기 한도: {0} RPM",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CoolingLimit": {
+      "v": 1,
+      "t": "냉각 한계: {0} RPM (냉각기당 +{1} RPM)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BarrelCooldown": {
+      "v": 3,
+      "t": "\n포신 냉각 시간: {0}s (냉각기 {1}개)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MultibarrelMultiplier": {
+      "v": 3,
+      "t": "\n다포신: 냉각 시간 배율 {0}배",
+      "s": 0,
+      "d": ""
+    },
+    "BarrelCount": {
+      "v": 1,
+      "t": "포신 수 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "BarrelCount_tip": {
+      "v": 1,
+      "t": "포신 수입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Azimuth_Value": {
+      "v": 2,
+      "t": "방위각 범위: <<{0}{1}>>에서 <<{2}{3}>>까지",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Elevation_Value": {
+      "v": 2,
+      "t": "고각 범위: <<{0}{1}>>부터 <<{2}{3}>>까지",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 2,
+      "t": "APS 발사장치",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughMaterialToReload": {
+      "v": 1,
+      "t": "재장전할 자재가 부족합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughEnergyToReload": {
+      "v": 1,
+      "t": "재장전할 에너지가 부족합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsRetract": {
+      "v": 2,
+      "t": "포신 왕복 운동 비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsRetract_tip": {
+      "v": 1,
+      "t": "발사 시 포신이 후퇴하지 않게 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "대기 방위각 {0}도",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "무장의 대기 방위각을 도 단위로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_RotationIsOdd": {
+      "v": 1,
+      "t": "발사장치와 포방패가 서로 다른 회전으로 배치되어 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_InvertSpinDirection": {
+      "v": 1,
+      "t": "회전 방향 반전",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_InvertSpinDirection_tip": {
+      "v": 1,
+      "t": "포신이 회전하는 방향을 반전시킵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClearClips": {
+      "v": 1,
+      "t": "모든 클립 비우기 명령",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClearClips_tip": {
+      "v": 1,
+      "t": "0 이외의 입력이 이 기능을 작동시킵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth": {
+      "v": 1,
+      "t": "단순화 외피 깊이: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth_tip": {
+      "v": 1,
+      "t": "0 = 꺼짐. 1은 모든 내부 블록을 단순화합니다(가장 바깥 외피만 세부 표현 유지). 값이 높을수록 더 많은 내부 층의 세부 표현을 유지합니다. 대형 APS 시스템의 정점 수를 줄입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName_v2": {
+      "v": 1,
+      "t": "APS 발사장치",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AutoloaderKeptUp": {
+      "v": 1,
+      "t": "벨트피드 재장전 시 유지 연사력: {0} RPM",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers": {
+      "v": 1,
+      "t": "내부 숨기기, 바깥 층 유지: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers_tip": {
+      "v": 1,
+      "t": "0 = 꺼짐. 1은 어드밴스드 캐논 내부의 블록을 숨기고 가장 바깥 층만 남깁니다. 2는 두 층을 남기며, 값이 클수록 더 많은 층을 남깁니다. 숨겨진 블록도 계속 작동합니다. 대형 어드밴스드 캐논의 렌더링이 빨라집니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowRailgunElectricity": {
+      "v": 1,
+      "t": "레일건 전기 효과 표시",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowRailgunElectricity_tip": {
+      "v": 1,
+      "t": "충전 중인 레일건 자석을 따라 전기 빛을 표시합니다. 데코레이션을 가린다면 끄세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RecoilPush": {
+      "v": 1,
+      "t": "기체에 전달되는 반동: <<{0}%>>. 빠른 포탄과 포신이 다 태우지 못하는 추진제는 덜 밀어냅니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId": {
+      "v": 1,
+      "t": "탄약 데코레이터 ID",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId_tip": {
+      "v": 1,
+      "t": "이 포의 포탄을 탄약 데코레이터 블록의 데코레이션으로 꾸밉니다",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail": {
+      "v": 1,
+      "t": "포탄 궤적",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail_tip": {
+      "v": 1,
+      "t": "끄면 궤적 없이 포탄을 발사합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength": {
+      "v": 1,
+      "t": "궤적 길이 {0}x",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength_tip": {
+      "v": 1,
+      "t": "각 포탄 뒤에 남는 궤적의 길이입니다. 1이 기본 길이입니다. 탄약 편집기에서 설정한 예광 길이도 계속 적용됩니다",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM2": {
+      "v": 1,
+      "t": "최대 발사 속도 {0}회/분",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM2_tip": {
+      "v": 1,
+      "t": "분당 최대 발사 횟수를 설정합니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

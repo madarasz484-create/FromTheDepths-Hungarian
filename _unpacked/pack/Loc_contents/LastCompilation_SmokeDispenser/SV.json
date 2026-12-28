@@ -1,0 +1,341 @@
+{
+  "Items": {
+    "Attribute_FractionOfFuel": {
+      "v": 2,
+      "t": "<<Andel material>>: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FractionOfFuel_tip": {
+      "v": 2,
+      "t": "Lägg inte ut rök när tillgängligt material på fordonet sjunker under denna andel av maximum",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FuelUsePerSecond": {
+      "v": 2,
+      "t": "<<Materialförbrukning per sekund>>: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FuelUsePerSecond_tip": {
+      "v": 4,
+      "t": "Material som förbrukas varje sekund. Mer material ger tätare rök, upp till en rökridå med full styrka längst upp på reglaget.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WarnerTriggersSmoke": {
+      "v": 1,
+      "t": "<<Varnaren utlöser rök i>>: {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WarnerTriggersSmoke_tip": {
+      "v": 1,
+      "t": "När en signal tas emot från en laservarnare eller ACB arbetar rökkastaren så här länge innan den stängs av.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Rökkastare",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 3,
+      "t": "Lägger ut rök som stör lasrar och minskar deras pansarbrytning. Kan automatiseras med en laservarnare",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_DeployingSmoke": {
+      "v": 1,
+      "t": "<<Aktiv>>, lägger ut rök i <<{0}>> sekunder",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FuelUse": {
+      "v": 3,
+      "t": "Materialförbrukning när aktiv: <<{0}/s>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeStrength": {
+      "v": 2,
+      "t": "Rökens styrka: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeReducesLaserAp": {
+      "v": 4,
+      "t": "Röken minskar fiendelasrarnas intensitet till: <<{0}%>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LaserDesignatorMissiles": {
+      "v": 2,
+      "t": "Spridning som läggs till lasermålutpekade missiler: <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToConfigure": {
+      "v": 1,
+      "t": "Tryck <<Q>> för att konfigurera rökkastaren",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeVisualDetection": {
+      "v": 2,
+      "t": "Spridning som läggs till visuell upptäckt, deras och <<din egen>>: <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeVisualRange": {
+      "v": 1,
+      "t": "Ökat visuellt upptäcktsavstånd (ovan vatten): <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Deploy": {
+      "v": 1,
+      "t": "Lägg ut nu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Deploy_tip": {
+      "v": 1,
+      "t": "Alla ingångsvärden utom 0 utlöser detta",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_JetFeeding": {
+      "v": 1,
+      "t": "<<Fyller på>> ett moln <<{0}m>> bort",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_JetRange": {
+      "v": 2,
+      "t": "Strålen fyller på sitt moln ut till <<{0}m>>. Längre bort släpper den molnet så att det tunnas ut, och börjar på ett nytt.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeCloudRate": {
+      "v": 1,
+      "t": "Lägger ut ett <<{0}m>> stort moln var <<{1}s>>, och varje moln varar i <<{2}s>>. Molnen ligger kvar där de läggs ut, så ett fordon i rörelse kör ut ur sin egen rökridå.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmotheredNoSmoke": {
+      "v": 1,
+      "t": "<<Täcks>> av en annan rökkastare inom {0}m, så ingen rök läggs ut",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_UnderwaterNoSmoke": {
+      "v": 1,
+      "t": "<<Under vatten>> - röken sprids ut i havet, så ingen rök läggs ut",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_CoveredByAnotherDispenser": {
+      "v": 1,
+      "t": "En annan rökkastare täcker redan denna plats (inom {0}m), så den här gör ingenting",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Alignment": {
+      "v": 1,
+      "t": "Mönstret riktat efter",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Alignment_tip": {
+      "v": 1,
+      "t": "Vad mönstrets längd, bäring och rotation mäts från",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BurstHeight": {
+      "v": 1,
+      "t": "<<Brisadhöjd>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BurstHeight_tip": {
+      "v": 1,
+      "t": "Hur högt ovanför rökkastaren rökgranaterna spricker. Rökgranater som skulle spricka under vattnet avfyras inte.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CloudRadius": {
+      "v": 1,
+      "t": "<<Molnradie>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CloudRadius_tip": {
+      "v": 2,
+      "t": "Hur stort varje moln är. Ett större moln är inte tätare och kostar mer material, efter sin yta.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Mode": {
+      "v": 1,
+      "t": "Läge",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Mode_tip": {
+      "v": 1,
+      "t": "Lägg ut rök där rökkastaren är, eller skjut ut rökgranater i ett mönster runt fordonet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternBearing": {
+      "v": 1,
+      "t": "<<Mönstrets bäring>>: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternBearing_tip": {
+      "v": 1,
+      "t": "Åt vilket håll mönstret ligger från fordonet, medurs sett ovanifrån. 0 är rakt fram, 90 åt höger, 180 rakt bakåt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternDistance": {
+      "v": 1,
+      "t": "<<Mönsteravstånd>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternDistance_tip": {
+      "v": 1,
+      "t": "Hur långt från rökkastaren mönstrets mitt ligger när rökgranaterna spricker. Det följer med fordonet, så ett fordon i rörelse får ändå röken där den är inställd.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternLength": {
+      "v": 1,
+      "t": "<<Mönsterlängd>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternLength_tip": {
+      "v": 1,
+      "t": "Hur långt mönstret är. Växer av sig självt om molnen annars skulle hamna inuti varandra.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternRotation": {
+      "v": 1,
+      "t": "<<Mönsterrotation>>: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternRotation_tip": {
+      "v": 2,
+      "t": "Vrider mönstret medurs, sett ovanifrån. Vid 0 följer dess längd fordonets kurs eller färdriktning, och 90 lägger en linje tvärs över den.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternWidth": {
+      "v": 1,
+      "t": "<<Mönsterbredd>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternWidth_tip": {
+      "v": 1,
+      "t": "Hur brett mönstret är, tvärs dess längd. Växer av sig självt om molnen annars skulle hamna inuti varandra.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SalvoInterval": {
+      "v": 1,
+      "t": "<<Salvintervall>>: {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SalvoInterval_tip": {
+      "v": 1,
+      "t": "Sekunder mellan salvorna medan rökkastaren är aktiv. Den avfyrar en salva så fort den slås på.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shape": {
+      "v": 1,
+      "t": "Mönsterform",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shape_tip": {
+      "v": 1,
+      "t": "Formen som molnen läggs ut i",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shells": {
+      "v": 1,
+      "t": "<<Rökgranater>>: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shells_tip": {
+      "v": 1,
+      "t": "Hur många rökgranater varje salva avfyrar. Var och en spricker till ett eget moln. Ett fordon kan bara ha ett visst antal moln i luften samtidigt.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Salvo": {
+      "v": 1,
+      "t": "{0} av {1} rökgranater avfyras och kostar {2} material per salva. Den som når längst spricker efter {3}s.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_LauncherAllBlocked": {
+      "v": 1,
+      "t": "Detta fordon blockerar alla rökgranater, så ingen avfyras. Flytta rökkastaren eller ändra mönstret.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LauncherBlocked": {
+      "v": 1,
+      "t": "<<Blockerad>>: detta fordon är i vägen för {0} av {1} rökgranater, så de avfyras inte",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LauncherMaterial": {
+      "v": 1,
+      "t": "Material per rökgranat: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LauncherSalvo": {
+      "v": 1,
+      "t": "Avfyrar <<{0}>> rökgranater var <<{1}s>> när aktiv. Var och en spricker till ett <<{2}m>> stort moln.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LauncherUnderwater": {
+      "v": 1,
+      "t": "<<Under vatten>>: {0} rökgranater skulle spricka under vattnet, så de avfyras inte",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_CoveredByAnotherDispenser2": {
+      "v": 1,
+      "t": "En annan rökkastare täcker denna plats (inom {0}m). Medan båda är på lägger bara den ut rök.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_LauncherBlocked": {
+      "v": 1,
+      "t": "Detta fordon blockerar {0} av {1} rökgranater, så de avfyras inte. Flytta rökkastaren eller ändra mönstret.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

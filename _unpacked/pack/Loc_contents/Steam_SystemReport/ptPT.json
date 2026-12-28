@@ -1,0 +1,113 @@
+{
+  "Items": {
+    "Governor_Gearbox": {
+      "v": 1,
+      "t": "caixa de velocidades",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_Motor": {
+      "v": 1,
+      "t": "motor",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_None": {
+      "v": 1,
+      "t": "sem regulador",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_Transmission": {
+      "v": 1,
+      "t": "transmissão",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Network": {
+      "v": 1,
+      "t": "Rede {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Shaft": {
+      "v": 1,
+      "t": "Eixo {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Check_AtCap": {
+      "v": 2,
+      "t": "{0} está no limite de potência da caixa de velocidades, {1} (3 × a energia que armazena). Mais peças de eixo elevam o limite. Mais pistões mantêm-no cheio.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_AtCapAfterOthers": {
+      "v": 2,
+      "t": "{0} dá à caixa de velocidades o que sobra depois de as suas transmissões, hélices, brocas e geradores consumirem {2} por segundo. O limite é {1} (3 × a energia que armazena). Mais peças de eixo ou mais pistões elevam-no.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_BeltSuspended": {
+      "v": 1,
+      "t": "{0}: {1} roda(s) de correia estão fora da correia, porque o RPM máximo dos eixos é diferente. A correia volta sozinha quando voltarem a coincidir.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Belted": {
+      "v": 1,
+      "t": "{0} está ligado por correia a {1}: devem manter o mesmo RPM máximo. Enquanto um limite de RPM da caixa de velocidades, uma relação de engrenagem ou um fator do motor os fizer diferir, a correia fica solta.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Friction": {
+      "v": 2,
+      "t": "{0} perde {1} por segundo para o atrito, {2}% do que entra. O atrito acompanha a velocidade do eixo, e um eixo cheio gira na velocidade máxima mesmo quando nada precisa da potência. Um limite de RPM menor na caixa de velocidades reduz o atrito na mesma proporção, mas reduz a energia armazenada e o limite de potência com o quadrado.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Idle": {
+      "v": 2,
+      "t": "{0}: as suas {1} caldeira(s) estão ociosas. A pressão está cheia e nada está a consumir o vapor.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_NoBoiler": {
+      "v": 1,
+      "t": "Sem caldeira: nada produz vapor. Uma caldeira precisa de um queimador e de um tubo até aos pistões ou turbinas.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_OneRequest": {
+      "v": 2,
+      "t": "{0}: as suas {1} hélices partilham uma única velocidade. O eixo atende ao maior pedido, agora {2}% de {3}. A direção diferencial precisa de um eixo para cada uma.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_OpenFaces": {
+      "v": 1,
+      "t": "{0} tem {1} face(s) de tubo aberta(s): tem uma fuga de {2} de vapor por segundo, mesmo sem nada a funcionar.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_PropOnGearbox": {
+      "v": 2,
+      "t": "{0}: as suas {1} hélice(s) estão num eixo de caixa de velocidades, por isso giram sempre para a frente na velocidade total do eixo e o controlo delas não faz nada. Coloque-as depois de uma transmissão para controlar a aceleração.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_TransmissionRate": {
+      "v": 2,
+      "t": "A transmissão em {0} transfere {1} dos {2} por segundo que consegue, por isso as suas hélices e brocas não conseguem acelerar mais depressa. Uma transmissão maior transfere mais.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Venting": {
+      "v": 1,
+      "t": "{0} liberta {1}% do vapor que entra nele. Pistões de segundo estágio nos escapes transformariam parte disso em trabalho.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

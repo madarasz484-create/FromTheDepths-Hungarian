@@ -1,0 +1,539 @@
+{
+  "Items": {
+    "DropDown_Pass": {
+      "v": 1,
+      "t": "Pass",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_Pass_Tip": {
+      "v": 1,
+      "t": "When this condition is met the selected faction will win, or, if this is a partial condition, will be one step closer to winning.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_Fail": {
+      "v": 1,
+      "t": "Fail",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_Fail_Tip": {
+      "v": 2,
+      "t": "When this condition is met the selected faction will lose, or, if this is a partial condition, will be one step closer to loosing.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_None": {
+      "v": 1,
+      "t": "None",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_None_Tip": {
+      "v": 1,
+      "t": "No objective- this condition will do nothing",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_PlayerDead": {
+      "v": 1,
+      "t": "Any player dead",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_PlayerDead_Tip": {
+      "v": 1,
+      "t": "When a player dies this condition is met",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_ElapsedTime": {
+      "v": 1,
+      "t": "Elapsed time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_ElapsedTime_Tip": {
+      "v": 1,
+      "t": "When the game time exceeds this value, the condition is met",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_ForceHealthBelow": {
+      "v": 1,
+      "t": "Force health below X",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_ForceHealthBelow_Tip": {
+      "v": 1,
+      "t": "When the specified force's health is less than X then the condition is met.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_NoHeartStone": {
+      "v": 1,
+      "t": "No heart stone",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_NoHeartStone_Tip": {
+      "v": 1,
+      "t": "When the selected force no longer has a heart stone the condition is met.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_ForceCaptured": {
+      "v": 1,
+      "t": "Force captured",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_ForceCaptured_Tip": {
+      "v": 1,
+      "t": "When the selected force is captured onto a specific team the condition is met",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_MarkerReached": {
+      "v": 1,
+      "t": "Marker Reached",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_MarkerReached_Tip": {
+      "v": 1,
+      "t": "When the marker is reached the condition is met. You can specify which teams can reach the marker to trigger the event.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_EnginePowerExceeds": {
+      "v": 1,
+      "t": "Engine power exceeds",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_EnginePowerExceeds_Tip": {
+      "v": 1,
+      "t": "Passed when the selected force has engine power exceeding a custom value",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_AirPumpVolume": {
+      "v": 1,
+      "t": "Air pump volume",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_AirPumpVolume_Tip": {
+      "v": 1,
+      "t": "Passed when the selected force is pumping a certain volume of air",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_LaserEnergy": {
+      "v": 1,
+      "t": "Laser Energy",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_LaserEnergy_Tip": {
+      "v": 1,
+      "t": "Sum of all CW and Pulsed Laser Energt must exceed...",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_ForceHealthAbove": {
+      "v": 1,
+      "t": "Force health above X",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_ForceHealthAbove_Tip": {
+      "v": 1,
+      "t": "When the specified force's health is above X then the condition is met.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_GroupCondition": {
+      "v": 1,
+      "t": "No associated group condition",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_NoForceSelected": {
+      "v": 1,
+      "t": "No force selected",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_NoForceSelected_Tip": {
+      "v": 1,
+      "t": "You'll need to select a force for this objective to work",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_FactionName": {
+      "v": 1,
+      "t": "{0} {1} {2}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_FactionName_Tip": {
+      "v": 1,
+      "t": "ID: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Area_HeaderEditor": {
+      "v": 1,
+      "t": "Header Editor",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Header_ConditionIsMet": {
+      "v": 1,
+      "t": "When condition is met the result is... (pass or fail)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Header_ConditionIsMet_Tip": {
+      "v": 1,
+      "t": "Specify whether completion of the condition means passing or failing.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Header_FollowingFaction": {
+      "v": 1,
+      "t": "... for the following faction",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Header_FollowingFaction_Tip": {
+      "v": 1,
+      "t": "Which faction is affected by the victory or failure condition?",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Header_LinerDescriptionOf": {
+      "v": 1,
+      "t": "One liner description of the condition",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Header_LinerDescriptionOf_Tip": {
+      "v": 1,
+      "t": "Simple memorable name for the condition. Displayed in the F1 GUI when instance is running.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Box_Summary": {
+      "v": 1,
+      "t": "Summary",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Box_Pass/FailDescription": {
+      "v": 1,
+      "t": "Pass / Fail Description (Displayed in debrief)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Area_SettingsEditor": {
+      "v": 1,
+      "t": "Settings Editor",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Option_ForceHealthConditionThreshold": {
+      "v": 1,
+      "t": "Force health condition threshold",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Option_ForceHealthConditionThreshold_Tip": {
+      "v": 1,
+      "t": "The condition will be met when the force's health falls below this fraction. A value of 0.5 is generally a good benchmark for rendering a vehicle useless.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Option_ElapsedTimeRequirement": {
+      "v": 1,
+      "t": "Elapsed time requirement (seconds)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Option_ElapsedTimeRequirement_Tip": {
+      "v": 1,
+      "t": "The condition will be met when this many seconds have passed.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Option_PumpedVolumeRequired": {
+      "v": 1,
+      "t": "Pumped volume required [cubic meters]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "option_PumpedVolumeRequired_Tip": {
+      "v": 1,
+      "t": "The condition will be met when this many cubic meters of volume have been air pumped.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Option_EnginePowerRequired": {
+      "v": 1,
+      "t": "Engine power required [at 100% usage]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Option_EnginePowerRequired_Tip": {
+      "v": 1,
+      "t": "The condition will be met when the vehicle can produce this much power.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Option_LaserPowerRequired": {
+      "v": 1,
+      "t": "Laser power required",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Option_LaserPowerRequired_Tip": {
+      "v": 1,
+      "t": "The condition will be met when the Multipurpose Lasers blocks store this much CW and Pulsed energy (combined total must exceed this threshold).",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Option_ForceHealthConditionThreshold2": {
+      "v": 1,
+      "t": "Force health condition threshold",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Option_ForceHealthConditionThreshold2_Tip": {
+      "v": 1,
+      "t": "The condition will be met when the force's health is above this fraction.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Area_HeaderEditor2": {
+      "v": 1,
+      "t": "Header Editor",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Area_Delete": {
+      "v": 1,
+      "t": "Delete",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Button_DeleteSelected_Tip": {
+      "v": 2,
+      "t": "Permanently remove this full condition",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Button_DeleteSelected2_Tip": {
+      "v": 2,
+      "t": "Permanently remove this group condition",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Button_DeleteSelectedPartialCondition": {
+      "v": 1,
+      "t": "Delete selected partial condition",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Button_DeleteSelectedPartialCondition_Tip": {
+      "v": 2,
+      "t": "Permanently remove this partial condition",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Area_Full": {
+      "v": 1,
+      "t": "Full",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Button_NewFullCondition": {
+      "v": 1,
+      "t": "Add a new full condition",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Button_NewFullCondition_Tip": {
+      "v": 1,
+      "t": "Full conditions create a win or loss for a team based on a single event. Use group and partial conditions if you want the win or loss to depend on a combination of events.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Area_Group": {
+      "v": 1,
+      "t": "Group",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Button_NewGroupCondition": {
+      "v": 1,
+      "t": "Add a new group condition",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Button_NewGroupCondition_Tip": {
+      "v": 1,
+      "t": "Group conditions check to see if all of the partial conditions associated with them are met and then triger the win/loss of the game. Use full conditions if you want to trigger the win/loss of the game based on a single event.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Area_Partial": {
+      "v": 1,
+      "t": "Partial",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "String_BrokenLink": {
+      "v": 1,
+      "t": "Broken link to group Id: ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Button_NewPartialCondition": {
+      "v": 1,
+      "t": "Add a new partial condition",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Button_NewPartialCondition_Tip": {
+      "v": 1,
+      "t": "Partial conditions link up to group conditions and allow a combination of different conditions to trigger the win or loss of the game",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Button_PushThisCondition": {
+      "v": 1,
+      "t": "Push this condition to the top of the list!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Button_PushThisCondition_Tip": {
+      "v": 1,
+      "t": "Order in all things.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Button_DeleteSelected": {
+      "v": 1,
+      "t": "Delete selected ({0})",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Button_DeleteSelected2": {
+      "v": 1,
+      "t": "Delete selected ({0})",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "String_OneLiner": {
+      "v": 1,
+      "t": "{0}: ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_PlayerDeadFaction": {
+      "v": 1,
+      "t": "all players of a faction area dead",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_PlayerDeadFaction_Tip": {
+      "v": 1,
+      "t": "When all players of a faction have died one this condition is met. If no faction is specified then all players must die once.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_PlayerDeadNotFaction": {
+      "v": 1,
+      "t": "all players who don't belong to this faction are dead",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_PlayerDeadNotFaction_Tip": {
+      "v": 1,
+      "t": "When all players not belonging to a faction are dead the condition is met.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_LostAllTerritory": {
+      "v": 1,
+      "t": "Lost all territory",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_LostAllTerritory_Tip": {
+      "v": 1,
+      "t": "When the last board section of the specified faction is captured by a hostile faction.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_GroupCondition_Tip": {
+      "v": 1,
+      "t": "Without an associated group condition this partial condition serves no purpose",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_DiplomaticVictory": {
+      "v": 1,
+      "t": "Diplomatic victory",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_DiplomaticVictory_Tip": {
+      "v": 1,
+      "t": "All wars ended and a favourable opinion of the player held by all remaining nations",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Option_RequiredRelationship": {
+      "v": 1,
+      "t": "Relationship value required",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "Option_RequiredRelationship_Tip": {
+      "v": 1,
+      "t": "Relationship to player required for remaining factions to secure victory. Default is 75.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_LostAllCraft": {
+      "v": 1,
+      "t": "Lost all craft",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_LostAllCraft_Tip": {
+      "v": 1,
+      "t": "When the specified faction has no vehicles or structures left. Blueprints waiting to be built do not count.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_LostAllHqs": {
+      "v": 1,
+      "t": "Lost all HQs",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    },
+    "DropDown_LostAllHqs_Tip": {
+      "v": 1,
+      "t": "When the specified faction has none of its HQs left. An HQ is lost when every vehicle and structure in its fleet is gone.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapInstanceEditorVictoryConditions.cs"
+    }
+  },
+  "Language": 1
+}

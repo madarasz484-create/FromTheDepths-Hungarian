@@ -1,0 +1,125 @@
+{
+  "Items": {
+    "Attribute_SkipMainRuleset": {
+      "v": 1,
+      "t": "Hoppa över huvudreglerna för låst mål",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SkipMainRuleset_tip": {
+      "v": 1,
+      "t": "Om sant tillämpas bara de särskilda reglerna på det aktuella målet.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TakeTargetAcceleration": {
+      "v": 1,
+      "t": "Ta hänsyn till målets acceleration vid siktning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TakeTargetAcceleration_tip": {
+      "v": 1,
+      "t": "Kan hjälpa om du alltid missar målet med liten marginal.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAim": {
+      "v": 1,
+      "t": "Siktning i viloläge",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAim_tip": {
+      "v": 1,
+      "t": "Riktning att sikta åt när inget mål finns.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention": {
+      "v": 1,
+      "t": "Förhindra överdriven eld",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPreventionPercent": {
+      "v": 1,
+      "t": "Skjut för att förstöra {0}% av målets hälsa",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPreventionPercent_tip": {
+      "v": 1,
+      "t": "Ett alternativ för att ge målet mer eller mindre skada än som behövs (kan vara användbart för vissa vapentyper)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_tip": {
+      "v": 1,
+      "t": "Om den sammanlagda skadan från alla projektiler på väg mot det aktuella målet överstiger dess hälsa byts mål. (fungerar inte för avfångningsmissiler)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction": {
+      "v": 1,
+      "t": "Förutse svängande måls bana genom svängen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction_tip": {
+      "v": 1,
+      "t": "Kräver ”Ta hänsyn till målets acceleration”. Följer bågen som ett svängande mål flyger i stället för att extrapolera rakt längs dess acceleration.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v2": {
+      "v": 1,
+      "t": "Undvik överdriven beskjutning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v2_tip": {
+      "v": 1,
+      "t": "Går vidare till en annan missil när fordonets CIWS-vapen har skjutit tillräckligt mot den för att förstöra den, träff eller miss; reglaget anger hur mycket. Avancerade kanoner, CRAM-kanoner, plasma och lasrar räknas, och avfångningsmissiler bara med ”Räkna som inkommande skada” på.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v3": {
+      "v": 1,
+      "t": "Undvik överdriven beskjutning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v3_tip": {
+      "v": 1,
+      "t": "Går vidare till en annan missil när fordonets CIWS-vapen har skjutit tillräckligt mot den för att förstöra den; reglaget anger hur mycket. När de skotten borde ha nått fram och missilen fortfarande flyger slutar de som missade att räknas och den bekämpas igen. Avancerade kanoner, CRAM-kanoner, plasma och lasrar räknas, på ett torn eller inte, och avfångningsmissiler bara med ”Räkna som inkommande skada” på.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillMinimumDiameter": {
+      "v": 1,
+      "t": "Gäller inte projektiler under {0} mm i diameter",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillMinimumDiameter_tip": {
+      "v": 1,
+      "t": "”Undvik överdriven beskjutning” gäller inte projektiler under denna diameter. En liten missil är 250 mm, en medelstor 500, en stor 1000 och en enorm 2000. Vid 0 gäller det alla projektiler.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v4": {
+      "v": 1,
+      "t": "Undvik överdriven beskjutning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v4_tip": {
+      "v": 1,
+      "t": "Går vidare till en annan missil när skadan som fordonets CIWS-vapen har på väg mot den räcker för att förstöra den som den är nu; reglaget anger hur mycket. Ett skott slutar räknas när dess projektil träffar, briserar eller missar. Avancerade kanoner, CRAM-kanoner och plasma räknas, på ett torn eller inte, och avfångningsmissiler bara med ”Räkna som inkommande skada” på. Lasrar träffar i samma stund som de skjuter, så de håller aldrig inne elden.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

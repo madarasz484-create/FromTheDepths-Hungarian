@@ -1,0 +1,299 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Aprenda como funciona o equipamento de detecção",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Detecção",
+      "s": 0,
+      "d": ""
+    },
+    "bba8ee90-aceb-4e32-99a5-7b26e1597df8_header": {
+      "v": 1,
+      "t": "Noções básicas",
+      "s": 0,
+      "d": ""
+    },
+    "0bd7b53a-ad38-4bad-b14f-727cadb8fddd_header": {
+      "v": 1,
+      "t": "Quando você precisa de detecção?",
+      "s": 0,
+      "d": ""
+    },
+    "0bd7b53a-ad38-4bad-b14f-727cadb8fddd_paragraph": {
+      "v": 1,
+      "t": "Alguns modos de jogo / planetas permitem que os mainframes detectem automaticamente, com altíssima precisão, todos os outros veículos. A maioria dos planetas e modos de jogo oferece detecções de baixa precisão e alguns não oferecem nenhuma detecção. Se as detecções automáticas forem de baixa qualidade, você precisa de equipamento de detecção para obter estimativas precisas da posição e da velocidade do inimigo.",
+      "s": 0,
+      "d": ""
+    },
+    "68e8fe02-9798-42a2-bde7-b202f3f4d875_header": {
+      "v": 1,
+      "t": "Distância",
+      "s": 0,
+      "d": ""
+    },
+    "68e8fe02-9798-42a2-bde7-b202f3f4d875_paragraph": {
+      "v": 1,
+      "t": "Um dos dois parâmetros que o equipamento de detecção mede é a distância. Telêmetros a laser, radares, sonares e telêmetros de coincidência são bons em estimá-la.",
+      "s": 0,
+      "d": ""
+    },
+    "c994c61b-86cc-4268-a12f-915270fc785a_header": {
+      "v": 1,
+      "t": "Marcação",
+      "s": 0,
+      "d": ""
+    },
+    "c994c61b-86cc-4268-a12f-915270fc785a_paragraph": {
+      "v": 1,
+      "t": "O segundo parâmetro que o equipamento de detecção mede é a marcação. As câmeras têm a maior precisão de marcação. ",
+      "s": 0,
+      "d": ""
+    },
+    "fb7e2e80-a91a-478a-89b0-1cab95bcb3f4_header": {
+      "v": 1,
+      "t": "Posição",
+      "s": 0,
+      "d": ""
+    },
+    "fb7e2e80-a91a-478a-89b0-1cab95bcb3f4_paragraph": {
+      "v": 1,
+      "t": "A posição do inimigo se baseia na marcação e na distância do inimigo. A marcação e a distância usadas no cálculo podem ser calculadas pelo mainframe de IA como a média de muitas detecções diferentes. A estimativa de posição é armazenada para que a velocidade do inimigo possa ser calculada.",
+      "s": 0,
+      "d": ""
+    },
+    "1f18ebaa-7fb1-4f7d-a37f-45d6c6384c1f_header": {
+      "v": 1,
+      "t": "Velocidade",
+      "s": 0,
+      "d": ""
+    },
+    "1f18ebaa-7fb1-4f7d-a37f-45d6c6384c1f_paragraph": {
+      "v": 1,
+      "t": "A velocidade do inimigo é calculada usando estimativas de posição anteriores. Você pode informar ao mainframe de IA o período de tempo sobre o qual deseja que ele calcule a velocidade.",
+      "s": 0,
+      "d": ""
+    },
+    "d8b527af-463c-41fc-8695-104846fdfb39_header": {
+      "v": 1,
+      "t": "Taxas de detecção",
+      "s": 0,
+      "d": ""
+    },
+    "d8b527af-463c-41fc-8695-104846fdfb39_paragraph": {
+      "v": 1,
+      "t": "Cada sensor tem uma taxa de detecção, que é o número de oportunidades que ele tem de detectar alvos a cada segundo. A taxa de detecção real é modificada ainda por uma chance de detecção, que depende da assinatura do alvo e da distância até o alvo. Um sensor com taxa de detecção 20 gerará, em média, 10 detecções por segundo contra um alvo com 50% de chance de detecção.",
+      "s": 0,
+      "d": ""
+    },
+    "8c01af03-e32b-49eb-acd4-635d44a348a7_header": {
+      "v": 1,
+      "t": "Assinaturas de detecção",
+      "s": 0,
+      "d": ""
+    },
+    "8c01af03-e32b-49eb-acd4-635d44a348a7_paragraph": {
+      "v": 1,
+      "t": "Um veículo tem uma assinatura de detecção para cada tipo de detecção, que pode ser exibida no modo de construção ou ativando a visão de detecção, selecionando o tipo de detecção desejado e passando o mouse sobre o veículo. Essa assinatura nominal é a distância na qual os sensores inimigos têm 50% de chance de detecção; a chance diminui lentamente com o tempo, chegando finalmente a zero a 25 vezes a distância nominal.",
+      "s": 0,
+      "d": ""
+    },
+    "fa2d4ad3-5b75-4d78-8c80-408cee3b0295_header": {
+      "v": 1,
+      "t": "Poder de processamento",
+      "s": 0,
+      "d": ""
+    },
+    "fa2d4ad3-5b75-4d78-8c80-408cee3b0295_paragraph": {
+      "v": 1,
+      "t": "Cada instrumento requer uma certa quantidade de poder de processamento. <<Cartões de processamento de uso geral>> devem ser posicionados para fornecer esse poder, ou sua taxa de detecção diminuirá.",
+      "s": 0,
+      "d": ""
+    },
+    "1edfaa9e-43fb-4607-b94c-4b5a478a3d23_header": {
+      "v": 1,
+      "t": "Compartilhamento de detecções",
+      "s": 0,
+      "d": ""
+    },
+    "1edfaa9e-43fb-4607-b94c-4b5a478a3d23_paragraph": {
+      "v": 1,
+      "t": "Mainframes de IA da mesma equipe, mas em veículos diferentes, podem compartilhar suas estimativas de posição entre si. Para isso, você precisa de um <<transmissor entre veículos>> no mainframe que está ENVIANDO as detecções. A estimativa de posição mais precisa é usada pelo mainframe RECEPTOR. Ao compartilhar estimativas de posição, cada mainframe ainda pode escolher o melhor tempo de estimativa de velocidade. Apenas detecções de veículos são compartilhadas; mísseis e projéteis não.",
+      "s": 0,
+      "d": ""
+    },
+    "9f07447f-9509-4c8d-8e3f-a510e3cb09cf_header": {
+      "v": 1,
+      "t": "Tipos de detecção",
+      "s": 0,
+      "d": ""
+    },
+    "8a395d23-8777-4cae-9630-ce98f6f6fc3d_header": {
+      "v": 1,
+      "t": "Visual",
+      "s": 0,
+      "d": ""
+    },
+    "8a395d23-8777-4cae-9630-ce98f6f6fc3d_paragraph": {
+      "v": 1,
+      "t": "Sensores visuais (câmeras) podem ver através do vidro e detectar alvos acima da água. No entanto, sistemas de retrorreflexão podem detectar esses sensores. A fumaça interfere na detecção visual--veículos que produzem fumaça podem ser vistos a distâncias maiores (a nuvem de fumaça é muito visível), mas os sensores visuais têm baixa precisão se houver fumaça entre o sensor e o alvo.",
+      "s": 0,
+      "d": ""
+    },
+    "e5c3ff21-13a3-42d1-ac15-974bfab6a7b5_header": {
+      "v": 1,
+      "t": "Infravermelho",
+      "s": 0,
+      "d": ""
+    },
+    "e5c3ff21-13a3-42d1-ac15-974bfab6a7b5_paragraph": {
+      "v": 1,
+      "t": "Sensores infravermelhos detectam alvos acima da água e não podem ser detectados por retrorreflexão. Os alvos precisam estar quentes. Sensores IV podem ver através da fumaça. Como alvos rápidos tendem a ser quentes, devido à propulsão e ao aquecimento por arrasto, o IV é ideal para a detecção precisa de alvos rápidos.",
+      "s": 0,
+      "d": ""
+    },
+    "2475b13c-10db-4176-96c5-4276c6ba3f76_header": {
+      "v": 1,
+      "t": "Radar",
+      "s": 0,
+      "d": ""
+    },
+    "2475b13c-10db-4176-96c5-4276c6ba3f76_paragraph": {
+      "v": 1,
+      "t": "O radar detecta alvos acima da água, mas revela sua posição ao equipamento de radar passivo inimigo. O chaff interfere na precisão dos radares ativos, da mesma forma que a fumaça interfere na detecção visual.",
+      "s": 0,
+      "d": ""
+    },
+    "452c3193-da42-4854-8bd1-b91e76e78707_header": {
+      "v": 1,
+      "t": "Sonar",
+      "s": 0,
+      "d": ""
+    },
+    "452c3193-da42-4854-8bd1-b91e76e78707_paragraph": {
+      "v": 1,
+      "t": "O sonar detecta alvos debaixo d'água, mas revela sua posição ao equipamento de sonar passivo inimigo",
+      "s": 0,
+      "d": ""
+    },
+    "6e86ea35-4d2d-4431-b856-5d0fe120b048_header": {
+      "v": 1,
+      "t": "Escuta sem fio",
+      "s": 0,
+      "d": ""
+    },
+    "6e86ea35-4d2d-4431-b856-5d0fe120b048_paragraph": {
+      "v": 1,
+      "t": "Você pode detectar sinais sem fio da IA inimiga se eles estiverem perto o suficiente e você tiver uma escuta sem fio.",
+      "s": 0,
+      "d": ""
+    },
+    "041878c2-774e-4874-b3c4-3bfd618b83d2_header": {
+      "v": 1,
+      "t": "Filtragem e estimativa",
+      "s": 0,
+      "d": ""
+    },
+    "5de292cf-b311-463a-83e8-12cbff6d5541_header": {
+      "v": 1,
+      "t": "Filtragem de marcação",
+      "s": 0,
+      "d": ""
+    },
+    "5de292cf-b311-463a-83e8-12cbff6d5541_paragraph": {
+      "v": 1,
+      "t": "O mainframe pode selecionar um intervalo de tempo para o filtro de marcação. Se você definir, por exemplo, 3 segundos, todas as estimativas de marcação dos últimos 3 segundos serão usadas para calcular a marcação atual do alvo. As detecções antigas são projetadas para o momento atual para reduzir (mas não eliminar) o atraso que você poderia esperar ao fazer isso. Em geral, quanto mais estimativas de marcação você filtrar, mais precisa será sua marcação. Para alvos muito manobráveis a curta distância, talvez você queira diminuir o tempo do filtro de marcação para que sua marcação responda melhor às curvas rápidas do inimigo. O jogo pondera automaticamente essas observações pela precisão, então adicionar um sensor impreciso não distorce a média.",
+      "s": 0,
+      "d": ""
+    },
+    "6bf1e0a6-7a36-4977-ad54-91073929973f_header": {
+      "v": 1,
+      "t": "Filtragem de distância",
+      "s": 0,
+      "d": ""
+    },
+    "6bf1e0a6-7a36-4977-ad54-91073929973f_paragraph": {
+      "v": 1,
+      "t": "O que é possível (e descrito acima) para a marcação também é possível para a distância.",
+      "s": 0,
+      "d": ""
+    },
+    "3896a5ee-09dc-45d9-9eda-69149798c455_header": {
+      "v": 1,
+      "t": "Posição",
+      "s": 0,
+      "d": ""
+    },
+    "3896a5ee-09dc-45d9-9eda-69149798c455_paragraph": {
+      "v": 1,
+      "t": "A posição que o mainframe de IA calcula é a combinação da marcação do inimigo e da distância até o inimigo.",
+      "s": 0,
+      "d": ""
+    },
+    "ba96a11e-e4e0-48f1-84a8-e52461b85e3a_header": {
+      "v": 1,
+      "t": "Estimativa de velocidade",
+      "s": 0,
+      "d": ""
+    },
+    "ba96a11e-e4e0-48f1-84a8-e52461b85e3a_paragraph": {
+      "v": 1,
+      "t": "A velocidade é calculada usando a posição atual e a posição de X segundos atrás, onde X é o intervalo de estimativa de velocidade (que é configurável). Definir um intervalo de estimativa de velocidade alto pode ajudar a filtrar movimentos erráticos do alvo e a criar uma boa estimativa de velocidade com detecções de qualidade relativamente baixa. Defini-lo baixo pode ajudar a rastrear um alvo fazendo uma curva ou voando em círculo.",
+      "s": 0,
+      "d": ""
+    },
+    "3b9c99a0-87fb-4c6c-a059-4d84c8f0b69d_header": {
+      "v": 1,
+      "t": "Detecção de mísseis/projéteis",
+      "s": 0,
+      "d": ""
+    },
+    "40ff1aa2-56f5-4aea-a27c-277fcabe6061_header": {
+      "v": 1,
+      "t": "Assinaturas",
+      "s": 0,
+      "d": ""
+    },
+    "40ff1aa2-56f5-4aea-a27c-277fcabe6061_paragraph": {
+      "v": 1,
+      "t": "Mísseis e projéteis têm assinaturas de detecção ativa e passiva. A assinatura ativa depende do tamanho do projétil; a passiva, do empuxo. (Portanto, a assinatura passiva é zero para projéteis de canhão, mísseis planadores, minas magnéticas etc.--apenas mísseis/torpedos propulsionados têm assinatura.)",
+      "s": 0,
+      "d": ""
+    },
+    "35d4d503-8d60-4497-a9ba-289c17e3f489_header": {
+      "v": 1,
+      "t": "Sensores",
+      "s": 0,
+      "d": ""
+    },
+    "35d4d503-8d60-4497-a9ba-289c17e3f489_paragraph": {
+      "v": 1,
+      "t": "O radar ativo pode detectar mísseis e projéteis acima da água, usando a assinatura ativa deles. Sensores IV e visuais (exceto rastreadores, telêmetros de coincidência e boias) podem detectar mísseis pela assinatura passiva. Debaixo d'água, o sonar ativo pode detectar todos os mísseis (incluindo minas à deriva), e o sonar passivo pode detectar torpedos. Sensores de 360 graus também funcionam, mas têm alcances muito menores.",
+      "s": 0,
+      "d": ""
+    },
+    "0a28b920-4bf8-4e78-8c58-f819f48dd6d7_header": {
+      "v": 1,
+      "t": "Detectores de munição",
+      "s": 0,
+      "d": ""
+    },
+    "0a28b920-4bf8-4e78-8c58-f819f48dd6d7_paragraph": {
+      "v": 1,
+      "t": "Detectores de munição podem detectar assinaturas ativas e passivas, mas não veículos. Por isso, geralmente são desnecessários em veículos com conjuntos de sensores versáteis.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Sistemas",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

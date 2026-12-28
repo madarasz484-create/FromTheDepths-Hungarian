@@ -1,0 +1,29 @@
+{
+  "Items": {
+    "String_DefaultRoll": {
+      "v": 1,
+      "t": "The roll controller is used to set the roll of the vehicle to 0°. By using a fake set point in the roll control module you can select a different angle to permanently roll at. By selecting a constant output from the 'none' controller you can select a constant drive for the roll response axis.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\DefaultPidUsage.cs"
+    },
+    "String_ZeroBasedYaw": {
+      "v": 1,
+      "t": "The yaw controller is used to turn the vehicle so that it is facing the next waypoint, but also factoring in the desired rotation of the vehicle at that waypoint. A fake set point will provide a permanent offset to the angle and a constant output from the 'none' controller will constantly drive the yaw response axis with the same constant value.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\DefaultPidUsage.cs"
+    },
+    "String_DefaultPitch": {
+      "v": 1,
+      "t": "The pitch controller is used to pitch the vehicle up/down so that it will correctly reach the waypoint. By using a fake set point in the pitch control module you can select a constant pitch angle. By selecting a constant output from the 'none' controller you can select a constant drive for the pitch response axis.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\DefaultPidUsage.cs"
+    },
+    "String_DefaultHover": {
+      "v": 1,
+      "t": "The hover controller is used to move us so that we are at the same altitude as our waypoint. A fake set point can be used to specify a constant alternative altitude to aim for. A constant output from the 'none' controller would provide a constant value for the hover response axis",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\DefaultPidUsage.cs"
+    }
+  },
+  "Language": 1
+}

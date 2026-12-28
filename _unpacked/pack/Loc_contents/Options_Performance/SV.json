@@ -1,0 +1,233 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "Prestanda",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Ändra inställningar för att öka prestandan på bekostnad av grafikkvaliteten",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Description": {
+      "v": 2,
+      "t": "Med dessa alternativ kan du finjustera vissa inställningar för att få ut bästa prestanda ur spelet på din dator. Det hjälper att minska renderingsavståndet för låg LOD, partikelfaktorn och längdfaktorn för spår. Att höja FPS för nedgraderat läge och önskad minsta FPS bör också hjälpa.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_DecreaseForBetterPerformance": {
+      "v": 1,
+      "t": "Minska dessa för bättre prestanda...",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_LowLODDistance": {
+      "v": 2,
+      "t": "Avstånd för låg LOD {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_LowLODDistance_Tip": {
+      "v": 1,
+      "t": "Avståndet över vilket fordon renderas med lägre detaljnivå",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleFactor": {
+      "v": 1,
+      "t": "Partikelfaktor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleFactor_Tip": {
+      "v": 1,
+      "t": "Minska antalet partiklar i partikelsystem.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_TrailLengthFactor": {
+      "v": 1,
+      "t": "Längdfaktor för spår {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_TrailLengthFactor_Tip": {
+      "v": 1,
+      "t": "Minska längden på spår.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_IncreaseForBetterPerformance": {
+      "v": 1,
+      "t": "Öka dessa för bättre prestanda...",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_DegradedMode": {
+      "v": 1,
+      "t": "FPS för nedgraderat läge {0} Hz",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_DegradedMode_Tip": {
+      "v": 1,
+      "t": "Bildfrekvensen under vilken spelet går över i nedgraderat läge.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MinFPS": {
+      "v": 1,
+      "t": "Önskad minsta FPS {0} Hz",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MinFPS_Tip": {
+      "v": 1,
+      "t": "Bildfrekvensen under vilken spelet saktar ned tiden för att hålla FPS.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleEmittersNumber": {
+      "v": 1,
+      "t": "Reglera partikelsändare automatiskt {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleEmittersNumber_Total": {
+      "v": 1,
+      "t": " (aktiva partikelsändare: {0})",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleEmittersNumber_Tip": {
+      "v": 2,
+      "t": "Reglerar partikelsändarna automatiskt (om det finns fler partikelsändare än detta tal sänder de ut färre partiklar än normalt). Maxvärdet innebär ingen reglering",
+      "s": 0,
+      "d": ""
+    },
+    "Section_FrameRate": {
+      "v": 1,
+      "t": "Bildfrekvens",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Rendering": {
+      "v": 1,
+      "t": "Rendering",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BlockMeshLods": {
+      "v": 1,
+      "t": "Enklare blocknätmodeller på avstånd",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BlockMeshLods_Tip": {
+      "v": 2,
+      "t": "Använd enklare blockformer när fordonet är så långt bort att du inte ser skillnad. Påverkar mest detaljerade delar som CRAM-pelletar och motorkomponenter.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FaceCulling": {
+      "v": 1,
+      "t": "Dölj helt inneslutna block",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FaceCulling_Tip": {
+      "v": 2,
+      "t": "Block vars alla sex sidor är tätade av solida grannar ritas inte. Sparar många trianglar på tungt bepansrade fordon. Stäng av det om du misstänker att det döljer något det inte borde.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FrameRateCapOrNone": {
+      "v": 1,
+      "t": "Tak för bildfrekvens {0} fps (0 = inget)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FrameRateCap_Tip": {
+      "v": 2,
+      "t": "Det högsta antalet bildrutor per sekund som spelet ritar. Lägre sparar ström och värme när spelet går fortare än du behöver. Längst till vänster = inget tak.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MeshLodDistance1": {
+      "v": 1,
+      "t": "Enklare blocknätmodeller från {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MeshLodDistance1_Tip": {
+      "v": 2,
+      "t": "Avstånd där den första enklare blocknätmodellen används. Lägre är snabbare. Begränsas av avståndet för låg LOD, där hela fordonet blir lådor.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MeshLodDistance2": {
+      "v": 1,
+      "t": "Enklaste blocknätmodeller från {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MeshLodDistance2_Tip": {
+      "v": 1,
+      "t": "Avstånd där den andra, grövsta blocknätmodellen används, för delar som har en. Kommer aldrig närmare än den första.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_PerformanceProbe": {
+      "v": 1,
+      "t": "Logga vart bildrutetiden går",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_PerformanceProbe_Tip": {
+      "v": 1,
+      "t": "Skriver var tionde sekund en rad i spelets loggfil (i mappen Logs) med bildfrekvensen, de långsammaste bildrutorna och hur varje bildrutas tid användes. Skicka med loggen i en prestandarapport.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ShowProximityFuseCones": {
+      "v": 1,
+      "t": "Visa zonrörskoner",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ShowProximityFuseCones_Tip": {
+      "v": 2,
+      "t": "Missiler med zonrör ritar konen som tändröret söker i, med svaga röda linjer, medan de är nära ett fiendefordon och nära kameran. Endast visning. Det ändrar aldrig när ett tändrör utlöses.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SkipVehiclesOutOfSight": {
+      "v": 1,
+      "t": "Hoppa över fordon utom synhåll",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SkipVehiclesOutOfSight_Tip": {
+      "v": 2,
+      "t": "Fordon som kameran inte ser, och vars skuggor den inte ser, ritas inte. Stäng av det om ett fordon eller dess skugga dyker upp ett ögonblick för sent vid skärmkanten.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_VSync": {
+      "v": 1,
+      "t": "Vertikal synkronisering",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_VSync_Tip": {
+      "v": 1,
+      "t": "Visar varje bildruta först när skärmen är redo för den. Slå på det om bilden delas upp i förskjutna band när kameran rör sig (tearing). Det kan sänka bildfrekvensen i stora strider.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

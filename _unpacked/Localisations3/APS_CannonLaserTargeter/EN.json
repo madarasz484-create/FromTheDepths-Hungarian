@@ -1,0 +1,77 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "Laser Targeter",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonLaserTargeter.cs"
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Gathers time and distance information to target for use with various fuses",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonLaserTargeter.cs"
+    },
+    "Tip_CurrentFuseTime": {
+      "v": 1,
+      "t": "Current fuse time is {0} seconds",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonLaserTargeter.cs"
+    },
+    "Tip_NoFuseSetting": {
+      "v": 1,
+      "t": "No fuse setting time yet. Provide weapon with a target.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonLaserTargeter.cs"
+    },
+    "Tip_PressQToConfigure": {
+      "v": 1,
+      "t": "Press <<Q>> to configure the Laser Target",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonLaserTargeter.cs"
+    },
+    "Return_Connect": {
+      "v": 2,
+      "t": " Connect to an APS firing piece, gauge increaser, cooler or connector.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\AdvCannonLaserTargeter.cs"
+    },
+    "Attribute_SafetyDistance": {
+      "v": 1,
+      "t": "Safety distance {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\LaserTargetterModule.cs"
+    },
+    "Attribute_SafetyDistance_tip": {
+      "v": 1,
+      "t": "The safety distance is the difference in altitude between us and our target required before we set an altitude based fuse",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\LaserTargetterModule.cs"
+    },
+    "Attribute_OffsetTime": {
+      "v": 1,
+      "t": "Offset time {0}s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\LaserTargetterModule.cs"
+    },
+    "Attribute_OffsetTime_tip": {
+      "v": 1,
+      "t": "Set an offset time to systematically blow up before or after your target. Offset times can also be set in the parameter panel of a timed fuse component",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\LaserTargetterModule.cs"
+    },
+    "Attribute_OffsetAlt": {
+      "v": 1,
+      "t": "Offset alt {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\LaserTargetterModule.cs"
+    },
+    "Attribute_OffsetAlt_tip": {
+      "v": 1,
+      "t": "Set an offset altitude. When shooting up a negative offset will cause an explosion at a lower altitude. When shooting down a negative offset will cause an explosion at a higher altitude. A negative offset therefore represents an explosion before the target's altitude is reached.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\LaserTargetterModule.cs"
+    }
+  },
+  "Language": 1
+}

@@ -1,0 +1,479 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Bygga",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Ändra alternativ för hur du styr byggläget.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HoldBuildSpeed_Tip": {
+      "v": 1,
+      "t": "Hastigheten som block placeras/tas bort med när musknapparna hålls nedtryckta",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildStyle": {
+      "v": 1,
+      "t": "Byggstil (tryck {0} för att växla)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildStyle_Tip": {
+      "v": 1,
+      "t": "Ändra hur du styr byggandet av fordon",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_KeyBased": {
+      "v": 1,
+      "t": "Tangentbaserad (fulländad för detta spel)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_KeyBased_Tip": {
+      "v": 1,
+      "t": "Använd tangenter för att bestämma var du bygger. Detta styrsätt är unikt för From the Depths och rekommenderas",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MouseBased": {
+      "v": 1,
+      "t": "Musbaserad (som andra spel)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MouseBased_Tip": {
+      "v": 1,
+      "t": "Använd musen för att bestämma var du bygger. Detta liknar andra populära byggspel, men jag tycker att det är långsammare och mindre exakt än det andra alternativet.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_KeyControls": {
+      "v": 1,
+      "t": "Tangentstyrning:",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RelativeToCamera": {
+      "v": 1,
+      "t": "Relativt kameran <<(rekommenderas)>>",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RelativeToCamera_Tip": {
+      "v": 1,
+      "t": "Definitivt det bästa alternativet",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_UpDownRelative": {
+      "v": 1,
+      "t": "Upp och ned relativt fordonet.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_UpDownRelative_Tip": {
+      "v": 1,
+      "t": "Upp och ned flyttar alltid uppåt och nedåt längs fordonet oavsett kamerans riktning",
+      "s": 0,
+      "d": ""
+    },
+    "Section_MouseControls": {
+      "v": 1,
+      "t": "Musstyrning:",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_LeftBuildRightBuild": {
+      "v": 1,
+      "t": "Vänster- och högerklick för att bygga och ta bort (standard)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_LeftBuildRightBuild_Tip": {
+      "v": 1,
+      "t": "Vänsterklick bygger och flyttar markören framåt bort från kameran. Högerklick bygger och flyttar markören bakåt mot kameran. Om markören redan är på ett block tas det bort (av både vänster- och högerklick).",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_LeftBuildRightRemove": {
+      "v": 1,
+      "t": "Vänster för att bygga och höger för att ta bort",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_LeftBuildRightRemove_Tip": {
+      "v": 1,
+      "t": "Vänsterklick bygger och flyttar markören framåt bort från kameran. Högerklick tar bort blocket under byggmarkören.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_UnhidePrompts": {
+      "v": 1,
+      "t": "Återaktivera alla dolda tangenttips",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_UnhidePrompts_Tip": {
+      "v": 1,
+      "t": "I byggläget kan du avfärda tangenttips som du redan kan (eller har hittat ett bättre sätt att nå) genom att högerklicka på dem. Den här knappen aktiverar alla igen.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HoldBuildSpeed": {
+      "v": 1,
+      "t": "Bygghastighet vid nedhållning {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_TurnOffPumps": {
+      "v": 1,
+      "t": "Inaktivera pumpberäkning när fordonet är fryst.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_TurnOffPumps_Tip": {
+      "v": 1,
+      "t": "Pumparna beräknas om när block ändras. Det är en kostsam åtgärd, så prestandan kan sjunka när du bygger på stora fordon. Om detta alternativ är påslaget stoppas pumpberäkningen när fordonet är fryst (med CapsLock som standard).",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ShowBuildMarker": {
+      "v": 1,
+      "t": "Visa byggmarkörens position i HUD:en",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ShowBuildMarker_Tip": {
+      "v": 1,
+      "t": "Visa byggmarkörens koordinater (x, y, z) längst ned till höger i HUD:en.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NormalSpeed_Value": {
+      "v": 1,
+      "t": "Markörens hastighet när du håller ned en tangent för att flytta den, i block/s.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_DoubleTapSpeed": {
+      "v": 1,
+      "t": "Markörens hastighet när du dubbeltrycker och sedan håller ned en tangent, i block/s.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildMarkerOpacity_Value": {
+      "v": 1,
+      "t": "Hur ogenomskinlig byggmarkören är. Mer opacitet = mindre genomskinlighet.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HideWireFrame_Toggle": {
+      "v": 1,
+      "t": "Växla globalt synligheten för trådmodellen av markerad imitatör/dekoration i byggläget.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CursorSpeed": {
+      "v": 1,
+      "t": "Markörhastighet:",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_NormalSpeed": {
+      "v": 1,
+      "t": "Normal hastighet {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DoubleTapSpeed": {
+      "v": 1,
+      "t": "Dubbeltryckshastighet {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BuildMarkerOpacity": {
+      "v": 1,
+      "t": "Byggmarkörens opacitet {0:P}",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ShowDecorationWireframe": {
+      "v": 1,
+      "t": "Visa dekorationernas trådmodell",
+      "s": 0,
+      "d": ""
+    },
+    "Display_BuildCameraSpeed": {
+      "v": 1,
+      "t": "Byggkamerans hastighet:",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildCameraSpeed": {
+      "v": 1,
+      "t": "Normal hastighet {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildCameraSpeed_Tip": {
+      "v": 1,
+      "t": "Rörelsehastigheten för den enkla byggkameran.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildBoostCameraSpeed": {
+      "v": 1,
+      "t": "Snabbhastighet {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildBoostCameraSpeed_Tip": {
+      "v": 1,
+      "t": "Rörelsehastigheten för den enkla byggkameran medan snabbtangenten (<<{0}>>) hålls nedtryckt.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BuildOverlayGrid": {
+      "v": 1,
+      "t": "Rutnätets styrka {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BuildOverlayGridWidth": {
+      "v": 1,
+      "t": "Rutnätslinjernas bredd {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FieldOfFireOpacity": {
+      "v": 1,
+      "t": "Skjutsektorns opacitet {0:P}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MirrorOpacity": {
+      "v": 1,
+      "t": "Spegelplanets opacitet {0:P}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ResetOverlayColours": {
+      "v": 1,
+      "t": "Återställ överläggsfärger",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ResetOverlayColours_Tip": {
+      "v": 1,
+      "t": "Återställ de tre överläggsfärgerna till standard.",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_FieldOfFire": {
+      "v": 1,
+      "t": "Vapnets skjutsektor",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_FieldOfFire_Tip": {
+      "v": 1,
+      "t": "Färgen på den genomskinliga volym som visar var ett vapen får skjuta.",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_MirrorPrimary": {
+      "v": 1,
+      "t": "Spegelplan (huvud)",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_MirrorPrimary_Tip": {
+      "v": 1,
+      "t": "Färgen på det huvudsakliga symmetriplanet, det som placeras med speglingstangenten.",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_MirrorSecondary": {
+      "v": 1,
+      "t": "Spegelplan (horisontellt)",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_MirrorSecondary_Tip": {
+      "v": 2,
+      "t": "Färgen på det andra, alltid horisontella symmetriplanet. Välj en som skiljer sig från huvudplanets färg.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_OverlayColours": {
+      "v": 2,
+      "t": "Överläggsfärger. Välj färger som syns på de fordon du bygger.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildOverlayGridWidth_Value": {
+      "v": 2,
+      "t": "Rutnätslinjernas tjocklek, i pixlar, så att linjerna är lika fina nära och långt bort.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BuildOverlayGrid_Value": {
+      "v": 1,
+      "t": "Hur tydliga rutnätslinjerna är mot överlägget de ritas på.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FieldOfFireOpacity_Value": {
+      "v": 1,
+      "t": "Hur heltäckande ett vapens skjutsektorvolym ritas.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MirrorOpacity_Value": {
+      "v": 2,
+      "t": "Hur heltäckande symmetriplanen ritas.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BuildOverlayGrid": {
+      "v": 1,
+      "t": "Rita ett rutnät över byggöverläggen",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BuildOverlayGrid_Tip": {
+      "v": 1,
+      "t": "Ger ett stort, platt överlägg lite perspektiv, och på ett spegelplan är en ruta exakt ett block, så att du kan räkna längs det för att mäta fordonet. På ett vapens skjutsektor är en ruta tio grader.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorIntersectionLine": {
+      "v": 1,
+      "t": "Markera var två spegelplan korsas",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorIntersectionLine_Tip": {
+      "v": 2,
+      "t": "Ritar en linje där två symmetriplan korsas, där alla fyra speglade kopior möts. Utan den syns inte var planen möts.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorOnEnteringBuildMode": {
+      "v": 1,
+      "t": "Starta byggläget med mittlinjespeglingen på",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorOnEnteringBuildMode_Tip": {
+      "v": 2,
+      "t": "Lägger den lodräta spegeln längs mittlinjen när du går in i byggläget. Det gäller bara när du går in: stänger du av spegeln förblir den av, och att växla mellan fordonet och dess torn sätter inte tillbaka den.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorSeeThrough": {
+      "v": 1,
+      "t": "Spegelplan syns genom skrovet",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorSeeThrough_Tip": {
+      "v": 1,
+      "t": "Ett symmetriplan ligger för det mesta begravt inuti fordonet, så att visa det genom blocken framför är oftast det du vill. Stäng av detta så skärs planet av skrovet som vanlig geometri, vilket lägger mycket mindre genomskinlig yta över det du tittar på.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorSparkles": {
+      "v": 1,
+      "t": "Använd de gamla gnistorna för spegelplan",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorSparkles_Tip": {
+      "v": 2,
+      "t": "Ritar symmetriplanen som svävande gnistor, som de var förr, i stället för genomskinliga ytor. Varje plans gnistor behåller dess färg, och linjen där två plan korsas ritas inte.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorSeeThrough_Tip2": {
+      "v": 2,
+      "t": "Visar spegelplan genom blocken framför dem, så att du kan se ett plan inuti fordonet. När det är av döljer blocken dem.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SimpleLeftBuildRightRemove": {
+      "v": 1,
+      "t": "Vänster för att bygga och höger för att ta bort (standard)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SimpleRightBuildLeftRemove": {
+      "v": 1,
+      "t": "Höger för att bygga och vänster för att ta bort",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SimpleLeftBuildRightRemove_Tip": {
+      "v": 1,
+      "t": "Vänsterklick placerar ett block. Högerklick tar bort blocket under musen.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SimpleRightBuildLeftRemove_Tip": {
+      "v": 1,
+      "t": "Högerklick placerar ett block. Vänsterklick tar bort blocket under musen.",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_SubObjectMirrorPrimary": {
+      "v": 1,
+      "t": "Delkonstruktionens spegelplan (huvud)",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_SubObjectMirrorPrimary_Tip": {
+      "v": 1,
+      "t": "Det huvudsakliga spegelplanet för ett torn eller rotationsblock, som placeras med speglingstangenten när du bygger på det. Fordonets egna plan behåller sina färger.",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_SubObjectMirrorSecondary": {
+      "v": 1,
+      "t": "Delkonstruktionens spegelplan (horisontellt)",
+      "s": 0,
+      "d": ""
+    },
+    "Colour_SubObjectMirrorSecondary_Tip": {
+      "v": 1,
+      "t": "Det horisontella spegelplanet för ett torn eller rotationsblock.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ResetAllOverlayColours_Tip": {
+      "v": 1,
+      "t": "Återställ alla överläggsfärger till standard.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorCentredByBlockCount": {
+      "v": 1,
+      "t": "Centrera spegeln efter antal block",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MirrorCentredByBlockCount_Tip": {
+      "v": 1,
+      "t": "Lägger mittlinjespegeln där fordonet har ungefär lika många block på båda sidor. När det är av läggs den mitt på fordonets bredd.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

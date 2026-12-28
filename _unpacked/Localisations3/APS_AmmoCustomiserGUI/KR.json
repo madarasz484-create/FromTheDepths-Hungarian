@@ -1,0 +1,1511 @@
+{
+  "Items": {
+    "AreaTitle_ShellStatistics": {
+      "v": 2,
+      "t": "포탄 통계",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity": {
+      "v": 2,
+      "t": "예상 포구초속",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_Tip": {
+      "v": 2,
+      "t": "포구초속입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FirePowerPerIntake_Tip": {
+      "v": 1,
+      "t": "완전히 활용된 탄약 급탄기 하나당 이만큼의 화력이 추가됩니다(화력 1 = 초당 소형 미사일 탄두 1개 상당의 피해).",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellPower_Tip": {
+      "v": 1,
+      "t": "포탄 1발의 피해량을 소형 미사일 탄두 개수로 환산한 값입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellInaccuracy_Tip": {
+      "v": 3,
+      "t": "포탄 부품에 따른 기본 부정확도 보정치입니다.\n정확도 기준의 필요 포신 길이 표시에는 이 보정치가 포함되지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthFor0.3_Tip": {
+      "v": 3,
+      "t": "포탄 보정이 적용되기 전 기준입니다.\n부정확도 = 0.3 * (위에 표시된 필요 포신 길이 / 실제 포신 길이)^0.4",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_lengthForFullBurn_Tip": {
+      "v": 1,
+      "t": "모든 추진제가 연소되어 최대 포구초속에 도달하는 데 필요한 포신 길이입니다. 식은 6 * 추진제 길이^0.75입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize_Tip": {
+      "v": 1,
+      "t": "이 포탄 구경에서 포탄을 수용하는 데 필요한 탄약 클립 길이입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost_Tip": {
+      "v": 2,
+      "t": "이 구경에서 이 포탄을 제작하는 데 드는 자재 비용입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime_Tip": {
+      "v": 1,
+      "t": "포탄을 자동장전기에서 발사장치로, 탄약 급탄기에서 자동장전기나 클립으로 이동하는 데 걸리는 시간입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CoolDown_Tip": {
+      "v": 1,
+      "t": "장약의 양이 증가하면 냉각 시간이 늘어납니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailDraw_Tip": {
+      "v": 1,
+      "t": "포탄을 파괴하지 않고 사용할 수 있는 최대 레일 에너지입니다. 증가시키려면 레일 장약을 추가하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedRecoil_Tip": {
+      "v": 1,
+      "t": "반동력은 특정 포신 유형에 따라 보정되며 레일건으로 증가합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic": {
+      "v": 2,
+      "t": "예상 운동 피해",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_Tip": {
+      "v": 2,
+      "t": "포탄 속도에 정비례하는 운동 피해량입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP": {
+      "v": 2,
+      "t": "예상 장갑 관통력 (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_Tip": {
+      "v": 2,
+      "t": "포탄 속도에 정비례하는 장갑 관통 값입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump": {
+      "v": 2,
+      "t": "예상 충격 피해",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_Tip": {
+      "v": 2,
+      "t": "포탄 속도에 정비례하는 충격 피해량입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP": {
+      "v": 2,
+      "t": "충격 장갑 관통력 (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_Tip": {
+      "v": 2,
+      "t": "충격 피해량은 장갑 중첩 보너스와 충돌 각도를 무시합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHEDamage_Tip": {
+      "v": 1,
+      "t": "기폭 시 발생하는 일반 폭발 피해량입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHERadius_Tip": {
+      "v": 1,
+      "t": "기폭 시 발생하는 일반 폭발 반경입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakDamage_Tip": {
+      "v": 1,
+      "t": "기폭 시 발생하는 대투사체 폭발 피해량입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakRadius_Tip": {
+      "v": 1,
+      "t": "기폭 시 발생하는 대투사체 폭발 반경입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHSpall_Tip": {
+      "v": 5,
+      "t": "스폰된 파편의 총 피해량은 이 값을 통과한 블록 장갑 합계의 제곱근으로 나눈 값입니다.\n스폰된 파편의 AP는 HESH 충격파가 통과한 블록 장갑의 두께 가중 평균과 같으며, 박리가 발생한 장갑층은 세 배로 반영됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump_Tip": {
+      "v": 1,
+      "t": "HESH 폭발로 발생하는 운동 충격 피해량입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragCount_Tip": {
+      "v": 1,
+      "t": "폭발 시 발생하는 파편 수입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragDamage_Tip": {
+      "v": 1,
+      "t": "파편의 피해량입니다. 파편 원뿔각이 클수록 피해량이 증가합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle_Tip": {
+      "v": 1,
+      "t": "파편 분산 각도입니다. 포탄 내 모든 탄두의 평균값입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATPenMetric": {
+      "v": 2,
+      "t": "HEAT 관통 수치",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATFragCount": {
+      "v": 2,
+      "t": "{0} ({1} 피해/{2} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATPenMetric": {
+      "v": 2,
+      "t": "2차 HEAT 관통 수치",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EMPStrength_Tip": {
+      "v": 1,
+      "t": "EMP 충격의 강도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction_Tip": {
+      "v": 1,
+      "t": "현재 실드 강도에 곱연산으로 중첩되는 디버프입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength": {
+      "v": 3,
+      "t": "{0}(레이저 강도가 {1}%로 감소)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange": {
+      "v": 2,
+      "t": "피탐지 거리",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange_Tip": {
+      "v": 1,
+      "t": "투사체 경보기가 이 포탄을 탐지할 수 있는 최대 거리입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DisplayAttribute_Health": {
+      "v": 4,
+      "t": "포탄 내구도 ({0} 장갑)",
+      "s": 0,
+      "d": ""
+    },
+    "DisplayAttribute_Health_Desc": {
+      "v": 2,
+      "t": "포탄이 파괴되기 전까지 견딜 수 있는 피해량입니다. 포탄의 부피와 내부 모듈 구성에 따라 결정됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_InvalidDesign": {
+      "v": 1,
+      "t": "유효하지 않은 설계",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Invalid": {
+      "v": 2,
+      "t": "포탄 설계가 유효하지 않습니다. 노즈콘은 전면에, 장약(추진제)은 후면에 있어야 하며, 포탄 구성 요소가 하나 이상 있어야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Detectability": {
+      "v": 1,
+      "t": "피탐지 계수 {0} (적 경보 체계용)",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ShellHealth": {
+      "v": 1,
+      "t": "포탄 내구도가 {0}배로 변경됩니다(레이저 대투사체 체계 방호용).",
+      "s": 0,
+      "d": ""
+    },
+    "Box_MaxLength": {
+      "v": 1,
+      "t": "부품의 최대 길이 {0} mm",
+      "s": 0,
+      "d": ""
+    },
+    "Box_SpeedModifier": {
+      "v": 1,
+      "t": "속도 보정치 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_APModifier": {
+      "v": 1,
+      "t": "장갑 관통력 보정치 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_KineticModifier": {
+      "v": 1,
+      "t": "운동 피해량 보정치 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_InaccuracyModifier": {
+      "v": 1,
+      "t": "부정확도 보정치 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_HealthModifier": {
+      "v": 1,
+      "t": "내구도 보정치 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_TimedFuse": {
+      "v": 2,
+      "t": "시한 신관 {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_TimedFuse_Tip": {
+      "v": 1,
+      "t": "발사 후 지정한 초 수가 지나면 자동으로 폭발합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeAbove": {
+      "v": 2,
+      "t": "고도 {0}m 초과 시 기폭",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeAbove_Tip": {
+      "v": 1,
+      "t": "포탄은 설정한 고도를 초과하면 자동으로 폭발합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeBelow": {
+      "v": 2,
+      "t": "고도 {0}m 미만 시 기폭",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeBelow_Tip": {
+      "v": 1,
+      "t": "포탄은 설정한 고도 미만으로 내려가면 자동으로 폭발합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle": {
+      "v": 2,
+      "t": "파편 원뿔각 {0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_Tip": {
+      "v": 1,
+      "t": "파편 분산 원뿔의 반각입니다. 180°로 설정하면 파편이 완전한 구형으로 퍼집니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset": {
+      "v": 2,
+      "t": "파편 원뿔 고각 오프셋 {0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_Tip": {
+      "v": 1,
+      "t": "파편 방출 원뿔의 고각 오프셋입니다. 파편을 위쪽이나 아래쪽으로 방출할 때 유용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_DepthDistance": {
+      "v": 2,
+      "t": "관통 깊이 {0} [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_DepthDistance_Tip": {
+      "v": 1,
+      "t": "포탄이 폭발하기 전까지 관통할 거리입니다. 이 거리에 도달하기 전에 운동 에너지가 소진되면 자동으로 폭발합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FirstSurface": {
+      "v": 2,
+      "t": "초회 충돌 후 기폭 시간 {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FirstSurface_Tip": {
+      "v": 2,
+      "t": "포탄이 표면에 처음 충돌한 뒤 설정한 시간이 지나면 폭발합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_AngleTolerance": {
+      "v": 2,
+      "t": "편향 허용각 {0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_AngleTolerance_Tip": {
+      "v": 1,
+      "t": "관성 신관이 작동하기 전까지 포탄이 편향될 수 있는 각도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SpecialFactor": {
+      "v": 2,
+      "t": "HE 특수 효과 비율 {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SpecialFactor_Tip": {
+      "v": 3,
+      "t": "HE 탄두를 특수 헤드(성형작약 또는 점착탄두) 뒤에 배치하면 폭발력이 해당 헤드로 집중됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PropellantAmount": {
+      "v": 2,
+      "t": "추진제 양 {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PropellantAmount_Tip": {
+      "v": 1,
+      "t": "추진제 양을 줄여 포탄 속도와 길이를 줄입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SecPenFactor": {
+      "v": 2,
+      "t": "2차 HEAT 관통 계수 {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength_Tip": {
+      "v": 2,
+      "t": "레이저에 영향을 주는 연막과 실드의 강도는 강도 감소 계산 전에 합산됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FirepowerPerIntake": {
+      "v": 2,
+      "t": "급탄기당 화력",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellPower": {
+      "v": 2,
+      "t": "포탄 화력",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellInaccuracy": {
+      "v": 2,
+      "t": "포탄 부정확도 보정치",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthFor0.3": {
+      "v": 2,
+      "t": "0.3° 기본 부정확도에 필요한 포신 길이",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthForFullBurn": {
+      "v": 2,
+      "t": "전체 추진제 연소를 위한 포신 길이",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost": {
+      "v": 3,
+      "t": "{0} (급탄기당 {1}/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime": {
+      "v": 2,
+      "t": "{0}초 (급탄기당 {1} RPM)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CoolDown": {
+      "v": 2,
+      "t": "포신 냉각 시간",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailDraw": {
+      "v": 2,
+      "t": "최대 레일 에너지 사용량",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedRecoil": {
+      "v": 2,
+      "t": "예상 반동력",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHEDamage": {
+      "v": 3,
+      "t": "예상 폭발 피해",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHERadius": {
+      "v": 3,
+      "t": "예상 폭발 반경",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakDamage": {
+      "v": 4,
+      "t": "대투사체 피해량",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakRadius": {
+      "v": 4,
+      "t": "대투사체 폭발 반경",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHSpall": {
+      "v": 2,
+      "t": "HESH 박리 파편 기본 피해량",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragCount": {
+      "v": 2,
+      "t": "파편 수",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragDamage": {
+      "v": 3,
+      "t": "파편당 피해량 ({0} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle": {
+      "v": 2,
+      "t": "파편 원뿔각",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EMPStrength": {
+      "v": 2,
+      "t": "EMP 강도",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction": {
+      "v": 1,
+      "t": "실드 강도가 현재 값의 {0}%로 감소합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Width": {
+      "v": 3,
+      "t": "예광탄 너비 배율 {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Width_Tip": {
+      "v": 2,
+      "t": "표준 포탄을 기준으로 한 예광 궤적의 너비입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ShellEditor": {
+      "v": 2,
+      "t": "포탄 편집기",
+      "s": 0,
+      "d": ""
+    },
+    "Casing_Header": {
+      "v": 1,
+      "t": "장약",
+      "s": 0,
+      "d": ""
+    },
+    "Shell_Header": {
+      "v": 1,
+      "t": "포탄",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PriPenFactor": {
+      "v": 1,
+      "t": "1차 HEAT 관통 계수 {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Pick color button": {
+      "v": 1,
+      "t": "예광탄 색상 선택",
+      "s": 0,
+      "d": ""
+    },
+    "TracerColor": {
+      "v": 1,
+      "t": "예광 색상 선택기",
+      "s": 0,
+      "d": ""
+    },
+    "RightClick": {
+      "v": 1,
+      "t": "<color=magenta>여기에 <color=orange>\"{0}\"</color>을(를) 빠르게 할당하려면 마우스 오른쪽 버튼을 클릭하세요.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "SliderPurpose": {
+      "v": 3,
+      "t": "통계 표시용 구경과 레일 충전량을 선택합니다. 실제 포 동작에는 영향을 주지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDownExplanation": {
+      "v": 1,
+      "t": "구경 프리셋 드롭다운",
+      "s": 0,
+      "d": ""
+    },
+    "DropDownExplanation_Tip": {
+      "v": 1,
+      "t": "이 드롭다운을 사용해 보유 무장 중 하나가 사용하는 구경을 선택하거나, 클립 길이를 정확히 채울 구경을 찾습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "APS Key": {
+      "v": 1,
+      "t": "발사장치 {0}의 통계 보기 ({1} mm)",
+      "s": 0,
+      "d": ""
+    },
+    "ApsStatView": {
+      "v": 1,
+      "t": "이 무장의 구경으로 포탄 능력치를 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "OneMShell": {
+      "v": 1,
+      "t": "{0}mm (1m 클립용)",
+      "s": 0,
+      "d": ""
+    },
+    "OneMShell_Tip": {
+      "v": 1,
+      "t": "1m 클립에 들어가는 포탄의 능력치를 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "TwoMShell": {
+      "v": 1,
+      "t": "{0}mm (2m 클립용)",
+      "s": 0,
+      "d": ""
+    },
+    "TwoMShell_Tip": {
+      "v": 1,
+      "t": "2m 클립에 들어가는 포탄의 능력치를 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ThreeMShell": {
+      "v": 1,
+      "t": "{0}mm (3m 클립용)",
+      "s": 0,
+      "d": ""
+    },
+    "ThreeMShell_Tip": {
+      "v": 1,
+      "t": "3m 클립에 들어가는 포탄의 능력치를 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "FourMShell": {
+      "v": 1,
+      "t": "{0}mm (4m 클립용)",
+      "s": 0,
+      "d": ""
+    },
+    "FourMShell_Tip": {
+      "v": 1,
+      "t": "4m 클립에 들어가는 포탄의 능력치를 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SizMShell": {
+      "v": 1,
+      "t": "{0}mm (6m 클립용)",
+      "s": 0,
+      "d": ""
+    },
+    "SixMShell_Tip": {
+      "v": 1,
+      "t": "6m 클립에 들어가는 포탄의 능력치를 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "EightMShell": {
+      "v": 1,
+      "t": "{0}mm (8m 클립용)",
+      "s": 0,
+      "d": ""
+    },
+    "EightMShell_Tip": {
+      "v": 1,
+      "t": "8m 클립에 들어가는 포탄의 능력치를 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "StatsError": {
+      "v": 1,
+      "t": "유효한 포탄을 생성하면 포탄 통계가 표시됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Basics": {
+      "v": 1,
+      "t": "기초",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Speed_Modifier": {
+      "v": 1,
+      "t": "{0} [m/s] (보정치 x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_LengthMeter": {
+      "v": 1,
+      "t": "{0} [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Time_Name": {
+      "v": 1,
+      "t": "유효 시간",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Time_Tip": {
+      "v": 1,
+      "t": "발사체가 항력으로 감속되기 시작하기 전까지의 시간입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Seconds": {
+      "v": 1,
+      "t": "{0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Range_Name": {
+      "v": 1,
+      "t": "유효 사거리 (추정)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Range_Tip": {
+      "v": 1,
+      "t": "발사체가 항력으로 감속되기 시작하기 전까지의 사거리입니다(포구초속 기준).",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Percent": {
+      "v": 1,
+      "t": "{0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Firepower": {
+      "v": 1,
+      "t": "화력",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Gun": {
+      "v": 1,
+      "t": "포 요구 조건",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize_Name": {
+      "v": 1,
+      "t": "필요한 클립 길이",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellAndCasingLength_Name": {
+      "v": 1,
+      "t": "포탄 + 장약 길이",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellAndCasingLength_Tip": {
+      "v": 1,
+      "t": "포탄과 장약을 합한 길이입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_LengthMm": {
+      "v": 1,
+      "t": "{0} [mm]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellLength_Name": {
+      "v": 1,
+      "t": "포탄 길이",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellLength_Tip": {
+      "v": 1,
+      "t": "포탄 자체의 길이입니다(장약 제외).",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Reload": {
+      "v": 1,
+      "t": "재장전",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost_Name": {
+      "v": 1,
+      "t": "자재 비용",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime_Name": {
+      "v": 1,
+      "t": "재장전 시간",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Kinetic": {
+      "v": 1,
+      "t": "운동 피해",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Kinetic": {
+      "v": 1,
+      "t": "{0} (보정치 x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP2": {
+      "v": 1,
+      "t": "{0} (보정치 x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP2": {
+      "v": 1,
+      "t": "{0} (보정치 x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Table_High_Explosive": {
+      "v": 1,
+      "t": "고폭탄 (HE)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Fragments": {
+      "v": 1,
+      "t": "파편",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Degrees": {
+      "v": 1,
+      "t": "{0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Table_HESH": {
+      "v": 1,
+      "t": "점착유탄 (HESH)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump_Name": {
+      "v": 1,
+      "t": "HESH 충격 피해량 ({0} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_HEAT": {
+      "v": 1,
+      "t": "대전차고폭탄 (HEAT)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATFragCount_Name": {
+      "v": 1,
+      "t": "HEAT 파편 수",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATFragCount_Name": {
+      "v": 1,
+      "t": "2차 HEAT 파편 수",
+      "s": 0,
+      "d": ""
+    },
+    "Table_EMP": {
+      "v": 1,
+      "t": "전자기 펄스 (EMP)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Shield": {
+      "v": 1,
+      "t": "실드 교란",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction_Name": {
+      "v": 1,
+      "t": "실드 강도 감소",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Smoke": {
+      "v": 1,
+      "t": "연막",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength_Name": {
+      "v": 1,
+      "t": "연막 강도",
+      "s": 0,
+      "d": ""
+    },
+    "String_Casing": {
+      "v": 1,
+      "t": "장약",
+      "s": 0,
+      "d": ""
+    },
+    "String_Rear": {
+      "v": 1,
+      "t": "탄미",
+      "s": 0,
+      "d": ""
+    },
+    "String_Body": {
+      "v": 1,
+      "t": "탄체",
+      "s": 0,
+      "d": ""
+    },
+    "String_Nose": {
+      "v": 1,
+      "t": "노즈",
+      "s": 0,
+      "d": ""
+    },
+    "String_Propellant": {
+      "v": 1,
+      "t": "추진제",
+      "s": 0,
+      "d": ""
+    },
+    "String_Cap": {
+      "v": 1,
+      "t": "피모",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fuse": {
+      "v": 1,
+      "t": "신관",
+      "s": 0,
+      "d": ""
+    },
+    "String_Utility": {
+      "v": 1,
+      "t": "유틸리티",
+      "s": 0,
+      "d": ""
+    },
+    "String_Warhead": {
+      "v": 1,
+      "t": "탄두",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyLastPart": {
+      "v": 1,
+      "t": "위치 {1}에 {0} 추가",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyLastPart_Tip": {
+      "v": 1,
+      "t": "마지막으로 배치한 부품 뒤에 같은 부품을 하나 더 추가합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FillWithLastPart": {
+      "v": 1,
+      "t": "헤드 위치까지 {0}으로 채우기",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FillWithLastPart_Tip": {
+      "v": 1,
+      "t": "헤드 위치에 도달할 때까지 모든 슬롯에 마지막으로 배치한 모듈을 복사합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FixInvalid": {
+      "v": 1,
+      "t": "포탄 수정",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FixInvalid_Tip": {
+      "v": 1,
+      "t": "장약 모듈을 포탄 뒤쪽으로 옮기고, 가운데에 있는 헤드/장약 부품을 발견된 가장 흔한 탄두로 교체합니다(탄두가 없으면 HE).",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactorShaped_Desc": {
+      "v": 1,
+      "t": "구리 부피(파편 수)와 관통 깊이의 배분을 정합니다. 이 값을 높게 설정하면 관통 거리는 매우 길어지지만 파편 발생량은 낮아집니다. 낮게 설정하면 관통 깊이는 줄어들지만 파편 발생량은 높아집니다.",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactorSec_Desc": {
+      "v": 1,
+      "t": "구리 부피(파편 수)와 관통 깊이의 배분을 정합니다. 이 값을 높게 설정하면 관통 거리가 매우 길어져 특정 블록을 손상시키거나 파괴할 수 있지만 파편 발생량은 낮아집니다. 낮게 설정하면 관통 깊이는 줄어들고 파편 방출량은 높아집니다. 예를 들어 1m 장갑 뒤에서 많은 양의 파편을 100% 방출하려면 낮게 설정하고, 4m 금속 장갑 뒤에서 적은 양의 파편을 100% 방출하려면 높게 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP": {
+      "v": 1,
+      "t": "예상 KD * AP",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP_Tip": {
+      "v": 1,
+      "t": "운동 피해량에 장갑 관통력(AP)을 곱한 값입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP": {
+      "v": 1,
+      "t": "예상 TD * AP",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP_Tip": {
+      "v": 1,
+      "t": "충격 피해량에 장갑 관통력(AP)을 곱한 값입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Length": {
+      "v": 1,
+      "t": "예광 길이 배율 {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Length_Tip": {
+      "v": 1,
+      "t": "표준 포탄을 기준으로 한 예광 궤적의 길이입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryIntensity": {
+      "v": 1,
+      "t": "소이 강도 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryIntensity_Tip": {
+      "v": 1,
+      "t": "포탄이 일으키는 화재의 강도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryOxidizer": {
+      "v": 1,
+      "t": "소이 산화제 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryOxidizer_Tip": {
+      "v": 1,
+      "t": "포탄에 탑재된 산화제의 양입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Fire": {
+      "v": 1,
+      "t": "소이탄",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireFuel": {
+      "v": 1,
+      "t": "소이 연료",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireFuel_Tip": {
+      "v": 1,
+      "t": "포탄에 탑재된 소이 연료의 양입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireIntensity": {
+      "v": 1,
+      "t": "소이 강도",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireIntensity_Tip": {
+      "v": 1,
+      "t": "강도가 높은 화재는 연료를 더 빨리 태우고 내화성이 높은 재질에 더 많은 피해를 입힙니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireOxidizer": {
+      "v": 1,
+      "t": "소이 산화제",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireOxidizer_Tip": {
+      "v": 1,
+      "t": "산화제 1유닛마다 수중에서 연료 1유닛을 연소할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AreaTitle_CustomisePart": {
+      "v": 1,
+      "t": "<b>{0}</b> 편집",
+      "s": 0,
+      "d": ""
+    },
+    "AreaTitle_PartInfo": {
+      "v": 1,
+      "t": "부품 정보",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump": {
+      "v": 1,
+      "t": "HESH 충격 피해량 {0} ({1} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize": {
+      "v": 1,
+      "t": "필요한 클립 길이 {0}m (포탄 길이 {1}mm, 장약 제외 {2}mm)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATFragCount": {
+      "v": 1,
+      "t": "2차 HEAT 파편 수 {0} ({1} 피해/{2} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimeAndRange": {
+      "v": 1,
+      "t": "유효 시간 {0}s / 유효 사거리 {1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimeAndRange_Tip": {
+      "v": 1,
+      "t": "지상에서 탄속이 유지되는 시간입니다. 이 시간이 지나면 급격히 감속합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_SelectOrMove": {
+      "v": 1,
+      "t": "정보를 보려면 부품을 선택하거나 부품 위에 커서를 놓으세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_Color": {
+      "v": 1,
+      "t": "색상",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactor_Desc": {
+      "v": 1,
+      "t": "파편 수와 관통 깊이의 배분을 정합니다. 값을 높이면 관통 깊이는 커지지만 생성되는 파편 수는 줄고, 낮추면 관통 깊이는 작아지지만 생성되는 파편 수는 늘어납니다. 예를 들어 낮게 설정하면 1m 장갑을 관통한 뒤 많은 파편을, 높게 설정하면 4m 금속 장갑을 관통한 뒤 적은 파편을 방출할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Color": {
+      "v": 1,
+      "t": "색상 [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Color_Tip": {
+      "v": 1,
+      "t": "예광탄의 색상입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorB": {
+      "v": 1,
+      "t": "파란색 [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorG": {
+      "v": 1,
+      "t": "초록색 [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorR": {
+      "v": 1,
+      "t": "빨간색 [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_2": {
+      "v": 1,
+      "t": "파편 원뿔각 [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_2_Tip": {
+      "v": 1,
+      "t": "파편 분산 원뿔의 반각입니다. 180°로 설정하면 파편이 완전한 구형으로 퍼집니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_2": {
+      "v": 1,
+      "t": "파편 고각 오프셋 [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_2_Tip": {
+      "v": 1,
+      "t": "파편 원뿔의 상하 방향 오프셋입니다. 위나 아래로 파편을 퍼뜨릴 때 사용하며, 음수는 아래쪽을 뜻합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PenFactor": {
+      "v": 1,
+      "t": "관통 계수 [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ProxFuseDistance": {
+      "v": 1,
+      "t": "근접 신관 거리 [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ProxFuseDistance_Tip": {
+      "v": 1,
+      "t": "근접 신관은 정면에서만 직접 감지하므로 신뢰도가 낮습니다. 거리를 높게 설정할수록 빗나갈 가능성이 크게 증가합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailDraw": {
+      "v": 1,
+      "t": "레일 에너지 소모량 [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailDraw_Tip": {
+      "v": 1,
+      "t": "레일 에너지 소모량은 레일건으로 발사할 때 충전 후 소비되는 에너지입니다. 충전량과 탄두 등 여러 요소에 따라 실제 소모량이 달라질 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ShellDiameter": {
+      "v": 1,
+      "t": "포탄 구경 [mm]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ShellDiameter_Tip": {
+      "v": 1,
+      "t": "포탄 구경은 능력치에 영향을 줍니다. 이 슬라이더로 가능한 모든 구경에서의 포탄 능력치를 확인할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LengthCap": {
+      "v": 1,
+      "t": "{1}의 길이는 포탄 구경이 {0}mm를 넘으면 {0}mm로 제한됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange_v2": {
+      "v": 1,
+      "t": "탐지 거리",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_Tip_v2": {
+      "v": 1,
+      "t": "장갑 관통력 값으로, 포탄 속도에 정비례합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_v2": {
+      "v": 1,
+      "t": "예상 장갑 관통력(AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_Tip_v2": {
+      "v": 1,
+      "t": "가하는 운동 피해로, 포탄 속도에 정비례합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_v2": {
+      "v": 1,
+      "t": "예상 운동 피해",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_Tip_v2": {
+      "v": 1,
+      "t": "가하는 충격파 피해로, 포탄 속도에 정비례합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_v2": {
+      "v": 1,
+      "t": "예상 충격파 피해",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_Tip_v2": {
+      "v": 1,
+      "t": "포구 초속",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_v2": {
+      "v": 1,
+      "t": "예상 포구 초속",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATPenMetric_v2": {
+      "v": 1,
+      "t": "HEAT 관통 지표",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailCasingDraw": {
+      "v": 1,
+      "t": "레일건 장약 에너지 사용량",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailCasingDraw_Tip": {
+      "v": 1,
+      "t": "레일 장약으로 인해 반동이 {0}%가 되는 레일 에너지의 양입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed": {
+      "v": 1,
+      "t": "미터당 관통 피해 방출량",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed2": {
+      "v": 1,
+      "t": "남은 양의 {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed_Tip": {
+      "v": 2,
+      "t": "포탄은 관통하면서 통과한 구조 블록 1미터마다 남은 운동 피해의 이 비율만큼을 소모합니다. 이 피해는 포탄의 AP로 옆쪽에 충격파 피해로 가해지며 운동 피해 총량에서 차감됩니다. AP가 과도한 포탄이 기체 전체를 깔끔하게 뚫고 지나가지 못하게 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATPenMetric_v2": {
+      "v": 1,
+      "t": "2차 HEAT 관통 지표",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_Tip_v2": {
+      "v": 1,
+      "t": "충격파 피해는 장갑 중첩 보너스와 충격 각도를 무시합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_v2": {
+      "v": 1,
+      "t": "충격파 장갑 관통력(AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Box_FinInaccuracy": {
+      "v": 1,
+      "t": "부정확도 보정치는 탄체에서 핀이 차지하는 비율에 따라 감소하며, 그 효과는 점점 줄어듭니다: 탄체의 5분의 1이 핀이면 {0}, 절반이면 {1}, 전부 핀이면 {2}입니다. 처음 장착하는 핀이 가장 가치가 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailChargeCapacity": {
+      "v": 1,
+      "t": "레일 전하 용량 {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailChargeCapacity_Tip": {
+      "v": 1,
+      "t": "레일 전하 용량을 조정합니다. 최대 레일 에너지 사용량과 장약 길이를 줄입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyShell": {
+      "v": 1,
+      "t": "포탄 복사",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyShell_Tip": {
+      "v": 1,
+      "t": "이 포탄 디자인을 복사하여 어떤 기체의 내장 포탄에든 붙여넣을 수 있게 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell": {
+      "v": 1,
+      "t": "포탄 붙여넣기",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell_Tip": {
+      "v": 1,
+      "t": "이 포탄 디자인을 복사한 포탄 <<{0}>>(으)로 교체합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell_TipEmpty": {
+      "v": 1,
+      "t": "먼저 포탄을 복사하세요",
+      "s": 0,
+      "d": ""
+    },
+    "Box_PayloadModifier": {
+      "v": 1,
+      "t": "페이로드 피해량 보정치 {0} (고폭, 파편, 대공, EMP, 소이, HEAT, HESH)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold": {
+      "v": 1,
+      "t": "{0}초마다 포탄 1발",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold_Name": {
+      "v": 1,
+      "t": "연막 구름 최대 유지",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold_Tip": {
+      "v": 1,
+      "t": "이 포탄이 이 간격으로 같은 연막 구름에 떨어지면, 포탄마다 구름을 다시 최대로 채웁니다. 구름은 최대 {0}까지 쌓이며 포탄 사이에 옅어집니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_FinInaccuracy2": {
+      "v": 2,
+      "t": "부정확도 보정치는 탄체에서 핀이 차지하는 비율에 따라 감소하며, 그 효과는 점점 줄어듭니다: 탄체의 5분의 1이 핀이면 {0}, 절반이면 {1}, 전부 핀이면 {2}입니다. 탄체는 헤드와 장약을 제외한 모든 모듈입니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

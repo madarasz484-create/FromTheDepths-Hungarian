@@ -1,0 +1,593 @@
+{
+  "Items": {
+    "DropDown_PlayerControlled": {
+      "v": 1,
+      "t": "Sterowana przez gracza",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerControlled_Tip": {
+      "v": 1,
+      "t": "Ta frakcja jest sterowana przez gracza i nie ma nadrzędnej AI wydającej rozkazy flocie",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GeneralPurposeAi": {
+      "v": 1,
+      "t": "AI ogólnego przeznaczenia",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GeneralPurposeAi_Tip": {
+      "v": 1,
+      "t": "Ta frakcja jest sterowana przez AI.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsPresentInInstance": {
+      "v": 1,
+      "t": "Frakcja obecna w instancji",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsPresentInInstance_Tip": {
+      "v": 1,
+      "t": "Ta frakcja jest obecna w instancji",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsRemoved": {
+      "v": 1,
+      "t": "Frakcja usunięta z instancji",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsRemoved_Tip": {
+      "v": 1,
+      "t": "Ta frakcja jest usunięta z instancji. Odwołania do niej w grze zostaną w miarę możliwości usunięte.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_WorldPosition": {
+      "v": 1,
+      "t": "Położenie w świecie",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_WorldPosition_Tip": {
+      "v": 1,
+      "t": "Współrzędne są współrzędnymi położenia w świecie.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnOnForce": {
+      "v": 1,
+      "t": "Spawn na jednostce",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnOnForce_Tip": {
+      "v": 1,
+      "t": "Współrzędne są liczone względem wybranej jednostki.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsSet": {
+      "v": 1,
+      "t": "Bandera i kolory floty ustalone",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsSet_Tip": {
+      "v": 1,
+      "t": "Gracze nie mogą zmienić bandery ani kolorów drużyny frakcji",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsOverrideable": {
+      "v": 1,
+      "t": "Bandera i kolory floty do zmiany",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsOverrideable_Tip": {
+      "v": 1,
+      "t": "Gracze mogą zmienić banderę i kolory drużyny frakcji",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UsableOnMapStart": {
+      "v": 1,
+      "t": "Punkt startowy tylko na początku mapy",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UsableOnMapStart_Tip": {
+      "v": 1,
+      "t": "Punkt startowy tylko na początku mapy – później nie będzie dostępny",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusable": {
+      "v": 1,
+      "t": "Punkt startowy po śmierci i na początku mapy",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusable_Tip": {
+      "v": 1,
+      "t": "Uniwersalny punkt startowy",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusableAfterDeath": {
+      "v": 1,
+      "t": "Punkt startowy tylko po śmierci",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusableAfterDeath_Tip": {
+      "v": 1,
+      "t": "Nie można go wybrać jako punktu startowego na początku mapy.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected": {
+      "v": 1,
+      "t": "Nie wybrano jednostki",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected_Tip": {
+      "v": 1,
+      "t": "Prędzej czy później musisz wybrać jednostkę albo wrócić do układu odniesienia świata.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Name": {
+      "v": 1,
+      "t": "{0} {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ErrorChecking": {
+      "v": 1,
+      "t": "Sprawdzanie błędów",
+      "s": 0,
+      "d": ""
+    },
+    "String_NameDesc": {
+      "v": 1,
+      "t": "{0} ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FactionSelector": {
+      "v": 1,
+      "t": "Wybór frakcji",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FactionSetup": {
+      "v": 1,
+      "t": "Konfiguracja frakcji",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Material": {
+      "v": 2,
+      "t": "Początkowe towary",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Material_Tip": {
+      "v": 2,
+      "t": "Początkowe towary / materiały do wydania dla frakcji. Domyślnie 1000 dla graczy i nieskończoność dla frakcji AI",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MultiplayerMaterialFactor": {
+      "v": 1,
+      "t": "Mnożnik materiałów (gra wieloosobowa)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MultiplayerMaterialFactor_Tip": {
+      "v": 1,
+      "t": "Daje tej frakcji więcej lub mniej materiałów niż innym frakcjom. Wartość domyślna 1 odpowiada 100%.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetResourcesInfinite": {
+      "v": 1,
+      "t": "Ustaw nieskończone zasoby",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetResourcesInfinite_Tip": {
+      "v": 1,
+      "t": "Ustawia wszystkie zasoby na nieskończone",
+      "s": 0,
+      "d": ""
+    },
+    "Option_VolumeAllowance": {
+      "v": 1,
+      "t": "Limit objętości",
+      "s": 0,
+      "d": ""
+    },
+    "Option_VolumeAllowance_Tip": {
+      "v": 2,
+      "t": "Ustaw limit objętości dla wszystkich jednostek. Gdy pojazd osiągnie tę objętość, gracz nie będzie mógł go dalej rozbudowywać. Naprawy także ustaną po osiągnięciu tej objętości sprawnych bloków.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetVolumeAllowanceInfinite": {
+      "v": 1,
+      "t": "Ustaw nieskończony limit objętości",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetVolumeAllowanceInfinite_Tip": {
+      "v": 1,
+      "t": "Ustawia wszystkie zasoby na nieskończone",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PlayerSpawnPointSelect": {
+      "v": 1,
+      "t": "Wybór punktu startowego gracza",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewSpawnPoint": {
+      "v": 1,
+      "t": "Dodaj nowy punkt startowy",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewSpawnPoint_Tip": {
+      "v": 1,
+      "t": "Dodaje nowy punkt startowy dla graczy tej frakcji. Punkty startowe można wybierać w misjach fabularnych i trybach wieloosobowych. Pierwszy punkt startowy drużyny 0 jest używany w kampaniach jednoosobowych.",
+      "s": 0,
+      "d": ""
+    },
+    "String_NewSpawnPoint": {
+      "v": 1,
+      "t": "Nowy punkt startowy",
+      "s": 0,
+      "d": ""
+    },
+    "String_NewSpawnPoint_Desc": {
+      "v": 1,
+      "t": "Bez opisu",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PlayerSpawnEdit": {
+      "v": 1,
+      "t": "Edycja punktu startowego gracza",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ReferenceFrameForce": {
+      "v": 1,
+      "t": "Układ odniesienia JEDNOSTKA i pozycja [0,0,0] spawnują gracza w fotelu wybranej jednostki, jeśli to możliwe",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ChairIndex": {
+      "v": 1,
+      "t": "Indeks fotela",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ChairIndex_Tip": {
+      "v": 1,
+      "t": "Wybierz fotel, w którym chcesz się zespawnować. Pozwala to ustawić spawn kierowcy i strzelca w pojazdach. Metodą prób i błędów ustal, który fotel jest który.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ReferenceFrameForce2": {
+      "v": 1,
+      "t": "Układ odniesienia JEDNOSTKA i pozycje inne niż [0,0,0] spawnują gracza w miejscu względem jednostki (w prawo, w górę, do przodu). Ustaw pozycję [0,0,0], jeśli chcesz automagicznie zespawnować się w fotelu.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnEast/West": {
+      "v": 1,
+      "t": "Spawn gracza: wschód(+)/zachód(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnRelativeEastWest": {
+      "v": 1,
+      "t": "Spawn gracza względem jednostki: w prawo(+)/w lewo(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayeSpawnEast/West_Tip": {
+      "v": 1,
+      "t": "Domyślna pozycja spawnu graczy tej drużyny w osi wschód-zachód.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnNorth/South": {
+      "v": 1,
+      "t": "Spawn gracza: północ(+)/południe(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnRelativeNorthSouth": {
+      "v": 1,
+      "t": "Spawn gracza względem jednostki: do przodu(+)/do tyłu(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnNorth/South_Tip": {
+      "v": 1,
+      "t": "Domyślna pozycja spawnu graczy tej drużyny w osi północ-południe.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerAltitude": {
+      "v": 1,
+      "t": "Wysokość gracza (poziom morza to 0)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnRelativeUpDown": {
+      "v": 1,
+      "t": "Spawn gracza względem jednostki: w górę(+)/w dół(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerAltitude_Tip": {
+      "v": 1,
+      "t": "Wysokość spawnu graczy tej drużyny.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerRotationYawAngle": {
+      "v": 1,
+      "t": "Kąt odchylenia gracza (0 to północ, 90 to wschód)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerRotationRelative": {
+      "v": 1,
+      "t": "Obrót gracza względem jednostki (0 to do przodu, 90 to w prawo)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerRotationYawAngle2": {
+      "v": 1,
+      "t": "Obrót graczy tej drużyny przy spawnie.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnPlayer": {
+      "v": 1,
+      "t": "Zespawnuj gracza w tym miejscu",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnPlayer_Tip": {
+      "v": 1,
+      "t": "Przetestuj ten punkt startowy, spawnując się w nim",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisSpawnPoint": {
+      "v": 1,
+      "t": "Usuń ten punkt startowy",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisSpawnPoint_Tip": {
+      "v": 1,
+      "t": "Usuwa ten punkt startowy",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointDeletion": {
+      "v": 1,
+      "t": "Usuwanie punktu startowego",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointDeletion_Desc": {
+      "v": 1,
+      "t": "Czy na pewno chcesz usunąć {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointPosition": {
+      "v": 1,
+      "t": "Nie udało się ustalić pozycji punktu startowego",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointPosition_Desc": {
+      "v": 1,
+      "t": "Nie udało się poprawnie wyznaczyć pozycji punktu startowego",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointRotation": {
+      "v": 1,
+      "t": "Nie udało się ustalić obrotu punktu startowego",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointRotation_Desc": {
+      "v": 1,
+      "t": "Nie udało się poprawnie wyznaczyć obrotu punktu startowego",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FavouriteEditor": {
+      "v": 1,
+      "t": "Edytor ulubionych",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Blueprint_Tip": {
+      "v": 1,
+      "t": "Nazwa schematu służy w niektórych sytuacjach do wyboru obrazów wywiadu i powinna być taka sama jak nazwa pliku pojazdu na dysku.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Unlock": {
+      "v": 1,
+      "t": "Odblokowanie po [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Unlock_Tip": {
+      "v": 1,
+      "t": "Ustaw czas od początku instancji, po którym ten ulubiony projekt zostanie odblokowany i będzie gotowy do użycia.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveThisFavourite": {
+      "v": 1,
+      "t": "Usuń z ulubionych",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveThisFavourite_Tip": {
+      "v": 2,
+      "t": "Trwale usuwa ten ulubiony projekt",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FavouritesBarSelect": {
+      "v": 1,
+      "t": "Wybór paska ulubionych",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFavourite": {
+      "v": 1,
+      "t": "Dodaj nowy ulubiony projekt",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFavourite_Tip": {
+      "v": 1,
+      "t": "Dodaje nowy „ulubiony projekt”. Trafiają one na „pasek skrótów budowy” gracza do użycia w trakcie instancji.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Short": {
+      "v": 1,
+      "t": "Krótka nazwa...",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LineDescription": {
+      "v": 1,
+      "t": "Opis w jednym wierszu...",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LargerDescription": {
+      "v": 1,
+      "t": "Dłuższy (ale wciąż bardzo krótki) opis (opcjonalny)...",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Blueprint": {
+      "v": 1,
+      "t": "Nazwa schematu: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DeleteFaction": {
+      "v": 1,
+      "t": "Usuń frakcję po utracie kwatery głównej",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DeleteFaction_Tip": {
+      "v": 1,
+      "t": "Jeśli frakcja straci podstawową kwaterę główną lub nigdy jej nie miała, sama frakcja i wszystkie jej jednostki zostaną usunięte",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DontDeleteFaction": {
+      "v": 1,
+      "t": "Zachowaj frakcję po utracie kwatery głównej",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DontDeleteFaction_Tip": {
+      "v": 1,
+      "t": "Frakcja i jej jednostki nie zostaną usunięte, jeśli frakcja nie ma podstawowej kwatery głównej",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DropPod": {
+      "v": 1,
+      "t": "Kapsuła desantowa",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DropPod_Tip": {
+      "v": 1,
+      "t": "Gracz zespawnuje się w kapsule desantowej",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Instant": {
+      "v": 1,
+      "t": "Natychmiast",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Instant_Tip": {
+      "v": 1,
+      "t": "Gracz zespawnuje się natychmiast",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerOnly": {
+      "v": 1,
+      "t": "Tylko gracz (bez awatara)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerOnly_Tip": {
+      "v": 1,
+      "t": "Nie można tu zespawnować awatara, tylko gracza/kamerę.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_BothPlayerAndAvatar": {
+      "v": 1,
+      "t": "Gracz ORAZ awatar",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_BothPlayerAndAvatar_Tip": {
+      "v": 1,
+      "t": "Gracz zespawnuje się i od razu zespawnuje awatara.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerAndAvailableForAvatar": {
+      "v": 1,
+      "t": "Gracz, dostępny też dla awatara",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerAndAvailableForAvatar_Tip": {
+      "v": 1,
+      "t": "Gracz zespawnuje się natychmiast, a punkt startowy będzie dostępny także do spawnu awatara.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

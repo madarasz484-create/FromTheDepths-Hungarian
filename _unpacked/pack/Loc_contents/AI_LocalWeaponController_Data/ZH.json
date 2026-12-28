@@ -1,0 +1,173 @@
+{
+  "Items": {
+    "Attribute_AltitudeBracket": {
+      "v": 1,
+      "t": "高度范围为{0}米至{1}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesAboveBlocks_tip": {
+      "v": 1,
+      "t": "我们不接战比这体积小的目标",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesAboveBlocks": {
+      "v": 1,
+      "t": "接战体积大于{0}方块的载具",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumSpeed_tip": {
+      "v": 1,
+      "t": "我们不接战超过此速度的目标",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumSpeed": {
+      "v": 1,
+      "t": "接战的最高速度为{0}米/秒",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeBracket_tip": {
+      "v": 1,
+      "t": "接战的最低和最高海拔。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumDetectionError": {
+      "v": 1,
+      "t": "接战检测误差低于{0}米的载具",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureBracket_tip": {
+      "v": 1,
+      "t": "接战的最小和最大检测特征信号",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureBracket": {
+      "v": 1,
+      "t": "检测特征信号范围{0}米至{1}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureType_tip": {
+      "v": 1,
+      "t": "特征信号筛选使用的检测类型",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureType": {
+      "v": 1,
+      "t": "要筛选的特征信号类型：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumDetectionError_tip": {
+      "v": 1,
+      "t": "我们不接战超出此检测误差的目标",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedToEngageBracket": {
+      "v": 2,
+      "t": "接战速度范围{0}米/秒至{1}米/秒",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedToEngageBracket_tip": {
+      "v": 1,
+      "t": "接战的最低与最高速度。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesRangeBlocks": {
+      "v": 1,
+      "t": "接战载具的区块数量范围{0}个块至{1}个块",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesRangeBlocks_tip": {
+      "v": 1,
+      "t": "接战的最小和最大区块数量",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferUnique": {
+      "v": 1,
+      "t": "优先选择不重复的目标。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferUnique_tip": {
+      "v": 1,
+      "t": "优先瞄准此构造体上其他本地武器控制器未瞄准的目标。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTargetAcceleration": {
+      "v": 1,
+      "t": "瞄准时使用目标加速度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTargetAcceleration_tip": {
+      "v": 1,
+      "t": "对正在转弯或变速的目标计算提前量。如果炮弹总是落在快速或蛇行目标的后方，可能会有帮助。默认关闭。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction": {
+      "v": 1,
+      "t": "沿转弯弧线预测转弯目标",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction_tip": {
+      "v": 3,
+      "t": "需要启用“瞄准时使用目标加速度”。沿转弯目标正在飞行的弧线瞄准，而不是沿其加速度方向直线瞄准。炮弹飞行时间超过5秒时，瞄准效果可能不如只使用目标加速度，甚至不如两项都关闭。超过9秒时不起作用。默认关闭。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadUnguidedMissiles": {
+      "v": 1,
+      "t": "为无制导导弹计算提前量",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadUnguidedMissiles_tip": {
+      "v": 1,
+      "t": "将没有导引头的导弹和鱼雷瞄向目标将要到达的位置，并计入它们的推力、推力上升、阻力和下坠。发射台只在指向这条路径时开火，因此固定的发射台会等待载具对准。默认关闭。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreTargetAltitude": {
+      "v": 1,
+      "t": "距离限制忽略高度差",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreTargetAltitude_tip": {
+      "v": 1,
+      "t": "仅按水平距离衡量距离限制，不计目标高出或低于多少。高度限制仍然有效。默认关闭。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadGuidedMissiles": {
+      "v": 1,
+      "t": "为制导导弹计算提前量",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadGuidedMissiles_tip": {
+      "v": 2,
+      "t": "将制导导弹和鱼雷瞄向目标将要到达的位置，就像它们没有制导一样。炮塔上的发射台只在指向这条路径时开火。固定的发射台照常开火。默认关闭。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

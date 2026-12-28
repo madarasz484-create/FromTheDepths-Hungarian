@@ -1,0 +1,305 @@
+{
+  "Items": {
+    "Attribute_AlwaysRun": {
+      "v": 1,
+      "t": "Funcionar siempre",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AlwaysRun_tip": {
+      "v": 1,
+      "t": "Ejecuta el ciclo a toda velocidad, ignorando el acelerador. Sirve para comprobar la marcha antes de conducir.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChannelName": {
+      "v": 1,
+      "t": "Nombre del canal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChannelName_tip": {
+      "v": 1,
+      "t": "Nombre de este ciclo de marcha. Las articulaciones y los pies con el mismo nombre lo siguen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DeadZone": {
+      "v": 1,
+      "t": "Zona muerta {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DeadZone_tip": {
+      "v": 1,
+      "t": "Entrada necesaria antes de que se muevan las patas. Evita que arrastre los pies cuando la palanca está casi centrada.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FullStrideAt": {
+      "v": 1,
+      "t": "Zancada completa a {0} de la velocidad máxima",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FullStrideAt_tip": {
+      "v": 2,
+      "t": "La fracción de la velocidad máxima a la que el caminante alcanza la zancada y la cadencia completas. Un valor bajo llega casi enseguida; uno alto tarda más. Cero desactiva la progresión. El gráfico muestra dónde está el caminante en la curva.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Agarre en todos los pies {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "Empuje sobre el suelo por cada newton de carga vertical: aproximadamente la aceleración máxima en g del caminante. El botón de configuración lo copia a cada pie de anclaje. Súbelo si los pies resbalan.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoldRideHeight": {
+      "v": 1,
+      "t": "Mantener altura del cuerpo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoldRideHeight_tip": {
+      "v": 2,
+      "t": "Las patas de este canal mantienen el caminante a la altura del cuerpo. La pestaña Marcha de cada pata ajusta cuánto ayuda.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegCount": {
+      "v": 1,
+      "t": "Patas {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegCount_tip": {
+      "v": 2,
+      "t": "Cuántas patas tiene este caminante. Lo rellena el botón de configuración.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LongestStride": {
+      "v": 1,
+      "t": "Zancada más larga {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LongestStride_tip": {
+      "v": 2,
+      "t": "Fracción de la zancada medida que se usa a velocidad. Uno es el alcance completo de la pata. Bájalo si el caminante tropieza consigo mismo a velocidad.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pattern": {
+      "v": 1,
+      "t": "Patrón de patas",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pattern_tip": {
+      "v": 1,
+      "t": "Cómo se reparten las patas a lo largo del ciclo. Lo aplica 'Preparar toda la máquina para caminar'. Manual deja las fases escritas como están.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerBudget": {
+      "v": 1,
+      "t": "Potencia para caminar {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerBudget_tip": {
+      "v": 1,
+      "t": "Potencia máxima por segundo que pueden consumir todas las patas juntas. Se reparte según la demanda; si falta, todas las patas se ralentizan a la vez. Cero significa sin límite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RideHeight": {
+      "v": 1,
+      "t": "Altura del cuerpo {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RideHeight_tip": {
+      "v": 1,
+      "t": "Altura del centro de masas sobre el suelo. Más alta salva terreno irregular; más baja es más estable.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShortestStride": {
+      "v": 1,
+      "t": "Zancada más corta {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShortestStride_tip": {
+      "v": 2,
+      "t": "Fracción de la zancada que se usa desde parado. Sigue la velocidad real, no el acelerador, así que un caminante atascado contra un muro mantiene los pasos cortos. Iguálala a Zancada más larga para desactivarlo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowestCadence": {
+      "v": 1,
+      "t": "Cadencia más lenta {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowestCadence_tip": {
+      "v": 1,
+      "t": "Fracción de la frecuencia de ciclo completa que se usa desde parado. Se multiplica por Zancada más corta, así que ambas bajas significan un arranque lento. El giro sobre el sitio no tiene progresión. Ponlo a uno para aplicar la progresión solo a la zancada.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Speed": {
+      "v": 1,
+      "t": "Velocidad máxima {0} ciclos/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Speed_tip": {
+      "v": 2,
+      "t": "Ciclos de marcha por segundo con el acelerador a fondo. Cada pata da un paso por ciclo, así que los caminantes grandes y lentos necesitan un número bajo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandFraction": {
+      "v": 1,
+      "t": "De pie a {0} del alcance de la pata",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandFraction_tip": {
+      "v": 2,
+      "t": "Altura de pie como fracción del alcance de la pata. Cerca del alcance completo no queda margen para dar pasos, así que el caminante tiembla a cadencia alta. Empieza en torno a 0.75. Cero mantiene la altura construida.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StrideRamp": {
+      "v": 1,
+      "t": "La zancada crece con el acelerador {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StrideRamp_tip": {
+      "v": 1,
+      "t": "Cuánto más cortos son los pasos con poco acelerador. Cero mantiene la zancada completa a cualquier velocidad; uno apenas da pasos hasta que se conduce. La velocidad es zancada por cadencia, así que esto hace mucho más lento el acelerador bajo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnAuthority": {
+      "v": 1,
+      "t": "Girar con las patas {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnAuthority_tip": {
+      "v": 1,
+      "t": "Tamaño del paso para girar: un lado da el paso hacia delante y el otro hacia atrás, así que un giro puro se hace sobre el sitio. Bajo da muchos pasos pequeños y un giro lento; alto da menos pasos largos y uno rápido. Cero desactiva el giro con las patas.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke": {
+      "v": 1,
+      "t": "Movimiento de cadera",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke_tip": {
+      "v": 1,
+      "t": "Cómo las caderas con los pies hacia los lados llevan el pie hacia delante y hacia atrás. Lo aplica 'Preparar toda la máquina para caminar'.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAcross": {
+      "v": 1,
+      "t": "Desfase entre lados {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAcross_tip": {
+      "v": 1,
+      "t": "Cuánto se separan en el ciclo los pasos de los dos lados. 0.5 los pone opuestos, como caminan los insectos y los ciempiés. 0 mantiene cada par a la vez, como caminan los milpiés.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAlongASide": {
+      "v": 1,
+      "t": "Desfase a lo largo de un lado {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAlongASide_tip": {
+      "v": 1,
+      "t": "Cuánto después de su vecina da el paso cada pata, como fracción del ciclo. 0.5 es el trípode de un insecto, 0.33 su marcha tetrápoda, y los valores pequeños, una onda lenta.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveRunsForwards": {
+      "v": 1,
+      "t": "La onda va de atrás hacia delante",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveRunsForwards_tip": {
+      "v": 1,
+      "t": "Activado: cada lado da los pasos desde su pata trasera hacia delante, como los insectos y los milpiés. Desactivado: de delante hacia atrás, como los ciempiés.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandTallWhenStopped": {
+      "v": 1,
+      "t": "Erguirse al detenerse",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandTallWhenStopped_tip": {
+      "v": 1,
+      "t": "Estira las patas cuando el caminante se detiene. Se vuelven a doblar al arrancar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandLowWhenStopped": {
+      "v": 1,
+      "t": "Agacharse al detenerse",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandLowWhenStopped_tip": {
+      "v": 1,
+      "t": "Dobla las patas para bajar el caminante cuando se detiene. Se vuelven a estirar al arrancar. Pulsa el botón de configuración después de activarlo para que las articulaciones puedan doblarse lo suficiente.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PauseOnEachStep": {
+      "v": 1,
+      "t": "Pausa en cada paso {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PauseOnEachStep_tip": {
+      "v": 1,
+      "t": "Para una marcha pesada: cada pie se apoya con suavidad, el caminante se sostiene sobre él y luego se impulsa. Cero es una marcha regular. Los pies necesitan agarre para detener al caminante en cada paso; si no tienen suficiente, resbalan. Sin pausa en los pasos laterales.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_On": {
+      "v": 1,
+      "t": "Generador de marcha activado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_On_tip": {
+      "v": 1,
+      "t": "Desactívalo para detener las patas y quedarse de pie, pidan lo que pidan los controles. Una placa de pruebas puede cambiarlo.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

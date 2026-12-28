@@ -1,0 +1,371 @@
+{
+  "Items": {
+    "String_Default": {
+      "v": 1,
+      "t": "Défault",
+      "s": 0,
+      "d": ""
+    },
+    "String_Simple": {
+      "v": 1,
+      "t": "Simple",
+      "s": 0,
+      "d": ""
+    },
+    "String_None": {
+      "v": 1,
+      "t": "Aucun",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime_Desc": {
+      "v": 1,
+      "t": "Régler le temps de prédiction dérivée du PID sur {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime_Tip": {
+      "v": 1,
+      "t": "Ajuster le temps de prédiction dérivée du PID. Réglez ce terme très bas pour l'ignorer.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint": {
+      "v": 1,
+      "t": "Consigne <<fictive>> : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint_Desc": {
+      "v": 2,
+      "t": "Changer la consigne fictive de {0} à {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint_Tip": {
+      "v": 1,
+      "t": "Changer la consigne fictive",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain": {
+      "v": 1,
+      "t": "<<Gain>> : ",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Desc": {
+      "v": 1,
+      "t": "Régler le gain du PID sur {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Tip": {
+      "v": 1,
+      "t": "Ajuster le gain du PID. Commencez bas et n'augmentez que si nécessaire.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime": {
+      "v": 1,
+      "t": "Temps <<intégral>> {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime_Desc": {
+      "v": 1,
+      "t": "Régler le temps d'annulation intégrale du PID sur {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime_Tip": {
+      "v": 1,
+      "t": "Ajuster le temps d'annulation intégrale du PID. Pour annuler le terme intégral, réglez cette valeur haut. Si elle est basse, l'intégrale prendra une très grande importance.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DerivativeTime": {
+      "v": 1,
+      "t": "Td est le temps dérivé : si vous le réglez sur 2 secondes, le système prédira l'erreur 2 secondes à l'avance et tentera de la corriger dès maintenant. Prédire l'erreur 2 secondes à l'avance est généralement très imprécis, gardez donc ce terme bas (des centièmes de seconde, par exemple)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_IntegralTime": {
+      "v": 1,
+      "t": "Ti est le temps intégral : si vous le réglez sur 2 secondes, le système tentera de corriger toutes les erreurs intégrées précédemment au cours des 2 secondes suivantes.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Error": {
+      "v": 1,
+      "t": "Sortie : {0}. Erreur {1}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Normal": {
+      "v": 1,
+      "t": "Sortie : {0}. Consigne {1}. Valeur actuelle {2}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Saturated": {
+      "v": 1,
+      "t": "Sortie saturée ({0}). Consigne {1}. Valeur actuelle {2}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Saturated_NoSetPoint": {
+      "v": 1,
+      "t": "Sortie saturée ({0}). Erreur {1}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Tip": {
+      "v": 1,
+      "t": "Affiche la sortie (valeur de commande) et signale sa saturation (-100 % ou +100 %). Si la sortie sature, envisagez de réduire le gain.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SettingTiToMaximumValue": {
+      "v": 1,
+      "t": "Vous pouvez créer un contrôleur PI en réglant Td sur 0. Vous pouvez créer un contrôleur PD (à éviter !) en réglant Ti sur sa valeur maximale. Vous pouvez créer un contrôleur P en réglant Td sur 0 et Ti sur sa valeur maximale.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StandardForm": {
+      "v": 1,
+      "t": "Ce PID est sous « forme standard ». La sortie vaut kP (e  +  I/Ti  +  Td d), où kP est le gain, Ti le temps intégral, Td le temps dérivé, I l'intégrale de l'erreur sur toute la durée et d la vitesse de variation de l'erreur dans le temps. e est l'erreur actuelle.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SystemGain": {
+      "v": 1,
+      "t": "kP est le gain du système. Commencez par de très petites valeurs afin d'éviter que la sortie ne sature. Un avertissement s'affichera en cas de saturation.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_PidWorks": {
+      "v": 1,
+      "t": "Fonctionnement d'un PID",
+      "s": 0,
+      "d": ""
+    },
+    "Header_PidWorks_Tip": {
+      "v": 1,
+      "t": "Le texte ci-dessous explique le fonctionnement d'un contrôleur PID",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type": {
+      "v": 1,
+      "t": "Type :",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type_Desc": {
+      "v": 2,
+      "t": "Utiliser le contrôleur {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type_Tip": {
+      "v": 1,
+      "t": "Choisissez le type de contrôleur à utiliser. Si vous choisissez « Aucun », le signal de commande renvoyé sera toujours nul. Cela vous permet d'intégrer efficacement des PID à usage général dans votre conception sans qu'ils entrent en conflit avec les PID de l'IA.",
+      "s": 0,
+      "d": ""
+    },
+    "Off": {
+      "v": 1,
+      "t": "désactivé",
+      "s": 0,
+      "d": ""
+    },
+    "Section_FakeSetPointAdjustment": {
+      "v": 1,
+      "t": "Ajustement de la consigne fictive",
+      "s": 0,
+      "d": ""
+    },
+    "Section_SetPointAdjustment": {
+      "v": 1,
+      "t": "Ajustement de la consigne",
+      "s": 0,
+      "d": ""
+    },
+    "Section_TypeSelection": {
+      "v": 1,
+      "t": "Choix du type",
+      "s": 0,
+      "d": ""
+    },
+    "String_Actual": {
+      "v": 2,
+      "t": "Réel (variable de processus)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Basic": {
+      "v": 1,
+      "t": "Basique",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableCv": {
+      "v": 3,
+      "t": "<color=cyan>Le bleu représente la variable de commande (CV). C'est la sortie du PID et l'entrée des systèmes de propulsion. Ses valeurs maximale et minimale se situent respectivement en haut et en bas du graphique.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Desired": {
+      "v": 2,
+      "t": "Souhaité (consigne)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Drive": {
+      "v": 2,
+      "t": "Commande (variable de commande)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Error": {
+      "v": 1,
+      "t": "Erreur (variable de processus - consigne)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Integral": {
+      "v": 1,
+      "t": "Intégrale",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoneConstant": {
+      "v": 1,
+      "t": "Aucun (constante)",
+      "s": 0,
+      "d": ""
+    },
+    "String_NwhiteIs": {
+      "v": 3,
+      "t": "\nLe blanc représente la valeur du terme intégral (I * kP / Ti). Ses valeurs maximale et minimale se situent respectivement en haut et en bas du graphique.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Pid": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcessVariablePv": {
+      "v": 1,
+      "t": "<color=lime>Le vert représente la variable de processus (PV). C'est la valeur actuelle.</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcessVariablePv2": {
+      "v": 1,
+      "t": "<color=lime>Le contrôleur a une consigne (SP) de 0 : pour simplifier, on peut donc interpréter la ligne verte, qui est la variable de processus (PV), comme l'erreur. Elle doit être ramenée aussi près que possible de 0 (fine ligne noire).</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_SystemSetPointsp": {
+      "v": 2,
+      "t": "<color=red> Le rouge représente la consigne (SP) du système. C'est la demande.</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_HelpPid": {
+      "v": 1,
+      "t": "Aide et explication des PID",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_HelpPid_Tip": {
+      "v": 1,
+      "t": "Découvrez comment fonctionnent les contrôleurs PID.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Pid": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Pid_Tip": {
+      "v": 1,
+      "t": "Ajuster les réglages du contrôleur PID et consulter les graphiques",
+      "s": 0,
+      "d": ""
+    },
+    "Table_BasicMode": {
+      "v": 1,
+      "t": "Réglages du « mode basique »",
+      "s": 0,
+      "d": ""
+    },
+    "Table_NoneMode": {
+      "v": 1,
+      "t": "Réglages du « mode aucun »",
+      "s": 0,
+      "d": ""
+    },
+    "Table_PidModeSettings": {
+      "v": 1,
+      "t": "Réglages du mode PID",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint": {
+      "v": 1,
+      "t": "Activer la consigne fictive",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Disable": {
+      "v": 1,
+      "t": "Désactiver la consigne fictive",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Enable": {
+      "v": 1,
+      "t": "Activer la consigne fictive",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Tip": {
+      "v": 1,
+      "t": "Créer une consigne fictive afin, par exemple, que votre véhicule se déplace avec une inclinaison de 5 degrés plutôt que de 0 degré.",
+      "s": 0,
+      "d": ""
+    },
+    "b_AutotuningSettings": {
+      "v": 1,
+      "t": "Ouvrir les réglages de <<réglage automatique>> de ce PID",
+      "s": 0,
+      "d": ""
+    },
+    "b_AutotuningSettings_Tip": {
+      "v": 1,
+      "t": "Pour certains PID, vous pouvez utiliser un outil de réglage automatique. Cliquez ici pour en savoir plus, gagner du temps et vous éviter bien des maux de tête !",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime": {
+      "v": 1,
+      "t": "Temps <<dérivé>> {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Tip2": {
+      "v": 2,
+      "t": "Ajuster le gain du PID. Commencez bas et n'augmentez que si nécessaire. Un petit véhicule léger a besoin d'un gain bien plus faible qu'un gros. Saisissez-le dans la case pour descendre jusqu'à 0.00001.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Śmigłowce, ich elementy, sposoby budowy i wskazówki.",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Śmigłowce",
+      "s": 0,
+      "d": ""
+    },
+    "2f60d455-ae36-4cbd-81ba-8b52cc82d820_header": {
+      "v": 1,
+      "t": "Podstawy",
+      "s": 0,
+      "d": ""
+    },
+    "b6107612-90db-41b9-86dc-68baa6bb1508_paragraph": {
+      "v": 2,
+      "t": "Umieść blok piasty śmigła z łopatami blisko środka, na belce okrągłej nad konstrukcją główną. W zakładce <<Edytor napędu>> możesz pozostawić sterowanie AI, zostawiając ustawienie automatyczne, albo ręcznie ustawić np. pochylenie i ruch pionowy.  Śmigła działają lepiej, gdy pod nimi jest więcej wolnej przestrzeni.  ",
+      "s": 0,
+      "d": ""
+    },
+    "aad2ba19-38f5-493c-9fa5-215910936c8f_header": {
+      "v": 2,
+      "t": "IMG[manuals/helipropulsion]",
+      "s": 0,
+      "d": ""
+    },
+    "aad2ba19-38f5-493c-9fa5-215910936c8f_paragraph": {
+      "v": 2,
+      "t": "Aby układ zaczął się obracać, musisz wskazać, którą <<osią>> steruje.  Jeśli sterowanie ma przejąć AI, zostawiamy ustawienie automatyczne w oknie <<Reakcja napędu>> – AI ustawi siły według potrzeb.  Jeśli konstrukcja ma nietypowy kształt lub jest trudna do sterowania dla AI, może wymagać ręcznego ustawienia.  Każemy jej sterować ruchem pionowym, zaznaczając <<Ruch boczny i pionowy>> i ustawiając <<W górę>> na <<1>>. Teraz zaznaczamy <<Ustaw. zaaw.>>, odznaczamy <<Natychmiastowe>> i zaznaczamy <<Nieodwracalne>>.  Dzięki temu wirnik będzie rozkręcał się stopniowo jak w prawdziwym śmigłowcu i nie będzie też obracał się wstecz, by ciągnąć w dół.  Gdy będzie trzeba, maszyna będzie spadać swobodnie pod wpływem grawitacji.",
+      "s": 0,
+      "d": ""
+    },
+    "c263737f-e7ea-4b3d-8b66-86d9c61843e5_header": {
+      "v": 1,
+      "t": "Sterowanie odchyleniem i dalsze wskazówki",
+      "s": 0,
+      "d": ""
+    },
+    "c263737f-e7ea-4b3d-8b66-86d9c61843e5_paragraph": {
+      "v": 2,
+      "t": "Następnie potrzebujesz czegoś do sterowania odchyleniem.  Piasta z tyłu, na tym samym poziomie co <<środek masy>>, pozwoli na ruch bez wytwarzania <<momentu obrotowego>> w innych <<osiach>>.  Umieszczenie piasty pod kątem 90 stopni powinno automatycznie ustawić ją na oś odchylenia.  Wystarczy dodać łopaty i gotowe!  Można dalej dodać sterowanie pochyleniem i przechyleniem oraz napęd do przodu, choć do ruchu naprzód można też użyć pochylenia do przodu przy innych ustawieniach AI.",
+      "s": 0,
+      "d": ""
+    },
+    "e61d1848-9b84-48c3-acaf-7a66695574b8_header": {
+      "v": 1,
+      "t": "AI",
+      "s": 0,
+      "d": ""
+    },
+    "e61d1848-9b84-48c3-acaf-7a66695574b8_paragraph": {
+      "v": 1,
+      "t": "Teraz poznamy odpowiednie zachowania, ustawienia i manewry AI.",
+      "s": 0,
+      "d": ""
+    },
+    "3def4b5d-5f8a-40f5-8149-3887ce4e778e_header": {
+      "v": 1,
+      "t": "IMG[manuals/AIbehaviourheli]",
+      "s": 0,
+      "d": ""
+    },
+    "3def4b5d-5f8a-40f5-8149-3887ce4e778e_paragraph": {
+      "v": 1,
+      "t": "Zachowania – dla śmigłowca można użyć różnych zachowań.  Oto <<Przodem do celu, utrzymuj odległość>>.",
+      "s": 0,
+      "d": ""
+    },
+    "a4b7b854-3a9b-4ccd-a77e-04746f735379_header": {
+      "v": 1,
+      "t": "IMG[manuals/AIadjustmentsheli]",
+      "s": 0,
+      "d": ""
+    },
+    "a4b7b854-3a9b-4ccd-a77e-04746f735379_paragraph": {
+      "v": 1,
+      "t": "Korekty – zakładkę korekt AI należy odpowiednio ustawić, aby śmigłowiec dążył do pozostania w powietrzu.",
+      "s": 0,
+      "d": ""
+    },
+    "31604e02-a5d2-4574-9b27-78240e4871e7_header": {
+      "v": 1,
+      "t": "IMG[manuals/AImanoeuvreheli]",
+      "s": 0,
+      "d": ""
+    },
+    "31604e02-a5d2-4574-9b27-78240e4871e7_paragraph": {
+      "v": 1,
+      "t": "Manewry – zakładka manewrów AI. Tu również sprawdzi się wiele manewrów AI, ale dla uproszczenia pokażę kilka ustawień manewru <<Ruch w zawisie>>.",
+      "s": 0,
+      "d": ""
+    },
+    "3c193433-6e2c-4dcc-8886-e4a72ea0170e_header": {
+      "v": 1,
+      "t": "Regulatory PID",
+      "s": 0,
+      "d": ""
+    },
+    "3c193433-6e2c-4dcc-8886-e4a72ea0170e_paragraph": {
+      "v": 1,
+      "t": "Maszynę możemy dodatkowo wyważyć, używając różnych napędów lub powierzchni sterowych do sterowania pochyleniem, przechyleniem, ruchem bocznym, ruchem pionowym, odchyleniem oraz ruchem do przodu i do tyłu. <<Regulatory PID>> to osobny temat, dlatego zajrzyj do sekcji <<PID>> podręcznika.",
+      "s": 0,
+      "d": ""
+    },
+    "f4ff4a8f-7b83-4453-b851-5d2cdef49afb_header": {
+      "v": 1,
+      "t": "Moment obrotowy",
+      "s": 0,
+      "d": ""
+    },
+    "f4ff4a8f-7b83-4453-b851-5d2cdef49afb_paragraph": {
+      "v": 1,
+      "t": "Moment obrotowy wirnika może powodować lekki ruch w odchyleniu, przechyleniu lub pochyleniu. Można go zniwelować wirnikiem obracającym się w przeciwną stronę albo regulatorami PID precyzyjnie sterującymi maszyną.",
+      "s": 0,
+      "d": ""
+    },
+    "17e69e89-fd52-4fd9-869a-2d63dcead5e9_header": {
+      "v": 1,
+      "t": "Automatyczne bloki sterujące",
+      "s": 0,
+      "d": ""
+    },
+    "17e69e89-fd52-4fd9-869a-2d63dcead5e9_paragraph": {
+      "v": 1,
+      "t": "Przy prostszym układzie możesz użyć <<automatycznych bloków sterujących>>, aby automatycznie wprawiać łopaty w ruch. Ustaw warunek i wyzwalacz.",
+      "s": 0,
+      "d": ""
+    },
+    "ffdb1631-b0bf-4973-886e-271bb6310ba5_header": {
+      "v": 1,
+      "t": "Łopaty wirnika na bloku obrotowym",
+      "s": 0,
+      "d": ""
+    },
+    "ffdb1631-b0bf-4973-886e-271bb6310ba5_paragraph": {
+      "v": 1,
+      "t": "Łopaty wirnika na bloku obrotowym to starsza, przestarzała metoda budowy śmigłowców. Wersja z wirnikiem zintegrowanym mniej obciąża system.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Typy pojazdów",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

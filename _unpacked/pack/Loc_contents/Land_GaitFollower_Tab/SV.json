@@ -1,0 +1,467 @@
+{
+  "Items": {
+    "Button_AutoConfigure": {
+      "v": 1,
+      "t": "Ställ in hela benet utifrån hur det är byggt",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigure_Tip": {
+      "v": 1,
+      "t": "Mäter benet och ställer in höft, knä, fotled och fot. Tryck en gång, på valfri led i benet. Väljer ett steg och en steghöjd som lederna klarar, namnger benet och vidgar en leds intervall om den inte kan hålla den byggda posen. Detaljer i loggen.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Opposite": {
+      "v": 1,
+      "t": "Gör detta till motsatt ben",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Opposite_Tip": {
+      "v": 1,
+      "t": "Förskjuter leden en halv cykel och vänder dess svep, så att ett kopierat ben blir det motsatta. Kopiera ett färdigt ben till andra sidan och tryck sedan på detta på kopiorna.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Report": {
+      "v": 1,
+      "t": "Skriv en gångartsrapport till loggen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Report_Tip": {
+      "v": 2,
+      "t": "Loggar allt om gångfordonets gång: generatorn, hur varje led är monterad, vad varje axel kräver och vilka fötter som står i marken. Skicka detta när ett gångfordon inte vill gå.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ShapeToAll": {
+      "v": 1,
+      "t": "Tillämpa formen på alla andra leder",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ShapeToAll_Tip": {
+      "v": 1,
+      "t": "Kopierar ledens drivning, kanal, svep, mitt, kurva och stödfas till alla andra leder på fordonet. Faserna lämnas orörda.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Sine": {
+      "v": 1,
+      "t": "Sinus",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Sine_Tip": {
+      "v": 1,
+      "t": "Mjukt fram och tillbaka. För en kroppsgungning, en motvikt eller en led som aldrig sätter ned en fot.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_StanceSwing": {
+      "v": 1,
+      "t": "Stöd och sving",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_StanceSwing_Tip": {
+      "v": 1,
+      "t": "För en led vars fot når marken. Sveper jämnt medan foten står i marken och återvänder sedan snabbt genom luften.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_SwingLift": {
+      "v": 1,
+      "t": "Lyft vid sving (knän)",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_SwingLift_Tip": {
+      "v": 1,
+      "t": "För ett knä. Håller posen medan foten står i marken och böjs sedan en gång för att lyfta foten när den svingar. Ge det samma fas och stödfas som dess höft.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Triangle": {
+      "v": 1,
+      "t": "Triangel",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Triangle_Tip": {
+      "v": 1,
+      "t": "Konstant takt ut och konstant takt tillbaka, med skarp vändning i varje ände.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Ankle": {
+      "v": 1,
+      "t": "Sätt en kulled längst ned på benet, vänd nedåt, med foten under den, och ställ den på ”håller foten plan”. Den tar ut lutningen från lederna ovanför så att foten ligger plant. Detta använder båda axlarna, så att ställa in den ena ställer in den andra.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Arrived": {
+      "v": 1,
+      "t": "sträcker inte (foten är redan tillräckligt låg)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FootNow": {
+      "v": 1,
+      "t": "Foten är {0}m upp, benet är {1}, och det {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_GroundSeek": {
+      "v": 2,
+      "t": "Låter benet sträcka sig nedåt när dess fot är ovanför marken, så att det kan sjunka ned i en grop. Ge gripfoten nedanför samma bennamn. Det sträcker bara nedåt, och bara när foten står i marken. Använd en led som förlänger benet, oftast knät, inte höften.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMounting": {
+      "v": 1,
+      "t": "En höft måste vara en kulled. Att ställa en axel på att placera foten ställer in båda.\n\nSkaftet kan peka nedåt för ett ben under maskinen, eller åt sidan för ett bredvid den. Leden måste vara vänd framåt eller bakåt längs fordonet, annars paddlar benet åt sidan. Medan fliken är öppen ritas stegriktningen på maskinen, i rött om leden är för mycket vriden.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Välj vad som driver varje axel: dess egen styrenhet, gångcykeln, var foten måste vara eller att hålla foten plan. Bara det valets inställningar visas. Nivåkorrigering läggs ovanpå alla utom att hålla foten plan.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_KneeFit": {
+      "v": 1,
+      "t": "Slå bara på ”monterat baklänges” om leden vrider sig åt motsatt håll mot vad benet behöver. Använd mitten för att ta bort eventuell vinkel den har när benet är rakt.\n\nFör att välja människo- eller fågelknä, använd ”knät böjs framåt” på höften. Att vända knät i stället viker benet dubbelt.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Levelling": {
+      "v": 2,
+      "t": "Dessa får axeln att korrigera när gångfordonet tippar. Fram- och bakben behöver motsatta tecken för fram-bak, och vänster och höger ben motsatta tecken för sida-sida. Om en inställning gör det sämre, byt dess tecken.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoFoot": {
+      "v": 1,
+      "t": "Ingen gripfot heter ’{0}’, så det finns inget att sträcka sig mot",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoLeg": {
+      "v": 1,
+      "t": "Inget bennamn, så axeln sträcker sig inte mot något",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoReach": {
+      "v": 1,
+      "t": "<!Benet är helt utsträckt och har inget utrymme att kliva. Sänk ståhöjden under {0}m.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Now": {
+      "v": 1,
+      "t": "Axeln är vid {0} av sin cykel",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PlaceFoot": {
+      "v": 1,
+      "t": "Axeln beräknas från var foten måste vara: ställ in steg och steghöjd så följer vinklarna. Ställ benets översta led på höft och den under på knä, med samma bennamn på båda.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Planted": {
+      "v": 1,
+      "t": "står i marken",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Reach": {
+      "v": 1,
+      "t": "Benet klarar ett steg på upp till {0}m vid den här höjden",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Reaching": {
+      "v": 1,
+      "t": "sträcker sig {0}m längre ned",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Swinging": {
+      "v": 1,
+      "t": "svingar",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TooLong": {
+      "v": 1,
+      "t": "<!Steg på {0}m begärt, men benet klarar bara {1}m vid den här höjden. Foten når inte fram.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Trim": {
+      "v": 1,
+      "t": "Korrigerar {0}° just nu",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Ankle": {
+      "v": 1,
+      "t": "Håller foten plan",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Ankle_Tip": {
+      "v": 1,
+      "t": "Tar ut lutningen som lederna ovanför ger benet och håller foten plan. Använder båda axlarna. Ingen nivåkorrigering läggs till.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Controller": {
+      "v": 1,
+      "t": "Egen styrenhet",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Controller_Tip": {
+      "v": 2,
+      "t": "Håller den vinkel som styrenheten begär, som ett vanligt rotationsblock. Nivåkorrigering läggs ändå till ovanpå.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Cycle": {
+      "v": 1,
+      "t": "Gångcykeln",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Cycle_Tip": {
+      "v": 1,
+      "t": "Följer en namngiven cykel med fas, svep, mitt och kurva, justerade för hand. För ben är ”var foten måste vara” oftast bättre och är vad inställningsknappen använder. Använd detta för svansar, kroppsgungningar och leder som aldrig sätter ned en fot.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_PlaceFoot": {
+      "v": 1,
+      "t": "Var foten måste vara",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_PlaceFoot_Tip": {
+      "v": 1,
+      "t": "Beräknas från fotens bana: ställ in steg och steghöjd så följer höft- och knävinklarna, utan att leder behöver justeras mot varandra.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ankle": {
+      "v": 1,
+      "t": "Fotled",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ankle_Tip": {
+      "v": 1,
+      "t": "Gör detta till leden som håller foten plan medan resten av benet sveper",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Swivel": {
+      "v": 1,
+      "t": "Vridaxel",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Swivel_Tip": {
+      "v": 1,
+      "t": "Axeln ett vanligt rotationsblock vrider sig kring",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Tilt": {
+      "v": 1,
+      "t": "Lutningsaxel",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Tilt_Tip": {
+      "v": 1,
+      "t": "Kulledens andra axel, som lutar den från dess egen axel",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Gravity": {
+      "v": 1,
+      "t": "Gravitation",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Gravity_Tip": {
+      "v": 1,
+      "t": "Håller foten i nivå med horisonten. Billigare; bra för plan mark.",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Ground": {
+      "v": 1,
+      "t": "Marken under",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Ground_Tip": {
+      "v": 1,
+      "t": "Lägger foten plant mot sluttningen, så att sulan har full kontakt i en backe.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Hip": {
+      "v": 1,
+      "t": "Höft, den översta leden",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Hip_Tip": {
+      "v": 1,
+      "t": "Benets översta led. Lagrar benets mått och räknar ut hela posen.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Knee": {
+      "v": 1,
+      "t": "Knä, leden under",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Knee_Tip": {
+      "v": 1,
+      "t": "Leden under höften. Följer höften och behöver bara samma bennamn.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Låt en gångcykel driva leden i stället för ett kopplingsdäck",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Gångart",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Roll": {
+      "v": 1,
+      "t": "Rollaxel",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Roll_Tip": {
+      "v": 1,
+      "t": "Kulledens tredje axel. Fotplacering och att hålla foten plan flyttar den aldrig, så den kan bara följa sin egen styrenhet eller gångcykeln.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FootStands": {
+      "v": 1,
+      "t": "Var foten står i förhållande till höften. Att ställa in benet mäter detta utifrån hur det är byggt.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMountingQuarterTurn": {
+      "v": 1,
+      "t": "En höft måste vara en kulled. Att ställa en axel på att placera foten ställer in båda.\n\nSkaftet kan peka nedåt för ett ben under gångfordonet, eller åt sidan för ett bredvid det. En höft som är vänd ut från sidan svänger ut låret åt sidan, som ett krabbben. Medan fliken är öppen ritas stegriktningen på gångfordonet, i rött om leden är för mycket vriden.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToLegJoints": {
+      "v": 1,
+      "t": "Kopiera till de andra höfterna eller knäna",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToLegJoints_Tip": {
+      "v": 1,
+      "t": "Ställ in leden som höft eller knä för att kopiera dess inställningar till de andra.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToHips": {
+      "v": 1,
+      "t": "Kopiera till de andra höfterna ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToKnees": {
+      "v": 1,
+      "t": "Kopiera till de andra knäna ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToHips_Tip": {
+      "v": 1,
+      "t": "Kopierar höftens inställningar till alla andra höfter på fordonet. Var och en behåller sitt bennamn, sin fas och sina mått, och dess nivåkorrigering behåller sin riktning.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToKnees_Tip": {
+      "v": 1,
+      "t": "Kopierar knäts inställningar till alla andra knän på fordonet. Vart och ett behåller sitt bennamn, sin fas och sina mått, och dess nivåkorrigering behåller sin riktning.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigureKeeping": {
+      "v": 1,
+      "t": "Ställ in benet, behåll mina inställningar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigureKeeping_Tip": {
+      "v": 1,
+      "t": "Samma sak, men vinkelgränser du har ändrat lämnas orörda, och ett ben som redan är inställt behåller ståhöjd, steghöjd, knäriktning, spridning och fotförskjutning. Steget kortas så att det ryms inom gränserna. Detaljer i loggen.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMountingEitherJoint": {
+      "v": 2,
+      "t": "En höft är en kulled, eller ett rotationsblock vars axel pekar ut genom fordonets sida. På en kulled ställs båda axlarna in när du ställer in en av dem på att placera foten.\n\nSkaftet kan peka nedåt för ett ben under gångfordonet, eller åt sidan för ett bredvid det. En höft som pekar ut från sidan svänger låret utåt i sidled, som ett krabbben. Medan fliken är öppen ritas stegriktningen på gångfordonet, i rött om leden är rollad för långt.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToSecondKnees": {
+      "v": 1,
+      "t": "Kopiera till övriga andra knän ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToSecondKnees_Tip": {
+      "v": 1,
+      "t": "Kopierar det andra knäts inställningar till alla övriga andra knän på fordonet. Vart och ett behåller sitt bennamn och sin vridriktning.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SecondKnee": {
+      "v": 1,
+      "t": "Leden vrider sig när knät ovanför böjs. Välj hur långt med ”Följer knät”. Inställningen av benet från höften ställer in resten.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_SecondKnee": {
+      "v": 1,
+      "t": "Andra knät, under knät",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_SecondKnee_Tip": {
+      "v": 1,
+      "t": "En led under knät. Vrider sig när knät böjs och behöver samma bennamn.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

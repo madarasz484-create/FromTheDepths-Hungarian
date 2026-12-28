@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "Attribute_BearingAveragingTime": {
+      "v": 1,
+      "t": "Tempo de média da marcação {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RangeAveragingTime": {
+      "v": 1,
+      "t": "Tempo de média da distância {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedAveragingTime": {
+      "v": 1,
+      "t": "Tempo de média da velocidade {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumDetectionPoints": {
+      "v": 1,
+      "t": "Mín. de pontos de deteção {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingAveragingTime_tip": {
+      "v": 2,
+      "t": "O período sobre o qual as estimativas de marcação são calculadas em média. Por exemplo, se definir isto como cinco, todas as medições de marcação feitas nos últimos cinco segundos serão usadas para calcular a marcação filtrada atual. Valores baixos resultam em menor latência, mas maior imprecisão. Valores altos resultam em medições mais precisas contra alvos lentos, mas latências maiores contra alvos rápidos. Medições de marcação antigas são corrigidas com a sua posição atual e a velocidade do inimigo antes de serem usadas, por isso pode definir este valor bem alto. 1s deve funcionar na maioria das situações.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RangeAveragingTime_tip": {
+      "v": 2,
+      "t": "O período sobre o qual as estimativas de distância são calculadas em média. Por exemplo, se definir isto como cinco, todas as medições de distância feitas nos últimos cinco segundos serão usadas para calcular a distância filtrada atual. Valores baixos resultam em menor latência, mas maior imprecisão. Valores altos resultam em medições mais precisas contra alvos lentos, mas latências maiores contra alvos rápidos. Medições de marcação antigas são corrigidas com a sua posição atual e a velocidade do inimigo antes de serem usadas, por isso pode definir este valor bem alto. 1s deve funcionar na maioria das situações.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedAveragingTime_tip": {
+      "v": 2,
+      "t": "A velocidade é calculada medindo a variação da posição filtrada do inimigo nos últimos 'Tempo de cálculo da velocidade' segundos. Valores maiores podem ignorar oscilações rápidas no movimento do alvo, mas não recuperam bem depois de um inimigo fazer uma curva. 2s deve funcionar na maioria das situações.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumDetectionPoints_tip": {
+      "v": 1,
+      "t": "O número mínimo de pontos de deteção a usar, sobrepondo os tempos de média de marcação/distância. Isto permite usar tempos de média menores sem perder um alvo nem recorrer à deteção automática quando as taxas de deteção são baixas. Por exemplo, se receber 5 deteções por segundo, definir os tempos de média como 1s e definir isto como 10, será feita a média de 2s de deteções.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

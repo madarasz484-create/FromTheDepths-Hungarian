@@ -1,0 +1,173 @@
+{
+  "Items": {
+    "Attribute_AltitudeBracket": {
+      "v": 1,
+      "t": "Altitude bracket {0}m up to {1}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_AltitudeBracket_tip": {
+      "v": 1,
+      "t": "Min and max altitudes to engage.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_MaximumSpeed": {
+      "v": 1,
+      "t": "Maximum speed to engage {0} m/s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_MaximumSpeed_tip": {
+      "v": 1,
+      "t": "We will not engage targets above this speed",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_EngageVehiclesAboveBlocks": {
+      "v": 1,
+      "t": "Engage vehicles above {0} blocks",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_EngageVehiclesAboveBlocks_tip": {
+      "v": 1,
+      "t": "We will not engage targets below this size",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_MaximumDetectionError": {
+      "v": 1,
+      "t": "Engage vehicles below {0}m detection error",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_MaximumDetectionError_tip": {
+      "v": 1,
+      "t": "We will not engage targets above this detection error",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_SignatureType": {
+      "v": 1,
+      "t": "Signature type to filter on: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_SignatureType_tip": {
+      "v": 1,
+      "t": "The detection type to use in the signature filter",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_SignatureBracket": {
+      "v": 1,
+      "t": "Detection signature range {0}m up to {1}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_SignatureBracket_tip": {
+      "v": 1,
+      "t": "Min and max detection signatures to engage",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_SpeedToEngageBracket": {
+      "v": 2,
+      "t": "Speed to engage bracket {0}m/s up to {1}m/s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_SpeedToEngageBracket_tip": {
+      "v": 1,
+      "t": "Min and max speeds to engage.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_EngageVehiclesRangeBlocks": {
+      "v": 1,
+      "t": "Engage vehicles in this block count range {0} blocks up to {1} blocks",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_EngageVehiclesRangeBlocks_tip": {
+      "v": 1,
+      "t": "Min and max block count to engage.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_PreferUnique": {
+      "v": 1,
+      "t": "Prefer unique targets.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_PreferUnique_tip": {
+      "v": 1,
+      "t": "Prioritise aiming at targets that are not being targetted by other local weapon controllers on this construct.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_UseTargetAcceleration": {
+      "v": 1,
+      "t": "Use target acceleration when aiming",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_UseTargetAcceleration_tip": {
+      "v": 1,
+      "t": "Leads targets that are turning or changing speed. May help if shells land behind fast or weaving targets. Off by default.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_UseTurnPrediction": {
+      "v": 1,
+      "t": "Predict turning targets around their turn",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_UseTurnPrediction_tip": {
+      "v": 3,
+      "t": "Needs 'Use target acceleration'. Follows the arc a turning target is flying instead of aiming straight along its acceleration. With more than 5 seconds of shell flight it may aim worse than target acceleration alone, or even worse than with both off. Does nothing past 9 seconds. Off by default.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_LeadUnguidedMissiles": {
+      "v": 1,
+      "t": "Lead unguided missiles",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_LeadUnguidedMissiles_tip": {
+      "v": 1,
+      "t": "Aims missiles and torpedoes that have no seeker where the target will be, using their thrust, ramp-up, drag and drop. Launchers fire only when they point along that path, so fixed launchers wait for the vehicle to line up. Off by default.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_IgnoreTargetAltitude": {
+      "v": 1,
+      "t": "Ignore altitude difference for distance limits",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_IgnoreTargetAltitude_tip": {
+      "v": 1,
+      "t": "Measures the range limits along the level, ignoring how far above or below the target is. The altitude limits still apply. Off by default.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_LeadGuidedMissiles": {
+      "v": 1,
+      "t": "Lead guided missiles",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    },
+    "Attribute_LeadGuidedMissiles_tip": {
+      "v": 2,
+      "t": "Aims guided missiles and torpedoes where the target will be, as if they had no guidance. Launchers on turrets fire only when they point along that path. Fixed launchers fire as before. Off by default.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\LwcData.cs"
+    }
+  },
+  "Language": 1
+}

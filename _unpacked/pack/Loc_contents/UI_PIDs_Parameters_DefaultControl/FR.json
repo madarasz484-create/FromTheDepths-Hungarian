@@ -1,0 +1,17 @@
+{
+  "Items": {
+    "Attribute_ResponseWidth": {
+      "v": 1,
+      "t": "Largeur de réponse {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ResponseWidth_tip": {
+      "v": 1,
+      "t": "À 0, le contrôleur renvoie 1 si la consigne est au-dessus de la variable mesurée et -1 si elle est en dessous. Si vous réglez la largeur de réponse à 5, le contrôleur renvoie 1 quand la variable mesurée est 5 points sous la consigne et -1 quand elle est 5 points au-dessus, avec une interpolation linéaire pour que la sortie soit 0 quand la variable mesurée égale la consigne. Cela adoucit un peu le système de contrôle.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

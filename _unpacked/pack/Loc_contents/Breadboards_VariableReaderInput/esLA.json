@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Attribute_VariableReaderInput": {
+      "v": 1,
+      "t": "Lector de variables",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VariableReaderInput_tip": {
+      "v": 1,
+      "t": "Lee variables (de todo tipo, incluidos arrays) de los datos compartidos.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReadLagOfArrayIndices": {
+      "v": 1,
+      "t": "Retraso de lectura de {0} índices del array",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReadLagOfArrayIndices_tip": {
+      "v": 1,
+      "t": "Se resta del índice (segundo pin de entrada, opcional) para que, si hay protoboards escribiendo en el elemento X en este fotograma, leamos del elemento X-1. Lo prudente es ajustarlo a 1.",
+      "s": 0,
+      "d": ""
+    },
+    "String_NotAvailable": {
+      "v": 1,
+      "t": "{0} no está disponible en {1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Lee variables de los datos compartidos.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Input": {
+      "v": 1,
+      "t": "El índice del que leer, para leer arrays de datos. Opcional; por defecto es 0. Se aceptan valores entre 0 y 1000. Por encima de 1000 vuelve a empezar desde 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_InputIndexIsPassed": {
+      "v": 1,
+      "t": "El índice de entrada se pasa a esta salida",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Unknown": {
+      "v": 1,
+      "t": "Desconocido",
+      "s": 0,
+      "d": ""
+    },
+    "String_GetString": {
+      "v": 1,
+      "t": "Lee \"{0}\" de {1}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

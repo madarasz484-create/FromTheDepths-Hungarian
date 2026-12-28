@@ -1,0 +1,743 @@
+{
+  "Items": {
+    "Display_Identifier": {
+      "v": 1,
+      "t": "식별자",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Identifier_Tip": {
+      "v": 1,
+      "t": "이 블록의 고유 식별자입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Material": {
+      "v": 1,
+      "t": "사용할 재질",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Material_Tip": {
+      "v": 1,
+      "t": "재질 ID를 붙여넣습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mesh": {
+      "v": 1,
+      "t": "사용할 메시",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mesh_Tip": {
+      "v": 1,
+      "t": "메시 ID를 붙여넣습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaterialCost": {
+      "v": 1,
+      "t": "자재 비용",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaterialCost_Tip": {
+      "v": 1,
+      "t": "이 아이템의 자재 비용입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingBlockPlacingSurfaces": {
+      "v": 1,
+      "t": "블록 배치 표면 변경",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingBlockPlacingSurfaces_Tip": {
+      "v": 1,
+      "t": "이 블록을 배치하기 위해 기체 내 다른 블록에 연결할 수 있는 면입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "GUI_AnotherBlockInIn": {
+      "v": 2,
+      "t": "{0} 표면은 다른 블록과 연결할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Weight": {
+      "v": 1,
+      "t": "중량",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Weight_Tip": {
+      "v": 1,
+      "t": "블록의 중량입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Health": {
+      "v": 1,
+      "t": "체력",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Health_Tip": {
+      "v": 1,
+      "t": "블록의 체력입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ArmourClass": {
+      "v": 1,
+      "t": "장갑도",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ArmourClass_Tip": {
+      "v": 1,
+      "t": "블록의 장갑도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CalcRadar": {
+      "v": 1,
+      "t": "메시에서 레이더 반사 계산",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CalcRadar_Tip": {
+      "v": 1,
+      "t": "메시의 평균 레이더 반사량을 계산합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Radar&SonarWeighting": {
+      "v": 1,
+      "t": "레이더 및 소나 가중치",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ExtendedOptions": {
+      "v": 1,
+      "t": "확장 옵션",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ExtendedOptions_Tip": {
+      "v": 1,
+      "t": "아래 토글 버튼을 눌러 확장 옵션을 편집할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewExtraSettings": {
+      "v": 1,
+      "t": "추가 설정 보기",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewExtraSettings_Tip": {
+      "v": 1,
+      "t": "추가 옵션 표시를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WaterTight": {
+      "v": 1,
+      "t": "수밀",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WaterTight_Tip": {
+      "v": 1,
+      "t": "수밀 블록은 에어 펌프가 작동할 수 있는 밀폐 공간을 만듭니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockPathfinding": {
+      "v": 1,
+      "t": "경로 탐색 차단",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockPathfinding_Tip": {
+      "v": 1,
+      "t": "문을 제외한 모든 블록은 현재 경로 탐색을 차단합니다. NPC와 수리 로봇은 경로를 탐색해 문을 통과할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewMesh": {
+      "v": 1,
+      "t": "배치 시 메시 보기",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewMesh_Tip": {
+      "v": 1,
+      "t": "블록을 배치할 때 큐브 대신 블록의 메시를 표시합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PointForward": {
+      "v": 1,
+      "t": "항상 전방을 향함",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PointForward_Tip": {
+      "v": 1,
+      "t": "블록이 항상 기체의 전방을 향하게 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnSkyFortress": {
+      "v": 1,
+      "t": "스카이 포트리스에 배치 가능",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnSkyFortress_Tip": {
+      "v": 1,
+      "t": "요새에 이 블록을 배치할 수 있도록 허용하거나 금지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnStructure": {
+      "v": 1,
+      "t": "구조물 위에 배치 가능",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnStructure_Tip": {
+      "v": 1,
+      "t": "구조물에 이 블록을 배치할 수 있도록 허용하거나 금지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnVehicle": {
+      "v": 1,
+      "t": "기체에 배치 가능",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnVehicle_Tip": {
+      "v": 1,
+      "t": "기체에 이 블록을 배치할 수 있도록 허용하거나 금지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AutomaticallyGenerate": {
+      "v": 1,
+      "t": "콜라이더 자동 생성",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AutomaticallyGenerate_Tip": {
+      "v": 1,
+      "t": "이 옵션을 선택한 모든 블록을 덮는 콜라이더를 게임에서 생성합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StructuralComponent": {
+      "v": 1,
+      "t": "구조 부품으로 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StructuralComponent_Tip": {
+      "v": 1,
+      "t": "구조 부품을 쌓으면 장갑도가 증가합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ListInEntireBlockCatalogue": {
+      "v": 1,
+      "t": "EntireBlockCatalogue에 등록",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ListInEntireBlockCatalogue_Tip": {
+      "v": 1,
+      "t": "이 옵션을 선택하면 MainConstruct.iBlockTypeStorage.EntireBlockCatalogue와 GetConstructableOrSubConstructable().iBlockTypeStorageSpecific.EntireBlockCatalogue가 배치된 해당 유형의 모든 블록을 기록합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_CustomizableName": {
+      "v": 2,
+      "t": "고유 ID를 사용합니까?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_CustomizableName_Tip": {
+      "v": 2,
+      "t": "블록이 고유 ID 정수를 받아 IdSet.Id 속성에 넣도록 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LowerLevelOfDetail": {
+      "v": 1,
+      "t": "사용 가능한 경우 낮은 세밀도(LOD)로 렌더링",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LowerLevelOfDetail_Tip": {
+      "v": 1,
+      "t": "포신 등 일반 렌더링 과정에 포함되지 않는 항목은 이 옵션을 끄세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ImportantComponentView": {
+      "v": 1,
+      "t": "'중요 구성품 보기'에서 표시",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ImportantComponentView_Tip": {
+      "v": 1,
+      "t": "빌드 모드에는 '중요 구성품'만 표시하는 설정이 있습니다. 이 모드에서 표시하려면 이 옵션을 켜세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VisibleBandTransmission": {
+      "v": 1,
+      "t": "가시광선 대역 전송 허용",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VisibleBandTransmission_Tip": {
+      "v": 1,
+      "t": "이 옵션을 켜면 가시광선 대역 센서의 시야를 가리지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IrBandTransmission": {
+      "v": 1,
+      "t": "적외선 대역 전송 허용",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IrBandTransmission_Tip": {
+      "v": 1,
+      "t": "이 옵션을 켜면 적외선 대역 센서의 시야를 가리지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RadarBandTransmission": {
+      "v": 1,
+      "t": "레이더 대역 전송 허용",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RadarBandTransmission_Tip": {
+      "v": 1,
+      "t": "이 옵션을 켜면 레이더 대역 센서의 시야를 가리지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SonarBandTransmission": {
+      "v": 1,
+      "t": "소나 대역 전송 허용",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SonarBandTransmission_Tip": {
+      "v": 1,
+      "t": "이 옵션을 켜면 소나 대역 센서의 시야를 가리지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpSusceptability": {
+      "v": 1,
+      "t": "EMP 취약성",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpSusceptability_Tip": {
+      "v": 1,
+      "t": "EMP 타격 중 이 블록에 피해를 줄 수 있는 양을 결정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpDamageFactor": {
+      "v": 1,
+      "t": "EMP 피해 계수",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpDamageFactor_Tip": {
+      "v": 1,
+      "t": "EMP 피해 계수는 취약성을 높이고 피해 계수를 낮게 설정해 보호 블록을 만들 수 있게 합니다. 이 블록은 EMP를 흡수하지만 피해는 적게 받습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpResistivity": {
+      "v": 1,
+      "t": "EMP 저항률",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpResistivity_Tip": {
+      "v": 1,
+      "t": "EMP 저항률은 EMP가 블록을 통과할 때 EMP 전위를 소모시킵니다. 이 과정에서 블록은 피해를 받지 않습니다. 목재는 저항률이 높습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_HeatDamage": {
+      "v": 1,
+      "t": "HEAT 피해",
+      "s": 0,
+      "d": ""
+    },
+    "Option_HeatDamage_Tip": {
+      "v": 1,
+      "t": "HEAT 제트가 블록을 통과할 때 입는 피해입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DefaultDragModifiersHelperTool": {
+      "v": 1,
+      "t": "기본 항력 보정 도구",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DefaultDragModifiersHelperTool_Tip": {
+      "v": 1,
+      "t": "아래 도구를 사용해 일반 형상에 기본 항력 보정값을 적용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DragOptions": {
+      "v": 1,
+      "t": "항력 옵션",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DragOptions_Tip": {
+      "v": 1,
+      "t": "아래 토글 버튼을 눌러 항력 옵션을 편집할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewDragSettings": {
+      "v": 1,
+      "t": "항력 설정 보기",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewDragSettings_Tip": {
+      "v": 1,
+      "t": "항력 옵션 표시를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HorizontalMirrorReplacement": {
+      "v": 1,
+      "t": "수평 미러링 대체 아이템",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HorizontalMirrorReplacement_Tip": {
+      "v": 1,
+      "t": "다른 아이템의 GUID를 붙여넣으면 이 아이템을 수평 미러링할 때 해당 아이템이 배치됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_VerticalMirrorReplacement": {
+      "v": 1,
+      "t": "수직 미러링 대체 아이템",
+      "s": 0,
+      "d": ""
+    },
+    "Display_VerticalMirrorReplacement_Tip": {
+      "v": 1,
+      "t": "다른 아이템의 GUID를 붙여넣으면 이 아이템을 수직 미러링할 때 해당 아이템이 배치됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BlockGroupOptions": {
+      "v": 1,
+      "t": "코딩 및 블록 그룹 옵션",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BlockGroupOptions_Tip": {
+      "v": 1,
+      "t": "조정 가능한 변수와 블록 그룹 관련 항목을 표시합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show": {
+      "v": 1,
+      "t": "이 값 표시",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show_Tip": {
+      "v": 1,
+      "t": "코드 및 블록 그룹 옵션을 표시합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ItemSizeInformation": {
+      "v": 1,
+      "t": "아이템 크기 정보",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ItemSizeInformation_Tip": {
+      "v": 1,
+      "t": "아이템 크기를 표시합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show_Tip2": {
+      "v": 1,
+      "t": "아이템 크기 편집 옵션 표시",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PreviewThisItem": {
+      "v": 1,
+      "t": "이 아이템 미리보기",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PreviewThisItem_Tip": {
+      "v": 1,
+      "t": "이 아이템을 생성하여 렌더링합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LowLevelOfDetailColor": {
+      "v": 1,
+      "t": "낮은 세밀도(LOD) 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LowLevelOfDetailColor_Tip": {
+      "v": 1,
+      "t": "낮은 세밀도(LOD)로 렌더링할 때 사용할 기본 색상을 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_HighlightColor": {
+      "v": 1,
+      "t": "강조 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GeometricPresetSelection": {
+      "v": 1,
+      "t": "형상 프리셋 선택",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GeometricPresetSelection_Tip": {
+      "v": 1,
+      "t": "다음 옵션으로 프리셋 형상을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AssignPresets": {
+      "v": 1,
+      "t": "블록 형상 프리셋 할당: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AssignPresets_Tip": {
+      "v": 1,
+      "t": "프리셋 크기에 따라 메시, 아이템 크기, 부피 계수, 항력을 설정합니다. 비용과 질량은 설정하지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MaterialCost": {
+      "v": 1,
+      "t": "자재비: <b>{0}</b>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Health": {
+      "v": 1,
+      "t": "<i>체력: </i><b>{0}</b><i> | 장갑도: </i><b>{1}</b> | <i>중량: </i><b>{2}</b> | {3}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ThisComponentIsStructurallySound": {
+      "v": 3,
+      "t": "구조적으로 견고하며 다른 구조 블록의 장갑도를 높입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FullyLoaded": {
+      "v": 1,
+      "t": "내용물을 가득 채운 상태로 제공됩니다. 내용물 자재 비용: <b>{0}</b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_RelativeBuoyancyOf": {
+      "v": 2,
+      "t": "상대 부력: {2}{0} (빈 공간은 +{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StructuralBonus": {
+      "v": 2,
+      "t": "최대 구조 장갑도 증가:",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StructuralBonusValue": {
+      "v": 1,
+      "t": "+{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BeamHealthBonus": {
+      "v": 1,
+      "t": "길이 {0}m에 따른 추가 체력:",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Exhaust": {
+      "v": 1,
+      "t": "배기 통과 허용",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Exhaust_Tip": {
+      "v": 1,
+      "t": "이 옵션을 켜면 배기를 차단하지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingSupportSurfaces": {
+      "v": 1,
+      "t": "지지면 변경",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingSupportSurfaces_Tip": {
+      "v": 1,
+      "t": "지지면은 부착 블록의 제한을 무시하고 부착할 수 있게 해줍니다.",
+      "s": 0,
+      "d": ""
+    },
+    "GUI_SupportOtherBlocks": {
+      "v": 1,
+      "t": "{0} 표면은 다른 블록을 지탱할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ActiveBlock": {
+      "v": 1,
+      "t": "활성 블록 링크",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ActiveBlock_Tip": {
+      "v": 1,
+      "t": "활성 블록 식별자를 붙여넣어 서브 오브젝트가 스폰할 블록을 지정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableInPrefab": {
+      "v": 1,
+      "t": "프리펩에서 사용",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableInPrefab_Tip": {
+      "v": 1,
+      "t": "이 옵션을 끄면 이 블록을 프리펩에 저장하거나 기존 프리펩에서 배치할 수 없습니다. 구형 블록을 사용 중단 처리할 때 사용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Flammability": {
+      "v": 1,
+      "t": "가연성",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Flammability_Tip": {
+      "v": 1,
+      "t": "연소 중인 재질은 피해 1점마다 이 수치만큼 화재에 연료를 추가합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FireResistance": {
+      "v": 1,
+      "t": "화염 저항",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FireResistance_Tip": {
+      "v": 1,
+      "t": "저항성이 높은 재질은 강도가 낮은 화재로부터 받는 피해가 줄거나 전혀 받지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StoppingPower": {
+      "v": 1,
+      "t": "저지력",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StoppingPower_Tip": {
+      "v": 1,
+      "t": "블록이 발사체를 관통시키기 전까지 한 번의 명중에서 받을 수 있는 피해량입니다. (음수이면 내구도 값을 사용)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LimitedStoppingPowerWarning": {
+      "v": 2,
+      "t": "이 블록의 저지력을 초과하는 관통 공격은 블록에 피해를 주고 관통합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PoleAirgapWarning": {
+      "v": 1,
+      "t": "기둥은 둥근 형태 때문에 다른 블록과 연결된 부분 근처에서 HEAT/HESH를 작동시킬 만큼 충분한 공기층을 제공하지 못합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StoppingPower": {
+      "v": 1,
+      "t": "<i>저지력: </i><b>{0}</b><i>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ArmourForHeatAndHesh": {
+      "v": 1,
+      "t": "HEAT와 HESH는 장갑을 통과하듯 이 블록을 통과합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ArmourForHeatAndHesh": {
+      "v": 1,
+      "t": "HEAT 및 HESH에 대해 장갑으로 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ArmourForHeatAndHesh_Tip": {
+      "v": 1,
+      "t": "HEAT와 HESH가 이 블록에서 소모되지 않고, 장갑을 통과하듯 이 블록을 통과합니다. 체력이 높은 대형 블록에 사용하세요. 구조 부품은 원래 HEAT와 HESH에 대해 장갑으로 취급됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MirrorSymmetry": {
+      "v": 1,
+      "t": "미러 대칭: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MirrorSymmetry_Tip": {
+      "v": 1,
+      "t": "이 블록이 거울에 비춰도 똑같이 보이는 방향입니다. 건조 미러는 차이가 보이지 않도록 복사본을 회전시킵니다. 눌러서 변경합니다. 미러 대체 항목이 없을 때만 사용됩니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

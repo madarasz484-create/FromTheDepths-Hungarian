@@ -1,0 +1,539 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "Grafik",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableGPUOcean": {
+      "v": 1,
+      "t": "GPU-Ozean aktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_CannotChangeOceanInMP": {
+      "v": 1,
+      "t": "Du kannst den Ozeantyp im Mehrspieler-Spiel nicht verändern. Alle Clients verwenden denselben Wassertyp wie der Host.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ExtraShadows_Tip": {
+      "v": 1,
+      "t": "Dürfen Fahrzeugbeleuchtungen Schatten werfen?",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ExtraShadows": {
+      "v": 1,
+      "t": "Zusätzliche Schattenerzeuger aktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableBloom_Tip": {
+      "v": 1,
+      "t": "Bloom aktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableBloom": {
+      "v": 1,
+      "t": "Bloom aktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableAmbientOcc_Tip": {
+      "v": 1,
+      "t": "Umgebungsokklusion aktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableAmbientOcc": {
+      "v": 1,
+      "t": "Umgebungsokklusion aktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Advanced": {
+      "v": 1,
+      "t": "Erweiterte Optionen",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullReflectionProbe_Tip": {
+      "v": 2,
+      "t": "Eine Reflexionssonde lässt glänzende Blöcke ihre Umgebung spiegeln. Dies ist grafisch anspruchsvoll.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullReflectionProbe": {
+      "v": 1,
+      "t": "Vollständige Reflexionssonde",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_InfreqProbeUpdates_Tip": {
+      "v": 1,
+      "t": "Reflexionen in glänzenden Blöcken werden selten aktualisiert, und du siehst nur die Umgebung, nicht andere Teile des Fahrzeugs in der Reflexion",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_InfreqProbeUpdates": {
+      "v": 2,
+      "t": "Seltene Aktualisierung der Reflexionssonde",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoReflectionProbe_Tip": {
+      "v": 1,
+      "t": "Deaktiviere die Reflexionssonde komplett - du wirst keine Reflexionen der Umgebung in glänzenden Blöcken sehen können.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoReflectionProbe": {
+      "v": 1,
+      "t": "Keine Reflexionssonde",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomThresholdFactor_Tip": {
+      "v": 1,
+      "t": "Reduziere oder erhöhe den Bloom-Schwellwert. Licht unterhalb dieses Schwellwertes erzeugt keinen Bloom.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomIntensityFactor_Tip": {
+      "v": 1,
+      "t": "Reduziere oder erhöhe die Bloom-Intensität",
+      "s": 0,
+      "d": ""
+    },
+    "Section_BloomOptions": {
+      "v": 1,
+      "t": "Bloom-Optionen",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ClarityFactor_Tip": {
+      "v": 1,
+      "t": "Ändere die Sichtweite durch das Wasser.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_VertexDensityFactor_Tip": {
+      "v": 1,
+      "t": "Reduziere oder erhöhe die Anzahl der Vertices im Wasser. Niedrigere Werte bieten eine bessere Performance. Halte diesen Wert so niedrig wie möglich.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderShoreFoam_Tip": {
+      "v": 1,
+      "t": "Rendere flaches, brechendes Wasser nahe dem Ufer",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderShoreFoam": {
+      "v": 1,
+      "t": "Uferschaum rendern",
+      "s": 0,
+      "d": ""
+    },
+    "Section_GPUWaterOptions": {
+      "v": 1,
+      "t": "GPU-Wasseroptionen",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_PlanarWaterReflections_Tip": {
+      "v": 1,
+      "t": "Verwende planare Reflexionen für das Wasser. Diese sind grafisch ziemlich aufwändig.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_PlanarWaterReflections": {
+      "v": 1,
+      "t": "Planare Reflexionen auf dem Wasser",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ScreenSpaceWaterReflections_Tip": {
+      "v": 1,
+      "t": "Verwende Screen-Space-Reflections für Wasserreflexionen. Diese sehen gut für Schiffe aus, reflektieren allerdings den Himmel oder das Land nicht besonders gut.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ScreenSpaceWaterReflections": {
+      "v": 1,
+      "t": "Screen-Space-Wasserreflexionen",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoWaterReflections_Tip": {
+      "v": 1,
+      "t": "Deaktiviere die Wasserreflexionen, um die Performance zu verbessern",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoWaterReflections": {
+      "v": 1,
+      "t": "Keine Wasserreflexionen",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Ändere die Grafikoptionen",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Resolution": {
+      "v": 1,
+      "t": "{0} x {1} @ {2} Hz",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Quality": {
+      "v": 1,
+      "t": "Qualitätsoptionen",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Resolution_Tip": {
+      "v": 1,
+      "t": "Wähle eine Auflösung von {0} x {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HalfRes": {
+      "v": 1,
+      "t": "Halbe Texturauflösung",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HalfRes_Tip": {
+      "v": 1,
+      "t": "Einfachste Grafikoption. Verwendet die halbe Texturauflösung",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Simple": {
+      "v": 1,
+      "t": "Einfach",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Simple": {
+      "v": 1,
+      "t": "Einfach",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Simple_Tip": {
+      "v": 1,
+      "t": "Einfache Einstellungen, aber volle Texturauflösung",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Full": {
+      "v": 1,
+      "t": "Voll",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Full_Tip": {
+      "v": 1,
+      "t": "Volle Einstellungen.. aber minus Schatten",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullShadows": {
+      "v": 1,
+      "t": "Voll mit Schatten",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullShadows_Tip": {
+      "v": 1,
+      "t": "Volle Einstellungen.. und mit Schatten",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ToggleFullscreen": {
+      "v": 1,
+      "t": "<<Vollbild>> umschalten",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ToggleFullscreen_Tip": {
+      "v": 1,
+      "t": "Vollbild aktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ToggleFullscreen_Desc": {
+      "v": 1,
+      "t": "Vollbild ein- und ausschalten",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableGPUOcean_Tip": {
+      "v": 1,
+      "t": "Deaktiviere diese Option, um die Verwendung des Ozeans vor 2.2.0 zu erzwingen. Dies beansprucht die CPU mehr, aber erleichtert die Arbeit der GPU. Dies ist im Allgemeinen besser für Low-End-Maschinen. Er hat keine Reflexionen und kann keine großen Wellen erzeugen.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SunIntensityFactor": {
+      "v": 1,
+      "t": "Sonnenintensitätsfaktor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_AmbientLightIntensityFactor": {
+      "v": 1,
+      "t": "Umgebungslichtintensitätsfaktor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ReflectionIntensityFactor": {
+      "v": 1,
+      "t": "Reflexionsintensitätsfaktor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomThresholdFactor": {
+      "v": 1,
+      "t": "Bloomschwellenwertfaktor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomIntensityFactor": {
+      "v": 1,
+      "t": "Bloomintensitätsfaktor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ClarityFactor": {
+      "v": 1,
+      "t": "Klarheitsfaktor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_VertexDensityFactor": {
+      "v": 1,
+      "t": "Vertexdichtefaktor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Max_Tip": {
+      "v": 1,
+      "t": "Verwendet alle grafischen Optionen - die Bildrate wird darunter leiden.",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Max": {
+      "v": 1,
+      "t": "Maximale Qualität",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Mid_Tip": {
+      "v": 2,
+      "t": "Fügt ein bisschen visuelles Flair hinzu",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Mid": {
+      "v": 1,
+      "t": "Mittel",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Simple_Tip": {
+      "v": 1,
+      "t": "Vereinfacht Grafiken, um größere Bauten/Schlachten zu ermöglichen.",
+      "s": 0,
+      "d": ""
+    },
+    "Prset_BoostPerformance_Tip": {
+      "v": 1,
+      "t": "Massive Vereinfachung für alte Hardware oder sehr komplexe Bauten/Kämpfe",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_BoostPerformance": {
+      "v": 1,
+      "t": "Steigere meine Bildrate",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Presets": {
+      "v": 1,
+      "t": "Voreinstellungen",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fullscreen": {
+      "v": 1,
+      "t": "Vollbild",
+      "s": 0,
+      "d": ""
+    },
+    "String_SwitchRes": {
+      "v": 1,
+      "t": "Wechsele von {0} x {1} zu {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Resolutions": {
+      "v": 1,
+      "t": "Auflösungen",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SunIntensityFactor_Tip": {
+      "v": 2,
+      "t": "Verringert oder erhöht die Helligkeit des Sonnenlichts. ",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_AmbientIntensityFactor_Tip": {
+      "v": 2,
+      "t": "Verringert oder erhöht die Helligkeit der Umgebungsbeleuchtung. ",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ReflectionIntensityFactor_Tip": {
+      "v": 2,
+      "t": "Verringert oder erhöht die Intensität der Reflexionen. ",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HeadTorch_Tip": {
+      "v": 1,
+      "t": "Aktiviert eine kameramontierte \"Stirnlampe\". Diese Option kann jederzeit mit dem Standardbefehl Umschalt+L umgeschaltet werden",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HeadTorch": {
+      "v": 1,
+      "t": "Stirnlampe aktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePostProcessing_Tip": {
+      "v": 1,
+      "t": "Aktiviert eine Nachverarbeitungsmethode für die Farbverstärkung",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePostProcessing": {
+      "v": 1,
+      "t": "Farbnachbearbeitungsprozess aktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "test": {
+      "v": 1,
+      "t": "Reflexionsprobe aktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePBR_Tip": {
+      "v": 2,
+      "t": "Durch Deaktivieren dieser Option werden die Fahrzeugblock-Shader zurück ins Mittelalter versetzt. Tu dies nur, wenn dein Computer eine Kartoffel ist oder du Fahrzeuge mit 100.000 Blöcken bauen möchtest.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePBR": {
+      "v": 1,
+      "t": "Aktiviere PBR-Shader",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableEdgeDetection": {
+      "v": 1,
+      "t": "Kantenerkennung aktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EdgeDetection_Tip": {
+      "v": 1,
+      "t": "Aktiviert den Nachbearbeitungseffekt Kantenerkennung",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Lighting": {
+      "v": 1,
+      "t": "Beleuchtungsoptionen",
+      "s": 0,
+      "d": ""
+    },
+    "ResetLighting": {
+      "v": 1,
+      "t": "Empfohlene Beleuchtungsintensitäten verwenden",
+      "s": 0,
+      "d": ""
+    },
+    "ReflectionsOffDefault": {
+      "v": 1,
+      "t": "Wir halten {0} für einen guten Wert, wenn die Reflexionssonde ausgeschaltet ist",
+      "s": 0,
+      "d": ""
+    },
+    "ReflectionsOnDefault": {
+      "v": 1,
+      "t": "Wir halten {0} für einen guten Wert, wenn die Reflexionssonde eingeschaltet ist",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Displays": {
+      "v": 1,
+      "t": "Bildschirme",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Display": {
+      "v": 1,
+      "t": "Bildschirm {0} ({1} x {2})",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Display_Tip": {
+      "v": 1,
+      "t": "Zu Bildschirm {0} ({1} x {2}) wechseln",
+      "s": 0,
+      "d": ""
+    },
+    "String_SwitchDisplay": {
+      "v": 1,
+      "t": "Zu Bildschirm {0} ({1} x {2}) wechseln",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderWaterRefraction": {
+      "v": 1,
+      "t": "Wasserrefraktion",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderWaterRefraction_Tip": {
+      "v": 1,
+      "t": "Zeigt durch das Wasser, was unter der Oberfläche liegt, etwa den Meeresboden im Flachwasser. Schalte es aus, wenn das Meer von oben zu dunkel aussieht.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullReflectionProbe_Tip3": {
+      "v": 1,
+      "t": "Glänzende Blöcke spiegeln das Meer und das Gelände. Die Reflexion wird ständig aktualisiert, was mehr Bildrate kostet.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_InfreqProbeUpdates_Tip2": {
+      "v": 1,
+      "t": "Glänzende Blöcke spiegeln das Meer und das Gelände. Die Reflexion wird etwa einmal pro Sekunde aktualisiert.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

@@ -1,0 +1,17 @@
+{
+  "Items": {
+    "Attribute_ResponseWidth": {
+      "v": 1,
+      "t": "Svarsbredd {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ResponseWidth_tip": {
+      "v": 1,
+      "t": "När värdet är 0 returnerar regulatorn 1 om börvärdet ligger över ärvärdet och -1 om det ligger under. Om du ställer svarsbredden på 5 returnerar regulatorn 1 när ärvärdet är 5 enheter under börvärdet och -1 när ärvärdet är 5 enheter över börvärdet, och interpolerar linjärt så att utsignalen är 0 när ärvärdet är lika med börvärdet. Det gör regleringen lite mjukare.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

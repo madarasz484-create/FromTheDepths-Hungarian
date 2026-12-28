@@ -1,0 +1,107 @@
+{
+  "Items": {
+    "Attribute_RangeOfBlocks": {
+      "v": 2,
+      "t": "Warn if laser hits within a range of {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "Attribute_RangeOfBlocks_tip": {
+      "v": 2,
+      "t": "This is the real distance between the laser impact point and the laser warner",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "Attribute_RangeOfBlocks2": {
+      "v": 1,
+      "t": "Deploy smokes within a range of {0} blocks",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "Attribute_RangeOfBlocks2_tip": {
+      "v": 3,
+      "t": "Can only control smoke dispensers on the same construct (hull, turret, spinBlock, etc.). Distance is measured using Manhattan distance in block lengths, not Euclidean distance. Set to 100 to release all available smoke deployers.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "Attribute_SmokesPerWarning": {
+      "v": 1,
+      "t": "Deploy (up to) {0} smokes per warning",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "Attribute_Warnings": {
+      "v": 1,
+      "t": "{0}s between warnings",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "Attribute_Warnings_tip": {
+      "v": 1,
+      "t": "After each warning this period will be waited before the next warning is issued from this component",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "Attribute_WarnOnMissileLaser": {
+      "v": 1,
+      "t": "Warn on missile laser",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "Attribute_WarnOnMissileLaser_tip": {
+      "v": 1,
+      "t": "Turn off to ignore missile guidance laser",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "Error_ViewIsObstructed": {
+      "v": 1,
+      "t": "View is obstructed and warner is disabled",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Laser warner",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Detects laser damage to the vehicle. Useful for deploying counter measures",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "Tip_PressQToInteract": {
+      "v": 1,
+      "t": "Press <<Q>> to interact and change settings",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "Tip_ViewIsClear": {
+      "v": 1,
+      "t": "View is clear and warner is calibrated and functioning",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "Tip_ViewIsObstructed": {
+      "v": 1,
+      "t": "<!View is obstructed- warner cannot function!>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "TechInfo_SameConstruct": {
+      "v": 1,
+      "t": "Can only trigger smoke deployers on the same hull/turret/spinner as itself",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    },
+    "TechInfo_ClearLineOfSightOutwards": {
+      "v": 2,
+      "t": "Needs a clear line of sight outwards from its face to detect incoming laser light and calibrate against the background.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\LaserWarner.cs"
+    }
+  },
+  "Language": 1
+}

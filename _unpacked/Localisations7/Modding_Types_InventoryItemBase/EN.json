@@ -1,0 +1,149 @@
+{
+  "Items": {
+    "Header_InventoryDisplayOptions": {
+      "v": 1,
+      "t": "Inventory display options",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Header_InventoryDisplayOptions_Tip": {
+      "v": 1,
+      "t": "How this block displays in the inventory",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Input_Inventory": {
+      "v": 1,
+      "t": "Inventory name override",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Input_Inventory_Tip": {
+      "v": 2,
+      "t": "The string displayed in the inventory. If left blank the full display name will be used. Sometimes inventory names can be shorter than full block names if the context of the inventory page helps to clarify what the block is. An example would be calling a Missile Connector a Connector when it is on a Missile Tab of the inventory",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Input_InventoryCategory": {
+      "v": 1,
+      "t": "Inventory category name override",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Input_InventoryCategory_Tip": {
+      "v": 1,
+      "t": "This string is displayed if this block opens up a category of variant blocks. It will only be displayed on the top level. You may want to make the Warp Controller category name 'Warp Drives' so that the player clicks 'Warp Drives' and then immediately selects 'Warp Controller'.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Display_InventoryTab": {
+      "v": 1,
+      "t": "Inventory tab or 'variant' ID",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Display_InventoryTab_Tip": {
+      "v": 1,
+      "t": "Paste in the inventory tab's GUID or the GUID of another block so that you can set up a set of 'variants'",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Option_XPosition": {
+      "v": 1,
+      "t": "X position (from left)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Option_XPosition_Tip": {
+      "v": 1,
+      "t": "The left-right position this block will be displayed at in the inventory. 0 is far left.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Option_YPosition": {
+      "v": 1,
+      "t": "Y position (from top)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Option_YPosition_Tip": {
+      "v": 1,
+      "t": "The up-down position this block will be displayed at in the inventory. 0 is top row.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Toggle_DisplayIn": {
+      "v": 1,
+      "t": "Display in the inventory",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Toggle_DisplayIn_Tip": {
+      "v": 1,
+      "t": "Uncheck this to hide, for example, a work in progress block",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Display_PageLink": {
+      "v": 1,
+      "t": "Help page link",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Display_PageLink_Tip": {
+      "v": 1,
+      "t": "Paste the link to the help page in here so that a button appears in the inventory to bring up relevant help.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Input_ExternalLink": {
+      "v": 1,
+      "t": "External Link Name",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Input_ExternalLink_Tip": {
+      "v": 1,
+      "t": "Leave blank to ignore",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Input_ExternalLinkUrl": {
+      "v": 1,
+      "t": "External Link Url",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Input_ExternalLinkUrl_Tip": {
+      "v": 1,
+      "t": "Leave blank to ignore",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Display_Icon": {
+      "v": 1,
+      "t": "Icon To Use (optional)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Display_Icon_Tip": {
+      "v": 1,
+      "t": "Paste in a texture ID of an icon.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Input_DisplayName": {
+      "v": 1,
+      "t": "Display name",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    },
+    "Input_DisplayName_Tip": {
+      "v": 1,
+      "t": "The name displayed inside the game to the players. Changing this name does not alter the filename which is convienient if using version control software.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\InventoryItemBaseClass.cs"
+    }
+  },
+  "Language": 1
+}

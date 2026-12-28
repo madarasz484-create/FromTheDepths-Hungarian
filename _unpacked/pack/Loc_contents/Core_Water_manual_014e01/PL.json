@@ -1,0 +1,203 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Okręty podwodne, ich komponenty, sposoby budowy i wskazówki.",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Okręty podwodne",
+      "s": 0,
+      "d": ""
+    },
+    "58c0cff6-7828-457e-8d1c-72a49999ad48_header": {
+      "v": 1,
+      "t": "Podstawy",
+      "s": 0,
+      "d": ""
+    },
+    "58c0cff6-7828-457e-8d1c-72a49999ad48_paragraph": {
+      "v": 1,
+      "t": "Zbuduj kadłub o ujemnym wyporze. (Nie z czegoś, co pływa, np. ze stopu lekkiego.)",
+      "s": 0,
+      "d": ""
+    },
+    "8240b2c4-b9da-42a8-b0e8-eded8978035c_header": {
+      "v": 1,
+      "t": "IMG[manuals/airpumpresponsesub]",
+      "s": 0,
+      "d": ""
+    },
+    "8240b2c4-b9da-42a8-b0e8-eded8978035c_paragraph": {
+      "v": 1,
+      "t": "Dodaj <<pompę powietrza>>. Naciśnij Q na <<pompie powietrza>>. Musi ona reagować na oś <<ruchu pionowego>>. Zaznacz więc <<ruch boczny i pionowy>> w zakładce <<Reakcja pompy>> i ustaw <<Ruch pionowy>> na <<W górę>> z wartością <<1>>. Ustawiamy 1 także po to, by przy wyłączonej AI okręt wypływał w górę. (Zakładając, że ma dodatni wypór.) Do sterowania pochyleniem umieścimy po obu stronach pojazdu płat nośny skierowany do przodu, na zewnątrz kadłuba, przed <<środkiem masy>>. Powinien on automatycznie przypisać sobie reakcję na pochylenie. Do odchylenia umieścimy na rufie śrubę napędową obróconą bokiem pod kątem 90 stopni, na wysokości <<środka masy.>> Powinna ona automatycznie przypisać sobie reakcję na odchylenie.",
+      "s": 0,
+      "d": ""
+    },
+    "ae41ae58-69f6-4fca-af1f-d59c92727791_header": {
+      "v": 1,
+      "t": "Zachowania, korekty i manewry AI",
+      "s": 0,
+      "d": ""
+    },
+    "ae41ae58-69f6-4fca-af1f-d59c92727791_paragraph": {
+      "v": 1,
+      "t": "Zachowania – okręt podwodny może korzystać z różnych zachowań. Na razie użyj <<Morskiego>> i w razie potrzeby wydłuż odległości. Ostrzał burtowy oznacza tu kąt, pod jakim okręt ustawi się, gdy znajdzie się w zasięgu ostrzału burtowego.",
+      "s": 0,
+      "d": ""
+    },
+    "ec5f8c96-b350-4306-be92-ab707035a2ad_header": {
+      "v": 1,
+      "t": "IMG[manuals/AIadjustmentssub]",
+      "s": 0,
+      "d": ""
+    },
+    "ec5f8c96-b350-4306-be92-ab707035a2ad_paragraph": {
+      "v": 1,
+      "t": "Korekty – dobrze ustaw zakładkę korekt AI, aby okręt podwodny chciał pozostać pod wodą. W przypadku okrętu podwodnego to ważne; oto przykład. Pamiętaj, że wysokość nad terenem oznacza tu wysokość nad dnem morskim, więc nie ustawiaj jej na 0! Pamiętaj też, że jeśli okręt wpłynie na płytką wodę, najpewniej wynurzy się z powodu tej wartości.",
+      "s": 0,
+      "d": ""
+    },
+    "0e1a9908-0c0a-412c-903f-978665f2aaed_header": {
+      "v": 1,
+      "t": "IMG[manuals/AImanoeuvresub]",
+      "s": 0,
+      "d": ""
+    },
+    "0e1a9908-0c0a-412c-903f-978665f2aaed_paragraph": {
+      "v": 1,
+      "t": "Manewry – zakładka manewrów AI. Tu również można użyć wielu AI, ale dla uproszczenia pokażę ustawienia manewru <<Okręt lub czołg>>. Istnieją ważne dodatkowe ustawienia, które pomagają lepiej sterować pochyleniem i ruchem pionowym przy tej AI. Zobacz pola wyboru w sekcji <<Ustawienia szczegółowe>>.",
+      "s": 0,
+      "d": ""
+    },
+    "4d7673ee-2a69-4c79-afef-c868f1eef028_header": {
+      "v": 1,
+      "t": "Rozmieszczenie w bitwie kampanii",
+      "s": 0,
+      "d": ""
+    },
+    "4d7673ee-2a69-4c79-afef-c868f1eef028_paragraph": {
+      "v": 1,
+      "t": "W kampanii okręty podwodne nie mogą zaczynać poniżej 0 w fazie przygotowania bitwy. ",
+      "s": 0,
+      "d": ""
+    },
+    "575f8677-8e12-4428-a02a-124df5a6474a_header": {
+      "v": 1,
+      "t": "Pompy powietrza",
+      "s": 0,
+      "d": ""
+    },
+    "575f8677-8e12-4428-a02a-124df5a6474a_paragraph": {
+      "v": 1,
+      "t": "<<Pompami powietrza>> można sterować za pomocą <<bloków ACB>> lub <<regulatora PID>>, aby się zanurzać i wynurzać. Można je też ustawić do sterowania pochyleniem we właściwościach (naciśnij Q, patrząc na blok). Wymaga to pompy z przodu okrętu ustawionej na pochylenie w górę i pompy z tyłu ustawionej na pochylenie w dół.",
+      "s": 0,
+      "d": ""
+    },
+    "668ae02f-3c18-4119-9e6e-4a564f7fca9a_header": {
+      "v": 1,
+      "t": "Automatyczne bloki sterujące",
+      "s": 0,
+      "d": ""
+    },
+    "668ae02f-3c18-4119-9e6e-4a564f7fca9a_paragraph": {
+      "v": 1,
+      "t": "<<Automatyczne bloki sterujące>> mogą sterować <<pompami powietrza>>, kątem <<płatów nośnych>> i każdą inną formą sterowania lub napędu za pomocą wyzwalaczy i poleceń. Częste rozwiązanie w okrętach podwodnych to zmiana wydajności pompy powietrza, gdy głębokość nie mieści się między x a y. Awaryjną ochronę przed zderzeniem z dnem uzyskasz, zmieniając pracę skierowanej w górę śruby napędowej lub pomp powietrza, gdy wysokość nad terenem spadnie poniżej określonej wartości.",
+      "s": 0,
+      "d": ""
+    },
+    "8aa75d65-da9f-49fc-9115-da747528b341_header": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "8aa75d65-da9f-49fc-9115-da747528b341_paragraph": {
+      "v": 1,
+      "t": "<<Regulator PID>> można ustawić do sterowania odchyleniem, pochyleniem, ruchem pionowym, przechyleniem, ruchem bocznym oraz ruchem do przodu i do tyłu – za pomocą <<bloku ACB>>, <<płytki stykowej>> lub ustawień szczegółowych w zachowaniu AI. Do manewrowania okrętem podwodnym możesz używać <<śrub napędowych>>, <<płatów nośnych>>, <<silników jonowych>>, <<powierzchni sterowych>>, <<pomp powietrza i helu>> oraz <<wirników zintegrowanych>>. Regulatory PID wymagają precyzyjnego dostrojenia, aby zrównoważyć pojazd. Szczegółowy opis ich działania znajdziesz na osobnej stronie o regulatorach PID.",
+      "s": 0,
+      "d": ""
+    },
+    "c67dcc04-f8b7-4321-b611-c47d4b7c93a4_header": {
+      "v": 1,
+      "t": "Śruby napędowe",
+      "s": 0,
+      "d": ""
+    },
+    "c67dcc04-f8b7-4321-b611-c47d4b7c93a4_paragraph": {
+      "v": 1,
+      "t": "<<Śruby napędowe>> mogą zmieniać kierunek napędu, wysokość, przechylenie i pochylenie okrętu podwodnego za pomocą klawiszy ręcznych przy <<kontrolerze pojazdu>> albo przez <<bloki ACB>>, <<płytkę stykową>> lub <<AI>>.",
+      "s": 0,
+      "d": ""
+    },
+    "5e4cf801-f593-4d19-b9d4-c215ad260d55_header": {
+      "v": 1,
+      "t": "Silniki jonowe",
+      "s": 0,
+      "d": ""
+    },
+    "5e4cf801-f593-4d19-b9d4-c215ad260d55_paragraph": {
+      "v": 1,
+      "t": "<<Silniki jonowe>> mogą zmieniać kierunek napędu, wysokość, przechylenie i pochylenie okrętu podwodnego za pomocą klawiszy ręcznych przy <<kontrolerze pojazdu>> albo przez <<bloki ACB>>, <<płytkę stykową>> lub <<AI>>. <<Silniki jonowe>> dają niewielki ciąg pod wodą, w powietrzu i w kosmosie, ale pod wodą są mniej skuteczne niż <<śruby napędowe>>.",
+      "s": 0,
+      "d": ""
+    },
+    "c2e9eb89-da2a-4703-a8ed-69a2d3530e92_header": {
+      "v": 1,
+      "t": "Płaty nośne",
+      "s": 0,
+      "d": ""
+    },
+    "c2e9eb89-da2a-4703-a8ed-69a2d3530e92_paragraph": {
+      "v": 1,
+      "t": "Płaty nośne mogą zmieniać przechylenie i pochylenie okrętu podwodnego za pomocą klawiszy ręcznych przy <<kontrolerze pojazdu>> albo przez <<bloki ACB>> lub <<regulator PID>>. Dodatni kąt płata skierowanego do przodu pochyla okręt w górę, ujemny – w dół.",
+      "s": 0,
+      "d": ""
+    },
+    "93d8c17a-9472-43d0-84f0-8da0a5befb5b_header": {
+      "v": 1,
+      "t": "Wirniki zintegrowane",
+      "s": 0,
+      "d": ""
+    },
+    "93d8c17a-9472-43d0-84f0-8da0a5befb5b_paragraph": {
+      "v": 1,
+      "t": "<<Wirniki zintegrowane>> mogą zmieniać napęd, wysokość, przechylenie i pochylenie okrętu podwodnego za pomocą <<bloków ACB>> lub <<regulatora PID>>.",
+      "s": 0,
+      "d": ""
+    },
+    "742dda74-95cc-4067-9b9e-e4fe79d4292d_header": {
+      "v": 1,
+      "t": "Wykrywanie",
+      "s": 0,
+      "d": ""
+    },
+    "742dda74-95cc-4067-9b9e-e4fe79d4292d_paragraph": {
+      "v": 1,
+      "t": "Całkowicie zanurzone okręty podwodne nie mogą używać radaru ani innych nawodnych środków wykrywania. Dlatego najczęściej stosuje się <<sonar>>. Możesz też mieć część wystającą nad wodę, na której zamontujesz czujnik nawodny, albo wystrzeliwać boje radarowe i sonarowe zbudowane z komponentów rakiet.",
+      "s": 0,
+      "d": ""
+    },
+    "63872003-d6a3-4e6e-9dcf-68993972c18d_header": {
+      "v": 1,
+      "t": "Skrytość",
+      "s": 0,
+      "d": ""
+    },
+    "63872003-d6a3-4e6e-9dcf-68993972c18d_paragraph": {
+      "v": 1,
+      "t": "Okręty podwodne można uczynić trudniejszymi do wykrycia, zmniejszając ich rozmiar, stosując źródła mocy i napęd wydzielające mało ciepła oraz opancerzenie z gumy lub stopu lekkiego. Przewodowe połączenie AI pozwala też uniknąć podsłuchu radiowego. Pamiętaj, że bez zmiany ustawień świata nie da się zbudować pojazdu w 100% niewykrywalnego.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Typy pojazdów",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

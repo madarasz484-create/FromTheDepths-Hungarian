@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Comment les dégâts sont appliqués aux blocs et comment les réduire.",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Blindage et dégâts",
+      "s": 0,
+      "d": ""
+    },
+    "7ab358fa-de63-4773-b4bc-1cdbdf824c4f_header": {
+      "v": 1,
+      "t": "Fonctionnalités principales",
+      "s": 0,
+      "d": ""
+    },
+    "7ab358fa-de63-4773-b4bc-1cdbdf824c4f_paragraph": {
+      "v": 1,
+      "t": "Chaque <<bloc>> du jeu possède sa propre résistance, qui réagit de façon différente aux divers types de <<dégâts>>.",
+      "s": 0,
+      "d": ""
+    },
+    "aa02d1df-34a5-497f-bddd-ae0b928a30ef_header": {
+      "v": 1,
+      "t": "Résistance des blocs",
+      "s": 0,
+      "d": ""
+    },
+    "987eabfc-60cf-45db-8b2e-03a2ae36bcc6_header": {
+      "v": 1,
+      "t": "Points de vie",
+      "s": 0,
+      "d": ""
+    },
+    "987eabfc-60cf-45db-8b2e-03a2ae36bcc6_paragraph": {
+      "v": 1,
+      "t": "Chaque bloc possède un nombre de <<points de vie>> qui représentent sa santé. Lorsqu'ils atteignent zéro, le bloc est détruit.",
+      "s": 0,
+      "d": ""
+    },
+    "3d972fc7-f00e-4356-bba4-fab7337c657c_header": {
+      "v": 1,
+      "t": "Blindage",
+      "s": 0,
+      "d": ""
+    },
+    "3d972fc7-f00e-4356-bba4-fab7337c657c_paragraph": {
+      "v": 1,
+      "t": "Chaque bloc possède une <<valeur de blindage.>> Plus elle est élevée, plus la <<réduction des dégâts>> et la probabilité de <<faire ricocher les projectiles cinétiques>> sont grandes. Si un bloc a 10 AC, il faut 10 AP pour le percer.",
+      "s": 0,
+      "d": ""
+    },
+    "a81f1f86-30da-48d0-8c82-0237cf4165f8_header": {
+      "v": 1,
+      "t": "Probabilité de ricochet (cinétique)",
+      "s": 0,
+      "d": ""
+    },
+    "a81f1f86-30da-48d0-8c82-0237cf4165f8_paragraph": {
+      "v": 1,
+      "t": "Selon l'<<angle>> sous lequel un projectile cinétique frappe un bloc, il peut <<ricocher>>. Plus la classe de blindage est élevée par rapport à la pénétration de blindage, et plus l'angle s'écarte d'un impact direct, plus la probabilité de ricochet est grande.  Plus l'angle est grand, plus la probabilité de déviation l'est aussi.  Un ricochet endommage le bloc et peut ensuite en endommager d'autres.",
+      "s": 0,
+      "d": ""
+    },
+    "2f4d6662-f016-4a1d-a2e6-122f53ae2646_header": {
+      "v": 1,
+      "t": "Bonus structurel",
+      "s": 0,
+      "d": ""
+    },
+    "2f4d6662-f016-4a1d-a2e6-122f53ae2646_paragraph": {
+      "v": 1,
+      "t": "Vous pouvez obtenir un <<bonus supplémentaire>> de classe de blindage en renforçant une couche avec une autre couche placée juste derrière, composée d'un autre <<bloc structurel.>> Une seule couche renforce la couche voisine. Les <<blocs structurels>> se trouvent dans l'onglet Blocs : bois, alliage, métal, etc.",
+      "s": 0,
+      "d": ""
+    },
+    "9cfa68af-7483-46e9-b92e-a2928a65f599_header": {
+      "v": 1,
+      "t": "Types de dégâts",
+      "s": 0,
+      "d": ""
+    },
+    "a2a0f736-6ba6-47e3-8fe8-589357061b59_header": {
+      "v": 1,
+      "t": "Cinétique",
+      "s": 0,
+      "d": ""
+    },
+    "a2a0f736-6ba6-47e3-8fe8-589357061b59_paragraph": {
+      "v": 1,
+      "t": "Les dégâts <<cinétiques>> se présentent sous deux formes : les dégâts cinétiques ordinaires et les dégâts d'<<impact>>. Les dégâts <<cinétiques>> s'appliquent le long de la <<trajectoire>> du projectile et servent à <<percer le blindage>> pour atteindre les blocs internes vulnérables.  Les dégâts d'<<impact>> se propagent latéralement depuis le point d'impact et servent à arracher les couches de blindage des véhicules plus faibles.  Les dégâts cinétiques sont doublés contre les missiles et les projectiles CRAM lorsqu'ils proviennent d'un CIWS.",
+      "s": 0,
+      "d": ""
+    },
+    "bad812c8-a63b-4281-9dc9-1edeb2fd7021_header": {
+      "v": 1,
+      "t": "Explosif",
+      "s": 0,
+      "d": ""
+    },
+    "bad812c8-a63b-4281-9dc9-1edeb2fd7021_paragraph": {
+      "v": 1,
+      "t": "Les <<dégâts explosifs>> s'appliquent dans une <<zone d'effet>>. Les dégâts subis par un bloc correspondent aux dégâts potentiels divisés par sa classe de blindage. Les blocs lourdement blindés réduisent donc fortement les dégâts d'explosion (surtout les blocs structurels en couches). Le rayon d'explosion est la zone maximale que l'explosion peut endommager. Plus une explosion est grande, plus ses dégâts se répartissent sur de nombreux blocs.  Les explosions infligent des dégâts bonus dans les espaces confinés, jusqu'à 200 % des dégâts au total.  Les dégâts explosifs sont doublés contre les missiles et les projectiles CRAM lorsqu'ils proviennent d'un CIWS.  Les explosions varient beaucoup : le mieux est de les essayer vous-même !",
+      "s": 0,
+      "d": ""
+    },
+    "54e7cd54-3a43-4c39-b614-7c09ca2d4883_header": {
+      "v": 1,
+      "t": "Fragments",
+      "s": 0,
+      "d": ""
+    },
+    "54e7cd54-3a43-4c39-b614-7c09ca2d4883_paragraph": {
+      "v": 1,
+      "t": "Les <<dégâts de fragments ou d'éclats >>sont de petits projectiles cinétiques issus de diverses sources. Bien qu'ils agissent comme de petits projectiles cinétiques, leur dispersion <<en gerbe>> les rend très polyvalents. Ils servent à la défense antiaérienne, aux grandes zones d'effet, ou même contre le blindage s'ils sont concentrés en un faisceau étroit. La pénétration de blindage d'un fragment est de 4.  Les fragments HESH dépendent du type de projectile.",
+      "s": 0,
+      "d": ""
+    },
+    "492ca322-d935-4e88-8448-7361ad107427_header": {
+      "v": 1,
+      "t": "EMP",
+      "s": 0,
+      "d": ""
+    },
+    "492ca322-d935-4e88-8448-7361ad107427_paragraph": {
+      "v": 1,
+      "t": "Les <<dégâts EMP>> agissent comme la foudre lorsqu'ils frappent un véhicule. Ils suivent le chemin de moindre résistance à travers le véhicule, <<endommageant ou détruisant les composants électroniques>>. Ils peuvent être freinés par des blocs non conducteurs ou absorbés par des parasurtenseurs.",
+      "s": 0,
+      "d": ""
+    },
+    "a012a883-0a51-4964-be13-8f425f41f86c_header": {
+      "v": 1,
+      "t": "Énergie (laser)",
+      "s": 0,
+      "d": ""
+    },
+    "a012a883-0a51-4964-be13-8f425f41f86c_paragraph": {
+      "v": 1,
+      "t": "Les <<dégâts laser>> fonctionnent en grande partie comme les dégâts cinétiques, mais sans aucun risque de ricochet ni de perte de dégâts due au bonus structurel. La fumée et les boucliers laser réduisent fortement les dégâts potentiels d'un laser.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Mécaniques",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

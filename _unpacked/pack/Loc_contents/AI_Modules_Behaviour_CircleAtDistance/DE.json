@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Attribute_Circle": {
+      "v": 1,
+      "t": "Umkreisen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferredSide": {
+      "v": 1,
+      "t": "Bevorzugte Seite",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion_tip": {
+      "v": 1,
+      "t": "Weicht nur aus, wenn unser Winkel zum Ziel höchstens so weit von 90° abweicht",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion": {
+      "v": 2,
+      "t": "Ausweichen innerhalb des Azimuts: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "Wenn nicht 0, bewegt sich das Fahrzeug mit voller Leistung nach unten, bis es die Kampfhöhe + diesen Wert erreicht, und schaltet dann auf Aufwärtsbewegung um.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Ausweichoffset zur Höhe nach unten: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "Wenn nicht 0, bewegt sich das Fahrzeug mit voller Leistung nach oben, bis es die Kampfhöhe + diesen Wert erreicht, und schaltet dann auf Abwärtsbewegung um.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Ausweichoffset zur Höhe nach oben: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle_tip": {
+      "v": 2,
+      "t": "Hält Feinde bei der Annäherung immer mindestens in diesem Winkel zum Bug. Hilft, anfliegenden Projektilen auszuweichen. Alles über 90° zählt als 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle": {
+      "v": 2,
+      "t": "Minimaler Annäherungswinkel: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll_tip": {
+      "v": 1,
+      "t": "Rollt nur, um dem Ziel zu entsprechen, wenn der Gierwinkel innerhalb dieses Winkels von der Senkrechten liegt. Das Rollen in die Kurve ist in diesem Bereich deaktiviert, wenn das Rollen zum Ziel > 0° ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll": {
+      "v": 2,
+      "t": "Zum Ziel rollen innerhalb des Azimuts: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll_tip": {
+      "v": 1,
+      "t": "Minimaler/maximaler Winkel, den das Fahrzeug rollt, um die Seite auf das Ziel zu richten.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll": {
+      "v": 2,
+      "t": "Maximaler Rollwinkel zum Ziel: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Circle_desc": {
+      "v": 1,
+      "t": "Kreise in einer bestimmten Entfernung um den Feind",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_IsNeeded": {
+      "v": 2,
+      "t": "Zur Verwendung des Ausweichsystems ist <<Höhensteuerung>> erforderlich",
+      "s": 0,
+      "d": ""
+    },
+    "String_CircleAtDistance": {
+      "v": 1,
+      "t": "Auf Distanz kreisen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle": {
+      "v": 1,
+      "t": "Maximaler Rückzugswinkel: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle_tip": {
+      "v": 2,
+      "t": "Beim erneuten Vergrößern der Entfernung nie weiter als diesen Winkel vom Ziel abdrehen. Bei 90° vergrößert sich die Entfernung gar nicht, bei 180° geht es direkt davon. Bei 0 wird der minimale Annäherungswinkel verwendet. Jeder andere Wert unter 90° zählt als 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift": {
+      "v": 1,
+      "t": "Seite wechseln, wenn der Schwerpunkt des Rumpfs mehr als {0}m zu einer Seite liegt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift_tip": {
+      "v": 1,
+      "t": "Eine Seite, die Blöcke verliert, wird leichter, also wandert der Schwerpunkt von ihr weg. Ab dieser Entfernung dreht das Fahrzeug dem Feind die andere Seite zu, um den Schaden zu verteilen. 0 ist aus. Wird nicht verwendet, wenn nur eine Seite erlaubt ist. Subobjekte werden nicht mitgezählt.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

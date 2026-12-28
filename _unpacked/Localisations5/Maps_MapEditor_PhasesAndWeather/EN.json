@@ -1,0 +1,911 @@
+{
+  "Items": {
+    "Button_Weather": {
+      "v": 1,
+      "t": "Weather",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_Weather_Tip": {
+      "v": 1,
+      "t": "Modify the weather systems of the planet. Go to the areas tab to subscribe the areas of the planet to the different weather systems",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_Phases": {
+      "v": 1,
+      "t": "Phases",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_Phases_Tip": {
+      "v": 1,
+      "t": "Modify the day night cycle of the planet.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Area_PhaseSelect": {
+      "v": 1,
+      "t": "Phase select",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Area_PhaseEditor": {
+      "v": 1,
+      "t": "Phase editor",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_PhaseTimestamp": {
+      "v": 1,
+      "t": "Phase Timestamp",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_PhaseTimestamp_Tip": {
+      "v": 1,
+      "t": "This is the time stamp for this phase. 0 and 24 are midnight, with 12 being noon.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_SunshaftIntensity": {
+      "v": 1,
+      "t": "Sunshaft intensity",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_SunshaftIntensity_Tip": {
+      "v": 1,
+      "t": "The intensity of the sunshafts.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_AmbientLightIntensity": {
+      "v": 1,
+      "t": "Ambient light intensity",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_AmbientLightIntensity_Tip": {
+      "v": 1,
+      "t": "The intensity of the sunlight. Essentially this is controls the brightness.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_CloudBrightnessFactor": {
+      "v": 1,
+      "t": "Cloud brightness factor",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_CloudBrightnessFactor_Tip": {
+      "v": 1,
+      "t": "The cloud brightness. White clouds at night look a little odd so make this low (or 0) at night.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaterOpacity": {
+      "v": 1,
+      "t": "Water opacity",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaterOpacity_Tip": {
+      "v": 1,
+      "t": "The opacity of the water. 0 means transparent and 1 means opaque.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaterReflectivity": {
+      "v": 1,
+      "t": "Water reflectivity",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaterReflectivity_Tip": {
+      "v": 1,
+      "t": "The strength of the cubemap reflection on the water. 0 means no cubemap reflection and 1 means full cubemap reflection.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_SpeedOfTime": {
+      "v": 1,
+      "t": "Speed of time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_SpeedOfTime_Tip": {
+      "v": 1,
+      "t": "Increasing the speed of time in your night phases allows the night to pass quicker.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_FogColor": {
+      "v": 1,
+      "t": "Horizon and fog color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_FogColor_Tip": {
+      "v": 1,
+      "t": "Horizon and fog color. Also affected by weather.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Popup_FogColor": {
+      "v": 1,
+      "t": "Horizon and fog color for {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_SunshaftColor": {
+      "v": 1,
+      "t": "Sunshaft color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_SunshaftColor_Tip": {
+      "v": 1,
+      "t": "Color of the sunshafts. Orange at dawn and dusk perhaps?",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Popup_SunshaftColor": {
+      "v": 1,
+      "t": "Sunshaft color for {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_WaterColor": {
+      "v": 1,
+      "t": "Water color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_WaterColor_Tip": {
+      "v": 1,
+      "t": "Color of the water. Black at night?",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Popup_WaterColor": {
+      "v": 1,
+      "t": "Water color for {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_AmbientLightColor": {
+      "v": 1,
+      "t": "Ambient light color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_AmbientLightColor_Tip": {
+      "v": 1,
+      "t": "Color of the ambient sunlight. Probably best left white but maybe orange at dawn and dusk?",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Popup_AmbientLightColor": {
+      "v": 1,
+      "t": "Ambient light color for {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_DeleteThisPhase": {
+      "v": 1,
+      "t": "Delete this phase",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_DeleteThisPhase_Tip": {
+      "v": 2,
+      "t": "Permanently delete this phase",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Area_DayNightCycle": {
+      "v": 1,
+      "t": "Day Night Cycle",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Area_SelectDisplay": {
+      "v": 1,
+      "t": "Select Display",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_Water": {
+      "v": 1,
+      "t": "Water",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_Water_Tip": {
+      "v": 1,
+      "t": "View the water color, reflectivity and opacity over the course of the day.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_SunShafts": {
+      "v": 1,
+      "t": "Sun Shafts",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_SunShafts_Tip": {
+      "v": 1,
+      "t": "View the sun shaft intensity and color over the course of the day",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_Sun": {
+      "v": 1,
+      "t": "Sun",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_Sun_Tip": {
+      "v": 1,
+      "t": "View the sun intensity and color over the course of the day",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_Fog": {
+      "v": 1,
+      "t": "Fog",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_Fog_Tip": {
+      "v": 1,
+      "t": "View the horizon color and fog colour over the course of the day",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_SpeedOfTime": {
+      "v": 1,
+      "t": "Speed of time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_SpeedOfTime_Tip": {
+      "v": 1,
+      "t": "View the speed of time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Area_Legend": {
+      "v": 1,
+      "t": "Legend",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Label_FogColor": {
+      "v": 1,
+      "t": "Horizon and fog color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Label_AmbientLightIntensity": {
+      "v": 1,
+      "t": "Ambient light intensity and color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Label_SunshaftIntensity": {
+      "v": 1,
+      "t": "Sunshaft intensity and color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Label_WaterColor": {
+      "v": 1,
+      "t": "Water color and opacity",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Label_WaterReflectivity": {
+      "v": 1,
+      "t": "<color=yellow>Water reflectivity</color>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Label_SpeedOfTime": {
+      "v": 1,
+      "t": "Speed of time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Area_DayNightCycleViewer": {
+      "v": 1,
+      "t": "Day Night Cycle Viewer",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_NewPhase": {
+      "v": 1,
+      "t": "Add a new phase at this time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_NewPhase_Tip": {
+      "v": 1,
+      "t": "Add an additional phase in at this point in time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_WaterColor2": {
+      "v": 1,
+      "t": "Water Color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_WaterColor2_Tip": {
+      "v": 1,
+      "t": "The color of the water at this time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_SunShaft": {
+      "v": 1,
+      "t": "Sun Shaft",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_SunShaft_Tip": {
+      "v": 1,
+      "t": "The color of the sunshafts at this time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_Horizon/Fog": {
+      "v": 1,
+      "t": "Horizon / Fog",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_Horizon/Fog_Tip": {
+      "v": 1,
+      "t": "The color of the horizon and fog at this time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_AmbientLight": {
+      "v": 1,
+      "t": "Ambient Light",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_AmbientLight_Tip": {
+      "v": 1,
+      "t": "The color of the ambient light at this time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Area_WeatherSelection": {
+      "v": 1,
+      "t": "Weather Selection",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_NewWeatherSystem": {
+      "v": 1,
+      "t": "Add a new weather system",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_NewWeatherSystem_Tip": {
+      "v": 1,
+      "t": "Click here to add a new weather system",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "area_WeatherSystemEditor": {
+      "v": 1,
+      "t": "Weather System Editor (Weather automatically applied for 60 seconds)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WeatherQualityMetric": {
+      "v": 1,
+      "t": "Weather Quality Metric",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WeatherQualityMetric_Tip": {
+      "v": 1,
+      "t": "The badness metric is used when the weather quality is set in the options menu using the weather slider. This allows you to try out all of your different weathers without travelling to all the areas they are used in.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_AmbientLightIntensityFactor": {
+      "v": 1,
+      "t": "Ambient Light Intensity Factor",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_AmbientLightIntensityFactor_Tip": {
+      "v": 2,
+      "t": "The ambient light intensity factor can be varied between 0 (complete darkness) and +10 (a scorching desert)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_CloudCover": {
+      "v": 1,
+      "t": "Cloud Cover",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_CloudCover_Tip": {
+      "v": 1,
+      "t": "The cloud cover can be varied between -5 (low) and +5 (high)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_StormCloudCover": {
+      "v": 1,
+      "t": "Storm Cloud Cover",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_StormCloudCover_Tip": {
+      "v": 1,
+      "t": "The cloud cover of the stormy clouds. Can be varied between -3.5(low) and -1 (high)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_PrecipitationLevelInCloudLayer": {
+      "v": 1,
+      "t": "Precipitation level in cloud layer",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_PrecipitationLevelInCloudLayer_Tip": {
+      "v": 1,
+      "t": "The lower this value is the darker the standard cloud layer will be. Can be varied between 0(dark) and 2 (light)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_PrecipitationLevelInStormLayer": {
+      "v": 1,
+      "t": "Precipitation level in storm layer",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_PrecipitationLevelInStormLayer_Tip": {
+      "v": 1,
+      "t": "The lower this value is the darker the storm cloud layer will be. Can be varied between 0(dark) and 2 (light)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_RainParticleLevel": {
+      "v": 1,
+      "t": "Rain particle level",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_RainParticleLevel_Tip": {
+      "v": 1,
+      "t": "Varies the number of rain particles from 0 to 2000.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_RainSoundFxLevel": {
+      "v": 1,
+      "t": "Rain sound fx level",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_RainSoundFxLevel_Tip": {
+      "v": 1,
+      "t": "Varies the volume of the rain sound effect from 0 to 1.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_StormRainParticleLevel": {
+      "v": 1,
+      "t": "Storm rain particle level",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_StormRainParticleLevel_Tip": {
+      "v": 1,
+      "t": "Varies the number of storm rain particles from 0 to 2000.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_StormRainSoundFxLevel": {
+      "v": 1,
+      "t": "Storm rain sound fx level",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_StormRainSoundFxLevel_Tip": {
+      "v": 1,
+      "t": "Varies the volume of the storm rain sound effect from 0 to 1.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_GlowVariance": {
+      "v": 1,
+      "t": "Glow Variance",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_GlowVariance_Tip": {
+      "v": 1,
+      "t": "Increasing the glow variance makes clouds shine brightly around their edges. Adjustable between 0 and 10.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_GlowVarianceStormLayer": {
+      "v": 1,
+      "t": "Glow Variance Storm Layer",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_GlowVarianceStormLayer_Tip": {
+      "v": 1,
+      "t": "Increasing the glow variance makes clouds shine brightly around their edges. Adjustable between 0 and 10.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_ViewDistance": {
+      "v": 1,
+      "t": "View Distance",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_ViewDistance_Tip": {
+      "v": 1,
+      "t": "Changes the distance at which the clouds blend into the horizon. Adjustable between 0 and 10.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_ScatteringRadius": {
+      "v": 1,
+      "t": "Scattering radius",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_ScatteringRadius_Tip": {
+      "v": 1,
+      "t": "Affects the colour of the sky. A value of 45000 is sensible.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_SunshaftIntensityModifier": {
+      "v": 1,
+      "t": "Sunshaft intensity modifier",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_SunshaftIntensityModifier_Tip": {
+      "v": 1,
+      "t": "Change the intensity of the sun shafts that eminate from the sun. You can turn them completely off by setting to 0 or make them up to ten times brighter by setting to 10. Sunshaft intensity also varies with time of day.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_LightningFrequency": {
+      "v": 1,
+      "t": "Lightning frequency",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_LightningFrequency_Tip": {
+      "v": 1,
+      "t": "Change the frequency of thunder and lightning flashes between 0 (off) and 100 (frequent)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_MistLevel": {
+      "v": 1,
+      "t": "Mist level",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_MistLevel_Tip": {
+      "v": 1,
+      "t": "The number of mist particles.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_SnowLevel": {
+      "v": 1,
+      "t": "Snow level",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_SnowLevel_Tip": {
+      "v": 1,
+      "t": "The number of snow particles.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaterReflectionModifier": {
+      "v": 1,
+      "t": "Water reflection modifier",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaterReflectionModifier_Tip": {
+      "v": 1,
+      "t": "A modifier for the reflection strength on the water.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_FogDensity": {
+      "v": 1,
+      "t": "Fog density",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_FogDensity_Tip": {
+      "v": 1,
+      "t": "The fog density.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaveAmplitude": {
+      "v": 1,
+      "t": "Wave Amplitude",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaveAmplitude_Tip": {
+      "v": 1,
+      "t": "Change the height (amplitude) of the waves between 0 and 40 metres.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaveFrequency": {
+      "v": 1,
+      "t": "Wave Frequency",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaveFrequency_Tip": {
+      "v": 1,
+      "t": "Change the frequency of the waves between 0 and 4.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaveWindChop": {
+      "v": 1,
+      "t": "Wave Wind Chop",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaveWindChop_Tip": {
+      "v": 1,
+      "t": "Change the appearance of wind.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaveSmoothness": {
+      "v": 1,
+      "t": "Wave smoothness",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaveSmoothness_Tip": {
+      "v": 1,
+      "t": "Higher values show more detail on the waves",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_FoamThreshold": {
+      "v": 1,
+      "t": "Foam threshold",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_FoamThreshold_Tip": {
+      "v": 1,
+      "t": "Lower the threshold below which foam appears on the waves.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaveSpeed": {
+      "v": 1,
+      "t": "Wave Speed",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaveSpeed_Tip": {
+      "v": 1,
+      "t": "Change the speed of the waves.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_GpuOceanClarityFactor": {
+      "v": 1,
+      "t": "GPU Ocean clarity factor",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_GpuOceanClarityFactor_Tip": {
+      "v": 1,
+      "t": "Change the clarity factor. The larger it is the deeper we can see into the ocean.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Input_Cubemap": {
+      "v": 1,
+      "t": "Cubemap name",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Input_Cubemap_Tip": {
+      "v": 1,
+      "t": "Name a cubemap. Valid names are Eerie_CM, Universe_CM, Sunny[0->3]_CM.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_Horizon/FogColorModifier": {
+      "v": 1,
+      "t": "Horizon / fog color modifier",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_Horizon/FogColorModifier_Tip": {
+      "v": 1,
+      "t": "This color is multiplied in with the time of day horizon / fog color to create the color of the horizon / fog that is rendered",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Popup_FogColor2": {
+      "v": 1,
+      "t": "Horizon and fog color for {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_WaterColorModifier": {
+      "v": 1,
+      "t": "Water color modifier",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "ThisColorIsMultipliedIn": {
+      "v": 1,
+      "t": "This color is multiplied in with the time of day water color to create the color of the water that is rendered",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Popup_WaterColorModifier": {
+      "v": 1,
+      "t": "Water color modifier for {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_DeepOceanColor": {
+      "v": 1,
+      "t": "Deep ocean color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_DeepOceanColor_Tip": {
+      "v": 1,
+      "t": "This color is used in deep parts of the ocean. The intensity slider is used for the strength of the effect.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Popup_DeepOceanColor": {
+      "v": 1,
+      "t": "Deep ocean color for {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_SunshaftColorModifier": {
+      "v": 1,
+      "t": "Sunshaft color modifier",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_SunshaftColorModifier_Tip": {
+      "v": 1,
+      "t": "This color is multiplied in with the time of day sun shaft color to create the color of the sun shafts that is rendered",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Popup_SunShaftColorModifier": {
+      "v": 1,
+      "t": "Sun shaft color modifier for {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Header_CpuOcean": {
+      "v": 1,
+      "t": "CPU Ocean only",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Header_CpuOcean_Tip": {
+      "v": 1,
+      "t": "Elements that affect the CPU ocean only",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_CpuOceanColor": {
+      "v": 1,
+      "t": "CPU ocean color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_CpuOceanColor_Tip": {
+      "v": 1,
+      "t": "This color is used for the CPU ocean.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Popup_CpuOceanColor": {
+      "v": 1,
+      "t": "CPU ocean color for {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaterOpacityModifier": {
+      "v": 1,
+      "t": "Water opacity modifier",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Option_WaterOpacityModifier_Tip": {
+      "v": 1,
+      "t": "A modifier for the opacity of the water. 0 is completely transparent and large numbers make the water totally opaque. The phase (time of day) also affects the opacity.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Header_Options": {
+      "v": 1,
+      "t": "Options",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Header_Options_Tip": {
+      "v": 1,
+      "t": "Options below this point",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_DeleteWeather": {
+      "v": 1,
+      "t": "Delete weather",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Button_DeleteWeather_Tip": {
+      "v": 2,
+      "t": "Permanently delete this weather system",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Popup_Delete": {
+      "v": 1,
+      "t": "Delete {0}?",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Popup_Delete_Desc": {
+      "v": 1,
+      "t": "Are you sure you want to delete {0}?",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Input_SongHashTag": {
+      "v": 1,
+      "t": "Song hashtags name",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    },
+    "Input_SongHashTag_Tip": {
+      "v": 1,
+      "t": "Provide hashtags for the weather.\n\n{0}\n\n{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Maps\\Editors\\MapEditorPhasesAndWeather.cs"
+    }
+  },
+  "Language": 1
+}

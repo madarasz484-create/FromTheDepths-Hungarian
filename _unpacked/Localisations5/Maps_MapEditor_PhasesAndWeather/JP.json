@@ -1,0 +1,911 @@
+{
+  "Items": {
+    "Header_Options": {
+      "v": 1,
+      "t": "オプション",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Water": {
+      "v": 1,
+      "t": "水",
+      "s": 0,
+      "d": ""
+    },
+    "Input_SongHashTag": {
+      "v": 1,
+      "t": "音楽のハッシュタグの名前",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Weather": {
+      "v": 1,
+      "t": "気象",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Weather_Tip": {
+      "v": 1,
+      "t": "惑星の気象システムを調整する。エリアタブに移動すると、惑星の各エリアを様々な気象システムに登録できる",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Phases": {
+      "v": 1,
+      "t": "フェーズ",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Phases_Tip": {
+      "v": 1,
+      "t": "惑星の昼夜サイクルを調整する",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PhaseSelect": {
+      "v": 1,
+      "t": "フェーズ選択",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PhaseEditor": {
+      "v": 1,
+      "t": "フェーズエディター",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PhaseTimestamp": {
+      "v": 1,
+      "t": "フェーズタイムスタンプ",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PhaseTimestamp_Tip": {
+      "v": 1,
+      "t": "当フェーズのタイムスタンプ。0と24は真夜中で、12は正午を指す",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensity": {
+      "v": 1,
+      "t": "日光線強度",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensity_Tip": {
+      "v": 1,
+      "t": "日光線の強度",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensity": {
+      "v": 1,
+      "t": "周囲光の強度",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensity_Tip": {
+      "v": 1,
+      "t": "日光の強度。砕けて言うと、明るさを制御する",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudBrightnessFactor": {
+      "v": 1,
+      "t": "雲の明るさ",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudBrightnessFactor_Tip": {
+      "v": 1,
+      "t": "雲の明るさ。夜には白い雲は合わないので、夜の設定を低く（または0）にする",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacity": {
+      "v": 1,
+      "t": "水の不透明度",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacity_Tip": {
+      "v": 1,
+      "t": "水の不透明度。0は透明で、1は不透明になる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectivity": {
+      "v": 1,
+      "t": "水面反射性",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectivity_Tip": {
+      "v": 1,
+      "t": "水面におけるキューブマップ反射の強度。0はキューブマップ反射がないことで、1は完全なキューブマップ反射になる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpeedOfTime": {
+      "v": 1,
+      "t": "時間の速度",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpeedOfTime_Tip": {
+      "v": 1,
+      "t": "夜フェーズの時間の速度を上げると、夜がより早く過ぎ去るようになる",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FogColor": {
+      "v": 1,
+      "t": "水平線と霧の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FogColor_Tip": {
+      "v": 1,
+      "t": "水平線と霧の色。気象にも影響を受ける",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_FogColor": {
+      "v": 1,
+      "t": "{0}の水平線と霧の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColor": {
+      "v": 1,
+      "t": "日光線の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColor_Tip": {
+      "v": 1,
+      "t": "日光線の色。夜明けと夕暮れにはオレンジ色がおすすめだ",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SunshaftColor": {
+      "v": 1,
+      "t": "{0}用の日光線の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor": {
+      "v": 1,
+      "t": "水の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor_Tip": {
+      "v": 1,
+      "t": "水の色。夜を黒にしたらいかが？",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_WaterColor": {
+      "v": 1,
+      "t": "{0}用の水の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLightColor": {
+      "v": 1,
+      "t": "周囲光の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLightColor_Tip": {
+      "v": 1,
+      "t": "周囲の日光の色。基本として白がいいでしょうが、夜明けと日暮れをオレンジ色にするといいかも？",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_AmbientLightColor": {
+      "v": 1,
+      "t": "{0}用の周囲光の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisPhase": {
+      "v": 1,
+      "t": "このフェーズを削除",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisPhase_Tip": {
+      "v": 2,
+      "t": "このフェーズを永久に削除する",
+      "s": 0,
+      "d": ""
+    },
+    "Area_DayNightCycle": {
+      "v": 1,
+      "t": "昼夜サイクル",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SelectDisplay": {
+      "v": 1,
+      "t": "ディスプレイを選択",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Water_Tip": {
+      "v": 1,
+      "t": "一日の間の水の色、反射性、不透明度を確認する",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShafts": {
+      "v": 1,
+      "t": "日光線",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShafts_Tip": {
+      "v": 1,
+      "t": "一日の間の日光線の強度と色を確認する",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Sun": {
+      "v": 1,
+      "t": "太陽",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Sun_Tip": {
+      "v": 1,
+      "t": "一日の間の太陽の強度と色を確認する",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Fog": {
+      "v": 1,
+      "t": "霧",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Fog_Tip": {
+      "v": 1,
+      "t": "一日の間の水平線・霧の色を確認する",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpeedOfTime": {
+      "v": 1,
+      "t": "時間の速度",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpeedOfTime_Tip": {
+      "v": 1,
+      "t": "時間の速度を確認する",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Legend": {
+      "v": 1,
+      "t": "凡例",
+      "s": 0,
+      "d": ""
+    },
+    "Label_FogColor": {
+      "v": 1,
+      "t": "水平線と霧の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Label_AmbientLightIntensity": {
+      "v": 1,
+      "t": "周囲光の強度と色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Label_SunshaftIntensity": {
+      "v": 1,
+      "t": "日光線の強度と色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Label_WaterColor": {
+      "v": 1,
+      "t": "水の色彩と不透明度",
+      "s": 0,
+      "d": ""
+    },
+    "Label_WaterReflectivity": {
+      "v": 1,
+      "t": "<color=yellow>水面反射性</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Label_SpeedOfTime": {
+      "v": 1,
+      "t": "時間の速度",
+      "s": 0,
+      "d": ""
+    },
+    "Area_DayNightCycleViewer": {
+      "v": 1,
+      "t": "昼夜サイクル観察",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPhase": {
+      "v": 1,
+      "t": "当時間で新しいフェーズを追加",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPhase_Tip": {
+      "v": 1,
+      "t": "当時点で新しいフェーズを追加する",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor2": {
+      "v": 1,
+      "t": "水の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor2_Tip": {
+      "v": 1,
+      "t": "当時間の水の色",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShaft": {
+      "v": 1,
+      "t": "日光線",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShaft_Tip": {
+      "v": 1,
+      "t": "当時間の日光線の色",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/Fog": {
+      "v": 1,
+      "t": "水平線・霧",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/Fog_Tip": {
+      "v": 1,
+      "t": "当時間の水平線と霧の色",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLight": {
+      "v": 1,
+      "t": "周囲光",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLight_Tip": {
+      "v": 1,
+      "t": "当時間の周囲光の色",
+      "s": 0,
+      "d": ""
+    },
+    "Area_WeatherSelection": {
+      "v": 1,
+      "t": "気象選択",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewWeatherSystem": {
+      "v": 1,
+      "t": "新しい気象システムを追加",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewWeatherSystem_Tip": {
+      "v": 1,
+      "t": "ここをクリックすると、新しい気象システムが追加できる",
+      "s": 0,
+      "d": ""
+    },
+    "area_WeatherSystemEditor": {
+      "v": 1,
+      "t": "気象システムエディター（自動的に気象を60秒間適用する）",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WeatherQualityMetric": {
+      "v": 1,
+      "t": "気象質指標",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WeatherQualityMetric_Tip": {
+      "v": 1,
+      "t": "気象質指標は、オプションメニューで気象スライダーによって気象質を設定するときに使用される。使ってみると、指定のロケーションに移動しなくても、様々な気象タイプが確認できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensityFactor": {
+      "v": 1,
+      "t": "周囲光強度係数",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensityFactor_Tip": {
+      "v": 2,
+      "t": "周囲光強度係数は、0（完全な暗闇）から+10（焼けつくような砂漠）まで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudCover": {
+      "v": 1,
+      "t": "雲量",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudCover_Tip": {
+      "v": 1,
+      "t": "雲量は-5（低）から+5（高）まで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormCloudCover": {
+      "v": 1,
+      "t": "嵐雲量",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormCloudCover_Tip": {
+      "v": 1,
+      "t": "嵐雲の雲量。-3.5（低）から-1（高）まで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInCloudLayer": {
+      "v": 1,
+      "t": "雲層の降水量",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInCloudLayer_Tip": {
+      "v": 1,
+      "t": "値が低いほど、標準雲層は暗くなる。０（暗い）から２（明るい）まで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInStormLayer": {
+      "v": 1,
+      "t": "嵐層の降水量",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInStormLayer_Tip": {
+      "v": 1,
+      "t": "値が低いほど、嵐の雲層は暗くなる。０（暗い）から２（明るい）まで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainParticleLevel": {
+      "v": 1,
+      "t": "雨粒のレベル",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainParticleLevel_Tip": {
+      "v": 1,
+      "t": "雨粒数を０から２０００まで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainSoundFxLevel": {
+      "v": 1,
+      "t": "雨音響効果のレベル",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainSoundFxLevel_Tip": {
+      "v": 1,
+      "t": "雨の音響効果の音量を０から１まで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainParticleLevel": {
+      "v": 1,
+      "t": "嵐の雨の粒子レベル",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainParticleLevel_Tip": {
+      "v": 1,
+      "t": "嵐の雨の粒子数を０から２０００まで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainSoundFxLevel": {
+      "v": 1,
+      "t": "嵐の雨音響効果レベル",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainSoundFxLevel_Tip": {
+      "v": 1,
+      "t": "嵐の雨の音響効果の音量を０から１まで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVariance": {
+      "v": 1,
+      "t": "輝度のバリアンス",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVariance_Tip": {
+      "v": 1,
+      "t": "輝度のバリアンスを上げると、雲の縁周辺が明るく輝く。０から１０まで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVarianceStormLayer": {
+      "v": 1,
+      "t": "嵐層の輝度バリアンス",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVarianceStormLayer_Tip": {
+      "v": 1,
+      "t": "輝度のバリアンスを上げると、雲の縁周辺が明るく輝く。０から１０まで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ViewDistance": {
+      "v": 1,
+      "t": "視野の距離",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ViewDistance_Tip": {
+      "v": 1,
+      "t": "雲が水平線に溶け込む距離を調整する。０から１０まで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ScatteringRadius": {
+      "v": 1,
+      "t": "散乱半径",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ScatteringRadius_Tip": {
+      "v": 1,
+      "t": "空の色を変更する。値を４５０００にするのがおすすめ",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensityModifier": {
+      "v": 1,
+      "t": "日光線強度係数",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensityModifier_Tip": {
+      "v": 1,
+      "t": "太陽から放出される日光線の強度を変更する。設定を０にすると完全にオフになり、設定を１０にすると最大10倍明るくなる。また、日光線の強度は一日の時間によって変わる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LightningFrequency": {
+      "v": 1,
+      "t": "雷の頻度",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LightningFrequency_Tip": {
+      "v": 1,
+      "t": "雷と稲妻の頻度を０（オフ）から１００（頻繁）まで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MistLevel": {
+      "v": 1,
+      "t": "霧のレベル",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MistLevel_Tip": {
+      "v": 1,
+      "t": "霧の粒子数",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SnowLevel": {
+      "v": 1,
+      "t": "雪のレベル",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SnowLevel_Tip": {
+      "v": 1,
+      "t": "雪の粒子数",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectionModifier": {
+      "v": 1,
+      "t": "水面反射係数",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectionModifier_Tip": {
+      "v": 1,
+      "t": "水面の反射強度を調整する係数",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FogDensity": {
+      "v": 1,
+      "t": "霧の密度",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FogDensity_Tip": {
+      "v": 1,
+      "t": "霧の密度",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveAmplitude": {
+      "v": 1,
+      "t": "波の振幅",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveAmplitude_Tip": {
+      "v": 1,
+      "t": "波の高さ（振幅）を０メートルから４０メートルまで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveFrequency": {
+      "v": 1,
+      "t": "波の頻度",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveFrequency_Tip": {
+      "v": 1,
+      "t": "波の頻度を０から４まで調整できる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveWindChop": {
+      "v": 1,
+      "t": "ウィンドチョップ",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveWindChop_Tip": {
+      "v": 1,
+      "t": "風の効果を変更する",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSmoothness": {
+      "v": 1,
+      "t": "波の滑らかさ",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSmoothness_Tip": {
+      "v": 1,
+      "t": "値が高いほど波をより細かくディスプレイする",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FoamThreshold": {
+      "v": 1,
+      "t": "泡のしきい値",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FoamThreshold_Tip": {
+      "v": 1,
+      "t": "波の泡が見えようになるしきい値を下げる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSpeed": {
+      "v": 1,
+      "t": "波の速度",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSpeed_Tip": {
+      "v": 1,
+      "t": "波の速度を変更する",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GpuOceanClarityFactor": {
+      "v": 1,
+      "t": "GPU海洋透明度",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GpuOceanClarityFactor_Tip": {
+      "v": 1,
+      "t": "透明度を変更する。値が高いほど、海をより深くまで見えるようになる",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Cubemap": {
+      "v": 1,
+      "t": "キューブマップ名",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Cubemap_Tip": {
+      "v": 1,
+      "t": "キューブマップに名前を付ける。Eerie_CM、Universe_CM、Sunny[0->3]_CMは利用可能の名前",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/FogColorModifier": {
+      "v": 1,
+      "t": "水平線と霧の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/FogColorModifier_Tip": {
+      "v": 1,
+      "t": "この色は時間帯と水平線や霧の色に合わせて、レンダリングされる水平線や霧の色を決定する",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_FogColor2": {
+      "v": 1,
+      "t": "{0}の水平線と霧の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColorModifier": {
+      "v": 1,
+      "t": "水彩色係数",
+      "s": 0,
+      "d": ""
+    },
+    "ThisColorIsMultipliedIn": {
+      "v": 1,
+      "t": "この色は時間帯と水の色に合わせて、レンダリングされる水平線や霧の色を決定する",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_WaterColorModifier": {
+      "v": 1,
+      "t": "{0}用の水彩色係数",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeepOceanColor": {
+      "v": 1,
+      "t": "深海の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeepOceanColor_Tip": {
+      "v": 1,
+      "t": "この色は海の深部で使用される。強度スライダーは効果の強度の調整に使用される",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_DeepOceanColor": {
+      "v": 1,
+      "t": "{0}用の深海の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColorModifier": {
+      "v": 1,
+      "t": "日光線色彩係数",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColorModifier_Tip": {
+      "v": 1,
+      "t": "この色は、時間帯の日光線の色に合わせてレンダリングされる日光線の色を決定する",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SunShaftColorModifier": {
+      "v": 1,
+      "t": "{0}用の日光線色彩係数",
+      "s": 0,
+      "d": ""
+    },
+    "Header_CpuOcean": {
+      "v": 1,
+      "t": "CPU海洋のみ",
+      "s": 0,
+      "d": ""
+    },
+    "Header_CpuOcean_Tip": {
+      "v": 1,
+      "t": "CPUの海だけに影響を与える事項",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CpuOceanColor": {
+      "v": 1,
+      "t": "CPU海洋の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CpuOceanColor_Tip": {
+      "v": 1,
+      "t": "この色はCPUの海に使用される",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_CpuOceanColor": {
+      "v": 1,
+      "t": "{0}用のCPU海洋の色彩",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacityModifier": {
+      "v": 1,
+      "t": "水の不透明度係数",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacityModifier_Tip": {
+      "v": 1,
+      "t": "水の不透明度を調整する係数。0は完全に透明で、数値が大きいほど水は不透明になる。また、フェーズ（時間帯）も不透明度に影響する",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Options_Tip": {
+      "v": 1,
+      "t": "これより以下のオプション",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteWeather": {
+      "v": 1,
+      "t": "気象を削除する",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteWeather_Tip": {
+      "v": 2,
+      "t": "この気象システムを完全に削除する",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete": {
+      "v": 1,
+      "t": "{0}を削除しますか？",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete_Desc": {
+      "v": 1,
+      "t": "本当に{0}を削除しますか？",
+      "s": 0,
+      "d": ""
+    },
+    "Input_SongHashTag_Tip": {
+      "v": 1,
+      "t": "気象のハッシュタグを提供する\n\n{0}\n\n{1}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

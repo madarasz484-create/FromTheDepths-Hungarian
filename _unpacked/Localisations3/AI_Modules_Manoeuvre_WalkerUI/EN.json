@@ -1,0 +1,95 @@
+{
+  "Items": {
+    "Display_Commit": {
+      "v": 1,
+      "t": "A walker should either walk properly or stand still. Small movement demands keep it taking short, slow steps, so it shuffles and takes ages over the last few metres. These settings make it stop once it has arrived and walk properly when it hasn't.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Display_Intro": {
+      "v": 2,
+      "t": "For walkers. Uses forward, side step and yaw like a hovercraft, but side steps where it can, since hard turns use up the grip a walker needs to walk. Pitch and roll are left to the legs.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Sidestep_Always": {
+      "v": 1,
+      "t": "Always side step",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Sidestep_Always_Tip": {
+      "v": 1,
+      "t": "Always side step, whatever the hips are. Use it if 'when the hips allow' gets your walker wrong.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Sidestep_Auto": {
+      "v": 1,
+      "t": "Side step when the hips allow",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Sidestep_Auto_Tip": {
+      "v": 1,
+      "t": "Works it out from the legs. Legs hung from a ball joint can side step, legs hung from a hinge can't.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Sidestep_Never": {
+      "v": 1,
+      "t": "Never side step",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Sidestep_Never_Tip": {
+      "v": 1,
+      "t": "Turn to face where it is going and walk forwards, like a tank. Uses more grip in turns, but some walkers are built for it.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "String_Commit": {
+      "v": 1,
+      "t": "Stands still within {0}m of its waypoint, and never moves at less than {1} power.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "String_NoReverse": {
+      "v": 1,
+      "t": "Turns round rather than backing up. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "String_NoReverseFarOff": {
+      "v": 1,
+      "t": "Turns round instead of backing up for trips over {0}m. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "String_NoSidestep": {
+      "v": 1,
+      "t": "Turns to face where it is going rather than stepping sideways. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "String_NoTurn": {
+      "v": 1,
+      "t": "Never turns on the spot. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "String_Sidesteps": {
+      "v": 1,
+      "t": "Steps sideways to close on its target rather than turning to face it first. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Walker movement",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    }
+  },
+  "Language": 1
+}

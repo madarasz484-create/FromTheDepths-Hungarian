@@ -1,0 +1,1025 @@
+{
+  "Items": {
+    "WindowTitle": {
+      "v": 1,
+      "t": "Estadísticas del misil",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle_Tip": {
+      "v": 1,
+      "t": "Características básicas del misil",
+      "s": 0,
+      "d": ""
+    },
+    "Table_ClusterMunition": {
+      "v": 1,
+      "t": "Munición de racimo",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLengthReq": {
+      "v": 1,
+      "t": "Longitud de contenedor necesaria",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLengthReq_Tip": {
+      "v": 1,
+      "t": "Un contenedor de racimo (y sus extensiones) debe tener esta longitud para disparar esta munición",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolReq": {
+      "v": 1,
+      "t": "Volumen de contenedor necesario",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolReq_Tip": {
+      "v": 1,
+      "t": "Un contenedor de racimo (y sus extensiones) gastará este volumen al expulsar este misil",
+      "s": 0,
+      "d": ""
+    },
+    "Table_ClusterLaunching": {
+      "v": 1,
+      "t": "Lanzamiento en racimo",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLength": {
+      "v": 1,
+      "t": "Longitud del contenedor",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLength_Tip": {
+      "v": 1,
+      "t": "Cada controlador y extensión de contenedor añade esta longitud a la longitud máxima de una munición de racimo",
+      "s": 0,
+      "d": ""
+    },
+    "Return_MPerModule": {
+      "v": 1,
+      "t": "{0}m por módulo ({1} módulos = {2}m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolume": {
+      "v": 1,
+      "t": "Volumen del contenedor",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolume_Tip": {
+      "v": 1,
+      "t": "Cada controlador y extensión de contenedor añade este volumen",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolume_Return": {
+      "v": 1,
+      "t": "{0}m³ por módulo ({1} módulos = {2}m³)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Basics": {
+      "v": 1,
+      "t": "Conceptos básicos",
+      "s": 0,
+      "d": ""
+    },
+    "String_MissileCount": {
+      "v": 1,
+      "t": "x{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Health": {
+      "v": 1,
+      "t": "Salud",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Health_Tip": {
+      "v": 2,
+      "t": "Salud del misil. Los misiles reciben {0}X de daño cinético y explosivo de cualquier fuente",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ReloadTime": {
+      "v": 1,
+      "t": "Tiempo de recarga",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ReloadTime_Tip": {
+      "v": 1,
+      "t": "Tiempo de recarga en segundos",
+      "s": 0,
+      "d": ""
+    },
+    "Row_AmmoCost": {
+      "v": 2,
+      "t": "Coste de material",
+      "s": 0,
+      "d": ""
+    },
+    "Row_AmmoCost_Tip": {
+      "v": 2,
+      "t": "Coste de material por recarga",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Ammo/Sec": {
+      "v": 2,
+      "t": "Material del lanzador/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Ammo/Sec_Tip": {
+      "v": 2,
+      "t": "Disparando sin parar se gasta esta cantidad de material por segundo",
+      "s": 0,
+      "d": ""
+    },
+    "Row_GPPUsed": {
+      "v": 1,
+      "t": "Capacidad de procesamiento general usada",
+      "s": 0,
+      "d": ""
+    },
+    "Row_GPPUsed_Tip": {
+      "v": 1,
+      "t": "No tener suficiente GPP añade imprecisión",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInAir": {
+      "v": 2,
+      "t": "Alcance de detección pasiva en el aire",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInAir_Tip": {
+      "v": 2,
+      "t": "Los sensores pasivos pueden detectar el misil a esta distancia sobre el agua",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInWater": {
+      "v": 2,
+      "t": "Alcance de detección pasiva en el agua",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInWater_Tip": {
+      "v": 2,
+      "t": "Los sensores pasivos pueden detectar el torpedo a esta distancia bajo el agua",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Lifetime": {
+      "v": 1,
+      "t": "Vida útil",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Lifetime_Tip": {
+      "v": 1,
+      "t": "El misil se autodestruirá cuando pase este tiempo",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FreeVolume": {
+      "v": 1,
+      "t": "Volumen interno libre",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FreeVolume_Tip": {
+      "v": 1,
+      "t": "El misil tiene volumen interno libre equivalente a esta cantidad de componentes",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableLength": {
+      "v": 1,
+      "t": "Longitud del cable del arpón",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableLength_Tip": {
+      "v": 1,
+      "t": "El arpón puede extenderse hasta esta distancia",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableStrength": {
+      "v": 1,
+      "t": "Resistencia del cable del arpón",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableStrength_Tip": {
+      "v": 3,
+      "t": "El cable del arpón soporta esta fuerza antes de romperse.\n1 de potencia de cabrestante = 2 de fuerza.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Firepower": {
+      "v": 1,
+      "t": "Potencia de fuego",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Firepower": {
+      "v": 1,
+      "t": "Potencia de fuego",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Firepower_Tip": {
+      "v": 2,
+      "t": "Potencia de fuego de la plataforma de lanzamiento",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEDamage": {
+      "v": 1,
+      "t": "Daño AE",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEDamage_Tip": {
+      "v": 1,
+      "t": "Daño explosivo total",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HERadius": {
+      "v": 1,
+      "t": "Radio AE",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HERadius_Tip": {
+      "v": 1,
+      "t": "Radio de la explosión",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragCount": {
+      "v": 1,
+      "t": "N.º de fragmentos",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragCount_Tip": {
+      "v": 1,
+      "t": "Número de fragmentos liberados",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragDamage": {
+      "v": 1,
+      "t": "Daño por fragmento",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragDamage_Tip": {
+      "v": 1,
+      "t": "Daño de cada fragmento individual",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragConeAngle": {
+      "v": 1,
+      "t": "Ángulo del cono de fragmentos",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragConeAngle_Tip": {
+      "v": 1,
+      "t": "El cono en el que se dispersan los fragmentos",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragAP": {
+      "v": 1,
+      "t": "AP de los fragmentos",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragAP_Tip": {
+      "v": 1,
+      "t": "Valor AP de los fragmentos",
+      "s": 0,
+      "d": ""
+    },
+    "Row_EMPDamage": {
+      "v": 1,
+      "t": "Daño PEM",
+      "s": 0,
+      "d": ""
+    },
+    "Row_EMPDamage_Tip": {
+      "v": 1,
+      "t": "Daño PEM",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATPenMetric": {
+      "v": 1,
+      "t": "Índice de penetración HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragCount": {
+      "v": 1,
+      "t": "N.º de fragmentos HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragDamage": {
+      "v": 1,
+      "t": "Daño de fragmentos HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragDamage_Tip": {
+      "v": 1,
+      "t": "Daño causado por cada fragmento HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragDamage_Format": {
+      "v": 1,
+      "t": "{0} ({1} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactDamPerM/S": {
+      "v": 1,
+      "t": "Daño por impacto por m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactDamPerM/S_Tip": {
+      "v": 1,
+      "t": "El misil causa este daño por impacto por cada m/s de velocidad",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactAP": {
+      "v": 1,
+      "t": "AP de impacto",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactAP_Tip": {
+      "v": 1,
+      "t": "AP del daño por impacto que causa el misil",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptRange": {
+      "v": 1,
+      "t": "Alcance del interceptor",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptRange_Tip": {
+      "v": 1,
+      "t": "Hasta dónde llega cada carga del interceptor",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDam": {
+      "v": 3,
+      "t": "Daño a misiles P/M/G/E",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDam_Tip": {
+      "v": 3,
+      "t": "Daño del interceptor a misiles pequeños/medianos/grandes/enormes (P/M/G/E)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_FlightCharacteristics": {
+      "v": 1,
+      "t": "Características de vuelo",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed0": {
+      "v": 1,
+      "t": "Velocidad máx. (0m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed0_Tip": {
+      "v": 1,
+      "t": "Velocidad máxima a nivel del suelo",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed_Format": {
+      "v": 1,
+      "t": "{0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed300": {
+      "v": 1,
+      "t": "Velocidad máx. (300m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed300_Tip": {
+      "v": 1,
+      "t": "Velocidad máxima a 300m de altitud",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed300_Format": {
+      "v": 1,
+      "t": "{0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate0": {
+      "v": 1,
+      "t": "Velocidad de giro (0m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate0_Tip": {
+      "v": 1,
+      "t": "Velocidad de giro máxima a velocidad máxima y a nivel del suelo",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate0_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate300": {
+      "v": 1,
+      "t": "Velocidad de giro (300m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate300_Tip": {
+      "v": 1,
+      "t": "Velocidad de giro máxima a velocidad máxima y a 300m de altitud",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate300_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters0": {
+      "v": 1,
+      "t": "Velocidad de giro con propulsores (0m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters0_Tip": {
+      "v": 1,
+      "t": "Velocidad de giro máxima usando todos los propulsores de giro a velocidad máxima y a nivel del suelo",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters300": {
+      "v": 1,
+      "t": "Velocidad de giro con propulsores (300m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters300_Tip": {
+      "v": 1,
+      "t": "Velocidad de giro máxima usando todos los propulsores de giro a velocidad máxima y a 300m de altitud",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters300_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeedWater": {
+      "v": 1,
+      "t": "Velocidad máx. (agua)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeedWater_Tip": {
+      "v": 1,
+      "t": "Velocidad máxima en el agua",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeedWater_Format": {
+      "v": 1,
+      "t": "{0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWater": {
+      "v": 1,
+      "t": "Velocidad de giro (agua)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWater_Tip": {
+      "v": 1,
+      "t": "Velocidad de giro máxima a velocidad máxima, en el agua",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWater_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_BaseTurnrate": {
+      "v": 1,
+      "t": "Velocidad de giro base",
+      "s": 0,
+      "d": ""
+    },
+    "Row_BaseTurnrate_Tip": {
+      "v": 1,
+      "t": "Velocidad de giro base",
+      "s": 0,
+      "d": ""
+    },
+    "Row_BaseTurnrate_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel": {
+      "v": 1,
+      "t": "Combustible",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel_Tip": {
+      "v": 1,
+      "t": "Cantidad de combustible que lleva el misil",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel/s": {
+      "v": 1,
+      "t": "Combustible/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel/s_Tip": {
+      "v": 1,
+      "t": "Cantidad de combustible que usa el propulsor",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ThrustDur": {
+      "v": 1,
+      "t": "Duración del empuje",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ThrustDur_Tip": {
+      "v": 1,
+      "t": "El combustible que lleva el misil dura este tiempo",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ThrustDur_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterFuel/s": {
+      "v": 1,
+      "t": "Combustible en agua/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterFuel/s_Tip": {
+      "v": 1,
+      "t": "Cantidad de combustible que usa la hélice",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterThrustDur": {
+      "v": 1,
+      "t": "Duración del empuje en agua",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterThrustDur_Tip": {
+      "v": 1,
+      "t": "El combustible que lleva el torpedo dura este tiempo en el agua",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterThrustDur_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel": {
+      "v": 1,
+      "t": "Combustible de propulsores de giro",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel_Tip": {
+      "v": 2,
+      "t": "Combustible total disponible para los propulsores de giro",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel/s": {
+      "v": 1,
+      "t": "Combustible de propulsores de giro/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel/s_Tip": {
+      "v": 2,
+      "t": "Cantidad de combustible que usan los propulsores de giro por segundo",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Detection": {
+      "v": 1,
+      "t": "Detección",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetectedSignals": {
+      "v": 1,
+      "t": "Señales detectadas",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetectedSignals_Tip": {
+      "v": 2,
+      "t": "Tipo de señal que fijará el buscador.\nPuedes comprobar la firma de detección de tu vehículo en modo construcción, recorriendo las distintas vistas de detección (tecla predeterminada: 'punto y coma').",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinDetecAngle": {
+      "v": 1,
+      "t": "Ángulo de detección mínimo",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinDetecAngle_Tip": {
+      "v": 1,
+      "t": "El buscador no ve objetos situados a un ángulo menor que este respecto a su dirección de avance",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxDetecAngle": {
+      "v": 1,
+      "t": "Ángulo de detección máximo",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxDetecAngle_Tip": {
+      "v": 1,
+      "t": "El buscador no ve objetos situados a un ángulo mayor que este respecto a su dirección de avance",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq": {
+      "v": 1,
+      "t": "Umbral mínimo de intensidad de señal",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq_Tip": {
+      "v": 1,
+      "t": "Las señales deben tener al menos esta intensidad para que el buscador las detecte.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq_Tip_2": {
+      "v": 2,
+      "t": "\nPuedes ver la firma de detección de tu vehículo en modo construcción, recorriendo las distintas vistas de detección (tecla predeterminada: 'punto y coma').",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq_Tip_3": {
+      "v": 2,
+      "t": "\nTambién puedes usar la habilidad 'Visor de detección' del avatar, en 'Objetos del avatar' de la hoja de personaje.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigReqStrength_Tip_4": {
+      "v": 2,
+      "t": "\n1m de alcance de detección = 1 de intensidad de señal a quemarropa desde ese ángulo.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_SigStrengthMod": {
+      "v": 1,
+      "t": "Modificador de intensidad de señal a 500/1000/2000/5000m",
+      "s": 0,
+      "d": ""
+    },
+    "Row_SigStrengthMod_Tip": {
+      "v": 1,
+      "t": "La intensidad de señal de un objetivo disminuye cuanto más lejos está del misil",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod": {
+      "v": 1,
+      "t": "Modificador de prioridad del objetivo a ángulo 0/medio/máx.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod_Tip": {
+      "v": 1,
+      "t": "El misil fija el objetivo de mayor prioridad que encuentra",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod_Tip_2": {
+      "v": 2,
+      "t": "\nPrioridad del objetivo = SIGNAL_STRENGTH_AT_CURRENT_RANGE * ANGLE_MODIFIER",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod_Tip_3": {
+      "v": 2,
+      "t": "\nEl ángulo solo modifica la prioridad; si la intensidad de señal a esa distancia > umbral, se detectará con cualquier ángulo dentro de los ángulos de visión del buscador",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxHeatDecoyStrength": {
+      "v": 1,
+      "t": "Intensidad máx. de señal de señuelos térmicos",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxHeatDecoyStrength_Tip": {
+      "v": 2,
+      "t": "Firma térmica con todas las bengalas activas.\n800 equivale a un reactor enorme que alcanza su máximo de 800 C° o a un vehículo que muestra 800m de alcance de detección térmica en la vista de construcción.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxRadarSimStrength": {
+      "v": 1,
+      "t": "Intensidad máx. de señal de simuladores de radar",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxRadarSimStrength_Tip": {
+      "v": 2,
+      "t": "Firma de radar con todos los simuladores de objetivo de radar y boyas activos.\n250 equivale a un vehículo que muestra 250m de alcance de detección por radar en la vista de construcción.\nComo referencia, es una pared de metal de 10x10m a 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSonarSimStrength": {
+      "v": 1,
+      "t": "Intensidad máx. de señal de simuladores de sónar",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSonarSimStrength_Tip": {
+      "v": 2,
+      "t": "Firma de sónar con todos los simuladores de objetivo de sónar y boyas activos.\n500 equivale a un vehículo que muestra 500m de alcance de detección por sónar en la vista de construcción.\nComo referencia, es una pared de metal de 10x10m a 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeActive": {
+      "v": 1,
+      "t": "Alcance de detección activa",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeActive_Tip": {
+      "v": 1,
+      "t": "Los sensores activos (p. ej., sónar y radar) pueden detectar el misil a esta distancia",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDamCram": {
+      "v": 1,
+      "t": "Daño a proyectiles CRAM de 1-2m",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDamCram_Tip": {
+      "v": 1,
+      "t": "Daño causado a los proyectiles CRAM. El daño es directamente proporcional al diámetro del proyectil",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDamCram_Format": {
+      "v": 1,
+      "t": "{0}-{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HealthWithArmorValue": {
+      "v": 2,
+      "t": "{0} ({1} de blindaje)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptAp": {
+      "v": 2,
+      "t": "Perforación de blindaje del interceptor",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptAp_Tip": {
+      "v": 1,
+      "t": "Perforación de blindaje de la cabeza interceptora",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteBaseError": {
+      "v": 1,
+      "t": "Error máx. del guiado remoto",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteBaseError_Tip": {
+      "v": 1,
+      "t": "El misil puede desviarse del objetivo hasta este margen",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxError": {
+      "v": 1,
+      "t": "Error máx. del guiado remoto con 0 GPP",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxError_Tip": {
+      "v": 1,
+      "t": "Un misil con 0 GPP puede desviarse del objetivo hasta este margen",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteInterferenceFactor": {
+      "v": 1,
+      "t": "Multiplicador de error por interferencia ECM",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteInterferenceFactor_Tip": {
+      "v": 1,
+      "t": "El error extra que añaden los perturbadores de sensores se multiplica por este número",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLockDistance": {
+      "v": 1,
+      "t": "Distancia máx. de fijación láser",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLockDistance_Tip": {
+      "v": 1,
+      "t": "La distancia máxima entre el extremo del láser y el misil para que sea posible la fijación",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamSeenDistanceNoLimit": {
+      "v": 1,
+      "t": "Sin límite",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLength": {
+      "v": 1,
+      "t": "Longitud del haz del emisor láser",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLength_Tip": {
+      "v": 1,
+      "t": "El haz láser del bloque emisor llega hasta esta distancia",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxStabilityError": {
+      "v": 1,
+      "t": "Error máx. del guiado remoto con 0% de estabilidad",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxStabilityError_Tip": {
+      "v": 1,
+      "t": "Si la estabilidad del vehículo es 0%, el misil puede desviarse del objetivo hasta este margen",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireFuel": {
+      "v": 1,
+      "t": "Combustible incendiario",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireFuel_Tip": {
+      "v": 1,
+      "t": "Combustible disponible para el fuego provocado",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireIntensity": {
+      "v": 1,
+      "t": "Intensidad incendiaria",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireIntensity_Tip": {
+      "v": 1,
+      "t": "Intensidad del fuego provocado",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireOxidizer": {
+      "v": 1,
+      "t": "Oxidante incendiario",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireOxidizer_Tip": {
+      "v": 1,
+      "t": "Oxidante disponible para el fuego provocado",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection": {
+      "v": 1,
+      "t": "Rechazo de señuelos, determinado una vez por misil",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection_Tip": {
+      "v": 2,
+      "t": "Al lanzarse, cada misil determina al azar, una sola vez y dentro de este intervalo, cuánto de la señal de un señuelo se cree, y mantiene esa cifra durante todo el vuelo. Cada señuelo que encuentra se descuenta en la misma cantidad, así que algunos misiles de una salva caen en el engaño y otros no. Más señuelos no mejoran las probabilidades contra un misil concreto. ",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection_Tip_2": {
+      "v": 1,
+      "t": "Añadir un procesador de señal desplaza todo el intervalo hacia abajo. ",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection_Tip_3": {
+      "v": 1,
+      "t": "Aparte de esto, los señuelos que vuelan a menos de {0}m entre sí comparten una sola señal, así que los señuelos funcionan mejor dispersos.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxRadarSimStrength_Tip_Fade": {
+      "v": 2,
+      "t": "\nUn simulador de blancos de radar solo emite esto durante sus primeros {0}s activo. Después, su señal se reduce a la mitad cada {1}s. Las boyas de radar no se debilitan.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSonarSimStrength_Tip_Fade": {
+      "v": 2,
+      "t": "\nUn simulador de blancos de sónar solo emite esto durante sus primeros {0}s activo. Después, su señal se reduce a la mitad cada {1}s. Las boyas de sónar no se debilitan.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

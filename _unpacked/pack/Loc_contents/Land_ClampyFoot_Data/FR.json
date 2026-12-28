@@ -1,0 +1,113 @@
+{
+  "Items": {
+    "Attribute_ClampHeight": {
+      "v": 1,
+      "t": "Hauteur d'agrippement",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClampHeight_tip": {
+      "v": 2,
+      "t": "La hauteur à laquelle le pied s'agrippe automatiquement (en descendant) et la hauteur à laquelle le pied est forcé de relâcher sa prise",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanClamp": {
+      "v": 1,
+      "t": "État d'agrippement",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanClamp_tip": {
+      "v": 1,
+      "t": "L'agrippement est-il activé",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestLean": {
+      "v": 1,
+      "t": "Inclinaison max. {0} deg/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestLean_tip": {
+      "v": 2,
+      "t": "Vitesse maximale à laquelle les commandes de tangage et de roulis peuvent incliner le véhicule. Plus lente que la rotation par défaut, pour qu'il ne bascule pas. Zéro signifie aucune limite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestTurn": {
+      "v": 1,
+      "t": "Rotation max. {0} deg/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestTurn_tip": {
+      "v": 2,
+      "t": "Vitesse maximale à laquelle les commandes peuvent faire tourner le véhicule. Maintenir la touche de rotation tourne à cette vitesse, et la relâcher arrête la rotation au lieu de la laisser continuer sur sa lancée. Zéro signifie aucune limite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GaitChannel": {
+      "v": 1,
+      "t": "Nom du canal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GaitChannel_tip": {
+      "v": 1,
+      "t": "Le nom du cycle de marche sur lequel se synchroniser. Doit correspondre au nom de canal d'un bloc générateur de démarche.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Adhérence {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "La force avec laquelle ce pied peut pousser le long du sol avant de glisser, par newton de poids qu'il porte. Avec tous les pieds posés, le véhicule peut accélérer d'environ autant de g. Un est une bonne adhérence sur de la terre. Zéro donne un patin qui porte du poids mais ne peut pas pousser.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Nom de jambe",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "La jambe sur laquelle se trouve ce pied. Doit correspondre exactement au nom de jambe de la hanche au-dessus. Il détermine quand le pied se pose, et permet aux articulations au-dessus de descendre jusqu'à ce que le pied trouve le sol.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWindow": {
+      "v": 1,
+      "t": "Posé de {0} à {1} du cycle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWindow_tip": {
+      "v": 1,
+      "t": "La partie du cycle de marche pendant laquelle ce pied est au sol. Réglez-la sur l'appui de l'articulation qui actionne cette jambe. La fenêtre peut dépasser la fin du cycle et reprendre au début.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseGait": {
+      "v": 1,
+      "t": "Synchroniser sur un canal de démarche",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseGait_tip": {
+      "v": 1,
+      "t": "S'agripper uniquement pendant la partie du cycle de marche propre à ce pied. Sans cela, le pied s'agrippe dès qu'il est assez bas et qu'il descend.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

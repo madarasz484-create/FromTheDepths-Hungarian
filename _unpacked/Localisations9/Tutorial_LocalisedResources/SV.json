@@ -1,0 +1,557 @@
+{
+  "Items": {
+    "String_MaterialGatherer": {
+      "v": 1,
+      "t": "<<materialsamlare>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaterialGatherer_NoBrackets": {
+      "v": 1,
+      "t": "materialsamlare",
+      "s": 0,
+      "d": ""
+    },
+    "String_SupplyBoat": {
+      "v": 1,
+      "t": "<<försörjningsbåt>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SupplyBoat_NoBrackets": {
+      "v": 1,
+      "t": "försörjningsbåt",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatBoat": {
+      "v": 1,
+      "t": "<<stridsbåt>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatBoat_NoBrackets": {
+      "v": 1,
+      "t": "stridsbåt",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcFleet": {
+      "v": 1,
+      "t": "<<förädlingsflotta>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SuppFleet": {
+      "v": 1,
+      "t": "<<försörjningsflotta>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatFleet": {
+      "v": 1,
+      "t": "<<stridsflotta>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SuppFleet_NoBrackets": {
+      "v": 1,
+      "t": "försörjningsflotta",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatFleet_NoBrackets": {
+      "v": 1,
+      "t": "stridsflotta",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcFleet_NoBrackets": {
+      "v": 1,
+      "t": "förädlingsflotta",
+      "s": 0,
+      "d": ""
+    },
+    "String_Material": {
+      "v": 1,
+      "t": "material",
+      "s": 0,
+      "d": ""
+    },
+    "String_Flashing": {
+      "v": 1,
+      "t": "<color=red>blinkar rött</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Goal": {
+      "v": 2,
+      "t": "Vi ska lära oss hur man flyttar material och återförsörjer våra enheter. Den här handledningen hjälper dig mest när du förbereder dig för kampanjen.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_AllOutOfPlay": {
+      "v": 1,
+      "t": "Vi gör hela handledningen med styrkor som är <<Ur spel>> (först presenterade i handledningen <<Strategisk kontroll>>).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OpenFleetInterface": {
+      "v": 1,
+      "t": "Vi gör allt från <<flottgränssnittet>>... låt oss öppna det nu",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_OpenFleetInterface": {
+      "v": 1,
+      "t": "Öppna <<flottgränssnittet>> genom att trycka <<{0}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CreatedFortress": {
+      "v": 2,
+      "t": "Jag har skapat en resursutvinnande fästning åt dig. Den har <<resurssamlare>>, som drivs av <<förbränningsmotorer>> (som bränner en del material). Den genererar <<material>> när den är i en <<resurszon>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MouseOver": {
+      "v": 2,
+      "t": "Om du för musen över enheten {0} ser du att den har skapats med <<100 material>>. Siffrorna ändras inte förrän den kommer in i en <<resurszon>> och börjar utvinna.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MoveIntoZone": {
+      "v": 1,
+      "t": "Låt oss flytta {0} in i resurszonen nu.. Jag har skapat en resurszon åt dig strax öster (vänster) om {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveIntoZone": {
+      "v": 1,
+      "t": "Flytta {0} in i resurszonen (välj enheten och högerklicka i den gröna resurszonsringen).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_FuelToMaterials": {
+      "v": 2,
+      "t": "När {0} är i zonen börjar den <<bränna en del material>> för att <<samla in mer material>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RefineryFleetSuffix": {
+      "v": 1,
+      "t": " flotta",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutFacilitiesIntoSameFleet": {
+      "v": 2,
+      "t": "Låt oss lägga båda de här enheterna i samma flotta (du fick se hur man gör i <<handledningen om strategisk kontroll>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Info_UsingSupplyGroups": {
+      "v": 2,
+      "t": "Vi gör det med hjälp av <<försörjningstyper>>...",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ActivateResView": {
+      "v": 1,
+      "t": "Först aktiverar vi <<resursvyn>> (som visar massor av extra logistikalternativ)",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_ActivateResView": {
+      "v": 1,
+      "t": "Aktivera <<resursvyn>> genom att trycka på knapparna {0} eller trycka <<{1}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectForce": {
+      "v": 1,
+      "t": "Välj nu styrkan {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ProcurementLevels": {
+      "v": 1,
+      "t": "Nu ska vi ställa in <<anskaffningsnivåer>>. De är den <<MINSTA>> mängd av de olika resurserna som vi behåller. Resurser över de här nivåerna kan ges bort till andra styrkor, men vi ger aldrig bort så mycket att vi hamnar under <<anskaffningsnivåerna>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_KeepSmallAmountOfMats": {
+      "v": 1,
+      "t": "Ställ in {0} så att den bara behåller en liten mängd {1} (så att den kan ge mycket till {2}) (leta efter knappen {3}).",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectRefinery": {
+      "v": 1,
+      "t": "Välj nu styrkan {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RefineryKeepsLotsOfMats": {
+      "v": 2,
+      "t": "Ställ in {0} så att den behåller massor av {1} (leta efter knappen {2}).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_NeedToAssign": {
+      "v": 3,
+      "t": "De önskade nivåerna är nu inställda... men inget händer... det beror på att vi måste ange <<försörjningstyp>> för de här två styrkorna.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_FiveSupplyGroups": {
+      "v": 3,
+      "t": "Det finns 3 <<försörjningstyper>>: <<Skapare>>, <<Last>> och <<Förbrukare>>. Inställningarna avgör hur <<energi>> och <<material>> delas mellan fordon.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PutBothIn1": {
+      "v": 3,
+      "t": "Låt oss dela in våra styrkor i typer nu....",
+      "s": 0,
+      "d": ""
+    },
+    "Info_FlowOfStuff": {
+      "v": 2,
+      "t": "Nu ser du siffror som flyger runt på skärmen och visar flödet av {0} mellan de här två styrkorna",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GreenBubble": {
+      "v": 2,
+      "t": "Du ser också en grön bubbelkontur som visar vilka styrkor som delar {0}.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_DistantFleets": {
+      "v": 1,
+      "t": "<<Försörjningsgrupper>> är bra för att hålla alla styrkor i en flotta välförsedda.. men hur försörjer man flottor långt borta?",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SpawnedBoat": {
+      "v": 2,
+      "t": "Jag har skapat en avlägsen båt ({0}) utan {1}, och ett försörjningsfartyg ({2}) med mycket lagringskapacitet för {3}.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ForceGive": {
+      "v": 2,
+      "t": "Vi börjar med att ställa in {0} som typen <<Last>>. Det betyder att {1} försöker fylla den med {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_WaitUntilFull": {
+      "v": 2,
+      "t": "Nu väntar vi här tills {0} är <<full>> av {1}...",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_x10": {
+      "v": 1,
+      "t": "Tryck på knappen <<x10>> i skärmens nedre högra hörn för att snabba upp tiden!",
+      "s": 0,
+      "d": ""
+    },
+    "Info_WillGiveOnExcess": {
+      "v": 3,
+      "t": "{0} ger {1} till {2} när de har ett överskott.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_RefineryWantsLotsOfStuff": {
+      "v": 2,
+      "t": "Eftersom vi ställde in {0} att kräva stora mängder {1} tar det här en stund.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SetProcLevelsToMin": {
+      "v": 2,
+      "t": "Medan vi väntar ställer vi in <<anskaffningsnivåerna>> för {0}. Vi vill ställa <<anskaffningsnivåerna>> på absolut minimum så att det mesta av förnödenheterna ges bort till {1} som vi försörjer.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SupplyKeepsSmallAmountOfMats": {
+      "v": 1,
+      "t": "Ställ in {0} så att den bara behåller en liten mängd {1} (så att den kan ge mycket till {2}) (leta efter knappen {3}).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MoveSupplyFleet": {
+      "v": 1,
+      "t": "Nu flyttar vi {0} nära {1} så att återförsörjningen kan ske.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveSupplyFleet": {
+      "v": 1,
+      "t": "Beordra {0} att flytta nära {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SetCombatProcLevels": {
+      "v": 2,
+      "t": "Nu ställer vi in <<anskaffningsnivåerna>> för {0} så att den kan återförsörjas helt av {1}. Låt oss ställa anskaffningen för {2} på högsta nivå.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectCombat": {
+      "v": 1,
+      "t": "Välj {0}...",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_CombatKeepsMaxMats": {
+      "v": 1,
+      "t": "Ställ in {0} så att den behåller MAXIMALT med {1} (så att den alltid är stridsberedd) (leta efter knappen {2}).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Review": {
+      "v": 3,
+      "t": "Under den här handledningen har vi lärt oss hur man använder <<försörjningstyper>> för att dela och leverera förnödenheter.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CheckFleets": {
+      "v": 1,
+      "t": "Om du flyttar {0} fram och tillbaka mellan {1} och {2} ser du hur {3} fyller på och tömmer sina förråd (tills {4} är full).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Completed": {
+      "v": 1,
+      "t": "Handledningen är nu klar!",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedGatherer": {
+      "v": 1,
+      "t": "<color=red>Du avmarkerade {0}. Jag har valt den igen åt dig.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedRefinery": {
+      "v": 1,
+      "t": "<color=red>Du avmarkerade {0}. Jag har valt den igen åt dig.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedSupply": {
+      "v": 1,
+      "t": "<color=red>Du avmarkerade {0}. Jag har valt den igen åt dig.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedCombat": {
+      "v": 1,
+      "t": "<color=red>Du avmarkerade {0} Jag har valt den igen åt dig.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_GathererLeftZone": {
+      "v": 1,
+      "t": "<color=red>Din {0} lämnade resurszonen - jag har beordrat den att flytta tillbaka in.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_OpenFleetInterface_Completed": {
+      "v": 1,
+      "t": "Bra jobbat, du öppnade flottgränssnittet genom att trycka {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaterialFleetSuffix": {
+      "v": 1,
+      "t": " flotta",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveIntoZone_Completed": {
+      "v": 1,
+      "t": "Bra jobbat, {0} är i resurszonen nu",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutFacilitiesIntoSameFleet_Completed": {
+      "v": 1,
+      "t": "Bra jobbat, <<materialsamlaren>> och <<raffinaderiet>> är i samma flotta",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RenameFleet": {
+      "v": 2,
+      "t": "Låt oss nu döpa om flottan till ”{0}” genom att trycka på knappen {1} och skriva in det nya namnet...",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RenameFleet_Completed": {
+      "v": 2,
+      "t": "Bra jobbat - flottan heter ”{0}”",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_ActivateResView_Completed": {
+      "v": 1,
+      "t": "Bra jobbat, <<resursvyn>> är aktiverad",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectForce_Completed": {
+      "v": 1,
+      "t": "Bra jobbat - håll {0} vald tills du får veta något annat",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_KeepSmallAmountOfMats_Completed": {
+      "v": 1,
+      "t": "Bra jobbat - {0} kan nu ge bort mycket av sitt {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectRefinery_Completed": {
+      "v": 1,
+      "t": "Bra jobbat - håll {0} vald tills du får veta något annat",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RefineryKeepsLotsOfMats_Completed": {
+      "v": 2,
+      "t": "Bra jobbat - {0} tar emot mycket {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectSupplyForce_Completed": {
+      "v": 1,
+      "t": "Bra jobbat - styrkan {0} är vald",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_x10_Completed": {
+      "v": 1,
+      "t": "Bra jobbat, hastigheten är nu x10",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SupplyKeepsSmallAmountOfMats_Completed": {
+      "v": 1,
+      "t": "Bra jobbat - {0} kan nu ge bort mycket av sitt {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveSupplyFleet_Completed": {
+      "v": 1,
+      "t": "Bra jobbat - ordern är given!",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectCombat_Completed": {
+      "v": 1,
+      "t": "Bra jobbat, {0} är vald. Håll den vald under resten av handledningen.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_CombatKeepsMaxMats_Completed": {
+      "v": 2,
+      "t": "Bra jobbat - {0} fyller nu på {1} inför reparationer i strid, ammunition till vapnen och drift av motorerna.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Guard": {
+      "v": 1,
+      "t": "<<vaktbåt>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Guard_NoBrackets": {
+      "v": 1,
+      "t": "vaktbåt",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Guard": {
+      "v": 1,
+      "t": "Vi måste <<försvara>> {0} för att överleva. Jag skapar ett vaktfordon åt dig.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GuardCreated": {
+      "v": 1,
+      "t": "Okej - en vakt har skapats åt dig",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutHarvesterInCreator": {
+      "v": 2,
+      "t": "Gör {0} till typen <<Skapare>> genom att välja den och vänsterklicka på knappen {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutHarvesterInCreator_Completed": {
+      "v": 1,
+      "t": "Bra jobbat - {0} är markerad som <<Skapare>>",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutGuardInUser": {
+      "v": 2,
+      "t": "Gör {0} till typen <<Förbrukare>> genom att välja den och vänsterklicka på knappen {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutGuardInUser_Completed": {
+      "v": 1,
+      "t": "Bra jobbat - {0} är markerad som <<Förbrukare>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutSupplyInCargo": {
+      "v": 2,
+      "t": "Gör {0} till typen <<Last>> genom att trycka på knappen {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutSupplyInCargo_Completed": {
+      "v": 1,
+      "t": "Bra jobbat - {0} är markerad som <<Last>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CombatExplanation": {
+      "v": 2,
+      "t": "Nu gör vi enheten {0} till typen <<Förbrukare>> så att {1} förser den med massor av {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutCombatInUser": {
+      "v": 2,
+      "t": "Gör {0} till typen <<Förbrukare>> genom att trycka på knappen {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutCombatInUser_Completed": {
+      "v": 1,
+      "t": "Bra jobbat - {0} är markerad som <<Förbrukare>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectSupplyForce": {
+      "v": 1,
+      "t": "Välj styrkan {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GiveRefineryMats_v2": {
+      "v": 1,
+      "t": "Det vi vill uppnå är att {0} ger {1} till {2}.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

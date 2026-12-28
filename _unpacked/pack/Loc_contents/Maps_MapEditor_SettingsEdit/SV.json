@@ -1,0 +1,1103 @@
+{
+  "Items": {
+    "DropDown_GravityDropOffLinear": {
+      "v": 1,
+      "t": "Linjärt avtagande gravitation",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GravityDropOffLinear_Tip": {
+      "v": 1,
+      "t": "Minskar linjärt från A till B",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GravityDropOffExponential": {
+      "v": 1,
+      "t": "Exponentiellt avtagande gravitation",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GravityDropOffExponential_Tip": {
+      "v": 1,
+      "t": "Minskar exponentiellt med start vid A och slutar på 1% vid B",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AirDensityDropOffLinear": {
+      "v": 1,
+      "t": "Linjärt avtagande lufttäthet",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AirDensityDropOffLinear_Tip": {
+      "v": 1,
+      "t": "Minskar linjärt från A till B",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AirDensityDropOffExponential": {
+      "v": 1,
+      "t": "Exponentiellt avtagande lufttäthet",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AirDensityDropOffExponential_Tip": {
+      "v": 1,
+      "t": "Minskar exponentiellt med start vid A och slutar på 1% vid B",
+      "s": 0,
+      "d": ""
+    },
+    "Gui_Origin": {
+      "v": 1,
+      "t": "Ursprung [{0}m]",
+      "s": 0,
+      "d": ""
+    },
+    "Button_EditConfigurationOptions": {
+      "v": 1,
+      "t": "Redigera konfigurationsalternativ",
+      "s": 0,
+      "d": ""
+    },
+    "Button_EditConfigurationOptions_Tip": {
+      "v": 1,
+      "t": "Redigera fysik- och spelparametrar. Dessa kan också åsidosättas per instans och ändras per spelare – om du låter dem!",
+      "s": 0,
+      "d": ""
+    },
+    "Area_WorldDimensions": {
+      "v": 1,
+      "t": "Världens storlek",
+      "s": 0,
+      "d": ""
+    },
+    "Display_BoardsNorthSouth": {
+      "v": 1,
+      "t": "Kartrutor nord-syd",
+      "s": 0,
+      "d": ""
+    },
+    "Display_BoardsNorthSouth_Tip": {
+      "v": 1,
+      "t": "Antalet kartrutor längs nord-sydaxeln. Varje kartruta har ett antal redigerbara terrängrutor.\n\n<color=cyan>Standard = 15 </color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_BoardsEastWest": {
+      "v": 1,
+      "t": "Kartrutor öst-väst",
+      "s": 0,
+      "d": ""
+    },
+    "Display_BoardsEastWest_Tip": {
+      "v": 1,
+      "t": "Antalet kartrutor längs öst-västaxeln. Varje kartruta har ett antal redigerbara terrängrutor.\n\n<color=cyan>Standard = 15 </color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TerrainsPerBoard": {
+      "v": 1,
+      "t": "Terränger per kartruta",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TerrainsPerBoard_Tip": {
+      "v": 1,
+      "t": "Antalet terrängsegment per kartruta. Varje terrängtyp kan anpassas.\n\n<color=cyan>Standard = 5\nVillkor = Måste vara ett udda tal </color>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_BeginEdit": {
+      "v": 1,
+      "t": "Börja redigera",
+      "s": 0,
+      "d": ""
+    },
+    "Button_BeginEdit_Tip": {
+      "v": 1,
+      "t": "Att redigera och verkställa ändringar i dessa inställningar kan kräva mycket omarbetning av kartan – undvik det när du har kommit långt i skapandet av din värld",
+      "s": 0,
+      "d": ""
+    },
+    "Option_BoardsNorthSouth": {
+      "v": 1,
+      "t": "Kartrutor nord-syd",
+      "s": 0,
+      "d": ""
+    },
+    "Option_BoardsNorthSouth_Tip": {
+      "v": 1,
+      "t": "Antalet kartrutor längs nord-sydaxeln. Varje kartruta har ett antal redigerbara terrängrutor.\n\n<color=cyan>Standard = 15 </color>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_BoardsEastWest": {
+      "v": 1,
+      "t": "Kartrutor öst-väst",
+      "s": 0,
+      "d": ""
+    },
+    "Option_BoardsEastWest_Tip": {
+      "v": 1,
+      "t": "Antalet kartrutor längs öst-västaxeln. Varje kartruta har ett antal redigerbara terrängrutor.\n\n<color=cyan>Standard = 15 </color>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_TerrainsPerBoard": {
+      "v": 1,
+      "t": "Terränger per kartruta",
+      "s": 0,
+      "d": ""
+    },
+    "Option_TerrainsPerBoard_Tip": {
+      "v": 1,
+      "t": "Antalet terrängsegment per kartruta. Varje terrängtyp kan anpassas.\n\n<color=cyan>Standard = 5\nVillkor = Måste vara ett udda tal </color>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelEdit": {
+      "v": 1,
+      "t": "Avbryt redigering",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelEdit_Tip": {
+      "v": 1,
+      "t": "Ångrar alla ändringar.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Apply": {
+      "v": 1,
+      "t": "Verkställ ändringar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Apply_Tip": {
+      "v": 1,
+      "t": "Verkställ dina ändringar på kartan. Det kan ändra mycket i världen, så kontrollera att allt fungerar innan du sparar världen.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Settings": {
+      "v": 1,
+      "t": "Övriga inställningar",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TerrainsSize": {
+      "v": 1,
+      "t": "Terrängstorlek [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TerrainsSize_Tip": {
+      "v": 1,
+      "t": "Längden och bredden på varje terrängsegment.\n\n<color=cyan>Standard = 1024</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TerrainsHeight/Depth": {
+      "v": 1,
+      "t": "Terrängens höjd/djup [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TerrainsHeight/Depth_Tip": {
+      "v": 1,
+      "t": "Höjden på det högsta berget och djupet på den djupaste havsgraven.\n\n<color=cyan>Standard = 500</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HeightmapResolution": {
+      "v": 1,
+      "t": "Höjdkartans upplösning",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HeightmapResolution_Tip": {
+      "v": 1,
+      "t": "Upplösningen för varje terräng.\n\n<color=cyan>Standard = 257\nVillkor = en potens av 2, plus 1.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StitchWidth": {
+      "v": 1,
+      "t": "Sömbredd",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StitchWidth_Tip": {
+      "v": 1,
+      "t": "Antalet terrängelement som används när terrängen sys ihop till en sömlös yta.\n\n<color=cyan>Standard = 30\n</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_EdgeEffectWidth": {
+      "v": 1,
+      "t": "Kanteffektens bredd",
+      "s": 0,
+      "d": ""
+    },
+    "Display_EdgeEffectWidth_Tip": {
+      "v": 1,
+      "t": "Antalet terrängelement som används i beräkningarna när kanter på terränger med olika höjd slås ihop, och av flodverktyget.\n\n<color=cyan>Standard = 100</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_BeginEdit2": {
+      "v": 1,
+      "t": "Börja redigera",
+      "s": 0,
+      "d": ""
+    },
+    "Button_BeginEdit2_Tip": {
+      "v": 1,
+      "t": "Om du redigerar och verkställer ändringar här ritas terrängbitarna och kartan om, men det ändrar troligen inte mycket i din värld.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_TerrainsSize": {
+      "v": 1,
+      "t": "Terrängstorlek [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_TerrainsSize_Tip": {
+      "v": 1,
+      "t": "Längden och bredden på varje terrängsegment.\n\n<color=cyan>Standard = 1024</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_TerrainsHeight/Depth": {
+      "v": 1,
+      "t": "Terrängens höjd/djup [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_TerrainsHeight/Depth_Tip": {
+      "v": 1,
+      "t": "Höjden på det högsta berget och djupet på den djupaste havsgraven.\n\n<color=cyan>Standard = 500</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_HeightmapResolution": {
+      "v": 1,
+      "t": "Höjdkartans upplösning",
+      "s": 0,
+      "d": ""
+    },
+    "Option_HeightmapResolution_Tip": {
+      "v": 1,
+      "t": "Upplösningen för varje terräng.\n\n<color=cyan>Standard = 257\nVillkor = en potens av 2, plus 1.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StitchWidth": {
+      "v": 1,
+      "t": "Sömbredd",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StitchWidth_Tip": {
+      "v": 1,
+      "t": "Antalet terrängelement som används när terrängen sys ihop till en sömlös yta.\n\n<color=cyan>Standard = 30\n</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EdgeEffectWidth": {
+      "v": 1,
+      "t": "Kanteffektens bredd",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EdgeEffectWidth_Tip": {
+      "v": 1,
+      "t": "Antalet terrängelement som används i beräkningarna när kanter på terränger med olika höjd slås ihop, och av flodverktyget.\n\n<color=cyan>Standard = 100</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelEdit2": {
+      "v": 1,
+      "t": "Avbryt redigering",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelEdit2_Tip": {
+      "v": 1,
+      "t": "Ångrar alla ändringar.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Apply2": {
+      "v": 1,
+      "t": "Verkställ ändringar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Apply2_Tip": {
+      "v": 1,
+      "t": "Verkställ dina ändringar på kartan. Kartan ritas om och terrängen i spelet uppdateras.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PhysicsSettings": {
+      "v": 1,
+      "t": "Fysikinställningar",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpaceStartHeight": {
+      "v": 1,
+      "t": "Rymdens starthöjd [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpaceStartHeight_Tip": {
+      "v": 1,
+      "t": "Höjden där gravitationen börjar avta.\n\n<color=cyan>Standard = 500</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpaceEndHeight": {
+      "v": 1,
+      "t": "Rymdens sluthöjd [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpaceEndHeight_Tip": {
+      "v": 1,
+      "t": "Höjden där gravitationen är 0.\n\n<color=cyan>Standard = 900</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpaceRestartHeight": {
+      "v": 1,
+      "t": "Höjd där gravitationen återkommer [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpaceRestartHeight_Tip": {
+      "v": 1,
+      "t": "Höjden där gravitationen börjar öka igen.\n\n<color=cyan>Standard = 1800</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpaceKickedBackIn": {
+      "v": 1,
+      "t": "Höjd för full gravitation igen [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpaceKickedBackIn_Tip": {
+      "v": 1,
+      "t": "Höjden där gravitationen är full igen.\n\n<color=cyan>Standard = 2500</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AirDensityStartHeight": {
+      "v": 1,
+      "t": "Lufttäthetens starthöjd [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AirDensityStartHeight_Tip": {
+      "v": 1,
+      "t": "Höjden där luftens täthet börjar avta.\n\n<color=cyan>Standard = 300</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AirDensityEndHeight": {
+      "v": 1,
+      "t": "Lufttäthetens sluthöjd [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AirDensityEndHeight_Tip": {
+      "v": 1,
+      "t": "Höjden där luftens täthet når 0.\n\n<color=cyan>Standard = 500</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WaterLevel": {
+      "v": 1,
+      "t": "Vattennivå [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WaterLevel_Tip": {
+      "v": 1,
+      "t": "Havets höjd. Det är inte att rekommendera att ändra den från 0.\n\n<color=cyan>Standard = 0</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WindMagnitudeNorth/South": {
+      "v": 1,
+      "t": "Vindstyrka nord/syd",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WindMagnitudeNorth/South_Tip": {
+      "v": 1,
+      "t": "Vindens styrka i riktningen nord(+) syd(-).\n\n<color=cyan>Standard = 1\n</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WindMagnitudeEast/West": {
+      "v": 1,
+      "t": "Vindstyrka öst/väst",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WindMagnitudeEast/West_Tip": {
+      "v": 1,
+      "t": "Vindens styrka i riktningen öst(+) väst(-).\n\n<color=cyan>Standard = 0\n</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_BeginEdit3": {
+      "v": 1,
+      "t": "Börja redigera",
+      "s": 0,
+      "d": ""
+    },
+    "Button_BeginEdit3_Tip": {
+      "v": 1,
+      "t": "Att redigera och verkställa ändringar här orsakar inga större problem.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpaceStartHeight": {
+      "v": 1,
+      "t": "Rymdens starthöjd [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpaceStartHeight_Tip": {
+      "v": 1,
+      "t": "Höjden där gravitationen börjar avta.\n\n<color=cyan>Standard = 500</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpaceEndHeight": {
+      "v": 1,
+      "t": "Rymdens sluthöjd [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpaceEndHeight_Tip": {
+      "v": 1,
+      "t": "Höjden där gravitationen är 0.\n\n<color=cyan>Standard = 900</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpaceRestartHeight": {
+      "v": 1,
+      "t": "Höjd där gravitationen återkommer [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpaceRestartHeight_Tip": {
+      "v": 1,
+      "t": "Höjden där gravitationen återkommer\n\n<color=cyan>Standard = 1800</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpaceKickedBackIn": {
+      "v": 1,
+      "t": "Höjd för full gravitation igen [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpaceKickedBackIn_Tip": {
+      "v": 1,
+      "t": "Höjden där gravitationen är 100% igen.\n\n<color=cyan>Standard = 2500</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AirDensityStartHeight": {
+      "v": 1,
+      "t": "Lufttäthetens starthöjd [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AirDensityStartHeight_Tip": {
+      "v": 1,
+      "t": "Höjden där luftens täthet börjar avta.\n\n<color=cyan>Standard = 300</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AirDensityEndHeight": {
+      "v": 1,
+      "t": "Lufttäthetens sluthöjd [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AirDensityEndHeight_Tip": {
+      "v": 1,
+      "t": "Höjden där luftens täthet når 0.\n\n<color=cyan>Standard = 500</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterLevel": {
+      "v": 1,
+      "t": "Vattennivå [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterLevel_Tip": {
+      "v": 1,
+      "t": "Havets höjd. Det är inte att rekommendera att ändra den från 0.\n\n<color=cyan>Standard = 0</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WindMagnitudeNorth/South": {
+      "v": 1,
+      "t": "Vindstyrka nord/syd",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WindMagnitudeNorth/South_Tip": {
+      "v": 1,
+      "t": "Vindens styrka i riktningen nord(+) syd(-).\n\n<color=cyan>Standard = 1\n</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WindMagnitudeEast/West": {
+      "v": 1,
+      "t": "Vindstyrka öst/väst",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WindMagnitudeEast/West_Tip": {
+      "v": 1,
+      "t": "Vindens styrka i riktningen öst(+) väst(-).\n\n<color=cyan>Standard = 0\n</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelEdit3": {
+      "v": 1,
+      "t": "Avbryt redigering",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelEdit3_Tip": {
+      "v": 1,
+      "t": "Ångrar alla ändringar.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Apply3": {
+      "v": 1,
+      "t": "Verkställ ändringar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Apply3_Tip": {
+      "v": 2,
+      "t": "Verkställ dina ändringar på äventyrsparametrarna..",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Description": {
+      "v": 1,
+      "t": "Namn och beskrivning",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Name_Tip": {
+      "v": 1,
+      "t": "Namnge planeten. Namnet är internt och behöver inte användas som filnamn.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Summary_Tip": {
+      "v": 1,
+      "t": "Sammanfatta planeten. Sammanfattningen används bara för att ge spelarna en översikt över planeten innan de läser in den.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PlanetIdentifierGuid_Tip": {
+      "v": 1,
+      "t": "Planetens GUID är en sträng som identifierar den unikt. Den ändras aldrig om du inte vill det. Den kan användas för att gruppera olika versioner av samma planet.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewGuid": {
+      "v": 1,
+      "t": "Skapa ett nytt GUID",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewGuid_Tip": {
+      "v": 2,
+      "t": "Förgrenar planeten för alltid i en ny riktning. Gör detta om du vill att NÄSTA SPARNING av planeten ska skiljas från alla tidigare sparningar som en ny planet, i stället för som den senaste versionen av den gamla planeten.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_NewPlanet": {
+      "v": 1,
+      "t": "Identifiera som en ny planet?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_NewPlanet_Desc": {
+      "v": 1,
+      "t": "Är du säker på att du vill skapa en ny identifierare?",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PlanetVersionGuid_Tip": {
+      "v": 1,
+      "t": "Planetversionens GUID är en sträng som identifierar den unikt. Varje gång du sparar planeten skapas ett nytt GUID för versionen. Om du vill spela online måste alla spelare ha samma version av planeten.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DefaultSpawnWorldPosition": {
+      "v": 1,
+      "t": "Standardstartpunkt i världen [{0},{1},{2}] (öst upp nord)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DefaultSpawnWorldPosition_Tip": {
+      "v": 1,
+      "t": "Standardstartpunkten används när handledningar och det vanliga konstruktionsläget startas. Den bör ligga i ett stort vattenområde med måttligt väder. Ställ in koordinaterna genom att högerklicka och dra (för höjd) på kartan.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ResetPartsOf": {
+      "v": 1,
+      "t": "Återställ delar av världen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ResetPartsOf_Tip": {
+      "v": 1,
+      "t": "Klicka här för att återställa olika delar av världen. Du får frågor om olika återställningsalternativ, och om du klickar NEJ på alla händer ingenting",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ExploreResetOptions": {
+      "v": 1,
+      "t": "Är du säker på att du vill visa återställningsalternativen?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ExploreResetOptions_Desc": {
+      "v": 1,
+      "t": "Återställningsalternativen kan radera mycket hårt arbete. Fortsätt bara om du verkligen vill.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MainMenuCampaignPanelDesc_Tip": {
+      "v": 1,
+      "t": "Texten som visas i huvudmenyns kampanjpanel",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MainMenuStoryPanelDesc_Tip": {
+      "v": 1,
+      "t": "Texten som visas i huvudmenyns panel för berättelseuppdrag",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MainMenuVehicleDesignerDesc_Tip": {
+      "v": 1,
+      "t": "Texten som visas i huvudmenyns panel för fordonskonstruktion",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_DisplayAdventureMode": {
+      "v": 1,
+      "t": "Visa äventyrsläge",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_DisplayAdventureMode_Tip": {
+      "v": 1,
+      "t": "Visa äventyrslägets knappar för nytt/läs in",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_DisplayMissionMode": {
+      "v": 1,
+      "t": "Visa uppdragsläge",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_DisplayMissionMode_Tip": {
+      "v": 1,
+      "t": "Visa uppdragslägets startknappar",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ResetHeightmap": {
+      "v": 1,
+      "t": "Återställ höjdkartan till 0",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ResetHeightmap_Desc": {
+      "v": 1,
+      "t": "Ställ alla terränghöjder på 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_DeleteAllStoryMissions": {
+      "v": 1,
+      "t": "Ta bort alla berättelseuppdrag",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_DeleteAllStoryMissions_Desc": {
+      "v": 1,
+      "t": "Ta bort alla berättelseuppdrag? Det är bra att ha ett eller två berättelseuppdrag som förebild när du gör nya.. så ta inte bort dem förrän du vet hur man gör dem.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Name": {
+      "v": 1,
+      "t": "Namn",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Summary": {
+      "v": 1,
+      "t": "Sammanfattning",
+      "s": 0,
+      "d": ""
+    },
+    "Header_MainMenuCampaignPanelDesc": {
+      "v": 1,
+      "t": "Beskrivning i huvudmenyns kampanjpanel",
+      "s": 0,
+      "d": ""
+    },
+    "Header_MainMenuStoryPanelDesc": {
+      "v": 1,
+      "t": "Beskrivning i huvudmenyns panel för berättelseuppdrag",
+      "s": 0,
+      "d": ""
+    },
+    "Header_MainMenuVehicleDesignerDesc": {
+      "v": 1,
+      "t": "Beskrivning i huvudmenyns panel för fordonskonstruktion",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PlanetIdentifierGuid": {
+      "v": 1,
+      "t": "Planetens identifierings-GUID: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PlanetVersionGuid": {
+      "v": 1,
+      "t": "Planetversionens GUID: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Header_AllowedVersion": {
+      "v": 1,
+      "t": "Bara sparfiler från denna FTD-version eller senare kan läsas in",
+      "s": 0,
+      "d": ""
+    },
+    "Header_AllowedVersion_Tip": {
+      "v": 1,
+      "t": "Skriv till exempel 2.8.4.12 för att hindra spelare från att läsa in sparfiler gjorda i 2.8.3.11 eller tidigare. Lämna tomt för att tillåta alla sparfiler. Använd detta till exempel när kartan ändras mycket.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SongHashes": {
+      "v": 1,
+      "t": "Välj låtar för denna planet",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SongHashes_Tip": {
+      "v": 1,
+      "t": "Välj låtar som alltid ska finnas i urvalet för denna planet.\n\n{0}\n\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SongMenuHashes": {
+      "v": 1,
+      "t": "Välj låtar för planetens huvudmeny",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SongMenuHashes_Tip": {
+      "v": 1,
+      "t": "Välj låtar som ska finnas i urvalet för denna planet i huvudmenyn.\n\n{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_DisplayAdventureModeType": {
+      "v": 1,
+      "t": "Äventyrsläget är ett LAND-äventyr",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_DisplayAdventureModeType_Tip": {
+      "v": 1,
+      "t": "Planeten kan ha vattenäventyr, landäventyr eller inget av dem. Landäventyr använder en (nästan) oändlig procedurgenererad karta.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_AdventureOptionsEditAreaSettings": {
+      "v": 1,
+      "t": "Äventyrsinställningar",
+      "s": 0,
+      "d": ""
+    },
+    "Display_RZMaterialAmountMin": {
+      "v": 1,
+      "t": "Minsta materialmängd i resurszon",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaterialAmountMin_Tip": {
+      "v": 1,
+      "t": "Den minsta materialmängd en resurszon kan placeras ut med i äventyrsläget.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_RZMaterialAmountMax": {
+      "v": 1,
+      "t": "Största materialmängd i resurszon",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaterialAmountMax_Tip": {
+      "v": 1,
+      "t": "Den största materialmängd en resurszon kan placeras ut med i äventyrsläget.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_RZMaterialGrowthMin": {
+      "v": 1,
+      "t": "Minsta materialtillväxt i resurszon",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaterialGrowthMin_Tip": {
+      "v": 1,
+      "t": "Det minsta tillväxtvärde en resurszon kan placeras ut med i äventyrsläget.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_RZMaterialGrowthMax": {
+      "v": 1,
+      "t": "Största materialtillväxt i resurszon",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaterialGrowthMax_Tip": {
+      "v": 1,
+      "t": "Det största tillväxtvärde en resurszon kan placeras ut med i äventyrsläget.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_RZRadiusMin": {
+      "v": 1,
+      "t": "Minsta radie för resurszon",
+      "s": 0,
+      "d": ""
+    },
+    "Display_RadiusSizeMin_Tip": {
+      "v": 1,
+      "t": "Den minsta radie en resurszon kan placeras ut med i äventyrsläget.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_RZRadiusMax": {
+      "v": 1,
+      "t": "Största radie för resurszon",
+      "s": 0,
+      "d": ""
+    },
+    "Display_RadiusSizeMax_Tip": {
+      "v": 1,
+      "t": "Den största radie en resurszon kan placeras ut med i äventyrsläget.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_RZStartAmount": {
+      "v": 1,
+      "t": "Materialmängd i startresurszonen",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StartAmount_Tip": {
+      "v": 1,
+      "t": "Mängden resurser i den första resurszonen i äventyrsläget.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_RZStartGrowthAmount": {
+      "v": 1,
+      "t": "Tillväxt i startresurszonen",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StartGrowthAmount_Tip": {
+      "v": 1,
+      "t": "Materialtillväxten i den första resurszonen i äventyrsläget.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_BeginEdit50": {
+      "v": 1,
+      "t": "Börja redigera",
+      "s": 0,
+      "d": ""
+    },
+    "Button_BeginEdit50_Tip": {
+      "v": 1,
+      "t": "Att redigera och verkställa ändringar här orsakar inga större problem.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinAmount": {
+      "v": 1,
+      "t": "Minsta materialmängd i resurszon",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinAmount_Tip": {
+      "v": 1,
+      "t": "Minsta mängdvärde",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaxAmount": {
+      "v": 1,
+      "t": "Största materialmängd i resurszon",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaxAmount_Tip": {
+      "v": 1,
+      "t": "Största mängdvärde",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinGrowth": {
+      "v": 1,
+      "t": "Minsta materialtillväxt i resurszon",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinGrowth_Tip": {
+      "v": 1,
+      "t": "Minsta tillväxtvärde",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaxGrowth": {
+      "v": 1,
+      "t": "Största materialtillväxt i resurszon",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaxGrowth_Tip": {
+      "v": 1,
+      "t": "Största tillväxtvärde",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinRadius": {
+      "v": 1,
+      "t": "Minsta radie för resurszon",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RZRadiusMin_Tip": {
+      "v": 1,
+      "t": "Minsta radievärde",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaxRadius": {
+      "v": 1,
+      "t": "Största radie för resurszon",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RZRadiusMax_Tip": {
+      "v": 1,
+      "t": "Största radievärde",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StartAmount": {
+      "v": 1,
+      "t": "Materialmängd i startresurszonen",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RZStartAmount_Tip": {
+      "v": 1,
+      "t": "Mängden startresurser",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RZStartGrowwthAmount": {
+      "v": 1,
+      "t": "Tillväxt i startresurszonen",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RZStartGrowth_Tip": {
+      "v": 1,
+      "t": "Mängden startresurser",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Apply4_Tip": {
+      "v": 1,
+      "t": "Verkställ dina ändringar på fysikparametrarna..",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ReseedRepeatedTerrain": {
+      "v": 1,
+      "t": "Ge upprepad terräng nya frön",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ReseedRepeatedTerrain_Tip": {
+      "v": 1,
+      "t": "Ger nytt brus åt terrängrutor som delar brus med en annan ruta. Rättar till kullar och kustlinjer som upprepas efter att en karta har gjorts större.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ReseedRepeatedTerrain": {
+      "v": 1,
+      "t": "Ge upprepad terräng nya frön?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ReseedRepeatedTerrain_Desc": {
+      "v": 1,
+      "t": "Rutor som delar brus med en annan ruta får nytt brus, så deras kullar och kustlinjer ändras.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ReseedRepeatedTerrain_Done": {
+      "v": 1,
+      "t": "Terrängen har fått nya frön",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ReseedRepeatedTerrain_Done_Desc": {
+      "v": 1,
+      "t": "{0} terrängrutor fick nytt brus.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

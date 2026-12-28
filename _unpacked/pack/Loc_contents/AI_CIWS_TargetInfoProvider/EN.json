@@ -1,0 +1,275 @@
+{
+  "Items": {
+    "Info_Distance": {
+      "v": 1,
+      "t": "Distance [m]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_Distance_Tip": {
+      "v": 1,
+      "t": "Distance between the weapon and the projectile.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_Altitude": {
+      "v": 1,
+      "t": "Altitude [m]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_Altitude_Tip": {
+      "v": 1,
+      "t": "Altitude of the projectile.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_Speed": {
+      "v": 1,
+      "t": "Speed [m/s]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_Speed_Tip": {
+      "v": 1,
+      "t": "Speed of the projectile.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_AngleOfIncidence": {
+      "v": 1,
+      "t": "Angle of incidence [{0}]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_AngleOfIncidence_Tip": {
+      "v": 1,
+      "t": "Angle between the velocity of the projectile and the direction from the projectile to the weapon. The value is 0 if the projectile is directly moving toward the weapon; 180 if moving away from the weapon. Use this to avoid aiming at projectiles moving away.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_TargetAzimuth": {
+      "v": 1,
+      "t": "Target azimuth [{0}]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_TargetAzimuth_Tip": {
+      "v": 1,
+      "t": "Azimuth of the direction from the weapon to the projectile, relative to the front of the construct.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_TargetRearAzimuth": {
+      "v": 1,
+      "t": "Target rear azimuth [{0}]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_TargetRearAzimuth_Tip": {
+      "v": 1,
+      "t": "Azimuth of the direction from the weapon to the projectile, relative to the rear of the construct.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_TargetElevation": {
+      "v": 1,
+      "t": "Target elevation [{0}]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_TargetElevation_Tip": {
+      "v": 1,
+      "t": "Elevation of the direction from the weapon to the projectile, relative to the construct.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_OffsetToAim": {
+      "v": 1,
+      "t": "Offset to aim [{0}]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_OffsetToAim_Tip": {
+      "v": 1,
+      "t": "Angle between weapon current direction and the direction to aim.{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_AzimuthOffsetToAim": {
+      "v": 1,
+      "t": "Azimuth offset to aim [{0}]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_AzimuthOffsetToAim_Tip": {
+      "v": 1,
+      "t": "Angle between weapon current azimuth and the azimuth to aim.{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_ElevationOffsetToAim": {
+      "v": 1,
+      "t": "Elevation offset to aim [{0}]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_ElevationOffsetToAim_Tip": {
+      "v": 1,
+      "t": "Angle between weapon current elevation and the elevation to aim.{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_AzimuthToAim": {
+      "v": 1,
+      "t": "Azimuth to aim [{0}]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_AzimuthToAim_Tip": {
+      "v": 1,
+      "t": "The azimuth to aim, relative to the front of the construct.{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_RearAzimuthToAim": {
+      "v": 1,
+      "t": "Rear azimuth to aim [{0}]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_RearAzimuthToAim_Tip": {
+      "v": 1,
+      "t": "The azimuth to aim, relative to the rear of the construct.{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_ElevationToAim": {
+      "v": 1,
+      "t": "Elevation to aim [{0}]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_ElevationToAim_Tip": {
+      "v": 1,
+      "t": "The elevation to aim, relative to the construct.{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_InterceptionDistance": {
+      "v": 1,
+      "t": "Interception distance [m]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_InterceptionDistance_Tip": {
+      "v": 1,
+      "t": "The distance between the weapon and the projectile at the predicted moment of interception.{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_InterceptionAngleOfIncidence": {
+      "v": 2,
+      "t": "Interception angle of incidence [{0}]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_InterceptionAngleOfIncidence_Tip": {
+      "v": 1,
+      "t": "The predicted angle of incidence at the predicted moment of interception.{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_Acceleration": {
+      "v": 1,
+      "t": "Acceleration [{0}]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_Acceleration_Tip": {
+      "v": 1,
+      "t": "Acceleration of the projectile.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_ClusterSize": {
+      "v": 1,
+      "t": "Cluster size",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_ClusterSize_Tip": {
+      "v": 1,
+      "t": "The approximate number of detected projectiles within 30 m from the projectile.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_ShotsFired": {
+      "v": 1,
+      "t": "Shots fired",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_ShotsFired_Tip": {
+      "v": 1,
+      "t": "Number of shots fired at the projectile from any CIWS.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_NumberOfCiwsAiming": {
+      "v": 1,
+      "t": "Number of CIWS aiming",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_NumberOfCiwsAiming_Tip": {
+      "v": 1,
+      "t": "How many other CIWS are aiming at the projectile.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_TypeOfProjectile": {
+      "v": 1,
+      "t": "Type of projectile",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_TypeOfProjectile_Tip": {
+      "v": 1,
+      "t": "1 for missile, 2 for CRAM shell.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_ProjectileDiameterMm": {
+      "v": 1,
+      "t": "Projectile diameter [mm]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "String_Expensive": {
+      "v": 1,
+      "t": " (<color=orange>computationally expensive</color>)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_RemoteGuided": {
+      "v": 1,
+      "t": "Remote guided",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_RemoteGuided_Tip2": {
+      "v": 2,
+      "t": "1 if the projectile is a missile guided from its launching vehicle by remote guidance, a Lua receiver or a breadboard receiver, otherwise 0. A directional ECM jammer can interfere with these.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    },
+    "Info_ProjectileDiameterMm_Tip2": {
+      "v": 1,
+      "t": "How wide the projectile is. A small missile is 250, medium 500, large 1000 and huge 2000. A CRAM shell is as wide as its gauge. Large and huge missiles are as wide as CRAM shells, so add 'Type of projectile' as well if you only want one of the two.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsTargetInfoProvider.cs"
+    }
+  },
+  "Language": 1
+}

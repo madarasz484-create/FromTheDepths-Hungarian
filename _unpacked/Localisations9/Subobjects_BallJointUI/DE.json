@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "Header_RateController": {
+      "v": 1,
+      "t": "Drehratensteuerung",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RateController_Tip": {
+      "v": 1,
+      "t": "Stellt die Rate ein, mit der sich das Gelenk in einem der kontinuierlichen Modi um seine eigene Achse dreht",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SwivelController": {
+      "v": 1,
+      "t": "Drehwinkelsteuerung",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SwivelController_Tip": {
+      "v": 1,
+      "t": "Der Winkel, auf den sich das Gelenk um seine eigene Achse dreht, genau wie ein Drehblock. Wird nur in den beiden Modi 'Auf Winkel drehen' verwendet.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_TiltController": {
+      "v": 1,
+      "t": "Neigungswinkelsteuerung",
+      "s": 0,
+      "d": ""
+    },
+    "Header_TiltController_Tip": {
+      "v": 1,
+      "t": "Der Winkel, um den sich das Gelenk von seiner eigenen Achse wegneigt. Diese Achse wirkt in jedem Modus, so kann auch ein kontinuierlich drehendes Gelenk schräg gehalten werden.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRate": {
+      "v": 1,
+      "t": "Ruhezustand <<Drehrate>> {0}rad/sec, aktuell <<Drehrate>> {1}rad/sec",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRate_Tip": {
+      "v": 1,
+      "t": "Stellt die Drehrate in Radiant pro Sekunde ein. Die Ruhe-Drehrate ändert sich durch diesen Schieberegler und durch 'nicht augenblickliche' Eingaben. Die aktuelle Drehrate kann durch 'augenblickliche' Eingaben überschrieben werden.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingSwivel": {
+      "v": 1,
+      "t": "Ruhezustand <<Drehung>> {0}°, aktuell <<Drehung>> {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingSwivel_Tip": {
+      "v": 1,
+      "t": "Stellt den Drehwinkel in Grad ein. Der Sollwert wird auf den Drehbereich aus dem ersten Reiter begrenzt.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingTilt": {
+      "v": 1,
+      "t": "Ruhezustand <<Neigung>> {0}°, aktuell <<Neigung>> {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingTilt_Tip": {
+      "v": 1,
+      "t": "Stellt den Neigungswinkel in Grad ein. Positive Neigung zeigt zur Vorderseite des Gelenks. Der Sollwert wird auf den Neigungsbereich aus dem ersten Reiter begrenzt.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_AdvControllerOptions": {
+      "v": 1,
+      "t": "Komplexcontroller-Optionen",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_SpinRateControl": {
+      "v": 1,
+      "t": "Drehratensteuerung",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_SwivelControl": {
+      "v": 1,
+      "t": "Drehsteuerung",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_TiltControl": {
+      "v": 1,
+      "t": "Neigungssteuerung",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Kugelgelenk-UI",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RollController": {
+      "v": 1,
+      "t": "Rollwinkelsteuerung",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RollController_Tip": {
+      "v": 1,
+      "t": "Der Winkel, auf den das Gelenk rollt, nachdem es sich gedreht und geneigt hat. Wirkt in jedem Modus. Die Beineinrichtung verstellt ihn nie.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRoll": {
+      "v": 1,
+      "t": "Ruhezustand <<Rollwinkel>> {0}°, aktuell <<Rollwinkel>> {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRoll_Tip": {
+      "v": 1,
+      "t": "Stellt den Rollwinkel in Grad ein. Der Sollwert wird auf den Rollbereich aus dem ersten Reiter begrenzt.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_RollControl": {
+      "v": 1,
+      "t": "Rollsteuerung",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RateController_Tip2": {
+      "v": 1,
+      "t": "Wie schnell sich das Gelenk in den kontinuierlichen Modi um seine eigene Achse dreht. Ist '\"Auf Winkel drehen\" mit der Geschwindigkeit der Drehratensteuerung' an, bestimmt dieser Wert auch, wie schnell sich das Gelenk in den Modi 'Auf Winkel drehen' zu seinen Winkeln dreht, neigt und rollt.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AxisIsTheWalkCycles": {
+      "v": 1,
+      "t": "<!Der Gangzyklus dreht diese Achse, daher wird dieser Winkel nicht verwendet.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SwivelIsTheHips": {
+      "v": 1,
+      "t": "<!Der Gangzyklus dreht diese Achse, daher wird dieser Winkel nicht verwendet.!> Um die Füße weiter auseinander zu stellen, nutze 'Breiter Stand' auf dem Gangart-Reiter dieses Gelenks oder 'Füße auseinander' auf dem Gangzyklus-Reiter des Gangart-Taktgebers.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

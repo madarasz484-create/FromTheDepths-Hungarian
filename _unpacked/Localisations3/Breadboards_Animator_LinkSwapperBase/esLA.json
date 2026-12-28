@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Return_Description": {
+      "v": 1,
+      "t": "Cambia qué elemento ({0}) se controla.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TriggerPulse": {
+      "v": 1,
+      "t": "<color=orange>Pulso de activación</color>. Cualquier valor distinto de 0 activa la selección del elemento ({0}) indicado en el menú desplegable. No necesitas esta entrada si usas la <<Señal de ciclo>> o la <<Señal de selección>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IndexSelect": {
+      "v": 1,
+      "t": "{0}: selección por índice\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IndexCycle": {
+      "v": 1,
+      "t": "{0}: ciclo de índice\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IDSelect": {
+      "v": 1,
+      "t": "{0}: selección por ID\n{1}\nID: {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Changer": {
+      "v": 1,
+      "t": "{0}: cambiador\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_WhatClickingDoes": {
+      "v": 1,
+      "t": "Seleccionar este elemento ({0}) al recibir un <<Pulso de activación>> > 0 (si no hay otra entrada conectada)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_OwnACharacterPackDlc": {
+      "v": 1,
+      "t": "<color=orange>Necesitas tener un DLC de paquete de personajes para usar esta función</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Return_CyclingSignal": {
+      "v": 1,
+      "t": "<color=orange>Señal de ciclo</color>. Se redondea a un entero y se usa para pasar a otro elemento ({0}). Es decir, un valor de 1 elige el siguiente ({0}) de la lista y -1 el anterior ({0}). Si el <<Pulso de activación>> está conectado, solo ocurrirá cuando el pulso sea > 0. Esta entrada se ignora si la <<Señal de selección>> está conectada.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_SelectionSignal": {
+      "v": 1,
+      "t": "<color=orange>Señal de selección</color>. Se redondea a un entero y se usa para elegir otro elemento ({0}). Es decir, un valor de 1 elige el primero ({0}) de la lista. Un valor menor que 1 no hace nada. Si el valor es 3 pero solo hay 2 elementos ({0}), vuelve al principio y elige el primero ({0}). Si el <<Pulso de activación>> está conectado, solo ocurrirá cuando el pulso sea > 0. Esta entrada anula la <<Señal de ciclo>>.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

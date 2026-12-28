@@ -1,0 +1,173 @@
+{
+  "Items": {
+    "Attribute_AltitudeBracket": {
+      "v": 1,
+      "t": "교전 고도 범위 {0}m ~ {1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeBracket_tip": {
+      "v": 1,
+      "t": "교전할 최소·최대 고도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumSpeed": {
+      "v": 1,
+      "t": "최대 교전 속도 {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumSpeed_tip": {
+      "v": 1,
+      "t": "표적의 속도가 이보다 높으면 교전하지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesAboveBlocks": {
+      "v": 1,
+      "t": "{0} 개의 블록 이상의 기체와 교전",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesAboveBlocks_tip": {
+      "v": 1,
+      "t": "표적이 이보다 작으면 교전하지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumDetectionError": {
+      "v": 1,
+      "t": "탐지 오차 {0}m 이하인 기체와 교전",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumDetectionError_tip": {
+      "v": 1,
+      "t": "탐지 오차가 이 값을 초과하는 표적과는 교전하지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureType": {
+      "v": 1,
+      "t": "필터 대상 신호 유형: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureType_tip": {
+      "v": 1,
+      "t": "신호 필터에 사용할 탐지 유형입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureBracket": {
+      "v": 1,
+      "t": "탐지 시그니처 범위 {0}m ~ {1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureBracket_tip": {
+      "v": 1,
+      "t": "교전할 최소·최대 탐지 신호를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedToEngageBracket": {
+      "v": 2,
+      "t": "교전 속도 범위 {0}m/s ~ {1}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedToEngageBracket_tip": {
+      "v": 1,
+      "t": "교전할 최소·최대 속도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesRangeBlocks": {
+      "v": 1,
+      "t": "교전 기체 블록 수 범위 {0}블록 ~ {1}블록",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesRangeBlocks_tip": {
+      "v": 1,
+      "t": "교전할 기체의 최소·최대 블록 수를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferUnique": {
+      "v": 1,
+      "t": "겹치지 않는 표적 우선",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferUnique_tip": {
+      "v": 1,
+      "t": "이 기체의 다른 로컬 무기 제어기가 조준하고 있지 않은 표적을 우선적으로 조준합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTargetAcceleration": {
+      "v": 1,
+      "t": "조준할 때 표적 가속도 사용",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTargetAcceleration_tip": {
+      "v": 1,
+      "t": "선회하거나 속도를 바꾸는 표적을 예측 조준합니다. 빠르거나 지그재그로 움직이는 표적의 뒤쪽에 포탄이 떨어진다면 도움이 될 수 있습니다. 기본값은 꺼짐입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction": {
+      "v": 1,
+      "t": "선회하는 표적의 선회 경로 예측",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction_tip": {
+      "v": 3,
+      "t": "'표적 가속도 사용'이 필요합니다. 가속도를 따라 직선으로 조준하는 대신, 선회하는 표적이 비행하는 호를 따라갑니다. 포탄 비행 시간이 5초를 넘으면 표적 가속도만 사용할 때보다, 심지어 둘 다 껐을 때보다 조준이 나빠질 수 있습니다. 9초를 넘으면 효과가 없습니다. 기본값은 꺼짐입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadUnguidedMissiles": {
+      "v": 1,
+      "t": "무유도 미사일 예측 조준",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadUnguidedMissiles_tip": {
+      "v": 1,
+      "t": "탐색기가 없는 미사일과 어뢰를 추력, 추력 상승, 항력, 낙하를 고려해 표적이 도달할 위치로 조준합니다. 발사대는 그 경로를 향할 때만 발사하므로, 고정된 발사대는 기체가 방향을 맞출 때까지 기다립니다. 기본값은 꺼짐입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreTargetAltitude": {
+      "v": 1,
+      "t": "거리 제한에서 고도 차이 무시",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreTargetAltitude_tip": {
+      "v": 1,
+      "t": "교전 거리 제한을 수평 거리로만 재며, 표적이 얼마나 위나 아래에 있는지는 따지지 않습니다. 고도 제한은 그대로 적용됩니다. 기본값은 꺼짐입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadGuidedMissiles": {
+      "v": 1,
+      "t": "유도 미사일 예측 조준",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadGuidedMissiles_tip": {
+      "v": 2,
+      "t": "유도 미사일과 어뢰를 유도가 없는 것처럼 표적이 도달할 위치로 조준합니다. 포탑 위의 발사대는 그 경로를 향할 때만 발사합니다. 고정된 발사대는 이전처럼 발사합니다. 기본값은 꺼짐입니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

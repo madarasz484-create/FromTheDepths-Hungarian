@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "Attribute_BearingAveragingTime": {
+      "v": 1,
+      "t": "Czas uśredniania namiaru {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingAveragingTime_tip": {
+      "v": 2,
+      "t": "Okres, z którego uśredniane są szacunki namiaru. Np. przy ustawieniu pięciu wszystkie pomiary namiaru z ostatnich pięciu sekund posłużą do obliczenia bieżącego, przefiltrowanego namiaru. Niskie wartości dają mniejsze opóźnienie, ale większy rozrzut. Wysokie wartości dają dokładniejsze pomiary wolnych celów, ale większe opóźnienie wobec szybszych celów. Stare pomiary namiaru są przed użyciem korygowane o twoją bieżącą pozycję i prędkość wroga, więc możesz ustawić tę wartość dość wysoko. 1s powinna wystarczyć w większości sytuacji.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RangeAveragingTime": {
+      "v": 1,
+      "t": "Czas uśredniania odległości {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RangeAveragingTime_tip": {
+      "v": 2,
+      "t": "Okres, z którego uśredniane są szacunki odległości. Np. przy ustawieniu pięciu wszystkie pomiary odległości z ostatnich pięciu sekund posłużą do obliczenia bieżącej, przefiltrowanej odległości. Niskie wartości dają mniejsze opóźnienie, ale większy rozrzut. Wysokie wartości dają dokładniejsze pomiary wolnych celów, ale większe opóźnienie wobec szybszych celów. Stare pomiary namiaru są przed użyciem korygowane o twoją bieżącą pozycję i prędkość wroga, więc możesz ustawić tę wartość dość wysoko. 1s powinna wystarczyć w większości sytuacji.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedAveragingTime": {
+      "v": 1,
+      "t": "Czas uśredniania prędkości {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedAveragingTime_tip": {
+      "v": 2,
+      "t": "Prędkość jest obliczana na podstawie zmiany przefiltrowanej pozycji wroga w ciągu tylu ostatnich sekund, ile ustawiono w „Czas uśredniania prędkości”. Wyższe wartości pozwalają pominąć szybkie oscylacje ruchu celu, ale gorzej radzą sobie po skręcie wroga. 2s powinny wystarczyć w większości sytuacji.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumDetectionPoints": {
+      "v": 1,
+      "t": "Minimalna liczba punktów wykrycia {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumDetectionPoints_tip": {
+      "v": 1,
+      "t": "Minimalna liczba używanych punktów wykrycia, nadrzędna wobec czasów uśredniania namiaru/odległości – pozwala stosować krótsze czasy uśredniania bez utraty celu lub powrotu do automatycznego wykrywania przy niskiej częstotliwości wykryć. Np. przy 5 wykryciach na sekundę, czasach uśredniania 1s i tej wartości ustawionej na 10 uśrednione zostaną wykrycia z 2s.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

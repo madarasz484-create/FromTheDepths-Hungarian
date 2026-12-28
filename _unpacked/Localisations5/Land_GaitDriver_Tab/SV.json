@@ -1,0 +1,581 @@
+{
+  "Items": {
+    "Button_Configure": {
+      "v": 1,
+      "t": "Ställ in hela maskinen för att gå",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Configure_Tip": {
+      "v": 1,
+      "t": "Hittar, mäter och fasar varje ben för gångarten ovan och kopierar greppet till alla fötter. Skriver över handjusterade ben, så tryck före finjusteringen, inte efter. Detaljer skrivs till loggen.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace": {
+      "v": 1,
+      "t": "Spela in gången i {0} sekunder",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace_Tip": {
+      "v": 1,
+      "t": "Loggar {0} sekunder av varje ben, per axel och fysiksteg: cykelposition, fas, stödfas och var foten ska vara jämfört med var den är. Till skillnad från gripfotens inspelning ingår fötter i luften. Gå, stanna och låt den fortsätta.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Attitude": {
+      "v": 1,
+      "t": "Lutar {0}° nosen nedåt och {1}° åt vänster, på {2}m höjd",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Channel": {
+      "v": 1,
+      "t": "Driver kanalen ’{0}’",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Clash": {
+      "v": 1,
+      "t": "<!{0} generatorer är inställda på ’{1}’!> Bara den första körs. Ge var och en ett eget namn.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Grip": {
+      "v": 2,
+      "t": "Greppet begränsar accelerationen: ungefär så många g med alla fötter i marken. Inställningsknappen kopierar det till alla gripfötter. Om gångfordonet rör sig långsammare än benen stegar slirar fötterna: höj det.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HeightError": {
+      "v": 1,
+      "t": ", vilket är {0}m från markfrigången",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HowTo": {
+      "v": 1,
+      "t": "Ställa in för hand: välj Manuell och slå på ”kör alltid”. På varje leds flik Gångart, ge ena sidan fas 0 och den andra 0,5, och placera varje gripfot över den del av cykeln som benet sveper. Stäng av ”kör alltid” när du är klar.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Kör en gångcykel på en namngiven kanal. Varje kulled, rotationsblock och gripfot på kanalen följer den med sin egen fas.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Left": {
+      "v": 1,
+      "t": "vänster",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoChannel": {
+      "v": 1,
+      "t": "Inget kanalnamn angivet, så inget kan följa den här generatorn",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoSidestep": {
+      "v": 1,
+      "t": "Ombeds inte kliva i sidled.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Pattern": {
+      "v": 2,
+      "t": "Välj en gångart och tryck sedan ”Ställ in hela maskinen för att gå”. Den hittar varje ben (en led, en led under den, en gripfot längst ned), mäter det och fasar det efter var det sitter på gångfordonet.\n\nTrav passar de flesta gångfordon. Våg håller flest fötter i marken, så använd den om gångfordonet välter. Tryck igen efter att du bytt gångart eller lagt till eller förlorat ett ben.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Position": {
+      "v": 1,
+      "t": "Cykelposition {0} av 1",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Power": {
+      "v": 1,
+      "t": "Leder vrider 45°/s gratis och betalar effekt för allt snabbare, mer för tyngre ben. Detta begränsar vad gången får dra; när det inte räcker saktar alla ben in samtidigt. Noll betyder ingen gräns. Ange en för att hindra att gången svälter sköldar eller motorer.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerDraw": {
+      "v": 1,
+      "t": "Benen drar {0} av {1} tillåten effekt/s.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerDrawNoLimit": {
+      "v": 1,
+      "t": "Benen drar {0} effekt/s, ingen gräns.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerNotStarved": {
+      "v": 1,
+      "t": " Varje ben har effekt nog att vrida sig så snabbt som begärt.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerSomeStarved": {
+      "v": 1,
+      "t": " <!Vissa ben saknar effekt och vrider sig långsammare än begärt.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Rate": {
+      "v": 1,
+      "t": "Kör {0} cykler per sekund",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Right": {
+      "v": 1,
+      "t": "höger",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Sidestep": {
+      "v": 1,
+      "t": "Kliver {0} åt {1}; benen siktar {2}° från rakt fram.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepHinged": {
+      "v": 1,
+      "t": " {0} av {1} höfter kan inte kliva i sidled: deras ben hänger i ett gångjärn, som inte kan rikta ett steg åt sidan. Ben som hänger i en kulled kan.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepNotAiming": {
+      "v": 1,
+      "t": " Benen siktar inte, så den rör sig inte i sidled.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed": {
+      "v": 1,
+      "t": "Hastighet är cykeltakt gånger steg, så höj cykeltakten för att gå fortare. En snabbare cykel kostar effekt: leder kan köpa upp till tre gånger sin hastighet utan effekt. Du varnas om benen inte kan vrida sig snabbt nog eller inte har råd.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit": {
+      "v": 1,
+      "t": " Det är benens gräns. För mer, ge dem mer effekt, lättare ben eller längre ben - bara ett längre steg hjälper inte.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedCould": {
+      "v": 2,
+      "t": " Benen skulle hinna med {0} cykler/s (ca {1}m/s). Höj cykeltakten.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedNow": {
+      "v": 1,
+      "t": "Fullt gaspådrag: ca {0}m/s ({1}m per cykel vid {2} cykler/s).",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StandHeight": {
+      "v": 2,
+      "t": "Ståhöjd, som andel av benets räckvidd. För högt och benen har inget utrymme att kliva, så gångfordonet skakar vid hög stegtakt. Börja kring 0,75. Noll behåller höjden benen är byggda med.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Stride": {
+      "v": 1,
+      "t": "Varje bens steg mäts från dess räckvidd vid inställningen. Detta anger hur mycket av det benen ger upp vid lågt gaspådrag; noll behåller fullt steg i alla hastigheter. Hastighet är steg gånger stegtakt, så höjer du detta blir lågt gaspådrag mycket långsammare.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Legs": {
+      "v": 1,
+      "t": "Ben som följer kanalen",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Legs_Tip": {
+      "v": 1,
+      "t": "Varje axel som följer kanalen och var den är i cykeln. Slå på ”kör alltid” för att kontrollera fördelningen",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Now": {
+      "v": 1,
+      "t": "Körs nu",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Now_Tip": {
+      "v": 1,
+      "t": "Vad cykeln gör just nu",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Pattern": {
+      "v": 1,
+      "t": "Hur maskinen går",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Pattern_Tip": {
+      "v": 1,
+      "t": "Välj en gångart och tryck sedan på inställningsknappen för att anpassa alla ben till den",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_None": {
+      "v": 1,
+      "t": "Inget följer kanalen än. Ange kanalnamnet på en leds flik Gångart.",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Numbered": {
+      "v": 1,
+      "t": "Ben {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Planted": {
+      "v": 1,
+      "t": "i marken",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Row": {
+      "v": 1,
+      "t": "{0} {1}: fas {2}, vid {3} av sin cykel, {4}",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Swinging": {
+      "v": 1,
+      "t": "svänger",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Swivel": {
+      "v": 1,
+      "t": "vridning",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Tilt": {
+      "v": 1,
+      "t": "lutning",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Unnumbered": {
+      "v": 1,
+      "t": "Onumrerat ben",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Alternating": {
+      "v": 1,
+      "t": "Växelvis (efter bennummer)",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Alternating_Tip": {
+      "v": 2,
+      "t": "Gammalt mönster: udda bennummer kliver, sedan jämna. Behålls för äldre gångfordon. Använd Trav i stället.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Amble": {
+      "v": 1,
+      "t": "Tölt",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Amble_Tip": {
+      "v": 2,
+      "t": "Passgång med varje sidas ben lite i otakt, så gångfordonet står aldrig på bara en sida. Mycket stadigare än passgång.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Bound": {
+      "v": 1,
+      "t": "Språng",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Bound_Tip": {
+      "v": 1,
+      "t": "Frambenen tillsammans, sedan bakbenen tillsammans.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_FrontThenBack": {
+      "v": 1,
+      "t": "Fram, sedan bak",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_FrontThenBack_Tip": {
+      "v": 2,
+      "t": "Främre halvan kliver, sedan bakre, oavsett sida. För gångfordon utan två likadana sidor, som ett stativ.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Gallop": {
+      "v": 1,
+      "t": "Galopp",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Gallop_Tip": {
+      "v": 2,
+      "t": "Bakbenen, sedan frambenen, med en sida i täten. Snabbast och minst stabil, ofta på två fötter eller färre.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Manual": {
+      "v": 1,
+      "t": "Manuell",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Manual_Tip": {
+      "v": 1,
+      "t": "Lämnar varje leds fas som den är inskriven.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Pace": {
+      "v": 1,
+      "t": "Passgång",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Pace_Tip": {
+      "v": 2,
+      "t": "Båda benen på en sida tillsammans. Gångfordonet gungar från sida till sida.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Ripple": {
+      "v": 1,
+      "t": "Krusning runt maskinen",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Ripple_Tip": {
+      "v": 1,
+      "t": "Ett ben i taget runt utsidan, där vart och ett lämnar över till grannen. Den stadigaste gångarten för ett udda antal ben.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot": {
+      "v": 1,
+      "t": "Trav",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot_Tip": {
+      "v": 1,
+      "t": "Diagonala par tillsammans. Rätt för de flesta maskiner. På sex ben blir det växelvis trebensstöd; på två, vanlig gång.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition": {
+      "v": 1,
+      "t": "Våg",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition_Tip": {
+      "v": 1,
+      "t": "En fot i taget, bakifrån och framåt. Långsammast och stadigast - bäst för tunga eller mångbenta maskiner.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Klockan för en gångcykel",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Gångartsgenerator",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Roll": {
+      "v": 1,
+      "t": "roll",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Power2": {
+      "v": 1,
+      "t": "Leder vrider sig upp till {0}°/s gratis. Snabbare kostar en jämn mängd, mer för tyngre ben och snabbare cykel. Fliken ’Beneffekt’ visar varje ben. Detta begränsar vad gången får dra; när det inte räcker saktar alla ben in samtidigt. Noll betyder ingen gräns.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Stroke": {
+      "v": 1,
+      "t": "Höftrörelse: hur höfter med fötterna ut åt sidan flyttar foten framåt och bakåt. Girning och Båda kräver en höft med kulled vars skaft pekar nedåt. Andra ben behåller Roll.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Wave": {
+      "v": 1,
+      "t": "Insekternas trebensstöd: 0,5 och 0,5. Fyrbensstöd: 0,33 och 0,33. Dubbelfoting: 0,1 och 0. Enkelfoting: 0,1 och 0,5, framifrån och bakåt.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Metachronal": {
+      "v": 1,
+      "t": "Metakron våg",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Metachronal_Tip": {
+      "v": 1,
+      "t": "En våg av steg längs varje sida, med det avstånd du ställer in nedan. Täcker insekter, dubbelfotingar och enkelfotingar.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Tetrapod": {
+      "v": 1,
+      "t": "Fyrbensstöd",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Tetrapod_Tip": {
+      "v": 1,
+      "t": "Benen svingar i diagonala par, tre takter per cykel, så fyra fötter är alltid i marken. Så går insekter långsamt.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot_Tip2": {
+      "v": 1,
+      "t": "Diagonala par tillsammans. Rätt för de flesta gångfordon. På sex ben blir det en insekts trebensstöd, på åtta en spindels eller skorpions gång, på två vanlig gång.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition_Tip2": {
+      "v": 1,
+      "t": "En fot i taget, bakifrån och framåt. Långsammast och stadigast. En ödlas gång på fyra ben, en långsam insekts på sex.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Both": {
+      "v": 1,
+      "t": "Båda",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Both_Tip": {
+      "v": 1,
+      "t": "Girning och roll tillsammans, som en ödlas lår rör sig.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Roll": {
+      "v": 1,
+      "t": "Roll",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Roll_Tip": {
+      "v": 1,
+      "t": "Benet vrids kring sin egen längdaxel och svingar foten under sig som en pendel.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Yaw": {
+      "v": 1,
+      "t": "Girning",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Yaw_Tip": {
+      "v": 1,
+      "t": "Hela benet sveper framåt och bakåt kring höften, så som insekter, spindlar och kräftor kliver. Använder kulledens rollaxel.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit2": {
+      "v": 1,
+      "t": " Det är benens gräns. För mer, bygg lättare eller längre ben - bara ett längre steg hjälper inte.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed2": {
+      "v": 1,
+      "t": "Hastighet är cykeltakt gånger steg, så höj cykeltakten för att gå fortare. Du varnas om benen inte kan vrida sig snabbt nog för att hänga med.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Cycle": {
+      "v": 1,
+      "t": "Gångcykeln",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Cycle_Tip": {
+      "v": 1,
+      "t": "Hur fort cykeln går och vad den svarar på",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed3": {
+      "v": 1,
+      "t": "Hastighet är cykeltakt gånger steg, så höj cykeltakten för att gå fortare. Du varnas när benen behöver effekt för att hänga med.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit3": {
+      "v": 1,
+      "t": " Så fort hänger benen med gratis. Snabbare kostar effekt, som visas på varje led.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WalkingCost": {
+      "v": 1,
+      "t": " Att bära fordonet kostar {0} effekt när det går.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConfigureKeeping": {
+      "v": 1,
+      "t": "Ställ in, behåll mina inställningar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConfigureKeeping_Tip": {
+      "v": 1,
+      "t": "Samma sak, men vinkelgränser du har ändrat lämnas orörda, och ben som redan är inställda behåller ståhöjd, steghöjd, knäriktning, spridning och fotförskjutning. Steget kortas så att det ryms inom gränserna. Detaljer skrivs till loggen.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepSpinBlocks": {
+      "v": 1,
+      "t": " {0} av {1} höfter kan inte kliva i sidled: en höft med rotationsblock svänger bara benet åt ett håll. Höfter med kulled kan.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip": {
+      "v": 1,
+      "t": "Grepp på alla fötter",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip_Applied": {
+      "v": 1,
+      "t": "Ställs in på alla gripfötter när du flyttar det.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

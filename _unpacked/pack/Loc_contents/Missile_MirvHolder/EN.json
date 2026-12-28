@@ -1,0 +1,203 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Cluster controller",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "This container will hold smaller missile types and will release them at some point in the missile flight. You can extend the length and volume of by adding adjacent cluster container extensions.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_DistToTarget": {
+      "v": 1,
+      "t": "Distance to target",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_DistToTarget_Desc": {
+      "v": 2,
+      "t": "Begin release procedure when the target distance is lower than this value",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_DistToTarget_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_SmartDistToTarget": {
+      "v": 1,
+      "t": "Distance to target (smart)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_SmartDistToTarget_Desc": {
+      "v": 1,
+      "t": "Begin release procedure if the target range is lower than this value but is increasing",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_SmartDistToTarget_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_ReleaseAfterTime": {
+      "v": 1,
+      "t": "Release after flight time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_ReleaseAfterTime_Desc": {
+      "v": 1,
+      "t": "Begin release after this flight time has elapsed",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_ReleaseAfterTime_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_DropStagger": {
+      "v": 1,
+      "t": "Drop stagger",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_DropStagger_Desc": {
+      "v": 1,
+      "t": "Optionally stagger the dropping of cluster missiles. Set to zero to drop all at once.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_DropStagger_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_SizeDiff": {
+      "v": 1,
+      "t": "Size difference",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_SizeDiff_Desc": {
+      "v": 1,
+      "t": "The number of sizes below our missile size that we pick our munitions from. A large missile with this set to 1 will only fire medium missiles.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_SizeDiff_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "String_SameOnly": {
+      "v": 2,
+      "t": "Same level only (H=H) (L=L) (M=M) (S=S)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "String_OneLevelBelow": {
+      "v": 2,
+      "t": "One level below (H=H/L) (L=L/M) (M=M/S)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "String_TwoLevelsBelow": {
+      "v": 2,
+      "t": "Two levels below (H=H/L/M) (L=L/M/S) (M=M/S)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "String_ThreeLevelsBelow": {
+      "v": 2,
+      "t": "Three levels below (H=H/L/M/S) (L=L/M/S) (M=M/S)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_DropAboveAlt": {
+      "v": 1,
+      "t": "Drop above altitude",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_DropAboveAlt_Desc": {
+      "v": 1,
+      "t": "The clusters will be released if we go above this altitude",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_DropAboveAlt_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_DropBelowAlt": {
+      "v": 1,
+      "t": "Drop below altitude",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_DropBelowAlt_Desc": {
+      "v": 1,
+      "t": "The clusters will be released if we go below this altitude",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_DropBelowAlt_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_EjectionVelocity": {
+      "v": 1,
+      "t": "Ejection velocity",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_EjectionVelocity_Desc": {
+      "v": 1,
+      "t": "Additional velocity applied to ejected submunitions. Equivalent to 0-4 missile ejector components. Value depends on missile size.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_EjectionVelocity_Format": {
+      "v": 1,
+      "t": "{0:F1}x ejectors",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_EjectionSpread": {
+      "v": 1,
+      "t": "Ejection spread angle",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_EjectionSpread_Desc": {
+      "v": 1,
+      "t": "Random spread angle (in degrees) around the configured ejection direction. Set to 0 to use only the launchpad's ejection azimuth/elevation. Higher values create a wider spread cone.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    },
+    "Param_EjectionSpread_Format": {
+      "v": 1,
+      "t": "{0}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileMirvHolder.cs"
+    }
+  },
+  "Language": 1
+}

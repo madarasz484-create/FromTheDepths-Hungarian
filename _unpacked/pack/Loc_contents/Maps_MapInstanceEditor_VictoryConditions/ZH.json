@@ -1,0 +1,539 @@
+{
+  "Items": {
+    "DropDown_None": {
+      "v": 1,
+      "t": "无",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected": {
+      "v": 1,
+      "t": "未选择部队",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Summary": {
+      "v": 1,
+      "t": "概括",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthBelow": {
+      "v": 1,
+      "t": "部队生命值低于X",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthAbove_Tip": {
+      "v": 1,
+      "t": "当指定部队的生命值大于X时，则满足条件。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold2_Tip": {
+      "v": 1,
+      "t": "当部队的生命值超过此比例时，将满足条件。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold_Tip": {
+      "v": 1,
+      "t": "当部队的生命值降至此比例以下时，将满足条件。通常，0.5是判定载具丧失作战能力的良好基准。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthBelow_Tip": {
+      "v": 1,
+      "t": "当指定部队的生命值小于X时，则条件被满足。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthAbove": {
+      "v": 1,
+      "t": "部队生命值高于X",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold2": {
+      "v": 1,
+      "t": "部队生命状况阈值",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold": {
+      "v": 1,
+      "t": "部队生命状况阈值",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDead": {
+      "v": 1,
+      "t": "任何玩家死亡",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Pass_Tip": {
+      "v": 1,
+      "t": "当满足此条件时，所选阵营将获胜；或者，如果这是部分条件，则将离获胜更近一步。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PumpedVolumeRequired": {
+      "v": 1,
+      "t": "所需抽气量[立方米]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ElapsedTimeRequirement_Tip": {
+      "v": 1,
+      "t": "经过这么多秒后，条件将被满足。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ElapsedTimeRequirement": {
+      "v": 1,
+      "t": "经过时间要求（秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SettingsEditor": {
+      "v": 1,
+      "t": "设置编辑器",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Pass/FailDescription": {
+      "v": 1,
+      "t": "通过/失败描述（显示在任务总结中）",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LinerDescriptionOf_Tip": {
+      "v": 1,
+      "t": "条件的简单易记名称。实例运行时显示在F1用户界面中。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LinerDescriptionOf": {
+      "v": 1,
+      "t": "条件的一行描述",
+      "s": 0,
+      "d": ""
+    },
+    "Header_FollowingFaction_Tip": {
+      "v": 1,
+      "t": "哪个阵营会受到胜利或失败条件的影响？",
+      "s": 0,
+      "d": ""
+    },
+    "Header_FollowingFaction": {
+      "v": 1,
+      "t": "...对以下阵营",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ConditionIsMet_Tip": {
+      "v": 1,
+      "t": "指定条件的完成意味着通过还是失败。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ConditionIsMet": {
+      "v": 1,
+      "t": "当条件被满足时，结果为...（通过或失败）",
+      "s": 0,
+      "d": ""
+    },
+    "Area_HeaderEditor2": {
+      "v": 1,
+      "t": "标头编辑器",
+      "s": 0,
+      "d": ""
+    },
+    "Area_HeaderEditor": {
+      "v": 1,
+      "t": "标头编辑器",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionName_Tip": {
+      "v": 1,
+      "t": "编码：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionName": {
+      "v": 1,
+      "t": "{0} {1} {2}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected_Tip": {
+      "v": 1,
+      "t": "你需要选择一个部队，此目标才能生效",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GroupCondition": {
+      "v": 1,
+      "t": "没有相关的成组条件",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LaserEnergy_Tip": {
+      "v": 1,
+      "t": "所有CW和脉冲激光能量的总和必须超过...",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LaserEnergy": {
+      "v": 1,
+      "t": "激光能量",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AirPumpVolume_Tip": {
+      "v": 1,
+      "t": "当所选部队正在输送一定量的空气时通过",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AirPumpVolume": {
+      "v": 1,
+      "t": "气泵容积",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_EnginePowerExceeds_Tip": {
+      "v": 1,
+      "t": "当所选部队的引擎动力超过自定义值时通过",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_EnginePowerExceeds": {
+      "v": 1,
+      "t": "引擎动力超过",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_MarkerReached_Tip": {
+      "v": 1,
+      "t": "当达到标记时，条件被满足。你可以指定哪些团队可以到达标记以触发事件。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_MarkerReached": {
+      "v": 1,
+      "t": "达到标记",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceCaptured_Tip": {
+      "v": 1,
+      "t": "当所选部队被特定团队俘获时，条件被满足",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceCaptured": {
+      "v": 1,
+      "t": "抓获部队",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoHeartStone_Tip": {
+      "v": 1,
+      "t": "当所选部队不再具有心石时，条件被满足。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoHeartStone": {
+      "v": 1,
+      "t": "没有心石",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ElapsedTime_Tip": {
+      "v": 1,
+      "t": "当游戏时间超过此值时，条件被满足",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ElapsedTime": {
+      "v": 1,
+      "t": "经过时间",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDead_Tip": {
+      "v": 1,
+      "t": "当一个玩家死亡时，此条件被满足",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None_Tip": {
+      "v": 1,
+      "t": "没有目标-此条件不会有任何作用",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Fail_Tip": {
+      "v": 2,
+      "t": "当满足此条件时，所选阵营将失败，或者，如果这是部分条件，则将更接近失败。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Fail": {
+      "v": 1,
+      "t": "失败",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Pass": {
+      "v": 1,
+      "t": "通过",
+      "s": 0,
+      "d": ""
+    },
+    "String_OneLiner": {
+      "v": 1,
+      "t": "{0}：",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected2": {
+      "v": 1,
+      "t": "删除所选的（{0}）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PushThisCondition_Tip": {
+      "v": 1,
+      "t": "所有都有顺序。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PushThisCondition": {
+      "v": 1,
+      "t": "将此条件推到列表顶部！",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPartialCondition_Tip": {
+      "v": 1,
+      "t": "部分条件链接到组条件，并允许不同条件的组合触发游戏的胜利或失败",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPartialCondition": {
+      "v": 1,
+      "t": "添加新的部分条件",
+      "s": 0,
+      "d": ""
+    },
+    "String_BrokenLink": {
+      "v": 1,
+      "t": "链接已断开，组编号：",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewGroupCondition_Tip": {
+      "v": 1,
+      "t": "成组条件检查是否满足与它们相关的所有部分条件，然后触发游戏的赢输。如果要基于单个事件触发游戏的赢输，请使用完全条件。",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Partial": {
+      "v": 1,
+      "t": "部分",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewGroupCondition": {
+      "v": 1,
+      "t": "添加新的成组条件",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFullCondition_Tip": {
+      "v": 1,
+      "t": "完全条件会基于单个事件带来团队的输赢。如果你希望输赢取决于事件的组合，请使用成组条件和部分条件。",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Group": {
+      "v": 1,
+      "t": "组",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LaserPowerRequired_Tip": {
+      "v": 1,
+      "t": "当多功能激光器块存储了如此多的CW和脉冲能量(总和必须超过此阈值)时，将满足条件。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFullCondition": {
+      "v": 1,
+      "t": "添加新的完全条件",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Full": {
+      "v": 1,
+      "t": "完全",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelectedPartialCondition_Tip": {
+      "v": 2,
+      "t": "永久移除此部分条件",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelectedPartialCondition": {
+      "v": 1,
+      "t": "删除选定的部分条件",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected2_Tip": {
+      "v": 2,
+      "t": "永久删除此成组条件",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected_Tip": {
+      "v": 2,
+      "t": "永久移除此完全条件",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Delete": {
+      "v": 1,
+      "t": "删除",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LaserPowerRequired": {
+      "v": 1,
+      "t": "所需激光威力",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EnginePowerRequired_Tip": {
+      "v": 1,
+      "t": "当载具可以产生这么多动力时，将满足条件。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EnginePowerRequired": {
+      "v": 1,
+      "t": "所需引擎动力[在100％使用率]",
+      "s": 0,
+      "d": ""
+    },
+    "option_PumpedVolumeRequired_Tip": {
+      "v": 1,
+      "t": "当气泵已经抽出这么多立方米的体积时，将满足条件。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected": {
+      "v": 1,
+      "t": "删除所选的（{0}）",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadFaction": {
+      "v": 1,
+      "t": "某个阵营的所有玩家死亡",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadNotFaction_Tip": {
+      "v": 1,
+      "t": "当所有不属于一个阵营的玩家都死亡时，条件被满足。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadNotFaction": {
+      "v": 1,
+      "t": "所有不属于这个阵营的玩家都死了",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadFaction_Tip": {
+      "v": 1,
+      "t": "当一个阵营的所有玩家都死过一次时，满足此条件。如果未指定阵营，则所有玩家必须死一次。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllTerritory": {
+      "v": 1,
+      "t": "失去了所有领地",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GroupCondition_Tip": {
+      "v": 1,
+      "t": "没有关联的组条件，这个部分条件毫无用处",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllTerritory_Tip": {
+      "v": 1,
+      "t": "当敌对阵营占领了指定阵营的最后一块板区时。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DiplomaticVictory": {
+      "v": 1,
+      "t": "外交胜利",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RequiredRelationship_Tip": {
+      "v": 1,
+      "t": "胜利条件：玩家与幸存的其他阵营的关系值。默认为75。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RequiredRelationship": {
+      "v": 1,
+      "t": "需要的关系值",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DiplomaticVictory_Tip": {
+      "v": 1,
+      "t": "战争全部结束了。所有幸存的国家都对该玩家抱有好感。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllCraft": {
+      "v": 1,
+      "t": "失去了所有载具",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllCraft_Tip": {
+      "v": 1,
+      "t": "当指定阵营不再拥有任何载具或构造时。等待建造的蓝图不计算在内。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllHqs": {
+      "v": 1,
+      "t": "失去了所有总部",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllHqs_Tip": {
+      "v": 1,
+      "t": "当指定阵营的总部一个都不剩时。当一个总部所在舰队中的载具和构造全部消失时，该总部即告失守。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

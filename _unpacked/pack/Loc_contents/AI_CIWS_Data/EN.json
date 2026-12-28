@@ -1,0 +1,89 @@
+{
+  "Items": {
+    "Attribute_SkipMainRuleset": {
+      "v": 1,
+      "t": "Skip main ruleset for locked target",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsData.cs"
+    },
+    "Attribute_SkipMainRuleset_tip": {
+      "v": 1,
+      "t": "If true, only the dedicated ruleset will be applied to the current target.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsData.cs"
+    },
+    "Attribute_TakeTargetAcceleration": {
+      "v": 1,
+      "t": "Take target acceleration into account when aiming",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsData.cs"
+    },
+    "Attribute_TakeTargetAcceleration_tip": {
+      "v": 1,
+      "t": "May help if you always miss the target by a slight margin.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsData.cs"
+    },
+    "Attribute_IdleAim": {
+      "v": 1,
+      "t": "Idle aim",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsData.cs"
+    },
+    "Attribute_IdleAim_tip": {
+      "v": 1,
+      "t": "Direction to aim when no target is available.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsData.cs"
+    },
+    "Attribute_OverkillPreventionPercent": {
+      "v": 1,
+      "t": "Shoot to destroy {0}% of targets HP",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsData.cs"
+    },
+    "Attribute_OverkillPreventionPercent_tip": {
+      "v": 1,
+      "t": "An option to overkill/underkill the target (can be useful for some weapon types)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsData.cs"
+    },
+    "Attribute_UseTurnPrediction": {
+      "v": 1,
+      "t": "Predict turning targets around their turn",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsData.cs"
+    },
+    "Attribute_UseTurnPrediction_tip": {
+      "v": 1,
+      "t": "Needs 'Take target acceleration into account'. Follows the arc a turning target is flying instead of extrapolating straight along its acceleration.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsData.cs"
+    },
+    "Attribute_OverkillMinimumDiameter": {
+      "v": 1,
+      "t": "Do not apply for projectiles below {0} mm diameter",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsData.cs"
+    },
+    "Attribute_OverkillMinimumDiameter_tip": {
+      "v": 1,
+      "t": "Overkill prevention will not trigger for projectiles below this diameter. A small missile is 250 mm, a medium 500, a large 1000 and a huge 2000. At 0 it covers every projectile.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsData.cs"
+    },
+    "Attribute_OverkillPrevention_v4": {
+      "v": 1,
+      "t": "Overkill prevention",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsData.cs"
+    },
+    "Attribute_OverkillPrevention_v4_tip": {
+      "v": 1,
+      "t": "Moves on to another missile once the damage this vehicle's CIWS weapons have on its way to it is enough to destroy it as it is now; the slider sets how much. A shot stops counting when its shell hits, bursts or misses. Advanced cannons, CRAMs and plasma count, on a turret or not, and missile interceptors only with 'Count as incoming damage' on. Lasers hit as they fire, so they never hold fire.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\WeaponControl\\Ciws\\CiwsData.cs"
+    }
+  },
+  "Language": 1
+}

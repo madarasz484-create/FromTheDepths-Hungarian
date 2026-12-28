@@ -1,0 +1,413 @@
+{
+  "Items": {
+    "Attribute_DesiredGauge": {
+      "v": 1,
+      "t": "Önskad kaliber {0} mm",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DesiredGauge_tip": {
+      "v": 1,
+      "t": "Håller kalibern på detta värde, även om fler kaliberökningar finns",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinPackPercentage": {
+      "v": 3,
+      "t": "Minsta packning: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinPackPercentage_tip": {
+      "v": 1,
+      "t": "Kanonen skjuter inte förrän den här andelen av maxkapaciteten är nådd",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AimType": {
+      "v": 1,
+      "t": "Siktningstyp",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AimType_tip": {
+      "v": 1,
+      "t": "Ändra siktningstyp",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxMuzzleVel": {
+      "v": 1,
+      "t": "Maximal mynningshastighet är {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxMuzzleVel_tip": {
+      "v": 1,
+      "t": "Om kanonens normala mynningshastighet är högre än detta sänks den till detta värde",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle": {
+      "v": 1,
+      "t": "Splittervinkel: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle_tip": {
+      "v": 1,
+      "t": "Halva konvinkeln för splitterspridningen. 180 sprider splittret i en hel sfär.",
+      "s": 0,
+      "d": ""
+    },
+    "RotateOnReload": {
+      "v": 1,
+      "t": "Rotera vid omladdning",
+      "s": 0,
+      "d": ""
+    },
+    "RotateOnReload_tip": {
+      "v": 1,
+      "t": "Ska eldröret rotera medan det laddar om?",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "Elevation i viloläge: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "Ställ in elevationen som eldröret återgår till i viloläge",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "Azimut i viloläge: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "Ställ in azimuten som eldröret återgår till i viloläge",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryIntensity": {
+      "v": 1,
+      "t": "Brandintensitet: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryIntensity_tip": {
+      "v": 1,
+      "t": "Intensiteten hos de bränder som antänds",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryOxidizer": {
+      "v": 1,
+      "t": "Oxidationsmedel för brand: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryOxidizer_tip": {
+      "v": 1,
+      "t": "Andel av brandbränslet som ersätts med oxidationsmedel",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseCustomTracerColor": {
+      "v": 1,
+      "t": "Använd anpassad spårljusfärg",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseCustomTracerColor_tip": {
+      "v": 1,
+      "t": "Aktivera eller inaktivera anpassad spårljusfärg för skottets spår",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TracerColor": {
+      "v": 1,
+      "t": "Spårljusfärg",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TracerColor_tip": {
+      "v": 1,
+      "t": "Färgen på spårljuset bakom skottet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterAlignment": {
+      "v": 1,
+      "t": "Mönstret riktat efter",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterAlignment_tip": {
+      "v": 1,
+      "t": "Vad mönstrets längd följer innan det roteras",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterBomblets": {
+      "v": 1,
+      "t": "Substridsdelar: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterBomblets_tip": {
+      "v": 2,
+      "t": "Hur många substridsdelar ett bombschakt delar varje skott i. Var och en bär lika stor del av nyttolasten. Ett skott med för lite nyttolast för så många delas i färre.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterLength": {
+      "v": 1,
+      "t": "Mönsterlängd: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterLength_tip": {
+      "v": 1,
+      "t": "Hur långt område substridsdelarna täcker, längs skjutlinjen eller målets kurs. Växer av sig självt om substridsdelarna annars skulle landa inom varandras verkansradie.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterRotation": {
+      "v": 1,
+      "t": "Mönsterrotation: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterRotation_tip": {
+      "v": 1,
+      "t": "Vrider mönstret medurs, sett ovanifrån, från det det är riktat efter. 90 lägger en linje tvärs över skjutlinjen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterShape": {
+      "v": 1,
+      "t": "Mönsterform",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterShape_tip": {
+      "v": 1,
+      "t": "Formen som bombschaktets substridsdelar landar i, centrerad på siktpunkten",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterWidth": {
+      "v": 1,
+      "t": "Mönsterbredd: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterWidth_tip": {
+      "v": 1,
+      "t": "Hur brett område substridsdelarna täcker, tvärs mönstrets längd. Växer av sig självt om substridsdelarna annars skulle landa inom varandras verkansradie.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth": {
+      "v": 1,
+      "t": "Förenklingens skaldjup: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth_tip": {
+      "v": 1,
+      "t": "0 = av. 1 förenklar alla inre block (bara det yttersta skalet behåller detaljerna). Högre värden behåller detaljerna i fler inre lager. Minskar antalet hörnpunkter på stora CRAM-kanoner.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterSpeedVariation": {
+      "v": 1,
+      "t": "Hastighetsvariation för substridsdelar: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterSpeedVariation_tip": {
+      "v": 1,
+      "t": "Kastar vissa substridsdelar nedåt hårdare än andra, så att de landar en efter en. Var och en landar ändå på sin egen plats. Den första landar så här stor del av falltiden före den sista. Vid 0 landar alla samtidigt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers": {
+      "v": 1,
+      "t": "Dölj insidan, behåll yttre lager: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers_tip": {
+      "v": 1,
+      "t": "0 = av. 1 döljer blocken inuti CRAM-kanonen och behåller bara dess yttre lager. 2 behåller två lager, och så vidare. Dolda block fungerar fortfarande. Stora CRAM-kanoner ritas snabbare.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterReleaseInterval": {
+      "v": 1,
+      "t": "Fällningsintervall för substridsdelar: {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterReleaseInterval_tip": {
+      "v": 1,
+      "t": "Fäller substridsdelarna en i taget, så här många sekunder isär, med början i mönstrets närmaste ände. Var och en siktar ändå på sin egen plats. Kanonen skjuter inte igen förrän den sista har fällts. Vid 0 fälls alla samtidigt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunHorizontalSpread": {
+      "v": 1,
+      "t": "Horisontell spridning: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunHorizontalSpread_tip": {
+      "v": 3,
+      "t": "Hur brett projektilerna sprids i sidled. Mönstret växer med avståndet.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles": {
+      "v": 1,
+      "t": "Projektiler: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles_tip": {
+      "v": 1,
+      "t": "Hur många projektiler ett hagelrör skjuter varje skott som. Var och en bär en lika stor del av skottet; ett skott packat med för lite för så många skjuts som färre.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape": {
+      "v": 1,
+      "t": "Spridningsform",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape_tip": {
+      "v": 1,
+      "t": "Formen som ett hagelrörs projektiler sprids i, centrerad där röret pekar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunVerticalSpread": {
+      "v": 1,
+      "t": "Vertikal spridning: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunVerticalSpread_tip": {
+      "v": 3,
+      "t": "Hur långt projektilerna sprids uppåt och nedåt. Mönstret växer med avståndet. En linje använder den inte.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunSpeedVariation": {
+      "v": 1,
+      "t": "Hastighetsvariation för projektiler: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunSpeedVariation_tip": {
+      "v": 1,
+      "t": "Skjuter vissa projektiler snabbare än andra, så att de kommer fram en efter en. Var och en hamnar ändå på sin egen plats i spridningen. Den första kommer fram så här stor del av flygtiden före den sista. Vid 0 skjuts alla med samma hastighet.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId": {
+      "v": 1,
+      "t": "Id för ammunitionsdekoratör",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId_tip": {
+      "v": 1,
+      "t": "Klär den här kanonens skott med dekorationerna från ett ammunitionsdekoratörblock",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellsSpin": {
+      "v": 1,
+      "t": "Skotten roterar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellsSpin_tip": {
+      "v": 1,
+      "t": "Stäng av för att skotten inte ska rotera under flygningen, så att deras dekorationer står upprätt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail": {
+      "v": 1,
+      "t": "Skottens spår",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail_tip": {
+      "v": 1,
+      "t": "Stäng av för att skjuta skotten utan spår",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength": {
+      "v": 1,
+      "t": "Spårlängd {0}x",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength_tip": {
+      "v": 1,
+      "t": "Hur långt spåret bakom varje skott är. 1 är normal längd",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunOn": {
+      "v": 1,
+      "t": "Hagelskott",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunOn_tip": {
+      "v": 1,
+      "t": "Skjuter varje skott som en kärve mindre projektiler, i mönstret som ställs in nedan. Ett bombschakt släpper sina substridsdelar i stället.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles_v2": {
+      "v": 1,
+      "t": "Projektiler: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles_v2_tip": {
+      "v": 2,
+      "t": "Hur många projektiler hagelskottet skjuter varje skott som. Var och en bär en lika stor del av skottet. Ett skott packat med för lite för så många skjuts som färre.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape_v2": {
+      "v": 1,
+      "t": "Spridningsform",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape_v2_tip": {
+      "v": 1,
+      "t": "Formen som hagelskottets projektiler sprids i, centrerad där röret pekar",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

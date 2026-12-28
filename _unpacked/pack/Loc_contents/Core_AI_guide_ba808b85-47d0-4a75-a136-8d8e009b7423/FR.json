@@ -1,0 +1,395 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Apprenez à construire des systèmes de détection pour l'IA",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Détection",
+      "s": 0,
+      "d": ""
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_extraNote": {
+      "v": 1,
+      "t": "Bien que l'équipement de détection ait besoin d'un mainframe pour fonctionner, toutes les détections faites par tous les mainframes d'un véhicule sont partagées entre tous ces mainframes. Si vous utilisez plusieurs mainframes, vous n'avez donc pas besoin de dupliquer l'équipement de détection.",
+      "s": 0,
+      "d": ""
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_description": {
+      "v": 1,
+      "t": "Les systèmes de détection sont des composants d'IA et ont besoin d'une connexion à l'IA pour fonctionner... nous commençons donc par placer le mainframe d'IA auquel appartiendra tout notre équipement de détection.",
+      "s": 0,
+      "d": ""
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_extraNote": {
+      "v": 1,
+      "t": "En règle générale, un navire a besoin d'équipement de détection orienté dans chaque direction, avec une partie au-dessus de l'eau (radar, IR, visible, laser) et une partie sous l'eau (sonar).",
+      "s": 0,
+      "d": ""
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_description": {
+      "v": 1,
+      "t": "Nous allons relier physiquement tout notre équipement, ce qui nous aide à rester plus discrets (l'ennemi peut détecter les signaux sans fil !).",
+      "s": 0,
+      "d": ""
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_extraNote": {
+      "v": 2,
+      "t": "Les composants à large champ de vision (comme ce radar 360 degrés) sont moins précis que ceux à champ plus réduit (comme l'équipement 90 degrés et les « pisteurs »).",
+      "s": 0,
+      "d": ""
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_description": {
+      "v": 1,
+      "t": "Nous commençons par ajouter un radar de recherche 360 qui, grâce à sa position, pourra voir les cibles au-dessus de l'eau vers l'avant, l'arrière, la gauche, la droite et le haut. Sa portée n'est pas très longue, mais il fonctionne dans la plupart des situations et ne demande qu'un seul composant.",
+      "s": 0,
+      "d": ""
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_extraNote": {
+      "v": 1,
+      "t": "Les caméras visibles peuvent être détectées par les capteurs de rétroréflexion ennemis : elles sont donc moins discrètes que les caméras IR.",
+      "s": 0,
+      "d": ""
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_description": {
+      "v": 1,
+      "t": "Les caméras ont une excellente « précision de relèvement » (bien meilleure que le radar). Leur « précision de distance » est en revanche très faible (contrairement au radar). Elles détectent aussi toutes sortes de cibles au-dessus de l'eau à très longue portée. Nous ajoutons trois caméras 90 degrés... une vers la gauche, une vers la droite et une vers l'avant.",
+      "s": 0,
+      "d": ""
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_extraNote": {
+      "v": 1,
+      "t": "Les sous-marins ennemis utiliseront probablement aussi un sonar actif : nous pourrions donc placer un sonar passif au lieu d'un sonar actif pour détecter leurs « pings ».",
+      "s": 0,
+      "d": ""
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_description": {
+      "v": 1,
+      "t": "Nous n'avons pour l'instant rien qui puisse détecter un sous-marin. Nous ajoutons un sonar actif 360 degrés et un sonar 90 degrés orienté vers l'avant.",
+      "s": 0,
+      "d": ""
+    },
+    "faeb569e-73ba-4fc0-a53d-00229e23f3f9_description": {
+      "v": 1,
+      "t": "Les télémètres à coïncidence sont une excellente alternative aux caméras visibles, car ils donnent de très bonnes estimations de distance et de relèvement. Remplaçons certaines de nos caméras 90 degrés par des télémètres à coïncidence. ",
+      "s": 0,
+      "d": ""
+    },
+    "95484186-358e-497b-b481-effeabd7a788_extraNote": {
+      "v": 1,
+      "t": "Tous les pisteurs peuvent voir dans toutes les directions (ils sont sur cardan et peuvent donc pivoter). Ils ont cependant besoin d'une ligne de vue dégagée vers la cible pour pouvoir la pister.",
+      "s": 0,
+      "d": ""
+    },
+    "95484186-358e-497b-b481-effeabd7a788_description": {
+      "v": 1,
+      "t": "Il existe des pisteurs radar, télémètre laser, IR et visibles. Les pisteurs NE PEUVENT PAS détecter une nouvelle cible, mais chaque pisteur peut recevoir l'ordre de pister UNE cible existante et fournira alors des détections de très haute qualité sur cette seule cible.",
+      "s": 0,
+      "d": ""
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_extraNote": {
+      "v": 1,
+      "t": "Si vous manquez de puissance de calcul, la cadence de détection de tout votre équipement ralentit. Elle ne s'arrête jamais complètement, car le mainframe fournit automatiquement deux unités de puissance de calcul.",
+      "s": 0,
+      "d": ""
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_description": {
+      "v": 1,
+      "t": "Tout cet équipement de détection demande beaucoup de puissance de calcul. Nous ajoutons des cartes de calcul polyvalentes pour la fournir. Chaque équipement de détection demande une quantité différente de puissance de calcul.",
+      "s": 0,
+      "d": ""
+    },
+    "34919574-63f3-4abf-80b1-435f1167c67e_name": {
+      "v": 1,
+      "t": "Le mainframe",
+      "s": 0,
+      "d": ""
+    },
+    "4a0733d5-0625-4f37-bd50-f824dc95a0c0_name": {
+      "v": 1,
+      "t": "Connexions",
+      "s": 0,
+      "d": ""
+    },
+    "bdb60b98-6661-46ac-b882-94a576329b5b_name": {
+      "v": 1,
+      "t": "Radar de recherche",
+      "s": 0,
+      "d": ""
+    },
+    "3e5b8fea-284e-4c1a-a422-9941f91951d8_name": {
+      "v": 1,
+      "t": "Caméras",
+      "s": 0,
+      "d": ""
+    },
+    "58522fb5-bf1a-4fe8-a6ac-bfd7ca24755a_name": {
+      "v": 1,
+      "t": "Sonars",
+      "s": 0,
+      "d": ""
+    },
+    "faeb569e-73ba-4fc0-a53d-00229e23f3f9_name": {
+      "v": 1,
+      "t": "Télémètres",
+      "s": 0,
+      "d": ""
+    },
+    "95484186-358e-497b-b481-effeabd7a788_name": {
+      "v": 1,
+      "t": "Pisteurs",
+      "s": 0,
+      "d": ""
+    },
+    "3ab333b6-0bf7-415b-b026-31082ec8ad2b_name": {
+      "v": 1,
+      "t": "Cartes de calcul polyvalentes",
+      "s": 0,
+      "d": ""
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_name": {
+      "v": 1,
+      "t": "Vue d'ensemble",
+      "s": 0,
+      "d": ""
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_extraNote": {
+      "v": 1,
+      "t": "Par défaut, les mondes intégrés ont une précision de détection automatique de 0,1 : l'IA n'est donc jamais totalement aveugle à la présence ennemie. Les nouveaux joueurs qui veulent construire et tester sans se soucier de la détection peuvent régler le curseur « précision de détection automatique » dans l'onglet Config du menu Options.",
+      "s": 0,
+      "d": ""
+    },
+    "ef6055a8-0d3e-4759-b2c9-fe733423db58_description": {
+      "v": 1,
+      "t": "La détection est indispensable pour que les modèles pilotés par l'IA visent les ennemis avec précision. Plusieurs blocs remplissent ce rôle, chacun avec ses avantages et ses inconvénients. La plupart ont besoin d'une ligne de vue dégagée pour fonctionner, et tous doivent être reliés à l'IA d'une manière ou d'une autre. Ce guide présente les bases de ce système dans son ensemble.",
+      "s": 0,
+      "d": ""
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_name": {
+      "v": 1,
+      "t": "Carte de calcul polyvalente",
+      "s": 0,
+      "d": ""
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_extraNote": {
+      "v": 1,
+      "t": "À titre indicatif, la plupart des équipements de détection consomment 1 à 3 de puissance de calcul. Une puissance de calcul insuffisante réduit la cadence de détection et entraîne de l'imprécision. ",
+      "s": 0,
+      "d": ""
+    },
+    "2c41483c-c1e2-4bea-b41c-5ecacc017f4e_description": {
+      "v": 1,
+      "t": "Toutes les formes de détection reposent sur la « puissance de calcul polyvalente », ou GPPP. Chaque carte de calcul polyvalente augmente cette valeur de 1 et elles sont indispensables pour disposer d'une détection suffisante sur un engin. Elles se relient au système d'IA principalement par des connecteurs. Les modèles dotés de nombreux composants de détection demandent beaucoup de puissance de calcul : prévoyez donc beaucoup de place pour ces cartes.",
+      "s": 0,
+      "d": ""
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_name": {
+      "v": 1,
+      "t": "Caméra visible",
+      "s": 0,
+      "d": ""
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_extraNote": {
+      "v": 1,
+      "t": "La plupart des systèmes de détection actifs existent en deux versions : l'une ne voit que devant elle (90 degrés), l'autre voit tout autour (360 degrés). La première a un champ de vision limité, mais elle consomme moins de puissance de calcul et fournit des mesures plus précises.",
+      "s": 0,
+      "d": ""
+    },
+    "50e3262d-59eb-4da3-897f-fb6e79690d86_description": {
+      "v": 1,
+      "t": "Il existe deux types de détection : « active » et « passive ». Voyons d'abord les systèmes de détection actifs, qui cherchent activement les cibles, en commençant par la caméra visible. C'est le plus polyvalent des composants de détection : elle détecte les engins sur et au-dessus de l'eau selon leur surface et leur orientation, mais ne voit pas sous l'eau. Elle offre une excellente précision de relèvement angulaire, mais de mauvaises estimations de distance. Les caméras visibles sont moins efficaces la nuit, et la fumée peut aussi les gêner.\n\nLes caméras visibles ont besoin d'une ligne de vue dégagée, mais elles voient à travers le verre, les hublots et les garde-corps, ce qui permet de mieux les protéger. Elles doivent être au-dessus de l'eau pour fonctionner.\n\nLa détection visible active l'option « viser les groupes de blocs » de la carte de sélection du point de visée.",
+      "s": 0,
+      "d": ""
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_name": {
+      "v": 1,
+      "t": "Radar actif",
+      "s": 0,
+      "d": ""
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_extraNote": {
+      "v": 1,
+      "t": "Contrairement aux caméras visibles, le radar ne voit pas à travers le verre, les hublots ni les garde-corps. Il doit être au-dessus de l'eau pour fonctionner.",
+      "s": 0,
+      "d": ""
+    },
+    "b763711e-2f51-480f-accc-dd480735b122_description": {
+      "v": 1,
+      "t": "Le radar actif est une autre forme courante de détection. Comme la caméra visible, il détecte les engins sur et au-dessus de l'eau selon leur surface, mais pas sous l'eau. En revanche, il offre une bien meilleure précision de distance, au prix d'un peu de précision de relèvement angulaire. Le radar actif est une excellente détection polyvalente, car il n'est pas affecté par le cycle jour/nuit ; mais un radar ne peut pas pister précisément les engins qui utilisent des lance-paillettes, et certains matériaux comme l'alliage sont plus difficiles à détecter.\n\nLa détection radar active l'option « viser les groupes de blocs » de la carte de sélection du point de visée.",
+      "s": 0,
+      "d": ""
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_name": {
+      "v": 1,
+      "t": "Caméra IR",
+      "s": 0,
+      "d": ""
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_extraNote": {
+      "v": 1,
+      "t": "Contrairement aux caméras visibles, la caméra IR ne voit pas à travers le verre, les hublots ni les garde-corps. Elle doit être au-dessus de l'eau pour fonctionner.",
+      "s": 0,
+      "d": ""
+    },
+    "e5acdd26-9b77-4344-b405-76cad19e6009_description": {
+      "v": 1,
+      "t": "La caméra IR est idéale pour détecter les engins qui utilisent des blocs chauds comme les réacteurs. Elle est ainsi bien plus efficace que les autres détections actives pour repérer la plupart des petits aéronefs ; en revanche, un engin qui utilise à peine ses moteurs, comme un voilier, peut échapper à une caméra IR. Ses précisions de relèvement angulaire et de distance sont semblables à celles des caméras visibles.\n\nLa détection IR active l'option « viser les blocs chauds » de la carte de sélection du point de visée.",
+      "s": 0,
+      "d": ""
+    },
+    "bd0aa0e6-5787-4de5-bd66-6e6c5b3d1cde_name": {
+      "v": 1,
+      "t": "Sonar actif",
+      "s": 0,
+      "d": ""
+    },
+    "bd0aa0e6-5787-4de5-bd66-6e6c5b3d1cde_description": {
+      "v": 1,
+      "t": "Le sonar actif utilise des impulsions sonores pour détecter les engins sous-marins comme les sous-marins, et c'est l'une des seules formes de détection qui fonctionne sous l'eau. Il offre une excellente précision de relèvement angulaire et de distance, et il repère mieux les grands engins à la coque métallique et rugueuse. Il a besoin d'une ligne de vue dégagée et doit être sous l'eau pour fonctionner.\n\nLa détection sonar active l'option « viser les groupes de blocs » de la carte de sélection du point de visée.",
+      "s": 0,
+      "d": ""
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_name": {
+      "v": 1,
+      "t": "Télémètre",
+      "s": 0,
+      "d": ""
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_extraNote": {
+      "v": 1,
+      "t": "Le télémètre existe en version de base et en version blindée. La version de base a plus de points de connexion pour d'autres blocs, tandis que la version blindée est plus résistante et plus chère.",
+      "s": 0,
+      "d": ""
+    },
+    "83e02f64-c8eb-4f9c-9b24-d4ec9a923a79_description": {
+      "v": 1,
+      "t": "Le télémètre est un grand bloc de détection équipé de caméras visibles à ses extrémités. Il offre une précision de relèvement angulaire et de distance remarquable, encore améliorée par les versions plus larges. Du fait de sa forme et de sa vision limitée vers l'avant, on l'installe souvent sur les tourelles de canons. Comme les caméras visibles, il a besoin d'une ligne de vue dégagée, mais voit à travers le verre, les hublots et les garde-corps. Seules les extrémités du télémètre, où se trouvent les caméras, ont besoin de ce dégagement.\n\nComme le télémètre fonctionne comme une caméra visible, il est moins efficace la nuit et perturbé par la fumée. Il ne fonctionne pas sous l'eau.",
+      "s": 0,
+      "d": ""
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_name": {
+      "v": 1,
+      "t": "Pisteurs",
+      "s": 0,
+      "d": ""
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_extraNote": {
+      "v": 1,
+      "t": "Aucun pisteur ne fonctionne sous l'eau.",
+      "s": 0,
+      "d": ""
+    },
+    "4f553170-93d6-45b1-9009-4da2daf7d9b3_description": {
+      "v": 1,
+      "t": "Les pisteurs dépendent d'autres équipements de détection pour trouver les cibles ; ils pistent ensuite ces cibles et fournissent des mesures de détection précises. Il existe plusieurs types de pisteurs basés sur les autres systèmes de détection actifs, chacun avec ses avantages et ses inconvénients.\n\nLe seul pisteur sans équivalent en détection active est le pisteur à télémètre laser, qui utilise un laser pour pister une cible détectée. Il voit à travers le verre, les hublots et les garde-corps, comme les caméras visibles. Comme il utilise un laser, la fumée le perturbe.",
+      "s": 0,
+      "d": ""
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_name": {
+      "v": 1,
+      "t": "Support de bouées radar/sonar",
+      "s": 0,
+      "d": ""
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_extraNote": {
+      "v": 1,
+      "t": "Un engin ne peut déployer qu'autant de bouées de missile qu'il a de supports de bouées. Si vous n'avez qu'un support de bouée radar, vous ne pouvez tirer qu'un seul missile à bouée radar à la fois.",
+      "s": 0,
+      "d": ""
+    },
+    "879af768-a6f5-439f-bdf0-cfc41f1e7cb7_description": {
+      "v": 1,
+      "t": "La dernière forme de détection active passe par les bouées radar et sonar. Elles permettent d'utiliser les modules de bouée radar/sonar sur les missiles, qui sont des moyens de détection déployables. Par exemple, un sous-marin, qui ne peut normalement pas détecter les aéronefs puisque seul le sonar fonctionne sous l'eau, peut déployer une bouée radar qui remonte à la surface et sert de radar, lui permettant de les détecter. L'inverse fonctionne aussi : les aéronefs peuvent déployer des bouées sonar pour détecter les sous-marins.",
+      "s": 0,
+      "d": ""
+    },
+    "9838eb61-3094-45c1-852f-f1e5eaede4d7_name": {
+      "v": 1,
+      "t": "Capteur de rétroréflexion",
+      "s": 0,
+      "d": ""
+    },
+    "9838eb61-3094-45c1-852f-f1e5eaede4d7_description": {
+      "v": 1,
+      "t": "Après les systèmes de détection actifs, passons aux types passifs, plus discrets, qui repèrent les ennemis grâce à leur propre équipement et à leur comportement.\n\nLe capteur de rétroréflexion utilise un laser invisible pour localiser les composants optiques ennemis comme les caméras visibles (mais pas les caméras IR) et fournit des détections précises sur ces engins. L'ennemi ne voit pas ce laser, ce qui permet de détecter un engin discrètement tant que le capteur voit ses caméras visibles. Le système de rétroréflexion fonctionne même à travers le verre, les hublots et les garde-corps, mais pas sous l'eau.",
+      "s": 0,
+      "d": ""
+    },
+    "0b69e50a-bd0e-45df-890e-2531ee3040c4_name": {
+      "v": 1,
+      "t": "Radar passif",
+      "s": 0,
+      "d": ""
+    },
+    "0b69e50a-bd0e-45df-890e-2531ee3040c4_description": {
+      "v": 1,
+      "t": "Le radar passif écoute les radars actifs ennemis et fournit des détections assez précises dans l'ensemble sur ces engins. Il détecte aussi efficacement les missiles à tête chercheuse radar et les bouées radar pour que les systèmes défensifs les détruisent, ce qui en fait un excellent choix pour les grands engins souvent visés par des missiles radar. Il voit tout autour de lui, tant que la ligne de vue est dégagée et qu'il est au-dessus de l'eau.",
+      "s": 0,
+      "d": ""
+    },
+    "b79a37ad-d905-4fb8-bb00-800c07261986_name": {
+      "v": 1,
+      "t": "Sonar passif",
+      "s": 0,
+      "d": ""
+    },
+    "b79a37ad-d905-4fb8-bb00-800c07261986_description": {
+      "v": 1,
+      "t": "Le sonar passif écoute les sons sous-marins, comme les sonars actifs adverses, les hélices et les moteurs, et fournit des détections précises dans l'ensemble sur ces engins. Il détecte aussi efficacement les torpilles guidées par sonar et les bouées sonar pour que les systèmes défensifs les détruisent. Il voit tout autour de lui, tant que la ligne de vue est dégagée et qu'il est sous l'eau.",
+      "s": 0,
+      "d": ""
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_name": {
+      "v": 1,
+      "t": "Écouteur sans fil",
+      "s": 0,
+      "d": ""
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_extraNote": {
+      "v": 1,
+      "t": "L'écouteur sans fil n'a pas besoin de ligne de vue et fonctionne au-dessus comme au-dessous de l'eau : il est donc idéal à ajouter autour du mainframe d'IA de la plupart des engins, comme dernier recours de détection.",
+      "s": 0,
+      "d": ""
+    },
+    "b04cf070-a7dc-4803-8e28-d2ac44cdb9d8_description": {
+      "v": 1,
+      "t": "Le dernier type de détection passive est l'écouteur sans fil. Il écoute les transmissions sans fil des engins ennemis pour les détecter. Cela comprend les communications avec les émetteurs/récepteurs d'IA, les émetteurs inter-véhicules (expliqués ensuite) et les bouées sonar/radar. Plus la distance et le nombre d'activités sans fil émises sont grands, mieux l'écouteur peut les pister. Cependant, ses précisions de relèvement angulaire et de distance sont plutôt faibles ; il faut d'autres formes de détection, comme les pisteurs, pour améliorer ces mesures.",
+      "s": 0,
+      "d": ""
+    },
+    "1ee27a9e-46b8-4584-bfaf-11c65d2b672b_name": {
+      "v": 1,
+      "t": "Émetteur inter-véhicules",
+      "s": 0,
+      "d": ""
+    },
+    "1ee27a9e-46b8-4584-bfaf-11c65d2b672b_description": {
+      "v": 1,
+      "t": "Toutes les formes de détection passives et actives étant couvertes, il reste un bloc de niche pour les systèmes de détection : l'émetteur inter-véhicules. Tout engin équipé de cet émetteur partage ses données de détection avec les engins alliés, ce qui permet à certains modèles de fonctionner sans aucune détection tant que d'autres engins leur envoient des informations de détection. Cependant, utiliser cet émetteur permet automatiquement à un ennemi équipé d'un écouteur sans fil de détecter l'utilisateur. Les brouilleurs ECM peuvent aussi brouiller l'émetteur et l'empêcher complètement de fonctionner.",
+      "s": 0,
+      "d": ""
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_name": {
+      "v": 1,
+      "t": "Interface et paramètres avancés",
+      "s": 0,
+      "d": ""
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_extraNote": {
+      "v": 1,
+      "t": "Si la détection automatique est réglée sur 1 dans la configuration de votre partie, cette interface est désactivée.",
+      "s": 0,
+      "d": ""
+    },
+    "ba1ab1a9-dc3a-4ce1-b3a0-8eb6b6826396_description": {
+      "v": 1,
+      "t": "Cette dernière page présente des informations avancées sur l'interface de détection. Appuyez sur 'Q' sur un bloc de détection pour ouvrir un menu qui montre à quel point chaque bloc de détection voit bien l'ennemi ciblé ; vous pouvez aussi y régler certains paramètres, comme les durées de moyenne de vitesse, de relèvement et de distance, pour affiner la façon dont l'IA vise à partir de ces détections. Les paramètres par défaut conviennent généralement ; il est donc déconseillé de les modifier avant de bien maîtriser le fonctionnement interne de la détection dans son ensemble.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

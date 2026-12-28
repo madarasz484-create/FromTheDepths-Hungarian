@@ -1,0 +1,1265 @@
+{
+  "Items": {
+    "AreaTitle_ShellStatistics": {
+      "v": 2,
+      "t": "Shell statistics",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\AmmoCustomiserUi.cs"
+    },
+    "Attribute_FirePowerPerIntake_Tip": {
+      "v": 1,
+      "t": "Each fully utilized ammo intake adds this much firepower(1 firepower = 1 small missile warhead/second worth of damage).",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ShellPower_Tip": {
+      "v": 1,
+      "t": "Each shell does roughly this many small missile warhead's worth of damage.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ShellInaccuracy_Tip": {
+      "v": 3,
+      "t": "Shell parts change the base accuracy to this value.\nIsn't included in the barrel length for accuracy display.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_LengthFor0.3_Tip": {
+      "v": 3,
+      "t": "Before any shell modifiers are applied.\nInaccuracy is 0.3 * (this_length / barrel_length)^0.4",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_lengthForFullBurn_Tip": {
+      "v": 1,
+      "t": "This length of barrel will burn all the propellant and ensure the shell attains maximum muzzle velocity. Equation is 6 * propellantLength^0.75.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_RequiredRackSize_Tip": {
+      "v": 1,
+      "t": "The length of ammo rack needed to house this shell at this shell diameter.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_AmmoCost_Tip": {
+      "v": 2,
+      "t": "The cost in material of fabricating this shell at this gauge",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ReloadTime_Tip": {
+      "v": 1,
+      "t": "Time it takes to move a shell from autoloaders to the firing piece and from ammo intakes to autoloaders/clips",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_CoolDown_Tip": {
+      "v": 1,
+      "t": "The cool down time will be increased if the propellant volume is increased.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_MaxRailDraw_Tip": {
+      "v": 1,
+      "t": "Maximum rail energy that can be used without destroying the shell. Add rail casings to increase.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedRecoil_Tip": {
+      "v": 1,
+      "t": "The recoil force- will be modified by particular barrel types and increased by rail guns",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedHEDamage_Tip": {
+      "v": 1,
+      "t": "The general purpose explosive damage created when the shell is triggered",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedHERadius_Tip": {
+      "v": 1,
+      "t": "The general purpose explosive radius created when the shell is triggered",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedFlakDamage_Tip": {
+      "v": 1,
+      "t": "The flak explosive damage created when the shell is triggered",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedFlakRadius_Tip": {
+      "v": 1,
+      "t": "The flak explosive radius created when the shell is triggered",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_HESHSpall_Tip": {
+      "v": 5,
+      "t": "Total damage of frags spawned is this value divided by square root of the sum of the armour of blocks passed.\nAP of the fragments spawned is equal to a thickness-weighted average of the armour of the blocks the HESH shockwave passed through, with the layer the spalling is generated from counting three times.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_HESHThump_Tip": {
+      "v": 1,
+      "t": "The kinetic thump damage created by the HESH explosion.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_FragCount_Tip": {
+      "v": 1,
+      "t": "The number of fragments created during the explosion",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_FragDamage_Tip": {
+      "v": 1,
+      "t": "The damage of the fragments. The higher the fragmentation cone angle, the higher the damage will be.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_FragAngle_Tip": {
+      "v": 1,
+      "t": "The angle in which the fragments will spread. It's the average for all warheads in the shell",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_HEATFragCount": {
+      "v": 2,
+      "t": "{0} ({1} damage/{2} AP)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_EMPStrength_Tip": {
+      "v": 1,
+      "t": "The strength of the EMP spike.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ShieldReduction_Tip": {
+      "v": 1,
+      "t": "A multiplicatively stacking debuff on current shield strength.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_SmokeStrength": {
+      "v": 3,
+      "t": "{0} (laser intensity reduced to {1}%)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_DetectionRange_Tip": {
+      "v": 1,
+      "t": "The range below which a Munition Warner will detect this shell.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "DisplayAttribute_Health": {
+      "v": 4,
+      "t": "Shell health ({0} armour)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "DisplayAttribute_Health_Desc": {
+      "v": 2,
+      "t": "The damage the shell can withstand before it is destroyed. This is a function of the volume of the shell and the particular modules within the shell.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Label_InvalidDesign": {
+      "v": 1,
+      "t": "Invalid design",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Tip_Invalid": {
+      "v": 2,
+      "t": "The shell design is invalid. Nose cones must be at the front, shell casing (propellant) at the back, and it must have at least one shell component",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Box_Detectability": {
+      "v": 1,
+      "t": "Detectability factor {0} (for enemy warning systems)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Box_ShellHealth": {
+      "v": 1,
+      "t": "Shell health changed by a factor of {0} (for protection from lasers anti munition systems)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Box_MaxLength": {
+      "v": 1,
+      "t": "Maximum length of part {0}mm",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Box_SpeedModifier": {
+      "v": 1,
+      "t": "Speed modifier {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Box_APModifier": {
+      "v": 1,
+      "t": "Armour pierce modifier {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Box_KineticModifier": {
+      "v": 1,
+      "t": "Kinetic damage modifier {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Box_PayloadModifier": {
+      "v": 1,
+      "t": "Payload damage modifier {0} (HE, frag, flak, EMP, incendiary, HEAT and HESH)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Box_InaccuracyModifier": {
+      "v": 1,
+      "t": "Inaccuracy modifier {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Box_HealthModifier": {
+      "v": 1,
+      "t": "Health modifier {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_TimedFuse": {
+      "v": 2,
+      "t": "Timed fuse {0} [s]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_TimedFuse_Tip": {
+      "v": 1,
+      "t": "The shell will automatically explode this many seconds after firing",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_ExplodeAbove": {
+      "v": 2,
+      "t": "Explode above {0} m alt.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_ExplodeAbove_Tip": {
+      "v": 1,
+      "t": "The shell will automatically explode above this altitude",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_ExplodeBelow": {
+      "v": 2,
+      "t": "Explode below {0} m alt.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_ExplodeBelow_Tip": {
+      "v": 1,
+      "t": "The shell will automatically explode below this altitude",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_ConeAngle": {
+      "v": 2,
+      "t": "Fragment cone angle {0} [deg]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_ConeAngle_Tip": {
+      "v": 1,
+      "t": "The half cone angle of fragment dispersion. 180 will explode fragments into a complete sphere.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_ElevOffset": {
+      "v": 2,
+      "t": "Fragment elev. offset {0} [deg]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_ElevOffset_Tip": {
+      "v": 1,
+      "t": "The elevation offset of the cone. Useful for bursting up or down.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_DepthDistance": {
+      "v": 2,
+      "t": "Depth distance {0} [m]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_DepthDistance_Tip": {
+      "v": 1,
+      "t": "The penetration depth attained before the shell explodes. If the shell runs out of kinetic energy before this depth it will explode automatically",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_FirstSurface": {
+      "v": 2,
+      "t": "First surface time {0} [s]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_FirstSurface_Tip": {
+      "v": 2,
+      "t": "The shell will explode this many seconds after it hits its first surface.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_AngleTolerance": {
+      "v": 2,
+      "t": "Angle tolerance {0} [°]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_AngleTolerance_Tip": {
+      "v": 1,
+      "t": "The angle the shell can be deflected at before the inertial fuse will trigger.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_SpecialFactor": {
+      "v": 2,
+      "t": "HE special factor {0} [-]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_SpecialFactor_Tip": {
+      "v": 3,
+      "t": "When a HE warhead is behind a special head (shaped charge, or squash head) its explosive power is funneled into that head.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_PropellantAmount": {
+      "v": 2,
+      "t": "Propellant amount {0} [-]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_PropellantAmount_Tip": {
+      "v": 1,
+      "t": "Reduce the amount of propellant to slow the shell down and reduce its length.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_SecPenFactor": {
+      "v": 2,
+      "t": "Secondary HEAT penetration factor {0} [-]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Attribute_SmokeStrength_Tip": {
+      "v": 2,
+      "t": "Strength of smokes and shields affecting a laser is summed before intensity reduction is calculated.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_FirepowerPerIntake": {
+      "v": 2,
+      "t": "Firepower per intake",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ShellPower": {
+      "v": 2,
+      "t": "Shell power",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ShellInaccuracy": {
+      "v": 2,
+      "t": "Shell inaccuracy modifier",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_LengthFor0.3": {
+      "v": 2,
+      "t": "Barrel length for 0.3° base inaccuracy",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_LengthForFullBurn": {
+      "v": 2,
+      "t": "Barrel length for full propellant burn",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_AmmoCost": {
+      "v": 3,
+      "t": "{0} ({1}/s per intake)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ReloadTime": {
+      "v": 2,
+      "t": "{0}s ({1} RPM per intake)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_CoolDown": {
+      "v": 2,
+      "t": "Barrel cooldown",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_MaxRailDraw": {
+      "v": 2,
+      "t": "Maximum rail draw",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedRecoil": {
+      "v": 2,
+      "t": "Expected recoil force",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedHEDamage": {
+      "v": 3,
+      "t": "Expected explosive damage",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedHERadius": {
+      "v": 3,
+      "t": "Expected explosive radius",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedFlakDamage": {
+      "v": 4,
+      "t": "Anti-munition damage",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedFlakRadius": {
+      "v": 4,
+      "t": "Anti-munition explosion radius",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_HESHSpall": {
+      "v": 2,
+      "t": "HESH Spalling base damage",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_FragCount": {
+      "v": 2,
+      "t": "Fragment count",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_FragDamage": {
+      "v": 3,
+      "t": "Damage per fragment ({0} AP)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_FragAngle": {
+      "v": 2,
+      "t": "Fragment cone angle",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_EMPStrength": {
+      "v": 2,
+      "t": "EMP strength",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ShieldReduction": {
+      "v": 1,
+      "t": "Shield strength reduced to {0}% current value",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Slider_Width": {
+      "v": 3,
+      "t": "Tracer width multiplier {0} [-]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_Width_Tip": {
+      "v": 2,
+      "t": "The width of the flare, relative to a standard shell",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Area_ShellEditor": {
+      "v": 2,
+      "t": "Shell editor",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\AmmoCustomiserUi.cs"
+    },
+    "Casing_Header": {
+      "v": 1,
+      "t": "Casing",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Shell_Header": {
+      "v": 1,
+      "t": "Shell",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_PriPenFactor": {
+      "v": 1,
+      "t": "Primary HEAT penetration factor {0} [-]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Pick color button": {
+      "v": 1,
+      "t": "Pick tracer color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "TracerColor": {
+      "v": 1,
+      "t": "Tracer color picker",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "RightClick": {
+      "v": 1,
+      "t": "<color=magenta>Right click to quickly assign <color=orange>\"{0}\"</color> here</color>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "SliderPurpose": {
+      "v": 3,
+      "t": "Choose gauge and rail charge for stats. Doesn't affect cannon behavior.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "DropDownExplanation": {
+      "v": 1,
+      "t": "Gauge preset drop down",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "DropDownExplanation_Tip": {
+      "v": 1,
+      "t": "Use this drop down to select a gauge that one of your weapons uses, or find a gauge that will perfectly fill the length of a clip.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "APS Key": {
+      "v": 1,
+      "t": "View stats for firing piece {0} ({1} mm)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "ApsStatView": {
+      "v": 1,
+      "t": "View the stats of shells using the gauge of this weapon",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "OneMShell": {
+      "v": 1,
+      "t": "{0}mm (for 1m clip)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "OneMShell_Tip": {
+      "v": 1,
+      "t": "View the stats of the shell that fits in a 1m clip",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "TwoMShell": {
+      "v": 1,
+      "t": "{0}mm (for 2m clip)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "TwoMShell_Tip": {
+      "v": 1,
+      "t": "View the stats of the shell that fits in a 2m clip",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "ThreeMShell": {
+      "v": 1,
+      "t": "{0}mm (for 3m clip)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "ThreeMShell_Tip": {
+      "v": 1,
+      "t": "View the stats of the shell that fits in a 3m clip",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "FourMShell": {
+      "v": 1,
+      "t": "{0}mm (for 4m clip)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "FourMShell_Tip": {
+      "v": 1,
+      "t": "View the stats of the shell that fits in a 4m clip",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "SizMShell": {
+      "v": 1,
+      "t": "{0}mm (for 6m clip)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "SixMShell_Tip": {
+      "v": 1,
+      "t": "View the stats of the shell that fits in a 6m clip",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "EightMShell": {
+      "v": 1,
+      "t": "{0}mm (for 8m clip)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "EightMShell_Tip": {
+      "v": 1,
+      "t": "View the stats of the shell that fits in an 8m clip",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "StatsError": {
+      "v": 1,
+      "t": "Shell statistics will display when a valid shell is created.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Table_Basics": {
+      "v": 1,
+      "t": "Basics",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Unit_Speed_Modifier": {
+      "v": 1,
+      "t": "{0} [m/s] (modifier is x{1})",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Unit_LengthMeter": {
+      "v": 1,
+      "t": "{0} [m]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_Time_Name": {
+      "v": 1,
+      "t": "Effective time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_Time_Tip": {
+      "v": 1,
+      "t": "The time before drag will begin to affect the projectile and slow it down",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Unit_Seconds": {
+      "v": 1,
+      "t": "{0} [s]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_Range_Name": {
+      "v": 1,
+      "t": "Effective range (estimate)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_Range_Tip": {
+      "v": 1,
+      "t": "The range (based on muzzle velocity) before drag will begin to affect the projectile and slow it down",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Unit_Percent": {
+      "v": 1,
+      "t": "{0} %",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Table_Firepower": {
+      "v": 1,
+      "t": "Firepower",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Table_Gun": {
+      "v": 1,
+      "t": "Gun requirements",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_RequiredRackSize_Name": {
+      "v": 1,
+      "t": "Clip length required",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ShellAndCasingLength_Name": {
+      "v": 1,
+      "t": "Shell + casing length",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ShellAndCasingLength_Tip": {
+      "v": 1,
+      "t": "The length of the shell plus casing",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Unit_LengthMm": {
+      "v": 1,
+      "t": "{0} [mm]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ShellLength_Name": {
+      "v": 1,
+      "t": "Shell length",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ShellLength_Tip": {
+      "v": 1,
+      "t": "The length of just the shell (not the casing)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Table_Reload": {
+      "v": 1,
+      "t": "Reloading",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_AmmoCost_Name": {
+      "v": 1,
+      "t": "Material cost",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ReloadTime_Name": {
+      "v": 1,
+      "t": "Reload time",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Table_Kinetic": {
+      "v": 1,
+      "t": "Kinetic",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_Kinetic": {
+      "v": 1,
+      "t": "{0} (modifier is x{1})",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedAP2": {
+      "v": 1,
+      "t": "{0} (modifier is x{1})",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ThumpAP2": {
+      "v": 1,
+      "t": "{0} (modifier is x{1})",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Table_High_Explosive": {
+      "v": 1,
+      "t": "High explosive (HE)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Table_Fragments": {
+      "v": 1,
+      "t": "Fragmentation",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Unit_Degrees": {
+      "v": 1,
+      "t": "{0} [°]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Table_HESH": {
+      "v": 1,
+      "t": "High explosive squash head (HESH)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_HESHThump_Name": {
+      "v": 1,
+      "t": "HESH thump damage ({0} AP)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Table_HEAT": {
+      "v": 1,
+      "t": "High explosive anti tank (HEAT)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_HEATFragCount_Name": {
+      "v": 1,
+      "t": "HEAT frag count",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_SecHEATFragCount_Name": {
+      "v": 1,
+      "t": "Secondary HEAT frag count",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Table_EMP": {
+      "v": 1,
+      "t": "Electro magnetic pulse (EMP)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Table_Shield": {
+      "v": 1,
+      "t": "Shield disruption",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ShieldReduction_Name": {
+      "v": 1,
+      "t": "Shield strength reduction",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Table_Smoke": {
+      "v": 1,
+      "t": "Smoke",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_SmokeStrength_Name": {
+      "v": 1,
+      "t": "Smoke strength",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "String_Casing": {
+      "v": 1,
+      "t": "CASING",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "String_Rear": {
+      "v": 1,
+      "t": "REAR",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "String_Body": {
+      "v": 1,
+      "t": "BODY",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "String_Nose": {
+      "v": 1,
+      "t": "NOSE",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "String_Propellant": {
+      "v": 1,
+      "t": "PROPELLANT",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "String_Cap": {
+      "v": 1,
+      "t": "CAP",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "String_Fuse": {
+      "v": 1,
+      "t": "FUSE",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "String_Utility": {
+      "v": 1,
+      "t": "UTILITY",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "String_Warhead": {
+      "v": 1,
+      "t": "WARHEAD",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Button_CopyLastPart": {
+      "v": 1,
+      "t": "Add {0} at position {1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Button_CopyLastPart_Tip": {
+      "v": 1,
+      "t": "Add another matching part after the one last placed",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Button_FillWithLastPart": {
+      "v": 1,
+      "t": "Fill to head with {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Button_FillWithLastPart_Tip": {
+      "v": 1,
+      "t": "Copies the last placed module in every slot until reaching the head position",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Button_FixInvalid": {
+      "v": 1,
+      "t": "Fix shell",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Button_FixInvalid_Tip": {
+      "v": 1,
+      "t": "Moves casing modules in front to the back of the shell, and replaces head/casing parts in the middle with the most common warhead encountered (HE if no warheads found)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "PenFactorShaped_Desc": {
+      "v": 1,
+      "t": "Change the balance between volume of copper (fragment count) and penetration depth. Setting this high allows huge penetration distances but low yields of spalling. Setting it low means lower depths of penetration but higher spalling.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "PenFactorSec_Desc": {
+      "v": 1,
+      "t": "Change the balance between volume of copper (fragment count) and penetration depth. Setting this high allows huge penetration distances (which can damage or even destroy particular blocks) but low yields of spalling. Setting it low means lower depths of penetration but higher spalling exit. A practical example would be setting it low to achieve 100% emission of a  great deal of spalling after 1meter of armour vs. setting it high to achieve a 100% emission of a small amount of spalling after 4meters of metal armour.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Attribute_ExpectedKDAP": {
+      "v": 1,
+      "t": "Expected KD * AP",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedKDAP_Tip": {
+      "v": 1,
+      "t": "The kinetic damage, multiplied by the armour piercing value",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ThumpKDAP": {
+      "v": 1,
+      "t": "Expected TD * AP",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ThumpKDAP_Tip": {
+      "v": 1,
+      "t": "The thump damage, multiplied by the armour piercing value",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ThumpKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Slider_Length": {
+      "v": 1,
+      "t": "Tracer length multiplier {0} [-]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_Length_Tip": {
+      "v": 1,
+      "t": "The length of the flare, relative to a standard shell",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_IncendiaryIntensity": {
+      "v": 1,
+      "t": "Incendiary intensity {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_IncendiaryIntensity_Tip": {
+      "v": 1,
+      "t": "The intensity of the fire ignited by the shell.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_IncendiaryOxidizer": {
+      "v": 1,
+      "t": "Incendiary oxidizer {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_IncendiaryOxidizer_Tip": {
+      "v": 1,
+      "t": "The amount of oxidizer packed into the shell.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Table_Fire": {
+      "v": 1,
+      "t": "Incendiary",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_FireFuel": {
+      "v": 1,
+      "t": "Incendiary fuel",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_FireFuel_Tip": {
+      "v": 1,
+      "t": "The amount of incendiary fuel the shell carries.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_FireIntensity": {
+      "v": 1,
+      "t": "Incendiary intensity",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_FireIntensity_Tip": {
+      "v": 1,
+      "t": "Higher intensity fires burn fuel faster, and do more damage to fire resistant materials.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_FireOxidizer": {
+      "v": 1,
+      "t": "Incendiary oxidizer",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_FireOxidizer_Tip": {
+      "v": 1,
+      "t": "Each unit of oxidizer makes it possible to burn 1 unit of fuel under water.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_DetectionRange_v2": {
+      "v": 1,
+      "t": "Detection range",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedAP_Tip_v2": {
+      "v": 1,
+      "t": "The armour piercing value, directly proportional to shell speed.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedAP_v2": {
+      "v": 1,
+      "t": "Expected armour pierce (AP)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedKinetic_Tip_v2": {
+      "v": 1,
+      "t": "The kinetic damage done, directly proportional to shell speed.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedKinetic_v2": {
+      "v": 1,
+      "t": "Expected kinetic damage",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedThump_Tip_v2": {
+      "v": 1,
+      "t": "The thump damage done, directly proportional to shell speed",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedThump_v2": {
+      "v": 1,
+      "t": "Expected thump damage",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedVelocity_Tip_v2": {
+      "v": 1,
+      "t": "The muzzle velocity",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ExpectedVelocity_v2": {
+      "v": 1,
+      "t": "Expected muzzle velocity",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_HEATPenMetric_v2": {
+      "v": 1,
+      "t": "HEAT penetration metric",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_MaxRailCasingDraw": {
+      "v": 1,
+      "t": "Railgun casing draw",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_MaxRailCasingDraw_Tip": {
+      "v": 1,
+      "t": "The amount of rail energy that has {0}% recoil due to rail casings",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_PierceShed": {
+      "v": 1,
+      "t": "Pierce shed per metre",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_PierceShed2": {
+      "v": 1,
+      "t": "{0}% of what is left",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_PierceShed_Tip": {
+      "v": 2,
+      "t": "As the shell pierces, it spends this fraction of its remaining kinetic damage per metre of structural block crossed. That damage is dealt sideways as thump at the shell's AP and comes out of its kinetic budget. Stops shells with too much AP punching cleanly through a whole vehicle.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_SecHEATPenMetric_v2": {
+      "v": 1,
+      "t": "Secondary HEAT penetration metric",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ThumpAP_Tip_v2": {
+      "v": 1,
+      "t": "Thump damage ignores armour stacking bonuses and impact angle.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_ThumpAP_v2": {
+      "v": 1,
+      "t": "Thump armour pierce (AP)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Slider_RailChargeCapacity": {
+      "v": 1,
+      "t": "Rail charge capacity {0} [-]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Slider_RailChargeCapacity_Tip": {
+      "v": 1,
+      "t": "Adjust the rail charge capacity. Reduces the maximum rail energy draw and casing length.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Button_CopyShell": {
+      "v": 1,
+      "t": "Copy shell",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Button_CopyShell_Tip": {
+      "v": 1,
+      "t": "Copy this shell design so it can be pasted into a built-in shell on any vehicle",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Button_PasteShell": {
+      "v": 1,
+      "t": "Paste shell",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Button_PasteShell_Tip": {
+      "v": 1,
+      "t": "Replace this shell design with the copied shell <<{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Button_PasteShell_TipEmpty": {
+      "v": 1,
+      "t": "Copy a shell first",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    },
+    "Attribute_SmokeToHold": {
+      "v": 1,
+      "t": "One shell every {0}s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_SmokeToHold_Name": {
+      "v": 1,
+      "t": "Keeps a cloud full",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Attribute_SmokeToHold_Tip": {
+      "v": 1,
+      "t": "If one of these shells lands in the same cloud this often, every shell fills it back up to full. A cloud holds at most {0} and thins out between shells.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\StatsTab.cs"
+    },
+    "Box_FinInaccuracy2": {
+      "v": 2,
+      "t": "Inaccuracy modifier falls as more of the shell body is fins, with diminishing returns: a fifth of the body in fins gives {0}, half gives {1}, and an all-fin body gives {2}. The body is every module except the head and the casings.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Gui\\AmmoCustomising\\PickerTab.cs"
+    }
+  },
+  "Language": 1
+}

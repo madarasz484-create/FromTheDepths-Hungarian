@@ -1,0 +1,89 @@
+{
+  "Items": {
+    "Display_Arriving": {
+      "v": 1,
+      "t": "Ships take a long time to stop, so the ship slows down gradually as it nears its last waypoint and aims to be stopped by the time it is within the hold station distance. If it still overshoots, increase the slow down distance.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvreUi.cs"
+    },
+    "Display_Intro": {
+      "v": 2,
+      "t": "For vessels on or under the water. The roll controller holds the ship level. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvreUi.cs"
+    },
+    "Header_Arriving": {
+      "v": 1,
+      "t": "Arriving",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvreUi.cs"
+    },
+    "Header_Arriving_Tip": {
+      "v": 1,
+      "t": "How the ship slows down and stops at the last waypoint of its route.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvreUi.cs"
+    },
+    "Header_Trim": {
+      "v": 1,
+      "t": "Trim and depth",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvreUi.cs"
+    },
+    "Header_Trim_Tip": {
+      "v": 1,
+      "t": "How the hull sits in the water.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvreUi.cs"
+    },
+    "String_HoverController": {
+      "v": 1,
+      "t": "It uses the hover controller to hold its depth or cushion height. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvreUi.cs"
+    },
+    "String_Modulates": {
+      "v": 2,
+      "t": "It eases the throttle back to keep the ship from pitching past {0}°. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvreUi.cs"
+    },
+    "String_NoRunIn": {
+      "v": 1,
+      "t": "Slowing down is turned off, so it goes at full power until it is within {0}m of its final waypoint and will probably overshoot. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvreUi.cs"
+    },
+    "String_PitchController": {
+      "v": 1,
+      "t": "It uses the pitch controller to hold a trim of {0}°. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvreUi.cs"
+    },
+    "String_RunIn": {
+      "v": 1,
+      "t": "It slows down over the last {0}m to its final waypoint and aims to be stopped within {1}m of it. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvreUi.cs"
+    },
+    "String_TurningCircleSeen": {
+      "v": 1,
+      "t": "\n\nThis ship has turned in about {0}m. Its turning circle setting is {1}m.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvreUi.cs"
+    },
+    "String_TurningCircleTooTight": {
+      "v": 1,
+      "t": "\n\nThe turning circle is set to {0}m, but this ship has only managed about {1}m. The pathfinder will plan corners it can't make, which usually causes <<AI out of control>> warnings. Raise the turning circle in the Adjustments tab towards {1}m.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvreUi.cs"
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Ship movement",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvreUi.cs"
+    }
+  },
+  "Language": 1
+}

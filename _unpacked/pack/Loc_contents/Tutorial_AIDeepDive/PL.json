@@ -1,0 +1,629 @@
+{
+  "Items": {
+    "Info_DurationOfThisTutorial": {
+      "v": 1,
+      "t": "Na czas tego samouczka przejąłem sterowanie kamerą.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_UnderstandTheseFundamentalsYoull": {
+      "v": 1,
+      "t": "W tym samouczku nauczymy się konfigurować od zera AI samolotu myśliwskiego. Gdy zrozumiesz te podstawy, bez problemu użyjesz tych umiejętności do automatyzacji dowolnego typu pojazdu",
+      "s": 0,
+      "d": ""
+    },
+    "Info_DeepwaterGuardDusterHas": {
+      "v": 1,
+      "t": "Zespawnowałem wersję samolotu Duster frakcji Deepwater Guard. Usunąłem z niego zachowania AI, manewry AI i regulatory PID. Teraz dodamy je z powrotem.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiMainframeInterfaceIs": {
+      "v": 1,
+      "t": "Jednym z łatwych sposobów dostępu do interfejsu komputera głównego AI jest interfejs <<Sterowanie AI>>. Możemy go otworzyć klawiszem C. Naciśnij teraz C.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiMainframeInterfaceIs_Completed": {
+      "v": 1,
+      "t": "Okno Sterowanie AI otwarte klawiszem C",
+      "s": 0,
+      "d": ""
+    },
+    "Step_InThisInterface": {
+      "v": 1,
+      "t": "W tym interfejsie możemy szybko przełączać zachowania AI, włączać i wyłączać uzbrojenie i tym podobne. Chcemy przejść do interfejsu komputera głównego AI – robimy to, klikając przycisk <<on Duster for AI(Husk)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_InThisInterface_Completed": {
+      "v": 1,
+      "t": "Główny interfejs AI otwarty",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OpensUpIsCalledBehaviours": {
+      "v": 1,
+      "t": "Pierwsza otwierająca się zakładka to <<Zachowania>>. Tutaj dodajemy zachowania do AI. Zachowanie może być bardzo złożone, ale w gruncie rzeczy mówi tylko manewrowi, dokąd ma się udać i w którą stronę ma być zwrócony po dotarciu. Pozycja i kierunek.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OneFreeBehaviourSlot": {
+      "v": 1,
+      "t": "Każdy komputer główny daje jeden darmowy slot zachowania. Możemy dodać do 3 zachowań, ponieważ w gniazdach komputera głównego umieściliśmy dwie <<karty procedur dodatkowych>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsAddABehaviour": {
+      "v": 1,
+      "t": "Dodajmy teraz zachowanie. Kliknij przycisk „Dodaj zachowanie”",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsAddABehaviour_Completed": {
+      "v": 1,
+      "t": "Jesteśmy teraz w menu dodawania zachowania.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AerialBombingBehaviourIn": {
+      "v": 2,
+      "t": "Dodajmy zachowanie <<Nalot 1.0 (z przelotem)>>",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AerialBombingBehaviourIn_Completed": {
+      "v": 2,
+      "t": "Zachowanie Nalot 1.0 (z przelotem) dodane",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ALoadOfSettings": {
+      "v": 1,
+      "t": "Jak widać, otworzył się <<edytor AI powietrznej>> z mnóstwem ustawień do wyboru.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsSetFlyoverHeight": {
+      "v": 1,
+      "t": "Kluczem do sukcesu z AI jest poświęcenie czasu na dostrojenie każdego etapu. Ustawmy <<wysokość nalotu na 50m>>. Dzięki temu zawsze przelecimy co najmniej 50m nad celem.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsSetFlyoverHeight_Completed": {
+      "v": 1,
+      "t": "Wysokość nalotu ustawiona",
+      "s": 0,
+      "d": ""
+    },
+    "Step_FlyHalfAKilometer": {
+      "v": 1,
+      "t": "Teraz ustaw <<Zacznij nalot dalej niż>> na <<500m>>. Oznacza to, że wycofamy się i odlecimy pół kilometra, zanim wrócimy na kolejny przelot. Da nam to czas na przeładowanie rakiet i bomby.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_FlyHalfAKilometer_Completed": {
+      "v": 1,
+      "t": "Odległość nalotu ustawiona",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn": {
+      "v": 1,
+      "t": "Na razie wystarczy. Przejdźmy do zakładki korekt.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn_Completed": {
+      "v": 1,
+      "t": "Zakładka korekt otwarta...",
+      "s": 0,
+      "d": ""
+    },
+    "Info_EnsureASubmarineStaysUnderwater": {
+      "v": 1,
+      "t": "Nie sposób przecenić znaczenia zakładki korekt. To tutaj punkty trasy z zachowania są korygowane, zanim trafią do fazy manewru. Jeśli chcesz, aby okręt podwodny pozostawał pod wodą albo samolot trzymał się z dala od lądu, wody i kosmosu, musisz to ustawić właśnie tutaj.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_UnderSelectVehicleType": {
+      "v": 1,
+      "t": "Najpierw w polu <<Wybierz typ pojazdu>> wybierzmy <<W powietrzu>>. Dla samolotów to niezwykle ważne – inaczej będą korygować kurs, aby omijać ląd i statki, zamiast nad nimi przelatywać.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_UnderSelectVehicleType_Completed": {
+      "v": 1,
+      "t": "Typ powietrzny wybrany",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MetersAboveLand": {
+      "v": 1,
+      "t": "Teraz ustawmy preferencje wysokości. To jedna z najważniejszych rzeczy do zrobienia. AI bierze pozycję podaną przez zachowanie i koryguje ją tak, aby nie była wyżej niż maksymalna wysokość X. Następnie koryguje ją tak, aby była co najmniej Y metrów nad lądem, a potem jeszcze tak, aby była co najmniej Z metrów nad wodą.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneBelow400M": {
+      "v": 1,
+      "t": "Utrzymajmy samolot <<poniżej 400m>>... ustaw maksymalną wysokość na 400.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneBelow400M_Completed": {
+      "v": 1,
+      "t": "...poniżej 400m",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly50AboveLand": {
+      "v": 1,
+      "t": "Nie latajmy niżej niż <<50m nad lądem>>... Ustaw min. wysokość nad lądem na 50",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly50AboveLand_Completed": {
+      "v": 1,
+      "t": "...50m nad lądem",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly30AboveWater": {
+      "v": 1,
+      "t": "Nie latajmy niżej niż <<30m nad wodą>>... Ustaw min. wysokość nad wodą na 30",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly30AboveWater_Completed": {
+      "v": 1,
+      "t": "...30m nad wodą",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn2": {
+      "v": 1,
+      "t": "Przejdźmy teraz do zakładki manewrów",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn2_Completed": {
+      "v": 1,
+      "t": "...zakładka manewrów",
+      "s": 0,
+      "d": ""
+    },
+    "Info_YawLeft/RightPropulsionAxesOf": {
+      "v": 1,
+      "t": "Na zakładce manewrów wybieramy procedurę manewru, której ma używać pojazd. Każdy typ pojazdu ma najbardziej odpowiednią dla siebie procedurę manewru. Procedura manewru bierze skorygowany punkt trasy, który przychodzi z zachowania przez korektor, i próbuje doprowadzić do niego pojazd, sterując osiami napędu: do przodu/do tyłu, ruch boczny w lewo/w prawo, ruch pionowy w górę/w dół, przechylenie w lewo/w prawo, pochylenie w górę/w dół i odchylenie w lewo/w prawo. Silniki odrzutowe, powierzchnie sterowe, śmigła itp. można skonfigurować tak, aby reagowały, gdy AI (lub gracz) wysyła polecenia na te osie.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_NoBehaviourRoutine": {
+      "v": 1,
+      "t": "Możesz mieć dowolnie wiele manewrów. Pojazd bez procedury manewru w ogóle się nie poruszy. Pojazdowi z procedurą manewru, ale bez procedury zachowania, można wydawać rozkazy ręcznie, ale nigdy nie będzie walczył samodzielnie.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AddAManoeuvreRoutine": {
+      "v": 2,
+      "t": "Dodamy procedurę manewru. Kliknij przycisk <<Dodaj manewr>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AddAManoeuvreRoutine_Completed": {
+      "v": 2,
+      "t": "Okno dodawania manewru otwarte",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AirplaneMovementRoutineWritten": {
+      "v": 2,
+      "t": "Dodaj procedurę manewru <<Samolot 1.0>>. Istnieje też procedura Samolot 2.0 napisana przez innego programistę, ale w tym przykładzie użyjemy <<Samolot 1.0>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AirplaneMovementRoutineWritten_Completed": {
+      "v": 3,
+      "t": "Manewr Samolot 1.0 dodany",
+      "s": 0,
+      "d": ""
+    },
+    "Info_InAutoMode": {
+      "v": 1,
+      "t": "Samolot rusza do akcji. Jest w trybie AUTO, co oznacza, że wykonuje swoje zachowanie. Ponieważ jednak nie ma wrogów, zachowanie jest pomijane i samolot po prostu krąży wokół swojego ostatniego punktu trasy, czyli punktu spawnu.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_LotsOfSettings": {
+      "v": 1,
+      "t": "Teraz widzimy ustawienia procedury manewru... podobnie jak w zachowaniu jest tu wiele ustawień, które chcemy dobrze dobrać.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ContinueABankingTurn": {
+      "v": 1,
+      "t": "Jesteśmy zwrotnym samolotem z lotkami i sterem kierunku, więc chcemy wykonywać zakręty z przechyleniem, ale tylko wtedy, gdy musimy skręcić o duży kąt. Ustaw <<Zakręt z przechyleniem powyżej>> na 30°, aby samolot rozpoczynał (lub kontynuował) zakręt z przechyleniem, gdy jego kurs różni się od żądanego o ponad 30°.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ContinueABankingTurn_Completed": {
+      "v": 1,
+      "t": "Zakręt z przechyleniem powyżej 30°...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ClimbABitWhilst": {
+      "v": 1,
+      "t": "Nie chcemy wpaść do wody podczas zakrętu z przechyleniem, więc ogranicz maksymalny kąt przechylenia do 85° – dzięki temu podczas skrętu będziemy się lekko wznosić.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ClimbABitWhilst_Completed": {
+      "v": 1,
+      "t": "Przechylenie nigdy ponad 85°...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_KeepingAHeavyVehicle": {
+      "v": 1,
+      "t": "Nasz samolot jest zwinny i chcemy mieć pewność, że nos jest skierowany prosto na cel, więc wyłącz opcję <<Używaj prędkości zamiast kierunku przodu>>. Ta opcja może pomóc utrzymać na kursie ciężki pojazd bez naturalnej siły nośnej, ale używaj jej tylko wtedy, gdy masz pewność, że pomaga.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_KeepingAHeavyVehicle_Completed": {
+      "v": 1,
+      "t": "Tylko kierunek przodu",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPlaneIsIdling": {
+      "v": 1,
+      "t": "Gdy nasz samolot jest bezczynny przed walką lub po niej, zwykle próbuje dotrzeć do ostatniej pozycji, do której mu rozkazano, albo do punktu spawnu. Wtedy, a także podczas podążania za ręcznymi punktami trasy, nie chcemy, aby samolot wykonywał bez końca bardzo ciasne spirale wokół tych punktów. Zwiększ <<odległość oddalania się>> do 250m, aby samolot mógł nieco rozwinąć skrzydła.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPlaneIsIdling_Completed": {
+      "v": 1,
+      "t": "Odległość oddalania się 250m",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OrderCompleteDistance": {
+      "v": 1,
+      "t": "Odległość wykonania rozkazu można ustawić na 50m, aby samolot nie musiał trafiać dokładnie w punkty trasy, do których leci. Nie jest to niezbędne, ale trochę pomoże przy podążaniu za długim łańcuchem ręcznych punktów trasy.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OrderCompleteDistance_Completed": {
+      "v": 1,
+      "t": "Odległość wykonania rozkazu ustawiona na 50m",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PidTab": {
+      "v": 1,
+      "t": "Teraz przechodzimy do zakładki PID. Trochę przestawię teraz dla ciebie interfejs.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PidTab_Completed": {
+      "v": 1,
+      "t": "... zakładka PID",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PlaneGoingBerserk": {
+      "v": 1,
+      "t": "Samolot szaleje. Z trudem nad sobą panuje, ciągle przesadza z korektą i wpada w oscylacje. Zakładka PID to miejsce, w którym to naprawimy.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SolutionIs": {
+      "v": 2,
+      "t": "Rozwiązaniem jest włączenie regulacji PID dla przechylenia, pochylenia i odchylenia.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ProportionalIntegralDerivative": {
+      "v": 1,
+      "t": "Skrót PID oznacza człon <<proporcjonalny>>, <<całkujący>> i <<różniczkujący>>. Takie układy pozwalają samolotowi kompensować nie tylko bieżący uchyb, na przykład przechylenia, ale też przyszły uchyb (różniczkowanie) i nagromadzony uchyb z przeszłości (całkowanie). W tym samouczku nie będziemy używać członu całkującego. Nigdy nie jest on bezwzględnie niezbędny do stabilnego lotu i często pogarsza sytuację.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneIsJerkingUp": {
+      "v": 1,
+      "t": "Teraz wejdziemy w te regulatory PID i zmienimy je, aby zwiększyć stabilność. Zaczniemy od regulatora pochylenia, ponieważ samolot szarpie w górę i w dół.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneIsJerkingUp_Completed": {
+      "v": 1,
+      "t": "Regulator pochylenia otwarty",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ADerivativeTimeOf1": {
+      "v": 1,
+      "t": "Domyślnie regulatory PID mają wzmocnienie 0.1, czas całkowania tak duży, że całka jest praktycznie pomijana, i czas różniczkowania 1.5 sekundy.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_StartingWithDerivative": {
+      "v": 1,
+      "t": "Zacznijmy od różniczkowania... oznacza ono, że przewidujemy, jakie będzie pochylenie za 1.5 sekundy, i korygujemy je. Jeśli jest dobrze ustawione, zapobiegnie przestrzeleniu. Jeśli przesadzimy, nie osiągniemy celu w rozsądnym czasie.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PitchUp/DownControlAxis": {
+      "v": 1,
+      "t": "Na wykresie widać, że niebieska linia, czyli wyjście wysyłane do osi sterowania pochyleniem w górę/w dół, bardzo szybko skacze między maksimum a minimum. To niedobrze. Przez to jesteśmy dość niestabilni, a gdybyśmy używali silników odrzutowych, marnowalibyśmy mnóstwo materiałów, pracując na pełnej mocy. Niebieska linia pokazuje więc, że mamy problem.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PerformABankingTurn": {
+      "v": 1,
+      "t": "Zielona linia pokazuje uchyb pochylenia, czyli różnicę między obecnym pochyleniem pojazdu a pochyleniem żądanym. Chcemy, aby zielona linia zawsze była na zerze. Gdy odskakuje od zera, oznacza to, że samolot żąda innego pochylenia, aby sterować wysokością lub wykonać zakręt z przechyleniem. Musimy dostroić układ tak, aby zielona linia wracała do zera jak najszybciej i jak najspokojniej.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPitchingMotionVeryQuickly": {
+      "v": 1,
+      "t": "Ten mały samolot jest tak zwinny, że może bardzo szybko rozpocząć lub zatrzymać ruch pochylania. Oznacza to, że wystarczy korygować przewidywane pochylenie na bardzo krótki czas naprzód, aby nie przestrzelić żądanego pochylenia i nie oscylować. Ustawmy czas różniczkowania na 0.1 sekundy.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPitchingMotionVeryQuickly_Completed": {
+      "v": 1,
+      "t": "czas różniczkowania pochylenia 0.1s",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OutputHugelyReducing": {
+      "v": 1,
+      "t": "Teraz niebieska linia (wyjście) powinna się wyraźnie zmniejszyć, a zielona linia powinna znacznie lepiej trzymać się zera.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PreviousAccumulatedErrors": {
+      "v": 1,
+      "t": "Człon całkujący zwykle można pominąć. Koryguje on nagromadzone wcześniej uchyby, więc może pomóc ustabilizować niewyważony samolot, który stale zadziera lub opuszcza nos, albo skorygować wysokość zawisu pojazdu opadającego pod wpływem grawitacji.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GainTermIsAMultiplier": {
+      "v": 1,
+      "t": "Wzmocnienie to mnożnik wyjścia. Dla tego pojazdu 0.1 jest w porządku, ale w innych pojazdach możesz chcieć zmniejszyć je jeszcze bardziej",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisPID": {
+      "v": 1,
+      "t": "Zamknijmy na razie to okno PID...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisPID_Completed": {
+      "v": 1,
+      "t": "Okno PID pochylenia zamknięte",
+      "s": 0,
+      "d": ""
+    },
+    "Step_YawPidEditor": {
+      "v": 1,
+      "t": "Teraz otwórz edytor regulatora PID odchylenia",
+      "s": 0,
+      "d": ""
+    },
+    "Step_YawPidEditor_Completed": {
+      "v": 1,
+      "t": "Regulator odchylenia otwarty",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TakesAVeryLongTime": {
+      "v": 1,
+      "t": "Znowu okazuje się, że czas różniczkowania jest za duży. Gdy AI chce wykonać znaczny obrót w odchyleniu, duży czas różniczkowania tłumi reakcję i wydłuża czas skrętu. Za duży czas różniczkowania może zrujnować pojazd. Widać, że jest za duży, bo przy każdym zawracaniu samolotu zielona linia, czyli uchyb odchylenia, podskakuje i bardzo długo wraca do zera. W tym czasie wyjście, czyli niebieska linia, gwałtownie skacze w górę i w dół.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GoalOfAPid": {
+      "v": 1,
+      "t": "Chcemy zobaczyć, że zielona linia podskakuje, gdy AI żąda nowego kąta odchylenia, a potem niebieskie wyjście skacze, aby skorygować ten uchyb. Zielona linia powinna szybko zejść do zera, może z lekkim przeregulowaniem, a potem wrócić do zera i tam pozostać. To jest cel regulatora PID.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_On0Seconds": {
+      "v": 1,
+      "t": "Spróbujmy ustawić 0 sekund, żeby zobaczyć, co się stanie.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_On0Seconds_Completed": {
+      "v": 1,
+      "t": "czas różniczkowania odchylenia na 0",
+      "s": 0,
+      "d": ""
+    },
+    "Info_BasicallyDisabledAll": {
+      "v": 1,
+      "t": "Przy zerowym czasie człon różniczkujący jest pomijany i widać oscylacje zielonej linii (czyli uchybu odchylenia). Te oscylacje nigdy nie znikną, bo w zasadzie wyłączyliśmy wszystkie przydatne funkcje regulatora PID... więc spróbujmy innej wartości.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsTry03": {
+      "v": 1,
+      "t": "Spróbujmy ustawić 0.3 sekundy",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsTry03_Completed": {
+      "v": 1,
+      "t": "czas różniczkowania odchylenia na 0.3",
+      "s": 0,
+      "d": ""
+    },
+    "Info_QuicklyBroughtUnderControl": {
+      "v": 1,
+      "t": "Przy 0.3 sekundy oscylacje dość szybko zostają opanowane. To nam odpowiada. Poobserwuj przez chwilę wykresy, gdy samolot wykonuje zakręty, aby upewnić się, że umiesz je odczytywać...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisYawPID": {
+      "v": 1,
+      "t": "Kiedy skończysz, zamknijmy to okno regulatora PID odchylenia...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisYawPID_Completed": {
+      "v": 1,
+      "t": "Okno regulatora PID odchylenia zamknięte",
+      "s": 0,
+      "d": ""
+    },
+    "Step_RollPidEditor": {
+      "v": 1,
+      "t": "Teraz otwórz edytor regulatora PID przechylenia",
+      "s": 0,
+      "d": ""
+    },
+    "Step_RollPidEditor_Completed": {
+      "v": 1,
+      "t": "Regulator przechylenia otwarty",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ActualRollOfOurAircraft": {
+      "v": 1,
+      "t": "Regulator PID przechylenia działa inaczej. Teraz czerwona linia oznacza kąt przechylenia, który chce osiągnąć AI. Zielona linia to rzeczywiste przechylenie naszego samolotu. Celem jest, by zielona linia podążała za czerwoną. Przy czasie różniczkowania 1 sekundy widać, że zielona linia słabo podąża za czerwoną, a wyjście (niebieskie) skacze na wszystkie strony.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_DerivativeTime": {
+      "v": 1,
+      "t": "Ustaw czas różniczkowania na 0.1 sekundy",
+      "s": 0,
+      "d": ""
+    },
+    "Step_DerivativeTime_Completed": {
+      "v": 1,
+      "t": "czas różniczkowania przechylenia na 0.1s",
+      "s": 0,
+      "d": ""
+    },
+    "Info_LetsMoveOn3": {
+      "v": 1,
+      "t": "Zielona linia znacznie dokładniej podąża za czerwonym żądaniem, a niebieskie wyjście jest ładnie opanowane. Idźmy dalej.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseDownAll": {
+      "v": 1,
+      "t": "Teraz zamknij wszystkie okna ",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseDownAll_Completed": {
+      "v": 1,
+      "t": "Okna zamknięte",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ActivatePathView": {
+      "v": 1,
+      "t": "Aby lepiej zrozumieć, co robi nasza AI, możemy włączyć widok trasy.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AllowActivationOfPathView": {
+      "v": 1,
+      "t": "Aby pokazać kursor myszy i móc włączyć <<widok trasy>>, naciśnij <<{0}>>. ",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AllowActivationOfPathView_Completed": {
+      "v": 1,
+      "t": "Brawo! Naciśnięcie <<{0}>> pokazało kursor myszy i dodatkowe opcje.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ActivatePathView": {
+      "v": 1,
+      "t": "Teraz włącz widok trasy",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ActivatePathView_Completed": {
+      "v": 1,
+      "t": "Widok trasy włączony",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PathViewActive": {
+      "v": 1,
+      "t": "Przy włączonym widoku trasy widać na fioletowo punkt trasy, do którego leci samolot, a na zielono dokładny punkt, do którego zachowanie i korektor kazały lecieć manewrowi",
+      "s": 0,
+      "d": ""
+    },
+    "Info_WatchOurPlaneInAction": {
+      "v": 1,
+      "t": "Teraz zespawnujemy wroga i zobaczymy nasz samolot w akcji. Jego rakiety są ustawione tak, by odpalać je z bliskiej odległości. Skupia się na wykrywaniu do przodu, co pomaga celować rakietami. Ma też bombę, którą wyrzuca łukiem w górę i nad celem, gdy jest w zasięgu. Bezpośrednie trafienie może wymagać kilku przelotów, ale samolot powinien dobrze nad sobą panować.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_APlanePerfectlyControls": {
+      "v": 1,
+      "t": "Pamiętaj, że samolot, który idealnie nad sobą panuje, staje się dość łatwym celem... dostaniesz nieśmiertelność!",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_Kill": {
+      "v": 1,
+      "t": "Zniszcz okręt <<Vanguard>>",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_Kill_Completed": {
+      "v": 1,
+      "t": "Okręt Vanguard zniszczony",
+      "s": 0,
+      "d": ""
+    },
+    "Info_EndOfTutorial": {
+      "v": 2,
+      "t": "To już koniec samouczka. Mam nadzieję, że wiesz już, jak współdziałają zachowanie, korektor i manewr w AI, oraz że regulatory PID mogą stabilizować twoje pojazdy.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ManoeuvreRoutine": {
+      "v": 1,
+      "t": "Polecam nauczyć się konfigurować każdą procedurę manewru, aby wybrać najlepszą dla swojego pojazdu. Potem poznaj działanie każdej procedury zachowania i sposób jej konfiguracji.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ThisIsAllTooComplex": {
+      "v": 1,
+      "t": "Jeśli to wszystko jest dla ciebie zbyt skomplikowane, zawsze możesz wrócić do prostych kart AI typu „podłącz i graj”, które łatwo uruchomią każdy pojazd.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TheseWorkInBuildMode": {
+      "v": 1,
+      "t": "Możesz też skopiować ustawienia komputera głównego AI z pojazdu, który ma dobrą AI, i wkleić je do swojego pojazdu. CTRL+C i CTRL+V to klawisze kopiowania i wklejania, działają w trybie budowania.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ThisTutorialIsComplete": {
+      "v": 1,
+      "t": "Brawo, samouczek ukończony",
+      "s": 0,
+      "d": ""
+    },
+    "Info_AntiSurfacePlaneAlwaysHoldsBearing": {
+      "v": 1,
+      "t": "Jesteśmy samolotem do zwalczania celów nawodnych, z rakietami i dużą bombą, więc chcemy celować prosto w cel. Dopóki nie trzeba wykonać zakrętu z przechyleniem, ten manewr zawsze steruje odchyleniem tak, by utrzymać namiar na cel, więc nie trzeba tu nic ustawiać.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

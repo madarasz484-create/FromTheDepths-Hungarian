@@ -1,0 +1,539 @@
+{
+  "Items": {
+    "DropDown_Pass": {
+      "v": 1,
+      "t": "Sucesso",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Pass_Tip": {
+      "v": 1,
+      "t": "Quando esta condição for cumprida, a facção selecionada vencerá ou, se for uma condição parcial, ficará um passo mais perto de vencer.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Fail": {
+      "v": 1,
+      "t": "Fracasso",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Fail_Tip": {
+      "v": 2,
+      "t": "Quando esta condição for cumprida, a facção selecionada perderá ou, se for uma condição parcial, ficará um passo mais perto de perder.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None": {
+      "v": 1,
+      "t": "Nenhum",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None_Tip": {
+      "v": 1,
+      "t": "Sem objetivo; esta condição não fará nada",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDead": {
+      "v": 1,
+      "t": "Qualquer jogador morto",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDead_Tip": {
+      "v": 1,
+      "t": "Quando um jogador morre, esta condição é cumprida",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ElapsedTime": {
+      "v": 1,
+      "t": "Tempo decorrido",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ElapsedTime_Tip": {
+      "v": 1,
+      "t": "Quando o tempo de jogo exceder este valor, a condição é cumprida",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthBelow": {
+      "v": 1,
+      "t": "Vida da força abaixo de X",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthBelow_Tip": {
+      "v": 1,
+      "t": "Quando a vida da força especificada for menor que X, a condição é cumprida.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoHeartStone": {
+      "v": 1,
+      "t": "Sem pedra-coração",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoHeartStone_Tip": {
+      "v": 1,
+      "t": "Quando a força selecionada não tiver mais uma pedra-coração, a condição é cumprida.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceCaptured": {
+      "v": 1,
+      "t": "Força capturada",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceCaptured_Tip": {
+      "v": 1,
+      "t": "Quando a força selecionada for capturada por uma equipe específica, a condição é cumprida",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_MarkerReached": {
+      "v": 1,
+      "t": "Marcador alcançado",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_MarkerReached_Tip": {
+      "v": 1,
+      "t": "Quando o marcador for alcançado, a condição é cumprida. Você pode especificar quais equipes podem alcançar o marcador para disparar o evento.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_EnginePowerExceeds": {
+      "v": 1,
+      "t": "Potência do motor excede",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_EnginePowerExceeds_Tip": {
+      "v": 1,
+      "t": "Cumprida quando a força selecionada tem potência de motor acima de um valor personalizado",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AirPumpVolume": {
+      "v": 1,
+      "t": "Volume da bomba de ar",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AirPumpVolume_Tip": {
+      "v": 1,
+      "t": "Cumprida quando a força selecionada está bombeando um certo volume de ar",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LaserEnergy": {
+      "v": 1,
+      "t": "Energia do laser",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LaserEnergy_Tip": {
+      "v": 1,
+      "t": "A soma de toda a energia de laser contínuo e pulsado deve exceder...",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthAbove": {
+      "v": 1,
+      "t": "Vida da força acima de X",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthAbove_Tip": {
+      "v": 1,
+      "t": "Quando a vida da força especificada está acima de X, a condição é cumprida.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GroupCondition": {
+      "v": 1,
+      "t": "Nenhuma condição de grupo associada",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected": {
+      "v": 1,
+      "t": "Nenhuma força selecionada",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected_Tip": {
+      "v": 1,
+      "t": "Você precisa selecionar uma força para que este objetivo funcione",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionName": {
+      "v": 1,
+      "t": "{0} {1} {2}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionName_Tip": {
+      "v": 1,
+      "t": "ID: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Area_HeaderEditor": {
+      "v": 1,
+      "t": "Editor de cabeçalho",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ConditionIsMet": {
+      "v": 1,
+      "t": "Quando a condição é cumprida, o resultado é... (sucesso ou fracasso)",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ConditionIsMet_Tip": {
+      "v": 1,
+      "t": "Especifique se cumprir a condição significa sucesso ou fracasso.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_FollowingFaction": {
+      "v": 1,
+      "t": "... para a seguinte facção",
+      "s": 0,
+      "d": ""
+    },
+    "Header_FollowingFaction_Tip": {
+      "v": 1,
+      "t": "Qual facção é afetada pela condição de vitória ou fracasso?",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LinerDescriptionOf": {
+      "v": 1,
+      "t": "Descrição da condição em uma linha",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LinerDescriptionOf_Tip": {
+      "v": 1,
+      "t": "Nome simples e fácil de lembrar para a condição. Exibido na interface F1 quando a instância está em execução.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Summary": {
+      "v": 1,
+      "t": "Resumo",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Pass/FailDescription": {
+      "v": 1,
+      "t": "Descrição de sucesso / fracasso (exibida no relatório)",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SettingsEditor": {
+      "v": 1,
+      "t": "Editor de configurações",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold": {
+      "v": 1,
+      "t": "Limiar da condição de vida da força",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold_Tip": {
+      "v": 1,
+      "t": "A condição será cumprida quando a vida da força cair abaixo desta fração. Um valor de 0.5 geralmente é uma boa referência para tornar um veículo inútil.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ElapsedTimeRequirement": {
+      "v": 1,
+      "t": "Tempo decorrido necessário (segundos)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ElapsedTimeRequirement_Tip": {
+      "v": 1,
+      "t": "A condição será cumprida quando esta quantidade de segundos tiver passado.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PumpedVolumeRequired": {
+      "v": 1,
+      "t": "Volume bombeado necessário [metros cúbicos]",
+      "s": 0,
+      "d": ""
+    },
+    "option_PumpedVolumeRequired_Tip": {
+      "v": 1,
+      "t": "A condição será cumprida quando esta quantidade de metros cúbicos de volume tiver sido bombeada com ar.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EnginePowerRequired": {
+      "v": 1,
+      "t": "Potência de motor necessária [a 100% de uso]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EnginePowerRequired_Tip": {
+      "v": 1,
+      "t": "A condição será cumprida quando o veículo puder produzir esta potência.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LaserPowerRequired": {
+      "v": 1,
+      "t": "Energia de laser necessária",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LaserPowerRequired_Tip": {
+      "v": 1,
+      "t": "A condição será cumprida quando os blocos de laser multiuso armazenarem esta quantidade de energia contínua e pulsada (o total combinado deve exceder este limiar).",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold2": {
+      "v": 1,
+      "t": "Limiar da condição de vida da força",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold2_Tip": {
+      "v": 1,
+      "t": "A condição será cumprida quando a vida da força estiver acima desta fração.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_HeaderEditor2": {
+      "v": 1,
+      "t": "Editor de cabeçalho",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Delete": {
+      "v": 1,
+      "t": "Excluir",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected_Tip": {
+      "v": 2,
+      "t": "Remover permanentemente esta condição completa",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected2_Tip": {
+      "v": 2,
+      "t": "Remover permanentemente esta condição de grupo",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelectedPartialCondition": {
+      "v": 1,
+      "t": "Excluir condição parcial selecionada",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelectedPartialCondition_Tip": {
+      "v": 2,
+      "t": "Remover permanentemente esta condição parcial",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Full": {
+      "v": 1,
+      "t": "Completa",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFullCondition": {
+      "v": 1,
+      "t": "Adicionar nova condição completa",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFullCondition_Tip": {
+      "v": 1,
+      "t": "Condições completas geram vitória ou derrota para uma equipe com base em um único evento. Use condições de grupo e parciais se quiser que a vitória ou derrota dependa de uma combinação de eventos.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Group": {
+      "v": 1,
+      "t": "Grupo",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewGroupCondition": {
+      "v": 1,
+      "t": "Adicionar nova condição de grupo",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewGroupCondition_Tip": {
+      "v": 1,
+      "t": "Condições de grupo verificam se todas as condições parciais associadas a elas foram cumpridas e então acionam a vitória/derrota do jogo. Use condições completas se quiser acionar a vitória/derrota do jogo com base em um único evento.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Partial": {
+      "v": 1,
+      "t": "Parcial",
+      "s": 0,
+      "d": ""
+    },
+    "String_BrokenLink": {
+      "v": 1,
+      "t": "Vínculo quebrado com o ID de grupo: ",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPartialCondition": {
+      "v": 1,
+      "t": "Adicionar nova condição parcial",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPartialCondition_Tip": {
+      "v": 1,
+      "t": "Condições parciais se vinculam a condições de grupo e permitem que uma combinação de condições diferentes acione a vitória ou derrota do jogo",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PushThisCondition": {
+      "v": 1,
+      "t": "Mover esta condição para o topo da lista!",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PushThisCondition_Tip": {
+      "v": 1,
+      "t": "Ordem em todas as coisas.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected": {
+      "v": 1,
+      "t": "Excluir selecionado ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected2": {
+      "v": 1,
+      "t": "Excluir selecionado ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "String_OneLiner": {
+      "v": 1,
+      "t": "{0}: ",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadFaction": {
+      "v": 1,
+      "t": "todos os jogadores de uma facção estão mortos",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadFaction_Tip": {
+      "v": 1,
+      "t": "Quando todos os jogadores de uma facção tiverem morrido uma vez, esta condição é cumprida. Se nenhuma facção for especificada, todos os jogadores devem morrer uma vez.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadNotFaction": {
+      "v": 1,
+      "t": "todos os jogadores que não pertencem a esta facção estão mortos",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadNotFaction_Tip": {
+      "v": 1,
+      "t": "Quando todos os jogadores que não pertencem a uma facção estão mortos, a condição é cumprida.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllTerritory": {
+      "v": 1,
+      "t": "Todo o território perdido",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllTerritory_Tip": {
+      "v": 1,
+      "t": "Quando a última seção do tabuleiro da facção especificada é capturada por uma facção hostil.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GroupCondition_Tip": {
+      "v": 1,
+      "t": "Sem uma condição de grupo associada, esta condição parcial não tem utilidade",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DiplomaticVictory": {
+      "v": 1,
+      "t": "Vitória diplomática",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DiplomaticVictory_Tip": {
+      "v": 1,
+      "t": "Todas as guerras terminaram e todas as nações restantes têm uma opinião favorável do jogador",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RequiredRelationship": {
+      "v": 1,
+      "t": "Valor de relação necessário",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RequiredRelationship_Tip": {
+      "v": 1,
+      "t": "Relação com o jogador exigida das facções restantes para garantir a vitória. O padrão é 75.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllCraft": {
+      "v": 1,
+      "t": "Todos os veículos perdidos",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllCraft_Tip": {
+      "v": 1,
+      "t": "Quando a facção especificada não tem mais veículos nem estruturas. Plantas aguardando construção não contam.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllHqs": {
+      "v": 1,
+      "t": "Todos os quartéis-generais perdidos",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllHqs_Tip": {
+      "v": 1,
+      "t": "Quando a facção especificada não tem mais nenhum de seus quartéis-generais. Um quartel-general é perdido quando não resta nenhum veículo nem estrutura em sua frota.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

@@ -1,0 +1,95 @@
+{
+  "Items": {
+    "Attribute_AIBehaviourInput": {
+      "v": 1,
+      "t": "Entrée de comportement d'IA",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AIBehaviourInput_tip": {
+      "v": 1,
+      "t": "Envoie des informations de point de pilotage aux modules d'IA « Lien de comportement Breadboard »",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Filter": {
+      "v": 1,
+      "t": "Texte de filtre",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Envoie des informations de point de pilotage aux comportements d'IA « Lien de comportement Breadboard »",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AimPointInput": {
+      "v": 1,
+      "t": "Le point de visée à transmettre à l'interface (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ImpliedDistanceInput": {
+      "v": 1,
+      "t": "La distance totale du trajet (float)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookAtInputOffset": {
+      "v": 2,
+      "t": "[Facultatif] Un décalage appliqué à la rotation de l'appareil par rapport au point à regarder, utile pour les bordées. Les vecteurs sont traités comme un ensemble d'angles d'Euler tangage/lacet/roulis (Quaternion/Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PriorityInput": {
+      "v": 1,
+      "t": "[Facultatif] La priorité de ce module, utilisée pour choisir le module qui alimente l'IA. Plus la valeur est basse, plus la priorité est haute.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Displayed": {
+      "v": 2,
+      "t": "Filtre : {0}\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Input_FilterString": {
+      "v": 1,
+      "t": "Texte de filtre",
+      "s": 0,
+      "d": ""
+    },
+    "Input_FilterString_Tip": {
+      "v": 1,
+      "t": "Saisissez un mot-clé que l'IA pourra utiliser pour rechercher ce module",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasNoOutputs": {
+      "v": 1,
+      "t": "Aucune sortie",
+      "s": 0,
+      "d": ""
+    },
+    "Return_FullRotation": {
+      "v": 1,
+      "t": "[Facultatif] La rotation finale souhaitée de l'appareil avec un quaternion, ou avec un vecteur, les angles d'Euler de cette rotation. Une seule entrée de direction est requise. (Quaternion/Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookDirection": {
+      "v": 1,
+      "t": "[Facultatif] La direction dans laquelle regarder. Une seule entrée de direction est requise. (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookCoordinate": {
+      "v": 1,
+      "t": "[Facultatif] La coordonnée à regarder. Une seule entrée de direction est requise. (Vector3)",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

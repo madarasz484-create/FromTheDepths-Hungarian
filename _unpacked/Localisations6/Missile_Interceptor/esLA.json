@@ -1,0 +1,101 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Interceptor de misiles",
+      "s": 0,
+      "d": ""
+    },
+    "Target_MissileToIntercept": {
+      "v": 2,
+      "t": "Proyectil que interceptar",
+      "s": 0,
+      "d": ""
+    },
+    "Param_InterceptorType": {
+      "v": 2,
+      "t": "Objetivo",
+      "s": 0,
+      "d": ""
+    },
+    "Param_InterceptorType_Desc": {
+      "v": 1,
+      "t": "Determina a qué tipo de proyectiles apuntarán los interceptores",
+      "s": 0,
+      "d": ""
+    },
+    "String_AllProjectiles": {
+      "v": 1,
+      "t": "misiles y CRAM",
+      "s": 0,
+      "d": ""
+    },
+    "String_MissilesOnly": {
+      "v": 1,
+      "t": "solo misiles",
+      "s": 0,
+      "d": ""
+    },
+    "String_CramsOnly": {
+      "v": 1,
+      "t": "solo CRAM",
+      "s": 0,
+      "d": ""
+    },
+    "String_ACiwsTargetIsUnavailable": {
+      "v": 1,
+      "t": "El proyectil objetivo al que apuntar. Se usará la coordinación si no hay un objetivo del CIWS disponible.",
+      "s": 0,
+      "d": ""
+    },
+    "String_AvoidOverkill": {
+      "v": 1,
+      "t": "Coordinar los interceptores para evitar el exceso de fuego y los malos objetivos",
+      "s": 0,
+      "d": ""
+    },
+    "PreferCiwsControllerTarget_String": {
+      "v": 2,
+      "t": "Preferir el objetivo del controlador CIWS en el lanzamiento (no recomendado)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage": {
+      "v": 1,
+      "t": "Contar como daño entrante",
+      "s": 0,
+      "d": ""
+    },
+    "String_Off": {
+      "v": 1,
+      "t": "desactivado",
+      "s": 0,
+      "d": ""
+    },
+    "String_On": {
+      "v": 1,
+      "t": "activado",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_InterceptorHasDamageModules": {
+      "v": 2,
+      "t": "<b><color=red>El interceptor no necesita otros módulos de daño: solo dispara sus propios fragmentos contra el proyectil interceptado.</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Apunta a misiles y proyectiles CRAM. El interceptor obtiene su objetivo de las cámaras de alerta de misiles de la IA. Cuando se acerca lo suficiente a ese objetivo, detona y satura la zona con diminutos fragmentos, que pueden destruir varios proyectiles enemigos cercanos. Los proyectiles más grandes reciben más fragmentos.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage_Desc_v2": {
+      "v": 1,
+      "t": "Cuenta el daño que hará este interceptor como daño entrante sobre el proyectil que fija, donde la prevención del exceso de fuego del CIWS puede verlo. Cuenta mientras el interceptor vuela hacia el proyectil, y se descuenta cuando detona, cambia de objetivo o es destruido.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

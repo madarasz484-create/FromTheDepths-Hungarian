@@ -1,0 +1,143 @@
+{
+  "Items": {
+    "Attribute_HoverMovement": {
+      "v": 1,
+      "t": "Mouvement stationnaire",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoverMovement_desc": {
+      "v": 2,
+      "t": "Un bon choix pour les aéroglisseurs et les hélicoptères. Surtout utile quand le véhicule peut faire du vol stationnaire, de la translation, du tangage et du roulis.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance": {
+      "v": 2,
+      "t": "Distance de verrouillage du lacet : {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance_tip": {
+      "v": 1,
+      "t": "Hors combat, cesse d'utiliser le lacet pour se diriger à cette distance du point de passage et n'utilise que les mouvements avant/latéraux. Termine sa rotation vers l'orientation donnée dans l'ordre de déplacement.",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeUsage": {
+      "v": 1,
+      "t": "Une variable de contrôle POSITIVE correspond à une translation à droite. La consigne est toujours 0. Au-delà de la « Distance de verrouillage du lacet », nous annulons notre vitesse latérale (la vitesse latérale sert de variable de processus). En deçà, la variable de processus est le décalage gauche/droite par rapport au point de passage.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 2,
+      "t": "La consigne est le tangage voulu et la variable de processus est le tangage actuel du véhicule. Une variable de contrôle POSITIVE signifie un ordre de piqué et une variable de contrôle NÉGATIVE un ordre de cabrage. En déplacement avant ou arrière de plus de 20 %, la consigne de tangage provient de la variable « Tangage pour l'avant... » multipliée par la propulsion avant. Certains comportements imposent le tangage à utiliser comme consigne, et cette manœuvre s'y conforme alors.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollUsage": {
+      "v": 2,
+      "t": "La consigne est le roulis voulu et la variable de processus est le roulis actuel du véhicule. Une variable de contrôle POSITIVE signifie un ordre de roulis à droite et une variable de contrôle NÉGATIVE un roulis à gauche. En translation, la consigne de roulis provient de la variable « Roulis pour gauche/droite.... » multipliée par la propulsion en translation. Certains comportements imposent le roulis à utiliser comme consigne, et cette manœuvre s'y conforme alors.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WaypointYawLock": {
+      "v": 1,
+      "t": "Azimut contrôlé pour viser le point de passage (verrouillage du lacet)",
+      "s": 0,
+      "d": ""
+    },
+    "Message_DesiredRotation": {
+      "v": 1,
+      "t": "Azimut contrôlé pour tourner vers l'orientation voulue",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AzimuthTooHigh": {
+      "v": 1,
+      "t": "Pas de translation. Azimut trop élevé.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Move": {
+      "v": 1,
+      "t": "pour rejoindre le point de passage",
+      "s": 0,
+      "d": ""
+    },
+    "Message_CancelLateralSpeedYawLock": {
+      "v": 1,
+      "t": "pour annuler la vitesse latérale (verrouillage du lacet)",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StrafingRight": {
+      "v": 1,
+      "t": "Translation à droite {0} : {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StrafingLeft": {
+      "v": 1,
+      "t": "Translation à gauche {0} : {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReachAWaypointSuccessfully": {
+      "v": 1,
+      "t": "{0} nécessite la <<translation>> pour atteindre correctement un point de passage.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_TurnOn": {
+      "v": 1,
+      "t": "{0} profite du <<virage sur place>>, sinon le véhicule risque de devenir trop lent pour tourner efficacement.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_StrafingIsRequired": {
+      "v": 1,
+      "t": "La <<translation>> est requise pour suivre les points de passage tout en pointant vers notre cible.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverAxisIsRequired": {
+      "v": 1,
+      "t": "Le <<contrôle de sustentation>> via l'axe de sustentation est requis pour tout contrôle d'altitude.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStationary": {
+      "v": 1,
+      "t": "L'<<immobilité sans s'écraser>> sera requise, car la propulsion avant sera coupée/inversée.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForwardsPropulsion": {
+      "v": 1,
+      "t": "La <<marche arrière>> sera requise, car la propulsion avant sera inversée.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReduceForwardWhileStillTurning": {
+      "v": 1,
+      "t": "Réduire l'avance et couper la translation en virage de plus de : {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReduceForwardWhileStillTurning_tip": {
+      "v": 1,
+      "t": "Tant qu'il reste au véhicule plus que cet angle à tourner, il n'avance qu'à 30 % de puissance et cesse la translation, pour tourner plus vite.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage2": {
+      "v": 1,
+      "t": "La distance est envoyée au module de contrôle comme variable de processus, avec une consigne toujours maintenue à 0. Une valeur de contrôle NÉGATIVE est un ordre de marche avant et une valeur POSITIVE un ordre de marche arrière. La valeur de contrôle est réduite à 30 % tant qu'il reste au véhicule plus que l'angle « Réduire l'avance et couper la translation en virage de plus de » à tourner.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

@@ -1,0 +1,995 @@
+{
+  "Items": {
+    "DropDown_InPlay": {
+      "v": 1,
+      "t": "W grze",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_InPlay_Tip": {
+      "v": 1,
+      "t": "Spawnuje tę jednostkę w grze. Przydatne dla początkowego wyposażenia gracza. W misjach fabularnych i na mapach wieloosobowych wszystkie jednostki po zespawnowaniu powinny być w grze.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OfPlay": {
+      "v": 1,
+      "t": "Poza grą",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OfPlay_Tip": {
+      "v": 1,
+      "t": "Spawnuje tę jednostkę poza grą. To właściwy stan dla jednostek nienależących do gracza, oddalonych od miejsca startu.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Prescribed": {
+      "v": 1,
+      "t": "Narzucona (bez wyboru)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Prescribed_Tip": {
+      "v": 1,
+      "t": "Jednostka jest narzucona graczowi i nie można zmienić jej schematu.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Similar": {
+      "v": 1,
+      "t": "Podobna (ten sam typ konstrukcji)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Similar_Tip": {
+      "v": 1,
+      "t": "Jednostkę można zmienić, ale wybór gracza musi być tego samego typu (pojazd, budowla, forteca) co pierwotny wybór.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Optional": {
+      "v": 1,
+      "t": "Opcjonalna (usuń lub zamień)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Optional_Tip": {
+      "v": 1,
+      "t": "Jednostkę można całkowicie usunąć z gry lub zamienić na dowolny inny schemat",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Cartesian": {
+      "v": 1,
+      "t": "Kartezjański [względem układu odniesienia instancji]",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Cartesian_Tip": {
+      "v": 1,
+      "t": "Określ prostokąt spawnu wzdłuż osi północnej, wschodniej i pionowej, a następnie w razie potrzeby go obróć",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Polar": {
+      "v": 1,
+      "t": "Biegunowy [względem układu odniesienia instancji]",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Polar_Tip": {
+      "v": 1,
+      "t": "Określ wycinek strefy spawnu względem środka instancji (jej punktu początkowego).",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCanSpawnHere": {
+      "v": 1,
+      "t": "Tu MOŻNA spawnować",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCanSpawnHere_Tip": {
+      "v": 1,
+      "t": "Ta strefa jest oznaczona na zielono i można w niej spawnować",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCannotSpawnHere": {
+      "v": 1,
+      "t": "Tu NIE MOŻNA spawnować",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCannotSpawnHere_Tip": {
+      "v": 1,
+      "t": "Ta strefa jest oznaczona na czerwono i nie można w niej spawnować. Ma pierwszeństwo przed strefą zieloną.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedClockwise": {
+      "v": 1,
+      "t": "Zgodnie z ruchem wskazówek zegara",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedClockwise_Tip": {
+      "v": 1,
+      "t": "Od kąta początkowego do kąta końcowego zgodnie z ruchem wskazówek zegara",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedAnticlockwise": {
+      "v": 1,
+      "t": "Przeciwnie do ruchu wskazówek zegara",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedAnticlockwise_Tip": {
+      "v": 1,
+      "t": "Od kąta początkowego do kąta końcowego przeciwnie do ruchu wskazówek zegara",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated": {
+      "v": 1,
+      "t": "Własne i wszystkich frakcji",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated_Tip": {
+      "v": 1,
+      "t": "Zamienniki można wybrać spośród projektów użytkownika i projektów wszystkich frakcji",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreatedSameFaction": {
+      "v": 1,
+      "t": "Własne i tej samej frakcji",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreatedSameFaction_Tip": {
+      "v": 1,
+      "t": "Zamienniki można wybrać spośród projektów użytkownika i projektów tej frakcji",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SameFaction": {
+      "v": 1,
+      "t": "Ta sama frakcja",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SameFaction_Tip": {
+      "v": 1,
+      "t": "Zamienniki można wybrać spośród projektów tej frakcji",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AllFactions": {
+      "v": 1,
+      "t": "Wszystkie frakcje",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AllFactions_Tip": {
+      "v": 1,
+      "t": "Zamienniki można wybrać spośród projektów wszystkich frakcji",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated2": {
+      "v": 1,
+      "t": "Własne",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated2_Tip": {
+      "v": 1,
+      "t": "Zamienniki można wybrać spośród projektów użytkownika",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialInstructions": {
+      "v": 1,
+      "t": "Brak specjalnych instrukcji",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialInstructions_Tip": {
+      "v": 1,
+      "t": "Brak specjalnych instrukcji dla tej jednostki przy spawnie",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoRawResources": {
+      "v": 1,
+      "t": "Spawn bez surowców",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoRawResources_Tip": {
+      "v": 1,
+      "t": "Opróżnia wszystkie pojemniki na surowce przy spawnie",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAiModeOverride": {
+      "v": 1,
+      "t": "Bez wymuszania trybu AI przy spawnie",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAiModeOverride_Tip": {
+      "v": 1,
+      "t": "Niech sprawy toczą się same – projekt prawdopodobnie i tak przejdzie w tryb walki.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetMoveMode": {
+      "v": 1,
+      "t": "Wymuś tryb ruchu floty.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetMoveMode_Tip": {
+      "v": 1,
+      "t": "Wymusza tryb ruchu floty, dzięki czemu pojazdom w grze można nadać w edytorze punkty trasy, za którymi podążą po zespawnowaniu. Przydatne w misjach.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Design": {
+      "v": 1,
+      "t": "Projekt",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Design_Tip": {
+      "v": 1,
+      "t": "Wybierz projekt, który możemy zbudować",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Corporation": {
+      "v": 1,
+      "t": "Korporacja",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Corporation_Tip": {
+      "v": 1,
+      "t": "Wybierz korporację, której projekty możemy zbudować",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None": {
+      "v": 1,
+      "t": "Brak (przydatne tylko na mapach wieloosobowych)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None_Tip": {
+      "v": 1,
+      "t": "Na mapach wieloosobowych przydaje się usunięcie domyślnych spawnów",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialFleet": {
+      "v": 1,
+      "t": "Brak specjalnej floty",
+      "s": 0,
+      "d": ""
+    },
+    "GenericFleet": {
+      "v": 1,
+      "t": "Zwykłą (niespecjalną) flotę można dowolnie dostosować",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ReferenceFrameAdjustment": {
+      "v": 1,
+      "t": "Dostosowanie układu odniesienia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MoveAllFleetsAndZones": {
+      "v": 1,
+      "t": "Przesuń wszystkie floty i strefy surowców",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MoveAllFleetsAndZones_Tip": {
+      "v": 1,
+      "t": "Przesuwa wszystkie floty i strefy surowców w nowe miejsce. Kliknij LPM, aby przesunąć, kliknij i przytrzymaj PPM, aby także zmienić obrót.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelMove": {
+      "v": 1,
+      "t": "Anuluj przesuwanie",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelMove_Tip": {
+      "v": 1,
+      "t": "Kliknij, aby anulować",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetReferenceFrame": {
+      "v": 1,
+      "t": "Ustaw układ odniesienia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetReferenceFrame_Tip": {
+      "v": 1,
+      "t": "Kliknij, aby ustawić układ odniesienia (potem kliknij LPM na mapie). Układ odniesienia pozwala łatwo przesuwać wszystkie floty i jednostki scenariusza, a do tego instancja jest wtedy widoczna na niektórych zakładkach edytora mapy, co pomaga nie zepsuć misji zmianami map wysokości. ",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveReferenceFrame": {
+      "v": 1,
+      "t": "Usuń układ odniesienia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveReferenceFrame_Tip": {
+      "v": 2,
+      "t": "Usunięcie układu odniesienia może być wskazane, jeśli twoja kampania obejmuje duże części świata gry",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelSetReferenceFrame": {
+      "v": 1,
+      "t": "Anuluj ustawianie układu odniesienia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelSetReferenceFrame_Tip": {
+      "v": 1,
+      "t": "Kliknij, aby przerwać ustawianie układu odniesienia.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Wsf&": {
+      "v": 1,
+      "t": "WSF&F",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Wsf&_Tip": {
+      "v": 1,
+      "t": "Dowiedz się, jak rozmieszczać floty i jednostki.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_CurrentlyControlling": {
+      "v": 1,
+      "t": "Teraz przesuwasz...",
+      "s": 0,
+      "d": ""
+    },
+    "String_Order": {
+      "v": 1,
+      "t": "Kliknij PPM, aby przesunąć rozkaz ruchu floty",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fleet": {
+      "v": 1,
+      "t": "Kliknij PPM, aby przesunąć flotę",
+      "s": 0,
+      "d": ""
+    },
+    "String_Force": {
+      "v": 1,
+      "t": "Kliknij PPM, aby przesunąć jednostkę",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForceCannotBecauseSpecial": {
+      "v": 1,
+      "t": "Nie można przesuwać jednostek floty specjalnej",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForceMoveFleetBecauseFlagship": {
+      "v": 1,
+      "t": "Kliknij PPM, aby przesunąć jednostkę flagową – przesunie to też całą flotę",
+      "s": 0,
+      "d": ""
+    },
+    "String_FleetConstraint": {
+      "v": 1,
+      "t": "Kliknij PPM i przeciągnij, aby ustawić ograniczenia rozmieszczenia floty",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Errors": {
+      "v": 1,
+      "t": "Błędy",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ForceEditor": {
+      "v": 1,
+      "t": "Edytor jednostki",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TypeOfConstructable_Tip": {
+      "v": 1,
+      "t": "Typ konstrukcji",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Tag": {
+      "v": 1,
+      "t": "Etykieta",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Tag_Tip": {
+      "v": 1,
+      "t": "W misjach fabularnych jednostki z kolejnych misji o tej samej etykiecie automatycznie dostają te same projekty gracza. Jeśli więc wygrasz misję schematem A, a w następnej misji jest pojazd o tej samej etykiecie, gra automatycznie spróbuje przypisać do misji schemat A",
+      "s": 0,
+      "d": ""
+    },
+    "Display_UniqueId": {
+      "v": 1,
+      "t": "Unikalne ID",
+      "s": 0,
+      "d": ""
+    },
+    "Display_UniqueId_Tip": {
+      "v": 1,
+      "t": "Unikalne ID nigdy nie powinno być takie samo dla dwóch jednostek i nigdy nie należy go zmieniać",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveFlagship": {
+      "v": 1,
+      "t": "Odbierz status flagowej",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveFlagship_Tip": {
+      "v": 1,
+      "t": "Ta jednostka przestaje być flagową, a flota zostaje bez jednostki flagowej",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MakeFlagship": {
+      "v": 1,
+      "t": "Ustaw jako flagową",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MakeFlagship_Tip": {
+      "v": 1,
+      "t": "Ustaw tę jednostkę jako flagową",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumFractionalRpCost": {
+      "v": 1,
+      "t": "Min. ułamkowy koszt RP",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumFractionalRpCost_Tip": {
+      "v": 1,
+      "t": "Minimalny koszt RP tej jednostki. Używany w grach wieloosobowych, aby wydatki w całej flocie były mniej więcej równe. Ustaw 0, aby pominąć tę wartość.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisForce": {
+      "v": 1,
+      "t": "Usuń tę jednostkę",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisForce_Tip": {
+      "v": 2,
+      "t": "Trwale usuwa tę jednostkę z floty. Możliwe tylko, jeśli flota nie jest specjalna lub ma nieokreśloną liczbę jednostek",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete": {
+      "v": 1,
+      "t": "Usunąć {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete_Desc": {
+      "v": 1,
+      "t": "Czy na pewno chcesz usunąć {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisForce": {
+      "v": 1,
+      "t": "Pokaż tę jednostkę",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisForce_Tip": {
+      "v": 1,
+      "t": "Przesuwa kamerę na tę jednostkę",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenDesignInfo": {
+      "v": 1,
+      "t": "Otwórz informacje o projekcie jednostki",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenDesignInfo_Tip": {
+      "v": 1,
+      "t": "Przełącza z powrotem na zakładkę specyfikacji frakcji i otwiera ten projekt",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnThisForce": {
+      "v": 1,
+      "t": "Zespawnuj tę jednostkę [30s]",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnThisForce_Tip": {
+      "v": 1,
+      "t": "Spawnuje jednostkę na 30 sekund, aby sprawdzić, jak wygląda jej rozmieszczenie.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FactionSelection": {
+      "v": 1,
+      "t": "Wybór frakcji",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Fleet": {
+      "v": 1,
+      "t": "<color=cyan>[{0}]</color>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FleetSelection": {
+      "v": 1,
+      "t": "Wybór floty",
+      "s": 0,
+      "d": ""
+    },
+    "Object_InPlay": {
+      "v": 1,
+      "t": "{0} + {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewFleet": {
+      "v": 1,
+      "t": "Dodaj nową flotę",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewFleet_Tip": {
+      "v": 1,
+      "t": "Dodaj nową flotę dla frakcji {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_NewFleet": {
+      "v": 1,
+      "t": "Nowa flota",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FleetEditor": {
+      "v": 1,
+      "t": "Edytor floty",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpecialFleet_Tip": {
+      "v": 1,
+      "t": "Rejestracja jako flota specjalna określa, jakie jednostki są we flocie. Jeśli flota specjalna nie ma określonej liczby jednostek, możesz dodawać do niej jednostki. Jeśli nie zarejestrujesz floty jako specjalnej, możesz wybrać dla niej dowolne połączenie jednostek.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Forces_Tip": {
+      "v": 1,
+      "t": "Poniżej znajdziesz listę jednostek floty i przyciski dodawania nowych jednostek (jeśli to możliwe). Wybierz jednostkę, aby otworzyć panel edytora jednostki i ustawić jej położenie (PPM na mapie)",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Flagship": {
+      "v": 1,
+      "t": "<color=cyan>[F]</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoValidDesign": {
+      "v": 1,
+      "t": "Brak prawidłowego projektu",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForce": {
+      "v": 1,
+      "t": "Dodaj jednostkę",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForce_Tip": {
+      "v": 1,
+      "t": "Dodaje jednostkę do floty. Możliwe tylko dla flot „zwykłych”",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForceToSpecialFleet": {
+      "v": 1,
+      "t": "Dodaj jednostkę do floty specjalnej",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForceToSpecialFleet_Tip": {
+      "v": 1,
+      "t": "Dodaje jednostkę do floty. Możliwe tylko, gdy flota specjalna ma ustawione „Użyj tylu jednostek, na ile cię stać”, a nie dokładną liczbę jednostek.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpecialFleetNotFound_Desc": {
+      "v": 1,
+      "t": "Flota ({0}) miała połączenie ze specjalną flotą, ale nie wskazywało ono prawidłowej specjalnej floty. Połączenie zostało usunięte.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MovementOrders_Tip": {
+      "v": 1,
+      "t": "Dodaj rozkazy ruchu dla floty.",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Order_Tip": {
+      "v": 1,
+      "t": "Wybierz ten rozkaz, aby go zmienić",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder": {
+      "v": 1,
+      "t": "Dodaj nowy rozkaz",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder_Tip": {
+      "v": 1,
+      "t": "Dodaje rozkaz dla tej floty. Możesz określić miejsce i cel rozkazu",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpawnTime": {
+      "v": 1,
+      "t": "Czas spawnu",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpawnTime_Tip": {
+      "v": 1,
+      "t": "Czas spawnu floty określa, kiedy flota wejdzie do świata. Przydatne w misjach fabularnych i kampaniach. Nie można przypisać punktu startowego jednostce, która nie spawnuje się w czasie 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FactionHq": {
+      "v": 1,
+      "t": "Kwatera główna frakcji?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawningConstraint": {
+      "v": 1,
+      "t": "Utwórz ograniczenie spawnu",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawningConstraint_Tip": {
+      "v": 1,
+      "t": "Ograniczenia spawnu służą w grach wieloosobowych do tego, by gracze mogli zmienić miejsca spawnu swoich flot przed rozpoczęciem bitwy.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisFleet": {
+      "v": 1,
+      "t": "Pokaż tę flotę",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisFleet_Tip": {
+      "v": 1,
+      "t": "Przesuwa kamerę na tę flotę",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisFleet": {
+      "v": 1,
+      "t": "Usuń tę flotę",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisFleet_Tip": {
+      "v": 2,
+      "t": "Trwale usuwa tę flotę",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete2": {
+      "v": 1,
+      "t": "Usunąć {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete2_Desc": {
+      "v": 1,
+      "t": "Czy na pewno chcesz usunąć {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FortressEditor": {
+      "v": 1,
+      "t": "Edytor fortecy",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IsPrimaryHq": {
+      "v": 1,
+      "t": "Podstawowa kwatera główna?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IsPrimaryHq_Desc": {
+      "v": 1,
+      "t": "Wybierz jedną podstawową kwaterę główną na drużynę – pomoże to strategicznej AI w planowaniu.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewCategoryOfThing": {
+      "v": 1,
+      "t": "Dodaj nową kategorię rzeczy do zbudowania",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewCategoryOfThing_Tip": {
+      "v": 2,
+      "t": "Bez kategorii forteca buduje wszystko (floty specjalne, floty ogólne). Gdy określisz kategorię, będzie budować tylko rzeczy z tej kategorii.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_BuildEditor": {
+      "v": 1,
+      "t": "Edytor rzeczy do zbudowania",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisThing": {
+      "v": 1,
+      "t": "Usuń tę rzecz do zbudowania",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisThing_Tip": {
+      "v": 2,
+      "t": "Trwale usuwa tę kategorię rzeczy do zbudowania",
+      "s": 0,
+      "d": ""
+    },
+    "Area_OrderEditor": {
+      "v": 1,
+      "t": "Edytor rozkazów",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisOrder": {
+      "v": 1,
+      "t": "Usuń ten rozkaz",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisOrder_Tip": {
+      "v": 2,
+      "t": "Trwale usuwa ten rozkaz",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SpawnConstraintEditor": {
+      "v": 1,
+      "t": "Edytor ograniczeń spawnu",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumAltitude": {
+      "v": 1,
+      "t": "Minimalna wysokość",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumAltitude_Tip": {
+      "v": 1,
+      "t": "Ustaw minimalną wysokość, na której można zespawnować tę flotę",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaximumAltitude": {
+      "v": 1,
+      "t": "Maksymalna wysokość",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaximumAltitude_Tip": {
+      "v": 1,
+      "t": "Ustaw maksymalną wysokość, na której można zespawnować tę flotę",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RectangleRotation": {
+      "v": 1,
+      "t": "Obrót prostokąta",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RectangleRotation_Tip": {
+      "v": 1,
+      "t": "Ustaw obrót prostokąta (od -180 do 180)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy": {
+      "v": 1,
+      "t": "Kopiuj",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy_Tip": {
+      "v": 1,
+      "t": "Kopiuje to ograniczenie, aby można je było wkleić gdzie indziej",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste": {
+      "v": 1,
+      "t": "Wklej",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste_Tip": {
+      "v": 1,
+      "t": "Wkleja wcześniej skopiowane ograniczenie w miejsce tego",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SpecialFleet": {
+      "v": 1,
+      "t": "Specjalna flota?",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Forces": {
+      "v": 1,
+      "t": "Jednostki",
+      "s": 0,
+      "d": ""
+    },
+    "Header_MovementOrders": {
+      "v": 1,
+      "t": "Rozkazy ruchu",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Order": {
+      "v": 1,
+      "t": "Rozkaz: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoLimitations": {
+      "v": 1,
+      "t": "Bez ograniczeń",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoLimitations_Tip": {
+      "v": 1,
+      "t": "Bez ograniczeń, gdy steruje nią gracz",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAccess": {
+      "v": 1,
+      "t": "Brak dostępu do jej materiałów ",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAccess_Tip": {
+      "v": 1,
+      "t": "Nie można wymieniać z nią materiałów ani jej zezłomować",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Origin": {
+      "v": 1,
+      "t": "{0}m od punktu początkowego",
+      "s": 0,
+      "d": ""
+    },
+    "ProtectFromDestruct": {
+      "v": 1,
+      "t": "Chroń przed automatycznym zniszczeniem",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition": {
+      "v": 1,
+      "t": "Utrzymać pozycję?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition_Tip": {
+      "v": 1,
+      "t": "AI frakcji trzyma tę flotę tam, gdzie została umieszczona. Tam wydobywa surowce i broni tego miejsca, i nigdy nie jest wysyłana gdzie indziej. Wyłączone: AI używa jej wszędzie, gdzie jest potrzebna.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder_Tip2": {
+      "v": 1,
+      "t": "Dodaje rozkaz ruchu na końcu trasy floty. Kliknij PPM na mapie, aby ustawić, dokąd prowadzi.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MovementOrders_Tip2": {
+      "v": 1,
+      "t": "Po przybyciu flota wykonuje te rozkazy po kolei. Frakcja AI nie rusza jej, dopóki nie wykona wszystkich.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderHoldsAtEnd": {
+      "v": 1,
+      "t": "Ta flota utrzymuje pozycję przy ostatnim rozkazie.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderHowTo": {
+      "v": 1,
+      "t": "Kliknij PPM na mapie, aby ustawić, dokąd ten rozkaz wysyła flotę.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderPatrols": {
+      "v": 1,
+      "t": "Ta flota patroluje trasę swoich rozkazów.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition_Tip2": {
+      "v": 1,
+      "t": "AI frakcji trzyma tę flotę tam, gdzie została umieszczona, albo na końcu jej rozkazów ruchu. Tam zbiera materiały i broni tego miejsca; nigdzie indziej nie jest wysyłana. Wyłączone: AI używa jej wszędzie, gdzie jest potrzebna.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Patrol": {
+      "v": 1,
+      "t": "Patrolować?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Patrol_Tip": {
+      "v": 1,
+      "t": "AI frakcji raz po raz prowadzi tę flotę trasą jej rozkazów ruchu i z powrotem do miejsca, w którym została umieszczona. Flota opuszcza trasę tylko po to, by uzupełnić zapasy lub bronić pobliskiego miejsca.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

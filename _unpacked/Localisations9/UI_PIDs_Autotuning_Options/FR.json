@@ -1,0 +1,89 @@
+{
+  "Items": {
+    "Attribute_TimePerSample": {
+      "v": 1,
+      "t": "Durée par échantillon {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimePerSample_tip": {
+      "v": 1,
+      "t": "Le temps pris pour mesurer l'accélération à chaque étape. Plus il est élevé, plus la mesure est précise, mais si le processus complet dure trop longtemps, tout peut mal tourner...",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Steps": {
+      "v": 1,
+      "t": "Étapes {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Steps_tip": {
+      "v": 1,
+      "t": "Le nombre d'étapes de mesure (entre -1 et 1)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RampingPoint": {
+      "v": 1,
+      "t": "Point de rampe {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RampingPoint_tip": {
+      "v": 1,
+      "t": "Le système de réglage monte progressivement jusqu'à cette valeur, puis redescend jusqu'à moins cette valeur. Pour le roulis, le tangage et le lacet, une valeur de 30 (degrés) convient. Pour l'axe de vol stationnaire, une valeur de 50 (mètres) convient.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ErrorWeighting": {
+      "v": 1,
+      "t": "Pondération de l'erreur {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ErrorWeighting_tip": {
+      "v": 1,
+      "t": "L'outil mesure l'erreur en additionnant le (temps de montée en secondes) et l'(intégrale de l'erreur de position absolue multipliée par ce terme d'erreur). Si le temps de montée doit compter davantage, réglez cette valeur basse. Si la stabilité au repos doit compter davantage, réglez cette valeur haute.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Gain": {
+      "v": 1,
+      "t": "Gain {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Gain_tip": {
+      "v": 1,
+      "t": "Le kP (gain)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DerivativeTime": {
+      "v": 1,
+      "t": "Temps dérivé {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DerivativeTime_tip": {
+      "v": 1,
+      "t": "Le kD (temps dérivé) en secondes",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IntegralTime": {
+      "v": 1,
+      "t": "Temps intégral {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IntegralTime_tip": {
+      "v": 1,
+      "t": "Le kI (temps intégral) en secondes",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

@@ -1,0 +1,41 @@
+{
+  "Items": {
+    "WindowTitle": {
+      "v": 2,
+      "t": "Interfaz de navegación a vela",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle2": {
+      "v": 1,
+      "t": "Navegación a vela",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailingAiSends": {
+      "v": 2,
+      "t": "La IA de navegación a vela envía peticiones al vehículo mediante peticiones de control con nombre. Equipos como los bloques giratorios y los cabrestantes de vela pueden escuchar estas peticiones con nombre. ",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ControlsSailWinches": {
+      "v": 1,
+      "t": "Controla los cabrestantes de vela y los bloques giratorios con velas. Los bloques giratorios deben colocarse mirando hacia la parte delantera del vehículo. Las velas triangulares deben colocarse a lo largo del eje adelante/atrás, y las velas cuadradas a lo largo del eje izquierda/derecha.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailPosition": {
+      "v": 3,
+      "t": "La petición llamada \"sailposition\" vale -1 cuando navegamos con las velas en el lado izquierdo del barco y 1 cuando navegamos con las velas en el lado derecho. 0 significa que estamos ciñendo, es decir, que las velas deben ir cazadas (en línea con el barco). El receptor debe ajustarse a 'Instantáneo' al responder a esta petición. ",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailRoll": {
+      "v": 1,
+      "t": "La petición llamada \"sailroll\" vale 1 cuando el vehículo está nivelado y baja a 0 cuando su alabeo supera los 45 grados. Los cabrestantes de vela pueden escucharla y deben ajustarse a 'Instantáneo'. Al reducir las velas cuando el alabeo es excesivo evitamos que el barco vuelque.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

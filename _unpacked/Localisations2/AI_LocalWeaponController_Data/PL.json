@@ -1,0 +1,173 @@
+{
+  "Items": {
+    "Attribute_AltitudeBracket": {
+      "v": 1,
+      "t": "Zakres wysokości od {0}m do {1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeBracket_tip": {
+      "v": 1,
+      "t": "Minimalna i maksymalna wysokość celów do atakowania.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumSpeed": {
+      "v": 1,
+      "t": "Maks. prędkość celu {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumSpeed_tip": {
+      "v": 1,
+      "t": "Cele szybsze od tej wartości nie są atakowane.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesAboveBlocks": {
+      "v": 1,
+      "t": "Atakuj pojazdy o liczbie bloków powyżej {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesAboveBlocks_tip": {
+      "v": 1,
+      "t": "Cele mniejsze od tej wartości nie są atakowane.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumDetectionError": {
+      "v": 1,
+      "t": "Atakuj pojazdy z błędem wykrycia poniżej {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumDetectionError_tip": {
+      "v": 1,
+      "t": "Cele z większym błędem wykrycia nie są atakowane.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureType": {
+      "v": 1,
+      "t": "Typ sygnatury do filtrowania: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureType_tip": {
+      "v": 1,
+      "t": "Rodzaj wykrywania używany w filtrze sygnatur.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureBracket": {
+      "v": 1,
+      "t": "Zakres sygnatury wykrycia od {0}m do {1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureBracket_tip": {
+      "v": 1,
+      "t": "Minimalna i maksymalna sygnatura wykrycia celów do atakowania.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedToEngageBracket": {
+      "v": 2,
+      "t": "Zakres prędkości celu od {0}m/s do {1}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedToEngageBracket_tip": {
+      "v": 1,
+      "t": "Minimalna i maksymalna prędkość celów do atakowania.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesRangeBlocks": {
+      "v": 1,
+      "t": "Atakuj pojazdy o liczbie bloków od {0} do {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesRangeBlocks_tip": {
+      "v": 1,
+      "t": "Minimalna i maksymalna liczba bloków celów do atakowania.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferUnique": {
+      "v": 1,
+      "t": "Preferuj niezajęte cele.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferUnique_tip": {
+      "v": 1,
+      "t": "Najpierw celuje w cele, których nie namierzają inne lokalne kontrolery uzbrojenia na tej konstrukcji.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTargetAcceleration": {
+      "v": 1,
+      "t": "Uwzględniaj przyspieszenie celu przy celowaniu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTargetAcceleration_tip": {
+      "v": 1,
+      "t": "Bierze wyprzedzenie na cele, które skręcają lub zmieniają prędkość. Może pomóc, jeśli pociski spadają za szybkimi lub kluczącymi celami. Domyślnie wyłączone.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction": {
+      "v": 1,
+      "t": "Przewiduj tor skręcających celów",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction_tip": {
+      "v": 3,
+      "t": "Wymaga opcji „Uwzględniaj przyspieszenie celu”. Prowadzi punkt celowania po łuku, po którym leci skręcający cel, zamiast prosto wzdłuż jego przyspieszenia. Przy czasie lotu pocisku powyżej 5 sekund może celować gorzej niż samo przyspieszenie celu, a nawet gorzej niż przy obu opcjach wyłączonych. Nie działa powyżej 9 sekund. Domyślnie wyłączone.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadUnguidedMissiles": {
+      "v": 1,
+      "t": "Wyprzedzenie dla rakiet niekierowanych",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadUnguidedMissiles_tip": {
+      "v": 1,
+      "t": "Celuje rakietami i torpedami bez głowicy naprowadzającej tam, gdzie będzie cel, uwzględniając ich ciąg, narastanie ciągu, opór i opadanie. Wyrzutnie strzelają tylko wtedy, gdy są skierowane wzdłuż tej trasy, więc nieruchome wyrzutnie czekają, aż pojazd się ustawi. Domyślnie wyłączone.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreTargetAltitude": {
+      "v": 1,
+      "t": "Ignoruj różnicę wysokości przy limitach zasięgu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreTargetAltitude_tip": {
+      "v": 1,
+      "t": "Mierzy limity zasięgu w poziomie, bez względu na to, jak wysoko lub nisko jest cel. Limity wysokości nadal obowiązują. Domyślnie wyłączone.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadGuidedMissiles": {
+      "v": 1,
+      "t": "Wyprzedzenie dla rakiet kierowanych",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadGuidedMissiles_tip": {
+      "v": 2,
+      "t": "Celuje kierowanymi rakietami i torpedami tam, gdzie będzie cel, tak jakby nie miały naprowadzania. Wyrzutnie na wieżach strzelają tylko wtedy, gdy są skierowane wzdłuż tej trasy. Nieruchome wyrzutnie strzelają jak dotąd. Domyślnie wyłączone.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

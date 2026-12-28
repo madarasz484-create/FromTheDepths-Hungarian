@@ -1,0 +1,1835 @@
+{
+  "Items": {
+    "Tip_W": {
+      "v": 1,
+      "t": "캐릭터나 카메라를 전방으로 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_A": {
+      "v": 1,
+      "t": "캐릭터나 카메라를 좌측으로 횡이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_S": {
+      "v": 1,
+      "t": "캐릭터나 카메라를 후방으로 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_D": {
+      "v": 1,
+      "t": "캐릭터나 카메라를 우측으로 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BuildRollLeft": {
+      "v": 1,
+      "t": "블록의 방향을 파란색 축 기준 좌측으로 회전합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BuildRollRight": {
+      "v": 1,
+      "t": "블록의 방향을 파란색 축 기준 우측으로 회전합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Interact": {
+      "v": 1,
+      "t": "블록 편집 또는 설정과 상호작용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BuildRotate": {
+      "v": 1,
+      "t": "키를 누르고 있는 동안 블록 회전을 시작합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SwapBlock": {
+      "v": 1,
+      "t": "현재 선택 블록을 대상 블록의 종류로 변경합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LockRotation": {
+      "v": 1,
+      "t": "선택한 블록의 방향을 카메라 방향과 일치시킵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShrinkBlocks": {
+      "v": 1,
+      "t": "현재 기체의 모든 블록을 제자리에서 축소합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Mirror": {
+      "v": 3,
+      "t": "현재 기체의 빌드 커서 위치에 수직 미러 평면을 배치합니다. 수평 평면은 별도의 키가 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MirrorCentral": {
+      "v": 1,
+      "t": "현재 기체의 중앙에 좌우 미러 평면을 생성합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Fill": {
+      "v": 1,
+      "t": "선택한 블록으로 닫힌 평면의 자동 채우기를 시작합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Freeze": {
+      "v": 1,
+      "t": "기체를 물 밖으로 들어 올리고 공간상 이동을 고정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Replace": {
+      "v": 1,
+      "t": "키를 누르고 있는 동안 블록 교체를 시작합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PreviousVehicle": {
+      "v": 1,
+      "t": "선택 대상을 주 구성체로 되돌립니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NextVehicle": {
+      "v": 2,
+      "t": "다음 서브 오브젝트를 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ForceDisplay": {
+      "v": 1,
+      "t": "물리 벡터 표시를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RenameBlock": {
+      "v": 1,
+      "t": "대상 블록의 이름 변경 UI를 엽니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CopyInBuildMode": {
+      "v": 1,
+      "t": "대상 블록의 설정을 클립보드에 복사합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PasteInBuildMode": {
+      "v": 1,
+      "t": "클립보드의 설정을 대상 블록에 붙여넣습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CutAways": {
+      "v": 1,
+      "t": "현재 기체의 단면 보기 UI를 엽니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_DetectionView": {
+      "v": 1,
+      "t": "피탐지 보기를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToggleSpecialBuildingView": {
+      "v": 1,
+      "t": "특수 빌드 보기를 차례로 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Undo": {
+      "v": 2,
+      "t": "이전 빌드 동작을 되돌립니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Redo": {
+      "v": 2,
+      "t": "되돌린 빌드 동작을 다시 실행합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_EraseBlockGroup": {
+      "v": 1,
+      "t": "선택한 블록과 같은 연결 블록 그룹의 모든 블록을 제거합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToggleRepair": {
+      "v": 1,
+      "t": "캐릭터의 수리 촉수를 켜거나 끕니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PreviousWeapon": {
+      "v": 2,
+      "t": "무장 선택기를 아래로 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NextWeapon": {
+      "v": 2,
+      "t": "무장 선택기를 위로 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Jump": {
+      "v": 1,
+      "t": "캐릭터나 카메라를 위로 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Down": {
+      "v": 1,
+      "t": "캐릭터나 카메라를 아래로 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ChangeCamera": {
+      "v": 1,
+      "t": "자유 카메라 이동을 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ProjectileFollowCamera": {
+      "v": 1,
+      "t": "발사된 투사체 추적 카메라를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ToggleCharactersSurfaceLatching": {
+      "v": 1,
+      "t": "캐릭터의 표면 고정을 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BuildMode": {
+      "v": 1,
+      "t": "가장 가까운 기체의 빌드 모드를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CycleResourceGive": {
+      "v": 1,
+      "t": "플레이어의 팀 저장소에서 주변 기체로 자재를 공급할지 전환합니다. 기체별 자재 체계를 사용하는 경우, 이 버튼으로 팀 저장소의 자재를 플레이어 주변 기체에 공급할지 전환할 수 있습니다. 팀 저장소에는 자재가 무한하지만 기체의 자재는 고갈될 수 있는 디자이너 모드에서 특히 유용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FireVehicleOne": {
+      "v": 1,
+      "t": "선택한 기체 무장을 발사합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ItemPrimary": {
+      "v": 1,
+      "t": "선택한 아이템의 주 동작을 실행합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ItemSecondary": {
+      "v": 1,
+      "t": "선택한 아이템의 보조 동작을 실행합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FocusCamera": {
+      "v": 1,
+      "t": "초점 카메라 거리를 유지하면서 보고 있는 대상에 카메라 초점을 맞춥니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FocusCameraAndAdjustDistance": {
+      "v": 1,
+      "t": "보고 있는 대상에 카메라 초점을 맞추고, 초점 카메라 거리를 대상까지의 거리로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToggleBuildStyle": {
+      "v": 1,
+      "t": "빌드 스타일을 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToggleResourceView": {
+      "v": 1,
+      "t": "자원 및 보급 그룹 UI를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_EnemySpawnUi": {
+      "v": 1,
+      "t": "적 스폰 장치 UI를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ProfilingUi": {
+      "v": 1,
+      "t": "프로파일러 UI를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MapUi": {
+      "v": 1,
+      "t": "맵 UI를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ForceFleetUi": {
+      "v": 1,
+      "t": "기체 유닛 및 함대 UI를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AiControlUi": {
+      "v": 1,
+      "t": "AI 제어 UI를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CharacterSheetUi": {
+      "v": 1,
+      "t": "캐릭터 시트 UI를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_VehicleInfoUi": {
+      "v": 2,
+      "t": "기체 정보 UI를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_InventoryUi": {
+      "v": 1,
+      "t": "빌드 인벤토리 UI를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Benchmarker": {
+      "v": 1,
+      "t": "벤치마크를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PauseGame": {
+      "v": 1,
+      "t": "게임을 일시 정지하거나 재개합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Screenshot": {
+      "v": 1,
+      "t": "게임 내 스크린샷을 촬영합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SpeedUpCamera": {
+      "v": 1,
+      "t": "키를 누르고 있는 동안 카메라 속도를 높입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NextSong": {
+      "v": 1,
+      "t": "다음 곡을 재생합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SlowDownTime": {
+      "v": 1,
+      "t": "게임 속도를 최소 x0.1까지 낮춥니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SpeedUpTime": {
+      "v": 1,
+      "t": "게임 속도를 최대 x1.0까지 높입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AllowLookInUi": {
+      "v": 1,
+      "t": "UI가 열려 있을 때 카메라를 일시적으로 제어할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShowMouseAndExtendedOptions": {
+      "v": 1,
+      "t": "UI가 열려 있지 않아도 마우스를 표시하고, 상호작용 가능한 추가 HUD 정보를 표시합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PermaBuild": {
+      "v": 1,
+      "t": "사용 가능한 모든 위치에 새 블록을 배치하거나 채워진 모든 위치의 기존 블록을 제거하는 모드를 활성화합니다. 정교한 부품 주변의 빈 공간을 채우거나 기체 일부를 지울 때 유용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CaptureBuildGuideStage": {
+      "v": 1,
+      "t": "직접 빌드 가이드를 만들 때 사용합니다. 기체를 제작하는 동안 이 키를 누르면 현재 기체 상태를 빌드 가이드의 단계로 기록하고 설명 추가를 요청합니다. 완료 후 모딩 인터페이스에서 새 빌드 가이드를 만들거나 기존 가이드를 선택한 뒤, 캡처한 가이드를 삽입하는 버튼을 누르세요. 작동 방식에 문제가 없다면 해당 가이드를 저장하세요. 이 기능은 주로 개발자와 콘텐츠 제작자를 위한 것입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ForceGarbageCollector": {
+      "v": 1,
+      "t": ".NET 가비지 컬렉터를 강제로 실행합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ClearDevConsole": {
+      "v": 1,
+      "t": "개발자 전용 기능입니다. 다음 예외가 발생할 때까지 개발자 콘솔을 지우고 숨깁니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToggleDevConsole": {
+      "v": 1,
+      "t": "개발자 전용 기능입니다. 이 키를 다시 누를 때까지 개발자 콘솔을 자동으로 숨깁니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PrefabMode": {
+      "v": 1,
+      "t": "프리펩 캡처를 시작하며, 필요한 경우 기존 프리펩을 불러올 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SubobjectMode": {
+      "v": 1,
+      "t": "서브오브젝트를 저장하고 불러옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_InGame": {
+      "v": 1,
+      "t": "게임 내",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Screenshot": {
+      "v": 1,
+      "t": "스크린샷",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PauseGame": {
+      "v": 1,
+      "t": "일시 정지",
+      "s": 0,
+      "d": ""
+    },
+    "Name_SlowDownTime": {
+      "v": 1,
+      "t": "게임 속도 감소",
+      "s": 0,
+      "d": ""
+    },
+    "Name_SpeedUpTime": {
+      "v": 1,
+      "t": "게임 속도 증가",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleResourceView": {
+      "v": 1,
+      "t": "자원 보기",
+      "s": 0,
+      "d": ""
+    },
+    "Name_EnemySpawnUi": {
+      "v": 1,
+      "t": "적 스폰 장치",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ProfilingUi": {
+      "v": 1,
+      "t": "프로파일러",
+      "s": 0,
+      "d": ""
+    },
+    "Name_MapUi": {
+      "v": 1,
+      "t": "맵",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ForceFleetUi": {
+      "v": 1,
+      "t": "함대 표시",
+      "s": 0,
+      "d": ""
+    },
+    "Name_AiControlUi": {
+      "v": 1,
+      "t": "AI 목록",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CharacterSheetUi": {
+      "v": 1,
+      "t": "캐릭터 시트",
+      "s": 0,
+      "d": ""
+    },
+    "Name_VehicleInfoUi": {
+      "v": 1,
+      "t": "기체 정보",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_Camera": {
+      "v": 1,
+      "t": "카메라",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ChangeCamera": {
+      "v": 1,
+      "t": "카메라",
+      "s": 0,
+      "d": ""
+    },
+    "Name_W": {
+      "v": 1,
+      "t": "앞으로",
+      "s": 0,
+      "d": ""
+    },
+    "Name_A": {
+      "v": 1,
+      "t": "좌측",
+      "s": 0,
+      "d": ""
+    },
+    "Name_S": {
+      "v": 1,
+      "t": "뒤로",
+      "s": 0,
+      "d": ""
+    },
+    "Name_D": {
+      "v": 1,
+      "t": "우측",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Jump": {
+      "v": 1,
+      "t": "위로",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Down": {
+      "v": 1,
+      "t": "아래로",
+      "s": 0,
+      "d": ""
+    },
+    "Name_SpeedUpCamera": {
+      "v": 1,
+      "t": "카메라 가속",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ProjectileFollowCamera": {
+      "v": 1,
+      "t": "투사체 추적",
+      "s": 0,
+      "d": ""
+    },
+    "Name_FocusCamera": {
+      "v": 1,
+      "t": "카메라 초점 맞추기",
+      "s": 0,
+      "d": ""
+    },
+    "Name_FocusCameraAndAdjustDistance": {
+      "v": 1,
+      "t": "카메라 초점 및 거리 조정",
+      "s": 0,
+      "d": ""
+    },
+    "Name_HeadTorch": {
+      "v": 1,
+      "t": "헤드램프",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HeadTorch": {
+      "v": 1,
+      "t": "헤드램프를 켜거나 끕니다.",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_Actions": {
+      "v": 1,
+      "t": "동작",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Interact": {
+      "v": 1,
+      "t": "주요 상호작용",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ItemPrimary": {
+      "v": 1,
+      "t": "주 동작",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ItemSecondary": {
+      "v": 1,
+      "t": "보조 동작",
+      "s": 0,
+      "d": ""
+    },
+    "Name_FireVehicleOne": {
+      "v": 1,
+      "t": "발사",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PreviousWeapon": {
+      "v": 1,
+      "t": "이전 무장",
+      "s": 0,
+      "d": ""
+    },
+    "Name_NextWeapon": {
+      "v": 1,
+      "t": "다음 무장",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_Build": {
+      "v": 1,
+      "t": "빌드",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BuildMode": {
+      "v": 1,
+      "t": "빌드 모드",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleBuildStyle": {
+      "v": 1,
+      "t": "빌드 스타일",
+      "s": 0,
+      "d": ""
+    },
+    "Name_InventoryUi": {
+      "v": 1,
+      "t": "빌드 인벤토리",
+      "s": 0,
+      "d": ""
+    },
+    "Name_DetectionView": {
+      "v": 1,
+      "t": "피탐지 보기",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PrefabMode": {
+      "v": 1,
+      "t": "프리펩 모드",
+      "s": 0,
+      "d": ""
+    },
+    "Name_SubobjectMode": {
+      "v": 1,
+      "t": "서브오브젝트 모드",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BuildRotate": {
+      "v": 1,
+      "t": "블록 회전",
+      "s": 0,
+      "d": ""
+    },
+    "Name_LockRotation": {
+      "v": 1,
+      "t": "블록 정렬",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BuildRollLeft": {
+      "v": 1,
+      "t": "블록 좌측 롤",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BuildRollRight": {
+      "v": 1,
+      "t": "블록 우측 롤",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ShrinkBlocks": {
+      "v": 1,
+      "t": "블록 축소",
+      "s": 0,
+      "d": ""
+    },
+    "Name_RenameBlock": {
+      "v": 1,
+      "t": "블록 이름 변경",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CopyInBuildMode": {
+      "v": 1,
+      "t": "복사",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PasteInBuildMode": {
+      "v": 1,
+      "t": "붙여넣기",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleSpecialBuildingView": {
+      "v": 1,
+      "t": "특수 빌드 보기",
+      "s": 0,
+      "d": ""
+    },
+    "Name_SwapBlock": {
+      "v": 1,
+      "t": "블록 피커",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Mirror": {
+      "v": 1,
+      "t": "미러",
+      "s": 0,
+      "d": ""
+    },
+    "Name_MirrorCentral": {
+      "v": 1,
+      "t": "중앙 미러",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Fill": {
+      "v": 1,
+      "t": "채우기",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Freeze": {
+      "v": 1,
+      "t": "기체 고정",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Replace": {
+      "v": 1,
+      "t": "교체",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Undo": {
+      "v": 1,
+      "t": "되돌리기",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Redo": {
+      "v": 1,
+      "t": "다시 실행",
+      "s": 0,
+      "d": ""
+    },
+    "Name_EraseBlockGroup": {
+      "v": 1,
+      "t": "그룹 제거",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PermaBuild": {
+      "v": 1,
+      "t": "연속 배치",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PreviousVehicle": {
+      "v": 1,
+      "t": "주 구성체로 돌아가기",
+      "s": 0,
+      "d": ""
+    },
+    "Name_NextVehicle": {
+      "v": 1,
+      "t": "다음 서브 오브젝트",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ForceDisplay": {
+      "v": 1,
+      "t": "물리 표시",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CutAways": {
+      "v": 1,
+      "t": "단면 보기",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_Avatar": {
+      "v": 1,
+      "t": "캐릭터",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleCharactersSurfaceLatching": {
+      "v": 1,
+      "t": "발 고정",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleRepair": {
+      "v": 1,
+      "t": "수리 촉수 켜기/끄기",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CycleResourceGive": {
+      "v": 1,
+      "t": "자재 공급 전환",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_UI": {
+      "v": 1,
+      "t": "사용자 인터페이스",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PreviousTab": {
+      "v": 1,
+      "t": "이전 탭",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PreviousTab": {
+      "v": 2,
+      "t": "UI의 이전 탭으로 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_NextTab": {
+      "v": 1,
+      "t": "다음 탭",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NextTab": {
+      "v": 2,
+      "t": "UI의 다음 탭으로 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_AllowLookInUi": {
+      "v": 1,
+      "t": "UI에서 카메라 이동",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ShowMouseAndExtendedOptions": {
+      "v": 1,
+      "t": "확장 옵션",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_Misc": {
+      "v": 1,
+      "t": "기타",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CaptureBuildGuideStage": {
+      "v": 1,
+      "t": "빌드 가이드 기록",
+      "s": 0,
+      "d": ""
+    },
+    "Name_NextSong": {
+      "v": 1,
+      "t": "다음 곡",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Benchmarker": {
+      "v": 1,
+      "t": "벤치마크",
+      "s": 0,
+      "d": ""
+    },
+    "Name_FeedbackUi": {
+      "v": 2,
+      "t": "로그 열기",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FeedbackUi": {
+      "v": 2,
+      "t": "로그를 엽니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ForceGarbageCollector": {
+      "v": 1,
+      "t": "가비지 컬렉션",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleDevConsole": {
+      "v": 1,
+      "t": "개발 콘솔",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ClearDevConsole": {
+      "v": 1,
+      "t": "개발 콘솔 지우기",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ConnectionRuleMode": {
+      "v": 1,
+      "t": "연결 규칙 비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ConnectionRuleMode": {
+      "v": 1,
+      "t": "빌드 모드에서 자유 빌드를 허용합니다. 빌드 모드를 종료할 때 모든 부품이 연결되어 있는지 확인하세요. 연결되지 않은 부품은 떨어집니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_DisableAnnotations": {
+      "v": 1,
+      "t": "주석 비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_DisableAnnotations": {
+      "v": 1,
+      "t": "현재 보고 있는 주석을 비활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PlaceDecoration": {
+      "v": 1,
+      "t": "대상 블록에 데코레이션 배치",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PlaceDecoration": {
+      "v": 1,
+      "t": "데코레이션은 미믹과 비슷하지만 물리 블록이 아니며, 일반 블록에 연결됩니다. 이 때문에 대부분의 경우 데코레이션이 미믹보다 적합합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_Developer": {
+      "v": 1,
+      "t": "개발자 및 번역가",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CampaignMissionView": {
+      "v": 1,
+      "t": "캠페인 미션 보기",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CampaignMissionView": {
+      "v": 1,
+      "t": "캠페인에서 미션 보기를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CampaignDiplomacyView": {
+      "v": 1,
+      "t": "캠페인 외교 보기",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CampaignDiplomacyView": {
+      "v": 1,
+      "t": "캠페인에서 외교 보기를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_MultiplayerConnectionInfo": {
+      "v": 1,
+      "t": "멀티플레이어 연결 정보",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MultiplayerConnectionInfo": {
+      "v": 1,
+      "t": "멀티플레이어 연결 정보를 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ChangeMultiplayerChatMode": {
+      "v": 1,
+      "t": "멀티플레이어 채팅 모드 변경",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ChangeMultiplayerChatMode": {
+      "v": 1,
+      "t": "전체 채팅과 팀 채팅을 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_HudOn": {
+      "v": 1,
+      "t": "HUD 켜고 끄기",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HudOn": {
+      "v": 1,
+      "t": "HUD를 숨기면 화면을 깔끔하게 촬영할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraPitchUp": {
+      "v": 1,
+      "t": "카메라 위로 기울이기",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraPitchUp": {
+      "v": 1,
+      "t": "카메라를 위로 돌립니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraPitchDown": {
+      "v": 1,
+      "t": "카메라 아래로 기울이기",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraPitchDown": {
+      "v": 1,
+      "t": "카메라를 아래로 돌립니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraYawLeft": {
+      "v": 1,
+      "t": "카메라 좌측 요",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraYawLeft": {
+      "v": 1,
+      "t": "카메라를 좌측으로 돌립니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraYawRight": {
+      "v": 1,
+      "t": "카메라 우측 요",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraYawRight": {
+      "v": 1,
+      "t": "카메라를 우측으로 돌립니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ZoomIn": {
+      "v": 1,
+      "t": "확대",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ZoomIn": {
+      "v": 1,
+      "t": "입력값이 활성화될 때마다 카메라 시야각(FOV)을 줄이거나 초점 지점으로 카메라를 가까이 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ZoomOut": {
+      "v": 1,
+      "t": "축소",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ZoomOut": {
+      "v": 1,
+      "t": "입력값이 활성화될 때마다 카메라 시야각(FOV)을 늘리거나 초점 지점에서 카메라를 멀리 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ZoomIn2": {
+      "v": 1,
+      "t": "길게 눌러 확대",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ZoomIn2": {
+      "v": 1,
+      "t": "카메라 시야각(FOV)을 줄이거나 초점 지점으로 카메라를 가까이 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ZoomOut2": {
+      "v": 1,
+      "t": "길게 눌러 축소",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ZoomOut2": {
+      "v": 1,
+      "t": "카메라 시야각(FOV)을 늘리거나 초점 지점에서 카메라를 멀리 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleCameraSmoothing": {
+      "v": 1,
+      "t": "카메라 움직임 보정 전환",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToggleCameraSmoothing": {
+      "v": 1,
+      "t": "빌드 카메라 모드를 제외한 카메라 모드에서 카메라 움직임 보정을 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PrimaryAction": {
+      "v": 1,
+      "t": "주 동작",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PrimaryAction": {
+      "v": 1,
+      "t": "상황에 따라 주 동작을 실행합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Place": {
+      "v": 1,
+      "t": "데코레이션으로 배치",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Place": {
+      "v": 1,
+      "t": "현재 아이템의 메시, 위치, 회전, 색상으로 가장 가까운 블록에 데코레이션을 배치합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_IncrementSliderValue": {
+      "v": 1,
+      "t": "슬라이더 값 증가",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_IncrementSliderValue": {
+      "v": 1,
+      "t": "커서가 슬라이더 위에 있을 때 미리 지정된 값만큼 슬라이더 값을 증가시킵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_DecrementSliderValue": {
+      "v": 1,
+      "t": "슬라이더 값 감소",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_DecrementSliderValue": {
+      "v": 1,
+      "t": "커서가 슬라이더 위에 있을 때는 미리 정의된 값만큼 그 값을 줄입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Toolbar": {
+      "v": 1,
+      "t": "툴바 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Toolbar": {
+      "v": 1,
+      "t": "툴바 위치 {0}을 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_SynchLocalisationTool": {
+      "v": 1,
+      "t": "현지화 도구 동기화",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SynchLocalisationTool": {
+      "v": 1,
+      "t": "현재 보고 있는 텍스트에 초점을 맞춘 현지화 도구 탭을 엽니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Swap": {
+      "v": 1,
+      "t": "영어로 전환/복원",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Swap": {
+      "v": 1,
+      "t": "게임 표시 언어를 영어로 전환하거나 원래 언어로 되돌립니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_MiscToolsUI": {
+      "v": 1,
+      "t": "빌드 도구",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MiscToolsUI": {
+      "v": 1,
+      "t": "빌드 도구 UI를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleRecording": {
+      "v": 1,
+      "t": "동영상 녹화 전환",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToggleRecording": {
+      "v": 1,
+      "t": "동영상 폴더에 영상 녹화를 시작하거나 중지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraFollowPrev": {
+      "v": 2,
+      "t": "이전 기체 제어",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraFollowPrev": {
+      "v": 2,
+      "t": "이전 아군 기체를 제어합니다. 원하는 기체를 좌클릭해도 됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraCycleMode": {
+      "v": 1,
+      "t": "카메라 모드 전환",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraCycleMode": {
+      "v": 2,
+      "t": "자유, 기체, 아바타 카메라 간 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraFollowNext": {
+      "v": 2,
+      "t": "다음 기체 제어",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraFollowNext": {
+      "v": 2,
+      "t": "다음 아군 기체를 제어합니다. 원하는 기체를 좌측 클릭해도 됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraLookAtPrev": {
+      "v": 1,
+      "t": "이전 기체 주시",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraLookAtPrev": {
+      "v": 1,
+      "t": "카메라가 이전 기체를 계속 바라보도록 추적 대상으로 지정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraClearTarget": {
+      "v": 2,
+      "t": "카메라 대상 지정/해제",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraClearTarget": {
+      "v": 2,
+      "t": "기체를 카메라 대상으로 지정하거나 기존 대상을 해제합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraLookAtNext": {
+      "v": 1,
+      "t": "다음 기체 주시",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraLookAtNext": {
+      "v": 1,
+      "t": "카메라가 다음 기체를 계속 바라보도록 추적 대상으로 지정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraPositionPrev": {
+      "v": 1,
+      "t": "이전 카메라 위치로 이동",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraPositionPrev": {
+      "v": 1,
+      "t": "카메라를 기체에 저장된 이전 카메라 위치로 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraAddRemovePosition": {
+      "v": 2,
+      "t": "카메라 위치 편집",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraAddRemovePosition": {
+      "v": 2,
+      "t": "카메라 위치를 설정, 추가, 제거합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraPositionNext": {
+      "v": 1,
+      "t": "다음 카메라 위치로 이동",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraPositionNext": {
+      "v": 1,
+      "t": "카메라를 기체에 저장된 다음 카메라 위치로 이동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraToggleConstructControl": {
+      "v": 1,
+      "t": "기체/카메라 제어 전환",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraToggleConstructControl": {
+      "v": 2,
+      "t": "WASD 입력으로 카메라와 기체 중 어느 쪽을 제어할지 전환합니다. \"동시 모드\"에는 적용되지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraFireMode": {
+      "v": 1,
+      "t": "무장 제어 모드 전환",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraFireMode": {
+      "v": 2,
+      "t": "무장 제어를 켜거나 끕니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraReset": {
+      "v": 1,
+      "t": "카메라 초기화",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraReset": {
+      "v": 2,
+      "t": "자유 카메라 모드로 돌아갑니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraToggleControls": {
+      "v": 1,
+      "t": "카메라 조작 표시/숨기기",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraToggleControls": {
+      "v": 1,
+      "t": "HUD의 카메라 조작 표시를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_AvatarSpawnDestroy": {
+      "v": 1,
+      "t": "아바타 스폰/제거",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AvatarSpawnDestroy": {
+      "v": 1,
+      "t": "가장 가까운 블록에 아바타를 스폰하거나, 이미 존재하면 제거합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot1": {
+      "v": 1,
+      "t": "무장 슬롯 1",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot1": {
+      "v": 1,
+      "t": "무장 슬롯 1을 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot2": {
+      "v": 1,
+      "t": "무장 슬롯 2",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot2": {
+      "v": 1,
+      "t": "무장 슬롯 2를 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot3": {
+      "v": 1,
+      "t": "무장 슬롯 3",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot3": {
+      "v": 1,
+      "t": "무장 슬롯 3을 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot4": {
+      "v": 1,
+      "t": "무장 슬롯 4",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot4": {
+      "v": 1,
+      "t": "무장 슬롯 4를 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot5": {
+      "v": 1,
+      "t": "무장 슬롯 5",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot5": {
+      "v": 1,
+      "t": "무장 슬롯 5를 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot6": {
+      "v": 1,
+      "t": "무장 슬롯 6",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot6": {
+      "v": 1,
+      "t": "무장 슬롯 6을 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot7": {
+      "v": 1,
+      "t": "무장 슬롯 7",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot7": {
+      "v": 1,
+      "t": "무장 슬롯 7을 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot8": {
+      "v": 1,
+      "t": "무장 슬롯 8",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot8": {
+      "v": 1,
+      "t": "무장 슬롯 8을 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot9": {
+      "v": 1,
+      "t": "무장 슬롯 9",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot9": {
+      "v": 1,
+      "t": "무장 슬롯 9를 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlotAll": {
+      "v": 1,
+      "t": "모든 무장 선택",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlotAll": {
+      "v": 1,
+      "t": "모든 무장을 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlotNone": {
+      "v": 1,
+      "t": "모든 무장 선택 해제",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlotNone": {
+      "v": 1,
+      "t": "모든 무장 선택을 해제합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraPositionWrite": {
+      "v": 1,
+      "t": "저장된 카메라 위치 갱신",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Name_CameraPositionWrite": {
+      "v": 2,
+      "t": "저장된 카메라 위치를 현재 카메라 위치로 갱신합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_AllowLookOutOfUi": {
+      "v": 1,
+      "t": "UI 밖에서 카메라 이동",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AllowLookOutOfUi": {
+      "v": 1,
+      "t": "UI가 열려 있지 않을 때 카메라를 일시적으로 제어할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ThirdPersonCamera": {
+      "v": 1,
+      "t": "3인칭 카메라",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ThirdPersonCamera": {
+      "v": 1,
+      "t": "3인칭 카메라를 켜거나 끕니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraConstructMode": {
+      "v": 1,
+      "t": "기체 카메라 모드",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraConstructMode": {
+      "v": 1,
+      "t": "기체 카메라 모드로 바로 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CycleActiveController": {
+      "v": 1,
+      "t": "활성 제어기 전환",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CycleActiveController": {
+      "v": 1,
+      "t": "활성 제어기를 차례로 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToolMode": {
+      "v": 1,
+      "t": "도구 모드",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToolMode": {
+      "v": 1,
+      "t": "도구 사용을 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_AltScroll": {
+      "v": 1,
+      "t": "무장 슬롯 스크롤",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AltScroll": {
+      "v": 1,
+      "t": "이 입력을 누르고 있으면 스크롤 조작이 쌍안경 줌 대신 무장 슬롯에 적용됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PinInteractionTip": {
+      "v": 1,
+      "t": "블록 툴팁 고정",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PinInteractionTip": {
+      "v": 1,
+      "t": "현재 표시 중인 블록의 툴팁을 고정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_MirrorCentralHorizontal": {
+      "v": 1,
+      "t": "중앙 수평 미러",
+      "s": 0,
+      "d": ""
+    },
+    "Name_MirrorHorizontal": {
+      "v": 1,
+      "t": "수평 미러",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MirrorCentralHorizontal": {
+      "v": 2,
+      "t": "현재 기체의 중앙을 지나는 수평 미러 평면을 생성합니다(상하 대칭).",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MirrorHorizontal": {
+      "v": 2,
+      "t": "빌드 커서 위치에 수평 미러 평면을 배치합니다. 수직 미러와 함께 쓰면 네 구역을 한 번에 빌드합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_Breadboard": {
+      "v": 1,
+      "t": "브레드보드",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardDelete": {
+      "v": 1,
+      "t": "삭제",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardNextAnchor": {
+      "v": 1,
+      "t": "다음 앵커",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardUndo": {
+      "v": 1,
+      "t": "되돌리기",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardRedo": {
+      "v": 1,
+      "t": "다시 실행",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardSelectAll": {
+      "v": 1,
+      "t": "모두 선택",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardSelectInView": {
+      "v": 1,
+      "t": "화면 내 선택",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardCopy": {
+      "v": 1,
+      "t": "복사",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardPaste": {
+      "v": 1,
+      "t": "붙여넣기",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardPlacePrinter": {
+      "v": 1,
+      "t": "표시기 배치",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardPlaceAnchor": {
+      "v": 1,
+      "t": "앵커 배치",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardPlaceComment": {
+      "v": 1,
+      "t": "주석 배치",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardPlaceMaths": {
+      "v": 1,
+      "t": "수식 평가기 배치",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardHelpLabels": {
+      "v": 1,
+      "t": "도움말 라벨",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardDelete": {
+      "v": 1,
+      "t": "선택한 구성 요소나 선택한 핀의 연결을 삭제합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardNextAnchor": {
+      "v": 1,
+      "t": "화면을 다음 앵커로 옮깁니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardUndo": {
+      "v": 1,
+      "t": "브레드보드의 마지막 변경을 되돌립니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardRedo": {
+      "v": 1,
+      "t": "되돌린 마지막 변경을 다시 실행합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardSelectAll": {
+      "v": 1,
+      "t": "브레드보드의 모든 구성 요소를 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardSelectInView": {
+      "v": 1,
+      "t": "화면에 보이는 구성 요소를 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardCopy": {
+      "v": 1,
+      "t": "선택한 구성 요소를 복사합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardPaste": {
+      "v": 1,
+      "t": "복사한 구성 요소를 마우스 위치에 붙여넣습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardPlacePrinter": {
+      "v": 1,
+      "t": "마우스 위치에 표시기 구성 요소를 배치합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardPlaceAnchor": {
+      "v": 1,
+      "t": "마우스 위치에 앵커를 배치합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardPlaceComment": {
+      "v": 1,
+      "t": "마우스 위치에 주석을 배치합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardPlaceMaths": {
+      "v": 1,
+      "t": "마우스 위치에 수식 평가기를 배치합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardHelpLabels": {
+      "v": 1,
+      "t": "브레드보드 조작 목록을 표시하거나 숨깁니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_StepFrameForward": {
+      "v": 1,
+      "t": "한 프레임 진행",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StepFrameForward": {
+      "v": 1,
+      "t": "일시 정지 중에 게임을 한 프레임 진행합니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

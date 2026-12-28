@@ -1,0 +1,581 @@
+{
+  "Items": {
+    "Attribute_DesiredGauge": {
+      "v": 1,
+      "t": "Calibre désiré {0} mm",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DesiredGauge_tip": {
+      "v": 1,
+      "t": "Le calibre que vous voulez. Utilisez ça pour limiter le canon à un calibre spécifique, plus petit que ce qu'il peut théoriquement accepter.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyUsed": {
+      "v": 1,
+      "t": "{0}% d'énergie utilisée pour augmenter la précision",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DontFireUntil": {
+      "v": 1,
+      "t": "Ne pas tirer tant que la batterie n'est pas remplie à {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DontFireUntil_tip": {
+      "v": 1,
+      "t": "Le canon ne tirera pas tant que la batterie ne sera pas remplie à au moins ce niveau.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reserve": {
+      "v": 1,
+      "t": "Réserve d'énergie inutilisable {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reserve_tip": {
+      "v": 1,
+      "t": "Le pourcentage d'énergie du véhicule qui ne sera jamais utilisé par ce railgun",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxEnergy": {
+      "v": 1,
+      "t": "Énergie maximum utilisée par tir : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxEnergy_tip": {
+      "v": 1,
+      "t": "Utilise tant d'énergie à chaque tir, ou le maximum possible pour la munition chargée (le plus petit des deux)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireWhenPartiallyCharged_tip": {
+      "v": 1,
+      "t": "Quand décoché, le canon ne tirera que s'il a fini de se charger en énergie.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanMagnetsSpin_tip": {
+      "v": 2,
+      "t": "Permettre la rotation visuelle des aimants du railgun",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsSpin": {
+      "v": 1,
+      "t": "Activer la rotation des canons",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsSpin_tip": {
+      "v": 2,
+      "t": "Permet la rotation visuelle des canons",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "Élévation au repos de {0} degrés",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "Réglez l'élévation au repos du canon, en degrés",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM": {
+      "v": 1,
+      "t": "Cadence de tir maximale de {0} par minute",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM_tip": {
+      "v": 1,
+      "t": "Réglez la cadence de tir maximale par minute. Ça affecte aussi la vitesse de rotation des canons quand leurs rotation à été activée.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BarrelSpacing": {
+      "v": 1,
+      "t": "Espacement entre les canons {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BarrelSpacing_tip": {
+      "v": 1,
+      "t": "Vous pouvez réduire l'espacement entre les canons pour un APS multi-canon en réduisant ce nombre. Réglé sur 0, ils seront aussi proches les uns des autres que possible, réglé sur 0.5m, ils seront aussi éloignés que possible. Pour le reste, essayez par vous-même !",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ForceGauge": {
+      "v": 1,
+      "t": "Force un calibre désiré",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ForceGauge_tip": {
+      "v": 1,
+      "t": "Toujours utiliser le calibre désiré réglé sur le curseur. Ne vide pas les râteliers et ne tire pas s'il n'y a pas assez d'extensions de calibre.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoIntakeAssigned": {
+      "v": 1,
+      "t": "Un distributeur de munitions n'a pas été assigné",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoShellLoaded": {
+      "v": 2,
+      "t": "Aucun projectile n'est chargé",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Slot": {
+      "v": 1,
+      "t": "Emplacement d'arme : <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoShellLoaded": {
+      "v": 1,
+      "t": "<!PAS DE PROJECTILE CHARGÉ!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellsAvailable": {
+      "v": 1,
+      "t": "Projectiles disponibles : <<{0}/{1}>> (<<{2}>> matériaux)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellSpeed_Rails": {
+      "v": 1,
+      "t": "Vitesse du projectile : <<{0}m/s>> (incluant <<{1}m/s>> venant de l'assistance électromagnétique)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellSpeed": {
+      "v": 1,
+      "t": "Vitesse du projectile : <<{0}m/s>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Inaccuracy": {
+      "v": 1,
+      "t": "<<{0}{1}>> provenant du recul",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Inaccuracy_Multibarrel": {
+      "v": 1,
+      "t": "<<{0}{1}>> causé par le multi-canon",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Extra_Inaccuracy_Existing": {
+      "v": 1,
+      "t": "{0}, {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Extra_Inacccuracy_New": {
+      "v": 1,
+      "t": " ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FinalAccuracy": {
+      "v": 1,
+      "t": "Imprécision : <<{0}{1}>>{2}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_InaccuracyAfterTracer": {
+      "v": 1,
+      "t": "Imprécision après un traceur : <<{0}%>> (<<-{1}°>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CannonUsingMaxComponents": {
+      "v": 2,
+      "t": "Le canon utilise {0} composants",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RecoilDisplay": {
+      "v": 1,
+      "t": "Recul : <<{0}>> ({1}/s). Absorption : <<{2}>>/{3} ({4}/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CantFireOverMaxGauge": {
+      "v": 1,
+      "t": "<!Ne peut pas tirer, calibre maximal avec {0} canons: {1}mm!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetGauge": {
+      "v": 1,
+      "t": "Calibre désiré : <<{0}mm>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NotEnoughGaugeIncreases": {
+      "v": 2,
+      "t": "<!Il n'y a pas assez d'extensions de calibre, ne peut pas tirer!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetGauge_NonForced": {
+      "v": 2,
+      "t": "Calibre désiré : <<{0}mm>> (<<{1}/{2}>> extensions de calibre disponibles)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Gauge": {
+      "v": 2,
+      "t": "Calibre : <<{0}mm>> (<<{1}>> extensions de calibre disponibles)",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Le composant principal d'un APS",
+      "s": 0,
+      "d": ""
+    },
+    "Stats_SustainedFirepower": {
+      "v": 1,
+      "t": " (continu : <<{0}>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Stats_SustainedAmmo": {
+      "v": 1,
+      "t": " (continu : <<{0}/s>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedFirepower": {
+      "v": 1,
+      "t": "Puissance de feu : <<{0}>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellPower": {
+      "v": 1,
+      "t": "Puissance du projectile : <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedAmmo": {
+      "v": 2,
+      "t": "Consommation de matériaux : <<{0}/s>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedROF": {
+      "v": 1,
+      "t": "Cadence de tir: <<{0} coups/min>> ({1}s/tir)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AutoloaderLimit": {
+      "v": 1,
+      "t": "Limite des chargeurs: {0} coups/min",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_IntakeLimit": {
+      "v": 1,
+      "t": "Limite des distributeurs: {0} coups/min",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CoolingLimit": {
+      "v": 1,
+      "t": "Limite du refroidissement: {0} coups/min (+{1} coups/min par module)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BarrelCooldown": {
+      "v": 3,
+      "t": "\nRefroidissement du canon : {0}s ({1} modules)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MultibarrelMultiplier": {
+      "v": 3,
+      "t": "\nMulti-canon : {0}X multiplicateur du temps de refroidissement",
+      "s": 0,
+      "d": ""
+    },
+    "BarrelCount": {
+      "v": 1,
+      "t": "Nombre de canons {0}",
+      "s": 0,
+      "d": ""
+    },
+    "BarrelCount_tip": {
+      "v": 1,
+      "t": "Le nombre de canons",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChargerOverclock": {
+      "v": 1,
+      "t": "Surcharge des chargeurs {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ArcType_tip": {
+      "v": 1,
+      "t": "Le type de visée",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ArcType": {
+      "v": 1,
+      "t": "Type de visée",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Elevation_Value": {
+      "v": 2,
+      "t": "Élévation entre <<{0}{1}>> et <<{2}{3}>>",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Azimuth_Value": {
+      "v": 2,
+      "t": "Azimut entre <<{0}{1}>> et <<{2}{3}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireWhenPartiallyCharged": {
+      "v": 1,
+      "t": "Autoriser le railgun à tirer quand il n'est pas chargé entièrement",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Overclocking": {
+      "v": 1,
+      "t": "Surcharger durant {0} secondes",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RailDisplay": {
+      "v": 1,
+      "t": "Force électromagnétique utilisée : <<{0}>> ({1}/s). Capacité : <<{2}>>/{3} ({4}/s)",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 2,
+      "t": "Chambre du canon APS",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanMagnetsSpin": {
+      "v": 1,
+      "t": "Activer la rotation des aimants du railgun",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyUsed_tip": {
+      "v": 1,
+      "t": "Le pourcentage d'énergie utilisé pour améliorer la précision du canon. Cette énergie ne sera pas utilisée pour améliorer la vitesse du projectile. Les modules de charges à railgun permettent d'obtenir un plus grand bonus via ce pourcentage.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughMaterialToReload": {
+      "v": 1,
+      "t": "Pas assez de matériaux pour recharger",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughEnergyToReload": {
+      "v": 1,
+      "t": "Pas assez d'énergie pour recharger",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Overclocking_tip": {
+      "v": 1,
+      "t": "La durée de surcharge permet de tirer avant que le canon n'est fini de refroidir. Tirer ainsi fait que le tir sera moins précis et que le recul sera plus puissant.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChargerOverclock_tip": {
+      "v": 1,
+      "t": "Surcharge votre railgun. Multiplie le nombre effectif d'aimants et de chargeurs électromagnétiques par ce nombre - mais multiplie aussi la quantité d'énergie consommé par ce nombre. Mettre un grand nombre rendra le railgun inefficace en terme de consommation énergétique mais permetra de limiter le nombre de composants pour une puissance équivalente. Il y a un nombre limite à partir duquel les performances se dégraderont.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsRetract": {
+      "v": 2,
+      "t": "Désactiver le recul des canons",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsRetract_tip": {
+      "v": 1,
+      "t": "Empêche les canons de reculer lors du tir",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClearClips": {
+      "v": 1,
+      "t": "Commande de vidage de tous les râteliers",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClearClips_tip": {
+      "v": 1,
+      "t": "Toute entrée différente de 0 déclenche cette action",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "Azimut au repos {0} degrés",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "Définit l'angle d'azimut de repos de l'arme, en degrés",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_InvertSpinDirection": {
+      "v": 1,
+      "t": "Inverser le sens de rotation",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_InvertSpinDirection_tip": {
+      "v": 1,
+      "t": "Inverse le sens de rotation des canons",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_RotationIsOdd": {
+      "v": 1,
+      "t": "La chambre et le mantlet sont placés avec des orientations différentes",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth": {
+      "v": 1,
+      "t": "Profondeur de peau de simplification : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth_tip": {
+      "v": 1,
+      "t": "0 = désactivé. 1 simplifie tous les blocs intérieurs (seule la couche la plus extérieure reste détaillée). Des valeurs plus élevées gardent plus de couches intérieures détaillées. Réduit le nombre de sommets des grands systèmes APS.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName_v2": {
+      "v": 1,
+      "t": "Chambre APS",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AutoloaderKeptUp": {
+      "v": 1,
+      "t": "Cadence tenue avec le rechargement par bande : {0} coups/min",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers": {
+      "v": 1,
+      "t": "Masquer l'intérieur, garder les couches extérieures : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers_tip": {
+      "v": 1,
+      "t": "0 = désactivé. 1 masque les blocs à l'intérieur du canon avancé et ne garde que sa couche extérieure. 2 garde deux couches, et ainsi de suite. Les blocs masqués fonctionnent toujours. Les grands canons avancés sont ainsi plus rapides à afficher.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowRailgunElectricity": {
+      "v": 1,
+      "t": "Afficher l'électricité du railgun",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowRailgunElectricity_tip": {
+      "v": 1,
+      "t": "Affiche la lueur électrique le long des aimants du railgun pendant leur charge. Désactivez-la si elle recouvre vos décorations.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RecoilPush": {
+      "v": 1,
+      "t": "Poussée du recul sur le véhicule: <<{0}%>>. Les obus rapides et la charge que le canon ne peut pas brûler poussent moins.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId": {
+      "v": 1,
+      "t": "ID du décorateur de munitions",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId_tip": {
+      "v": 1,
+      "t": "Habille les projectiles de ce canon avec les décorations d'un bloc décorateur de munitions",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail": {
+      "v": 1,
+      "t": "Traînée des projectiles",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail_tip": {
+      "v": 1,
+      "t": "Désactivez pour tirer les projectiles sans traînée",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength": {
+      "v": 1,
+      "t": "Longueur de la traînée {0}x",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength_tip": {
+      "v": 1,
+      "t": "Longueur de la traînée derrière chaque projectile. 1 correspond à la longueur normale. La longueur propre au traceur, réglée dans le Module de personnalisation, s'applique toujours",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM2": {
+      "v": 1,
+      "t": "Cadence de tir maximale de {0} par minute",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM2_tip": {
+      "v": 1,
+      "t": "Réglez la cadence de tir maximale par minute.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

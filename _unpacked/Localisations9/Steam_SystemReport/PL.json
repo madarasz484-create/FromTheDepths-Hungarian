@@ -1,0 +1,113 @@
+{
+  "Items": {
+    "Check_AtCap": {
+      "v": 2,
+      "t": "{0} osiąga limit mocy skrzyni przekładniowej: {1} (3 × zgromadzona energia). Więcej części wału podnosi ten limit. Więcej tłoków utrzymuje wał na pełnych obrotach.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_AtCapAfterOthers": {
+      "v": 2,
+      "t": "{0} oddaje skrzyni przekładniowej to, co zostaje, gdy jego przekładnie, śruby, wiertła i generatory pobiorą {2} na sekundę. Limit to {1} (3 × zgromadzona energia). Więcej części wału lub więcej tłoków go podnosi.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_BeltSuspended": {
+      "v": 1,
+      "t": "{0}: koła pasowe zdjęte z pasa: {1}, bo maksymalne obroty wałów się różnią. Pas wróci sam, gdy znów będą równe.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Belted": {
+      "v": 1,
+      "t": "{0} jest połączony pasem z: {1}. Muszą mieć te same maksymalne obroty. Dopóki limit obrotów skrzyni przekładniowej, przełożenie lub współczynnik silnika sprawia, że się różnią, pas jest zdjęty.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Friction": {
+      "v": 2,
+      "t": "{0} traci na tarcie {1} na sekundę, {2}% tego, co dostaje. Tarcie zależy od prędkości wału, a pełny wał obraca się z maksymalną prędkością, nawet gdy nic nie pobiera mocy. Niższy limit obrotów skrzyni przekładniowej zmniejsza tarcie proporcjonalnie, a zgromadzoną energię i limit mocy – proporcjonalnie do kwadratu.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Idle": {
+      "v": 2,
+      "t": "{0}: kotły bezczynne: {1}. Ciśnienie jest pełne i nic nie pobiera pary.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_NoBoiler": {
+      "v": 1,
+      "t": "Brak kotła: nic nie wytwarza pary. Kocioł potrzebuje kontrolera pary i rury do tłoków lub turbin.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_OneRequest": {
+      "v": 2,
+      "t": "{0}: śruby (szt.: {1}) mają jedną prędkość. Wał przyjmuje największe żądanie, teraz {2}% (zgłasza je: {3}). Sterowanie różnicowe wymaga osobnego wału dla każdej śruby.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_OpenFaces": {
+      "v": 1,
+      "t": "{0} – otwarte ściany rur: {1}. Ucieka {2} pary na sekundę, nawet gdy nic nie pracuje.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_PropOnGearbox": {
+      "v": 2,
+      "t": "{0}: śruby (szt.: {1}) są na wale skrzyni przekładniowej, więc zawsze pracują do przodu z pełną prędkością wału, a ich sterowanie nic nie robi. Umieść je za przekładnią, aby nimi sterować.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_TransmissionRate": {
+      "v": 2,
+      "t": "{0}: przekładnia przekazuje {1} z możliwych {2} na sekundę, więc jej śruby i wiertła nie mogą przyspieszać szybciej. Większa przekładnia przekazuje więcej.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Venting": {
+      "v": 1,
+      "t": "{0} wypuszcza {1}% wchodzącej pary. Tłoki drugiego stopnia na wylotach zamieniłyby część tej pary na pracę.",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_Gearbox": {
+      "v": 1,
+      "t": "skrzynia przekładniowa",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_Motor": {
+      "v": 1,
+      "t": "silnik",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_None": {
+      "v": 1,
+      "t": "brak regulatora",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_Transmission": {
+      "v": 1,
+      "t": "przekładnia",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Network": {
+      "v": 1,
+      "t": "Sieć {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Shaft": {
+      "v": 1,
+      "t": "Wał {0}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

@@ -1,0 +1,167 @@
+{
+  "Items": {
+    "Attribute_UseVelocity": {
+      "v": 1,
+      "t": "Använd hastighetsvektor i stället för framåt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseVelocity_tip": {
+      "v": 2,
+      "t": "Ska vi manövrera utifrån farkostens hastighetsvektor i stället för framåtvektorn? Det kan ofta hindra ett flygplan från att falla i vattnet. Träder bara i kraft över 10m/s.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WanderDistance": {
+      "v": 1,
+      "t": "Vandringsavstånd {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WanderDistance_tip": {
+      "v": 2,
+      "t": "När vi är utanför strid och i viloläge runt en avklarad vägpunkt, hur långt ska vi vandra från den (eller cirkla runt den, för Flygplan 2.0) innan vi vänder för att sikta på den igen? Det är bra att ställa det högt för flygplan så att de inte spiralar i all oändlighet.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrderCompleteDistance": {
+      "v": 1,
+      "t": "Avstånd för slutförd order {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrderCompleteDistance_tip": {
+      "v": 1,
+      "t": "Avståndet mellan oss och vägpunkten då vi anser att den är nådd och går vidare till nästa",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch": {
+      "v": 2,
+      "t": "Max tippning för höjdkontroll: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch_tip": {
+      "v": 1,
+      "t": "Hur mycket tippning som får användas för att styra höjden",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnsAboveAngle": {
+      "v": 2,
+      "t": "Krängda svängar över vinkel: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnsAboveAngle_tip": {
+      "v": 1,
+      "t": "Använd krängda svängar när svängen är skarpare än den här vinkeln",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRoll": {
+      "v": 2,
+      "t": "Max roll för krängda svängar: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRoll_tip": {
+      "v": 1,
+      "t": "Den största roll som används vid krängda svängar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Forward/BackwardsMovement": {
+      "v": 3,
+      "t": "Max tippning för rörelse framåt/bakåt: +/-{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Forward/BackwardsMovement_tip": {
+      "v": 2,
+      "t": "Största tippning som hjälper rörelse framåt/bakåt. Vid rörelse bakåt används motsatt tippning.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Left/RightMovement": {
+      "v": 3,
+      "t": "Roll för rörelse vänster/höger: +/-{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Left/RightMovement_tip": {
+      "v": 1,
+      "t": "Största roll som hjälper rörelse i sidled",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnGradualRollIncrease": {
+      "v": 2,
+      "t": "Gradvis ökad roll i krängd sväng över: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnGradualRollIncrease_tip": {
+      "v": 1,
+      "t": "Rollvinkeln i en krängd sväng går från 0° vid minimivinkeln till max vid minimivinkeln plus den här vinkeln",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchType": {
+      "v": 2,
+      "t": "Tippningstyp {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollControlModuleNotUsed": {
+      "v": 1,
+      "t": "Rollmodulen används inte",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchControlModuleNotUsed": {
+      "v": 1,
+      "t": "Tippningsmodulen används inte",
+      "s": 0,
+      "d": ""
+    },
+    "String_YawControlModuleNotUsed": {
+      "v": 1,
+      "t": "Girmodulen används inte",
+      "s": 0,
+      "d": ""
+    },
+    "String_Forward/BackControlModuleNotUsed": {
+      "v": 1,
+      "t": "Modulen för framåt/bakåt används inte",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeControlModuleNotUsed": {
+      "v": 1,
+      "t": "Sidledsmodulen används inte",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverControlModuleNotUsed": {
+      "v": 1,
+      "t": "Svävningsmodulen används inte",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnorePitchLock": {
+      "v": 1,
+      "t": "Ignorera beteendets tippningskrav",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnorePitchLock_tip": {
+      "v": 1,
+      "t": "Vissa beteenden försöker tvinga oss att tippa till en viss vinkel. Slå på det här för att ignorera de orderna. Det kan vara användbart för helikoptrar som måste tippa för att förflytta sig.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

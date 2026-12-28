@@ -1,0 +1,221 @@
+{
+  "Items": {
+    "Attribute_FriendlyVehicle": {
+      "v": 1,
+      "t": "Vehículo aliado (ID)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FriendlyVehicle_tip": {
+      "v": 1,
+      "t": "Información sobre un vehículo aliado seleccionado por índice en la lista de vehículos aliados.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TargetUniqueID": {
+      "v": 1,
+      "t": "Índice objetivo: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TargetUniqueID_tip": {
+      "v": 1,
+      "t": "Índice del vehículo aliado que se selecciona (0=1.º, 1=2.º, etc.)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter": {
+      "v": 1,
+      "t": "Filtro de nombre",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter_tip": {
+      "v": 1,
+      "t": "Filtra los vehículos aliados por nombre de plano (usa ~ o ! para invertir)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Emite información sobre un vehículo aliado seleccionado por índice (0=1.º, 1=2.º, 2=3.º, etc.). Selecciónalo en el desplegable o conecta la entrada de índice.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_FriendlyVehicle": {
+      "v": 1,
+      "t": "Aliado (ID)\nÍndice:{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueIDInput": {
+      "v": 1,
+      "t": "Entrada de índice de vehículo (0=1.º, 1=2.º, etc. Tiene prioridad sobre el control deslizante y el desplegable)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly": {
+      "v": 1,
+      "t": "Hay vehículo aliado (0/1)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance": {
+      "v": 1,
+      "t": "Distancia al aliado (m)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude": {
+      "v": 1,
+      "t": "Altitud del aliado (m)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed": {
+      "v": 1,
+      "t": "Velocidad del aliado (m/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position": {
+      "v": 1,
+      "t": "Posición del aliado (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity": {
+      "v": 1,
+      "t": "Vector velocidad del aliado (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing": {
+      "v": 1,
+      "t": "Ángulo de rumbo al aliado (grados)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID": {
+      "v": 1,
+      "t": "UniqueID del vehículo aliado",
+      "s": 0,
+      "d": ""
+    },
+    "Return_BlueprintName": {
+      "v": 1,
+      "t": "Nombre del plano del aliado (texto)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoFriendly": {
+      "v": 1,
+      "t": "Sin aliado: N/D",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter": {
+      "v": 1,
+      "t": "Filtro de nombre de vehículo",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter_Tip": {
+      "v": 1,
+      "t": "Filtra por nombre de plano (coincidencia parcial). Usa ~ o ! para excluir.",
+      "s": 0,
+      "d": ""
+    },
+    "Dropdown_NoVehicles": {
+      "v": 1,
+      "t": "No se han encontrado vehículos aliados",
+      "s": 0,
+      "d": ""
+    },
+    "Dropdown_NoVehicles_Tip": {
+      "v": 1,
+      "t": "Ningún vehículo aliado coincide con el filtro",
+      "s": 0,
+      "d": ""
+    },
+    "Dropdown_NotInGame": {
+      "v": 1,
+      "t": "Fuera de la partida: no hay vehículos disponibles",
+      "s": 0,
+      "d": ""
+    },
+    "Dropdown_NotInGame_Tip": {
+      "v": 1,
+      "t": "El desplegable se rellenará durante la partida",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly2": {
+      "v": 1,
+      "t": "Hay aliado: Sí",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance2": {
+      "v": 1,
+      "t": "Distancia: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude2": {
+      "v": 1,
+      "t": "Altitud: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed2": {
+      "v": 1,
+      "t": "Velocidad: {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position2": {
+      "v": 1,
+      "t": "Posición: ({0:F0}, {1:F0}, {2:F0})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity2": {
+      "v": 1,
+      "t": "Vector velocidad: ({0:F1}, {1:F1}, {2:F1})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing2": {
+      "v": 1,
+      "t": "Rumbo: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID2": {
+      "v": 1,
+      "t": "UniqueID: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Blueprint2": {
+      "v": 1,
+      "t": "Plano: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ID": {
+      "v": 1,
+      "t": "[{0}] {1} (ID: {2})",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ID_Tip": {
+      "v": 1,
+      "t": "Seleccionar 0 {0}: {1}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "Attribute_AltitudeAboveLand": {
+      "v": 1,
+      "t": "Altitude mín. acima da terra {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveLand_tip": {
+      "v": 2,
+      "t": "O mínimo limita quão baixo podemos ir sobre a terra.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater": {
+      "v": 1,
+      "t": "Altitude mín. acima da água {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater_tip": {
+      "v": 2,
+      "t": "O mínimo limita quão baixo podemos ir sobre a água. Um valor negativo permite viajar debaixo d'água.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max": {
+      "v": 1,
+      "t": "Altitude máx. {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max_tip": {
+      "v": 1,
+      "t": "Altitude máxima acima do nível do mar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired": {
+      "v": 1,
+      "t": "{0}m de profundidade de água necessária",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired_tip": {
+      "v": 1,
+      "t": "Se você definir isto como negativo, poderá subir na costa (-2 = costa com altura de 2m)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired": {
+      "v": 1,
+      "t": "{0}m de altura de terra necessária",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired_tip": {
+      "v": 1,
+      "t": "A altura de terra necessária. Se você definir isto como -2, poderá traçar rotas por água com 2 metros de profundidade.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse": {
+      "v": 1,
+      "t": "Permitir ré",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse_tip": {
+      "v": 1,
+      "t": "Desmarque esta caixa se o seu veículo não puder dar ré.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding": {
+      "v": 1,
+      "t": "Permitir rotas contra o vento",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding_tip": {
+      "v": 1,
+      "t": "Barcos a vela muitas vezes não conseguem navegar contra o vento. Desmarque esta caixa se o seu veículo depender muito de velas.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle": {
+      "v": 1,
+      "t": "Raio de curva {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle_tip": {
+      "v": 3,
+      "t": "O menor círculo em que este veículo consegue realmente fazer a curva. O cálculo de rota planeja as rotas em torno disso.\n\nDefinir um valor menor não fará o veículo virar mais rápido. Ele apenas recebe rotas com curvas que não consegue fazer, e isso geralmente aparece como um aviso <<fora de controle>>. Se um navio grande continuar recebendo esse aviso, tente aumentar este valor primeiro. Movimento de navio e Movimento terrestre mostram o círculo em que o veículo realmente fez a curva.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime": {
+      "v": 1,
+      "t": "Tempo de previsão da altura do terreno {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime_tip": {
+      "v": 1,
+      "t": "O tempo usado para estimar a altura futura do terreno. Por exemplo, se você definir isto como 2 segundos, ele sondará a altura do terreno sob o veículo 2 segundos no futuro e usará isso para ajustar a altitude do ponto de rota e evitar bater no terreno.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimited": {
+      "v": 1,
+      "t": "Os pontos de rota têm a altitude <<limitada a {0}m>>. Em seguida, são ajustados para ficar <<pelo menos {1}m acima da terra>> e, por fim, ajustados para ficar <<{2}m {3} do nível das ondas>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Above": {
+      "v": 1,
+      "t": "acima",
+      "s": 0,
+      "d": ""
+    },
+    "String_Below": {
+      "v": 1,
+      "t": "abaixo",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConverted": {
+      "v": 1,
+      "t": "<<Os pontos de rota são convertidos para a altura do oceano/terreno devido ao cálculo de rota na superfície>>. Depois, os pontos de rota têm a altitude <<limitada a {0}m>>. Em seguida, são ajustados para ficar <<pelo menos {1}m acima da terra>> e, por fim, ajustados para ficar <<{2}m {3} do nível das ondas>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TurningCircle": {
+      "v": 1,
+      "t": "O veículo tem um raio de curva de {0} metros. Ele usará uma grade de rotas de {1}m, o que equivale a um passo de {2} elementos na grade de resolução total.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLand": {
+      "v": 1,
+      "t": "O tanque ficará em terra com altura acima da água maior que {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLandAndShallowWater": {
+      "v": 1,
+      "t": "O tanque pode se deslocar em terra <<e em água com no máximo {0}m de profundidade>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_StayOnWater": {
+      "v": 1,
+      "t": "O navio ficará na água com profundidade maior que {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ShipStayOnWaterAndShallowLand": {
+      "v": 1,
+      "t": "O navio ficará na água <<e em terra com no máximo {0}m de profundidade>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_xzAdjustedSea": {
+      "v": 1,
+      "t": "Prevenção de colisão (marcação)",
+      "s": 0,
+      "d": ""
+    },
+    "String_seaSurfacePathfinding": {
+      "v": 1,
+      "t": "Rotas na superfície do mar",
+      "s": 0,
+      "d": ""
+    },
+    "String_colissionAdjusted": {
+      "v": 1,
+      "t": "Prevenção de colisão (vertical)",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedSea": {
+      "v": 1,
+      "t": "Ajuste de alt.",
+      "s": 0,
+      "d": ""
+    },
+    "String_xZAdjustedLand": {
+      "v": 1,
+      "t": "Prevenção de colisão (marcação)",
+      "s": 0,
+      "d": ""
+    },
+    "String_landSurfacePathfinding": {
+      "v": 1,
+      "t": "Rotas na superfície terrestre",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAdjustedLand": {
+      "v": 1,
+      "t": "Prevenção de colisão (vertical)",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedLand": {
+      "v": 1,
+      "t": "Ajuste de alt.",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAvoidanceXz": {
+      "v": 1,
+      "t": "Prevenção de colisão (marcação)",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin": {
+      "v": 1,
+      "t": "Ponto de rota trazido para até {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin2": {
+      "v": 1,
+      "t": "Ponto de rota trazido para até {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "String_caVertical": {
+      "v": 1,
+      "t": "Prevenção de colisão (vertical)",
+      "s": 0,
+      "d": ""
+    },
+    "String_caAltAdj": {
+      "v": 1,
+      "t": "Ajuste de alt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Tempo de antecipação alt. {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Colisões previstas dentro deste tempo acionarão rotinas de evasão por mudança de altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Tempo de antecipação marcação {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Colisões previstas dentro deste tempo acionarão rotinas de evasão por mudança de marcação",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel": {
+      "v": 1,
+      "t": "Medir a partir do nível médio do mar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel_tip": {
+      "v": 2,
+      "t": "A altitude mín. acima da água é medida a partir do nível médio do mar em vez das ondas sob o veículo, para que as ondas não deixem o controlador de pairar instável ao voar baixo e rápido. Defina o mínimo alto o bastante para passar acima das ondas. Ligado por padrão.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimitedMeanSea": {
+      "v": 1,
+      "t": "Os pontos de rota têm a altitude <<limitada a {0}m>>. Em seguida, são ajustados para ficar <<pelo menos {1}m acima da terra>> e, por fim, ajustados para ficar <<{2}m {3} do nível médio do mar>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConvertedMeanSea": {
+      "v": 1,
+      "t": "<<Os pontos de rota são convertidos para a altura do oceano/terreno devido ao cálculo de rota na superfície>>. Depois, os pontos de rota têm a altitude <<limitada a {0}m>>. Em seguida, são ajustados para ficar <<pelo menos {1}m acima da terra>> e, por fim, ajustados para ficar <<{2}m {3} do nível médio do mar>>.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

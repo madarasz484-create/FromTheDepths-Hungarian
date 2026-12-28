@@ -1,0 +1,539 @@
+{
+  "Items": {
+    "DropDown_None": {
+      "v": 1,
+      "t": "なし",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Summary": {
+      "v": 1,
+      "t": "概要",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DiplomaticVictory": {
+      "v": 1,
+      "t": "外交的勝利",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllTerritory": {
+      "v": 1,
+      "t": "全ての領域を喪失",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Delete": {
+      "v": 1,
+      "t": "削除",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None_Tip": {
+      "v": 1,
+      "t": "目標なし - この条件は何もしない",
+      "s": 0,
+      "d": ""
+    },
+    "String_OneLiner": {
+      "v": 1,
+      "t": "{0}%",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Pass": {
+      "v": 1,
+      "t": "合格",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Pass_Tip": {
+      "v": 1,
+      "t": "この条件が満たされたとき、選択された勢力は勝利する。また、これが部分的条件の場合、勝利に一歩近づくことになる",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Fail": {
+      "v": 1,
+      "t": "不合格",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Fail_Tip": {
+      "v": 2,
+      "t": "この条件が満たされたとき、選択された勢力は敗北する。また、これが部分的条件の場合、敗北に一歩近づくことになる",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDead": {
+      "v": 1,
+      "t": "プレイヤーが一人でも死亡している",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDead_Tip": {
+      "v": 1,
+      "t": "プレイヤーが一人死亡すると、この条件が満たされる",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ElapsedTime": {
+      "v": 1,
+      "t": "経過時間",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ElapsedTime_Tip": {
+      "v": 1,
+      "t": "ゲームの時間がこの値を超えると、条件が満たされる",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthBelow": {
+      "v": 1,
+      "t": "部隊の体力がX以下",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthBelow_Tip": {
+      "v": 1,
+      "t": "指定された部隊の体力がXより少ない場合、条件が満たされる",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoHeartStone": {
+      "v": 1,
+      "t": "ハートストーンなし",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoHeartStone_Tip": {
+      "v": 1,
+      "t": "選択された部隊のハートストーンがなくなると、条件が満たされる",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceCaptured": {
+      "v": 1,
+      "t": "部隊が捕獲された",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceCaptured_Tip": {
+      "v": 1,
+      "t": "選択された部隊が特定のチームに捕獲されると、条件が満たされる",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_MarkerReached": {
+      "v": 1,
+      "t": "マーカー到達",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_MarkerReached_Tip": {
+      "v": 1,
+      "t": "マーカーに到達すると、条件が満たされる。どのチームがマーカーに到達してイベントをトリガーするかは設定できる",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_EnginePowerExceeds": {
+      "v": 1,
+      "t": "エンジン出力が 以上",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_EnginePowerExceeds_Tip": {
+      "v": 1,
+      "t": "選択された部隊のエンジン出力がカスタム値を超えると、条件は満たされる",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AirPumpVolume": {
+      "v": 1,
+      "t": "エアポンプの体積",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AirPumpVolume_Tip": {
+      "v": 1,
+      "t": "選択された部隊が指定の体積以上の空気をポンプすると、条件は満たされる",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LaserEnergy": {
+      "v": 1,
+      "t": "レーザーエネルギー",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LaserEnergy_Tip": {
+      "v": 1,
+      "t": "すべてのCWとパルスレーザーの総合エネルギーは を超える必要がある…",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthAbove": {
+      "v": 1,
+      "t": "部隊の体力をX以上",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthAbove_Tip": {
+      "v": 1,
+      "t": "指定された部隊の体力がX以上になると、条件が満たされる",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GroupCondition": {
+      "v": 1,
+      "t": "関連グループ条件なし",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected": {
+      "v": 1,
+      "t": "選択された部隊はない",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected_Tip": {
+      "v": 1,
+      "t": "この目標を達成するためには、部隊を選択する必要があります。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionName": {
+      "v": 1,
+      "t": "{0} {1} {2}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionName_Tip": {
+      "v": 1,
+      "t": "ID: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Area_HeaderEditor": {
+      "v": 1,
+      "t": "ヘッダーエディター",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ConditionIsMet": {
+      "v": 1,
+      "t": "条件が満たされると、結果は...（合格または不合格）",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ConditionIsMet_Tip": {
+      "v": 1,
+      "t": "条件を満たすことは合格か不合格のどちらになるかを指定する",
+      "s": 0,
+      "d": ""
+    },
+    "Header_FollowingFaction": {
+      "v": 1,
+      "t": "以下の勢力に対しては…",
+      "s": 0,
+      "d": ""
+    },
+    "Header_FollowingFaction_Tip": {
+      "v": 1,
+      "t": "この勝利または敗北の条件はどの勢力に当てはまる？",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LinerDescriptionOf": {
+      "v": 1,
+      "t": "条件の一行説明",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LinerDescriptionOf_Tip": {
+      "v": 1,
+      "t": "条件に付ける簡単で覚えやすい名前。インスタンスが実行中の時にF1のGUIで表示される",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Pass/FailDescription": {
+      "v": 1,
+      "t": "合格 / 不合格の説明（報告会で表示される）",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SettingsEditor": {
+      "v": 1,
+      "t": "設定エディター",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold": {
+      "v": 1,
+      "t": "部隊体力条件の閾値",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold_Tip": {
+      "v": 1,
+      "t": "部隊の体力がこのパーセント以下になると、条件は満たされる。一般的に、0.5くらいはビークルが使用不可能になる目安として適切",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ElapsedTimeRequirement": {
+      "v": 1,
+      "t": "経過時間要件（秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ElapsedTimeRequirement_Tip": {
+      "v": 1,
+      "t": "この秒数が経過したときに条件が満たされる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PumpedVolumeRequired": {
+      "v": 1,
+      "t": "必要なポンプ体積 [立方メートル]",
+      "s": 0,
+      "d": ""
+    },
+    "option_PumpedVolumeRequired_Tip": {
+      "v": 1,
+      "t": "この体積の立方メートルがエアポンプで送られると、条件が満たされる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EnginePowerRequired": {
+      "v": 1,
+      "t": "必要なエンジン出力[100％使用時に]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EnginePowerRequired_Tip": {
+      "v": 1,
+      "t": "このエンジン出力をビークルが生み出せるようになると、条件は満たされる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LaserPowerRequired": {
+      "v": 1,
+      "t": "必要なレーザーエネルギー",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LaserPowerRequired_Tip": {
+      "v": 1,
+      "t": "レーザーコアのブロックがこのCW量とパルスエネルギー量（その合計はこの閾値を超える必要がある）を蓄積すると、条件は満たされる",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold2": {
+      "v": 1,
+      "t": "部隊体力条件の閾値",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold2_Tip": {
+      "v": 1,
+      "t": "部隊の体力がこのパーセント以上になると、条件が満たされる",
+      "s": 0,
+      "d": ""
+    },
+    "Area_HeaderEditor2": {
+      "v": 1,
+      "t": "ヘッダーエディター",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected_Tip": {
+      "v": 2,
+      "t": "この完全条件を永久に削除する",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected2_Tip": {
+      "v": 2,
+      "t": "このグループ条件を永久に削除する",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelectedPartialCondition": {
+      "v": 1,
+      "t": "選択された部分的条件を削除",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelectedPartialCondition_Tip": {
+      "v": 2,
+      "t": "この部分的条件を永久に削除する",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Full": {
+      "v": 1,
+      "t": "完全",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFullCondition": {
+      "v": 1,
+      "t": "完全条件を追加",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFullCondition_Tip": {
+      "v": 1,
+      "t": "完全条件は、単一のイベントに基づいて、チームの勝利または敗北を決定する。勝利/敗北が複数のイベントに依存する場合、グループ条件と部分条件を利用する",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Group": {
+      "v": 1,
+      "t": "グループ",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewGroupCondition": {
+      "v": 1,
+      "t": "グループ条件を追加",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewGroupCondition_Tip": {
+      "v": 1,
+      "t": "グループ条件は、関連する部分的条件がすべて満たされているかを確認し、ゲームの勝利/敗北をトリガーする。単一のイベントに基づいてゲームの勝利/敗北をトリガーしたい場合は、完全条件を使用する",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Partial": {
+      "v": 1,
+      "t": "部分的",
+      "s": 0,
+      "d": ""
+    },
+    "String_BrokenLink": {
+      "v": 1,
+      "t": "グループIDへのリンクが切れている：",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPartialCondition": {
+      "v": 1,
+      "t": "部分的条件を追加",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPartialCondition_Tip": {
+      "v": 1,
+      "t": "部分的条件はグループ条件にリンクし、複数の条件の組み合わせがゲームの勝利/敗北をトリガーできるようにする",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PushThisCondition": {
+      "v": 1,
+      "t": "この条件をリストの一番上に押し上げる！",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PushThisCondition_Tip": {
+      "v": 1,
+      "t": "順番が肝心",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected": {
+      "v": 1,
+      "t": "選択された（{0}）を削除",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected2": {
+      "v": 1,
+      "t": "選択された（{0}）を削除",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadFaction": {
+      "v": 1,
+      "t": "勢力エリアの全プレイヤーが死亡している",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadFaction_Tip": {
+      "v": 1,
+      "t": "特定の勢力の全プレイヤーが一度死亡したとき、その条件が満たされる。特定の勢力が指定されていない場合、全プレイヤーが一度死亡する必要がある",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadNotFaction": {
+      "v": 1,
+      "t": "この勢力に所属していない全てのプレイヤーは死亡している",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadNotFaction_Tip": {
+      "v": 1,
+      "t": "特定の勢力に所属していない全てのプレイヤーが死亡したとき、条件が満たされる",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllTerritory_Tip": {
+      "v": 1,
+      "t": "指定された勢力の最後の領域区画が敵対勢力によって捕獲されたとき",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GroupCondition_Tip": {
+      "v": 1,
+      "t": "関連するグループ条件がなければ、この部分的条件は無意味",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DiplomaticVictory_Tip": {
+      "v": 1,
+      "t": "すべての戦争が終了していて、残ったすべての国々がプレイヤーに対して好意的な意見を持っている",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RequiredRelationship": {
+      "v": 1,
+      "t": "必要な関係値",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RequiredRelationship_Tip": {
+      "v": 1,
+      "t": "勝利を確保するために、残りの勢力にはプレイヤーとの関係値が条件となる。デフォルトは75",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllCraft": {
+      "v": 1,
+      "t": "全てのビークルを喪失",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllCraft_Tip": {
+      "v": 1,
+      "t": "指定された勢力にビークルもストラクチャーも残っていないとき。建造待ちのブループリントは数えません。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllHqs": {
+      "v": 1,
+      "t": "全ての本部を喪失",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllHqs_Tip": {
+      "v": 1,
+      "t": "指定された勢力の本部が一つも残っていないとき。本部は、その艦隊のビークルとストラクチャーが全て失われると喪失となります。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

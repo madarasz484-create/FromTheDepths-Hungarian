@@ -1,0 +1,227 @@
+{
+  "Items": {
+    "Attribute_FriendlyVehicle": {
+      "v": 1,
+      "t": "아군 기체(거리순)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FriendlyVehicle_tip": {
+      "v": 1,
+      "t": "같은 팀의 아군 기체 정보를 거리순으로 제공합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SelectionMode": {
+      "v": 1,
+      "t": "아군 기체 선택 방식",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SelectionMode_tip": {
+      "v": 1,
+      "t": "정보를 가져올 아군 기체의 선택 방식을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleIndex": {
+      "v": 1,
+      "t": "기체 인덱스: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleIndex_tip": {
+      "v": 1,
+      "t": "인덱스 모드에서 선택할 아군 기체를 설정합니다(0=거리순 첫 번째, 1=두 번째 등).",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter": {
+      "v": 1,
+      "t": "이름 필터",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter_tip": {
+      "v": 1,
+      "t": "블루프린트 이름으로 아군 기체를 필터링합니다. ~ 또는 !를 사용하면 조건을 반전합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "같은 팀의 아군 기체 정보를 출력합니다. 기체 목록은 거리에 따라 동적으로 정렬됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_FriendlyVehicle": {
+      "v": 1,
+      "t": "아군 기체(거리순)\n{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_VehicleIndexInput": {
+      "v": 1,
+      "t": "거리순 목록에서 선택할 기체의 인덱스입니다(0=가장 가까운 기체, 1=두 번째로 가까운 기체 등). 연결하면 인덱스 모드로 자동 전환됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly": {
+      "v": 1,
+      "t": "아군 기체 존재 여부(0/1)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance": {
+      "v": 1,
+      "t": "아군 기체까지의 거리(m)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude": {
+      "v": 1,
+      "t": "아군 기체 고도(m)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed": {
+      "v": 1,
+      "t": "아군 기체 속력(m/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position": {
+      "v": 1,
+      "t": "아군 기체 위치(Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity": {
+      "v": 1,
+      "t": "아군 기체 속도 벡터(Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing": {
+      "v": 1,
+      "t": "아군 기체 방위각(도)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID": {
+      "v": 1,
+      "t": "아군 기체 고유 ID",
+      "s": 0,
+      "d": ""
+    },
+    "Return_BlueprintName": {
+      "v": 1,
+      "t": "아군 기체 블루프린트 이름(텍스트)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoFriendly": {
+      "v": 1,
+      "t": "아군 기체 없음: N/A",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter": {
+      "v": 1,
+      "t": "기체 이름 필터",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter_Tip": {
+      "v": 1,
+      "t": "블루프린트 이름으로 필터링합니다(부분 일치). ~ 또는 !를 사용하면 제외할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Nearest": {
+      "v": 1,
+      "t": "가장 가까운 기체",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Nearest_Tip": {
+      "v": 1,
+      "t": "가장 가까운 아군 기체를 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Index": {
+      "v": 1,
+      "t": "인덱스",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Index_Tip": {
+      "v": 1,
+      "t": "인덱스로 아군 기체를 선택합니다(0, 1, 2, ...).",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly2": {
+      "v": 1,
+      "t": "아군 기체 있음",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance2": {
+      "v": 1,
+      "t": "거리: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude2": {
+      "v": 1,
+      "t": "고도: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed2": {
+      "v": 1,
+      "t": "속력: {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position2": {
+      "v": 1,
+      "t": "위치: ({0:F0}, {1:F0}, {2:F0})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity2": {
+      "v": 1,
+      "t": "속도 벡터: ({0:F1}, {1:F1}, {2:F1})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing2": {
+      "v": 1,
+      "t": "방위각: {0:F1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID2": {
+      "v": 1,
+      "t": "고유 ID: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Blueprint2": {
+      "v": 1,
+      "t": "블루프린트: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Select_Tip": {
+      "v": 1,
+      "t": "{0}을 선택합니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

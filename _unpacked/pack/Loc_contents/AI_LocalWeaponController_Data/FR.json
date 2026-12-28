@@ -1,0 +1,173 @@
+{
+  "Items": {
+    "Attribute_EngageVehiclesAboveBlocks_tip": {
+      "v": 1,
+      "t": "Nous n'engagerons pas de cibles plus petites que ce volume",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeBracket_tip": {
+      "v": 1,
+      "t": "Altitudes minimum et maximum pour engager",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumSpeed_tip": {
+      "v": 1,
+      "t": "Nous n'engagerons pas de cibles allant plus vite que cette vitesse",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesAboveBlocks": {
+      "v": 1,
+      "t": "Engager les véhicules plus gros que {0} blocs",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumSpeed": {
+      "v": 1,
+      "t": "Vitesse maximum du véhicule à engager {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeBracket": {
+      "v": 1,
+      "t": "Altitude d'engagement : {0}m jusqu'à {1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesRangeBlocks": {
+      "v": 1,
+      "t": "Engager les véhicules dont le nombre de blocs va de {0} à {1} blocs",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesRangeBlocks_tip": {
+      "v": 1,
+      "t": "Nombre de blocs minimal et maximal pour engager.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumDetectionError": {
+      "v": 1,
+      "t": "Engager les véhicules dont l'erreur de détection est inférieure à {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumDetectionError_tip": {
+      "v": 1,
+      "t": "Nous n'engagerons pas de cibles dont l'erreur de détection dépasse cette valeur",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureBracket": {
+      "v": 1,
+      "t": "Plage de signature de détection de {0} m à {1} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureBracket_tip": {
+      "v": 1,
+      "t": "Signatures de détection minimale et maximale pour engager",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureType": {
+      "v": 1,
+      "t": "Type de signature à filtrer : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureType_tip": {
+      "v": 1,
+      "t": "Le type de détection à utiliser dans le filtre de signature",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedToEngageBracket": {
+      "v": 2,
+      "t": "Plage de vitesse pour engager de {0} m/s à {1} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedToEngageBracket_tip": {
+      "v": 1,
+      "t": "Vitesses minimale et maximale pour engager.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferUnique": {
+      "v": 1,
+      "t": "Préférer des cibles uniques.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferUnique_tip": {
+      "v": 1,
+      "t": "Vise en priorité les cibles qui ne sont pas visées par d'autres contrôleurs d'armes locaux de cette construction.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTargetAcceleration": {
+      "v": 1,
+      "t": "Utiliser l'accélération de la cible lors de la visée",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTargetAcceleration_tip": {
+      "v": 1,
+      "t": "Anticipe les cibles qui virent ou changent de vitesse. Peut aider si les projectiles tombent derrière des cibles rapides ou zigzagantes. Désactivé par défaut.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction": {
+      "v": 1,
+      "t": "Prédire la trajectoire courbe des cibles en virage",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction_tip": {
+      "v": 3,
+      "t": "Nécessite « Utiliser l'accélération de la cible ». Suit l'arc que décrit une cible en virage, au lieu de viser en ligne droite selon son accélération. Au-delà de 5 secondes de vol du projectile, la visée peut être moins bonne qu'avec l'accélération de la cible seule, voire qu'avec les deux options désactivées. Sans effet au-delà de 9 secondes. Désactivé par défaut.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadUnguidedMissiles": {
+      "v": 1,
+      "t": "Anticiper pour les missiles non guidés",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadUnguidedMissiles_tip": {
+      "v": 1,
+      "t": "Vise avec les missiles et torpilles sans tête chercheuse là où sera la cible, en tenant compte de leur poussée, de leur temps de montée, de leur traînée et de leur chute. Les rampes de lancement ne tirent que lorsqu'elles pointent le long de cette trajectoire, donc les rampes fixes attendent que le véhicule s'aligne. Désactivé par défaut.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreTargetAltitude": {
+      "v": 1,
+      "t": "Ignorer la différence d'altitude pour les limites de portée",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreTargetAltitude_tip": {
+      "v": 1,
+      "t": "Mesure les limites de portée à l'horizontale, sans tenir compte de la hauteur de la cible au-dessus ou en dessous. Les limites d'altitude s'appliquent toujours. Désactivé par défaut.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadGuidedMissiles": {
+      "v": 1,
+      "t": "Anticiper pour les missiles guidés",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadGuidedMissiles_tip": {
+      "v": 2,
+      "t": "Vise avec les missiles et torpilles guidés là où sera la cible, comme s'ils n'avaient pas de guidage. Les rampes de lancement sur tourelle ne tirent que lorsqu'elles pointent le long de cette trajectoire. Les rampes fixes tirent comme avant. Désactivé par défaut.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

@@ -1,0 +1,221 @@
+{
+  "Items": {
+    "Bar_PowerToApplyToAc": {
+      "v": 1,
+      "t": "适用于高射爆炸装甲等级的威力[-]：",
+      "s": 0,
+      "d": ""
+    },
+    "Area_RemovedInStable": {
+      "v": 1,
+      "t": "爆炸平衡（用于平衡爆炸算法，在稳定版中将被移除）",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TypeOfContainment": {
+      "v": 1,
+      "t": "自定义爆炸算法使用的密闭类型",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StandardAlgorithm": {
+      "v": 1,
+      "t": "标准算法可以多次击中同一块，这可以部分模拟该功能",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HitsOnBlocks": {
+      "v": 1,
+      "t": "模拟多次击中块",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Only6BlocksToSort": {
+      "v": 1,
+      "t": "块按其生命值分类（低生命值优先）。\n在标准算法中，这应该不会改变什么，因为最多只分类6个块，但是对于自定义算法，这是当前迭代中所有要损坏的块，因此可能很多",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlocksToDamage": {
+      "v": 1,
+      "t": "我们必须分类破坏的块吗？",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_CoefficientToApplyTo_Tip": {
+      "v": 1,
+      "t": "块被毁时损失的额外能量（从最大伤害阈值进行线性插值）",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_CoefficientToApplyTo": {
+      "v": 1,
+      "t": "当块被毁时适用于爆炸威力损失的系数[-]：",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_NotDamagedBlocks_Tip": {
+      "v": 1,
+      "t": "如果由于爆炸没有足够的威力来给予至少最小阈值而导致块未受损，则这是损失的爆炸威力的百分比，作为爆炸效果加回去",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_NotDamagedBlocks": {
+      "v": 1,
+      "t": "无损块的爆炸效果[％]：",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DamagedOnlyBlocks_Tip": {
+      "v": 1,
+      "t": "当块受到损坏但未被摧毁时，这是损失的爆炸功率的百分比，作为爆炸效果加回去",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DamagedOnlyBlocks": {
+      "v": 1,
+      "t": "仅受损的块的爆炸效果[％]：",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FullDamageThreshold_Tip": {
+      "v": 1,
+      "t": "如果该块的损坏程度小于此值，则它将不会受到完全损坏",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FullDamageThreshold": {
+      "v": 1,
+      "t": "完全伤害阈值[％]：",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_NoDamageThreshold_Tip": {
+      "v": 1,
+      "t": "如果该块无法被充分破坏（当前生命值的百分比），则不会对其造成任何伤害",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_NoDamageThreshold": {
+      "v": 1,
+      "t": "无伤害阈值[％]：",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_PowerToApplyToRadius": {
+      "v": 1,
+      "t": "适用于爆炸半径的威力[-]：",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_PowerToApplyToPower": {
+      "v": 1,
+      "t": "适用于爆炸威力的威力[-]：",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_PowerToApplyTo_Tip": {
+      "v": 1,
+      "t": "排气百分比= <系数> x（爆炸^<爆炸威力> /半径^<半径威力>）",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_CoefficientToApply_Tip": {
+      "v": 1,
+      "t": "排气百分比= <系数> x（爆炸^<爆炸威力> /半径^<半径威力>）\n非零值将自动禁用一半半径100％伤害区",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_PowerToApplyTo2_Tip": {
+      "v": 1,
+      "t": "排气百分比= <系数> x（爆炸^<爆炸威力> /半径^<半径威力>）",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_CoefficientToApply": {
+      "v": 1,
+      "t": "应用系数[-]：",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_AirCellPercentage": {
+      "v": 1,
+      "t": "每个气室的减少量[％]：",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_AirCellPercentage_Tip": {
+      "v": 1,
+      "t": "传播爆炸时遇到的每个气室会将它的威力降低此值\n非零值将自动禁用半个半径100％伤害区",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_AirCell_Tip": {
+      "v": 1,
+      "t": "传播爆炸时遇到的每个气室会将它的威力降低此值\n非零值将自动禁用半个半径100％伤害区",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_AirCell": {
+      "v": 1,
+      "t": "每个气室的减少量[-]：",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TypeOfAirbleed": {
+      "v": 1,
+      "t": "我们要使用的排气类型",
+      "s": 0,
+      "d": ""
+    },
+    "Label_AirBleedType": {
+      "v": 1,
+      "t": "排气类型：",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_PowerToApplyToAc_Tip": {
+      "v": 1,
+      "t": "适用于装甲等级的威力，以计算对块造成的伤害",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BoostCoefficientTo_Tip": {
+      "v": 1,
+      "t": "爆炸威力将乘以该系数",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BoostCoefficientTo": {
+      "v": 1,
+      "t": "爆炸威力加强系数[-]：",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MaximumExplosionRadius_Tip": {
+      "v": 1,
+      "t": "最大爆炸半径（需要重新启动才能应用）",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MaximumExplosionRadius": {
+      "v": 1,
+      "t": "最大爆炸半径[米]：",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ResetToGoodValues": {
+      "v": 1,
+      "t": "将自定义爆炸配置重置为一组可以正常工作的值（最大爆炸半径除外）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ResetCustomConfiguration": {
+      "v": 1,
+      "t": "重置自定义配置",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

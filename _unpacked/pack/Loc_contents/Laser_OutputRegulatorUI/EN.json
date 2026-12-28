@@ -1,0 +1,77 @@
+{
+  "Items": {
+    "Option_EnergyDischargeRate": {
+      "v": 1,
+      "t": "Energy discharge rate: {0}%/sec",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Lasers\\Ui\\LaserOutputRegulatorTab.cs"
+    },
+    "Option_EnergyDischargeRate_Change": {
+      "v": 1,
+      "t": "Change discharge rate from {0}% to {1}%",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Lasers\\Ui\\LaserOutputRegulatorTab.cs"
+    },
+    "Option_EnergyDischargeRate_Tip": {
+      "v": 1,
+      "t": "Percentage of total cavity energy used each second by a single combiner or LAMS node. Modified by destabilizers on the cavity lines they are placed on.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Lasers\\Ui\\LaserOutputRegulatorTab.cs"
+    },
+    "Option_ChargeBeforeFiring": {
+      "v": 1,
+      "t": "Minimum charge % before firing burst: {0}%",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Lasers\\Ui\\LaserOutputRegulatorTab.cs"
+    },
+    "Option_ChargeBeforeFiring_Change": {
+      "v": 1,
+      "t": "Change burst size from {0}% to {1}%",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Lasers\\Ui\\LaserOutputRegulatorTab.cs"
+    },
+    "Option_ChargeBeforeFiring_Tip": {
+      "v": 2,
+      "t": "Once the laser drops below minimum shot damage, it won't fire again until total cavity energy gets above this percentage. Tracked separately for pulsed and continuous couplers on the same system.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Lasers\\Ui\\LaserOutputRegulatorTab.cs"
+    },
+    "Tab_LaserOutputRegulator": {
+      "v": 1,
+      "t": "Output regulator configuration",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Lasers\\Ui\\LaserOutputRegulatorTab.cs"
+    },
+    "Tab_LaserOutputRegulator_Tip": {
+      "v": 1,
+      "t": "Set up the output regulator block attached to this multipurpose laser",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Lasers\\Ui\\LaserOutputRegulatorTab.cs"
+    },
+    "Header_OutputRegulatorConfig": {
+      "v": 1,
+      "t": "Output regulator config",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Lasers\\Ui\\LaserOutputRegulatorTab.cs"
+    },
+    "Option_MinShotDamage": {
+      "v": 1,
+      "t": "Minimum shot damage: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Lasers\\Ui\\LaserOutputRegulatorTab.cs"
+    },
+    "Option_MinShotDamage_Change": {
+      "v": 1,
+      "t": "Change minimum shot damage from {0} to {1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Lasers\\Ui\\LaserOutputRegulatorTab.cs"
+    },
+    "Option_MinShotDamage_Tip": {
+      "v": 1,
+      "t": "Stop firing to charge if a shot would have less than this amount of damage. In mixed Q switch systems only the weakest shot counts.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Lasers\\Ui\\LaserOutputRegulatorTab.cs"
+    }
+  },
+  "Language": 1
+}

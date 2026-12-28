@@ -1,0 +1,203 @@
+{
+  "Items": {
+    "58c0cff6-7828-457e-8d1c-72a49999ad48_header": {
+      "v": 1,
+      "t": "Grundlagen",
+      "s": 0,
+      "d": ""
+    },
+    "575f8677-8e12-4428-a02a-124df5a6474a_header": {
+      "v": 1,
+      "t": "Luftpumpen",
+      "s": 0,
+      "d": ""
+    },
+    "c2e9eb89-da2a-4703-a8ed-69a2d3530e92_header": {
+      "v": 1,
+      "t": "Tragflügel",
+      "s": 0,
+      "d": ""
+    },
+    "742dda74-95cc-4067-9b9e-e4fe79d4292d_header": {
+      "v": 1,
+      "t": "Erfassung",
+      "s": 0,
+      "d": ""
+    },
+    "description": {
+      "v": 1,
+      "t": "U-Boote, ihre Bauteile, Bauweisen und Tipps.",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "U-Boote",
+      "s": 0,
+      "d": ""
+    },
+    "58c0cff6-7828-457e-8d1c-72a49999ad48_paragraph": {
+      "v": 1,
+      "t": "Baue einen Rumpf mit negativem Auftrieb. (Also nicht aus einem Material wie Legierung, das schwimmt.)",
+      "s": 0,
+      "d": ""
+    },
+    "8240b2c4-b9da-42a8-b0e8-eded8978035c_header": {
+      "v": 1,
+      "t": "IMG[manuals/airpumpresponsesub]",
+      "s": 0,
+      "d": ""
+    },
+    "8240b2c4-b9da-42a8-b0e8-eded8978035c_paragraph": {
+      "v": 1,
+      "t": "Füge eine <<Luftpumpe>> hinzu. Drücke Q, während du auf die <<Luftpumpe>> schaust. Sie soll auf die Achse <<Schweben>> reagieren. Setze also im Reiter <<Pumpenreaktion>> ein Häkchen bei <<Seitwärts und Schweben>> und stelle <<Schweben>> auf <<Aufwärts>> mit einem Wert von <<1>>. Wir setzen den Wert auch deshalb auf 1, damit das Fahrzeug nach oben treibt, wenn die KI aus ist. (Vorausgesetzt, du hast positiven Auftrieb.) Um das Nicken zu steuern, platzieren wir auf beiden Seiten des Fahrzeugs einen nach vorne gerichteten Tragflügel außen am Rumpf vor dem <<Schwerpunkt>>. Dieser sollte automatisch auf die Nick-Achse reagieren. Für das Gieren platzieren wir hinten einen seitlich gedrehten Propeller im 90-Grad-Winkel auf derselben Höhe wie der <<Schwerpunkt>>. Dieser sollte automatisch auf die Gier-Achse reagieren.",
+      "s": 0,
+      "d": ""
+    },
+    "ae41ae58-69f6-4fca-af1f-d59c92727791_header": {
+      "v": 1,
+      "t": "KI-Verhalten, Anpassungen und Manöver",
+      "s": 0,
+      "d": ""
+    },
+    "ae41ae58-69f6-4fca-af1f-d59c92727791_paragraph": {
+      "v": 1,
+      "t": "Verhalten – Für ein U-Boot lassen sich verschiedene Verhalten einsetzen. Verwende vorerst <<Marine>> und stelle die Abstände größer ein, wenn du möchtest. Die Breitseite ist in diesem Fall der Winkel, den das Fahrzeug einnimmt, sobald es sich in Breitseitenreichweite befindet.",
+      "s": 0,
+      "d": ""
+    },
+    "ec5f8c96-b350-4306-be92-ab707035a2ad_header": {
+      "v": 1,
+      "t": "IMG[manuals/AIadjustmentssub]",
+      "s": 0,
+      "d": ""
+    },
+    "ec5f8c96-b350-4306-be92-ab707035a2ad_paragraph": {
+      "v": 1,
+      "t": "Anpassungen – Den Reiter für KI-Anpassungen solltest du sorgfältig einstellen, damit das U-Boot unter Wasser bleiben will. Das ist bei einem U-Boot wichtig, hier ist ein Beispiel. Beachte, dass sich die Höhe über Gelände in diesem Fall auf das Gelände am Meeresboden bezieht, stelle sie also nicht auf 0! Denk auch daran, dass das U-Boot in flachem Wasser wegen dieses Werts höchstwahrscheinlich auftaucht.",
+      "s": 0,
+      "d": ""
+    },
+    "0e1a9908-0c0a-412c-903f-978665f2aaed_header": {
+      "v": 1,
+      "t": "IMG[manuals/AImanoeuvresub]",
+      "s": 0,
+      "d": ""
+    },
+    "0e1a9908-0c0a-412c-903f-978665f2aaed_paragraph": {
+      "v": 1,
+      "t": "Manöver – Der Reiter für KI-Manöver. Auch hier lassen sich viele KIs verwenden, aber der Einfachheit halber zeige ich einige Einstellungen für das Manöver <<Schiff oder Panzer>>. Es gibt wichtige Zusatzeinstellungen, mit denen du Nicken und Schweben mit dieser KI besser steuern kannst. Siehe die Kontrollkästchen unter <<Spezifische Einstellungen>>.",
+      "s": 0,
+      "d": ""
+    },
+    "4d7673ee-2a69-4c79-afef-c868f1eef028_header": {
+      "v": 1,
+      "t": "Aufstellung in Kampagnenschlachten",
+      "s": 0,
+      "d": ""
+    },
+    "4d7673ee-2a69-4c79-afef-c868f1eef028_paragraph": {
+      "v": 1,
+      "t": "In der Kampagne können U-Boote während der Vorbereitungsphase einer Schlacht nicht unter 0 starten. ",
+      "s": 0,
+      "d": ""
+    },
+    "575f8677-8e12-4428-a02a-124df5a6474a_paragraph": {
+      "v": 1,
+      "t": "<<Luftpumpen>> lassen sich über <<ACBs>> oder einen <<PID-Regler>> steuern, um zu tauchen und aufzutauchen. Sie können auch das Nicken steuern, wenn du ihre Eigenschaften entsprechend einstellst (drücke Q, während du auf den Block schaust). Dafür braucht es außerdem eine Pumpe vorne am Fahrzeug, die auf Nicken nach oben eingestellt ist, und eine hinten, die auf Nicken nach unten eingestellt ist.",
+      "s": 0,
+      "d": ""
+    },
+    "668ae02f-3c18-4119-9e6e-4a564f7fca9a_header": {
+      "v": 1,
+      "t": "Automatische Steuerblöcke",
+      "s": 0,
+      "d": ""
+    },
+    "668ae02f-3c18-4119-9e6e-4a564f7fca9a_paragraph": {
+      "v": 1,
+      "t": "<<Automatische Steuerblöcke>> können <<Luftpumpen>>, den Winkel von <<Tragflügeln>> und jede andere Form von Steuerung oder Antrieb über Auslöser und Befehle steuern. Bei U-Booten ist es üblich, die Pumpenstärke der Luftpumpen festzulegen, wenn die Tiefe nicht zwischen x und y liegt. Eine Notsteuerung gegen Kollisionen mit dem Meeresboden erreichst du ebenfalls, indem du einen nach oben gerichteten Propeller oder Luftpumpen umschalten lässt, sobald die Höhe über Gelände unter einen bestimmten Wert fällt.",
+      "s": 0,
+      "d": ""
+    },
+    "8aa75d65-da9f-49fc-9115-da747528b341_header": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "8aa75d65-da9f-49fc-9115-da747528b341_paragraph": {
+      "v": 1,
+      "t": "Ein <<PID-Regler>> kann Gieren, Nicken, Schweben, Rollen sowie Seitwärts- und Vorwärts-/Rückwärtsbewegung steuern. Das geht über einen <<ACB>>, eine <<Steckplatine>> oder spezielle Einstellungen in deinem KI-Verhalten. Mit <<Propellern>>, <<Tragflügeln>>, <<Ionentriebwerken>>, <<Steuerflächen>>, <<Luft- und Heliumpumpen>> und <<speziellen Hubschrauberrotoren>> kannst du das U-Boot steuern. PID-Regler müssen fein abgestimmt werden, um ein Fahrzeug auszubalancieren. Eine ausführliche Erklärung ihrer Funktion findest du auf der eigenen Seite zu PID-Reglern.",
+      "s": 0,
+      "d": ""
+    },
+    "c67dcc04-f8b7-4321-b611-c47d4b7c93a4_header": {
+      "v": 1,
+      "t": "Propeller",
+      "s": 0,
+      "d": ""
+    },
+    "c67dcc04-f8b7-4321-b611-c47d4b7c93a4_paragraph": {
+      "v": 1,
+      "t": "<<Propeller>> können Schubrichtung, Höhe, Rollen und Nicken eines U-Boots steuern, per Tastensteuerung an einem <<Fahrzeugcontroller>> oder über <<ACBs>>, <<Steckplatine>> oder <<KI>>.",
+      "s": 0,
+      "d": ""
+    },
+    "5e4cf801-f593-4d19-b9d4-c215ad260d55_header": {
+      "v": 1,
+      "t": "Ionentriebwerke",
+      "s": 0,
+      "d": ""
+    },
+    "5e4cf801-f593-4d19-b9d4-c215ad260d55_paragraph": {
+      "v": 1,
+      "t": "<<Ionentriebwerke>> können Schubrichtung, Höhe, Rollen und Nicken eines U-Boots steuern, per Tastensteuerung an einem <<Fahrzeugcontroller>> oder über <<ACBs>>, <<Steckplatine>> oder <<KI>>. <<Ionentriebwerke>> liefern unter Wasser, in der Luft und im Weltraum geringen Schub, sind unter Wasser aber nicht so wirksam wie <<Propeller>>.",
+      "s": 0,
+      "d": ""
+    },
+    "c2e9eb89-da2a-4703-a8ed-69a2d3530e92_paragraph": {
+      "v": 1,
+      "t": "Tragflügel können Rollen und Nicken eines U-Boots steuern, entweder per Tastensteuerung an einem <<Fahrzeugcontroller>> oder über <<ACBs>> oder einen <<PID-Regler>>. Ist der Tragflügel nach vorne gerichtet, erzeugt ein positiver Winkel ein Nicken nach oben, ein negativer ein Nicken nach unten.",
+      "s": 0,
+      "d": ""
+    },
+    "93d8c17a-9472-43d0-84f0-8da0a5befb5b_header": {
+      "v": 1,
+      "t": "Dediblades",
+      "s": 0,
+      "d": ""
+    },
+    "93d8c17a-9472-43d0-84f0-8da0a5befb5b_paragraph": {
+      "v": 1,
+      "t": "<<Spezielle Hubschrauberrotoren>> können Antrieb, Höhe, Rollen und Nicken eines U-Boots über <<ACBs>> oder einen <<PID-Regler>> steuern.",
+      "s": 0,
+      "d": ""
+    },
+    "742dda74-95cc-4067-9b9e-e4fe79d4292d_paragraph": {
+      "v": 1,
+      "t": "U-Boote, die sich vollständig unter Wasser befinden, können weder Radar noch andere Erfassung über Wasser nutzen. Daher ist <<Sonar>> der am häufigsten verwendete Sensor. Du kannst auch einen Teil über Wasser lassen, an dem du einen Oberflächensensor montierst, oder mit Raketenkomponenten Radar- und Sonarbojen starten.",
+      "s": 0,
+      "d": ""
+    },
+    "63872003-d6a3-4e6e-9dcf-68993972c18d_header": {
+      "v": 1,
+      "t": "Tarnung",
+      "s": 0,
+      "d": ""
+    },
+    "63872003-d6a3-4e6e-9dcf-68993972c18d_paragraph": {
+      "v": 1,
+      "t": "U-Boote lassen sich schwerer erfassen, wenn du ihre Größe verringerst, Energieerzeugung und Antrieb mit geringer Wärmeentwicklung verwendest und sie mit Gummi oder Legierung panzerst. Eine fest verdrahtete KI entgeht außerdem der Funküberwachung. Beachte, dass du ohne Änderung der Welteinstellungen kein zu 100% unerfassbares Fahrzeug bauen kannst.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Einheitentypen",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

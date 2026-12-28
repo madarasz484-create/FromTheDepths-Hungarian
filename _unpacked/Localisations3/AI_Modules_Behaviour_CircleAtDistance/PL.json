@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Attribute_Circle": {
+      "v": 1,
+      "t": "Krążenie",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Circle_desc": {
+      "v": 1,
+      "t": "Krąż wokół wroga w zadanej odległości",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll": {
+      "v": 2,
+      "t": "Maks. przechylenie do celu: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll_tip": {
+      "v": 1,
+      "t": "Największy kąt przechylenia (w obie strony), o jaki pojazd się przechyli, by skierować burtę na cel.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll": {
+      "v": 2,
+      "t": "Przechylaj do celu w azymucie: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll_tip": {
+      "v": 1,
+      "t": "Przechyla się do celu tylko wtedy, gdy kąt odchylenia mieści się w tym kącie od prostopadłej. W tym zakresie przechylanie w skrętach jest wyłączone, jeśli „Maks. przechylenie do celu” jest większe niż 0°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle": {
+      "v": 2,
+      "t": "Min. kąt podejścia: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle_tip": {
+      "v": 2,
+      "t": "Podczas zbliżania się utrzymuje wrogów co najmniej pod tym kątem od dziobu. Pomaga unikać nadlatujących pocisków. Wartości powyżej 90° liczą się jako 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Przesunięcie wysokości uniku w górę: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "Gdy wartość nie jest 0, pojazd wznosi się z pełną mocą aż do wysokości bojowej + ta wartość, potem przechodzi do ruchu w dół.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Przesunięcie wysokości uniku w dół: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "Gdy wartość nie jest 0, pojazd opada z pełną mocą aż do wysokości bojowej + ta wartość, potem przechodzi do ruchu w górę.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion": {
+      "v": 2,
+      "t": "Unik w azymucie: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion_tip": {
+      "v": 1,
+      "t": "Wykonuje uniki tylko wtedy, gdy nasz kąt do celu różni się od 90° najwyżej o tę wartość",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferredSide": {
+      "v": 1,
+      "t": "Preferowana burta",
+      "s": 0,
+      "d": ""
+    },
+    "String_CircleAtDistance": {
+      "v": 1,
+      "t": "Krążenie w odległości",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_IsNeeded": {
+      "v": 2,
+      "t": "<<Sterowanie wysokością>> jest wymagane do systemu uników",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle": {
+      "v": 1,
+      "t": "Maks. kąt odwrotu: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle_tip": {
+      "v": 2,
+      "t": "Przy ponownym zwiększaniu odległości nigdy nie odwraca się od celu bardziej niż o tyle. 90° wcale nie zwiększa odległości, a 180° oznacza ucieczkę prosto od celu. 0 oznacza min. kąt podejścia. Inne wartości poniżej 90° liczą się jako 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift": {
+      "v": 1,
+      "t": "Zmień burtę, gdy środek masy kadłuba przesunie się o ponad {0}m w jedną stronę",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift_tip": {
+      "v": 1,
+      "t": "Burta, która traci bloki, staje się lżejsza, więc środek masy odsuwa się od niej. Po przekroczeniu tej odległości pojazd kieruje na wroga drugą burtę, aby rozłożyć obrażenia. 0 wyłącza. Nieużywane, gdy dozwolona jest tylko jedna burta. Podkonstrukcje nie są wliczane.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

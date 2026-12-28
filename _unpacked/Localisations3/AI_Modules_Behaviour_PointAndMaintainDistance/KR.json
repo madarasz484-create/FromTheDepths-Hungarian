@@ -1,0 +1,137 @@
+{
+  "Items": {
+    "Attribute_PointAt": {
+      "v": 1,
+      "t": "표적 지향",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PointAt_desc": {
+      "v": 1,
+      "t": "적을 향한 상태로 거리를 유지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch": {
+      "v": 2,
+      "t": "표적 방향 최대 피치각: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch_tip": {
+      "v": 1,
+      "t": "기체가 표적을 향하도록 피치하는 최소/최대 각도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisablePitchAboveAzimuth": {
+      "v": 2,
+      "t": "표적 방위각 {0}° 초과 시 피치 비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisablePitchAboveAzimuth_tip": {
+      "v": 1,
+      "t": "표적에 대한 방위각이 이 각도보다 크면 피치를 0으로 유지하여 선회가 더 빠르고 안정적으로 이루어지게 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeftEvasionTime": {
+      "v": 2,
+      "t": "좌측 회피 시간: {0}초",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeftEvasionTime_tip": {
+      "v": 1,
+      "t": "방향을 전환하기 전까지 좌측으로 이동하는 시간입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RightEvasionTime": {
+      "v": 2,
+      "t": "우측 회피 시간: {0}초",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RightEvasionTime_tip": {
+      "v": 1,
+      "t": "방향을 전환하기 전까지 우측으로 이동하는 시간입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisableEvasionAboveAzimuth": {
+      "v": 2,
+      "t": "표적 방위각 {0}° 초과 시 회피 비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisableEvasionAboveAzimuth_tip": {
+      "v": 1,
+      "t": "표적에 대한 방위각이 이 각도보다 크면 회피를 중지하여 선회가 쉬워지고 무장이 표적을 추적할 수 있게 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NeverRetreat": {
+      "v": 1,
+      "t": "초근접 시에도 후퇴 금지",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NeverRetreat_tip": {
+      "v": 1,
+      "t": "너무 가까워지면 후진하거나 더 먼 지점으로 후퇴하지 않고 현재 거리를 유지합니다. 기체의 후진 성능이 좋지 않거나 먼 지점으로 이동하면서 표적을 조준하기 어려울 때 유용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PointAtAndMaintain": {
+      "v": 1,
+      "t": "표적 지향 및 거리 유지",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Happy": {
+      "v": 1,
+      "t": "후진 가능(해당하는 경우)",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ExposeOurRear": {
+      "v": 1,
+      "t": "{0}은(는) 비활성 상태이며 <<후진>> 능력도 없습니다. 적에게 기체 후방을 드러내게 됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_StrafingIsRequiredUse": {
+      "v": 1,
+      "t": "회피 기능을 사용하려면 <<횡이동>>이 필요합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_WhilstMaintainingDistance": {
+      "v": 1,
+      "t": "거리 유지 중 표적을 지향하려면 <<제자리 선회>>가 필요합니다. 기수 방향이 흐트러질 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoldAConstantPosition": {
+      "v": 1,
+      "t": "일정한 위치와 방향을 유지하려면 <<추락하지 않고 정지>>할 수 있어야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AzimuthBeforeReverse": {
+      "v": 1,
+      "t": "후진 판단 시야각 {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AzimuthBeforeReverse_tip": {
+      "v": 1,
+      "t": "표적이 이 시야각을 벗어나면 기체가 방향을 돌려 후퇴합니다. 후진만 사용하려면 180으로 설정합니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

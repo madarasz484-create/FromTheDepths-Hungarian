@@ -1,0 +1,203 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Ubåtar, deras komponenter, hur de byggs och tips.",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Ubåtar",
+      "s": 0,
+      "d": ""
+    },
+    "58c0cff6-7828-457e-8d1c-72a49999ad48_header": {
+      "v": 1,
+      "t": "Grunder",
+      "s": 0,
+      "d": ""
+    },
+    "58c0cff6-7828-457e-8d1c-72a49999ad48_paragraph": {
+      "v": 1,
+      "t": "Bygg ett skrov med negativ flytkraft. (Inte av något som legering, som flyter.)",
+      "s": 0,
+      "d": ""
+    },
+    "8240b2c4-b9da-42a8-b0e8-eded8978035c_header": {
+      "v": 1,
+      "t": "IMG[manuals/airpumpresponsesub]",
+      "s": 0,
+      "d": ""
+    },
+    "8240b2c4-b9da-42a8-b0e8-eded8978035c_paragraph": {
+      "v": 1,
+      "t": "Lägg till en <<luftpump>>.  Tryck Q på <<luftpumpen>>.  Den ska lyssna på axeln <<Sväva>>.  Kryssa alltså i <<sidled och sväva>> på fliken <<Luftpumpens respons>> och ställ <<Sväva>> på <<Upp>> med värdet <<1>>.  Vi sätter det på 1 också för att den ska flyta uppåt om AI:n är avstängd.  (Förutsatt att du har positiv flytkraft.) För att styra tippningen placerar vi ett framåtriktat bärplan på skrovets utsida framför << tyngdpunkten >> på vardera sidan av fordonet.  Det bör automatiskt få sin tippningslyssnare. För girning placerar vi en propeller på sidan i 90 graders vinkel längst bak, på samma höjd som <<tyngdpunkten.>>  Den bör automatiskt få sin girningslyssnare.",
+      "s": 0,
+      "d": ""
+    },
+    "ae41ae58-69f6-4fca-af1f-d59c92727791_header": {
+      "v": 1,
+      "t": "AI-beteenden, justeringar och manövrer",
+      "s": 0,
+      "d": ""
+    },
+    "ae41ae58-69f6-4fca-af1f-d59c92727791_paragraph": {
+      "v": 1,
+      "t": "Beteenden-  Olika beteenden kan fås att fungera för en ubåt.  Använd tills vidare <<Naval>> och förläng avstånden om du vill.  Bredsidan är i det här fallet den vinkel farkosten intar när den är inom bredsidesavståndet.",
+      "s": 0,
+      "d": ""
+    },
+    "ec5f8c96-b350-4306-be92-ab707035a2ad_header": {
+      "v": 1,
+      "t": "IMG[manuals/AIadjustmentssub]",
+      "s": 0,
+      "d": ""
+    },
+    "ec5f8c96-b350-4306-be92-ab707035a2ad_paragraph": {
+      "v": 1,
+      "t": "Justeringar-  Fliken AI-justeringar bör användas ordentligt för att ubåten ska vilja stanna under vattnet.  Det är viktigt för en ubåt; här är ett exempel.  Observera att höjden över terrängen i det här fallet räknas över terrängen på havsbotten, så ställ den inte på 0!  Kom också ihåg att om ubåten kommer in på grunt vatten kommer den troligen att gå upp till ytan på grund av det här värdet.",
+      "s": 0,
+      "d": ""
+    },
+    "0e1a9908-0c0a-412c-903f-978665f2aaed_header": {
+      "v": 1,
+      "t": "IMG[manuals/AImanoeuvresub]",
+      "s": 0,
+      "d": ""
+    },
+    "0e1a9908-0c0a-412c-903f-978665f2aaed_paragraph": {
+      "v": 1,
+      "t": "Manövrer-  Fliken AI-manöver.  Även här kan många AI:er användas, men för att hålla det enkelt visar jag några inställningar för manövern <<Fartyg eller stridsvagn>>.  Det finns viktiga extrainställningar som hjälper dig att styra tippning och svävning bättre med den här AI:n.  Se kryssrutorna under <<specifika inställningar>>.",
+      "s": 0,
+      "d": ""
+    },
+    "4d7673ee-2a69-4c79-afef-c868f1eef028_header": {
+      "v": 1,
+      "t": "Placering i kampanjstrider",
+      "s": 0,
+      "d": ""
+    },
+    "4d7673ee-2a69-4c79-afef-c868f1eef028_paragraph": {
+      "v": 1,
+      "t": "I kampanjen kan ubåtar inte starta under 0 under stridens förberedelsefas. ",
+      "s": 0,
+      "d": ""
+    },
+    "575f8677-8e12-4428-a02a-124df5a6474a_header": {
+      "v": 1,
+      "t": "Luftpumpar",
+      "s": 0,
+      "d": ""
+    },
+    "575f8677-8e12-4428-a02a-124df5a6474a_paragraph": {
+      "v": 1,
+      "t": "<<Luftpumpar>> kan styras för att dyka och gå upp till ytan med hjälp av <<ACB:er>> eller <<PID>>.  De kan också ställas in att styra tippningen via egenskaperna (tryck Q när du tittar på blocket.)  Det kräver då en pump längst fram på farkosten inställd på att tippa upp och en längst bak inställd på att tippa ned.",
+      "s": 0,
+      "d": ""
+    },
+    "668ae02f-3c18-4119-9e6e-4a564f7fca9a_header": {
+      "v": 1,
+      "t": "Automatiska kontrollblock",
+      "s": 0,
+      "d": ""
+    },
+    "668ae02f-3c18-4119-9e6e-4a564f7fca9a_paragraph": {
+      "v": 1,
+      "t": "<<Automatiska kontrollblock>> kan styra <<luftpumpar>>, <<bärplanens>> vinkel och all annan styrning eller framdrivning genom att ställa in utlösare och kommandon.  Ett vanligt exempel för ubåtar är att ställa in luftpumpens andel när djupet inte ligger mellan x och y.  Nödstyrning mot kollision med havsbotten åstadkoms också genom att låta en uppåtriktad propeller eller luftpumpar ändras när höjden över terrängen är lägre än ett visst värde.",
+      "s": 0,
+      "d": ""
+    },
+    "8aa75d65-da9f-49fc-9115-da747528b341_header": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "8aa75d65-da9f-49fc-9115-da747528b341_paragraph": {
+      "v": 1,
+      "t": "En <<PID>> kan ställas in att styra girning, tippning, svävning, roll, sidled samt framåt och bakåt.  Detta görs med <<ACB>>, ett <<kopplingsdäck>> eller specifika inställningar i ditt AI-beteende.  Du kan använda <<propellrar>>, <<bärplan>>, <<jonmotorer>>, <<styrytor>>, <<luft- och heliumpumpar>> och <<dediblades>> för att manövrera ubåten. PID-regulatorer måste finjusteras för att balansera ett fordon.  Se PID-regulatorns egen sida för en detaljerad förklaring av hur den fungerar.",
+      "s": 0,
+      "d": ""
+    },
+    "c67dcc04-f8b7-4321-b611-c47d4b7c93a4_header": {
+      "v": 1,
+      "t": "Propellrar",
+      "s": 0,
+      "d": ""
+    },
+    "c67dcc04-f8b7-4321-b611-c47d4b7c93a4_paragraph": {
+      "v": 1,
+      "t": "<<Propellrar>> kan styra en ubåts framdrivningsriktning, höjd, roll och tippning med manuella tangenter vid en <<fordonsstyrenhet>> eller via <<ACB:er>>, <<kopplingsdäck>> eller <<AI>>.",
+      "s": 0,
+      "d": ""
+    },
+    "5e4cf801-f593-4d19-b9d4-c215ad260d55_header": {
+      "v": 1,
+      "t": "Jonmotorer",
+      "s": 0,
+      "d": ""
+    },
+    "5e4cf801-f593-4d19-b9d4-c215ad260d55_paragraph": {
+      "v": 1,
+      "t": "<<Jonmotorer>> kan styra en ubåts framdrivningsriktning, höjd, roll och tippning med manuella tangenter vid en <<fordonsstyrenhet>> eller via <<ACB:er>>, <<kopplingsdäck>> eller <<AI>>.  <<Jonmotorer>> ger en svag dragkraft under vatten, i luften och i rymden, men är inte lika effektiva som <<propellrar>> under vatten.",
+      "s": 0,
+      "d": ""
+    },
+    "c2e9eb89-da2a-4703-a8ed-69a2d3530e92_header": {
+      "v": 1,
+      "t": "Bärplan",
+      "s": 0,
+      "d": ""
+    },
+    "c2e9eb89-da2a-4703-a8ed-69a2d3530e92_paragraph": {
+      "v": 1,
+      "t": "Bärplan kan styra en ubåts roll och tippning, antingen med manuella tangenter vid en <<fordonsstyrenhet>> eller med <<ACB:er>> eller en <<PID>>.  En positiv vinkel när bärplanet är riktat framåt ger tippning uppåt, en negativ ger tippning nedåt.",
+      "s": 0,
+      "d": ""
+    },
+    "93d8c17a-9472-43d0-84f0-8da0a5befb5b_header": {
+      "v": 1,
+      "t": "Dediblades",
+      "s": 0,
+      "d": ""
+    },
+    "93d8c17a-9472-43d0-84f0-8da0a5befb5b_paragraph": {
+      "v": 1,
+      "t": "<<Dediblade-rotorer>> kan styra en ubåts framdrivning, höjd, roll och tippning med <<ACB:er>> eller en <<PID>>.",
+      "s": 0,
+      "d": ""
+    },
+    "742dda74-95cc-4067-9b9e-e4fe79d4292d_header": {
+      "v": 1,
+      "t": "Upptäckt",
+      "s": 0,
+      "d": ""
+    },
+    "742dda74-95cc-4067-9b9e-e4fe79d4292d_paragraph": {
+      "v": 1,
+      "t": "Ubåtar som är helt under vatten kan inte använda radar eller andra sensorer ovan vattnet.  Därför är <<sonar>> den vanligaste sensorn.  Du kan också ha en del som sticker upp över vattnet där du monterar en ytsensor, eller skjuta ut radar- och sonarbojar med missilkomponenter.",
+      "s": 0,
+      "d": ""
+    },
+    "63872003-d6a3-4e6e-9dcf-68993972c18d_header": {
+      "v": 1,
+      "t": "Smygförmåga",
+      "s": 0,
+      "d": ""
+    },
+    "63872003-d6a3-4e6e-9dcf-68993972c18d_paragraph": {
+      "v": 1,
+      "t": "Ubåtar kan göras svårare att upptäcka genom att minska storleken, använda kraftgenerering och framdrivning med låg värme och pansra med gummi eller legering.  Om AI:n kopplas med ledningar undviks också trådlösa avlyssnare.  Observera att du inte kan ha en 100 % oupptäckbar farkost utan att ändra världsinställningarna.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Enhetstyper",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

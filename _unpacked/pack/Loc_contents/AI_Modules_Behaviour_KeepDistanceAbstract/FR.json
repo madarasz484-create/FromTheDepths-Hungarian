@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Attribute_KeepDistance": {
+      "v": 1,
+      "t": "Garder la distance",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CombatDistance_tip": {
+      "v": 1,
+      "t": "Essaye de garder cette distance de la cible",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CombatDistance": {
+      "v": 2,
+      "t": "Distance de combat : {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KeepDistance_desc": {
+      "v": 1,
+      "t": "Comportement de base pour maintenir ses distances",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekHillCover": {
+      "v": 1,
+      "t": "Se mettre à couvert derrière les collines",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekHillCover_tip": {
+      "v": 1,
+      "t": "Se gare derrière une colline proche qui bloque les tirs directs de la cible, et tire par-dessus.\n\nNécessite une arme capable de tirer par-dessus une colline, soit un missile guidé, soit un canon capable d'envoyer son obus assez haut. Sans une telle arme, ou sans colline à portée, il combat normalement. Désactivé par défaut.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HillCoverSearchRadius": {
+      "v": 1,
+      "t": "Chercher un couvert jusqu'à {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HillCoverSearchRadius_tip": {
+      "v": 1,
+      "t": "La distance maximale que le véhicule parcourra pour se mettre à couvert. Une recherche plus large examine des endroits plus espacés.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NoHillCover": {
+      "v": 1,
+      "t": "Aucune colline dans un rayon de {0} m derrière laquelle se mettre à couvert et tirer par-dessus",
+      "s": 0,
+      "d": ""
+    },
+    "Message_LookingForHillCover": {
+      "v": 1,
+      "t": "Recherche d'une colline derrière laquelle se mettre à couvert",
+      "s": 0,
+      "d": ""
+    },
+    "Message_MovingToHillCover": {
+      "v": 1,
+      "t": "Déplacement de {0} m pour se mettre à couvert derrière une colline",
+      "s": 0,
+      "d": ""
+    },
+    "Message_HoldingHillCover": {
+      "v": 1,
+      "t": "À couvert derrière une colline",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekFiringPosition": {
+      "v": 1,
+      "t": "Bouger pour tirer au-delà du terrain",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekFiringPosition_tip": {
+      "v": 1,
+      "t": "Quand un relief, comme une colline, bloque la plupart des tirs, se rend à l'endroit le plus proche offrant une ligne de tir dégagée au lieu d'attendre à la distance de combat. Si les tirs y sont encore bloqués, il essaie ailleurs.\n\nPour les véhicules qui combattent sur terre ou sur l'eau. Désactivé par défaut.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BlockedSecondsBeforeMoving": {
+      "v": 1,
+      "t": "Bouger après {0} s de blocage",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BlockedSecondsBeforeMoving_tip": {
+      "v": 1,
+      "t": "Durée pendant laquelle les armes doivent être bloquées sans interruption par le terrain avant que le véhicule ne bouge. Trop courte, et il se déplacera par à-coups chaque fois qu'un terrain accidenté bloque un tir.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FiringPositionSearchRadius": {
+      "v": 1,
+      "t": "Chercher une position de tir jusqu'à {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FiringPositionSearchRadius_tip": {
+      "v": 1,
+      "t": "La distance maximale que le véhicule parcourra pour obtenir un tir dégagé. Il choisit toujours la position valable la plus proche.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NoFiringPosition": {
+      "v": 1,
+      "t": "Le terrain bloque nos tirs et aucun endroit dégagé n'existe dans un rayon de {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Message_MovingToFiringPosition": {
+      "v": 1,
+      "t": "Le terrain bloque nos tirs. Déplacement de {0} m vers une position de tir",
+      "s": 0,
+      "d": ""
+    },
+    "Message_HoldingFiringPosition": {
+      "v": 1,
+      "t": "Tient une position de tir dégagée",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

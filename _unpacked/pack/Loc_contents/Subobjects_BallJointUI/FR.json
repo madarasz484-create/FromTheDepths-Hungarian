@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "Header_RateController": {
+      "v": 1,
+      "t": "Contrôleur de vitesse de rotation",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RateController_Tip": {
+      "v": 1,
+      "t": "Règle la vitesse à laquelle l'articulation pivote autour de son propre axe dans l'un des modes continus",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SwivelController": {
+      "v": 1,
+      "t": "Contrôleur d'angle de pivotement",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SwivelController_Tip": {
+      "v": 1,
+      "t": "L'angle vers lequel l'articulation tourne autour de son propre axe, exactement comme un bloc rotatif. Utilisé seulement dans les deux modes « Pivoter vers un angle ».",
+      "s": 0,
+      "d": ""
+    },
+    "Header_TiltController": {
+      "v": 1,
+      "t": "Contrôleur d'angle d'inclinaison",
+      "s": 0,
+      "d": ""
+    },
+    "Header_TiltController_Tip": {
+      "v": 1,
+      "t": "L'angle dont l'articulation penche par rapport à son propre axe. Cet axe fonctionne dans tous les modes, si bien qu'une articulation en rotation continue peut quand même être maintenue inclinée.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRate": {
+      "v": 1,
+      "t": "<<Vitesse>> au repos {0} rad/s, <<vitesse>> actuelle {1} rad/s",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRate_Tip": {
+      "v": 1,
+      "t": "Règle la vitesse de rotation en radians par seconde. La vitesse au repos change en déplaçant ce curseur et avec les entrées « non instantanées ». La vitesse actuelle peut être remplacée par les entrées « instantanées ».",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingSwivel": {
+      "v": 1,
+      "t": "<<Pivotement>> au repos {0}°, <<pivotement>> actuel {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingSwivel_Tip": {
+      "v": 1,
+      "t": "Règle l'angle de pivotement en degrés. La demande est bornée à la plage de pivotement réglée dans le premier onglet.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingTilt": {
+      "v": 1,
+      "t": "<<Inclinaison>> au repos {0}°, <<inclinaison>> actuelle {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingTilt_Tip": {
+      "v": 1,
+      "t": "Règle l'angle d'inclinaison en degrés. Une inclinaison positive penche vers l'avant de l'articulation elle-même. La demande est bornée à la plage d'inclinaison réglée dans le premier onglet.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_AdvControllerOptions": {
+      "v": 1,
+      "t": "Options du contrôleur avancé",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_SpinRateControl": {
+      "v": 1,
+      "t": "Vitesse de rotation",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_SwivelControl": {
+      "v": 1,
+      "t": "Pivotement",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_TiltControl": {
+      "v": 1,
+      "t": "Inclinaison",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Interface de la rotule",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RollController": {
+      "v": 1,
+      "t": "Contrôleur d'angle de roulis",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RollController_Tip": {
+      "v": 1,
+      "t": "L'angle de roulis que prend l'articulation après avoir pivoté et s'être inclinée. Fonctionne dans tous les modes. Les réglages de jambe ne le déplacent jamais.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRoll": {
+      "v": 1,
+      "t": "<<Roulis>> au repos {0}°, <<roulis>> actuel {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRoll_Tip": {
+      "v": 1,
+      "t": "Règle l'angle de roulis en degrés. La demande est bornée à la plage de roulis réglée dans le premier onglet.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_RollControl": {
+      "v": 1,
+      "t": "Roulis",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RateController_Tip2": {
+      "v": 1,
+      "t": "La vitesse à laquelle l'articulation pivote autour de son propre axe dans les modes continus. Lorsque l'option « Pivoter » à la vitesse fixée par le contrôleur de vitesse est activée, c'est aussi la vitesse à laquelle l'articulation pivote, s'incline et roule vers ses angles dans les modes « Pivoter vers un angle ».",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AxisIsTheWalkCycles": {
+      "v": 1,
+      "t": "<!Le cycle de marche pilote cet axe, cet angle n'est donc pas utilisé.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SwivelIsTheHips": {
+      "v": 1,
+      "t": "<!Le cycle de marche pilote cet axe, cet angle n'est donc pas utilisé.!> Pour écarter davantage les pieds, utilisez « Position écartée » dans l'onglet Démarche de cette articulation, ou « Écart des pieds » dans l'onglet Cycle de marche du générateur de démarche.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

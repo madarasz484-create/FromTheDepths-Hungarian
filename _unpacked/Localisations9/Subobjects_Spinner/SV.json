@@ -1,0 +1,251 @@
+{
+  "Items": {
+    "Attribute_MotorDrive": {
+      "v": 1,
+      "t": "Motordrivning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MotorDrive_tip": {
+      "v": 2,
+      "t": "Motordrivning använder motoreffekt i proportion till rotationshastighet och massa.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsForceFraction": {
+      "v": 1,
+      "t": "Andel kraft uppåt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsForceFraction_tip": {
+      "v": 1,
+      "t": "Andelen av kraften som verkar rakt uppåt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AdvControllerInstaspinFactor": {
+      "v": 1,
+      "t": "Faktor för omedelbar rotation (avancerad styrning)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AdvControllerInstaspinFactor_tip": {
+      "v": 1,
+      "t": "När den inte är noll ger kommandon från det avancerade styrsystemet och rotationsblockets styrenhet en omedelbar ändring av rotationshastigheten, i stället för att som vanligt öka eller minska rotationshastigheten i vila.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedDetermined": {
+      "v": 1,
+      "t": "\"Rotera\" med en hastighet som bestäms av hastighetsregulatorn",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedDetermined_tip": {
+      "v": 1,
+      "t": "I rotationsläget är rotationshastigheten fast, om du inte slår på den här inställningen. Då används hastigheten som just nu är inställd i hastighetsregulatorn",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Rotationsblock",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "En delkonstruktion som kan rotera block som byggs på den",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToChange": {
+      "v": 1,
+      "t": "Tryck <<Q>> för att ändra rotationsblockets inställningar",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ContinuousMode": {
+      "v": 1,
+      "t": "Läge : kontinuerligt",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ReversedContinuousMode": {
+      "v": 1,
+      "t": "Läge : kontinuerligt ( OMVÄNT!)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RotatableMode": {
+      "v": 1,
+      "t": "Läge : vridbart",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RotationValue": {
+      "v": 1,
+      "t": "Rotation : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ReversedRotatableMode": {
+      "v": 1,
+      "t": "Läge : vridbart (OMVÄNT)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MotorFactorAdjusted": {
+      "v": 1,
+      "t": "Motorfaktor justerad till {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_UpFractionAdjusted": {
+      "v": 1,
+      "t": "Uppåtandel justerad till {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Locked": {
+      "v": 1,
+      "t": "<!Låst!!>",
+      "s": 0,
+      "d": ""
+    },
+    "Return_XRadiansPerSecond": {
+      "v": 1,
+      "t": "Hastighet : {0} x {1} = {2} radianer per sekund",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PowerScaleIs0": {
+      "v": 1,
+      "t": "Hastighet 0 eftersom effektskalan är 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_RadiansPerSecond": {
+      "v": 1,
+      "t": "Hastighet : {0} radianer per sekund",
+      "s": 0,
+      "d": ""
+    },
+    "Return_XRadiansPerSecond2": {
+      "v": 1,
+      "t": "Hastighet : {0} x {1} = {2} radianer per sekund",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReverseRotationInReverse": {
+      "v": 1,
+      "t": "Vänd rotationsvinkeln när fordonet backar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReverseRotationInReverse_tip": {
+      "v": 1,
+      "t": "Vänder rotationsvinkeln när fordonet backar. Användbart med stora roder.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Power": {
+      "v": 1,
+      "t": "Effektförbrukning: {0}/{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ConstructMass": {
+      "v": 1,
+      "t": "Konstruktionens vikt",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MaxRotationSpeed": {
+      "v": 1,
+      "t": "Max rotationshastighet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IsLocked": {
+      "v": 1,
+      "t": "Är låst",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedBudget": {
+      "v": 1,
+      "t": "Effekt för hastighet {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedBudget_tip": {
+      "v": 1,
+      "t": "Hur mycket effekt leden får använda för att vrida sig snabbare. Leder vrider sig 45° per sekund gratis; snabbare än så kostar effekt, mer för tyngre laster, upp till tre gånger hastigheten utan effekt.\n\nPå 1 använder den så mycket som behövs, vilket passar ben på gångfordon eftersom benhastigheten avgör gånghastigheten. På 0 stannar den på de gratis 45°/s. Inte samma sak som motordrivning, som bara påverkar kontinuerlig rotation.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShortOfPower": {
+      "v": 1,
+      "t": "<color=orange>Bromsad av effektbrist.</color> Leden vill ha {0}°/s men får {1}. Allt över de gratis {2}°/s kräver effekt, så lägg till mer eller höj ledens effektprioritet.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SpeedNow": {
+      "v": 1,
+      "t": "Vrider med / gratis / högst med effekt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AngleRange": {
+      "v": 1,
+      "t": "Vinkelintervall {0}° till {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AngleRange_tip": {
+      "v": 1,
+      "t": "Hur långt rotationsblocket får vrida sig i lägena \"Rotera till vinkel\". Lämna den på -180 till 180 så att den kan vrida sig hela varvet runt.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AngleRange": {
+      "v": 1,
+      "t": "Vinkelintervall: {0}° till {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedBudget2": {
+      "v": 1,
+      "t": "Effekt för hastighet {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedBudget2_tip": {
+      "v": 1,
+      "t": "Hur mycket effekt leden får använda för att vrida sig snabbare. Att vrida sig upp till 172° (3 radianer) per sekund är gratis. Snabbare kostar en jämn mängd, mer för tyngre laster, upp till tre gånger hastigheten utan effekt.\n\nPå 1 använder den så mycket som behövs, vilket passar ben på gångfordon eftersom benhastigheten avgör gånghastigheten. På 0 stannar den på gratishastigheten. Inte samma sak som motordrivning, som bara påverkar kontinuerlig rotation.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FlatRate": {
+      "v": 1,
+      "t": "Drar {0} effekt/s medan den vrider sig snabbare än {1}°/s. Sänk hastighetsregulatorn för att dra mindre.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FastTurnCost": {
+      "v": 1,
+      "t": "Att vrida till en vinkel snabbare än {0} rad/s kostar {1} effekt",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SupportCost": {
+      "v": 1,
+      "t": "Att bära fordonet kostar {0} effekt när det går, delat mellan benen med en fot i marken",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

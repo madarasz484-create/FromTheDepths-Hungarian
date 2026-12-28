@@ -1,0 +1,185 @@
+{
+  "Items": {
+    "Attribute_ClosingSpeed": {
+      "v": 1,
+      "t": "Retroceder ante lo que se acerque a {0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClosingSpeed_tip": {
+      "v": 1,
+      "t": "A qué velocidad debe dirigirse el enemigo hacia el caminante para que este retroceda. Solo cuenta la velocidad del enemigo, no la del caminante.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GiveGround": {
+      "v": 1,
+      "t": "Ceder terreno {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GiveGround_tip": {
+      "v": 1,
+      "t": "Cuándo debe el caminante andar hacia atrás para mantener la distancia. Retrocede sin girar, así que su blindaje y sus armas siguen encarando al enemigo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitReach": {
+      "v": 1,
+      "t": "Rodear al enemigo {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitReach_tip": {
+      "v": 1,
+      "t": "Cuánto se desvía hacia un lado el caminante mientras combate, para seguir rodeando al enemigo sin dejar de encararlo. Los valores altos rodean más rápido y son más difíciles de alcanzar. Con 0 mantiene la posición.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitSide": {
+      "v": 1,
+      "t": "Rodear hacia la {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitSide_tip": {
+      "v": 1,
+      "t": "En qué sentido rodear al enemigo. 'Ambos' cambia de sentido con un temporizador, lo que hace más difícil anticipar al caminante.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantMargin": {
+      "v": 1,
+      "t": "Abandonar la posición a {0} más allá",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantMargin_tip": {
+      "v": 1,
+      "t": "Una vez plantado, cuánto más puede desviarse el caminante de su posición (en metros de distancia y grados de orientación) antes de volver a moverse. Este margen evita que alterne sin parar entre estar quieto y andar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantToShoot": {
+      "v": 1,
+      "t": "Plantarse para disparar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantToShoot_tip": {
+      "v": 2,
+      "t": "Se queda quieto cuando el caminante está a distancia y encara al enemigo, para disparar con más estabilidad. Vuelve a moverse cuando se aleja bastante de su posición.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinAzimuth": {
+      "v": 1,
+      "t": "Plantarse a menos de {0}° de encararlo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinAzimuth_tip": {
+      "v": 1,
+      "t": "Cuánto debe encarar el caminante al enemigo antes de plantarse.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinRange": {
+      "v": 1,
+      "t": "Plantarse a menos de {0}m de la distancia",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinRange_tip": {
+      "v": 1,
+      "t": "Cuánto debe acercarse el caminante a la distancia de combate antes de plantarse.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Skirmish": {
+      "v": 1,
+      "t": "Escaramuza",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Skirmish_desc": {
+      "v": 1,
+      "t": "Para caminantes. Encara al enemigo, lo rodea con pasos laterales y se queda quieto para disparar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopsBackingOffAt": {
+      "v": 1,
+      "t": "Dejar de retroceder por debajo de {0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopsBackingOffAt_tip": {
+      "v": 1,
+      "t": "La velocidad de aproximación a la que el caminante deja de retroceder. Mantenla por debajo de la velocidad de retroceso para que el caminante no esté arrancando y parando continuamente.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SwitchSidesEvery": {
+      "v": 1,
+      "t": "Cambiar de lado cada {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SwitchSidesEvery_tip": {
+      "v": 1,
+      "t": "Cuánto tiempo rodear en un sentido antes de cambiar, con 'ambos'. Los tiempos cortos son menos previsibles pero pierden más tiempo cambiando de dirección.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsReverse": {
+      "v": 1,
+      "t": "Ceder terreno implica andar hacia atrás, lo que necesita <<marcha atrás>>. La opción 'evitar la marcha atrás' del movimiento de caminante no lo impide.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsStrafe": {
+      "v": 1,
+      "t": "Este comportamiento rodea al enemigo sin girar, así que necesita <<movimiento lateral>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsToSitStill": {
+      "v": 1,
+      "t": "'Plantarse para disparar' detiene en seco al caminante, así que necesita <<quedarse inmóvil sin estrellarse>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Left": {
+      "v": 1,
+      "t": "izquierda",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Planted": {
+      "v": 1,
+      "t": "Plantado y disparando",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Right": {
+      "v": 1,
+      "t": "derecha",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WorkingRound": {
+      "v": 1,
+      "t": "Rodeando hacia la {0} a {1}m",
+      "s": 0,
+      "d": ""
+    },
+    "String_Skirmish": {
+      "v": 1,
+      "t": "Escaramuza",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

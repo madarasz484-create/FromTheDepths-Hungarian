@@ -1,0 +1,341 @@
+{
+  "Items": {
+    "Attribute_FractionOfFuel": {
+      "v": 2,
+      "t": "<<Ułamek materiałów>>: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FractionOfFuel_tip": {
+      "v": 2,
+      "t": "Wytwornica nie stawia dymu, gdy materiały w pojeździe spadną poniżej tej części maksimum",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FuelUsePerSecond": {
+      "v": 2,
+      "t": "<<Zużycie materiałów na sekundę>>: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FuelUsePerSecond_tip": {
+      "v": 4,
+      "t": "Materiały zużywane co sekundę. Więcej materiałów daje gęstszy dym, aż do zasłony o pełnej sile przy suwaku na maksimum.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WarnerTriggersSmoke": {
+      "v": 1,
+      "t": "<<Ostrzegacz włącza dym na>>: {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WarnerTriggersSmoke_tip": {
+      "v": 1,
+      "t": "Po otrzymaniu sygnału z ostrzegacza laserowego lub bloku ACB wytwornica działa przez ten czas, a potem się wyłącza.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Wytwornica dymu",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 3,
+      "t": "Stawia dym, który zakłóca lasery i zmniejsza ich przebicie pancerza. Można ją zautomatyzować ostrzegaczem laserowym",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_DeployingSmoke": {
+      "v": 1,
+      "t": "<<Aktywna>>, stawia dym przez <<{0}>> s",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FuelUse": {
+      "v": 3,
+      "t": "Zużycie materiałów podczas działania: <<{0}/s>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeStrength": {
+      "v": 2,
+      "t": "Siła dymu: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeReducesLaserAp": {
+      "v": 4,
+      "t": "Dym zmniejsza intensywność wrogich laserów do: <<{0}%>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LaserDesignatorMissiles": {
+      "v": 2,
+      "t": "Rozrzut dodany rakietom naprowadzanym laserowo: <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToConfigure": {
+      "v": 1,
+      "t": "Naciśnij <<Q>>, aby skonfigurować wytwornicę dymu",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeVisualDetection": {
+      "v": 2,
+      "t": "Rozrzut dodany do wykrywania wzrokowego, wroga i <<twojego własnego>>: <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeVisualRange": {
+      "v": 1,
+      "t": "Zwiększenie odległości, z której widać twój pojazd (nad wodą): <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Deploy": {
+      "v": 1,
+      "t": "Postaw dym teraz",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Deploy_tip": {
+      "v": 1,
+      "t": "Uruchamia to każde wejście różne od 0",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_JetFeeding": {
+      "v": 1,
+      "t": "<<Zasila>> chmurę oddaloną o <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_JetRange": {
+      "v": 2,
+      "t": "Strumień zasila swoją chmurę do odległości <<{0}m>>. Dalej zostawia chmurę, by się rozwiała, i zaczyna nową.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeCloudRate": {
+      "v": 1,
+      "t": "Stawia chmurę <<{0}m>> co <<{1}s>>, każda trwa <<{2}s>>. Chmury zostają tam, gdzie je postawiono, więc pojazd w ruchu wyjeżdża z własnej zasłony.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmotheredNoSmoke": {
+      "v": 1,
+      "t": "<<Pokryta>> przez inną wytwornicę w promieniu {0}m, więc nie stawia dymu",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_UnderwaterNoSmoke": {
+      "v": 1,
+      "t": "<<Pod wodą>> – dym rozpływa się w morzu, więc nie jest stawiany",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_CoveredByAnotherDispenser": {
+      "v": 1,
+      "t": "Inna wytwornica dymu już pokrywa to miejsce (w promieniu {0}m), więc ta nic nie robi",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Alignment": {
+      "v": 1,
+      "t": "Kierunek wzoru",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Alignment_tip": {
+      "v": 1,
+      "t": "Od czego mierzone są długość, namiar i obrót wzoru",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BurstHeight": {
+      "v": 1,
+      "t": "<<Wysokość wybuchu>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BurstHeight_tip": {
+      "v": 1,
+      "t": "Jak wysoko nad wytwornicą wybuchają granaty. Granaty, które wybuchłyby pod wodą, nie są wystrzeliwane.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CloudRadius": {
+      "v": 1,
+      "t": "<<Promień chmury>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CloudRadius_tip": {
+      "v": 2,
+      "t": "Wielkość każdej chmury. Większa chmura nie jest gęstsza i kosztuje więcej materiałów, proporcjonalnie do powierzchni.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Mode": {
+      "v": 1,
+      "t": "Tryb",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Mode_tip": {
+      "v": 1,
+      "t": "Stawiaj dym tam, gdzie jest wytwornica, albo wystrzeliwuj granaty dymne według wzoru wokół pojazdu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternBearing": {
+      "v": 1,
+      "t": "<<Namiar wzoru>>: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternBearing_tip": {
+      "v": 1,
+      "t": "W którą stronę od pojazdu leży wzór, zgodnie z ruchem wskazówek zegara (widok z góry). 0 – z przodu, 90 – z prawej, 180 – z tyłu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternDistance": {
+      "v": 1,
+      "t": "<<Odległość do wzoru>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternDistance_tip": {
+      "v": 1,
+      "t": "Jak daleko od wytwornicy jest środek wzoru, gdy granaty wybuchają. Wzór przesuwa się razem z pojazdem, więc pojazd w ruchu nadal dostaje dym tam, gdzie go ustawiono.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternLength": {
+      "v": 1,
+      "t": "<<Długość wzoru>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternLength_tip": {
+      "v": 1,
+      "t": "Długość wzoru. Rośnie sama, jeśli chmury inaczej nachodziłyby na siebie.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternRotation": {
+      "v": 1,
+      "t": "<<Obrót wzoru>>: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternRotation_tip": {
+      "v": 2,
+      "t": "Obraca wzór zgodnie z ruchem wskazówek zegara (widok z góry). Przy 0 długość biegnie wzdłuż kursu lub kierunku ruchu pojazdu, a 90 układa linię w poprzek.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternWidth": {
+      "v": 1,
+      "t": "<<Szerokość wzoru>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternWidth_tip": {
+      "v": 1,
+      "t": "Szerokość wzoru w poprzek jego długości. Rośnie sama, jeśli chmury inaczej nachodziłyby na siebie.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SalvoInterval": {
+      "v": 1,
+      "t": "<<Odstęp między salwami>>: {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SalvoInterval_tip": {
+      "v": 1,
+      "t": "Sekundy między salwami, gdy wytwornica jest aktywna. Pierwszą salwę oddaje zaraz po włączeniu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shape": {
+      "v": 1,
+      "t": "Kształt wzoru",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shape_tip": {
+      "v": 1,
+      "t": "Kształt, w jakim układają się chmury",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shells": {
+      "v": 1,
+      "t": "<<Granaty>>: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shells_tip": {
+      "v": 1,
+      "t": "Ile granatów wystrzeliwuje każda salwa. Każdy wybucha własną chmurą. Pojazd może mieć naraz w powietrzu tylko ograniczoną liczbę chmur.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Salvo": {
+      "v": 1,
+      "t": "Wystrzeliwane granaty: {0} z {1}, koszt salwy w materiałach: {2}. Najdalszy wybucha po {3}s.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_LauncherAllBlocked": {
+      "v": 1,
+      "t": "Ten pojazd blokuje każdy granat dymny, więc żaden nie zostanie wystrzelony. Przenieś wytwornicę lub zmień wzór.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LauncherBlocked": {
+      "v": 1,
+      "t": "<<Zablokowane>>: ten pojazd zasłania drogę granatom ({0} z {1}), więc nie zostaną wystrzelone",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LauncherMaterial": {
+      "v": 1,
+      "t": "Materiały na granat: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LauncherSalvo": {
+      "v": 1,
+      "t": "Gdy jest aktywna, co <<{1}s>> wystrzeliwuje salwę z <<{0}>> granatów. Każdy wybucha chmurą <<{2}m>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LauncherUnderwater": {
+      "v": 1,
+      "t": "<<Pod wodą>>: granaty ({0} szt.) wybuchłyby pod wodą, więc nie zostaną wystrzelone",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_CoveredByAnotherDispenser2": {
+      "v": 1,
+      "t": "Inna wytwornica dymu pokrywa to miejsce (w promieniu {0}m). Gdy obie są włączone, dym stawia tylko tamta.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_LauncherBlocked": {
+      "v": 1,
+      "t": "Ten pojazd blokuje granaty dymne ({0} z {1}), więc nie zostaną wystrzelone. Przenieś wytwornicę lub zmień wzór.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

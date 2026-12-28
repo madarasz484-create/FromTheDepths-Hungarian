@@ -1,0 +1,911 @@
+{
+  "Items": {
+    "Button_Weather": {
+      "v": 1,
+      "t": "날씨",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Weather_Tip": {
+      "v": 1,
+      "t": "행성의 날씨 시스템을 수정합니다. 지역 탭에서 각 지역이 어떤 날씨 시스템을 사용할지 지정하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Phases": {
+      "v": 1,
+      "t": "단계",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Phases_Tip": {
+      "v": 1,
+      "t": "행성의 낮과 밤 주기를 수정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PhaseSelect": {
+      "v": 1,
+      "t": "단계 선택",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PhaseEditor": {
+      "v": 1,
+      "t": "단계 편집기",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PhaseTimestamp": {
+      "v": 1,
+      "t": "단계 시간값",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PhaseTimestamp_Tip": {
+      "v": 1,
+      "t": "이 단계의 시간값입니다. 0과 24는 자정이고 12는 정오입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensity": {
+      "v": 1,
+      "t": "태양광 기둥 강도",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensity_Tip": {
+      "v": 1,
+      "t": "태양광 기둥 효과의 강도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensity": {
+      "v": 1,
+      "t": "주변광 강도",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensity_Tip": {
+      "v": 1,
+      "t": "햇빛의 강도입니다. 사실상 전체 밝기를 조절합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudBrightnessFactor": {
+      "v": 1,
+      "t": "구름 밝기 계수",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudBrightnessFactor_Tip": {
+      "v": 1,
+      "t": "구름 밝기입니다. 밤에는 흰 구름이 어색해 보일 수 있으니 값을 낮게 두거나 0으로 설정하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacity": {
+      "v": 1,
+      "t": "물 불투명도",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacity_Tip": {
+      "v": 1,
+      "t": "물의 불투명도입니다. 0은 투명, 1은 불투명입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectivity": {
+      "v": 1,
+      "t": "수면 반사율",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectivity_Tip": {
+      "v": 1,
+      "t": "물에 비치는 큐브맵 반사의 강도입니다. 0은 반사 없음, 1은 완전 반사입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpeedOfTime": {
+      "v": 1,
+      "t": "시간 흐름 속도",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpeedOfTime_Tip": {
+      "v": 1,
+      "t": "야간 단계에서 시간 흐름 속도를 높이면 밤이 더 빨리 지나갑니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FogColor": {
+      "v": 1,
+      "t": "수평선과 안개 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FogColor_Tip": {
+      "v": 1,
+      "t": "수평선과 안개 색상입니다. 날씨의 영향도 받습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_FogColor": {
+      "v": 1,
+      "t": "{0}의 수평선 및 안개 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColor": {
+      "v": 1,
+      "t": "태양광 기둥 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColor_Tip": {
+      "v": 1,
+      "t": "태양광 기둥의 색상입니다. 새벽과 황혼에는 주황색이 어울릴 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SunshaftColor": {
+      "v": 1,
+      "t": "{0}의 태양광 기둥 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor": {
+      "v": 1,
+      "t": "수면 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor_Tip": {
+      "v": 1,
+      "t": "수면 색상입니다. 밤에는 검은색을 사용할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_WaterColor": {
+      "v": 1,
+      "t": "{0}의 수면 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLightColor": {
+      "v": 1,
+      "t": "주변광 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLightColor_Tip": {
+      "v": 1,
+      "t": "주변 햇빛의 색상입니다. 보통 흰색이 적합하지만 새벽과 황혼에는 주황색을 사용할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_AmbientLightColor": {
+      "v": 1,
+      "t": "{0}의 주변광 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisPhase": {
+      "v": 1,
+      "t": "단계 삭제",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisPhase_Tip": {
+      "v": 2,
+      "t": "이 단계를 영구적으로 삭제합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_DayNightCycle": {
+      "v": 1,
+      "t": "주야간 주기",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SelectDisplay": {
+      "v": 1,
+      "t": "표시 선택",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Water": {
+      "v": 1,
+      "t": "물",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Water_Tip": {
+      "v": 1,
+      "t": "하루 동안 물의 색상, 반사율, 불투명도를 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShafts": {
+      "v": 1,
+      "t": "태양광 기둥",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShafts_Tip": {
+      "v": 1,
+      "t": "하루 동안 변화하는 태양광 기둥의 강도와 색상을 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Sun": {
+      "v": 1,
+      "t": "태양",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Sun_Tip": {
+      "v": 1,
+      "t": "하루 동안 변화하는 태양의 강도와 색상을 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Fog": {
+      "v": 1,
+      "t": "안개",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Fog_Tip": {
+      "v": 1,
+      "t": "하루 동안 변화하는 수평선과 안개 색상을 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpeedOfTime": {
+      "v": 1,
+      "t": "시간 흐름 속도",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpeedOfTime_Tip": {
+      "v": 1,
+      "t": "시간 흐름 속도를 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Legend": {
+      "v": 1,
+      "t": "범례",
+      "s": 0,
+      "d": ""
+    },
+    "Label_FogColor": {
+      "v": 1,
+      "t": "수평선과 안개 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Label_AmbientLightIntensity": {
+      "v": 1,
+      "t": "주변광 강도와 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Label_SunshaftIntensity": {
+      "v": 1,
+      "t": "태양광 기둥 강도와 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Label_WaterColor": {
+      "v": 1,
+      "t": "수면 색상과 불투명도",
+      "s": 0,
+      "d": ""
+    },
+    "Label_WaterReflectivity": {
+      "v": 1,
+      "t": "<color=yellow>수면 반사율</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Label_SpeedOfTime": {
+      "v": 1,
+      "t": "시간 흐름 속도",
+      "s": 0,
+      "d": ""
+    },
+    "Area_DayNightCycleViewer": {
+      "v": 1,
+      "t": "주야간 주기 뷰어",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPhase": {
+      "v": 1,
+      "t": "현재 시점에 새 단계 추가",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPhase_Tip": {
+      "v": 1,
+      "t": "현재 시점에 단계를 하나 더 추가합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor2": {
+      "v": 1,
+      "t": "수면 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor2_Tip": {
+      "v": 1,
+      "t": "이 시점의 수면 색상입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShaft": {
+      "v": 1,
+      "t": "태양광 기둥",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShaft_Tip": {
+      "v": 1,
+      "t": "이 시점의 태양광 기둥 색상입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/Fog": {
+      "v": 1,
+      "t": "수평선/안개",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/Fog_Tip": {
+      "v": 1,
+      "t": "이 시점의 수평선과 안개 색상입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLight": {
+      "v": 1,
+      "t": "주변광",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLight_Tip": {
+      "v": 1,
+      "t": "이 시점의 주변광 색상입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_WeatherSelection": {
+      "v": 1,
+      "t": "날씨 선택",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewWeatherSystem": {
+      "v": 1,
+      "t": "새 날씨 시스템 추가",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewWeatherSystem_Tip": {
+      "v": 1,
+      "t": "새 날씨 시스템을 추가하려면 여기를 클릭하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "area_WeatherSystemEditor": {
+      "v": 1,
+      "t": "날씨 시스템 편집기 (날씨가 60초간 자동으로 적용됨)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WeatherQualityMetric": {
+      "v": 1,
+      "t": "기상 품질 지표",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WeatherQualityMetric_Tip": {
+      "v": 1,
+      "t": "날씨 품질을 옵션 메뉴의 날씨 슬라이더로 설정할 때 나쁨 지표가 사용됩니다. 이 기능을 사용하면 각 날씨가 사용되는 모든 지역을 직접 방문하지 않고도 다양한 날씨를 시험해 볼 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensityFactor": {
+      "v": 1,
+      "t": "주변광 강도 계수",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensityFactor_Tip": {
+      "v": 2,
+      "t": "주변광 강도 계수는 0(완전한 어둠)에서 +10(뜨거운 사막) 사이에서 조절할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudCover": {
+      "v": 1,
+      "t": "운량",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudCover_Tip": {
+      "v": 1,
+      "t": "구름량은 -5(낮음)에서 +5(높음) 사이로 조절할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormCloudCover": {
+      "v": 1,
+      "t": "폭풍운량",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormCloudCover_Tip": {
+      "v": 1,
+      "t": "폭풍 구름의 운량입니다. -3.5(낮음)에서 -1(높음) 사이로 조절할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInCloudLayer": {
+      "v": 1,
+      "t": "구름층 내 강수 수준",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInCloudLayer_Tip": {
+      "v": 1,
+      "t": "이 값이 낮을수록 표준 구름층이 더 어두워집니다. 0(어두움)에서 2(밝음) 사이로 조절할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInStormLayer": {
+      "v": 1,
+      "t": "폭풍층의 강수량",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInStormLayer_Tip": {
+      "v": 1,
+      "t": "이 값이 낮을수록 폭풍 구름 층이 더 어둡게 변합니다. 0(어두움)에서 2(밝음) 사이로 조절할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainParticleLevel": {
+      "v": 1,
+      "t": "빗방울 수",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainParticleLevel_Tip": {
+      "v": 1,
+      "t": "빗방울 수를 0부터 2,000까지 조절합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainSoundFxLevel": {
+      "v": 1,
+      "t": "빗소리 효과 음량",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainSoundFxLevel_Tip": {
+      "v": 1,
+      "t": "빗소리 효과의 음량을 0부터 1까지 조절합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainParticleLevel": {
+      "v": 1,
+      "t": "폭풍우 입자 수",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainParticleLevel_Tip": {
+      "v": 1,
+      "t": "폭풍우 입자 수를 0부터 2,000까지 조절합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainSoundFxLevel": {
+      "v": 1,
+      "t": "폭풍우 소리 효과 음량",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainSoundFxLevel_Tip": {
+      "v": 1,
+      "t": "폭풍우 소리 효과의 음량을 0부터 1까지 조절합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVariance": {
+      "v": 1,
+      "t": "발광 분산",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVariance_Tip": {
+      "v": 1,
+      "t": "발광 분산을 높이면 구름 가장자리가 밝게 빛납니다. 0부터 10까지 조절할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVarianceStormLayer": {
+      "v": 1,
+      "t": "폭풍층 발광 분산",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVarianceStormLayer_Tip": {
+      "v": 1,
+      "t": "발광 분산을 높이면 구름 가장자리가 밝게 빛납니다. 0부터 10까지 조절할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ViewDistance": {
+      "v": 1,
+      "t": "가시 거리",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ViewDistance_Tip": {
+      "v": 1,
+      "t": "구름이 수평선과 자연스럽게 섞이는 거리를 변경합니다. 0부터 10까지 조절할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ScatteringRadius": {
+      "v": 1,
+      "t": "산란 반경",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ScatteringRadius_Tip": {
+      "v": 1,
+      "t": "하늘 색에 영향을 줍니다. 45000 값이 합리적입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensityModifier": {
+      "v": 1,
+      "t": "태양광 기둥 강도 보정",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensityModifier_Tip": {
+      "v": 1,
+      "t": "태양광 기둥의 강도를 변경합니다. 0으로 설정하면 완전히 끌 수 있고, 10으로 설정하면 최대 10배까지 밝게 만들 수 있습니다. 태양광 기둥의 강도는 시간대에 따라서도 달라집니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LightningFrequency": {
+      "v": 1,
+      "t": "번개 발생 빈도",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LightningFrequency_Tip": {
+      "v": 1,
+      "t": "천둥과 번개의 발생 빈도를 0(꺼짐)에서 100(빈번함) 사이로 변경합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MistLevel": {
+      "v": 1,
+      "t": "안개 수준",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MistLevel_Tip": {
+      "v": 1,
+      "t": "안개 입자 수입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SnowLevel": {
+      "v": 1,
+      "t": "눈 입자 수",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SnowLevel_Tip": {
+      "v": 1,
+      "t": "눈 입자 수입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectionModifier": {
+      "v": 1,
+      "t": "수면 반사 보정",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectionModifier_Tip": {
+      "v": 1,
+      "t": "수면 반사 강도의 보정값입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FogDensity": {
+      "v": 1,
+      "t": "안개 밀도",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FogDensity_Tip": {
+      "v": 1,
+      "t": "안개 밀도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveAmplitude": {
+      "v": 1,
+      "t": "파도 진폭",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveAmplitude_Tip": {
+      "v": 1,
+      "t": "파도의 높이(진폭)를 0m부터 40m까지 조절합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveFrequency": {
+      "v": 1,
+      "t": "파도 주파수",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveFrequency_Tip": {
+      "v": 1,
+      "t": "파도 주파수를 0부터 4까지 조절합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveWindChop": {
+      "v": 1,
+      "t": "바람 잔물결",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveWindChop_Tip": {
+      "v": 1,
+      "t": "바람에 따른 파도 외형을 변경합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSmoothness": {
+      "v": 1,
+      "t": "파도 매끄러움",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSmoothness_Tip": {
+      "v": 1,
+      "t": "값이 높을수록 파도에 더 많은 세부 묘사가 나타납니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FoamThreshold": {
+      "v": 1,
+      "t": "거품 임계값",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FoamThreshold_Tip": {
+      "v": 1,
+      "t": "파도에 거품이 나타나는 임계값을 낮춥니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSpeed": {
+      "v": 1,
+      "t": "파도 속도",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSpeed_Tip": {
+      "v": 1,
+      "t": "파도 속도를 변경합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GpuOceanClarityFactor": {
+      "v": 1,
+      "t": "GPU 해양 투명도 계수",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GpuOceanClarityFactor_Tip": {
+      "v": 1,
+      "t": "투명도 계수를 변경합니다. 값이 클수록 바닷속을 더 깊이 볼 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Cubemap": {
+      "v": 1,
+      "t": "큐브맵 이름",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Cubemap_Tip": {
+      "v": 1,
+      "t": "큐브맵 이름을 지정합니다. 사용할 수 있는 이름은 Eerie_CM, Universe_CM, Sunny[0->3]_CM입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/FogColorModifier": {
+      "v": 1,
+      "t": "수평선/안개 색상 보정",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/FogColorModifier_Tip": {
+      "v": 1,
+      "t": "이 색상을 시간대별 수평선/안개 색상에 곱하여 실제 렌더링 색상을 만듭니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_FogColor2": {
+      "v": 1,
+      "t": "{0}의 수평선과 안개 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColorModifier": {
+      "v": 1,
+      "t": "수면 색상 보정",
+      "s": 0,
+      "d": ""
+    },
+    "ThisColorIsMultipliedIn": {
+      "v": 1,
+      "t": "이 색상을 시간대별 수면 색상에 곱하여 실제 렌더링 색상을 만듭니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_WaterColorModifier": {
+      "v": 1,
+      "t": "{0}의 수면 색상 보정",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeepOceanColor": {
+      "v": 1,
+      "t": "심해 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeepOceanColor_Tip": {
+      "v": 1,
+      "t": "해양의 깊은 부분에 사용하는 색상입니다. 강도 슬라이더로 효과의 강도를 조절합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_DeepOceanColor": {
+      "v": 1,
+      "t": "{0}의 심해 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColorModifier": {
+      "v": 1,
+      "t": "태양광 기둥 색상 보정",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColorModifier_Tip": {
+      "v": 1,
+      "t": "이 색상을 시간대별 태양광 기둥 색상에 곱하여 실제 렌더링 색상을 만듭니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SunShaftColorModifier": {
+      "v": 1,
+      "t": "{0}의 태양광 기둥 색상 보정",
+      "s": 0,
+      "d": ""
+    },
+    "Header_CpuOcean": {
+      "v": 1,
+      "t": "CPU 해양 전용",
+      "s": 0,
+      "d": ""
+    },
+    "Header_CpuOcean_Tip": {
+      "v": 1,
+      "t": "CPU 해양에만 영향을 주는 요소입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CpuOceanColor": {
+      "v": 1,
+      "t": "CPU 해양 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CpuOceanColor_Tip": {
+      "v": 1,
+      "t": "CPU 해양에 사용하는 색상입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_CpuOceanColor": {
+      "v": 1,
+      "t": "{0}의 CPU 해양 색상",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacityModifier": {
+      "v": 1,
+      "t": "수면 불투명도 보정",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacityModifier_Tip": {
+      "v": 1,
+      "t": "수면 불투명도의 보정값입니다. 0이면 완전히 투명하고 값이 클수록 완전히 불투명해집니다. 시간대도 불투명도에 영향을 줍니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Options": {
+      "v": 1,
+      "t": "옵션",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Options_Tip": {
+      "v": 1,
+      "t": "옵션은 아래에 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteWeather": {
+      "v": 1,
+      "t": "날씨 삭제",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteWeather_Tip": {
+      "v": 2,
+      "t": "이 날씨 시스템을 영구적으로 삭제합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete": {
+      "v": 1,
+      "t": "{0} 삭제?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete_Desc": {
+      "v": 1,
+      "t": "다음 항목을 삭제하시겠습니까? {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Input_SongHashTag": {
+      "v": 1,
+      "t": "노래 해시태그 이름",
+      "s": 0,
+      "d": ""
+    },
+    "Input_SongHashTag_Tip": {
+      "v": 1,
+      "t": "날씨에 사용할 해시태그를 입력합니다.\n\n{0}\n\n{1}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

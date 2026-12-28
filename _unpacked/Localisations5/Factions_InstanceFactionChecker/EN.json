@@ -1,0 +1,47 @@
+{
+  "Items": {
+    "Error_NonPlayerFactionHas": {
+      "v": 1,
+      "t": "A non player faction has a spawn point. Non player factions do not need spawn points.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\Factions\\InstanceFactionChecker.cs"
+    },
+    "Error_NonPlayerFactionHas_Desc": {
+      "v": 2,
+      "t": "Remove all the spawn points for this non player faction (permanent).",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\Factions\\InstanceFactionChecker.cs"
+    },
+    "Error_NoValidForceAssigned": {
+      "v": 1,
+      "t": "A spawn point (Id: {0}) (Name: {1}) has reference frame FORCE but no valid force assigned. The automatic fix is to remove the spawn point but you can easily fix the problem yourself by assigning a valid force.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\Factions\\InstanceFactionChecker.cs"
+    },
+    "Error_NoValidForceAssigned_Desc": {
+      "v": 1,
+      "t": "Remove the spawn point entirely.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\Factions\\InstanceFactionChecker.cs"
+    },
+    "Error_LateSpawnPoint": {
+      "v": 1,
+      "t": "There is a spawn point ({0}) that points to a force ({1}) that spawns after the start of the game (in fleet {2}). This is not allowed. The automatic fix is to remove the spawn point entirely but you can fix it yourself by pointing to another force or spawning the force's fleet at time 0. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\Factions\\InstanceFactionChecker.cs"
+    },
+    "Error_LateSpawnPoint_Desc": {
+      "v": 1,
+      "t": "Remove the spawn point entirely.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\Factions\\InstanceFactionChecker.cs"
+    },
+    "Error_Exception2": {
+      "v": 1,
+      "t": "The spawn point check could not finish: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\Factions\\InstanceFactionChecker.cs"
+    }
+  },
+  "Language": 1
+}

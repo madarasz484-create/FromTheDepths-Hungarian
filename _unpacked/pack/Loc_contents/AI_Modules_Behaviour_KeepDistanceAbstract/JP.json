@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Attribute_KeepDistance": {
+      "v": 1,
+      "t": "Keep distance",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KeepDistance_desc": {
+      "v": 1,
+      "t": "離れようとするものに対する基本ビヘイビア",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CombatDistance_tip": {
+      "v": 1,
+      "t": "ターゲットからこの距離を維持しようとします",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CombatDistance": {
+      "v": 2,
+      "t": "戦闘距離：{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekHillCover": {
+      "v": 1,
+      "t": "丘の陰に隠れる",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekHillCover_tip": {
+      "v": 1,
+      "t": "ターゲットからの直接射撃を遮る近くの丘の陰に停止し、丘越しに射撃します。\n\n丘越しに撃てる武器が必要です。誘導ミサイル、または砲弾を十分に高く打ち上げられる砲です。そのような武器がない場合や、届く範囲に丘がない場合は、通常どおり戦います。デフォルトはオフです。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HillCoverSearchRadius": {
+      "v": 1,
+      "t": "遮蔽を最大{0}m先まで探す",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HillCoverSearchRadius_tip": {
+      "v": 1,
+      "t": "隠れるためにビークルが移動する最大距離です。広く探すほど、調べる場所の間隔が広くなります。",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NoHillCover": {
+      "v": 1,
+      "t": "{0}m以内に、陰に隠れて丘越しに撃てる丘がありません",
+      "s": 0,
+      "d": ""
+    },
+    "Message_LookingForHillCover": {
+      "v": 1,
+      "t": "隠れられる丘を探しています",
+      "s": 0,
+      "d": ""
+    },
+    "Message_MovingToHillCover": {
+      "v": 1,
+      "t": "丘の陰に隠れるため{0}m移動中",
+      "s": 0,
+      "d": ""
+    },
+    "Message_HoldingHillCover": {
+      "v": 1,
+      "t": "丘の陰に隠れています",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekFiringPosition": {
+      "v": 1,
+      "t": "地形を避けて射撃できる位置へ移動",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekFiringPosition_tip": {
+      "v": 1,
+      "t": "丘などの地形が武器の射撃の大半を遮っているとき、戦闘距離で待つ代わりに、射線が通る最も近い場所へ移動します。そこでもまだ遮られる場合は、別の場所を試します。\n\n陸上または水上で戦うビークル向けです。デフォルトはオフです。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BlockedSecondsBeforeMoving": {
+      "v": 1,
+      "t": "{0}s遮られたら移動",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BlockedSecondsBeforeMoving_tip": {
+      "v": 1,
+      "t": "ビークルが移動するまでに、武器が地形に途切れなく遮られている必要がある時間です。短すぎると、荒れた地面が射撃を遮るたびに不安定に動き回ります。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FiringPositionSearchRadius": {
+      "v": 1,
+      "t": "射撃位置を最大{0}m先まで探す",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FiringPositionSearchRadius_tip": {
+      "v": 1,
+      "t": "射線を確保するためにビークルが移動する最大距離です。常に条件を満たす最も近い位置を選びます。",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NoFiringPosition": {
+      "v": 1,
+      "t": "地形が射撃を遮っており、{0}m以内に射線の通る場所がありません",
+      "s": 0,
+      "d": ""
+    },
+    "Message_MovingToFiringPosition": {
+      "v": 1,
+      "t": "地形が射撃を遮っています。射撃位置まで{0}m移動中",
+      "s": 0,
+      "d": ""
+    },
+    "Message_HoldingFiringPosition": {
+      "v": 1,
+      "t": "射線の通る射撃位置を維持中",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

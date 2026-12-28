@@ -1,0 +1,413 @@
+{
+  "Items": {
+    "String_Simple": {
+      "v": 1,
+      "t": "Einfach",
+      "s": 0,
+      "d": ""
+    },
+    "String_Default": {
+      "v": 1,
+      "t": "Standard",
+      "s": 0,
+      "d": ""
+    },
+    "String_Actual": {
+      "v": 2,
+      "t": "Istwert (Prozessvariable)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Desired": {
+      "v": 2,
+      "t": "Erwünscht (Sollwert)",
+      "s": 0,
+      "d": ""
+    },
+    "b_AutotuningSettings": {
+      "v": 1,
+      "t": "Öffnen Sie die << Auto-Optimierungseinstellungen >> für diese PID",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Pid": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoneConstant": {
+      "v": 1,
+      "t": "Keiner (konstant)",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type_Desc": {
+      "v": 2,
+      "t": "Verwende den Controller {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type": {
+      "v": 1,
+      "t": "Type:",
+      "s": 0,
+      "d": ""
+    },
+    "Section_TypeSelection": {
+      "v": 1,
+      "t": "Typauswahl",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint_Tip": {
+      "v": 1,
+      "t": "Ändere den Fake-Sollwert",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Disable": {
+      "v": 1,
+      "t": "Fake-Sollwert deaktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint": {
+      "v": 1,
+      "t": "Fake-Sollwert aktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime": {
+      "v": 1,
+      "t": "<<Ableitungs>>zeit {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain": {
+      "v": 1,
+      "t": "<<Verstärkungsfaktor>>: ",
+      "s": 0,
+      "d": ""
+    },
+    "Table_PidModeSettings": {
+      "v": 1,
+      "t": "PID-Moduseinstellungen",
+      "s": 0,
+      "d": ""
+    },
+    "Table_NoneMode": {
+      "v": 1,
+      "t": "Einstellungen für den Modus 'Keiner'",
+      "s": 0,
+      "d": ""
+    },
+    "Table_DefaultMode": {
+      "v": 1,
+      "t": "Einstellungen für 'Standardmodus'",
+      "s": 0,
+      "d": ""
+    },
+    "Header_PidWorks_Tip": {
+      "v": 1,
+      "t": "Der folgende Text erklärt, wie ein PID-Controller funktioniert",
+      "s": 0,
+      "d": ""
+    },
+    "String_Pid": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "String_Integral": {
+      "v": 1,
+      "t": "Integral",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type_Tip": {
+      "v": 1,
+      "t": "Wähle den Typ des Controllers, den du verwenden möchtest. Wenn du 'Keiner' wählst, ist das zurückgegebene Steuersignal immer null. Auf diese Weise kannst du Allzweck-PIDs effektiv in deinen Entwurf integrieren, ohne dass sie mit KI-PIDs in Konflikt geraten.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_SetPointAdjustment": {
+      "v": 1,
+      "t": "Sollwerteinstellung",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint": {
+      "v": 1,
+      "t": "<<Fake>>-Sollwert: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Tip": {
+      "v": 1,
+      "t": "Erstelle einen Fake-Sollwert, damit du dein Fahrzeug z.B. mit einer Neigung von 5 Grad statt 0 Grad fahren lassen kannst.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NecessaryComponents_Tip": {
+      "v": 1,
+      "t": "Wenn Ihnen keine AI-PID-Blöcke zugewiesen sind, können Sie die Option PID Controller nicht verwenden",
+      "s": 0,
+      "d": ""
+    },
+    "b_AutotuningSettings_Tip": {
+      "v": 1,
+      "t": "Für bestimmte PIDs können Sie einen Autotuner verwenden. Klicken Sie hier, um mehr zu erfahren, Zeit zu sparen und Kopfschmerzen zu vermeiden!",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime_Desc": {
+      "v": 1,
+      "t": "Setze die Ableitungs-Vorhersagezeit des PID auf {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime_Desc": {
+      "v": 1,
+      "t": "Setze die Integral-Ausgleichszeit des PID auf {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Saturated": {
+      "v": 1,
+      "t": "Stellgröße gesättigt ({0}). Sollwert {1}. Aktueller Wert {2}.",
+      "s": 0,
+      "d": ""
+    },
+    "String_None": {
+      "v": 1,
+      "t": "Keiner",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DerivativeTime": {
+      "v": 1,
+      "t": "Td ist die Ableitungszeit, und wenn du sie auf 2 Sekunden einstellst, wird das System den Fehler 2 Sekunden im Voraus vorhersagen und versuchen, ihn jetzt zu beseitigen. Die Vorhersage des Fehlers 2 Sekunden im Voraus ist im Allgemeinen sehr, sehr ungenau, also halte diesen Wert niedrig (z.B. Hundertstelsekunden)",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Pid_Tip": {
+      "v": 1,
+      "t": "Passe die Einstellungen des PID-Controllers an und zeige die Graphen an",
+      "s": 0,
+      "d": ""
+    },
+    "String_Pid_Tip": {
+      "v": 1,
+      "t": "<color=red>Rot ist der Systemsollwert (SP). Dies ist die Forderung.</color><color=lime>\nGrün ist die Prozessvariable (PV). Dies ist der aktuelle Wert</color><color=cyan>\nBlau ist die Steuervariable (CV). Dies ist die Ausgabe vom PID und die Eingabe in die Antriebssysteme. Ihre Maximal- und Minimalwerte befinden sich oben bzw. unten in der Grafik.</color><color=white>\nWeiß ist der Wert des Integral Term (I * kP / Ti). Er hat seinen Maximal- und Minimalwert oben bzw. unten in der Grafik.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SystemSetPoint": {
+      "v": 1,
+      "t": "<color=red>Rot ist der Systemsollwert (SP). Dies ist die Forderung.</color><color=lime>\nGrün ist die Prozessvariable (PV). Dies ist der aktuelle Wert</color><color=cyan>\nBlau ist die Steuervariable (CV). Dies ist die Ausgabe vom PID und die Eingabe in die Antriebssysteme. Ihre Maximal- und Minimalwerte befinden sich oben bzw. unten in der Grafik.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Drive": {
+      "v": 2,
+      "t": "Antrieb (Stellgröße)",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint_Desc": {
+      "v": 2,
+      "t": "Fake-Sollwert von {0} auf {1} ändern",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Enable": {
+      "v": 1,
+      "t": "Fake-Sollwert aktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Section_FakeSetPointAdjustment": {
+      "v": 1,
+      "t": "Fake-Sollwerteinstellung",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NecessaryComponents_DontHave": {
+      "v": 1,
+      "t": "Sie müssen diesem Steuermodul Komponenten zuordnen, um die PID-Option nutzen zu können. Rückkehr zum Standard Controller, bis es korrigiert ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Desc": {
+      "v": 1,
+      "t": "Setze die Verstärkung des PID auf {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ToUseThisPidOption": {
+      "v": 1,
+      "t": "Sie verfügen über die notwendigen Komponenten, um diese PID-Option nutzen zu können.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime_Tip": {
+      "v": 1,
+      "t": "Passe die Ableitungs-Vorhersagezeit des PID an. Setze diesen Wert sehr niedrig, um ihn zu ignorieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime_Tip": {
+      "v": 1,
+      "t": "Passe die Integral-Ausgleichszeit des PID an. Um den Integralterm aufzuheben, stelle diese Zahl hoch ein. Wenn diese Zahl niedrig ist, wird das Integral sehr wichtig.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Tip": {
+      "v": 1,
+      "t": "Stellen Sie den Zuwachs der PID ein. Fangen Sie niedrig an und erhöhen Sie nur bei Bedarf.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Tip": {
+      "v": 1,
+      "t": "Zeigt die Ausgabe (Stellgröße) an und warnt, wenn die Ausgabe gesättigt ist (-100% oder +100%). Wenn die Ausgabe gesättigt ist, solltest du die Verstärkung reduzieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Normal": {
+      "v": 1,
+      "t": "Die Stellgröße ist {0}. Sollwert {1}. Aktueller Wert {2}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SettingTiToMaximumValue": {
+      "v": 1,
+      "t": "Du kannst einen PI-Controller erstellen, indem du Td auf 0 setzt. Du kannst einen PD-Controller erstellen (tu das nicht!), indem du Ti auf den Maximalwert setzt. Du kannst einen P-Controller erstellen, indem du Td auf 0 und Ti auf den Maximalwert setzt.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SystemGain": {
+      "v": 1,
+      "t": "kP ist die Verstärkung des Systems. Beginne mit sehr kleinen Zahlen, damit die Stellgröße nicht gesättigt wird. Du erhältst eine Warnung, wenn die Stellgröße gesättigt ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_IntegralTime": {
+      "v": 1,
+      "t": "\"Ti\" ist die Integralzeit, und wenn du sie auf 2 Sekunden einstellst, versucht das System im Laufe der nächsten 2 Sekunden alle zuvor integrierten Fehler zu korrigieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StandardForm": {
+      "v": 1,
+      "t": "Dieser PID liegt in der \"Standardform\" vor. Die Stellgröße ist \"kP\" (e + I/Ti + Td d), wobei \"kP\" die Verstärkung, \"Ti\" die Integralzeit, \"Td\" die Ableitungszeit, \"I\" das Integral des Fehlers über die gesamte Zeit und \"d\" die Änderungsrate des Fehlers mit der Zeit ist. \"e\" ist der aktuelle Fehler.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_PidWorks": {
+      "v": 1,
+      "t": "Wie ein PID funktioniert",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_HelpPid_Tip": {
+      "v": 1,
+      "t": "Lies, wie PID-Controller funktionieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_HelpPid": {
+      "v": 1,
+      "t": "Hilfe und Erklärung von PIDs",
+      "s": 0,
+      "d": ""
+    },
+    "String_Error": {
+      "v": 1,
+      "t": "Fehler (Prozessvariable - Sollwert)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PidNotOkay": {
+      "v": 1,
+      "t": "PID <color=red> (AI PID-Block zuweisen) </color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Error": {
+      "v": 1,
+      "t": "Stellgröße ist {0}. Fehler {1}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Saturated_NoSetPoint": {
+      "v": 1,
+      "t": "Stellgröße gesättigt ({0}). Fehler {1}.",
+      "s": 0,
+      "d": ""
+    },
+    "String_SystemSetPointsp": {
+      "v": 2,
+      "t": "<color=red> Rot ist der Sollwert (SP) des Systems.  Das ist die Vorgabe.</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcessVariablePv": {
+      "v": 1,
+      "t": "<color=lime>Grün ist der Istwert (PV). Das ist der aktuelle Wert.</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcessVariablePv2": {
+      "v": 1,
+      "t": "<color=lime>Der Controller hat einen Sollwert (SP) von 0, daher kann die grüne Linie, der Istwert (PV), vereinfacht als Fehler gelesen werden. Sie sollte so nah wie möglich an 0 (dünne schwarze Linie) gebracht werden.</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableCv": {
+      "v": 3,
+      "t": "<color=cyan>Blau ist die Stellgröße (CV). Das ist die Ausgabe des PID und die Eingabe für die Antriebssysteme. Ihr Maximal- und Minimalwert liegen am oberen bzw. unteren Rand des Diagramms.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_NwhiteIs": {
+      "v": 3,
+      "t": "\nWeiß ist der Wert des Integralanteils (I * kP / Ti). Sein Maximal- und Minimalwert liegen am oberen bzw. unteren Rand des Diagramms.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime": {
+      "v": 1,
+      "t": "<<Integral>>zeit {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Off": {
+      "v": 1,
+      "t": "aus",
+      "s": 0,
+      "d": ""
+    },
+    "Table_BasicMode": {
+      "v": 1,
+      "t": "Einstellungen für den Modus \"Einfach\"",
+      "s": 0,
+      "d": ""
+    },
+    "String_Basic": {
+      "v": 1,
+      "t": "Einfach",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Tip2": {
+      "v": 2,
+      "t": "Stelle die Verstärkung des PID ein. Fang niedrig an und erhöhe sie nur bei Bedarf. Ein kleines, leichtes Fahrzeug braucht eine viel niedrigere Verstärkung als ein großes. Gib sie in das Feld ein, um bis auf 0.00001 herunterzugehen.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

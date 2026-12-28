@@ -1,0 +1,143 @@
+{
+  "Items": {
+    "Display_GiveGround": {
+      "v": 2,
+      "t": "The walker backs off without turning, so it keeps its armour and guns on the enemy. It only gains range on something slower than itself. Every change of direction costs a few steps, hence the two speeds below.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "For walkers. Keeps the enemy dead ahead, holds its range by walking forwards and backwards, and side steps to move around. It never turns its back.\n\nWorks best with the Walker movement manoeuvre.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Display_Plant": {
+      "v": 1,
+      "t": "A walker shoots much better standing still than walking. The margin below stops it flicking between the two.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Ground_Always": {
+      "v": 1,
+      "t": "Whenever we are inside our range",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Ground_Always_Tip": {
+      "v": 1,
+      "t": "Always back off to the combat distance, whatever the enemy is doing. Holds the range well, but the walker spends a lot of time walking backwards.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Ground_Closing": {
+      "v": 1,
+      "t": "When something is closing on us",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Ground_Closing_Tip": {
+      "v": 1,
+      "t": "Only back off when the enemy is heading towards you. Being inside your range because you walked there doesn't count.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Ground_Never": {
+      "v": 1,
+      "t": "Never - fight where we stand",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Ground_Never_Tip": {
+      "v": 1,
+      "t": "Never walk backwards. If the enemy gets close, fight from where you are. Good for slow walkers that couldn't get away anyway.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Side_Both": {
+      "v": 1,
+      "t": "Both, swapping on a timer",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Side_Both_Tip": {
+      "v": 1,
+      "t": "Circle one way for a while, then the other. Harder to hit, but some time is lost changing direction.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Side_Left": {
+      "v": 1,
+      "t": "Left only",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Side_Left_Tip": {
+      "v": 1,
+      "t": "Always circle to the left. Predictable, but no time is lost changing direction.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Side_Right": {
+      "v": 1,
+      "t": "Right only",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "Side_Right_Tip": {
+      "v": 1,
+      "t": "Always circle to the right. Useful when the weapons or armour aren't symmetrical.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "String_AlwaysBacksOff": {
+      "v": 1,
+      "t": ", backing off to hold that range",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "String_BacksOffFromClosing": {
+      "v": 1,
+      "t": ", backing off from anything closing at {0}m/s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "String_HoldsStation": {
+      "v": 1,
+      "t": "Holds station facing the enemy",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "String_KeepsMoving": {
+      "v": 1,
+      "t": ", keeping on the move at {0}m.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "String_Plants": {
+      "v": 1,
+      "t": ", planting to shoot once within {0}m of {1}m.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "String_StandsItsGround": {
+      "v": 1,
+      "t": ", standing its ground when crowded",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "String_WorksRound": {
+      "v": 1,
+      "t": "Faces the enemy and works round it by {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Skirmish behaviour",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Behaviours\\BehaviourWalkerSkirmish.cs"
+    }
+  },
+  "Language": 1
+}

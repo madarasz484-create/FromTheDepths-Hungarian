@@ -1,0 +1,203 @@
+{
+  "Items": {
+    "Attribute_MotorDrive": {
+      "v": 1,
+      "t": "Motor drive",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\SpinnerParams.cs"
+    },
+    "Attribute_MotorDrive_tip": {
+      "v": 2,
+      "t": "Motor drive uses engine power proportional to spin speed and mass.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\SpinnerParams.cs"
+    },
+    "Attribute_UpwardsForceFraction": {
+      "v": 1,
+      "t": "Upwards force fraction",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\SpinnerParams.cs"
+    },
+    "Attribute_UpwardsForceFraction_tip": {
+      "v": 1,
+      "t": "The fraction of the force that is applied directly upwards.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\SpinnerParams.cs"
+    },
+    "Attribute_AdvControllerInstaspinFactor": {
+      "v": 1,
+      "t": "Adv Controller Insta-spin factor",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\SpinnerParams.cs"
+    },
+    "Attribute_AdvControllerInstaspinFactor_tip": {
+      "v": 1,
+      "t": "When not set to zero commands from the Adv Control system and spin block controller will trigger an instantaneous change in rotation rate rather than having their normal effect of increasing or decreasing the resting rotation rate.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\SpinnerParams.cs"
+    },
+    "Attribute_SpeedDetermined": {
+      "v": 1,
+      "t": "\"Rotate\" at a speed determined by the rate controller",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\SpinnerParams.cs"
+    },
+    "Attribute_SpeedDetermined_tip": {
+      "v": 1,
+      "t": "In rotation mode the speed of rotation is fixed, unless you toggle this setting on in which case it will use the speed currently set in the rate controller",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\SpinnerParams.cs"
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Spin Block",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "A Subconstruct that can rotate blocks built upon them",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Tip_PressQToChange": {
+      "v": 1,
+      "t": "Press <<Q>> to change the settings of the spinner",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Tip_ContinuousMode": {
+      "v": 1,
+      "t": "Mode : Continuous",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Tip_ReversedContinuousMode": {
+      "v": 1,
+      "t": "Mode : Continuous ( REVERSED!)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Tip_RotatableMode": {
+      "v": 1,
+      "t": "Mode : rotatable",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Tip_RotationValue": {
+      "v": 1,
+      "t": "Rotation : {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Tip_ReversedRotatableMode": {
+      "v": 1,
+      "t": "Mode : rotatable (REVERSED)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Tip_MotorFactorAdjusted": {
+      "v": 1,
+      "t": "Motor factor adjusted to {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Tip_UpFractionAdjusted": {
+      "v": 1,
+      "t": "Up fraction adjusted to {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Tip_Locked": {
+      "v": 1,
+      "t": "<!Locked!!>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Return_XRadiansPerSecond": {
+      "v": 1,
+      "t": "Speed : {0} x {1} = {2} radians per second",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Return_PowerScaleIs0": {
+      "v": 1,
+      "t": "Speed 0 as power scale is 0.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Return_RadiansPerSecond": {
+      "v": 1,
+      "t": "Speed : {0} radians per second",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Return_XRadiansPerSecond2": {
+      "v": 1,
+      "t": "Speed : {0} x {1} = {2} radians per second",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Attribute_ReverseRotationInReverse": {
+      "v": 1,
+      "t": "Reverse rotation angle when vehicle going backwards",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\SpinnerParams.cs"
+    },
+    "Attribute_ReverseRotationInReverse_tip": {
+      "v": 1,
+      "t": "Flip the rotation angle when vehicle is going in reverse. Useful when used with large rudders.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\SpinnerParams.cs"
+    },
+    "Tip_Power": {
+      "v": 1,
+      "t": "Power use: {0}/{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Tip_ConstructMass": {
+      "v": 1,
+      "t": "Construct weight",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Attribute_IsLocked": {
+      "v": 1,
+      "t": "Is locked",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\SpinnerParams.cs"
+    },
+    "Attribute_AngleRange": {
+      "v": 1,
+      "t": "Angle range {0}° to {1}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\SpinnerParams.cs"
+    },
+    "Attribute_AngleRange_tip": {
+      "v": 1,
+      "t": "How far the spin block may turn in the rotate to angle modes. Leave it at -180 to 180 to let it turn all the way round.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\SpinnerParams.cs"
+    },
+    "Tip_AngleRange": {
+      "v": 1,
+      "t": "Angle range: {0}° to {1}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Tip_FastTurnCost": {
+      "v": 1,
+      "t": "Turning to an angle faster than {0} rad/s costs {1} power",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    },
+    "Tip_SupportCost": {
+      "v": 1,
+      "t": "Holding the vehicle up costs {0} power while walking, shared between the legs with a foot down",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\SpinBlocks\\Spinners.cs"
+    }
+  },
+  "Language": 1
+}

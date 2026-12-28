@@ -1,0 +1,89 @@
+{
+  "Items": {
+    "Attribute_TimePerSample": {
+      "v": 1,
+      "t": "Tempo por amostra {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimePerSample_tip": {
+      "v": 1,
+      "t": "O tempo gasto para medir a aceleração em cada passo. Quanto maior, mais preciso, mas se o processo todo demorar demais, tudo pode dar errado...",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Steps": {
+      "v": 1,
+      "t": "Passos {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Steps_tip": {
+      "v": 1,
+      "t": "O número de passos medidos (entre -1 e 1)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RampingPoint": {
+      "v": 1,
+      "t": "Ponto de rampa {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RampingPoint_tip": {
+      "v": 1,
+      "t": "O sistema de ajuste vai subir em rampa por este valor e depois descer até menos este valor. Para rolagem, arfagem e guinada, valores de 30 (graus) são adequados. Para o eixo de pairar, um valor de 50 (metros) é adequado.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ErrorWeighting": {
+      "v": 1,
+      "t": "Peso do erro {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ErrorWeighting_tip": {
+      "v": 1,
+      "t": "A ferramenta mede o erro somando o (tempo de rampa em segundos) à (integral do erro absoluto de posição multiplicada por este termo de erro). Se quiser que o tempo de rampa seja mais importante, defina este valor baixo. Se quiser que a estabilidade em repouso seja mais importante, defina este valor alto.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Gain": {
+      "v": 1,
+      "t": "Ganho {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Gain_tip": {
+      "v": 1,
+      "t": "O kP (ganho)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DerivativeTime": {
+      "v": 1,
+      "t": "Tempo derivativo {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DerivativeTime_tip": {
+      "v": 1,
+      "t": "O kD (tempo derivativo) em segundos",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IntegralTime": {
+      "v": 1,
+      "t": "Tempo integral {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IntegralTime_tip": {
+      "v": 1,
+      "t": "O kI (tempo integral) em segundos",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

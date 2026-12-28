@@ -1,0 +1,95 @@
+{
+  "Items": {
+    "Attribute_AIBehaviourInput": {
+      "v": 1,
+      "t": "KI-Verhaltenseingang",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AIBehaviourInput_tip": {
+      "v": 1,
+      "t": "Sendet Steuerpunktdaten an KI-Module vom Typ Steckplatinen-Verhaltensverknüpfung",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Filter": {
+      "v": 1,
+      "t": "Filtertext",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Sendet Steuerpunktdaten an KI-Verhalten vom Typ Steckplatinen-Verhaltensverknüpfung",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AimPointInput": {
+      "v": 1,
+      "t": "Der Steuerpunkt, der an die KI übergeben wird (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ImpliedDistanceInput": {
+      "v": 1,
+      "t": "Die Gesamtlänge der Strecke (float)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookAtInputOffset": {
+      "v": 2,
+      "t": "[Optional] Ein Versatz für die Drehung des Fahrzeugs relativ zum Blickpunkt, nützlich für Breitseiten. Vektoren werden als Eulerwinkel für Nicken/Gieren/Rollen behandelt (Quaternion/Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PriorityInput": {
+      "v": 1,
+      "t": "[Optional] Die Priorität dieses Moduls. Danach wird ausgewählt, welches Modul der KI seine Daten liefert. Ein niedrigerer Wert bedeutet höhere Priorität.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Displayed": {
+      "v": 2,
+      "t": "Filter: {0}\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Input_FilterString": {
+      "v": 1,
+      "t": "Filtertext",
+      "s": 0,
+      "d": ""
+    },
+    "Input_FilterString_Tip": {
+      "v": 1,
+      "t": "Gib ein Stichwort ein, mit dem die KI nach diesem Modul suchen kann",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasNoOutputs": {
+      "v": 1,
+      "t": "Hat keine Ausgänge",
+      "s": 0,
+      "d": ""
+    },
+    "Return_FullRotation": {
+      "v": 1,
+      "t": "[Optional] Die gewünschte Enddrehung des Fahrzeugs als Quaternion, oder bei einem Vektor die Eulerwinkel dieser Quaternion-Drehung. Nur ein Richtungseingang ist erforderlich. (Quaternion/Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookDirection": {
+      "v": 1,
+      "t": "[Optional] Die Richtung, in die geblickt wird. Nur ein Richtungseingang ist erforderlich. (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookCoordinate": {
+      "v": 1,
+      "t": "[Optional] Die Koordinate, auf die geblickt wird. Nur ein Richtungseingang ist erforderlich. (Vector3)",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

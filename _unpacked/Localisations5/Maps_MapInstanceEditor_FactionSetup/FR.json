@@ -1,0 +1,593 @@
+{
+  "Items": {
+    "DropDown_PlayerControlled": {
+      "v": 1,
+      "t": "Contrôlée par le joueur",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerControlled_Tip": {
+      "v": 1,
+      "t": "Cette faction est contrôlée par le joueur et aucune IA ne donne d'ordres à la flotte",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GeneralPurposeAi": {
+      "v": 1,
+      "t": "IA généraliste",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GeneralPurposeAi_Tip": {
+      "v": 1,
+      "t": "Cette faction est contrôlée par l'IA.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsPresentInInstance": {
+      "v": 1,
+      "t": "Faction présente dans l'instance",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsPresentInInstance_Tip": {
+      "v": 1,
+      "t": "Cette faction est présente dans l'instance",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsRemoved": {
+      "v": 1,
+      "t": "Faction retirée de l'instance",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsRemoved_Tip": {
+      "v": 1,
+      "t": "Cette faction est retirée de l'instance. Dans la mesure du possible, ses références en jeu seront supprimées.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_WorldPosition": {
+      "v": 1,
+      "t": "Position dans le monde",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_WorldPosition_Tip": {
+      "v": 1,
+      "t": "Les coordonnées sont des coordonnées du monde.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnOnForce": {
+      "v": 1,
+      "t": "Apparition sur une force",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnOnForce_Tip": {
+      "v": 1,
+      "t": "Les coordonnées sont relatives à une force donnée.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsSet": {
+      "v": 1,
+      "t": "Drapeau et couleurs de flotte imposés",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsSet_Tip": {
+      "v": 1,
+      "t": "Les personnages joueurs ne peuvent pas remplacer le drapeau et les couleurs d'équipe de la faction",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsOverrideable": {
+      "v": 1,
+      "t": "Drapeau et couleurs de flotte modifiables",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsOverrideable_Tip": {
+      "v": 1,
+      "t": "Les personnages joueurs peuvent remplacer le drapeau et les couleurs d'équipe de la faction",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UsableOnMapStart": {
+      "v": 1,
+      "t": "Point d'apparition utilisable seulement au début",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UsableOnMapStart_Tip": {
+      "v": 1,
+      "t": "Point d'apparition initial, indisponible ensuite",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusable": {
+      "v": 1,
+      "t": "Point d'apparition réutilisable après la mort et au début",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusable_Tip": {
+      "v": 1,
+      "t": "Point d'apparition utilisable en toutes circonstances",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusableAfterDeath": {
+      "v": 1,
+      "t": "Point d'apparition réutilisable après la mort seulement",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusableAfterDeath_Tip": {
+      "v": 1,
+      "t": "Ne peut pas être choisi comme point d'apparition de départ.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected": {
+      "v": 1,
+      "t": "Aucune force sélectionnée",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected_Tip": {
+      "v": 1,
+      "t": "Vous devrez sélectionner une force à un moment donné, ou revenir au référentiel du monde.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Name": {
+      "v": 1,
+      "t": "{0} {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ErrorChecking": {
+      "v": 1,
+      "t": "Vérification des erreurs",
+      "s": 0,
+      "d": ""
+    },
+    "String_NameDesc": {
+      "v": 1,
+      "t": "{0} ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FactionSelector": {
+      "v": 1,
+      "t": "Sélection de la faction",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FactionSetup": {
+      "v": 1,
+      "t": "Configuration de la faction",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Material": {
+      "v": 2,
+      "t": "Ressources de départ",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Material_Tip": {
+      "v": 2,
+      "t": "Ressources de départ / matériaux utilisables par une faction. Par défaut 1000 pour les joueurs et infini pour les factions IA",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MultiplayerMaterialFactor": {
+      "v": 1,
+      "t": "Facteur de matériaux multijoueur",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MultiplayerMaterialFactor_Tip": {
+      "v": 1,
+      "t": "Donne à cette faction plus ou moins de matériaux que les autres factions. La valeur 1 est la valeur par défaut et correspond à 100 %.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetResourcesInfinite": {
+      "v": 1,
+      "t": "Rendre les ressources infinies",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetResourcesInfinite_Tip": {
+      "v": 1,
+      "t": "Rend toutes les ressources infinies",
+      "s": 0,
+      "d": ""
+    },
+    "Option_VolumeAllowance": {
+      "v": 1,
+      "t": "Volume autorisé",
+      "s": 0,
+      "d": ""
+    },
+    "Option_VolumeAllowance_Tip": {
+      "v": 2,
+      "t": "Règle le volume autorisé pour toutes les unités. Une fois ce volume atteint par un véhicule, le joueur ne peut plus rien y construire. Les réparations s'arrêtent aussi quand ce volume de blocs intacts est atteint.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetVolumeAllowanceInfinite": {
+      "v": 1,
+      "t": "Rendre le volume autorisé infini",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetVolumeAllowanceInfinite_Tip": {
+      "v": 1,
+      "t": "Rend toutes les ressources infinies",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PlayerSpawnPointSelect": {
+      "v": 1,
+      "t": "Sélection du point d'apparition du joueur",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewSpawnPoint": {
+      "v": 1,
+      "t": "Ajouter un point d'apparition",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewSpawnPoint_Tip": {
+      "v": 1,
+      "t": "Ajoute un point d'apparition pour les joueurs de cette faction. Les points d'apparition sont sélectionnables dans les missions scénarisées et les modes multijoueur. Le premier point d'apparition de l'équipe 0 sert aux campagnes solo.",
+      "s": 0,
+      "d": ""
+    },
+    "String_NewSpawnPoint": {
+      "v": 1,
+      "t": "Nouveau point d'apparition",
+      "s": 0,
+      "d": ""
+    },
+    "String_NewSpawnPoint_Desc": {
+      "v": 1,
+      "t": "Sans description",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PlayerSpawnEdit": {
+      "v": 1,
+      "t": "Modification de l'apparition du joueur",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ReferenceFrameForce": {
+      "v": 1,
+      "t": "Avec le référentiel FORCE et la position [0,0,0], le joueur apparaît si possible dans le siège de la force sélectionnée",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ChairIndex": {
+      "v": 1,
+      "t": "Index du siège",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ChairIndex_Tip": {
+      "v": 1,
+      "t": "Sélectionnez le siège dans lequel apparaître. Cela permet de définir des apparitions de pilote et de tireur sur les véhicules. Procédez par essais pour savoir quel siège est lequel.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ReferenceFrameForce2": {
+      "v": 1,
+      "t": "Avec le référentiel FORCE et une position autre que [0,0,0], le joueur apparaît à cette position relative à la force (droite, haut, avant). Réglez la position sur [0,0,0] pour apparaître automagiquement dans le siège.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnEast/West": {
+      "v": 1,
+      "t": "Apparition du joueur Est(+)/Ouest(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnRelativeEastWest": {
+      "v": 1,
+      "t": "Apparition du joueur relative à la force Droite(+)/Gauche(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayeSpawnEast/West_Tip": {
+      "v": 1,
+      "t": "Position d'apparition par défaut Est-Ouest des joueurs de cette équipe.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnNorth/South": {
+      "v": 1,
+      "t": "Apparition du joueur Nord(+)/Sud(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnRelativeNorthSouth": {
+      "v": 1,
+      "t": "Apparition du joueur relative à la force Avant(+)/Arrière(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnNorth/South_Tip": {
+      "v": 1,
+      "t": "Position d'apparition par défaut Nord-Sud des joueurs de cette équipe.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerAltitude": {
+      "v": 1,
+      "t": "Altitude du joueur (niveau de la mer = 0)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnRelativeUpDown": {
+      "v": 1,
+      "t": "Apparition du joueur relative à la force Haut(+)/Bas(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerAltitude_Tip": {
+      "v": 1,
+      "t": "Altitude d'apparition des joueurs de cette équipe.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerRotationYawAngle": {
+      "v": 1,
+      "t": "Angle de lacet du joueur (0 = nord, 90 = est)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerRotationRelative": {
+      "v": 1,
+      "t": "Rotation du joueur relative à la force (0 = avant, 90 = droite)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerRotationYawAngle2": {
+      "v": 1,
+      "t": "Rotation des joueurs apparaissant dans cette équipe.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnPlayer": {
+      "v": 1,
+      "t": "Faire apparaître le joueur ici",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnPlayer_Tip": {
+      "v": 1,
+      "t": "Testez ce point d'apparition en y apparaissant vous-même",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisSpawnPoint": {
+      "v": 1,
+      "t": "Supprimer ce point d'apparition",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisSpawnPoint_Tip": {
+      "v": 1,
+      "t": "Retire ce point d'apparition",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointDeletion": {
+      "v": 1,
+      "t": "Suppression du point d'apparition",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointDeletion_Desc": {
+      "v": 1,
+      "t": "Voulez-vous vraiment supprimer {0} ?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointPosition": {
+      "v": 1,
+      "t": "Impossible d'obtenir la position du point d'apparition",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointPosition_Desc": {
+      "v": 1,
+      "t": "La position du point d'apparition n'a pas pu être déterminée correctement",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointRotation": {
+      "v": 1,
+      "t": "Impossible d'obtenir la rotation du point d'apparition",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointRotation_Desc": {
+      "v": 1,
+      "t": "La rotation du point d'apparition n'a pas pu être déterminée correctement",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FavouriteEditor": {
+      "v": 1,
+      "t": "Éditeur de favoris",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Blueprint_Tip": {
+      "v": 1,
+      "t": "Le nom du plan sert, dans certains cas, à choisir les images de renseignement et doit être identique au nom du fichier du véhicule sur le disque.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Unlock": {
+      "v": 1,
+      "t": "Déblocage après [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Unlock_Tip": {
+      "v": 1,
+      "t": "Règle le moment de l'instance auquel ce favori sera débloqué et prêt à l'emploi.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveThisFavourite": {
+      "v": 1,
+      "t": "Retirer ce favori",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveThisFavourite_Tip": {
+      "v": 2,
+      "t": "Retire définitivement ce modèle favori",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FavouritesBarSelect": {
+      "v": 1,
+      "t": "Sélection de la barre des favoris",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFavourite": {
+      "v": 1,
+      "t": "Ajouter un favori",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFavourite_Tip": {
+      "v": 1,
+      "t": "Ajoute un « modèle favori ». Ces modèles sont placés dans la « barre de raccourcis de construction » du joueur pour qu'il les utilise pendant l'instance.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Short": {
+      "v": 1,
+      "t": "Nom court...",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LineDescription": {
+      "v": 1,
+      "t": "Description sur une ligne...",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LargerDescription": {
+      "v": 1,
+      "t": "Description plus longue (mais toujours très courte, facultative)...",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Blueprint": {
+      "v": 1,
+      "t": "Nom du plan : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DeleteFaction": {
+      "v": 1,
+      "t": "Supprimer la faction si le QG est perdu",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DeleteFaction_Tip": {
+      "v": 1,
+      "t": "Si la faction perd son QG principal ou n'en a jamais eu, la faction et toutes ses forces sont supprimées",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DontDeleteFaction": {
+      "v": 1,
+      "t": "Garder la faction si le QG est perdu",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DontDeleteFaction_Tip": {
+      "v": 1,
+      "t": "La faction et ses forces ne sont pas supprimées si la faction n'a pas de QG principal",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DropPod": {
+      "v": 1,
+      "t": "Capsule de largage",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DropPod_Tip": {
+      "v": 1,
+      "t": "Le joueur apparaîtra dans une capsule de largage",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Instant": {
+      "v": 1,
+      "t": "Instantané",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Instant_Tip": {
+      "v": 1,
+      "t": "Le joueur apparaîtra instantanément",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerOnly": {
+      "v": 1,
+      "t": "Joueur seul (sans avatar)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerOnly_Tip": {
+      "v": 1,
+      "t": "Impossible de faire apparaître un avatar ici, seulement le joueur/la caméra.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_BothPlayerAndAvatar": {
+      "v": 1,
+      "t": "Joueur ET avatar",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_BothPlayerAndAvatar_Tip": {
+      "v": 1,
+      "t": "Le joueur apparaîtra et fera immédiatement apparaître un avatar.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerAndAvailableForAvatar": {
+      "v": 1,
+      "t": "Joueur et disponible pour l'avatar",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerAndAvailableForAvatar_Tip": {
+      "v": 1,
+      "t": "Le joueur apparaîtra instantanément et le point d'apparition sera aussi disponible pour les apparitions d'avatar.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

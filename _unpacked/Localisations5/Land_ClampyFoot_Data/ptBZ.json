@@ -1,0 +1,113 @@
+{
+  "Items": {
+    "Attribute_ClampHeight": {
+      "v": 1,
+      "t": "Altura de fixação",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClampHeight_tip": {
+      "v": 2,
+      "t": "A altura em que o pé se fixa automaticamente (se estiver descendo) e a altura em que o pé é forçado a soltar a fixação",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanClamp": {
+      "v": 1,
+      "t": "Estado da fixação",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanClamp_tip": {
+      "v": 1,
+      "t": "Se a fixação está ativada",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestLean": {
+      "v": 1,
+      "t": "Inclinação máxima {0} graus/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestLean_tip": {
+      "v": 2,
+      "t": "A velocidade com que os controles de arfagem e rolagem podem inclinar o veículo. Por padrão é mais lenta que a curva, para que ele não tombe. Zero significa sem limite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestTurn": {
+      "v": 1,
+      "t": "Curva máxima {0} graus/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestTurn_tip": {
+      "v": 2,
+      "t": "A velocidade com que os controles podem girar o veículo. Segurar a tecla de curva gira nessa taxa, e soltá-la interrompe a curva em vez de deixá-la continuar por inércia. Zero significa sem limite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GaitChannel": {
+      "v": 1,
+      "t": "Nome do canal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GaitChannel_tip": {
+      "v": 1,
+      "t": "O nome do ciclo de caminhada usado para a sincronização. Precisa ser igual ao nome do canal em um bloco acionador de marcha.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Aderência {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "Com que força este pé pode empurrar ao longo do chão antes de escorregar, por newton de peso sobre ele. Com todos os pés apoiados, o veículo pode acelerar a cerca desse número de g. Um é uma boa aderência na terra. Zero cria um patim que sustenta peso mas não consegue empurrar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Nome da perna",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "Em qual perna este pé está. Precisa ser exatamente igual ao nome da perna no quadril acima dele. Define quando o pé se apoia e deixa as articulações acima se estenderem até o pé encontrar o chão.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWindow": {
+      "v": 1,
+      "t": "Apoiado de {0} a {1} do ciclo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWindow_tip": {
+      "v": 1,
+      "t": "A parte do ciclo de caminhada em que este pé fica no chão. Ajuste-a para coincidir com o apoio da articulação que move esta perna. A janela pode passar do fim do ciclo e recomeçar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseGait": {
+      "v": 1,
+      "t": "Sincronizar com um canal de marcha",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseGait_tip": {
+      "v": 1,
+      "t": "Só se fixa durante a parte do ciclo de caminhada deste pé. Sem isso, o pé se fixa sempre que estiver baixo o suficiente e descendo.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

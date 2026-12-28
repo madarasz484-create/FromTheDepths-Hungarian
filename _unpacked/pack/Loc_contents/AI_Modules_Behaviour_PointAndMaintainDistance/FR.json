@@ -1,0 +1,137 @@
+{
+  "Items": {
+    "Attribute_PointAt": {
+      "v": 1,
+      "t": "Pointer vers",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PointAt_desc": {
+      "v": 1,
+      "t": "Pointe vers l'ennemi et garde la distance",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch": {
+      "v": 2,
+      "t": "Tangage max. vers la cible : {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch_tip": {
+      "v": 1,
+      "t": "Angle de tangage minimal/maximal que l'engin adopte pour pointer vers la cible.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisablePitchAboveAzimuth": {
+      "v": 2,
+      "t": "Désactiver le tangage au-delà d'un azimut vers la cible de : {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisablePitchAboveAzimuth_tip": {
+      "v": 1,
+      "t": "Quand l'azimut vers la cible dépasse cet angle, le tangage est maintenu à 0 pour que les virages soient plus rapides et plus stables.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeftEvasionTime": {
+      "v": 2,
+      "t": "Durée d'esquive à gauche : {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeftEvasionTime_tip": {
+      "v": 1,
+      "t": "Temps passé à se déplacer vers la gauche avant de changer de côté",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RightEvasionTime": {
+      "v": 2,
+      "t": "Durée d'esquive à droite : {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RightEvasionTime_tip": {
+      "v": 1,
+      "t": "Temps passé à se déplacer vers la droite avant de changer de côté",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisableEvasionAboveAzimuth": {
+      "v": 2,
+      "t": "Désactiver l'esquive au-delà d'un azimut vers la cible de : {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisableEvasionAboveAzimuth_tip": {
+      "v": 1,
+      "t": "Quand l'azimut vers la cible dépasse cet angle, l'esquive s'arrête pour faciliter le virage et permettre aux armes de suivre la cible.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NeverRetreat": {
+      "v": 1,
+      "t": "Ne pas reculer si trop près",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NeverRetreat_tip": {
+      "v": 1,
+      "t": "Si nous sommes trop près, nous gardons simplement la distance actuelle au lieu d'essayer de reculer ou de battre en retraite vers un point plus éloigné. Utile si notre véhicule recule mal ou vise mal la cible en se déplaçant vers un point éloigné.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PointAtAndMaintain": {
+      "v": 1,
+      "t": "Pointer et garder la distance",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Happy": {
+      "v": 1,
+      "t": "Marche arrière possible (le cas échéant)",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ExposeOurRear": {
+      "v": 1,
+      "t": "{0} est inactif, mais il nous manque la <<marche arrière>>. Nous exposerons notre arrière à l'ennemi.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_StrafingIsRequiredUse": {
+      "v": 1,
+      "t": "La <<translation>> est requise pour utiliser la fonction d'esquive.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_WhilstMaintainingDistance": {
+      "v": 1,
+      "t": "Le <<virage sur place>> est requis pour pointer vers la cible en gardant la distance. Sinon, notre proue dérivera.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoldAConstantPosition": {
+      "v": 1,
+      "t": "L'<<immobilité sans s'écraser>> est requise pour tenir une position (et une direction) constante",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AzimuthBeforeReverse": {
+      "v": 1,
+      "t": "cône de vision pour envisager la marche arrière {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AzimuthBeforeReverse_tip": {
+      "v": 1,
+      "t": "Si notre cible sort de ce cône de vision, nous ferons demi-tour pour battre en retraite.  Réglez-le sur 180 pour ne reculer qu'en marche arrière.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

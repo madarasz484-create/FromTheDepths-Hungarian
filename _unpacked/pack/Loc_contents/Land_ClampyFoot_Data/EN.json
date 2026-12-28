@@ -1,0 +1,113 @@
+{
+  "Items": {
+    "Attribute_ClampHeight": {
+      "v": 1,
+      "t": "Clamp height",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_ClampHeight_tip": {
+      "v": 2,
+      "t": "The height at which the foot will automatically clamp (if going down) and the height at which the foot will be forced to release it's clamp",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_CanClamp": {
+      "v": 1,
+      "t": "Clamping state",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_CanClamp_tip": {
+      "v": 1,
+      "t": "Is clamping activated",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_FastestLean": {
+      "v": 1,
+      "t": "Fastest lean {0} deg/sec",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_FastestLean_tip": {
+      "v": 2,
+      "t": "How fast the pitch and roll controls may lean the vehicle. Slower than turning by default, so it doesn't tip over. Zero means no limit.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_FastestTurn": {
+      "v": 1,
+      "t": "Fastest turn {0} deg/sec",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_FastestTurn_tip": {
+      "v": 2,
+      "t": "How fast the controls may turn the vehicle. Holding the turn key turns at this rate, and letting go stops the turn instead of letting it coast. Zero means no limit.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_GaitChannel": {
+      "v": 1,
+      "t": "Channel name",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_GaitChannel_tip": {
+      "v": 1,
+      "t": "The name of the walk cycle to time against. Must match the channel name on a gait driver block.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Grip {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "How hard this foot can push along the ground before it slips, per newton of weight on it. With every foot planted, the vehicle can accelerate at about this many g. One is a good grip on dirt. Zero makes a skid that carries weight but can't push.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Leg name",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "Which leg this foot is on. Must exactly match the leg name on the hip above it. It sets when the foot plants, and lets the joints above reach down until the foot finds the ground.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_StanceWindow": {
+      "v": 1,
+      "t": "Planted from {0} to {1} of the cycle",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_StanceWindow_tip": {
+      "v": 1,
+      "t": "The part of the walk cycle this foot is on the ground for. Set it to match the stance of the joint driving this leg. The window may wrap past the end of the cycle.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_UseGait": {
+      "v": 1,
+      "t": "Time with a gait channel",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    },
+    "Attribute_UseGait_tip": {
+      "v": 1,
+      "t": "Only clamp during this foot's part of a walk cycle. Without it, the foot clamps whenever it's low enough and moving down.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Feet\\ClampyFootData.cs"
+    }
+  },
+  "Language": 1
+}

@@ -1,0 +1,299 @@
+{
+  "Items": {
+    "c994c61b-86cc-4268-a12f-915270fc785a_header": {
+      "v": 1,
+      "t": "Peilung",
+      "s": 0,
+      "d": ""
+    },
+    "68e8fe02-9798-42a2-bde7-b202f3f4d875_header": {
+      "v": 1,
+      "t": "Entfernung",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Erfassung",
+      "s": 0,
+      "d": ""
+    },
+    "description": {
+      "v": 1,
+      "t": "Erfahre, wie die Erfassungsausrüstung funktioniert",
+      "s": 0,
+      "d": ""
+    },
+    "bba8ee90-aceb-4e32-99a5-7b26e1597df8_header": {
+      "v": 1,
+      "t": "Die Grundlagen",
+      "s": 0,
+      "d": ""
+    },
+    "0bd7b53a-ad38-4bad-b14f-727cadb8fddd_header": {
+      "v": 1,
+      "t": "Wann brauchst du Sensoren?",
+      "s": 0,
+      "d": ""
+    },
+    "0bd7b53a-ad38-4bad-b14f-727cadb8fddd_paragraph": {
+      "v": 1,
+      "t": "In einigen Spielmodi / auf einigen Planeten erfassen Mainframes alle anderen Fahrzeuge automatisch und mit sehr hoher Genauigkeit. Die meisten Planeten und Spielmodi bieten nur ungenaue Erfassungen, manche gar keine. Wenn die automatischen Erfassungen von geringer Qualität sind, brauchst du Erfassungsausrüstung, um genaue Schätzungen von Position und Geschwindigkeit des Feindes zu erhalten.",
+      "s": 0,
+      "d": ""
+    },
+    "68e8fe02-9798-42a2-bde7-b202f3f4d875_paragraph": {
+      "v": 1,
+      "t": "Einer der beiden Parameter, die Erfassungsausrüstung misst, ist die Entfernung. Laser-Entfernungsmesser, Radar- und Sonargeräte sowie Koinzidenzentfernungsmesser können sie gut schätzen.",
+      "s": 0,
+      "d": ""
+    },
+    "c994c61b-86cc-4268-a12f-915270fc785a_paragraph": {
+      "v": 1,
+      "t": "Der zweite Parameter, den Erfassungsausrüstung misst, ist die Peilung. Kameras haben die höchste Peilgenauigkeit. ",
+      "s": 0,
+      "d": ""
+    },
+    "fb7e2e80-a91a-478a-89b0-1cab95bcb3f4_header": {
+      "v": 1,
+      "t": "Position",
+      "s": 0,
+      "d": ""
+    },
+    "fb7e2e80-a91a-478a-89b0-1cab95bcb3f4_paragraph": {
+      "v": 1,
+      "t": "Die Position des Feindes ergibt sich aus seiner Peilung und Entfernung. Der KI-Mainframe kann die für die Berechnung verwendete Peilung und Entfernung über viele verschiedene Erfassungen mitteln. Die geschätzte Position wird gespeichert, damit die Geschwindigkeit des Feindes berechnet werden kann.",
+      "s": 0,
+      "d": ""
+    },
+    "1f18ebaa-7fb1-4f7d-a37f-45d6c6384c1f_header": {
+      "v": 1,
+      "t": "Geschwindigkeit",
+      "s": 0,
+      "d": ""
+    },
+    "1f18ebaa-7fb1-4f7d-a37f-45d6c6384c1f_paragraph": {
+      "v": 1,
+      "t": "Die Geschwindigkeit des Feindes wird aus früheren Positionsschätzungen berechnet. Du kannst dem KI-Mainframe vorgeben, über welchen Zeitraum er die Geschwindigkeit berechnen soll.",
+      "s": 0,
+      "d": ""
+    },
+    "d8b527af-463c-41fc-8695-104846fdfb39_header": {
+      "v": 1,
+      "t": "Erfassungsraten",
+      "s": 0,
+      "d": ""
+    },
+    "d8b527af-463c-41fc-8695-104846fdfb39_paragraph": {
+      "v": 1,
+      "t": "Jeder Sensor hat eine Erfassungsrate, also die Anzahl der Gelegenheiten pro Sekunde, Ziele zu erfassen. Die tatsächliche Erfassungsrate wird zusätzlich durch eine Erfassungswahrscheinlichkeit verändert, die von der Signatur des Ziels und der Entfernung zum Ziel abhängt. Ein Sensor mit einer Erfassungsrate von 20 erzeugt bei einem Ziel mit 50% Erfassungswahrscheinlichkeit im Schnitt 10 Erfassungen pro Sekunde.",
+      "s": 0,
+      "d": ""
+    },
+    "8c01af03-e32b-49eb-acd4-635d44a348a7_header": {
+      "v": 1,
+      "t": "Erfassungssignaturen",
+      "s": 0,
+      "d": ""
+    },
+    "8c01af03-e32b-49eb-acd4-635d44a348a7_paragraph": {
+      "v": 1,
+      "t": "Ein Fahrzeug hat für jede Erfassungsart eine Erfassungssignatur. Du kannst sie im Baumodus anzeigen oder indem du die Erfassungsansicht einschaltest, die gewünschte Erfassungsart auswählst und mit der Maus über das Fahrzeug fährst. Diese nominelle Signatur ist die Entfernung, bei der feindliche Sensoren eine Erfassungswahrscheinlichkeit von 50% haben; darüber hinaus sinkt die Wahrscheinlichkeit langsam und erreicht beim 25-Fachen der nominellen Entfernung schließlich null.",
+      "s": 0,
+      "d": ""
+    },
+    "fa2d4ad3-5b75-4d78-8c80-408cee3b0295_header": {
+      "v": 1,
+      "t": "Rechenleistung",
+      "s": 0,
+      "d": ""
+    },
+    "fa2d4ad3-5b75-4d78-8c80-408cee3b0295_paragraph": {
+      "v": 1,
+      "t": "Jedes Instrument benötigt eine bestimmte Menge an Rechenleistung. Platziere <<Allzweck-Prozessorkarten>>, um diese Leistung bereitzustellen, sonst sinkt deine Erfassungsrate.",
+      "s": 0,
+      "d": ""
+    },
+    "1edfaa9e-43fb-4607-b94c-4b5a478a3d23_header": {
+      "v": 1,
+      "t": "Erfassungen teilen",
+      "s": 0,
+      "d": ""
+    },
+    "1edfaa9e-43fb-4607-b94c-4b5a478a3d23_paragraph": {
+      "v": 1,
+      "t": "KI-Mainframes desselben Teams auf verschiedenen Fahrzeugen können ihre Positionsschätzungen miteinander teilen. Dazu brauchst du einen <<fahrzeugübergreifenden Sender>> an dem Mainframe, der die Erfassungen SENDET. Der EMPFANGENDE Mainframe verwendet die genaueste Positionsschätzung. Da Positionsschätzungen geteilt werden, kann jeder Mainframe weiterhin selbst den besten Zeitraum für die Geschwindigkeitsschätzung wählen. Nur Erfassungen von Fahrzeugen werden geteilt, von Raketen und Projektilen nicht.",
+      "s": 0,
+      "d": ""
+    },
+    "9f07447f-9509-4c8d-8e3f-a510e3cb09cf_header": {
+      "v": 1,
+      "t": "Erfassungsarten",
+      "s": 0,
+      "d": ""
+    },
+    "8a395d23-8777-4cae-9630-ce98f6f6fc3d_header": {
+      "v": 1,
+      "t": "Optisch",
+      "s": 0,
+      "d": ""
+    },
+    "8a395d23-8777-4cae-9630-ce98f6f6fc3d_paragraph": {
+      "v": 1,
+      "t": "Optische Sensoren (Kameras) können durch Glas sehen und Ziele über Wasser erfassen. Retroreflexionssysteme können diese Sensoren jedoch erfassen. Rauch stört die optische Erfassung: Fahrzeuge, die Rauch erzeugen, sind auf größere Entfernung zu sehen (die Rauchwolke ist gut sichtbar), aber optische Sensoren sind ungenau, wenn sich Rauch zwischen Sensor und Ziel befindet.",
+      "s": 0,
+      "d": ""
+    },
+    "e5c3ff21-13a3-42d1-ac15-974bfab6a7b5_header": {
+      "v": 1,
+      "t": "Infrarot",
+      "s": 0,
+      "d": ""
+    },
+    "e5c3ff21-13a3-42d1-ac15-974bfab6a7b5_paragraph": {
+      "v": 1,
+      "t": "Infrarotsensoren erfassen Ziele über Wasser und können nicht durch Retroreflexion aufgespürt werden. Die Ziele müssen heiß sein. IR-Sensoren können durch Rauch sehen. Da schnelle Ziele wegen ihres Antriebs und der Erwärmung durch Luftwiderstand meist heiß sind, ist IR ideal für die genaue Erfassung schneller Ziele.",
+      "s": 0,
+      "d": ""
+    },
+    "2475b13c-10db-4176-96c5-4276c6ba3f76_header": {
+      "v": 1,
+      "t": "Radar",
+      "s": 0,
+      "d": ""
+    },
+    "2475b13c-10db-4176-96c5-4276c6ba3f76_paragraph": {
+      "v": 1,
+      "t": "Radar erfasst Ziele über Wasser, verrät aber feindlichen passiven Radargeräten deine Position. Düppel beeinträchtigen die Genauigkeit aktiver Radargeräte, so wie Rauch die optische Erfassung stört.",
+      "s": 0,
+      "d": ""
+    },
+    "452c3193-da42-4854-8bd1-b91e76e78707_header": {
+      "v": 1,
+      "t": "Sonar",
+      "s": 0,
+      "d": ""
+    },
+    "452c3193-da42-4854-8bd1-b91e76e78707_paragraph": {
+      "v": 1,
+      "t": "Sonar erfasst Ziele unter Wasser, verrät aber feindlichen passiven Sonargeräten deine Position",
+      "s": 0,
+      "d": ""
+    },
+    "6e86ea35-4d2d-4431-b856-5d0fe120b048_header": {
+      "v": 1,
+      "t": "Funküberwachung",
+      "s": 0,
+      "d": ""
+    },
+    "6e86ea35-4d2d-4431-b856-5d0fe120b048_paragraph": {
+      "v": 1,
+      "t": "Du kannst feindliche KI-Funksignale erfassen, wenn sie nah genug sind und du eine Funküberwachung hast.",
+      "s": 0,
+      "d": ""
+    },
+    "041878c2-774e-4874-b3c4-3bfd618b83d2_header": {
+      "v": 1,
+      "t": "Filterung und Schätzung",
+      "s": 0,
+      "d": ""
+    },
+    "5de292cf-b311-463a-83e8-12cbff6d5541_header": {
+      "v": 1,
+      "t": "Peilungsfilterung",
+      "s": 0,
+      "d": ""
+    },
+    "5de292cf-b311-463a-83e8-12cbff6d5541_paragraph": {
+      "v": 1,
+      "t": "Im Mainframe lässt sich ein Zeitintervall für die Peilungsfilterung einstellen. Stellst du es zum Beispiel auf 3 Sekunden, wird jede Peilungsschätzung der letzten 3 Sekunden verwendet, um die aktuelle Peilung des Ziels zu berechnen. Ältere Erfassungen werden auf den aktuellen Zeitpunkt hochgerechnet, um die dabei zu erwartende Verzögerung zu verringern (aber nicht zu beseitigen). Allgemein gilt: Je mehr Peilungsschätzungen du filterst, desto genauer wird deine Peilung. Bei sehr wendigen Zielen auf kurze Entfernung solltest du die Filterzeit der Peilung eventuell verkürzen, damit deine Peilung besser auf die raschen Kurven des Feindes reagiert. Das Spiel gewichtet diese Beobachtungen automatisch nach ihrer Genauigkeit, sodass ein zusätzlicher ungenauer Sensor den Durchschnitt nicht verfälscht.",
+      "s": 0,
+      "d": ""
+    },
+    "6bf1e0a6-7a36-4977-ad54-91073929973f_header": {
+      "v": 1,
+      "t": "Entfernungsfilterung",
+      "s": 0,
+      "d": ""
+    },
+    "6bf1e0a6-7a36-4977-ad54-91073929973f_paragraph": {
+      "v": 1,
+      "t": "Was (wie oben beschrieben) für die Peilung möglich ist, ist auch für die Entfernung möglich.",
+      "s": 0,
+      "d": ""
+    },
+    "3896a5ee-09dc-45d9-9eda-69149798c455_header": {
+      "v": 1,
+      "t": "Position",
+      "s": 0,
+      "d": ""
+    },
+    "3896a5ee-09dc-45d9-9eda-69149798c455_paragraph": {
+      "v": 1,
+      "t": "Die Position, die der KI-Mainframe berechnet, ergibt sich aus der Peilung des Feindes und der Entfernung zum Feind.",
+      "s": 0,
+      "d": ""
+    },
+    "ba96a11e-e4e0-48f1-84a8-e52461b85e3a_header": {
+      "v": 1,
+      "t": "Geschwindigkeitsschätzung",
+      "s": 0,
+      "d": ""
+    },
+    "ba96a11e-e4e0-48f1-84a8-e52461b85e3a_paragraph": {
+      "v": 1,
+      "t": "Die Geschwindigkeit wird aus der aktuellen Position und der Position vor X Sekunden berechnet, wobei X das (einstellbare) Intervall der Geschwindigkeitsschätzung ist. Ein langes Intervall hilft, unregelmäßige Bewegungen des Ziels herauszufiltern und auch mit relativ schlechten Erfassungen eine gute Geschwindigkeitsschätzung zu erhalten. Ein kurzes Intervall hilft, ein Ziel zu verfolgen, das eine Kurve zieht oder im Kreis fliegt.",
+      "s": 0,
+      "d": ""
+    },
+    "3b9c99a0-87fb-4c6c-a059-4d84c8f0b69d_header": {
+      "v": 1,
+      "t": "Raketen-/Projektilerfassung",
+      "s": 0,
+      "d": ""
+    },
+    "40ff1aa2-56f5-4aea-a27c-277fcabe6061_header": {
+      "v": 1,
+      "t": "Signaturen",
+      "s": 0,
+      "d": ""
+    },
+    "40ff1aa2-56f5-4aea-a27c-277fcabe6061_paragraph": {
+      "v": 1,
+      "t": "Raketen und Projektile haben sowohl aktive als auch passive Erfassungssignaturen. Die aktive Signatur hängt von der Projektilgröße ab, die passive vom Schub. (Die passive Signatur ist daher null bei Geschossen, Gleitraketen, Magnetminen usw. – nur angetriebene Raketen/Torpedos haben eine Signatur.)",
+      "s": 0,
+      "d": ""
+    },
+    "35d4d503-8d60-4497-a9ba-289c17e3f489_header": {
+      "v": 1,
+      "t": "Sensoren",
+      "s": 0,
+      "d": ""
+    },
+    "35d4d503-8d60-4497-a9ba-289c17e3f489_paragraph": {
+      "v": 1,
+      "t": "Aktives Radar kann Raketen und Projektile über Wasser anhand ihrer aktiven Signatur erfassen. IR- und optische Sensoren (außer Zielverfolgern, Koinzidenzentfernungsmessern und Bojen) können Raketen an ihrer passiven Signatur erfassen. Unter Wasser kann aktives Sonar alle Raketen (einschließlich treibender Minen) erfassen, passives Sonar erfasst Torpedos. 360-Grad-Sensoren funktionieren ebenfalls, haben aber deutlich geringere Reichweiten.",
+      "s": 0,
+      "d": ""
+    },
+    "0a28b920-4bf8-4e78-8c58-f819f48dd6d7_header": {
+      "v": 1,
+      "t": "Geschosswarnsysteme",
+      "s": 0,
+      "d": ""
+    },
+    "0a28b920-4bf8-4e78-8c58-f819f48dd6d7_paragraph": {
+      "v": 1,
+      "t": "Geschosswarnsysteme erfassen sowohl aktive als auch passive Signaturen, aber keine Fahrzeuge. Auf Fahrzeugen mit vielseitiger Sensorausstattung sind sie daher meist unnötig.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systeme",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

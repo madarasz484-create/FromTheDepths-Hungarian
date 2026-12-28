@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Tanque de lastre",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Los tanques de lastre tienen 2 modificadores: profundidad y flotabilidad. El modificador de profundidad va de 0 a 500 y modifica la profundidad a la que flotará el misil. El modificador de flotabilidad hace que el misil flote (valor positivo), tenga flotabilidad neutra (0) o se hunda (valor negativo). Dejar ambos modificadores en 0 da un misil de flotabilidad neutra, útil para hacer torpedos.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth": {
+      "v": 1,
+      "t": "Profundidad de flotación (0 para ignorar)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth_Desc": {
+      "v": 1,
+      "t": "El lastre ajustará la flotabilidad para mantener el misil a esta profundidad (anula el cambio de flotabilidad)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy": {
+      "v": 1,
+      "t": "Flotabilidad final",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy_Desc": {
+      "v": 1,
+      "t": "Fuerza de flotabilidad final del torpedo, relativa a la gravedad. -0.5: media gravedad, 0: neutra, 0.5: media gravedad aplicada hacia arriba. Un misil sin lastre tiene 0.1",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

@@ -1,0 +1,977 @@
+{
+  "Items": {
+    "DropDown_InPlay": {
+      "v": 1,
+      "t": "En juego",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_InPlay_Tip": {
+      "v": 1,
+      "t": "Genera esta fuerza en juego. Es útil para el equipo inicial del jugador. En las misiones de historia y los mapas multijugador, todas las fuerzas deberían estar en juego una vez generadas.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OfPlay": {
+      "v": 1,
+      "t": "Fuera de juego",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OfPlay_Tip": {
+      "v": 1,
+      "t": "Genera esta fuerza fuera de juego. Es el estado adecuado para las fuerzas que no son del jugador y están lejos del punto de inicio.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Prescribed": {
+      "v": 1,
+      "t": "Impuesta (sin elección)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Prescribed_Tip": {
+      "v": 1,
+      "t": "La fuerza se impone al jugador y el plano no se puede cambiar.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Similar": {
+      "v": 1,
+      "t": "Similar (mismo tipo de construcción)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Similar_Tip": {
+      "v": 1,
+      "t": "La fuerza se puede cambiar, pero la elección del jugador debe ser del mismo tipo (vehículo, estructura, fortaleza) que la original.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Optional": {
+      "v": 1,
+      "t": "Opcional (quitar o cambiar)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Optional_Tip": {
+      "v": 1,
+      "t": "La fuerza se puede quitar del juego por completo o cambiar por cualquier otro plano",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Cartesian": {
+      "v": 1,
+      "t": "Cartesiano [relativo al sistema de referencia de la instancia]",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Cartesian_Tip": {
+      "v": 1,
+      "t": "Define un rectángulo de aparición en los ejes norte, este y vertical y, opcionalmente, aplícale una rotación",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Polar": {
+      "v": 1,
+      "t": "Polar [relativo al sistema de referencia de la instancia]",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Polar_Tip": {
+      "v": 1,
+      "t": "Define un sector de aparición relativo al centro del origen de la instancia.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCanSpawnHere": {
+      "v": 1,
+      "t": "SÍ puedes aparecer aquí",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCanSpawnHere_Tip": {
+      "v": 1,
+      "t": "Esta zona se marcará en verde y se podrá aparecer en ella",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCannotSpawnHere": {
+      "v": 1,
+      "t": "NO puedes aparecer aquí",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCannotSpawnHere_Tip": {
+      "v": 1,
+      "t": "Esta zona se marcará en rojo y no se podrá aparecer en ella. Tiene prioridad sobre una zona verde.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedClockwise": {
+      "v": 1,
+      "t": "En sentido horario",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedClockwise_Tip": {
+      "v": 1,
+      "t": "Se aplica desde el ángulo inicial hasta el ángulo final en sentido horario",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedAnticlockwise": {
+      "v": 1,
+      "t": "En sentido antihorario",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedAnticlockwise_Tip": {
+      "v": 1,
+      "t": "Se aplica desde el ángulo inicial hasta el ángulo final en sentido antihorario",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated": {
+      "v": 1,
+      "t": "Creados por el usuario y todas las facciones",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated_Tip": {
+      "v": 1,
+      "t": "Los reemplazos se pueden elegir entre los diseños creados por el usuario y los diseños de todas las facciones",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreatedSameFaction": {
+      "v": 1,
+      "t": "Creados por el usuario y misma facción",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreatedSameFaction_Tip": {
+      "v": 1,
+      "t": "Los reemplazos se pueden elegir entre los diseños creados por el usuario y los diseños de esta facción",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SameFaction": {
+      "v": 1,
+      "t": "Misma facción",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SameFaction_Tip": {
+      "v": 1,
+      "t": "Los reemplazos se pueden elegir entre los diseños de esta facción",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AllFactions": {
+      "v": 1,
+      "t": "Todas las facciones",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AllFactions_Tip": {
+      "v": 1,
+      "t": "Los reemplazos se pueden elegir entre los diseños de todas las facciones",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated2": {
+      "v": 1,
+      "t": "Creados por el usuario",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated2_Tip": {
+      "v": 1,
+      "t": "Los reemplazos se pueden elegir entre los diseños creados por el usuario",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialInstructions": {
+      "v": 1,
+      "t": "Sin instrucciones especiales",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialInstructions_Tip": {
+      "v": 1,
+      "t": "Sin instrucciones especiales para esta fuerza al generarse",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoRawResources": {
+      "v": 1,
+      "t": "Generar sin recursos en bruto",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoRawResources_Tip": {
+      "v": 1,
+      "t": "Vacía todos los contenedores de recursos en bruto al generarse",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAiModeOverride": {
+      "v": 1,
+      "t": "Sin forzar el modo de IA al generarse",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAiModeOverride_Tip": {
+      "v": 1,
+      "t": "Deja que las cosas sigan su curso; el diseño probablemente acabará en modo combate.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetMoveMode": {
+      "v": 1,
+      "t": "Forzar el modo de movimiento de flota.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetMoveMode_Tip": {
+      "v": 1,
+      "t": "Fuerza el modo de movimiento de flota para que a los diseños en juego se les puedan dar en el editor puntos de ruta que seguirán al generarse. Útil para misiones.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Design": {
+      "v": 1,
+      "t": "Diseño",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Design_Tip": {
+      "v": 1,
+      "t": "Selecciona un diseño que podamos construir",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Corporation": {
+      "v": 1,
+      "t": "Corporación",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Corporation_Tip": {
+      "v": 1,
+      "t": "Selecciona una corporación cuyos diseños podamos construir",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None": {
+      "v": 1,
+      "t": "Ninguno (solo útil en mapas multijugador)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None_Tip": {
+      "v": 1,
+      "t": "En los mapas multijugador puede ser útil quitar las apariciones predeterminadas",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialFleet": {
+      "v": 1,
+      "t": "Sin flota especial",
+      "s": 0,
+      "d": ""
+    },
+    "GenericFleet": {
+      "v": 1,
+      "t": "Una flota genérica (no especial) se puede personalizar a tu gusto",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ReferenceFrameAdjustment": {
+      "v": 1,
+      "t": "Ajuste del sistema de referencia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MoveAllFleetsAndZones": {
+      "v": 1,
+      "t": "Mover todas las flotas y zonas de recursos",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelMove": {
+      "v": 1,
+      "t": "Cancelar movimiento",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelMove_Tip": {
+      "v": 1,
+      "t": "Haz clic para cancelar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetReferenceFrame": {
+      "v": 1,
+      "t": "Establecer sistema de referencia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveReferenceFrame": {
+      "v": 1,
+      "t": "Quitar sistema de referencia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveReferenceFrame_Tip": {
+      "v": 2,
+      "t": "Quitar el sistema de referencia puede ser conveniente si tienes una campaña que abarca gran parte del mundo del juego",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelSetReferenceFrame": {
+      "v": 1,
+      "t": "Cancelar el ajuste del sistema de referencia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelSetReferenceFrame_Tip": {
+      "v": 1,
+      "t": "Haz clic para dejar de establecer el sistema de referencia.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Wsf&": {
+      "v": 1,
+      "t": "WSF&F",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Wsf&_Tip": {
+      "v": 1,
+      "t": "Aprende a colocar flotas y fuerzas.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_CurrentlyControlling": {
+      "v": 1,
+      "t": "Controlando ahora...",
+      "s": 0,
+      "d": ""
+    },
+    "String_Order": {
+      "v": 1,
+      "t": "Haz clic derecho para mover la orden de movimiento de la flota",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fleet": {
+      "v": 1,
+      "t": "Haz clic derecho para mover la flota",
+      "s": 0,
+      "d": ""
+    },
+    "String_Force": {
+      "v": 1,
+      "t": "Haz clic derecho para mover la fuerza",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForceCannotBecauseSpecial": {
+      "v": 1,
+      "t": "No se pueden mover las fuerzas de una flota especial",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForceMoveFleetBecauseFlagship": {
+      "v": 1,
+      "t": "Haz clic derecho para mover la fuerza del buque insignia, lo que también moverá la flota",
+      "s": 0,
+      "d": ""
+    },
+    "String_FleetConstraint": {
+      "v": 1,
+      "t": "Haz clic derecho y arrastra para establecer las restricciones de colocación de la flota",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Errors": {
+      "v": 1,
+      "t": "Errores",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ForceEditor": {
+      "v": 1,
+      "t": "Editor de fuerzas",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TypeOfConstructable_Tip": {
+      "v": 1,
+      "t": "El tipo de construcción",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Tag": {
+      "v": 1,
+      "t": "Etiqueta",
+      "s": 0,
+      "d": ""
+    },
+    "Display_UniqueId": {
+      "v": 1,
+      "t": "ID único",
+      "s": 0,
+      "d": ""
+    },
+    "Display_UniqueId_Tip": {
+      "v": 1,
+      "t": "El ID único nunca debe ser igual en dos fuerzas y no deberías plantearte cambiarlo en ningún momento",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveFlagship": {
+      "v": 1,
+      "t": "Quitar buque insignia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveFlagship_Tip": {
+      "v": 1,
+      "t": "Dejar esta fuerza sin buque insignia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MakeFlagship": {
+      "v": 1,
+      "t": "Hacer buque insignia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MakeFlagship_Tip": {
+      "v": 1,
+      "t": "Convertir esta fuerza en el buque insignia",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumFractionalRpCost": {
+      "v": 1,
+      "t": "Costo fraccional mín. de RP",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumFractionalRpCost_Tip": {
+      "v": 1,
+      "t": "El costo mínimo de RP que puede tener esta fuerza. Se usa en partidas multijugador para garantizar un gasto aproximadamente igualado en toda la flota. Ajústalo a 0 para ignorar este valor.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisForce": {
+      "v": 1,
+      "t": "Eliminar esta fuerza",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisForce_Tip": {
+      "v": 2,
+      "t": "Quita permanentemente esta fuerza de la flota. Solo puedes hacerlo si la flota no es especial o tiene un número no especificado de fuerzas",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete": {
+      "v": 1,
+      "t": "¿Eliminar {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete_Desc": {
+      "v": 1,
+      "t": "¿Seguro que quieres eliminar {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisForce": {
+      "v": 1,
+      "t": "Centrar en esta fuerza",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisForce_Tip": {
+      "v": 1,
+      "t": "Mueve la cámara para ver esta fuerza",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenDesignInfo": {
+      "v": 1,
+      "t": "Abrir la información de diseño de esta fuerza",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenDesignInfo_Tip": {
+      "v": 1,
+      "t": "Vuelve a la pestaña Especificación de facciones y abre este diseño",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnThisForce": {
+      "v": 1,
+      "t": "Generar esta fuerza [30s]",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnThisForce_Tip": {
+      "v": 1,
+      "t": "Genera la fuerza durante 30 segundos para ver cómo queda su colocación.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FactionSelection": {
+      "v": 1,
+      "t": "Selección de facción",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Fleet": {
+      "v": 1,
+      "t": "<color=cyan>[{0}]</color>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FleetSelection": {
+      "v": 1,
+      "t": "Selección de flota",
+      "s": 0,
+      "d": ""
+    },
+    "Object_InPlay": {
+      "v": 1,
+      "t": "{0} + {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewFleet": {
+      "v": 1,
+      "t": "Añadir nueva flota",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewFleet_Tip": {
+      "v": 1,
+      "t": "Añade una nueva flota para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_NewFleet": {
+      "v": 1,
+      "t": "Nueva flota",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FleetEditor": {
+      "v": 1,
+      "t": "Editor de flotas",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Forces_Tip": {
+      "v": 1,
+      "t": "Abajo encontrarás la lista de fuerzas de la flota y botones para añadir nuevas fuerzas (si procede). Selecciona una fuerza para abrir el panel del editor de fuerzas y controlar su posición (clic derecho en el mapa)",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Flagship": {
+      "v": 1,
+      "t": "<color=cyan>[I]</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoValidDesign": {
+      "v": 1,
+      "t": "Ningún diseño válido",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForce": {
+      "v": 1,
+      "t": "Añadir fuerza",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForce_Tip": {
+      "v": 1,
+      "t": "Añade una fuerza a la flota. Solo es posible en flotas \"genéricas\"",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForceToSpecialFleet": {
+      "v": 1,
+      "t": "Añadir fuerza a la flota especial",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForceToSpecialFleet_Tip": {
+      "v": 1,
+      "t": "Añade una fuerza a la flota. Solo es posible cuando \"Número exacto de fuerzas\" está desactivado en la flota especial.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpecialFleetNotFound_Desc": {
+      "v": 1,
+      "t": "La flota ({0}) tenía un vínculo a una flota especial, pero no apuntaba a ninguna flota especial válida. Se ha quitado el vínculo.",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Order_Tip": {
+      "v": 1,
+      "t": "Selecciona esta orden para poder cambiarla",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder": {
+      "v": 1,
+      "t": "Añadir una nueva orden",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpawnTime": {
+      "v": 1,
+      "t": "Momento de aparición",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpawnTime_Tip": {
+      "v": 1,
+      "t": "El momento de aparición de la flota determina cuándo entrará en el mundo. Útil para misiones de historia o campañas. No puedes asignar un punto de aparición a una fuerza que no se genera en el momento 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FactionHq": {
+      "v": 1,
+      "t": "¿Cuartel general de la facción?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawningConstraint": {
+      "v": 1,
+      "t": "Crear una restricción de aparición",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawningConstraint_Tip": {
+      "v": 1,
+      "t": "Las restricciones de aparición se usan en partidas multijugador para que los jugadores puedan cambiar las posiciones de aparición de sus flotas antes de que empiece la batalla.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisFleet": {
+      "v": 1,
+      "t": "Centrar en esta flota",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisFleet_Tip": {
+      "v": 1,
+      "t": "Mueve la cámara para ver esta flota",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisFleet": {
+      "v": 1,
+      "t": "Eliminar esta flota",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisFleet_Tip": {
+      "v": 2,
+      "t": "Elimina permanentemente esta flota",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete2": {
+      "v": 1,
+      "t": "¿Eliminar {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete2_Desc": {
+      "v": 1,
+      "t": "¿Seguro que quieres eliminar {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FortressEditor": {
+      "v": 1,
+      "t": "Editor de fortalezas",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IsPrimaryHq": {
+      "v": 1,
+      "t": "¿Cuartel general principal?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IsPrimaryHq_Desc": {
+      "v": 1,
+      "t": "Selecciona un cuartel general principal por equipo: ayudará a la IA estratégica a orientarse.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewCategoryOfThing": {
+      "v": 1,
+      "t": "Añadir nueva categoría de elementos que construir",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewCategoryOfThing_Tip": {
+      "v": 2,
+      "t": "Sin categoría, la fortaleza construirá todo tipo de cosas (flotas especiales, flotas genéricas). Puedes especificar una categoría para obligarla a construir solo elementos de esa categoría.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_BuildEditor": {
+      "v": 1,
+      "t": "Editor de elementos que construir",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisThing": {
+      "v": 1,
+      "t": "Eliminar este elemento que construir",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisThing_Tip": {
+      "v": 2,
+      "t": "Elimina permanentemente esta categoría de elementos que construir",
+      "s": 0,
+      "d": ""
+    },
+    "Area_OrderEditor": {
+      "v": 1,
+      "t": "Editor de órdenes",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisOrder": {
+      "v": 1,
+      "t": "Eliminar esta orden",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisOrder_Tip": {
+      "v": 2,
+      "t": "Elimina permanentemente esta orden",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SpawnConstraintEditor": {
+      "v": 1,
+      "t": "Editor de restricciones de aparición",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumAltitude": {
+      "v": 1,
+      "t": "Altitud mínima",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumAltitude_Tip": {
+      "v": 1,
+      "t": "Ajusta la altitud mínima a la que se puede generar esta flota",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaximumAltitude": {
+      "v": 1,
+      "t": "Altitud máxima",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaximumAltitude_Tip": {
+      "v": 1,
+      "t": "Ajusta la altitud máxima a la que se puede generar esta flota",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RectangleRotation": {
+      "v": 1,
+      "t": "Rotación del rectángulo",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RectangleRotation_Tip": {
+      "v": 1,
+      "t": "Ajusta la rotación del rectángulo (de -180 a 180)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy": {
+      "v": 1,
+      "t": "Copiar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy_Tip": {
+      "v": 1,
+      "t": "Copia esta restricción para poder pegarla en otro lugar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste": {
+      "v": 1,
+      "t": "Pegar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste_Tip": {
+      "v": 1,
+      "t": "Pega la restricción copiada antes sobre esta",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SpecialFleet": {
+      "v": 1,
+      "t": "¿Flota especial?",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Forces": {
+      "v": 1,
+      "t": "Fuerzas",
+      "s": 0,
+      "d": ""
+    },
+    "Header_MovementOrders": {
+      "v": 1,
+      "t": "Órdenes de movimiento",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Order": {
+      "v": 1,
+      "t": "Orden: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoLimitations": {
+      "v": 1,
+      "t": "Sin limitaciones",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoLimitations_Tip": {
+      "v": 1,
+      "t": "Sin limitaciones cuando la controla el jugador",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAccess": {
+      "v": 1,
+      "t": "Sin acceso a sus materiales ",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAccess_Tip": {
+      "v": 1,
+      "t": "No puedes intercambiar materiales con ella ni desguazarla",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Origin": {
+      "v": 1,
+      "t": "A {0}m del origen",
+      "s": 0,
+      "d": ""
+    },
+    "ProtectFromDestruct": {
+      "v": 1,
+      "t": "Proteger de la destrucción automática",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition": {
+      "v": 1,
+      "t": "¿Mantener la posición?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder_Tip2": {
+      "v": 1,
+      "t": "Añade una orden de movimiento al final de la ruta de la flota. Haz clic derecho en el mapa para fijar adónde va.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MovementOrders_Tip2": {
+      "v": 1,
+      "t": "La flota sigue estas órdenes una tras otra cuando llega. Una facción de IA no la toca hasta que las ha cumplido todas.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderHoldsAtEnd": {
+      "v": 1,
+      "t": "Esta flota mantiene la posición en su última orden.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderHowTo": {
+      "v": 1,
+      "t": "Haz clic derecho en el mapa para fijar adónde envía esta orden a la flota.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderPatrols": {
+      "v": 1,
+      "t": "Esta flota patrulla siguiendo sus órdenes.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition_Tip2": {
+      "v": 1,
+      "t": "La IA de la facción mantiene esta flota donde está colocada, o al final de sus órdenes de movimiento. Recolecta y defiende allí, y nunca se envía a otro lugar. Desactivado: la IA la usa donde se necesite.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Patrol": {
+      "v": 1,
+      "t": "¿Patrullar?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Patrol_Tip": {
+      "v": 1,
+      "t": "La IA de la facción envía esta flota una y otra vez por sus órdenes de movimiento y de vuelta a donde está colocada. Solo deja la ruta para repostar o para defender un lugar cercano.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MoveAllFleetsAndZones_Tip": {
+      "v": 1,
+      "t": "Mueve todas las flotas y zonas de recursos a una nueva posición. Clic izquierdo para mover la posición; mantén presionado el clic derecho para ajustar también la rotación.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetReferenceFrame_Tip": {
+      "v": 1,
+      "t": "Haz clic para poder establecer el sistema de referencia (después, con un clic izquierdo en el mapa). Dar un sistema de referencia a un escenario permite mover fácilmente todas las flotas y fuerzas, y además muestra la instancia en algunas pestañas del editor de mapas para evitar que los cambios en los mapas de altura rompan las misiones. ",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Tag_Tip": {
+      "v": 1,
+      "t": "En las misiones de historia, las fuerzas de misiones posteriores que compartan la misma etiqueta compartirán automáticamente los mismos diseños del jugador. Así, si ganas una misión con el plano A y la siguiente misión tiene un vehículo con la misma etiqueta, intentará asignar automáticamente el plano A a la misión",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpecialFleet_Tip": {
+      "v": 1,
+      "t": "Registrarla como flota especial define qué fuerzas forman la flota. Si la flota especial no tiene un número definido de fuerzas, podrás añadirle fuerzas. Si no la registras como flota especial, puedes elegir la combinación de fuerzas que quieras para la flota.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

@@ -1,0 +1,233 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Description du contrôleur PID",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "df8d7c90-48ea-4fd4-aec9-25bb0f74e30a_header": {
+      "v": 1,
+      "t": "Théorie",
+      "s": 0,
+      "d": ""
+    },
+    "5910f37e-087a-48b0-808e-b90551ebf557_header": {
+      "v": 1,
+      "t": "Nom",
+      "s": 0,
+      "d": ""
+    },
+    "5910f37e-087a-48b0-808e-b90551ebf557_paragraph": {
+      "v": 1,
+      "t": "<<PID>> signifie contrôleur <<proportionnel, intégral, dérivé>>. C'est compliqué, alors abrégeons en <<P>>, <<I>> et <<D>>. <<P (proportionnel)>> signifie « notre correction sera proportionnelle à l'erreur actuelle ». <<I (intégral)>> signifie simplement « notre correction corrigera toutes les erreurs passées ». <<D (dérivé)>> signifie « notre correction corrigera une erreur future prévue ». Le contrôleur <<PID>> n'a pas besoin d'utiliser les trois termes (<<P, I, D>>). On peut créer des contrôleurs <<PI>> ou <<PD>> en annulant respectivement <<D>> ou <<I>>.",
+      "s": 0,
+      "d": ""
+    },
+    "427c1f83-804a-46ad-bd16-9e2e6c54115b_header": {
+      "v": 1,
+      "t": "Les bases absolues",
+      "s": 0,
+      "d": ""
+    },
+    "427c1f83-804a-46ad-bd16-9e2e6c54115b_paragraph": {
+      "v": 1,
+      "t": "Un système de régulation peut être vu comme un moyen de contrôler un nombre en en réglant un autre. Par exemple, on peut contrôler l'altitude d'un navire en réglant la fraction de flottabilité de la pompe à air. Ou contrôler le roulis d'un avion en réglant la commande des ailerons. Pour préciser cette définition, le nombre que l'on contrôle est la <<variable de processus (PV)>>. On veut l'amener à la <<consigne (SP)>>. La valeur que l'on règle est la <<variable de commande>>. Dans ces termes, on peut prendre la <<variable de processus « altitude »>> et l'amener à la <<consigne de 0 m au-dessus du niveau de la mer>> à l'aide de la <<variable de commande « fraction de flottabilité de la pompe à air »>>.",
+      "s": 0,
+      "d": ""
+    },
+    "2c9d3d4c-a00c-477f-8280-d83c8246a655_header": {
+      "v": 1,
+      "t": "L'équation du PID",
+      "s": 0,
+      "d": ""
+    },
+    "2c9d3d4c-a00c-477f-8280-d83c8246a655_paragraph": {
+      "v": 1,
+      "t": "<<CV = kP ( (SP-PV) + I/Ti + d*Td)>>",
+      "s": 0,
+      "d": ""
+    },
+    "80418b16-0437-461d-b94e-dca834095292_header": {
+      "v": 1,
+      "t": "CV",
+      "s": 0,
+      "d": ""
+    },
+    "80418b16-0437-461d-b94e-dca834095292_paragraph": {
+      "v": 1,
+      "t": "<<Variable de commande>>. La sortie du système. Pour tous les systèmes de FtD, elle est comprise entre -1 et 1.",
+      "s": 0,
+      "d": ""
+    },
+    "6aab4668-9806-44de-9ef2-a3587ee14090_header": {
+      "v": 1,
+      "t": "SP",
+      "s": 0,
+      "d": ""
+    },
+    "6aab4668-9806-44de-9ef2-a3587ee14090_paragraph": {
+      "v": 1,
+      "t": "<<Consigne>>. C'est la valeur que la <<variable de processus (PV)>> doit atteindre",
+      "s": 0,
+      "d": ""
+    },
+    "9f114838-10e2-402a-9693-fb70010469bf_header": {
+      "v": 1,
+      "t": "PV",
+      "s": 0,
+      "d": ""
+    },
+    "9f114838-10e2-402a-9693-fb70010469bf_paragraph": {
+      "v": 1,
+      "t": "<<Variable de processus>>. C'est la valeur actuelle du système. On veut qu'elle atteigne la <<consigne (SP)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "1c7ba324-6a29-46f5-aa93-893f41bfec8a_header": {
+      "v": 1,
+      "t": "e (non affiché)",
+      "s": 0,
+      "d": ""
+    },
+    "1c7ba324-6a29-46f5-aa93-893f41bfec8a_paragraph": {
+      "v": 1,
+      "t": "<<e>> vaut <<(SP-PV)>> : c'est l'erreur actuelle entre l'état voulu du système (<<SP>>) et son état actuel (<<PV>>)",
+      "s": 0,
+      "d": ""
+    },
+    "908a18e3-6d45-40cf-8db5-ac8c4271a291_header": {
+      "v": 1,
+      "t": "I",
+      "s": 0,
+      "d": ""
+    },
+    "908a18e3-6d45-40cf-8db5-ac8c4271a291_paragraph": {
+      "v": 1,
+      "t": "<<I>> est l'intégrale (la somme) de toutes les <<erreurs (e)>> précédentes.",
+      "s": 0,
+      "d": ""
+    },
+    "cd907409-8ac4-48af-ab8b-c6e8deab217f_header": {
+      "v": 1,
+      "t": "d",
+      "s": 0,
+      "d": ""
+    },
+    "cd907409-8ac4-48af-ab8b-c6e8deab217f_paragraph": {
+      "v": 1,
+      "t": "<<d>> est le taux de variation de l'<<erreur (e)>> dans le temps. <<d*Td>> est l'erreur supplémentaire prévue <<Td>> secondes dans le futur.",
+      "s": 0,
+      "d": ""
+    },
+    "a862d543-795a-43d1-b530-d9d2e4cd0055_header": {
+      "v": 1,
+      "t": "Ti",
+      "s": 0,
+      "d": ""
+    },
+    "a862d543-795a-43d1-b530-d9d2e4cd0055_paragraph": {
+      "v": 1,
+      "t": "<<Ti>> est le <<temps d'intégration>>. Physiquement, cela signifie « notre système annulera toutes les erreurs mesurées jusqu'ici au cours des <<Ti>> prochaines secondes »",
+      "s": 0,
+      "d": ""
+    },
+    "b222ef77-d023-4390-b0f7-9bee96607c74_header": {
+      "v": 1,
+      "t": "Td",
+      "s": 0,
+      "d": ""
+    },
+    "b222ef77-d023-4390-b0f7-9bee96607c74_paragraph": {
+      "v": 1,
+      "t": "<<Td>> est le <<temps de dérivation>>. Physiquement, cela signifie « notre système annulera l'erreur que nous prévoyons d'accumuler au cours des <<Td>> prochaines secondes »",
+      "s": 0,
+      "d": ""
+    },
+    "dd538c26-a643-421f-ab82-cdf123abfb3a_header": {
+      "v": 1,
+      "t": "Saturation de l'intégrale",
+      "s": 0,
+      "d": ""
+    },
+    "dd538c26-a643-421f-ab82-cdf123abfb3a_paragraph": {
+      "v": 1,
+      "t": "I est plafonné de sorte que la valeur de <<(I * kP / Ti)>> ne dépasse jamais les entrées maximales du système de régulation (1 et -1 dans tous les cas)",
+      "s": 0,
+      "d": ""
+    },
+    "2d30878d-58be-4853-9442-8040552f326c_header": {
+      "v": 1,
+      "t": "Blocs",
+      "s": 0,
+      "d": ""
+    },
+    "20b6eb3c-6911-4fe6-899c-fdbbc418fca2_header": {
+      "v": 1,
+      "t": "PID d'IA",
+      "s": 0,
+      "d": ""
+    },
+    "20b6eb3c-6911-4fe6-899c-fdbbc418fca2_paragraph": {
+      "v": 1,
+      "t": "Le PID d'IA permet d'ajuster la façon dont l'IA contrôle les systèmes qu'elle doit piloter. Placez-le relié au mainframe d'IA pour qu'il fonctionne.",
+      "s": 0,
+      "d": ""
+    },
+    "2cfdbde7-3b33-419b-b83e-1cb64ef862c5_header": {
+      "v": 1,
+      "t": "PID polyvalent",
+      "s": 0,
+      "d": ""
+    },
+    "2cfdbde7-3b33-419b-b83e-1cb64ef862c5_paragraph": {
+      "v": 1,
+      "t": "Le PID polyvalent (GP) contrôle automatiquement divers éléments du véhicule. Il peut être placé n'importe où.",
+      "s": 0,
+      "d": ""
+    },
+    "8728cd57-71f2-4011-8277-80138dbbc4f1_header": {
+      "v": 1,
+      "t": "Réglage",
+      "s": 0,
+      "d": ""
+    },
+    "d36f3ac0-1a74-42b8-a303-305abee91e3a_header": {
+      "v": 1,
+      "t": "Interface",
+      "s": 0,
+      "d": ""
+    },
+    "d36f3ac0-1a74-42b8-a303-305abee91e3a_paragraph": {
+      "v": 1,
+      "t": "Appuyez sur Q sur un PID pour afficher son interface.",
+      "s": 0,
+      "d": ""
+    },
+    "b677c3fc-0198-4875-89c3-82ad894f6281_header": {
+      "v": 1,
+      "t": "Graphiques",
+      "s": 0,
+      "d": ""
+    },
+    "b677c3fc-0198-4875-89c3-82ad894f6281_paragraph": {
+      "v": 1,
+      "t": "Ajustez les paramètres pour que la <<variable de processus (PV)>> atteigne rapidement la <<consigne (SP)>> et que les oscillations cessent. La <<variable de commande>> ne doit pas dépasser fréquemment sa limite supérieure. La somme intégrale ne doit pas non plus dépasser fréquemment sa limite supérieure.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systèmes",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

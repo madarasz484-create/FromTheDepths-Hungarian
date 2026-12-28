@@ -1,0 +1,221 @@
+{
+  "Items": {
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "Pozwól na ruch pionowy",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "Dla pojazdów zawisających. Używa wyposażenia reagującego na „oś ruchu pionowego”, aby utrzymać wysokość nad ziemią, ustawianą w zakładce Korekty. Zostaw wyłączone dla kół i gąsienic.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CorneringMargin": {
+      "v": 1,
+      "t": "Pokonuj zakręty przy {0} granicy wywrotki",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CorneringMargin_tip": {
+      "v": 1,
+      "t": "Jaką część granicy wywrotki pojazd wykorzysta w zakręcie. Granica zależy od rozstawu kół i wysokości środka masy. Zapobiega tylko przewróceniu się, nie poślizgowi. Ustaw 0, aby pokonywać zakręty tak szybko, jak pozwala przepustnica.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Land": {
+      "v": 1,
+      "t": "Ruch lądowy",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Land_desc": {
+      "v": 1,
+      "t": "Dla pojazdów kołowych, gąsienicowych i zawisających na lądzie. Zwalnia przy zbliżaniu się do ostatniego punktu trasy, a pochylenie i przechylenie pozostawia zawieszeniu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Rusz ponownie {0}m dalej",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Jak daleko poza odległość zatrzymania pojazd może zostać zepchnięty lub stoczyć się, zanim znów ruszy. Ten odstęp zapobiega ciągłemu ruszaniu i zatrzymywaniu się na granicy.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shunt": {
+      "v": 1,
+      "t": "Cofaj przed zbyt ciasnym zakrętem",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shunt_tip": {
+      "v": 1,
+      "t": "Pozwala pojazdowi ze skrętnymi kołami cofnąć, gdy punkt trasy jest zbyt blisko z boku, aby w niego skręcić – jak przy zawracaniu na trzy razy. Bez tego może bez końca krążyć wokół punktu trasy. Nie działa na pojazdy, które mogą obracać się w miejscu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowOnSlopes": {
+      "v": 1,
+      "t": "Zwolnij powyżej {0}° nachylenia",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowOnSlopes_tip": {
+      "v": 1,
+      "t": "Zmniejsza przepustnicę, gdy pojazd jest pochylony w górę lub w dół bardziej niż o tę wartość, aby nie przewrócił się na stromych wzgórzach ani nie rozpędził się w dół. Nie używa osi pochylenia. Ustaw 0, aby ignorować nachylenie.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast": {
+      "v": 1,
+      "t": "Zwalniaj na ostatnich {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast_tip": {
+      "v": 1,
+      "t": "W jakiej odległości od ostatniego punktu trasy pojazd zaczyna zwalniać. Jego prędkość docelowa maleje w miarę zbliżania się i spada do zera w odległości zatrzymania. Pojazdy lądowe dobrze hamują, więc może być krótka, ale szybkie nadal potrzebują trochę miejsca. Ustaw 0, aby jechać z pełną przepustnicą do samego końca.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopToTurn": {
+      "v": 1,
+      "t": "Zatrzymaj się do skrętu {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopToTurn_tip": {
+      "v": 1,
+      "t": "Czy mocno zwolnić i obrócić się w miejscu w stronę punktu trasy leżącego daleko z boku. Czołgi skręcają najciaśniej w miejscu, ale samochody w ogóle nie skręcają bez ruchu.\n\n„Gdy koła pozwalają” ustala to na podstawie kół: pojazdy ze skrętem burtowym obracają się w miejscu, pojazdy ze skrętnymi kołami nie.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Zatrzymaj się w promieniu {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "Jak blisko ostatniego punktu trasy uznaje się za dotarcie. Po wjechaniu w ten promień pojazd całkiem przestaje jechać, zamiast utrzymywać zerową prędkość, więc nie pełza w przód i w tył.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "Jeśli potrafimy <<stać w miejscu bez rozbicia się>>, ustawienie {0} jest zbędne (to strata paliwa).",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForcedPivot": {
+      "v": 1,
+      "t": "„Zatrzymaj się do skrętu” ustawiono na „zawsze”, ale ten pojazd ma skrętne koła. Po zatrzymaniu nie może skręcić, więc po prostu będzie stał. Ustaw „gdy koła pozwalają”.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "<<Sterowanie ruchem pionowym>> jest potrzebne przy ustawieniu {0}. Zostaw wyłączone dla wszystkiego na kołach lub gąsienicach.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStill": {
+      "v": 1,
+      "t": "Przez ustawienie {0} pojazd po dotarciu przestaje jechać, więc musi <<stać w miejscu bez rozbicia się>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_EasingForTheCorner": {
+      "v": 1,
+      "t": "Zwalnianie: ten zakręt można pokonać przy {0}m/s, a jadę {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Reversing": {
+      "v": 1,
+      "t": "Rozkaz cofania – cofam",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RunningIn": {
+      "v": 1,
+      "t": "Zwalnianie: cel {0}m/s w odległości {1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Shunting": {
+      "v": 1,
+      "t": "Cofanie: punkt trasy jest w moim promieniu skrętu",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Stopped": {
+      "v": 1,
+      "t": "Zatrzymano w punkcie trasy",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Używany przy zwalnianiu przed ostatnim punktem trasy. Wartość zadana to prędkość w m/s, która spada do zera w odległości zatrzymania, wartość mierzona to nasza prędkość do przodu. Dalej przepustnica jest ustawiana bezpośrednio, a po zatrzymaniu nic nie jest żądane.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverUsage": {
+      "v": 1,
+      "t": "Używany tylko przy zaznaczonym „Pozwól na ruch pionowy”. Utrzymuje wysokość punktu trasy, ustawianą w zakładce Korekty.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 1,
+      "t": "Nieużywany. Pojazdy lądowe pozostawiają pochylenie zawieszeniu. Zwalnianie na nachyleniu odczytuje kąt bezpośrednio.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollUsage": {
+      "v": 1,
+      "t": "Nieużywany. Pojazdy lądowe pozostawiają przechylenie zawieszeniu.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SettingOff": {
+      "v": 1,
+      "t": "Ruszanie: {0}m do celu z miejsca",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithinAndBrake": {
+      "v": 1,
+      "t": "Zatrzymaj się w promieniu {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithinAndBrake_tip": {
+      "v": 1,
+      "t": "Jak blisko ostatniego punktu trasy lub miejsca wybranego przez zachowanie takie jak „Przodem do celu” uznaje się za dotarcie. Po wjechaniu w ten promień pojazd hamuje do zatrzymania, a potem przestaje jechać, więc nie pełza w przód i w tył.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Braking": {
+      "v": 1,
+      "t": "Na miejscu: hamowanie z {0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StoppedFacing": {
+      "v": 1,
+      "t": "Zatrzymany na swoim miejscu, zwrócony tam, gdzie każe zachowanie",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

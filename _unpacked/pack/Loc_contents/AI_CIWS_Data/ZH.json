@@ -1,0 +1,125 @@
+{
+  "Items": {
+    "Attribute_SkipMainRuleset": {
+      "v": 1,
+      "t": "对锁定目标跳过主要规则集",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAim_tip": {
+      "v": 1,
+      "t": "没有目标时的瞄准方向。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAim": {
+      "v": 1,
+      "t": "空闲瞄准",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TakeTargetAcceleration_tip": {
+      "v": 1,
+      "t": "如果你总是以微小的差距错过目标，它可能会有帮助。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TakeTargetAcceleration": {
+      "v": 1,
+      "t": "瞄准时要考虑到目标的加速度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SkipMainRuleset_tip": {
+      "v": 1,
+      "t": "如果为真，则只有专用规则集将被应用于当前目标。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention": {
+      "v": 1,
+      "t": "防止过度杀伤",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPreventionPercent": {
+      "v": 1,
+      "t": "射击至摧毁目标{0}%的生命值",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPreventionPercent_tip": {
+      "v": 1,
+      "t": "用于对目标过度杀伤/杀伤不足的选项（对某些武器类型可能有用）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_tip": {
+      "v": 1,
+      "t": "如果所有飞向当前目标的射弹的伤害总和超过其生命值，则更换目标。（对拦截弹无效）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction": {
+      "v": 1,
+      "t": "沿转弯弧线预测转弯目标",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction_tip": {
+      "v": 1,
+      "t": "需要启用“瞄准时要考虑到目标的加速度”。沿转弯目标正在飞行的弧线进行预测，而不是沿其加速度方向直线外推。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v2": {
+      "v": 1,
+      "t": "防止过度杀伤",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v2_tip": {
+      "v": 1,
+      "t": "一旦本载具的CIWS武器向某枚导弹发射的火力足以将其摧毁（无论命中与否），就转向另一枚导弹；滑块设定所需火力。先进加农炮、压填炮、等离子与激光会计入，导弹拦截弹仅在开启“计入来袭伤害”时计入。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v3": {
+      "v": 1,
+      "t": "防止过度杀伤",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v3_tip": {
+      "v": 1,
+      "t": "一旦本载具的CIWS武器向某枚导弹发射的火力足以将其摧毁，就转向另一枚导弹；滑块设定所需火力。当这些射击本应命中而导弹仍在飞行时，未命中的射击不再计入，并重新攻击该导弹。先进加农炮、压填炮、等离子与激光会计入（无论是否装在炮塔上），导弹拦截弹仅在开启“计入来袭伤害”时计入。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillMinimumDiameter": {
+      "v": 1,
+      "t": "不适用于直径小于{0}毫米的射弹",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillMinimumDiameter_tip": {
+      "v": 1,
+      "t": "防止过度杀伤不会对直径小于此值的射弹生效。小型导弹为250毫米，中型500，大型1000，巨型2000。设为0时对所有射弹生效。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v4": {
+      "v": 1,
+      "t": "防止过度杀伤",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v4_tip": {
+      "v": 1,
+      "t": "一旦本载具的CIWS武器正飞向某枚导弹的伤害足以摧毁当前状态的它，就转向另一枚导弹；滑块设定所需火力。一次射击在其炮弹命中、爆炸或未命中后不再计入。先进加农炮、压填炮与等离子会计入（无论是否装在炮塔上），导弹拦截弹仅在开启“计入来袭伤害”时计入。激光开火即命中，因此从不停火等待。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

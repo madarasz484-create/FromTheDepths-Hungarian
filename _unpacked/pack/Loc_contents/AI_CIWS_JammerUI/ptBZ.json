@@ -1,0 +1,83 @@
+{
+  "Items": {
+    "Body_Cone": {
+      "v": 1,
+      "t": "A largura do feixe troca cobertura por intensidade: quatro vezes a área coloca um quarto do erro de mira em cada míssil dentro dela. Feixes estreitos atingem forte, mas a cabeça precisa manter o míssil dentro deles. Um bloqueador pode adicionar no máximo {0}m de erro a um míssil.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Controller": {
+      "v": 2,
+      "t": "O controlador escolhe o míssil com seus conjuntos de regras e gira a cabeça até ele, sob as mesmas regras de suas outras armas: conectado a um mainframe, disparos ligados e dentro do próprio campo de tiro do bloqueador. Ele só aceita mísseis guiados remotamente ou por Lua ao seu alcance, então pode dividir um controlador com canhões e recebe o melhor míssil da lista que consegue bloquear.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_PowerWhileAimed": {
+      "v": 1,
+      "t": "A energia só é consumida enquanto um controlador o mantém mirado em um míssil que ele pode bloquear. O feixe então interfere em todos os mísseis detectados guiados remotamente ou por Lua dentro do seu cone, não apenas naquele.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_State": {
+      "v": 1,
+      "t": "Bloqueando {0} míssil(eis), consumindo {1} de {2} de energia",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Strength": {
+      "v": 1,
+      "t": "Intensidade x{0} de um feixe com meio ângulo de {1}°. Um bloqueador adiciona no máximo {2}m de erro a um míssil. Alcance {3}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Jammer": {
+      "v": 1,
+      "t": "Bloqueador",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Jammer_Tip": {
+      "v": 1,
+      "t": "Ajusta a energia e a largura do feixe do bloqueador",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Controller2": {
+      "v": 2,
+      "t": "O controlador gira a cabeça até o melhor míssil da sua lista que o bloqueador consegue bloquear: um com guiamento remoto, receptor Lua ou receptor de protoboard, ao seu alcance. Valem as regras usuais das armas: conectado a um mainframe, disparos ligados e o míssil dentro do campo de tiro do bloqueador. Ele pode dividir um controlador com canhões.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_PowerWhileAimed2": {
+      "v": 1,
+      "t": "A energia só é consumida enquanto um controlador o mantém mirado em um míssil que ele pode bloquear. O feixe então interfere em todos os mísseis detectados com guiamento remoto, receptor Lua ou receptor de protoboard dentro do seu cone, não apenas naquele.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Sight": {
+      "v": 2,
+      "t": "O feixe precisa de linha livre até cada míssil. O terreno e os blocos de veículos o bloqueiam, inclusive os deste veículo, então monte o bloqueador onde ele possa ver o céu.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Breadboard": {
+      "v": 1,
+      "t": "Quando nada a está mirando, a cabeça fica nos ângulos de repouso. Uma protoboard pode girar a cabeça ajustando-os, e ligar o feixe com 'Comando de disparo imediato'.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_PowerWhileAimed3": {
+      "v": 2,
+      "t": "A energia só é consumida enquanto o feixe está ligado, quando um controlador o mantém mirado em um míssil que ele pode bloquear ou uma protoboard o dispara. O feixe então interfere em todos os mísseis detectados dentro do seu cone com guiamento remoto, receptor Lua ou receptor de protoboard.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Jammer_Tip2": {
+      "v": 1,
+      "t": "Ajusta a energia, a largura do feixe e os ângulos de repouso do bloqueador",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

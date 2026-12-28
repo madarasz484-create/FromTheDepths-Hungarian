@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Return_Description": {
+      "v": 1,
+      "t": "Wechselt das gesteuerte Element ({0}).",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TriggerPulse": {
+      "v": 1,
+      "t": "<color=orange>Auslöseimpuls</color>. Jeder Wert ungleich 0 löst die Auswahl des im Dropdown-Menü angegebenen Elements ({0}) aus. Du brauchst diesen Eingang nicht, wenn du das <<Durchschaltsignal>> oder das <<Auswahlsignal>> verwendest.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_CyclingSignal": {
+      "v": 1,
+      "t": "<color=orange>Durchschaltsignal</color>. Wird auf eine ganze Zahl gerundet und dient zum Weiterschalten auf ein neues Element ({0}). Ein Wert von 1 wählt also das nächste Element ({0}) in der Liste, -1 das vorherige Element ({0}). Ist der <<Auslöseimpuls>> verbunden, geschieht dies nur, wenn der Impuls > 0 ist. Dieser Eingang wird ignoriert, wenn das <<Auswahlsignal>> verbunden ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_SelectionSignal": {
+      "v": 1,
+      "t": "<color=orange>Auswahlsignal</color>. Wird auf eine ganze Zahl gerundet und dient zur Auswahl eines neuen Elements ({0}). Ein Wert von 1 wählt also das erste Element ({0}) in der Liste. Ein Wert unter 1 bewirkt nichts. Ist der Wert 3, gibt es aber nur 2 Elemente ({0}), wird wieder von vorn begonnen und das erste Element ({0}) gewählt. Ist der <<Auslöseimpuls>> verbunden, geschieht dies nur, wenn der Impuls > 0 ist. Dieser Eingang hat Vorrang vor dem <<Durchschaltsignal>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IndexSelect": {
+      "v": 1,
+      "t": "{0}: Indexauswahl\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IndexCycle": {
+      "v": 1,
+      "t": "{0}: Index durchschalten\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IDSelect": {
+      "v": 1,
+      "t": "{0}: ID-Auswahl\n{1}\nID: {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Changer": {
+      "v": 1,
+      "t": "{0}: Wechsler\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_WhatClickingDoes": {
+      "v": 1,
+      "t": "Wählt dieses Element ({0}) aus, sobald ein <<Auslöseimpuls>> > 0 empfangen wird (falls kein anderer Eingang verbunden ist).",
+      "s": 0,
+      "d": ""
+    },
+    "Display_OwnACharacterPackDlc": {
+      "v": 1,
+      "t": "<color=orange>Du musst einen Charakterpaket-DLC besitzen, um diese Funktion zu nutzen</color>",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

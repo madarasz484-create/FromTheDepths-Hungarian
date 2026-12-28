@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "Attribute_PIDController": {
+      "v": 1,
+      "t": "PID-regulator",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PIDController_tip": {
+      "v": 1,
+      "t": "En reglermodul som fungerar enligt samma princip som AI-PID-blocket eller den allmänna PID-regulatorn",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "En PID-regulator",
+      "s": 0,
+      "d": ""
+    },
+    "String_Symbol": {
+      "v": 3,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ProcessVariable": {
+      "v": 1,
+      "t": "’Ärvärdet’. Det kan vara aktuell höjd, roll, tippning osv. och är värdet du försöker reglera.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DesiredValueOf": {
+      "v": 1,
+      "t": "’Börvärdet’. Det är önskat värde för höjd, roll, tippning osv.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AllOutputsRepresent": {
+      "v": 1,
+      "t": "Alla utgångar representerar ’styrvärdet’. Om du reglerar höjden, koppla detta till svävningsdrivningen för att slutföra ditt styrsystem",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PidControlValue": {
+      "v": 1,
+      "t": "PID-’styrvärde’",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

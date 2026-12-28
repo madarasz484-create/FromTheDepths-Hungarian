@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "Attribute_AltitudeAboveLand": {
+      "v": 1,
+      "t": "Min. wysokość nad lądem {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveLand_tip": {
+      "v": 2,
+      "t": "Minimum ogranicza, jak nisko możemy zejść nad lądem.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater": {
+      "v": 1,
+      "t": "Min. wysokość nad wodą {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater_tip": {
+      "v": 2,
+      "t": "Minimum ogranicza, jak nisko możemy zejść nad wodą. Wartość ujemna pozwala poruszać się pod wodą.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max": {
+      "v": 1,
+      "t": "Maks. wysokość {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max_tip": {
+      "v": 1,
+      "t": "Maksymalna wysokość n.p.m.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired": {
+      "v": 1,
+      "t": "Wymagana głębokość wody {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired_tip": {
+      "v": 1,
+      "t": "Jeśli ustawisz wartość ujemną, pojazd będzie mógł wjeżdżać na brzeg (-2 = brzeg o wysokości 2m).",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired": {
+      "v": 1,
+      "t": "Wymagana wysokość lądu {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired_tip": {
+      "v": 1,
+      "t": "Wymagana wysokość lądu. Jeśli ustawisz -2, wyznaczanie trasy będzie mogło prowadzić przez wodę o głębokości 2 metrów.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse": {
+      "v": 1,
+      "t": "Pozwól na cofanie",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse_tip": {
+      "v": 1,
+      "t": "Odznacz to pole, jeśli twój pojazd nie może jechać do tyłu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding": {
+      "v": 1,
+      "t": "Pozwól na trasy pod wiatr",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding_tip": {
+      "v": 1,
+      "t": "Żaglowce często nie mogą płynąć pod wiatr. Odznacz to pole, jeśli twój pojazd w dużej mierze polega na żaglach.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle": {
+      "v": 1,
+      "t": "Średnica skrętu {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle_tip": {
+      "v": 3,
+      "t": "Najciaśniejszy okrąg, po jakim ten pojazd naprawdę potrafi skręcić. Według niego planowane są trasy.\n\nMniejsza wartość nie sprawi, że pojazd będzie skręcał szybciej. Dostanie tylko trasy z zakrętami, których nie pokona, co zwykle kończy się ostrzeżeniem <<poza kontrolą>>. Jeśli duży okręt ciągle dostaje to ostrzeżenie, najpierw spróbuj zwiększyć tę wartość. „Ruch okrętu” i „Ruch lądowy” pokazują okrąg, po którym pojazd faktycznie skręcił.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime": {
+      "v": 1,
+      "t": "Czas przewidywania wysokości terenu {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime_tip": {
+      "v": 1,
+      "t": "Czas używany do przewidywania wysokości terenu. Na przykład jeśli ustawisz 2 sekundy, AI sprawdzi wysokość terenu tam, gdzie pojazd będzie za 2 sekundy, i na tej podstawie skoryguje wysokość punktu trasy, aby nie uderzyć w teren.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimited": {
+      "v": 1,
+      "t": "Wysokość punktów trasy jest <<ograniczana do {0}m>>. Następnie są one korygowane tak, aby były <<co najmniej {1}m nad lądem>>, a na koniec tak, aby były <<{2}m {3} poziomem fal>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Above": {
+      "v": 1,
+      "t": "nad",
+      "s": 0,
+      "d": ""
+    },
+    "String_Below": {
+      "v": 1,
+      "t": "pod",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConverted": {
+      "v": 1,
+      "t": "<<Punkty trasy są przeliczane na wysokość oceanu/terenu z powodu wyznaczania trasy po powierzchni>>. Następnie ich wysokość jest <<ograniczana do {0}m>>. Potem są korygowane tak, aby były <<co najmniej {1}m nad lądem>>, a na koniec tak, aby były <<{2}m {3} poziomem fal>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TurningCircle": {
+      "v": 1,
+      "t": "Średnica skrętu pojazdu: {0} m. Użyje siatki wyznaczania trasy o rozmiarze {1}m, co odpowiada krokowi na siatce o pełnej rozdzielczości równemu {2} elementom.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLand": {
+      "v": 1,
+      "t": "Pojazd lądowy pozostanie na lądzie o wysokości nad wodą większej niż {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLandAndShallowWater": {
+      "v": 1,
+      "t": "Pojazd lądowy może poruszać się po lądzie <<i w wodzie o głębokości nie większej niż {0}m>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_StayOnWater": {
+      "v": 1,
+      "t": "Okręt pozostanie na wodzie o głębokości większej niż {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ShipStayOnWaterAndShallowLand": {
+      "v": 1,
+      "t": "Okręt pozostanie na wodzie, <<ale może wpłynąć na brzeg o wysokości do {0}m>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_xzAdjustedSea": {
+      "v": 1,
+      "t": "Unikanie kolizji (kurs)",
+      "s": 0,
+      "d": ""
+    },
+    "String_seaSurfacePathfinding": {
+      "v": 1,
+      "t": "Wyznaczanie trasy po powierzchni morza",
+      "s": 0,
+      "d": ""
+    },
+    "String_colissionAdjusted": {
+      "v": 1,
+      "t": "Unikanie kolizji (pionowe)",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedSea": {
+      "v": 1,
+      "t": "Korekta wys.",
+      "s": 0,
+      "d": ""
+    },
+    "String_xZAdjustedLand": {
+      "v": 1,
+      "t": "Unikanie kolizji (kurs)",
+      "s": 0,
+      "d": ""
+    },
+    "String_landSurfacePathfinding": {
+      "v": 1,
+      "t": "Wyznaczanie trasy po powierzchni lądu",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAdjustedLand": {
+      "v": 1,
+      "t": "Unikanie kolizji (pionowe)",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedLand": {
+      "v": 1,
+      "t": "Korekta wys.",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAvoidanceXz": {
+      "v": 1,
+      "t": "Unikanie kolizji (kurs)",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin": {
+      "v": 1,
+      "t": "Punkt trasy przysunięty na {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin2": {
+      "v": 1,
+      "t": "Punkt trasy przysunięty na {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "String_caVertical": {
+      "v": 1,
+      "t": "Unikanie kolizji (pionowe)",
+      "s": 0,
+      "d": ""
+    },
+    "String_caAltAdj": {
+      "v": 1,
+      "t": "Korekta wys.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Wyprzedzenie czasowe – wys. {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Kolizje przewidywane w tym czasie uruchomią procedury unikania przez zmianę wysokości.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Wyprzedzenie czasowe – kurs {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Kolizje przewidywane w tym czasie uruchomią procedury unikania przez zmianę kursu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel": {
+      "v": 1,
+      "t": "Mierz od średniego poziomu morza",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel_tip": {
+      "v": 2,
+      "t": "Min. wysokość nad wodą jest mierzona od średniego poziomu morza zamiast od fal pod pojazdem, więc fale nie powodują szarpania kontrolera ruchu pionowego przy niskim i szybkim locie. Ustaw minimum na tyle wysoko, aby przelatywać nad falami. Domyślnie włączone.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimitedMeanSea": {
+      "v": 1,
+      "t": "Wysokość punktów trasy jest <<ograniczana do {0}m>>. Następnie są one korygowane tak, aby były <<co najmniej {1}m nad lądem>>, a na koniec tak, aby były <<{2}m {3} średnim poziomem morza>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConvertedMeanSea": {
+      "v": 1,
+      "t": "<<Punkty trasy są przeliczane na wysokość oceanu/terenu z powodu wyznaczania trasy po powierzchni>>. Następnie ich wysokość jest <<ograniczana do {0}m>>. Potem są korygowane tak, aby były <<co najmniej {1}m nad lądem>>, a na koniec tak, aby były <<{2}m {3} średnim poziomem morza>>.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

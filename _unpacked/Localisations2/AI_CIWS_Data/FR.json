@@ -1,0 +1,125 @@
+{
+  "Items": {
+    "Attribute_SkipMainRuleset": {
+      "v": 1,
+      "t": "Ignorer les règles principales pour la cible verrouillée",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SkipMainRuleset_tip": {
+      "v": 1,
+      "t": "Si activé, seules les règles dédiées sont appliquées à la cible actuelle.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TakeTargetAcceleration": {
+      "v": 1,
+      "t": "Tenir compte de l'accélération de la cible lors de la visée",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TakeTargetAcceleration_tip": {
+      "v": 1,
+      "t": "Peut aider si vous manquez toujours la cible de peu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAim": {
+      "v": 1,
+      "t": "Visée au repos",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAim_tip": {
+      "v": 1,
+      "t": "Direction de visée quand aucune cible n'est disponible.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention": {
+      "v": 1,
+      "t": "Prévention de la surdestruction",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPreventionPercent": {
+      "v": 1,
+      "t": "Tirer pour détruire {0} % des PV de la cible",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPreventionPercent_tip": {
+      "v": 1,
+      "t": "Option pour infliger plus ou moins de dégâts que nécessaire à la cible (peut être utile pour certains types d'armes)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_tip": {
+      "v": 1,
+      "t": "Si la somme des dégâts de tous les projectiles en route vers la cible actuelle dépasse ses points de vie, change de cible. (ne fonctionne pas pour les missiles intercepteurs)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction": {
+      "v": 1,
+      "t": "Prédire la trajectoire courbe des cibles en virage",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction_tip": {
+      "v": 1,
+      "t": "Nécessite « Tenir compte de l'accélération de la cible ». Suit l'arc que décrit une cible en virage au lieu d'extrapoler en ligne droite selon son accélération.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v2": {
+      "v": 1,
+      "t": "Éviter les tirs superflus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v2_tip": {
+      "v": 1,
+      "t": "Passe à un autre missile dès que les armes CIWS de ce véhicule ont assez tiré sur lui pour le détruire, touché ou non ; le curseur règle combien. Les canons APS, les canons CRAM, le plasma et les lasers comptent, et les intercepteurs de missiles uniquement avec « Compter comme dégâts entrants » activé.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v3": {
+      "v": 1,
+      "t": "Éviter les tirs superflus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v3_tip": {
+      "v": 1,
+      "t": "Passe à un autre missile dès que les armes CIWS de ce véhicule ont assez tiré sur lui pour le détruire ; le curseur règle combien. Une fois que ces tirs auraient dû arriver et que le missile vole encore, ceux qui ont manqué ne comptent plus et il est de nouveau engagé. Les canons APS, les canons CRAM, le plasma et les lasers comptent, sur une tourelle ou non, et les intercepteurs de missiles uniquement avec « Compter comme dégâts entrants » activé.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillMinimumDiameter": {
+      "v": 1,
+      "t": "Ne pas appliquer aux projectiles de moins de {0} mm de diamètre",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillMinimumDiameter_tip": {
+      "v": 1,
+      "t": "« Éviter les tirs superflus » ne s'applique pas aux projectiles en dessous de ce diamètre. Un petit missile fait 250 mm, un moyen 500, un grand 1000 et un énorme 2000. À 0, tous les projectiles sont concernés.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v4": {
+      "v": 1,
+      "t": "Éviter les tirs superflus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OverkillPrevention_v4_tip": {
+      "v": 1,
+      "t": "Passe à un autre missile dès que les dégâts que les armes CIWS de ce véhicule ont en route vers lui suffisent à le détruire dans son état actuel ; le curseur règle combien. Un tir ne compte plus dès que son obus touche, éclate ou manque sa cible. Les canons APS, les canons CRAM et le plasma comptent, sur une tourelle ou non, et les intercepteurs de missiles uniquement avec « Compter comme dégâts entrants » activé. Les lasers touchent dès qu'ils tirent, ils ne retiennent donc jamais leur tir.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

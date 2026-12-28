@@ -1,0 +1,227 @@
+{
+  "Items": {
+    "Attribute_FriendlyVehicle": {
+      "v": 1,
+      "t": "Véhicule allié (dist.)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FriendlyVehicle_tip": {
+      "v": 1,
+      "t": "Informations sur un véhicule allié de votre équipe, classés par distance.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SelectionMode": {
+      "v": 1,
+      "t": "Mode de sélection",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SelectionMode_tip": {
+      "v": 1,
+      "t": "Comment choisir le véhicule allié dont on obtient les informations",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleIndex": {
+      "v": 1,
+      "t": "Indice du véhicule \u0001 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleIndex_tip": {
+      "v": 1,
+      "t": "Véhicule allié à sélectionner en mode Indice (0 = premier par distance, 1 = deuxième par distance, etc.)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter": {
+      "v": 1,
+      "t": "Filtre de nom",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter_tip": {
+      "v": 1,
+      "t": "Filtre les véhicules alliés par nom de plan (~ ou \u0001 pour inverser)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Envoie en sortie des informations sur un véhicule allié de votre équipe. Les véhicules sont classés par distance (ordre dynamique).",
+      "s": 0,
+      "d": ""
+    },
+    "Return_VehicleIndexInput": {
+      "v": 1,
+      "t": "Entrée d'indice du véhicule dans la liste classée par distance (0 = le plus proche, 1 = le deuxième plus proche, etc. - passe automatiquement en mode Indice une fois connectée)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly": {
+      "v": 1,
+      "t": "Véhicule allié présent (0/1)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance": {
+      "v": 1,
+      "t": "Distance de l'allié (m)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude": {
+      "v": 1,
+      "t": "Altitude de l'allié (m)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed": {
+      "v": 1,
+      "t": "Vitesse de l'allié (m/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position": {
+      "v": 1,
+      "t": "Position de l'allié (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity": {
+      "v": 1,
+      "t": "Vitesse de l'allié (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing": {
+      "v": 1,
+      "t": "Angle de relèvement vers l'allié (degrés)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID": {
+      "v": 1,
+      "t": "UniqueID du véhicule allié",
+      "s": 0,
+      "d": ""
+    },
+    "Return_BlueprintName": {
+      "v": 1,
+      "t": "Nom du plan de l'allié (texte)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoFriendly": {
+      "v": 1,
+      "t": "Aucun allié \u0001 N/A",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter": {
+      "v": 1,
+      "t": "Filtre de nom de véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter_Tip": {
+      "v": 1,
+      "t": "Filtre par nom de plan (correspondance partielle). Utilisez ~ ou \u0001 pour exclure.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Nearest": {
+      "v": 1,
+      "t": "Le plus proche",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Nearest_Tip": {
+      "v": 1,
+      "t": "Sélectionner le véhicule allié le plus proche",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Index": {
+      "v": 1,
+      "t": "Indice",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Index_Tip": {
+      "v": 1,
+      "t": "Sélectionner le véhicule allié par indice (0, 1, 2, ...)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly2": {
+      "v": 1,
+      "t": "Allié présent \u0001 oui",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance2": {
+      "v": 1,
+      "t": "Distance \u0001 {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude2": {
+      "v": 1,
+      "t": "Altitude \u0001 {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed2": {
+      "v": 1,
+      "t": "Vitesse \u0001 {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position2": {
+      "v": 1,
+      "t": "Position \u0001 ({0:F0}, {1:F0}, {2:F0})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity2": {
+      "v": 1,
+      "t": "Vitesse \u0001 ({0:F1}, {1:F1}, {2:F1})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing2": {
+      "v": 1,
+      "t": "Relèvement \u0001 {0:F1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID2": {
+      "v": 1,
+      "t": "UniqueID \u0001 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Blueprint2": {
+      "v": 1,
+      "t": "Plan \u0001 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Select_Tip": {
+      "v": 1,
+      "t": "Sélectionner {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_FriendlyVehicle": {
+      "v": 1,
+      "t": "Allié (dist.)\n{0}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

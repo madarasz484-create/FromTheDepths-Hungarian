@@ -1,0 +1,239 @@
+{
+  "Items": {
+    "Info_Goal": {
+      "v": 1,
+      "t": "This tutorial will show you how to upgrade a vehicle with AI components that will control it's movement and firing.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial.cs"
+    },
+    "Info_BuildCompleted": {
+      "v": 1,
+      "t": "The building is complete! Our boat can now drive and shoot autonomously.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial.cs"
+    },
+    "Info_OhNo": {
+      "v": 1,
+      "t": "Oh no.. what's that I smell?",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial.cs"
+    },
+    "Info_Pirates": {
+      "v": 1,
+      "t": "Cripes! The Deepwater Guard are back!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial.cs"
+    },
+    "Info_GoodThing": {
+      "v": 1,
+      "t": "Good thing we got our AI integrated! Sit back and hope for the best!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial.cs"
+    },
+    "Snippet_KillNessie": {
+      "v": 1,
+      "t": "Kill the <<Nessie>>!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial.cs"
+    },
+    "Snippet_KillNessie_Completed": {
+      "v": 1,
+      "t": "Well done!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial.cs"
+    },
+    "Info_Completed": {
+      "v": 1,
+      "t": "Well done! This tutorial is complete! In the next tutorial we will learn how to command and control our AI.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial.cs"
+    },
+    "Info_FellOff": {
+      "v": 1,
+      "t": "<color=red>Looks like you fell off the boat so I teleported you back into the chair!.</color>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial.cs"
+    },
+    "Set_BrainOf": {
+      "v": 1,
+      "t": "The Brain of the System",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_InASafePlaceOn": {
+      "v": 1,
+      "t": "The AI Mainframe is what will control all of the parts that we will be adding to the system. If it gets destroyed the AI will cease to function! Make sure you put it in a safe place on your craft.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_AiCardSlot": {
+      "v": 1,
+      "t": "AI Card Slot",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_BasicNavigationSetUpFirst": {
+      "v": 1,
+      "t": "Since we want to get some basic navigation set up first we'll add an AI card slot so we can add the basic AI. AI card slots are also needed for the other AI cards such as target prioritization and aim point selection.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_BasicAiCard": {
+      "v": 1,
+      "t": "Basic AI card",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_ConfigureAisIn": {
+      "v": 1,
+      "t": "Normally you can configure AIs in the mainframe itself but for this tutorial we will use a basic \"circling ship\" AI card to allow the boat to navigate around its target. It's a simple \"plug and play\" type of card that is useful for your first designs.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_Time": {
+      "v": 1,
+      "t": "Time for Weapons!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_WeaponsAutomatedLocalWeaponControllers": {
+      "v": 1,
+      "t": "With the ship now configured with a basic behavior let's get the weapons automated! Local Weapon Controllers are required for this function and will control both turret blocks and main weapon blocks. Let's add one next to the turret and another in front of the missile controller, that way the AI will handle both.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_AiConnectors": {
+      "v": 1,
+      "t": "AI Connectors",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_ConnectALocalWeaponController": {
+      "v": 1,
+      "t": "There are two ways to connect a local weapon controller to the AI mainframe. The first one will be a wired connection by using AI connectors to connect it to the mainframe. This is more useful for very local connections.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_Transmission": {
+      "v": 1,
+      "t": "Transmission!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_RequiresAWirelessTransmitterConnected": {
+      "v": 1,
+      "t": "The other way will be through wireless transmission which requires a wireless transmitter connected to the AI mainframe and a wireless receiver on the local weapon controller. We will place the transmitter on the AI first.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_TransmissionContinued": {
+      "v": 1,
+      "t": "Transmission! (Continued)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_OnlyACoupleOfParts": {
+      "v": 1,
+      "t": "Now we will place a wireless receiver on the local weapon controller. Wireless transmission is the most effective way to connect local weapon controllers to the AI mainframe since it can be done anywhere on the craft with only a couple of parts!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_ABat": {
+      "v": 1,
+      "t": "Blind as a Bat",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_FourOnTopOf": {
+      "v": 1,
+      "t": "Now that we have the weapons configured, they still can't aim well so we need to set up detection. Let's add some more AI connectors; four on top of the ship, one on the bottom, and one on the gun turret.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_ABatContinued": {
+      "v": 1,
+      "t": "Blind as a Bat (Continued)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_AWirelessReceiverThese": {
+      "v": 1,
+      "t": "Now let's add some wireless receivers to the AI connectors. Just like the local weapon controller using a wireless receiver these will connect the parts to the AI mainframe.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_VisualSense": {
+      "v": 1,
+      "t": "Visual Sense",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_Basic360DegreeCameras": {
+      "v": 1,
+      "t": "Next we will add on some basic 360 degree cameras. Visual cameras can see nearly anything above water without issue but their range estimates are quite poor. They will serve as our primary \"eyes\" for the other detection to be added.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_ComputerOverload": {
+      "v": 1,
+      "t": "Computer Overload",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_MainframesProcessingPower": {
+      "v": 1,
+      "t": "The addition of the cameras exceeds the mainframe's processing power so they won't work as well. Let's add some general processing cards to the AI connectors attached to the mainframe so we can support the additional detection.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_LaserTracker": {
+      "v": 1,
+      "t": "Laser Tracker",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_UseALaserTracker": {
+      "v": 1,
+      "t": "We need to address the issue with the range estimates being poor so we can use a laser tracker. They will track a target that's already detected and provide accurate range estimates which will allow the cannon to fire more accurately.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_RadarGimbalTracker": {
+      "v": 1,
+      "t": "Radar Gimbal Tracker",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_TargetIsCoveredInSmoke": {
+      "v": 1,
+      "t": "Just in case the laser tracker gets destroyed or if the target is covered in smoke we'll add in a radar gimbal tracker as well. Just like the laser tracker it will provide accurate information on a target but they must be within the radar's range.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_Sonar": {
+      "v": 1,
+      "t": "Sonar",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_OurDetectionIsIneffective": {
+      "v": 1,
+      "t": "Right now our detection is ineffective against anything underwater such as a submarine. The 360 degree sonar will solve this issue. It provides solid estimates by itself and needs no other support. However it must be placed underwater.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_Rangefinder": {
+      "v": 1,
+      "t": "Rangefinder",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    },
+    "Set_FinallyLetsAddARangefinder": {
+      "v": 1,
+      "t": "Finally let's add a rangefinder to the turret. This will allow a fairly accurate range estimation of the target without need of the trackers.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\Ai\\AiUpgradeTutorial_Sets.cs"
+    }
+  },
+  "Language": 1
+}

@@ -1,0 +1,593 @@
+{
+  "Items": {
+    "DropDown_Name": {
+      "v": 1,
+      "t": "{0} {1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_NameDesc": {
+      "v": 1,
+      "t": "{0} ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "String_NewSpawnPoint_Desc": {
+      "v": 1,
+      "t": "未記載",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FactionSelector": {
+      "v": 1,
+      "t": "勢力を選択",
+      "s": 0,
+      "d": ""
+    },
+    "String_NewSpawnPoint": {
+      "v": 1,
+      "t": "新しいスポーンポイント",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerControlled": {
+      "v": 1,
+      "t": "プレイヤーが操作",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerControlled_Tip": {
+      "v": 1,
+      "t": "この勢力はプレイヤーの制御下にあり、艦隊命令を提供するAIのオーバーロードはない",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GeneralPurposeAi": {
+      "v": 1,
+      "t": "汎用AI",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GeneralPurposeAi_Tip": {
+      "v": 1,
+      "t": "この勢力はAIによって制御されている",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsPresentInInstance": {
+      "v": 1,
+      "t": "勢力はインスタンスに存在している",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsPresentInInstance_Tip": {
+      "v": 1,
+      "t": "この勢力はインスタンスに存在している",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsRemoved": {
+      "v": 1,
+      "t": "勢力はインスタンスから削除した",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsRemoved_Tip": {
+      "v": 1,
+      "t": "この勢力はインスタンスから削除された。この勢力に関するあらゆる要素は、可能な限り、ゲーム内から削除する",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_WorldPosition": {
+      "v": 1,
+      "t": "ワールド内の位置",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_WorldPosition_Tip": {
+      "v": 1,
+      "t": "座標はワールド内位置座標",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnOnForce": {
+      "v": 1,
+      "t": "部隊の地点でスポーン",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnOnForce_Tip": {
+      "v": 1,
+      "t": "座標は特定の部隊に対して相対的",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsSet": {
+      "v": 1,
+      "t": "旗と艦隊の色彩は設定された",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsSet_Tip": {
+      "v": 1,
+      "t": "プレイヤーキャラクターは勢力の旗とチームの色が上書きできない",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsOverrideable": {
+      "v": 1,
+      "t": "旗と艦隊の色彩は上書き可能",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsOverrideable_Tip": {
+      "v": 1,
+      "t": "プレイヤーキャラクターは勢力の旗とチームの色が上書きできる",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UsableOnMapStart": {
+      "v": 1,
+      "t": "スポーン地点はマップ開始時にのみ使用可能",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UsableOnMapStart_Tip": {
+      "v": 1,
+      "t": "初期のスポーン地点。後では使用できなくなる",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusable": {
+      "v": 1,
+      "t": "スポーン地点は死後、マップ開始時に再使用可能",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusable_Tip": {
+      "v": 1,
+      "t": "ユニバーサルに使用可能なスポーン地点",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusableAfterDeath": {
+      "v": 1,
+      "t": "死後にのみ再使用可能なスポーン地点",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusableAfterDeath_Tip": {
+      "v": 1,
+      "t": "開始スポーン地点として選択できない",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected": {
+      "v": 1,
+      "t": "選択された部隊はない",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected_Tip": {
+      "v": 1,
+      "t": "部隊を選択しないと、ワールド参照系に戻る必要がある",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ErrorChecking": {
+      "v": 1,
+      "t": "エラーチェック",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FactionSetup": {
+      "v": 1,
+      "t": "勢力設定",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Material": {
+      "v": 2,
+      "t": "開始コモディティ",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Material_Tip": {
+      "v": 2,
+      "t": "勢力の開始コモディティ/使えるマテリアル。デフォルトはプレイヤーに対して1000で、AI勢力に対しては無限",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MultiplayerMaterialFactor": {
+      "v": 1,
+      "t": "マルチプレイヤーマテリアル係数",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MultiplayerMaterialFactor_Tip": {
+      "v": 1,
+      "t": "この勢力のマテリアル量を他の勢力より多く、または少なく設定する。値は1がデフォルトで、100％に相当する",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetResourcesInfinite": {
+      "v": 1,
+      "t": "リソースを無限に設定",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetResourcesInfinite_Tip": {
+      "v": 1,
+      "t": "すべてのリソースを無限に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Option_VolumeAllowance": {
+      "v": 1,
+      "t": "体積許容",
+      "s": 0,
+      "d": ""
+    },
+    "Option_VolumeAllowance_Tip": {
+      "v": 2,
+      "t": "すべてのユニットの体積許容力を設定する。ビークルがこの体積に達すると、プレイヤーはそれ以上新しいブロックを付けられなくなる。また、有効ブロックの体積がこの値に達すると、修理は停止する",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetVolumeAllowanceInfinite": {
+      "v": 1,
+      "t": "体積許容を無限に設定",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetVolumeAllowanceInfinite_Tip": {
+      "v": 1,
+      "t": "すべてのリソースを無限に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PlayerSpawnPointSelect": {
+      "v": 1,
+      "t": "プレイヤーのスポーン地点を選択",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewSpawnPoint": {
+      "v": 1,
+      "t": "新しいスポーン地点を追加",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewSpawnPoint_Tip": {
+      "v": 1,
+      "t": "この勢力のプレイヤーに新しいスポーン地点を追加する。スポーン地点はストーリーミッションとマルチプレイヤーモードで選択可能。チーム0の開始スポーン地点はシングルプレイヤーキャンペーンで使用される",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PlayerSpawnEdit": {
+      "v": 1,
+      "t": "プレイヤースポーンを編集",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ReferenceFrameForce": {
+      "v": 1,
+      "t": "参照系「部隊」と位置[0,0,0]に設定すると、（可能な場合）選択した部隊の椅子にプレイヤーをスポーン",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ChairIndex": {
+      "v": 1,
+      "t": "椅子指数",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ChairIndex_Tip": {
+      "v": 1,
+      "t": "自分のスポーン地となる椅子を選択する。これにより、ビークルに運転手と砲手のスポーンが設定できる。複数の椅子を見分けるには、試行錯誤はおすすめ",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ReferenceFrameForce2": {
+      "v": 1,
+      "t": "参照系「部隊」と[0,0,0]以外の位置に設定すると、部隊に対して相対的な位置（右、上、前）でプレイヤーをスポーンする。自動的に椅子にスポーンしたい場合は、位置を[0,0,0]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnEast/West": {
+      "v": 1,
+      "t": "東(+)/西(-)のプレイヤースポーン",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnRelativeEastWest": {
+      "v": 1,
+      "t": "プレイヤーのスポーンは部隊に対して右(+)/左(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayeSpawnEast/West_Tip": {
+      "v": 1,
+      "t": "このチームのプレイヤーのデフォルトの東西スポーン位置",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnNorth/South": {
+      "v": 1,
+      "t": "プレイヤースポーン北(+)/南(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnRelativeNorthSouth": {
+      "v": 1,
+      "t": "プレイヤーのスポーンは部隊に対して前(+)/後(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnNorth/South_Tip": {
+      "v": 1,
+      "t": "このチームのプレイヤーのデフォルトの北南スポーン位置",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerAltitude": {
+      "v": 1,
+      "t": "プレイヤーの高度（海面は0）",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnRelativeUpDown": {
+      "v": 1,
+      "t": "プレイヤーのスポーンは部隊に対して上(+)/下(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerAltitude_Tip": {
+      "v": 1,
+      "t": "このチームのプレイヤーがスポーンする高度",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerRotationYawAngle": {
+      "v": 1,
+      "t": "プレイヤー回転のヨー角（0は北、90は東）",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerRotationRelative": {
+      "v": 1,
+      "t": "部隊に対してのプレイヤー回転（0は前、90は右）",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerRotationYawAngle2": {
+      "v": 1,
+      "t": "このチームでスポーンしたプレイヤーの回転",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnPlayer": {
+      "v": 1,
+      "t": "プレイヤーをこの位置でスポーン",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnPlayer_Tip": {
+      "v": 1,
+      "t": "自分をスポーンさせることでこのスポーン地点をテストする",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisSpawnPoint": {
+      "v": 1,
+      "t": "このスポーン地点を削除",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisSpawnPoint_Tip": {
+      "v": 1,
+      "t": "このスポーン地点を削除する",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointDeletion": {
+      "v": 1,
+      "t": "スポーン地点の削除",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointDeletion_Desc": {
+      "v": 1,
+      "t": "本当に{0}を削除しますか？",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointPosition": {
+      "v": 1,
+      "t": "スポーン地点の位置を取得できませんでした",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointPosition_Desc": {
+      "v": 1,
+      "t": "スポーン地点の位置が正しく取得できませんでした",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointRotation": {
+      "v": 1,
+      "t": "スポーン地点の回転が取得できませんでした",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointRotation_Desc": {
+      "v": 1,
+      "t": "スポーン地点の回転が正しく取得できませんでした",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FavouriteEditor": {
+      "v": 1,
+      "t": "お気に入りエディター",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Blueprint_Tip": {
+      "v": 1,
+      "t": "ブループリント名は特定の状況下で諜報画像の選択に使用され、保存されたビークルのファイル名と一致するべき",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Unlock": {
+      "v": 1,
+      "t": "[秒]の後でアンロック",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Unlock_Tip": {
+      "v": 1,
+      "t": "このお気に入りがインスタンスのいつからアンロックされ、使用可能になるかを設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveThisFavourite": {
+      "v": 1,
+      "t": "このお気に入りを削除",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveThisFavourite_Tip": {
+      "v": 2,
+      "t": "このお気に入りデザインを永久に削除する",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FavouritesBarSelect": {
+      "v": 1,
+      "t": "お気に入りバーを選択",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFavourite": {
+      "v": 1,
+      "t": "新しいお気に入りを追加",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFavourite_Tip": {
+      "v": 1,
+      "t": "新しい「お気に入りデザイン」を追加する。プレイヤーの「製造ショートカットバー」に配置され、インスタンス中に使用できる",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Short": {
+      "v": 1,
+      "t": "省略名…",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LineDescription": {
+      "v": 1,
+      "t": "一行説明…",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LargerDescription": {
+      "v": 1,
+      "t": "より大きい（しかしまだ割と小さ目の）説明（任意）…",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Blueprint": {
+      "v": 1,
+      "t": "ブループリント名は{0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DeleteFaction": {
+      "v": 1,
+      "t": "本部が失われたら、勢力を削除",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DeleteFaction_Tip": {
+      "v": 1,
+      "t": "勢力が主要な本部を失った、または最初から本部がなかった場合、その勢力自体とそのすべての部隊は削除される",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DontDeleteFaction": {
+      "v": 1,
+      "t": "本部が失われても勢力を保持",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DontDeleteFaction_Tip": {
+      "v": 1,
+      "t": "勢力には主要の本部がなくても、勢力とその部隊は削除されない",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DropPod": {
+      "v": 1,
+      "t": "ドロップポッド",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DropPod_Tip": {
+      "v": 1,
+      "t": "プレイヤーはドロップポッドでスポーンする",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Instant": {
+      "v": 1,
+      "t": "即座",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Instant_Tip": {
+      "v": 1,
+      "t": "プレイヤーは即座にスポーンする",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerOnly": {
+      "v": 1,
+      "t": "プレイヤーのみ（アバターなし）",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerOnly_Tip": {
+      "v": 1,
+      "t": "ここでスポーンできるのはプレイヤー／カメラのみです。アバターはスポーンできません。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_BothPlayerAndAvatar": {
+      "v": 1,
+      "t": "プレイヤーとアバター",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_BothPlayerAndAvatar_Tip": {
+      "v": 1,
+      "t": "プレイヤーがスポーンし、即座にアバターがスポーンする。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerAndAvailableForAvatar": {
+      "v": 1,
+      "t": "プレイヤー、アバターの利用可能",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerAndAvailableForAvatar_Tip": {
+      "v": 1,
+      "t": "プレイヤーが即座にスポーンし、スポーン地点がアバターのスポーンにも利用可能になる。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

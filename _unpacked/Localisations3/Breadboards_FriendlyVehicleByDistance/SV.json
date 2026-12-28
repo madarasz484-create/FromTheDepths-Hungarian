@@ -1,0 +1,227 @@
+{
+  "Items": {
+    "Attribute_FriendlyVehicle": {
+      "v": 1,
+      "t": "Allierat fordon (avst.)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FriendlyVehicle_tip": {
+      "v": 1,
+      "t": "Information om ett allierat fordon i ditt lag, sorterat efter avstånd.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SelectionMode": {
+      "v": 1,
+      "t": "Valläge",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SelectionMode_tip": {
+      "v": 1,
+      "t": "Hur det allierade fordon som information hämtas om väljs",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleIndex": {
+      "v": 1,
+      "t": "Fordonsindex: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleIndex_tip": {
+      "v": 1,
+      "t": "Vilket allierat fordon som väljs i indexläge (0 = närmast, 1 = näst närmast osv.)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter": {
+      "v": 1,
+      "t": "Namnfilter",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter_tip": {
+      "v": 1,
+      "t": "Filtrera allierade fordon efter ritningsnamn (använd ~ eller ! för att invertera)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Ger ut information om ett allierat fordon i ditt lag. Fordonen sorteras efter avstånd (dynamisk ordning).",
+      "s": 0,
+      "d": ""
+    },
+    "Return_FriendlyVehicle": {
+      "v": 1,
+      "t": "Allierad (avst.)\n{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_VehicleIndexInput": {
+      "v": 1,
+      "t": "Ingång för fordonsindex i listan sorterad efter avstånd (0 = närmast, 1 = näst närmast osv. - växlar automatiskt till indexläge när den är ansluten)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly": {
+      "v": 1,
+      "t": "Allierat fordon finns (0/1)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance": {
+      "v": 1,
+      "t": "Avstånd till allierad (m)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude": {
+      "v": 1,
+      "t": "Allierads höjd (m)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed": {
+      "v": 1,
+      "t": "Allierads hastighet (m/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position": {
+      "v": 1,
+      "t": "Allierads position (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity": {
+      "v": 1,
+      "t": "Allierads hastighetsvektor (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing": {
+      "v": 1,
+      "t": "Bäring till allierad (grader)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID": {
+      "v": 1,
+      "t": "Allierat fordons UniqueID",
+      "s": 0,
+      "d": ""
+    },
+    "Return_BlueprintName": {
+      "v": 1,
+      "t": "Allierads ritningsnamn (text)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoFriendly": {
+      "v": 1,
+      "t": "Ingen allierad: saknas",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter": {
+      "v": 1,
+      "t": "Filter för fordonsnamn",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter_Tip": {
+      "v": 1,
+      "t": "Filtrera efter ritningsnamn (delvis matchning). Använd ~ eller ! för att utesluta.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Nearest": {
+      "v": 1,
+      "t": "Närmast",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Nearest_Tip": {
+      "v": 1,
+      "t": "Välj det närmaste allierade fordonet",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Index": {
+      "v": 1,
+      "t": "Index",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Index_Tip": {
+      "v": 1,
+      "t": "Välj allierat fordon efter index (0, 1, 2, ...)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly2": {
+      "v": 1,
+      "t": "Allierad finns: Ja",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance2": {
+      "v": 1,
+      "t": "Avstånd: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude2": {
+      "v": 1,
+      "t": "Höjd: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed2": {
+      "v": 1,
+      "t": "Hastighet: {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position2": {
+      "v": 1,
+      "t": "Position: ({0:F0}, {1:F0}, {2:F0})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity2": {
+      "v": 1,
+      "t": "Hastighetsvektor: ({0:F1}, {1:F1}, {2:F1})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing2": {
+      "v": 1,
+      "t": "Bäring: {0:F1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID2": {
+      "v": 1,
+      "t": "UniqueID: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Blueprint2": {
+      "v": 1,
+      "t": "Ritning: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Select_Tip": {
+      "v": 1,
+      "t": "Välj {0}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

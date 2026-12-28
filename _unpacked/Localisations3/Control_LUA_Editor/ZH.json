@@ -1,0 +1,6635 @@
+{
+  "Items": {
+    "!!!NOTE_TO_TRANSLATORS!!!": {
+      "v": 1,
+      "t": "在语法为“word: [word2] text”或“[word] text”的Field字符串中，不要翻译word或word2，只翻译text",
+      "s": 0,
+      "d": ""
+    },
+    "Area_LUAEditor": {
+      "v": 1,
+      "t": "LUA编辑器 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Area_LuaEditor_Desc": {
+      "v": 1,
+      "t": "（需要按“加载先前版本”才能看到其他玩家所做的更改）",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Options": {
+      "v": 1,
+      "t": "选项",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Ai": {
+      "v": 1,
+      "t": "AI",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Ai_Tip": {
+      "v": 1,
+      "t": "AI操控",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Awareness": {
+      "v": 1,
+      "t": "自身感知",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Awareness_Tip": {
+      "v": 1,
+      "t": "查看用于获取自身载具信息的函数",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Basics": {
+      "v": 1,
+      "t": "基础",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Basics_Tip": {
+      "v": 1,
+      "t": "学习编写一段可运行LUA代码的基础知识",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ClearLog": {
+      "v": 1,
+      "t": "清除日志",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Components": {
+      "v": 1,
+      "t": "组件",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Components_Tip": {
+      "v": 1,
+      "t": "查看用于操作载具组件的函数",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Exit": {
+      "v": 1,
+      "t": "退出（不保存更改）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FleetAwareness": {
+      "v": 1,
+      "t": "舰队感知",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FleetAwareness_Tip": {
+      "v": 1,
+      "t": "学习如何获取舰队信息",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Friendlies": {
+      "v": 1,
+      "t": "友军",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Friendlies_Tip": {
+      "v": 1,
+      "t": "查看用于探查友方载具位置的函数",
+      "s": 0,
+      "d": ""
+    },
+    "Button_GenericBlockTargeter": {
+      "v": 1,
+      "t": "通用方块设置/读取器",
+      "s": 0,
+      "d": ""
+    },
+    "Button_GenericBlockTargeter_Tip": {
+      "v": 1,
+      "t": "查看通用方块读取器（GenericBlockGetter）与通用方块设置器（GenericBlockSetter）的相关函数",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Libraries": {
+      "v": 1,
+      "t": "库",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Libraries_Tip": {
+      "v": 1,
+      "t": "查看可用数学库的信息。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LoadPrevious": {
+      "v": 1,
+      "t": "取消更改（加载先前版本）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Misc": {
+      "v": 1,
+      "t": "杂项",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Misc_Tip": {
+      "v": 1,
+      "t": "查看杂项函数",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ProjectileWarning": {
+      "v": 1,
+      "t": "射弹警告",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ProjectileWarning_Tip": {
+      "v": 1,
+      "t": "查看用于访问你的AI主机射弹警告数据库的函数",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Propulsion": {
+      "v": 1,
+      "t": "推进",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Propulsion_Tip": {
+      "v": 1,
+      "t": "查看推进请求接口函数。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Resources": {
+      "v": 1,
+      "t": "资源",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Resources_Tip": {
+      "v": 1,
+      "t": "学习如何获取资源信息",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RestartRunning": {
+      "v": 1,
+      "t": "重新运行",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SaveF8": {
+      "v": 1,
+      "t": "应用更改（保存）（F8）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SelectAllCtrla": {
+      "v": 1,
+      "t": "全选（CTRL+A）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpinBlocks": {
+      "v": 1,
+      "t": "旋转块与活塞",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpinBlocks_Tip": {
+      "v": 1,
+      "t": "查看用于控制旋转块与活塞的函数",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StopRunning": {
+      "v": 1,
+      "t": "停止运行",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Subconstructs": {
+      "v": 1,
+      "t": "子构造体",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Subconstructs_Tip": {
+      "v": 1,
+      "t": "查看用于控制子构造体（炮塔、活塞与旋转块）的函数",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Syntax": {
+      "v": 1,
+      "t": "语法",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Syntax_Tip": {
+      "v": 1,
+      "t": "学习LUA基础语法",
+      "s": 0,
+      "d": ""
+    },
+    "Button_TargetInfo": {
+      "v": 1,
+      "t": "目标信息",
+      "s": 0,
+      "d": ""
+    },
+    "Button_TargetInfo_Tip": {
+      "v": 1,
+      "t": "查看目标信息请求接口函数。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Weapons": {
+      "v": 1,
+      "t": "武器",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Weapons_Tip": {
+      "v": 1,
+      "t": "查看用于瞄准武器和开火的函数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AIMode_Functionality": {
+      "v": 1,
+      "t": "返回AI主机的模式。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AIMode_Outputs": {
+      "v": 1,
+      "t": "[string] 返回AI的模式。可能的模式：off、on",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AddPropulsionRequest_Functionality": {
+      "v": 1,
+      "t": "向指定轴添加推进请求。该请求会与同一帧内对该轴发出的其他请求叠加，结果限制在-1到1之间",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AddPropulsionRequest_Inputs": {
+      "v": 1,
+      "t": "type: 主驱动 = 0，二级驱动 = 1，三级驱动 = 2，滚转 = 3，俯仰 = 4，偏航 = 5，向前 = 6，向上 = 7，向右 = 8，A = 9，B = 10，C = 11，D = 12，E = 13]\ndrive: [float] 要添加到该轴的量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWEaponInDirectionOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "瞄准炮塔上的特定武器，而不转动炮塔本身。此函数有重载版本，可传入单个Vector3代替x,y,z分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "同AimWeaponInDirection",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnTurretOrSpinner_Functionality": {
+      "v": 1,
+      "t": "瞄准炮塔上的特定武器，而不转动炮塔本身",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnTurretOrSpinner_Inputs": {
+      "v": 1,
+      "t": "第一个参数改为炮塔/旋转块的索引，其余参见“AimWeaponInDirection”",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnTurretOrSpinner_Outputs": {
+      "v": 1,
+      "t": "同AimWeaponInDirection",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirection_Functionality": {
+      "v": 1,
+      "t": "将武器瞄准特定方向。对于炮塔，这会同时瞄准炮塔本身及其上的所有武器。此函数有重载版本，可传入单个Vector3代替x,y,z分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirection_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 0为第一件武器。\nx,y,z: [floats] 要指向的方向在世界坐标系中的分量。无需归一化。\nweaponSlot: [int] 0表示全部，否则为1到5。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirection_Outputs": {
+      "v": 1,
+      "t": "[int] 能朝该方向开火的武器数量。0表示没有。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_CustomName": {
+      "v": 1,
+      "t": "CustomName:[string] 为该方块指定的自定义名称",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_Forwards": {
+      "v": 1,
+      "t": "Forwards:[Vector3] 世界坐标系中的前向方向（东，上，北）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_LocalForwards": {
+      "v": 1,
+      "t": "LocalForwards:[Vector3] 构造体坐标系中的前向方向（右，上，前）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_LocalPosition": {
+      "v": 1,
+      "t": "LocalPosition:[Vector3] 构造体坐标系中的位置（右，上，前）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_LocalPositionRelativeToCom": {
+      "v": 1,
+      "t": "LocalPositionRelativeToCom:[Vector3] 相对于质心的本地位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_LocalRotation": {
+      "v": 1,
+      "t": "LocalRotation:[Quaternion] 方块在载具（或炮塔）坐标系中的旋转。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_Position": {
+      "v": 1,
+      "t": "Position:[Vector3] 世界坐标系中的位置（东，上，北）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_Rotation": {
+      "v": 1,
+      "t": "Rotation:[Quaternion] 方块在世界坐标系中的旋转",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_Valid": {
+      "v": 1,
+      "t": "Valid:[bool] 为false时表示此BlockInfo数据包无效",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ClearLogs_Functionality": {
+      "v": 1,
+      "t": "清除你的日志。基本无害！",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponenGetFloatLogic_Outputs": {
+      "v": 1,
+      "t": "[float] 该组件的第一个浮点逻辑。若组件没有浮点逻辑，或方块索引不存在，则返回0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBlockInfo_Functionality": {
+      "v": 1,
+      "t": "返回该组件的详细BlockInfo对象。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBlockInfo_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要获取信息的组件类型。\nindex: [int] 要获取方块信息的组件索引。\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBlockInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] 与该组件相关的BlockInfo结构。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic1_Functionality": {
+      "v": 1,
+      "t": "返回组件的一个布尔值（true/false）。其含义取决于组件类型（也可能没有任何含义）。默认返回false。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要获取布尔逻辑的组件类型。\nblockIndex: [int] 要获取布尔逻辑的组件索引。\npropertyIndex: [int] 所需布尔逻辑的索引。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic1_Outputs": {
+      "v": 1,
+      "t": "[bool] 该组件的指定布尔逻辑。若组件没有布尔逻辑，或索引不存在，则返回false。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic_Functionality": {
+      "v": 1,
+      "t": "返回组件的一个布尔值（true/false）。其含义取决于组件类型（也可能没有任何含义）。默认返回false。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要获取布尔逻辑的组件类型。\nblockIndex: [int] 要获取布尔逻辑的组件索引。\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic_Outputs": {
+      "v": 1,
+      "t": "[bool] 该组件的第一个布尔逻辑。若组件没有布尔逻辑，或方块索引不存在，则返回false。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetCount_Functionality": {
+      "v": 1,
+      "t": "返回该类型组件的数量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetCount_Outputs": {
+      "v": 1,
+      "t": "[int] 该类型组件的数量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetCount_Type": {
+      "v": 1,
+      "t": "type: [int] 要统计数量的组件类型。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetFloatLogic1_Functionality": {
+      "v": 1,
+      "t": "返回组件的一个浮点值。其含义取决于组件类型（也可能没有任何含义）。默认返回0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetFloatLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要获取浮点逻辑的组件类型。\nblockIndex: [int] 要获取浮点逻辑的组件索引。\npropertyIndex: [int] 所需浮点逻辑的索引。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetFloatLogic1_Outputs": {
+      "v": 1,
+      "t": "[float] 该组件的指定浮点逻辑。若组件没有浮点逻辑，或索引不存在，则返回0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetFloatLogic_Functionality": {
+      "v": 1,
+      "t": "返回组件的一个浮点值。其含义取决于组件类型（也可能没有任何含义）。默认返回0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic1_Functionality": {
+      "v": 1,
+      "t": "返回组件的一个整数。其含义取决于组件类型（也可能没有任何含义）。默认返回0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要获取整数逻辑的组件类型。\nblockIndex: [int] 要获取整数逻辑的组件索引。\npropertyIndex: [int] 所需整数逻辑的索引。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic1_Outputs": {
+      "v": 1,
+      "t": "[int] 该组件的指定整数逻辑。若组件没有整数逻辑，或索引不存在，则返回0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic_Functionality": {
+      "v": 1,
+      "t": "返回组件的一个整数。其含义取决于组件类型（也可能没有任何含义）。默认返回0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要获取整数逻辑的组件类型。\nblockIndex: [int] 要获取整数逻辑的组件索引。\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic_Outputs": {
+      "v": 1,
+      "t": "[int] 该组件的第一个整数逻辑。若组件没有整数逻辑，或方块索引不存在，则返回0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetLocalPosition_Functionality": {
+      "v": 1,
+      "t": "返回该组件在载具中的本地位置。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetLocalPosition_inputs": {
+      "v": 1,
+      "t": "type: [int] 要获取本地位置的组件类型。\nindex: [int] 要获取位置的组件索引。\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic1_Functionality": {
+      "v": 1,
+      "t": "设置组件的指定布尔逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置布尔逻辑的组件类型。\nblockIndex: [int] 要设置布尔逻辑的组件索引。\npropertyIndex1: [int] 要设置的布尔逻辑的索引。\nbool1: [bool] 要设置的true/false值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic2_Functionality": {
+      "v": 1,
+      "t": "设置组件的两个指定布尔逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置布尔逻辑的组件类型。\nblockIndex: [int] 要设置布尔逻辑的组件索引。\npropertyIndex1: [int] 要设置的第一个布尔逻辑的索引。\nbool1: [bool] 第一个逻辑要设为的true/false值。\npropertyIndex2: [int] 要设置的第二个布尔逻辑的索引。\nbool2: [bool] 第二个逻辑要设为的true/false值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic3_Functionality": {
+      "v": 1,
+      "t": "设置组件的三个指定布尔逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置布尔逻辑的组件类型。\nblockIndex: [int] 要设置布尔逻辑的组件索引。\npropertyIndex1: [int] 要设置的第一个布尔逻辑的索引。\nbool1: [bool] 第一个逻辑要设为的true/false值。\npropertyIndex2: [int] 要设置的第二个布尔逻辑的索引。\nbool2: [bool] 第二个逻辑要设为的true/false值。\npropertyIndex3: [int] 要设置的第三个布尔逻辑的索引。\nbool3: [bool] 第三个逻辑要设为的true/false值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll1_Functionality": {
+      "v": 1,
+      "t": "为特定类型的所有组件设置指定布尔逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置布尔逻辑的组件类型。\nblockIndex: [int] 要设置布尔逻辑的组件索引。\npropertyIndex1: [int] 要设置的布尔逻辑的索引。\nbool1: [bool] 要设置的true/false值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll2_Functionality": {
+      "v": 1,
+      "t": "为特定类型的所有组件设置两个指定布尔逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置布尔逻辑的组件类型。\npropertyIndex1: [int] 要设置的第一个布尔逻辑的索引。\nbool1: [bool] 第一个逻辑要设为的true/false值。\npropertyIndex2: [int] 要设置的第二个布尔逻辑的索引。\nbool2: [bool] 第二个逻辑要设为的true/false值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll3_Functionality": {
+      "v": 1,
+      "t": "为特定类型的所有组件设置三个指定布尔逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置布尔逻辑的组件类型。\npropertyIndex1: [int] 要设置的第一个布尔逻辑的索引。\nbool1: [bool] 第一个逻辑要设为的true/false值。\npropertyIndex2: [int] 要设置的第二个布尔逻辑的索引。\nbool2: [bool] 第二个逻辑要设为的true/false值。\npropertyIndex3: [int] 要设置的第三个布尔逻辑的索引。\nbool3: [bool] 第三个逻辑要设为的true/false值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll_Functionality": {
+      "v": 1,
+      "t": "为特定类型的所有组件设置第一个布尔逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置布尔逻辑的组件类型。\bool [bool] 要设置的布尔值（true/false）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic_Functionality": {
+      "v": 1,
+      "t": "设置组件的第一个布尔逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置布尔逻辑的组件类型。\nindex: [int] 要设置布尔逻辑的组件索引。\nbool: [bool] 要设置的true/false值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic1_Functionality": {
+      "v": 1,
+      "t": "设置组件的指定浮点逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置浮点逻辑的组件类型。\nblockIndex: [int] 要设置浮点逻辑的组件索引。\npropertyIndex1: [int] 要设置的浮点逻辑的索引。\nfloat1: [float] 要设置的浮点值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic2_Functionality": {
+      "v": 1,
+      "t": "设置组件的两个指定浮点逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置浮点逻辑的组件类型。\nblockIndex: [int] 要设置浮点逻辑的组件索引。\npropertyIndex1: [int] 要设置的第一个浮点逻辑的索引。\nfloat1: [float] 第一个逻辑要设为的浮点值。\npropertyIndex2: [int] 要设置的第二个浮点逻辑的索引。\nfloat2: [float] 第二个逻辑要设为的浮点值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic3_Functionality": {
+      "v": 1,
+      "t": "设置组件的三个指定浮点逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置浮点逻辑的组件类型。\nblockIndex: [int] 要设置浮点逻辑的组件索引。\npropertyIndex1: [int] 要设置的第一个浮点逻辑的索引。\nfloat1: [float] 第一个逻辑要设为的浮点值。\npropertyIndex2: [int] 要设置的第二个浮点逻辑的索引。\nfloat2: [float] 第二个逻辑要设为的浮点值。\npropertyIndex3: [int] 要设置的第三个浮点逻辑的索引。\nfloat3: [float] 第三个逻辑要设为的浮点值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll1_Functionality": {
+      "v": 1,
+      "t": "为特定类型的所有组件设置指定浮点逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll2_Functionality": {
+      "v": 1,
+      "t": "为特定类型的所有组件设置两个指定浮点逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置浮点逻辑的组件类型。\npropertyIndex1: [int] 要设置的第一个浮点逻辑的索引。\nfloat1: [float] 第一个逻辑要设为的浮点值。\npropertyIndex2: [int] 要设置的第二个浮点逻辑的索引。\nfloat2: [float] 第二个逻辑要设为的浮点值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll3_Functionality": {
+      "v": 1,
+      "t": "为特定类型的所有组件设置三个指定浮点逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置浮点逻辑的组件类型。\npropertyIndex1: [int] 要设置的第一个浮点逻辑的索引。\nfloat1: [float] 第一个逻辑要设为的浮点值。\npropertyIndex2: [int] 要设置的第二个浮点逻辑的索引。\nfloat2: [float] 第二个逻辑要设为的浮点值。\npropertyIndex3: [int] 要设置的第三个浮点逻辑的索引。\nfloat3: [float] 第三个逻辑要设为的浮点值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll_Functionality": {
+      "v": 1,
+      "t": "为特定类型的所有组件设置第一个浮点逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置浮点逻辑的组件类型。\nfloat [float] 要设置的浮点数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic_Functionality": {
+      "v": 1,
+      "t": "设置组件的第一个浮点逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置浮点逻辑的组件类型。\nindex: [int] 要设置浮点逻辑的组件索引。\nfloat: [float] 要设置的浮点值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic1_Functionality": {
+      "v": 1,
+      "t": "设置组件的指定整数逻辑。其含义取决于组件类型（也可能没有任何含义）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置整数逻辑的组件类型。\nblockIndex: [int] 要设置整数逻辑的组件索引。\npropertyIndex1: [int] 要设置的整数逻辑的索引。\nint1: [int] 要设置的整数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic2_Functionality": {
+      "v": 1,
+      "t": "设置组件指定的两个整数逻辑。其含义取决于该组件的类型（也可能没有任何作用）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 你要设置整数逻辑的组件类型。\nblockIndex: [int] 你要设置整数逻辑的组件的索引。\npropertyIndex1: [int] 你要设置的第一个整数逻辑的索引。\nint1: [int] 第一个逻辑要设为的整数。\npropertyIndex2: [int] 你要设置的第二个整数逻辑的索引。\nint2: [int] 第二个逻辑要设为的整数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic3_Functionality": {
+      "v": 1,
+      "t": "设置组件指定的三个整数逻辑。其含义取决于该组件的类型（也可能没有任何作用）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 你要设置整数逻辑的组件类型。\nblockIndex: [int] 你要设置整数逻辑的组件的索引。\npropertyIndex1: [int] 你要设置的第一个整数逻辑的索引。\nint1: [int] 第一个逻辑要设为的整数。\npropertyIndex2: [int] 你要设置的第二个整数逻辑的索引。\nint2: [int] 第二个逻辑要设为的整数。\npropertyIndex3: [int] 你要设置的第三个整数逻辑的索引。\nint3: [int] 第三个逻辑要设为的整数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll1_Functionality": {
+      "v": 1,
+      "t": "为指定类型的所有组件设置指定的整数逻辑。其含义取决于该组件的类型（也可能没有任何作用）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 你要设置整数逻辑的组件类型。\npropertyIndex1: [int] 你要设置的整数逻辑的索引。\nint1: [int] 你要设置的整数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll2_Functionality": {
+      "v": 1,
+      "t": "为指定类型的所有组件设置指定的两个整数逻辑。其含义取决于该组件的类型（也可能没有任何作用）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 你要设置整数逻辑的组件类型。\npropertyIndex1: [int] 你要设置的第一个整数逻辑的索引。\nint1: [int] 第一个逻辑要设为的整数。\npropertyIndex2: [int] 你要设置的第二个整数逻辑的索引。\nint2: [int] 第二个逻辑要设为的整数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll3_Functionality": {
+      "v": 1,
+      "t": "为指定类型的所有组件设置指定的三个整数逻辑。其含义取决于该组件的类型（也可能没有任何作用）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 你要设置整数逻辑的组件类型。\npropertyIndex1: [int] 你要设置的第一个整数逻辑的索引。\nint1: [int] 第一个逻辑要设为的整数。\npropertyIndex2: [int] 你要设置的第二个整数逻辑的索引。\nint2: [int] 第二个逻辑要设为的整数。\npropertyIndex3: [int] 你要设置的第三个整数逻辑的索引。\nint3: [int] 第三个逻辑要设为的整数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll_Functionality": {
+      "v": 1,
+      "t": "为指定类型的所有组件设置第一个整数逻辑。其含义取决于该组件的类型（也可能没有任何作用）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll_Inputs": {
+      "v": 1,
+      "t": "type: [int] 你要设置整数逻辑的组件类型。\nfloat [int] 你要设置的整数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic_Functionality": {
+      "v": 1,
+      "t": "设置组件的第一个整数逻辑。其含义取决于该组件的类型（也可能没有任何作用）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 你要设置整数逻辑的组件类型。\nindex: [int] 你要设置整数逻辑的组件的索引。\nint: [int] 你要设置的整数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponmentGetFloatLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 你要获取浮点逻辑的组件类型。\nblockIndex: [int] 你要获取浮点逻辑的组件的索引。\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ConstructType_Functionality": {
+      "v": 1,
+      "t": "AI认定此舰船属于哪种载具类型。可能的类型：none",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ConstructType_Outputs": {
+      "v": 1,
+      "t": "[string] 构造体的类型。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DetonateLuaControlledMissile_Functionality": {
+      "v": 1,
+      "t": "引爆导弹。导弹本身必须装有Lua接收器组件才能生效。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DetonateLuaControlledMissile_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] 同上。\nmissileIndex:[int] 同上。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DrawToHud_Functionality": {
+      "v": 1,
+      "t": "以指定的半径和RGB颜色在指定位置绘制一个圆。颜色值范围为0到1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DrawToHud_Inputs": {
+      "v": 1,
+      "t": "position: [Vector3] 绘制圆的坐标。可以拆分为x,y,z传入，也可以合并为一个Vector3传入\nradius: [float] 要绘制的圆的半径\nRed: [float] 红色分量值\nGreen: [float] 绿色分量值\nBlue: [float] 蓝色分量值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilterSpecifiedGenericBlockGetter_Functionality": {
+      "v": 1,
+      "t": "返回方块指定属性的[GenericBlockInfo]结构",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilterSpecifiedGenericBlockGetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 方块的内部名称。\nNameFilter:[string] 用于筛选的方块自定义名称。\nReadableId:[int] 属性的readableId。\nPropertyId:[int] 属性的propertyId。\nSetId:[int] 属性的set id。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilterSpecifiedGenericBlockGetter_Outputs": {
+      "v": 1,
+      "t": "[GenericBlockInfo]",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockGetter_Functionality": {
+      "v": 1,
+      "t": "为自定义名称包含NameFilter的方块的每个属性返回一个[GenericBlockInfo]结构",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockGetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 方块的内部名称。\nNameFilter:[string] 用于筛选的方块自定义名称",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockGetter_Outputs": {
+      "v": 1,
+      "t": "[table] 匹配方块的每个属性各对应一个GenericBlockInfo",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Functionality": {
+      "v": 1,
+      "t": "将指定的属性值设置到方块上。有些属性（例如颜色）不会出现在GBG（通用方块读取器）中，但可以写入。这些属性通常为PropertyID 0和SetID 0",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 方块的内部名称。\nNameFilter:[string] 用于筛选的方块自定义名称。\nPropertyId:[int] 属性的propertyId。\nSetId:[int] 属性的set id。\nValue: 要赋予该属性的新值。对于多值属性，最多可接受4个以逗号分隔的值。Vector3可以直接传入，也可以按逗号拆分传入；布尔值按0/1处理。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Outputs": {
+      "v": 1,
+      "t": "[bool] 至少有一个方块接受了该值时为true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "使指定武器开火。对大多数武器来说，先瞄准很重要，因为如果无法朝瞄准的方向射击，它们就不会开火。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[bool] 是否有武器开火？若有则为true。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnTurretOrSpinner_Functionality": {
+      "v": 1,
+      "t": "使指定武器开火。对大多数武器来说，先瞄准很重要，因为如果无法朝瞄准的方向射击，它们就不会开火。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnTurretOrSpinner_Inputs": {
+      "v": 1,
+      "t": "第一个参数现在是炮塔或旋转块的索引，其余参见“FireWeapon”",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnTurretOrSpinner_Outputs": {
+      "v": 1,
+      "t": "[bool] 是否有武器开火？若有则为true。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeapon_Functionality": {
+      "v": 1,
+      "t": "使指定武器开火。对大多数武器来说，先瞄准很重要，因为如果无法朝瞄准的方向射击，它们就不会开火。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeapon_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 0为第一个武器。\nweaponSlot: [int] 为0时控制所有武器。\nmainframeIndex: [int] 要关联的AI主机（AiMainframe）的索引，供GPP使用。\nInteractWithProjectiles: [bool] 为true时，武器可以击中射弹（导弹和压填炮炮弹）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeapon_Outputs": {
+      "v": 1,
+      "t": "[bool] 是否有武器开火？若有则为true。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetIndex_Functionality": {
+      "v": 1,
+      "t": "返回舰船在舰队中的索引。从0开始。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetIndex_Outputs": {
+      "v": 1,
+      "t": "[int] 舰船在舰队中的位置，从0开始。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetInfo_Flagship": {
+      "v": 1,
+      "t": "Flagship: [FriendlyInfo] 舰队旗舰的信息。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetInfo_ID": {
+      "v": 1,
+      "t": "ID:[int] 舰队的唯一ID。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetInfo_Members": {
+      "v": 1,
+      "t": "Members: [FriendlyInfo[]] 包含舰队各成员信息的表。可能含有nil！",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetInfo_Name": {
+      "v": 1,
+      "t": "Name:[string] 舰队的名称。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Fleet_Functionality": {
+      "v": 1,
+      "t": "返回舰队的当前状态。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Fleet_Outputs": {
+      "v": 1,
+      "t": "[FleetInfo] 舰队的信息",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_AmmoFraction": {
+      "v": 1,
+      "t": "AmmoFraction: [float] 弹药比例。若没有弹药存储则返回1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_AxisAlignedBoundingBoxMaximum": {
+      "v": 1,
+      "t": "AxisAlignedBoundingBoxMaximum: [Vector3] 构造体在世界东-上-北坐标系中的最大范围",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_AxisAlignedBoundingBoxMinimum": {
+      "v": 1,
+      "t": "AxisAlignedBoundingBoxMinimum: [Vector3] 构造体在世界东-上-北坐标系中的最小范围",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_BlueprintName": {
+      "v": 1,
+      "t": "BlueprintName: [string] 名称",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_CenterOfMass": {
+      "v": 1,
+      "t": "CenterOfMass: [Vector3] 构造体在世界东-上-北坐标系中的质心",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_EnergyFraction": {
+      "v": 1,
+      "t": "EnergyFraction: [float] 能量比例。若没有电池则返回1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_ForwardVector": {
+      "v": 1,
+      "t": "ForwardVector: [Vector3] 世界东-上-北坐标系中的前向向量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_FuelFraction": {
+      "v": 1,
+      "t": "FuelFraction: [float] 燃料比例。若没有燃料存储则返回1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_HealthFraction": {
+      "v": 1,
+      "t": "HealthFraction: [float] 生命值比例（包括炮塔等）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_ID": {
+      "v": 1,
+      "t": "Id: [int] 构造体的唯一Id",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_NegativeSize": {
+      "v": 1,
+      "t": "NegativeSize: [Vector3] 构造体相对于ReferencePosition在左、下、后方向上的范围",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_PositiveSize": {
+      "v": 1,
+      "t": "PositiveSize: [Vector3] 构造体相对于ReferencePosition在右、上、前方向上的范围",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_PowerFraction": {
+      "v": 1,
+      "t": "PowerFraction: [float] 功率比例。若没有燃料存储则返回1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_PowerQuantity": {
+      "v": 1,
+      "t": "PowerQuantity: [float] 输出当前的功率量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_ReferencePosition": {
+      "v": 1,
+      "t": "ReferencePosition: [Vector3] 构造体的位置（世界东-上-北坐标系），PositiveSize和NegativeSize均以此为参照",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_RightVector": {
+      "v": 1,
+      "t": "RightVector: [Vector3] 世界东-上-北坐标系中的右向向量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_Rotation": {
+      "v": 1,
+      "t": "Rotation:[Quaternion] 友方构造体的旋转",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_UpVector": {
+      "v": 1,
+      "t": "UpVector: [Vector3] 世界东-上-北坐标系中的上向向量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_Valid": {
+      "v": 1,
+      "t": "Valid:[bool] 无法获取友方信息时为false",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] 构造体在世界东-上-北坐标系中的速度",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockGetter_Functionality": {
+      "v": 1,
+      "t": "GenericBlockInfo包含与目标方块相关的若干变量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockGetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 方块的内部名称",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockGetter_Outputs": {
+      "v": 1,
+      "t": "[table] 方块的每个属性各对应一个GenericBlockInfo",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Functionality": {
+      "v": 1,
+      "t": "将指定的属性值设置到方块上。有些属性（例如颜色）不会出现在GBG（通用方块读取器）中，但可以写入。这些属性通常为PropertyID 0和SetID 0",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 方块的内部名称。\nPropertyId:[int] 属性的propertyId。\nSetId:[int] 属性的set id。\nValue: 要赋予该属性的新值。对于多值属性，最多可接受4个以逗号分隔的值。Vector3可以直接传入，也可以按逗号拆分传入；布尔值按0/1处理。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Outputs": {
+      "v": 1,
+      "t": "[bool] 至少有一个方块接受了该值时为true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIBehaviourMode_Functionality": {
+      "v": 1,
+      "t": "返回该AI主机当前激活的行为",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIBehaviourMode_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] AI主机的索引",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIBehaviourMode_Outputs": {
+      "v": 1,
+      "t": "[string] 当前所选行为模式的名称及其关联的Id",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIFiringMode_Functionality": {
+      "v": 1,
+      "t": "返回由索引指定的AI主机的射击模式",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIFiringMode_Inputs": {
+      "v": 1,
+      "t": "index: [int] AI主机的索引",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIFiringMode_Outputs": {
+      "v": 1,
+      "t": "[string] AI主机的射击模式。可能的模式：Off、On",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIManeouvreMode_Functionality": {
+      "v": 1,
+      "t": "返回该AI主机当前激活的机动",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIManeouvreMode_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] AI主机的索引",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIManeouvreMode_Outputs": {
+      "v": 1,
+      "t": "[string] 当前所选机动模式的名称及其关联的Id",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIMovementMode_Functionality": {
+      "v": 1,
+      "t": "返回由索引指定的AI主机的移动模式",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIMovementMode_Inputs": {
+      "v": 1,
+      "t": "index: [int] AI主机的索引",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIMovementMode_Outputs": {
+      "v": 1,
+      "t": "[string] AI主机的移动模式。可能的模式：Off、Manual、Automatic、Fleet",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIPosition_Functionality": {
+      "v": 1,
+      "t": "返回主机在世界中的位置。若不存在该主机，则返回Vector3(0,0,0)。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIPosition_Inputs": {
+      "v": 1,
+      "t": "mainframeindex: [int] 0为第一个主机。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIPosition_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 位置（Vector3包含成员x、y和z）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAirDensityForAltitude_Functionality": {
+      "v": 1,
+      "t": "返回该高度的空气密度，为0到1之间的浮点值，代表0到100%。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAirDensityForAltitude_Inputs": {
+      "v": 1,
+      "t": "alt: [float] 高度（0为海平面）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAirDensityForAltitude_Outputs": {
+      "v": 1,
+      "t": "[float] 空气密度百分比",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAllSubConstructsCount_Functionality": {
+      "v": 1,
+      "t": "返回载具上子构造体的数量，包括子构造体上的子构造体",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAllSubConstructsCount_Outputs": {
+      "v": 1,
+      "t": "[int] 载具上子构造体的总数",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAmmoFraction_Functionality": {
+      "v": 1,
+      "t": "返回你的构造体剩余弹药的比例",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAmmoFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 比例。0到1。若没有可用的弹药存储则为1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAngularVelocity_Functionality": {
+      "v": 1,
+      "t": "返回你的角速度。x为绕东->西轴的转动速度，y为绕竖直轴的转动速度，z为绕南北轴的转动速度。你很可能需要的是下一个函数，而不是这个……",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAngularVelocity_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 你的构造体在世界空间中的角速度",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetBlueprintName_Functionality": {
+      "v": 1,
+      "t": "返回此蓝图的名称。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetBlueprintName_Outputs": {
+      "v": 1,
+      "t": "[string] 蓝图的名称。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructCenterOfMass_Functionality": {
+      "v": 1,
+      "t": "返回构造体质心在世界中的位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructCenterOfMass_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 位置（Vector3包含成员x、y和z）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructForwardVector_Functionality": {
+      "v": 1,
+      "t": "返回构造体指向前方的向量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructForwardVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 构造体指向前方的向量（长度为1）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructLocalCenterOfMass_Functionality": {
+      "v": 1,
+      "t": "返回构造体质心在载具中的位置。为了更容易实现平衡，它通常以50厘米为单位取整，但可以在“V”菜单中更改。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructLocalCenterOfMass_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 局部位置（Vector3包含成员x、y和z）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructMaxDimensions_Functionality": {
+      "v": 1,
+      "t": "返回载具相对于其原点（GetConstructPosition()）的“正向”尺寸（右、上、前）。坐标位于局部空间。用它减去GetConstructMinDimensions()即可得到载具的完整尺寸。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructMaxDimensions_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 载具在其原点右方、上方和前方的尺寸",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructMinDimensions_Functionality": {
+      "v": 1,
+      "t": "返回载具相对于其原点（GetConstructPosition()）的“负向”尺寸（左、下、后）。坐标位于局部空间。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructMinDimensions_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 载具在其原点左方、下方和后方的尺寸",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructPitch_Functionality": {
+      "v": 1,
+      "t": "返回俯仰角，单位为度",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructPitch_Outputs": {
+      "v": 1,
+      "t": "[float] 俯仰角，单位为度",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructPosition_Functionality": {
+      "v": 1,
+      "t": "返回构造体的位置。构造体的位置实质上就是放置的第一个方块的位置，或者建造它所用的初始木筏的中心。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructPosition_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 位置（Vector3包含成员x、y和z）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructRightVector_Functionality": {
+      "v": 1,
+      "t": "返回构造体指向右方的向量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructRightVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 构造体指向右方的向量（长度为1）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructRoll_Functionality": {
+      "v": 1,
+      "t": "返回滚转角，单位为度",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructRoll_Outputs": {
+      "v": 1,
+      "t": "[float] 滚转角，单位为度",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructUpVector_Functionality": {
+      "v": 1,
+      "t": "返回构造体指向上方的向量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructUpVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 构造体指向上方的向量（长度为1）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructYaw_Functionality": {
+      "v": 1,
+      "t": "返回偏航角，单位为度",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructYaw_Outputs": {
+      "v": 1,
+      "t": "[float] 偏航角，单位为度",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetCustomAxis_Inputs": {
+      "v": 1,
+      "t": "axisName [string]: 要获取其值的轴的名称。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetCustomAxis_Outputs": {
+      "v": 1,
+      "t": "轴的值，为浮点数。若该轴尚未创建则为0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeCount_Functionality": {
+      "v": 1,
+      "t": "返回专用直升机旋转块的数量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeCount_Outputs": {
+      "v": 1,
+      "t": "[int] 专用直升机旋转块的数量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeInfo_Functionality": {
+      "v": 1,
+      "t": "返回专用直升机旋转块的方块信息。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeInfo_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0为第一个专用直升机旋转块",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] 专用直升机旋转块的方块信息对象。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEnergyFraction_Functionality": {
+      "v": 1,
+      "t": "返回你的构造体剩余能量的比例",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEnergyFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 比例。0到1。若没有可用的电池则为1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetForwardsVelocityMagnitude_Functionality": {
+      "v": 1,
+      "t": "返回你在前进方向上的速度大小，单位为米/秒。负值表示你主要在向后移动。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetForwardsVelocityMagnitude_Outputs": {
+      "v": 1,
+      "t": "[float] 你的前向速度大小，单位为米/秒。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyCount_Functionality": {
+      "v": 1,
+      "t": "返回友方构造体的数量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyCount_Outputs": {
+      "v": 1,
+      "t": "[int] 世界中已生成的友方数量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfoByID_Functionality": {
+      "v": 1,
+      "t": "返回指定Id的友方信息对象",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfoByID_Inputs": {
+      "v": 1,
+      "t": "Id: [int] 你想要的Id",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfoByID_Outputs": {
+      "v": 1,
+      "t": "[FriendlyInfo] FriendlyInfo对象",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfo_Functionality": {
+      "v": 1,
+      "t": "返回友方载具的友方信息对象",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfo_Inputs": {
+      "v": 1,
+      "t": "index: [int] 0为第一个构造体",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfo_Outputs": {
+      "v": 1,
+      "t": "[FriendlyInfo] FriendlyInfo对象",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFuelFraction_Functionality": {
+      "v": 1,
+      "t": "返回你的构造体剩余燃料的比例",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFuelFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 比例。0到1。若没有可用的燃料存储则为1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGameTime_Functionality": {
+      "v": 1,
+      "t": "返回自实例启动以来经过的时间，单位为秒。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGameTime_Outputs": {
+      "v": 1,
+      "t": "[float] 自实例启动以来经过的时间，单位为秒。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGravityForAltitude_Functionality": {
+      "v": 1,
+      "t": "返回某一高度的重力向量。需要关注的是gravity.y分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGravityForAltitude_Inputs": {
+      "v": 1,
+      "t": "alt: [float] 高度（0为海平面）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGravityForAltitude_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 重力向量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFractionDifference_Functionality": {
+      "v": 1,
+      "t": "返回指定测量时间内的生命值变化",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFractionDifference_Inputs": {
+      "v": 1,
+      "t": "time[float]: 用于测量差值的时间段。时间会被限制在1到30之间。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFractionDifference_Outputs": {
+      "v": 1,
+      "t": "[float] 以比例表示的生命值差值（0到1）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFraction_Functionality": {
+      "v": 1,
+      "t": "返回你的构造体的生命值比例（包括炮塔等）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 比例。0到1。满生命值时为1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLocalAngularVelocity_Functionality": {
+      "v": 1,
+      "t": "返回你的角速度。x为俯仰，y为偏航，z为滚转。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLocalAngularVelocity_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 你的构造体在局部空间中的角速度",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileCount_Functionality": {
+      "v": 1,
+      "t": "返回与该Lua收发器建立了通信链路的导弹数量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileCount_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] Lua收发器的索引，0为第一个",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileCount_Outputs": {
+      "v": 1,
+      "t": "[int] 与该Lua收发器关联的导弹数量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileInfo_Functionality": {
+      "v": 1,
+      "t": "返回你的导弹的MissileWarningInfo结构。你可以从中得知导弹的位置和速度",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] 0为第一个。\nmissileIndex: [int] 0为第一枚导弹。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileInfo_Outputs": {
+      "v": 1,
+      "t": "[MissileWarningInfo] 获取你的导弹的MissileWarningInfo对象。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTransceiverInfo_Functionality": {
+      "v": 1,
+      "t": "返回Lua收发器所连发射底座的BlockInfo对象。如果不存在发射底座，则返回Lua收发器本身的BlockInfo对象。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTransceiverInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] Lua收发器的索引，0为第一个",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTransceiverInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] Lua收发器所连发射底座的BlockInfo对象",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTranscieverCount_Functionality": {
+      "v": 1,
+      "t": "返回Lua收发器的数量。每个收发器可以拥有多枚可控制的导弹",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTranscieverCount_Outputs": {
+      "v": 1,
+      "t": "[int] Lua收发器的数量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileInfo_Functionality": {
+      "v": 1,
+      "t": "返回一个MissileInfo对象。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0为第一个\r\nmissileIndex:[int] 0为第一个。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileInfo_Outputs": {
+      "v": 1,
+      "t": "[MissileInfo]",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileWarning_Functionality": {
+      "v": 1,
+      "t": "请求特定导弹警告的信息",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileWarning_Inputs": {
+      "v": 1,
+      "t": "missileIndex: [int] 导弹的索引",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileWarning_Outputs": {
+      "v": 1,
+      "t": "[MissileWarningInfo] 导弹的信息。如果你请求的导弹索引不存在，则MissileWarningInfo.Valid = false",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfMainframes_Functionality": {
+      "v": 1,
+      "t": "你的载具的主机数量在请求目标时很有用",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfMainframes_Outputs": {
+      "v": 1,
+      "t": "你的载具上的主机数量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfTargets_Functionality": {
+      "v": 1,
+      "t": "调用GetTarget(mainframeIndex, targetIndex)时，目标数量很重要。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfTargets_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: 0为第一个主机。使用GetNumberOfMainframes()查询主机的数量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfTargets_Outputs": {
+      "v": 1,
+      "t": "该主机中的目标数量。如果该主机不存在，则返回0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfWarnings_Functionality": {
+      "v": 1,
+      "t": "返回构造体收到警告的射弹数量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfWarnings_Outputs": {
+      "v": 1,
+      "t": "[int] 有警告的射弹数量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetParent_Functionality": {
+      "v": 1,
+      "t": "返回给定子构造体的父级子构造体的持久索引，主构造体为'0'，未找到则为'-1'",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetParent_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识号",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetParent_Outputs": {
+      "v": 1,
+      "t": "[int] 给定子构造体的父级子构造体的持久索引。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonExtension_Functionality": {
+      "v": 1,
+      "t": "获取活塞的伸出长度，未找到则为-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonExtension_Outputs": {
+      "v": 1,
+      "t": "[float] 活塞的伸出距离，单位为米",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonVelocity_Functionality": {
+      "v": 1,
+      "t": "获取活塞的速度（始终为正），未找到则为-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonVelocity_Outputs": {
+      "v": 1,
+      "t": "[float] 活塞的速度，单位为米/秒",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPowerFraction_Functionality": {
+      "v": 1,
+      "t": "返回你的构造体剩余动力的比例",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPowerFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 比例。0到1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPowerQuantity_Functionality": {
+      "v": 1,
+      "t": "返回载具当前可用的动力量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPowerQuantity_Outputs": {
+      "v": 1,
+      "t": "[float] 输出当前的动力量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetProjectileWarning_Functionality": {
+      "v": 1,
+      "t": "请求特定射弹警告的信息。包括导弹和压填炮炮弹",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetProjectileWarning_Inputs": {
+      "v": 1,
+      "t": "projectileIndex: [int] 射弹的索引",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetProjectileWarning_Outputs": {
+      "v": 1,
+      "t": "[ProjectileWarningInfo] 射弹的信息。如果你请求的射弹索引不存在，则ProjectileWarningInfo.Valid = false",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPropulsionRequest_Functionality": {
+      "v": 1,
+      "t": "获取上一帧中对指定轴发出的所有请求之和；如果类型为主驱动、二级驱动或三级驱动，则读取该驱动的设定值",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPropulsionRequest_Inputs": {
+      "v": 1,
+      "t": "type: 主驱动 = 0, 二级驱动 = 1, 三级驱动 = 2 , 滚转 = 3, 俯仰 = 4, 偏航 = 5, 向前 = 6, 向上 = 7, 向右 = 8, A = 9, B = 10, C = 11, D = 12, E = 13]",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerCount_Functionality": {
+      "v": 1,
+      "t": "返回旋转块和专用直升机桨轴的数量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerCount_Outputs": {
+      "v": 1,
+      "t": "[int] 旋转块的数量。其中包括“专用直升机桨轴”，它们可能安装在传统旋转块上。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerInfo_Functionality": {
+      "v": 1,
+      "t": "返回旋转块的方块信息。对于旋转块，返回的方块信息中的局部位置和旋转取自实际旋转的组件，而非方块本身。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerInfo_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0为第一个旋转块",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] 该旋转块的方块信息对象。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructIdleRotation_Functionality": {
+      "v": 1,
+      "t": "返回一个四元数，表示该方块放置时在其父级子构造体中的朝向。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructIdleRotation_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识号",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructIdleRotation_Outputs": {
+      "v": 1,
+      "t": "[Quaternion] 子构造体最初放置时相对于其父级的旋转。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructInfo_Functionality": {
+      "v": 1,
+      "t": "返回子构造体活动方块的BlockInfo对象；如果未找到该子构造体，则返回无效的BlockInfo。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructInfo_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识号",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] 子构造体活动方块（旋转块、活塞或炮塔块）的BlockInfo对象",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructChildIdentifier_Functionality": {
+      "v": 1,
+      "t": "返回放置在父级子构造体上的子级子构造体的标识号。索引从0开始，且没有特定顺序",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructChildIdentifier_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 父级子构造体的持久标识号\nindex:[int] 0为第一个子级子构造体",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructChildIdentifier_Outputs": {
+      "v": 1,
+      "t": "[int] 子构造体的持久标识号",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructIdentifier_Functionality": {
+      "v": 1,
+      "t": "返回子构造体的标识号。索引从0开始，且没有特定顺序",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructIdentifier_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0为第一个子构造体",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructIdentifier_Outputs": {
+      "v": 1,
+      "t": "[int] 子构造体的持久标识号",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructsChildrenCount_Functionality": {
+      "v": 1,
+      "t": "返回给定子构造体上的子构造体数量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructsChildrenCount_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识号",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructsChildrenCount_Outputs": {
+      "v": 1,
+      "t": "[int] 直接放置在给定子构造体上的所有子构造体的数量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetInfo_Functionality": {
+      "v": 1,
+      "t": "TargetInfo对象包含许多与目标相关的有用变量。如果目标已被摧毁但AI尚未将其清除，Valid将为false。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetInfo_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: 0为第一个主机。使用GetNumberOfMainframes()查询主机的数量。\ntargetIndex: 0为第一个目标。如果使用了目标优先级卡，0为优先级最高的目标。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetInfo_Outputs": {
+      "v": 1,
+      "t": "一个TargetInfo对象",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfoForPosition_Functionality": {
+      "v": 1,
+      "t": "TargetPositionInfo对象包含许多与目标相关的有用变量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfoForPosition_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] 0为第一个主机。使用GetNumberOfMainframes()查询主机的数量。\nx: [float] 东西方向，单位为米。\ny: [float] 上下方向，单位为米（0为海平面）。\nz: 南北方向，单位为米。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfoForPosition_Outputs": {
+      "v": 1,
+      "t": "空间中该点的TargetPositionInfo对象。其速度（Velocity）将为0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfo_Functionality": {
+      "v": 1,
+      "t": "TargetPositionInfo对象包含许多与目标相关的有用变量。如果目标已被摧毁但AI尚未将其清除，Valid将为false。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfo_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: 0为第一个主机。使用GetNumberOfMainframes()查询主机的数量。\ntargetIndex: 0为第一个目标。如果使用了目标优先级卡，0为优先级最高的目标。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfo_Outputs": {
+      "v": 1,
+      "t": "一个TargetPositionInfo对象",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForLocalPosition_Functionality": {
+      "v": 1,
+      "t": "返回相对于构造体的某一位置处的地形高度。可以重载为传入单个Vector3，而非x,y,z分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForLocalPosition_Inputs": {
+      "v": 1,
+      "t": "x: [float] 相对于构造体位置的向右偏移，单位为米。\ny: [float] 相对于构造体位置的向上偏移，单位为米\nz: 相对于构造体位置的向前偏移，单位为米。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForLocalPosition_Outputs": {
+      "v": 1,
+      "t": "[float] 地形高度，单位为米，0为海平面。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForPosition_Functionality": {
+      "v": 1,
+      "t": "返回世界中某一位置处的地形高度。可以重载为传入单个Vector3，而非x,y,z分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForPosition_Inputs": {
+      "v": 1,
+      "t": "x: [float] 游戏世界中的东西向位置，单位为米。\ny: [float] 游戏世界中的垂直位置（不重要）\nz: 游戏世界中的南北向位置，单位为米。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForPosition_Outputs": {
+      "v": 1,
+      "t": "[float] 地形高度，单位为米，0为海平面。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTimeSinceSpawn_Functionality": {
+      "v": 1,
+      "t": "返回构造体生成以来经过的时间，单位为秒。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTimeSinceSpawn_Outputs": {
+      "v": 1,
+      "t": "[float] 构造体生成以来经过的时间，单位为秒。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTime_Functionality": {
+      "v": 1,
+      "t": "返回带有任意偏移量的时间（即该时间很少为0）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTime_Outputs": {
+      "v": 1,
+      "t": "[float] 时间，单位为秒。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTurretSpinnerCount_Functionality": {
+      "v": 1,
+      "t": "返回构造体上炮塔和旋转块的数量。如果你想单独控制安装在炮塔或旋转块上的武器，就需要用到此函数",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTurretSpinnerCount_Outputs": {
+      "v": 1,
+      "t": "[int] 构造体上炮塔和旋转块的数量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetUniqueID_Functionality": {
+      "v": 1,
+      "t": "返回此构造体的唯一ID。没有其他构造体拥有相同的ID。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetUniqueID_Outputs": {
+      "v": 1,
+      "t": "[int] 唯一ID。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityMagnitude_Functionality": {
+      "v": 1,
+      "t": "返回你的速度大小，单位为米/秒。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityMagnitude_Outputs": {
+      "v": 1,
+      "t": "[float] 你的速度大小，单位为米/秒。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityVectorNormalized_Functionality": {
+      "v": 1,
+      "t": "返回你的构造体在世界空间中的速度向量，单位为米/秒。x为东西方向，y为上下方向，z为南北方向。该向量已归一化，长度为1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityVectorNormalized_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 你的构造体的速度向量，单位为米/秒，已归一化，长度为1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityVector_Functionality": {
+      "v": 1,
+      "t": "返回你的构造体在世界空间中的速度向量，单位为米/秒。x为东西方向，y为上下方向，z为南北方向。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 你的构造体的速度向量，单位为米/秒",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfoOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "获取特定武器的方块信息。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfoOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier: [int] 此标识号在蓝图中永不改变，可使用子构造体相关函数获取。\nweaponIndex: [int] 武器的索引。0为第一个。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfoOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] 武器主要组件的方块信息。有关BlockInfo的信息，参见“组件”。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfo_Functionality": {
+      "v": 1,
+      "t": "获取特定武器的方块信息。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfo_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 你想获取信息的武器的索引。0为第一个武器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] 武器主要组件的方块信息。有关BlockInfo的信息，参见“组件”。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraintsOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "获取特定武器的射界限制信息。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraintsOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier: [int] 此标识号在蓝图中永不改变，可使用子构造体相关函数获取。\nweaponIndex: [int] 武器的索引。0为第一个。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraintsOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[WeaponConsraints] 武器的射界限制信息。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraints_Functionality": {
+      "v": 1,
+      "t": "获取特定武器的射界限制信息。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraints_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 你想获取其限制信息的武器的索引。0为第一个武器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraints_Outputs": {
+      "v": 1,
+      "t": "[WeaponConsraints] 武器的射界限制信息。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "返回炮塔或旋转块上的武器数量。如果你想控制炮塔本身，请注意它被视为安装在船体上的武器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier: [int] 此标识号在蓝图中永不改变，可使用子构造体相关函数获取。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[int] 此炮塔或旋转块上的武器数量，不包括炮塔本身",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnTurretOrSpinner_Functionality": {
+      "v": 1,
+      "t": "返回炮塔或旋转块上的武器数量。如果你想控制炮塔本身，请注意它被视为安装在船体上的武器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnTurretOrSpinner_Inputs": {
+      "v": 1,
+      "t": "turretSpinnerIndex: [int] 0为第一个炮塔或旋转块",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnTurretOrSpinner_Outputs": {
+      "v": 1,
+      "t": "[int] 此炮塔或旋转块上的武器数量，不包括炮塔本身",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCount_Functionality": {
+      "v": 1,
+      "t": "获取船体上的武器数量。当你想调用GetWeaponInfo(i)查询武器信息时，知道这个数量会很有用。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCount_Outputs": {
+      "v": 1,
+      "t": "[int] 船体上的武器数量，不包括炮塔上的武器，但包括炮塔本身。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "获取炮塔或旋转块上某个武器的武器信息",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier: [int] 此标识号在蓝图中永不改变，可使用子构造体相关函数获取。\nweaponIndex: [int] 武器的索引。0为第一个。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[WeaponInfo] 一个WeaponInfo对象。该结构的定义见上文。注意，在LUA中修改此结构不会影响武器本身。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnTurretOrSpinner_Functionality": {
+      "v": 1,
+      "t": "获取炮塔或旋转块上某个武器的武器信息",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnTurretOrSpinner_Inputs": {
+      "v": 1,
+      "t": "turretSpinnerIndex: [int] 炮塔或旋转块的索引。0为第一个。\nweaponIndex: [int] 武器的索引。0为第一个。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnTurretOrSpinner_Outputs": {
+      "v": 1,
+      "t": "[WeaponInfo] 一个WeaponInfo对象。该结构的定义见上文。注意，在LUA中修改此结构不会影响武器本身。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfo_Functionality": {
+      "v": 1,
+      "t": "获取特定武器的武器信息。可用于判断现有武器的类型。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfo_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 你想获取信息的武器的索引。0为第一个武器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfo_Outputs": {
+      "v": 1,
+      "t": "[WeaponInfo] 武器的信息。如果你请求的weaponIndex无效，weaponInfo.Valid为false。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWindDirectionAndMagnitude_Functionality": {
+      "v": 1,
+      "t": "获取当前风的方向和大小。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWindDirectionAndMagnitude_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 表示风的方向和大小的向量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsAlive_Functionality": {
+      "v": 1,
+      "t": "指示子构造体是否已被摧毁",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsAlive_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识号",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsAlive_Outputs": {
+      "v": 1,
+      "t": "[bool] 如果子构造体未被完全摧毁，则为'true'。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDedibladeOnHull_Functionality": {
+      "v": 1,
+      "t": "返回专用直升机桨轴是在船体上还是在子构造体上。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDedibladeOnHull_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0为第一个专用直升机桨轴",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDedibladeOnHull_Outputs": {
+      "v": 1,
+      "t": "[bool] 在船体上时为true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDocked_Functionality": {
+      "v": 1,
+      "t": "如果载具已停靠，则返回true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDocked_Outputs": {
+      "v": 1,
+      "t": "[bool] 是否已停靠？true表示是。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsFlagship_Functionality": {
+      "v": 1,
+      "t": "用于判断该舰船是否为舰队的旗舰。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsFlagship_Outputs": {
+      "v": 1,
+      "t": "[bool] 该载具是否为舰队旗舰？",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsLuaControlledMissileAnInterceptor_Functionality": {
+      "v": 1,
+      "t": "查询该导弹是否具备拦截能力。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsLuaControlledMissileAnInterceptor_Inputs": {
+      "v": 1,
+      "t": "luaTranceiverIndex:[int] 0为第一个\r\nmissileIndex:[int] 0为第一个",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsLuaControlledMissileAnInterceptor_Outputs": {
+      "v": 1,
+      "t": "[bool]: true表示该导弹装有拦截模块，否则返回false。如果导弹没有Lua接收器，将返回false。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsPiston_Functionality": {
+      "v": 1,
+      "t": "指示子构造体是否为活塞",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsPiston_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识号",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsPiston_Outputs": {
+      "v": 1,
+      "t": "[bool] 如果子构造体是活塞，则为'true'，否则为'false'。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinBlock_Functionality": {
+      "v": 1,
+      "t": "指示子构造体是否为旋转块",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinBlock_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识号",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinBlock_Outputs": {
+      "v": 1,
+      "t": "[bool] 如果子构造体是旋转块，则为'true'，否则为'false'。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerDedicatedHelispinner_Functionality": {
+      "v": 1,
+      "t": "返回该旋转块是否为专用直升机桨轴",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerDedicatedHelispinner_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0为第一个旋转块。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerDedicatedHelispinner_Outputs": {
+      "v": 1,
+      "t": "[bool] 如果该旋转块是专用桨轴，则为true。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerOnHull_Functionality": {
+      "v": 1,
+      "t": "返回该旋转块是在船体上还是在另一个旋转块上。只有专用直升机桨轴才可能为true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerOnHull_Outputs": {
+      "v": 1,
+      "t": "[bool] 在船体上时为true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSubConstructOnHull_Functionality": {
+      "v": 1,
+      "t": "指示子构造体是否在船体上",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSubConstructOnHull_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识号",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSubConstructOnHull_Outputs": {
+      "v": 1,
+      "t": "[bool] 如果子构造体在船体上，则为'true'。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsTurret_Functionality": {
+      "v": 1,
+      "t": "指示该子构造体是否为炮塔",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsTurret_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识符",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsTurret_Outputs": {
+      "v": 1,
+      "t": "[bool] 如果该子构造体是炮塔则为'true'，否则为'false'。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_LogToHud_Functionality": {
+      "v": 1,
+      "t": "向HUD写入一条消息。HUD消息在正常游戏时和查看地图时均可见。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_LogToHud_Inputs": {
+      "v": 1,
+      "t": "message: [string] 要写入HUD的消息。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Log_Inputs": {
+      "v": 1,
+      "t": "message: [string] 要写入日志的消息。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsAngleBetweenVectors_Functionality": {
+      "v": 1,
+      "t": "返回两个向量v1与v2之间的夹角。另有一个接受两个Vector3结构的重载。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsAngleBetweenVectors_Inputs": {
+      "v": 1,
+      "t": "[floats] 无需考虑归一化",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsAngleBetweenVectors_Outputs": {
+      "v": 1,
+      "t": "[float] v1与v2之间的夹角，单位为度",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateQuaternion_Functionality": {
+      "v": 1,
+      "t": "返回一个可用于旋转向量的四元数",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateQuaternion_Inputs": {
+      "v": 1,
+      "t": "forwards: [Vector3] 此旋转的前向向量\nup:[Vector3] 此旋转的上向向量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateQuaternion_Outputs": {
+      "v": 1,
+      "t": "[Quaternion] 可用于旋转的四元数结构",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateVector_Functionality": {
+      "v": 1,
+      "t": "返回一个“正式”的Vector3，某些函数可能需要用它作为输入。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateVector_Inputs": {
+      "v": 1,
+      "t": "x,y,z: [floats] 你的Vector3对象的x、y、z值",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 返回你的Vector3",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsRotateVector3_Functionality": {
+      "v": 1,
+      "t": "按给定的旋转来旋转一个向量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsRotateVector3_Inputs": {
+      "v": 1,
+      "t": "vector:[Vector3] 你的向量。\nquaternion:[Quaternion] 你的旋转四元数",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsRotateVector3_Outputs": {
+      "v": 1,
+      "t": "[Vecotr3] 旋转后的向量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileInfo_Parts": {
+      "v": 1,
+      "t": "Parts: [array] 包含导弹各部件及其属性的数组。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Azimuth": {
+      "v": 1,
+      "t": "Azimuth :[float] 你的构造体前向方向与导弹之间的方位角（度）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Diameter": {
+      "v": 1,
+      "t": "Diameter : [float] 射弹的尺寸（米）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Elevation": {
+      "v": 1,
+      "t": "Elevation: [float] 你的构造体前向方向与导弹之间的俯仰角（度）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Health": {
+      "v": 1,
+      "t": "Health : [float] 射弹当前的生命值",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_ID": {
+      "v": 1,
+      "t": "Id: [int] 导弹的唯一Id",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Position": {
+      "v": 1,
+      "t": "Position: [Vector3] 导弹的位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Range": {
+      "v": 1,
+      "t": "Range : [float] 从你的构造体质心到导弹的距离",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_TimeSinceLaunch": {
+      "v": 1,
+      "t": "TimeSinceLaunch: [float] 导弹发射后经过的时间。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Valid": {
+      "v": 1,
+      "t": "Valid: [bool] 如果该警告因索引错误而无效，则为false。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] 导弹的速度，单位为米/秒",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MoveFortress_Functionality": {
+      "v": 1,
+      "t": "向任意方向移动要塞。最多移动1米。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MoveFortress_Inputs": {
+      "v": 1,
+      "t": "direction [Vector3]: 要塞的移动方向。最多移动1米。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Azimuth": {
+      "v": 1,
+      "t": "Azimuth :[float] 你的构造体前向方向与射弹之间的方位角（度）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Diameter": {
+      "v": 1,
+      "t": "Diameter : [float] 射弹的尺寸（米）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Elevation": {
+      "v": 1,
+      "t": "Elevation: [float] 你的构造体前向方向与射弹之间的俯仰角（度）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Health": {
+      "v": 1,
+      "t": "Health : [float] 射弹当前的生命值",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_ID": {
+      "v": 1,
+      "t": "Id: [int] 射弹的唯一Id",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Position": {
+      "v": 1,
+      "t": "Position: [Vector3] 射弹的位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Range": {
+      "v": 1,
+      "t": "Range : [float] 从你的构造体质心到射弹的距离",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_TimeSinceLaunch": {
+      "v": 1,
+      "t": "TimeSinceLaunch: [float] 射弹发射后经过的时间。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Type": {
+      "v": 1,
+      "t": "Type : [int] 发现的射弹类型。1为导弹，2为压填炮炮弹",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Valid": {
+      "v": 1,
+      "t": "Valid: [bool] 如果该警告因索引错误而无效，则为false。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] 射弹的速度，单位为米/秒",
+      "s": 0,
+      "d": ""
+    },
+    "Field_QuaternionToEulerAngles_Functionality": {
+      "v": 1,
+      "t": "返回你的四元数对应的欧拉角",
+      "s": 0,
+      "d": ""
+    },
+    "Field_QuaternionToEulerAngles_Inputs": {
+      "v": 1,
+      "t": "quaternion:[Quaternion] 要求取欧拉角的四元数",
+      "s": 0,
+      "d": ""
+    },
+    "Field_QuaternionToEulerAngles_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 欧拉角（俯仰,偏航,滚转）(x,y,z)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_RequestComplexControllerStimulus_Functionality": {
+      "v": 1,
+      "t": "像自定义控制器块一样请求一个刺激。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_RequestComplexControllerStimulus_Inputs": {
+      "v": 1,
+      "t": "stim: 无 = 0,T =1,G =2 ,Y =3,H =4,U =5,J =6,I =7,K =8,O= 9,L =10,上=11,下=12,左=13,右=14",
+      "s": 0,
+      "d": ""
+    },
+    "Field_RequestCustomAxis_Functionality": {
+      "v": 1,
+      "t": "返回指定名称的轴在上一帧的值；如果该轴尚未创建，则返回0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceInfo_NaturalMax": {
+      "v": 1,
+      "t": "NaturalMax [float]: 载具上的最大材料容量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceInfo_NaturalTotal": {
+      "v": 1,
+      "t": "NaturalTotal [float]: 载具上当前的材料量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_ID": {
+      "v": 1,
+      "t": "Id [int]: 资源区的唯一ID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_Name": {
+      "v": 1,
+      "t": "Name [string]: 资源区的名称",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_Position": {
+      "v": 1,
+      "t": "Position [Vector3]: 资源区的位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_Radius": {
+      "v": 1,
+      "t": "Radius [float]: 资源区的半径",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_Resources": {
+      "v": 1,
+      "t": "Resources [ResourceInfo]: 资源区的可用资源",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZones_Functionality": {
+      "v": 1,
+      "t": "返回一个Lua表，其中包含已知资源区的列表。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZones_Outputs": {
+      "v": 1,
+      "t": "[ResourceZoneInfo[]] 资源区列表",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Resources_Functionality": {
+      "v": 1,
+      "t": "返回舰船可用资源的信息。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Resources_Outputs": {
+      "v": 1,
+      "t": "[ResourceInfo] 舰船资源数据",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetAIBehaviourMode_Functionality": {
+      "v": 1,
+      "t": "设置该AI主机当前使用的行为模式",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetAIBehaviourMode_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] AI主机的索引\nbehaviourId: [int] 该主机上可用行为模式的Id",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetAIManeouvreMode_Functionality": {
+      "v": 1,
+      "t": "设置该AI主机当前使用的机动模式",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetAIManeouvreMode_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] AI主机的索引\nmanoeuvreId: [int] 该主机上可用机动模式的Id",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeContinuousSpeed_Functionality": {
+      "v": 1,
+      "t": "设置旋转速度。将专用直升机桨轴切换为连续模式。此接口无法使用'ContinuouseReverse'模式，因此如需反向旋转，将速度设为负值即可。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeContinuousSpeed_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0为第一个专用直升机桨轴。\nspeed:[float] 旋转速度。最大值为30，因此-30到30之间的值均有效。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeInstaSpin_Functionality": {
+      "v": 1,
+      "t": "按magnitudeAndDirection决定的方向和速度旋转桨叶。会将专用直升机桨轴设为正向即刻旋转模式，并会影响该专用直升机桨轴的速度系数变量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeInstaSpin_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0为第一个专用直升机桨轴。\r\nmagnitudeAndDirection:[float] -1表示全速反向旋转，1表示全速正向旋转",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladePowerDrive_Functionality": {
+      "v": 1,
+      "t": "设置动力驱动。这能让直升机桨叶产生更大的力。需要引擎功率。0表示不使用引擎。10为最大功率消耗。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladePowerDrive_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0为第一个专用直升机桨轴。\r\ndrive:[float] 专用直升机桨轴的相对功率消耗（0到10）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeSpeedFactor_Functionality": {
+      "v": 1,
+      "t": "设置速度系数。对于连续模式的桨轴，这能让部分桨叶比其他桨叶转得更慢；对于即刻旋转的桨叶，该值与其旋转速度相关（1为最大速度，0为静止）；对于旋转到角度模式的桨轴，该值不起作用。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeSpeedFactor_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0为第一个专用直升机桨轴。\r\nspeedFactor:[float] 0到1，功率输出的比例",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeUpFraction_Functionality": {
+      "v": 1,
+      "t": "设置无论桨叶朝向如何都直接向上施加的力所占的比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeUpFraction_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0为第一个专用直升机桨轴。\nupFraction:[float] 0到1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedicatedHelispinnerUpFraction_Functionality": {
+      "v": 1,
+      "t": "仅对专用直升机桨轴有效。设置无论桨叶朝向如何都直接向上施加的力所占的比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedicatedHelispinnerUpFraction_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0为第一个桨轴。\nupFraction:[float] 0到1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetFloatLogicAll1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 要设置浮点逻辑的组件类型。\npropertyIndex1: [int] 要设置的浮点逻辑的索引。\nfloat1: [float] 要设置的浮点数值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetHologramProjectorURL_Functionality": {
+      "v": 1,
+      "t": "设置指定全息投影仪的URL",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetHologramProjectorURL_Inputs": {
+      "v": 1,
+      "t": "type: [int] 全息投影仪的索引。\nurl: [string] 要为全息投影仪设置的URL，以字符串形式提供。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileAimPoint_Functionality": {
+      "v": 1,
+      "t": "设置瞄准点。没有任何制导模块会帮助导弹到达该瞄准点，因此你需要自行进行预测制导。导弹本身必须装有Lua接收器组件才能生效。可重载为传入单个Vector3，而不是x,y,z分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileAimPoint_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] 同上。\nmissileIndex:[int] 同上。\n x,y,z: [floats] 瞄准点的全局坐标",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorStandardGuidanceOnOff_Functionality": {
+      "v": 1,
+      "t": "开启或关闭导弹的标准制导。如果你打算自行制导导弹，就将其关闭。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorStandardGuidanceOnOff_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0为第一个\r\nmissileIndex:[int] 0为第一个\r\nonOff:[bool] true将使用标准导弹制导来瞄准拦截弹的目标，false将依靠SetLuaControlledMissileAimPoint提供瞄准坐标。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorTarget_Functionality": {
+      "v": 1,
+      "t": "将拦截弹的目标设为一个已有警告的特定射弹。这足以让拦截弹正常运作；但如果你想亲自制导它，请使用SetLuaControlledMissileInterceptorStandardGuidanceOnOff关闭制导。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorTarget_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0为第一个\r\nmissileIndex:[int] 0为第一个，\r\ntargetIndex:[int] 0为该主机已有警告的第一个射弹，编号与GetProjectileWarning一致",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPistonExtension_Functionality": {
+      "v": 1,
+      "t": "设置活塞的伸出长度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPistonVelocity_Functionality": {
+      "v": 1,
+      "t": "设置活塞的速度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPistonVelocity_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识号。\r\nExtensionVelocity:[float] 活塞的速度，单位为米/秒（0.1到6之间）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPosterHolderURL_Functionality": {
+      "v": 1,
+      "t": "设置指定海报架的URL",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPosterHolderURL_Inputs": {
+      "v": 1,
+      "t": "type: [int] 海报架的索引。\nurl: [string] 要为海报架设置的URL，以字符串形式提供。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPropulsionRequest_Functionality": {
+      "v": 1,
+      "t": "为指定轴设置推进请求。这会覆盖同一帧内对该轴发出的其他所有请求，且数值限幅在-1到1之间",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPropulsionRequest_Inputs": {
+      "v": 1,
+      "t": "type: 主驱动 = 0, 二级驱动 = 1, 三级驱动 = 2 , 滚转 = 3, 俯仰 = 4, 偏航 = 5, 向前 = 6, 向上 = 7, 向右 = 8, A = 9, B = 10, C = 11, D = 12, E = 13]\ndrive: [float] 该轴的设定量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockContinuousSpeed_Functionality": {
+      "v": 1,
+      "t": "设置旋转速度。将旋转块切换为连续模式。此接口无法使用'ContinuouseReverse'模式，因此如需反向旋转，将速度设为负值即可。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockContinuousSpeed_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识符。\nspeed:[float] 旋转速度。最大值为30，因此-30到30之间的值均有效。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockInstaSpin_Functionality": {
+      "v": 1,
+      "t": "按magnitudeAndDirection决定的方向和速度旋转桨叶。会将旋转块设为正向即刻旋转模式，并会影响该旋转块的速度系数变量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockInstaSpin_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识符。\r\nmagnitudeAndDirection:[float] -1表示全速反向旋转，1表示全速正向旋转",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockPowerDrive_Functionality": {
+      "v": 1,
+      "t": "设置动力驱动。这能让直升机桨叶产生更大的力。需要引擎功率。0表示不使用引擎。10为最大功率消耗。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockPowerDrive_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识符。\r\n\t\t\t\t\t\tdrive:[float] 旋转块的相对功率消耗（0到10）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockRotationAngle_Functionality": {
+      "v": 1,
+      "t": "设置旋转角度。将旋转块切换为旋转到角度模式。此接口无法使用'Rotatebackwards'，不过你应该用不到它。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockRotationAngle_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识符。\nangle:[float] 要转到的角度，单位为度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockSpeedFactor_Functionality": {
+      "v": 1,
+      "t": "设置速度系数。对于连续模式的旋转块，这能让部分桨叶比其他桨叶转得更慢；对于即刻旋转的桨叶，该值与其旋转速度相关（1为最大速度，0为静止）；对于旋转到角度模式的旋转块，该值不起作用。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockSpeedFactor_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识符。\r\nspeedFactor:[float] 0到1，功率输出的比例",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerContinuousSpeed_Functionality": {
+      "v": 1,
+      "t": "设置旋转速度。将旋转块切换为连续模式。此接口无法使用'ContinuouseReverse'模式，因此如需反向旋转，将速度设为负值即可。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerContinuousSpeed_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0为第一个旋转块。\nspeed:[float] 旋转速度。最大值为30，因此-30到30之间的值均有效。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerInstaSpin_Functionality": {
+      "v": 1,
+      "t": "按magnitudeAndDirection决定的方向和速度旋转桨叶。会将旋转块设为正向即刻旋转模式，并会影响该旋转块的速度系数变量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerInstaSpin_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0为第一个旋转块。\r\nmagnitudeAndDirection:[float] -1表示全速反向旋转，1表示全速正向旋转",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerPowerDrive_Functionality": {
+      "v": 1,
+      "t": "设置动力驱动。这能让直升机桨叶产生更大的力。需要引擎功率。0表示不使用引擎。10为最大功率消耗。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerPowerDrive_Inputs": {
+      "v": 1,
+      "t": "index[int] 旋转块的索引。0为第一个。\r\n\t\t\t\t\t\tdrive:[float] 旋转块的相对功率消耗（0到10）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerRotationAngle_Functionality": {
+      "v": 1,
+      "t": "设置旋转角度。将旋转块切换为旋转到角度模式。此接口无法使用'Rotatebackwards'，不过你应该用不到它。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerRotationAngle_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0为第一个旋转块。\nangle:[float] 要转到的角度，单位为度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerSpeedFactor_Functionality": {
+      "v": 1,
+      "t": "设置速度系数。对于连续模式的旋转块，这能让部分桨叶比其他桨叶转得更慢；对于即刻旋转的桨叶，该值与其旋转速度相关（1为最大速度，0为静止）；对于旋转到角度模式的旋转块，该值不起作用。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerSpeedFactor_Inputs": {
+      "v": 1,
+      "t": "index:[int] 旋转块的索引。\r\n\t\t\t\t\t\tspeedFactor:[float] 0到1，功率输出的比例",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SpecifiedGenericBlockGetter_Functionality": {
+      "v": 1,
+      "t": "返回该方块指定属性的[GenericBlockInfo]结构",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SpecifiedGenericBlockGetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 方块的主名称。\nReadableId:[int] 该属性的readableId。\nPropertyId:[int] 该属性的propertyId。\nSetId:[int] 该属性的集合ID。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SpecifiedGenericBlockGetter_Outputs": {
+      "v": 1,
+      "t": "[GenericBlockInfo]",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_AimPointPosition": {
+      "v": 1,
+      "t": "AimPointPosition: [Vector3] 瞄准点在游戏世界中的位置（即当前所瞄准方块的位置）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_ID": {
+      "v": 1,
+      "t": "Id: [int] 目标的唯一整数Id。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Position": {
+      "v": 1,
+      "t": "Position: [Vector3] 目标物体质心在游戏世界中的位置。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Protected": {
+      "v": 1,
+      "t": "Protected: [bool] 是否为已废载具？若为已废载具则为false。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Score": {
+      "v": 1,
+      "t": "Score: [float] 分数越高越好，取自目标优先级卡",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Team": {
+      "v": 1,
+      "t": "Team: [int] 目标所属的队伍",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Valid": {
+      "v": 1,
+      "t": "Valid: [bool] 如果正确返回了目标，则为true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] 在游戏世界中的速度，单位为米/秒",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Volume": {
+      "v": 1,
+      "t": "Volume: [float] 目标当前的体积",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_playerTargetChoice": {
+      "v": 1,
+      "t": "PlayerTargetChoice: [bool] 玩家是否已将其设为目标？",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_AltitudeAboveSeaLevel": {
+      "v": 1,
+      "t": "AltitudeAboveSeaLevel: [float] 单位为米。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Azimuth": {
+      "v": 1,
+      "t": "Azimuth: [float] 偏离我方载具正前方的角度（度），顺时针为正",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Direction": {
+      "v": 1,
+      "t": "Direction: [Vector3] 指向目标的方向（绝对向量，未归一化）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Elevation": {
+      "v": 1,
+      "t": "Elevation: [float] 偏离我方载具正前方的角度（度），向下为正。该值经常不可靠",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_ElevationForAltitudeComponentOnly": {
+      "v": 1,
+      "t": "ElevationForAltitudeComponentOnly: [float] 仅按目标高度计算的、偏离正前方的俯仰角。计算稳定可靠",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_GroundDistance": {
+      "v": 1,
+      "t": "GroundDistance: [float] 沿地面到目标的距离（忽略垂直分量）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Position": {
+      "v": 1,
+      "t": "Position: [Vector3] 目标的位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Range": {
+      "v": 1,
+      "t": "Range: [float] 到目标的距离",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Valid": {
+      "v": 1,
+      "t": "Valid: [bool] 如果正确返回了目标位置信息，则为true。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] 单位为米/秒",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TellAIThatWeAreTakingControl_Functionality": {
+      "v": 1,
+      "t": "让AI在接下来的1秒内停止发出推进指令，之后AI会重新接管控制。这与玩家在AI控制的载具上按下控制键时的情况完全相同。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types": {
+      "v": 1,
+      "t": "组件类型及其逻辑。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIAimpointSelectionCard": {
+      "v": 1,
+      "t": "24 = AI瞄准点选择卡",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIAimpointSelectionCard_1": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置瞄准点选择类型（0 = 随机，1 = 集群，2 = 热块）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIAimpointSelectionCard_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置重新选择瞄准点的时间。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe": {
+      "v": 1,
+      "t": "26 = AI主机",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_1": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \tAI移动模式（0 = 关闭，1 = 手动，2 = 自动，3 = 舰队）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_2": {
+      "v": 1,
+      "t": "\tint 1   \tget/set \tAI开火模式（0 = 关闭，1 = 开启）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIWirelessReceiver": {
+      "v": 1,
+      "t": "23 = AI无线接收器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIWirelessReceiver_1": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置频道。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIWirelessTransmitter": {
+      "v": 1,
+      "t": "22 = AI无线发射器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmOIntake": {
+      "v": 1,
+      "t": "20 = 先进加农炮弹药输入器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoController": {
+      "v": 1,
+      "t": "21 = 先进加农炮弹药控制器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoController_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t获取唯一ID。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t获取关联弹药控制器的唯一ID。若无则为-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_2": {
+      "v": 1,
+      "t": "           \t \tset     \t按唯一ID选择弹药控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_3": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t获取关联弹药控制器的组件索引。若无则为-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_4": {
+      "v": 1,
+      "t": "           \t \tset     \t按组件索引选择弹药控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_5": {
+      "v": 1,
+      "t": "\tint 2   \tget     \t获取其所连接发射器的武器索引，否则为-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter": {
+      "v": 1,
+      "t": "13 = 先进加农炮激光瞄准器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t获取其所连接发射器的武器索引，否则为-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置定时引信时间。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t获取高度引信的“低”高度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_4": {
+      "v": 1,
+      "t": "           \t \tset     \t设置高度引信高度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t获取高度引信的“高”高度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AiBreadboardStore": {
+      "v": 1,
+      "t": " 39 = AI面包板",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AiBreadboardStore_1": {
+      "v": 1,
+      "t": "\t无可编辑属性",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AiWirelessTransmitter_1": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置频道。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump": {
+      "v": 1,
+      "t": " 37 = 气泵",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t获取气泵是否开启（浮力比例 > 0）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump_2": {
+      "v": 1,
+      "t": "           \t \tset     \tFalse将浮力比例设为0。True将浮力比例设为1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置浮力比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t获取进水体积所占比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump": {
+      "v": 1,
+      "t": " 2 = 所有泵（氦泵和气泵）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t获取泵是否开启（浮力比例 > 0）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump_2": {
+      "v": 1,
+      "t": "           \t \tset     \tFalse将浮力比例设为0。True将浮力比例设为1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置浮力比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t获取进水体积所占比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer": {
+      "v": 1,
+      "t": " 0 = 气球施放器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t获取气球是否已施放。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_2": {
+      "v": 1,
+      "t": "           \t \tset     \t设为True则施放气球。设为False则切断气球。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_3": {
+      "v": 1,
+      "t": " 1 = 驱动保持器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_4": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置驱动保持器的频道（0 = 主，1 = 二级，2 = 三级）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_5": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置驱动保持器所设定的驱动值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BreadboardStore": {
+      "v": 1,
+      "t": " 40 = 面包板",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BreadboardStore_1": {
+      "v": 1,
+      "t": "\t无可编辑属性",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter": {
+      "v": 1,
+      "t": "14 = 压填炮激光瞄准器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t获取其所连接发射器的武器索引，否则为-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置定时引信时间。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t获取高度引信的“低”高度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_4": {
+      "v": 1,
+      "t": "           \t \tset     \t设置高度引信高度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t获取高度引信的“高”高度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_DetectionComponent": {
+      "v": 1,
+      "t": "25 = 探测组件",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_DetectionComponent_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t开启/关闭。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ElectricEngine": {
+      "v": 1,
+      "t": "35 = 电动引擎",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ElectricEngine_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置功率比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator": {
+      "v": 1,
+      "t": "18 = 燃料引擎发电机",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置最大相对转速。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置电池充电驱动值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t当前相对转速。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_4": {
+      "v": 1,
+      "t": "\tfloat 3 \tget     \t最大功率估计值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_5": {
+      "v": 1,
+      "t": "\tfloat 4 \tget     \t每秒燃料消耗量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery": {
+      "v": 1,
+      "t": " 6 = 燃料精炼厂。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t开启/关闭。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget     \t获取危险气体含量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t获取精炼效率。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery_4": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t获取每批次所需时间。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump": {
+      "v": 1,
+      "t": "11 = 氦泵",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t获取泵是否开启（浮力比例 > 0）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump_2": {
+      "v": 1,
+      "t": "           \t \tset     \tFalse将浮力比例设为0。True将浮力比例设为1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置浮力比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t获取进水体积所占比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector": {
+      "v": 1,
+      "t": "33 = 全息投影仪",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t开启/关闭。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_10": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t获取/设置旋转。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t获取/设置图像是否镜像。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置宽度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置高度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置距离。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置向右平移量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置向上平移量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置方位角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t获取/设置俯仰角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Hydrofoils": {
+      "v": 1,
+      "t": " 8 = 水翼",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Hydrofoils_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置角度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserColorer": {
+      "v": 1,
+      "t": "27 = 激光着色器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserColorer_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置红色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserColorer_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置绿色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserColorer_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置蓝色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence": {
+      "v": 1,
+      "t": "28 = 激光反导系统",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置红色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置绿色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置蓝色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting": {
+      "v": 1,
+      "t": "30 = 灯具",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置强度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置照射范围。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置红色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_4": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置绿色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_5": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置蓝色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon": {
+      "v": 1,
+      "t": "29 = 粒子炮",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置红色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置绿色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置蓝色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore": {
+      "v": 1,
+      "t": " 38 = 等离子炮盾",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_1": {
+      "v": 1,
+      "t": "\t无可编辑属性",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PosterHolder": {
+      "v": 1,
+      "t": "34 = 海报架",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PosterHolder_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置宽度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PosterHolder_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置高度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion": {
+      "v": 1,
+      "t": " 9 = 推进",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置驱动比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t获取本帧到目前为止对此组件的推进请求。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_3": {
+      "v": 1,
+      "t": "           \t \tset     \t向此组件添加推进请求。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_4": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t获取上一帧对此组件的推进请求总量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_5": {
+      "v": 1,
+      "t": "\tfloat 3 \tget     \t此组件的最大推力。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ResourceGatehrer_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t开启/关闭。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ResourceGatherer": {
+      "v": 1,
+      "t": " 3 = 资源收集器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailAttachmentNewStore": {
+      "v": 1,
+      "t": " 41 = 帆附件",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailAttachmentNewStore_1": {
+      "v": 1,
+      "t": "\t无可编辑属性",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock": {
+      "v": 1,
+      "t": "19 = 帆主块",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t获取帆的类型（0 = 三角帆，1 = 横帆）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget     \t桅杆绞盘设定值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_3": {
+      "v": 1,
+      "t": "           \t \tset     \t用绞盘将桅杆调向此设定值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t帆桁绞盘设定值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_5": {
+      "v": 1,
+      "t": "           \t \tset     \t用绞盘将帆桁调向此设定值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainTypes_6": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t桅杆高度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainTypes_7": {
+      "v": 1,
+      "t": "\tfloat 3 \tget     \t帆桁长度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector": {
+      "v": 1,
+      "t": "10 = 护盾投射仪",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_10": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t获取/设置红色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_11": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t获取/设置绿色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_12": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t获取/设置蓝色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置护盾类型（0 = 关闭，1 = 反射，2 = 干扰，3 = 激光吸收）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置强度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置方位角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置俯仰角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置范围。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置宽度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置高度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t获取/设置阿尔法值（透明度）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShielfProjector_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t获取护盾是否正常运作。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SimpleLaser": {
+      "v": 1,
+      "t": "31 = 简易激光",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SimpleLaser_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置红色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SimpleLaser_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置绿色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SimpleLaser_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置蓝色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator": {
+      "v": 1,
+      "t": "32 = 烟雾生成器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置颗粒速度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置颗粒尺寸。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置红色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_4": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置绿色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_5": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置蓝色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight": {
+      "v": 1,
+      "t": "12 = 投射灯",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置锥角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置方位角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置俯仰角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_4": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置强度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_5": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置照射范围。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_6": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置红色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_7": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t获取/设置绿色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_8": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t获取/设置蓝色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController": {
+      "v": 1,
+      "t": "17 = 蒸汽锅炉控制器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置燃烧速率。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t所连接锅炉的体积。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t所连接锅炉的压力。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_4": {
+      "v": 1,
+      "t": "36 = 蒸汽锅炉控制器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_5": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置燃烧速率。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_6": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t获取存储模块压力。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams": {
+      "v": 1,
+      "t": " 7 = 牵引光束",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t开启/关闭。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_2": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t获取所选载具的唯一ID。未选择任何载具时为-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_3": {
+      "v": 1,
+      "t": "           \t \tset     \t选择具有指定唯一ID的载具。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_4": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置保持距离。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_5": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置保持方位角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_6": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置保持俯仰角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive": {
+      "v": 1,
+      "t": "15 = 曲速航行引擎",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t是否正在充能。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_10": {
+      "v": 1,
+      "t": "\tfloat 7 \tget     \t充能持续时间。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_2": {
+      "v": 1,
+      "t": "\tint 0   \tset     \t0 = 开始充能，1 = 曲速航行。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget     \t向右跃迁距离。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t向上跃迁距离。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t向前跃迁距离。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget     \t向右跃迁系数，取决于载具尺寸和曲速航行杆尺寸。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget     \t向上跃迁系数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget     \t向前跃迁系数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget     \t所连接充能器的总长度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_FlipAzimuth": {
+      "v": 1,
+      "t": "FlipAzimuth [bool]: 勾选“翻转方位角限制”开关时为true。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_InParentConstructSpace": {
+      "v": 1,
+      "t": "InParentConstructSpace [bool]: 勾选“在父构造体空间中设置限制”开关时为true。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_MaxAzimuth": {
+      "v": 1,
+      "t": "MaxAzimuth [float]: 最大方位角，单位为度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_MaxElevation": {
+      "v": 1,
+      "t": "MaxElevation [float]: 最大俯仰角，单位为度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_MinAzimuth": {
+      "v": 1,
+      "t": "MinAzimuth [float]: 最小方位角，单位为度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_MinElevation": {
+      "v": 1,
+      "t": "MinElevation [float]: 最小俯仰角，单位为度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_Valid": {
+      "v": 1,
+      "t": "Valid [bool]: 为false时表示此WeaponConstraints数据包无效。请改用下一个有效的数据包。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_CurrentDirection": {
+      "v": 1,
+      "t": "CurrentDirection [Vector3]: 武器在全局坐标系中的朝向",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_Firepower": {
+      "v": 1,
+      "t": "Firepower [float]: 武器报告的火力值。炮塔报告的火力为0",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_GlobalFirePoint": {
+      "v": 1,
+      "t": "GlobalFirePoint [Vector3]: 射弹或激光生成点在世界中的全局位置。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_GlobalPosition": {
+      "v": 1,
+      "t": "GlobalPosition [Vector3]: 武器的全局位置。x为东，y为上，Z为北。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_LocalFirePoint": {
+      "v": 1,
+      "t": "LocalFirePoint [Vector3]: 射弹或激光生成点在载具中的本地位置。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_LocalPosition": {
+      "v": 1,
+      "t": "LocalPosition [Vector3]: 武器在载具中的本地位置。x为右，y为上，z为前。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_PlayerCurrentlyControllingIt": {
+      "v": 1,
+      "t": "PlayerCurrentlyControllingIt [bool]: 玩家当前正在控制此武器时为true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_Speed": {
+      "v": 1,
+      "t": "Speed [float]: 武器的速度，单位为米/秒——对大多数武器类型而言大致准确。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_Valid": {
+      "v": 1,
+      "t": "Valid [bool]: 为false时表示此WeaponInfo数据包无效。请改用下一个有效的数据包。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_WeaponSlot": {
+      "v": 1,
+      "t": "WeaponSlot [int]: 武器自身所在的武器插槽。0 -> 5。- 已过时，请使用WeaponSlotMask",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_WeaponSlotMask": {
+      "v": 1,
+      "t": "WeaponSlotMask [int]: 武器插槽的位掩码。最右边的位代表“全部”且始终开启，第二位代表插槽1，依此类推（例如100111会响应“全部”、1、2和5号插槽）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_WeaponType": {
+      "v": 1,
+      "t": "WeaponType [int]: 武器的类型。加农炮 = 0，导弹 = 1，激光 = 2，炸弹 = 3，鱼雷 = 4，激光指示器 = 5，炮塔 = 6，导弹控制器 = 7，等离子 = 8，粒子炮 = 9，火焰喷射器 = 10",
+      "s": 0,
+      "d": ""
+    },
+    "Field_isSpinnerOnHull_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0为第一个旋转块",
+      "s": 0,
+      "d": ""
+    },
+    "Header_CallingFunctions": {
+      "v": 1,
+      "t": "调用函数",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Comments": {
+      "v": 1,
+      "t": "注释",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GlobalVariables": {
+      "v": 1,
+      "t": "全局变量",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Loops": {
+      "v": 1,
+      "t": "For循环",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Statements": {
+      "v": 1,
+      "t": "If语句",
+      "s": 0,
+      "d": ""
+    },
+    "Header_StringConcatenation": {
+      "v": 1,
+      "t": "字符串拼接",
+      "s": 0,
+      "d": ""
+    },
+    "NA": {
+      "v": 1,
+      "t": "不适用",
+      "s": 0,
+      "d": ""
+    },
+    "RequestCustomAxis": {
+      "v": 1,
+      "t": "axisName [string]: 要创建/使用的轴的名称。最多32个字符。\ndrive [float]: 在本帧中要添加到该轴的值。",
+      "s": 0,
+      "d": ""
+    },
+    "RequestCustomAxis_Functionality": {
+      "v": 1,
+      "t": "创建或使用一个自定义名称的轴，并向该轴添加一个值。轴的值限制在-1到1之间。轴名称最多32个字符。",
+      "s": 0,
+      "d": ""
+    },
+    "String_AFunctionCalledUpdate": {
+      "v": 1,
+      "t": "基本代码文件需要一个名为Update的函数，它接收一个名为I的输入。它应如下所示：",
+      "s": 0,
+      "d": ""
+    },
+    "String_AIsGreater": {
+      "v": 1,
+      "t": "要有条件地执行某些代码，可以使用if语句。在此示例中，只有当“a”大于0时才执行该行：",
+      "s": 0,
+      "d": ""
+    },
+    "String_AUniquePersistentIndex": {
+      "v": 1,
+      "t": "子构造体（炮塔和旋转块）有自己的专用接口，用于处理堆叠的子构造体。它们都有一个唯一且持久的索引，在蓝图中永远不会改变（该索引从1开始）",
+      "s": 0,
+      "d": ""
+    },
+    "String_CodeInUpdate": {
+      "v": 1,
+      "t": "Update中的代码会在每一个物理步执行（游戏内每秒运行40个物理步）",
+      "s": 0,
+      "d": ""
+    },
+    "String_ComponentsTab": {
+      "v": 1,
+      "t": "BlockInfo结构请参见“组件”选项卡",
+      "s": 0,
+      "d": ""
+    },
+    "String_CreatesAComment": {
+      "v": 1,
+      "t": "-- 用于创建注释。因此在LUA中，这一行就是一条注释",
+      "s": 0,
+      "d": ""
+    },
+    "String_CreatesACommentLine": {
+      "v": 1,
+      "t": "-- 用于创建注释行，因此“-- put your code here”这一行永远不会被游戏执行。注释用于说明你的代码如何运作。",
+      "s": 0,
+      "d": ""
+    },
+    "String_DedicatedHelicopterSpinners": {
+      "v": 1,
+      "t": "专用直升机旋转块有自己的接口，因为它们有独立的索引系统",
+      "s": 0,
+      "d": ""
+    },
+    "String_FindOutMore": {
+      "v": 1,
+      "t": "Unity的Quaternion库同样完全向你开放。可上网搜索以了解更多",
+      "s": 0,
+      "d": ""
+    },
+    "String_FunctionCalls": {
+      "v": 1,
+      "t": "“I”是与游戏交互的接口，包含你在这些帮助页面上看到的所有函数调用。",
+      "s": 0,
+      "d": ""
+    },
+    "String_FunctionIsStaticallyCalled": {
+      "v": 1,
+      "t": "Mathf库包含大量函数，你可以上网搜索了解。每个函数都是静态调用的，因此请使用Mathf.Min(1,2)，而不是Mathf:Min(1,2)。",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter": {
+      "v": 1,
+      "t": "GenericBlockTargeter让你可以通过GenericBlockGetter和GenericBlockSetter函数读取和修改许多方块的属性\n使用面包板的通用方块读取器模块查找BlockInternalName。它们在模块中显示为名称后跟(#编号)\n不应从外部更改的属性会被锁定。某个属性也可能未被锁定，但其PropertyId/SetId为999999，这样它虽未锁定，却无法从外部编辑",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_BlockCount": {
+      "v": 1,
+      "t": "BlockCount: [int] 存活的匹配方块的数量",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_First": {
+      "v": 1,
+      "t": "First: [float] 返回第一个匹配方块的值",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Locked": {
+      "v": 1,
+      "t": "Locked: [bool] 该属性已锁定，无法通过GenericBlockSetter更改",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Max": {
+      "v": 1,
+      "t": "Max: [float] 返回匹配方块值中的最大值",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Mean": {
+      "v": 1,
+      "t": "Mean: [float] 返回匹配方块值的算术平均值",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Min": {
+      "v": 1,
+      "t": "Min: [float] 返回匹配方块值中的最小值",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_PropertyId": {
+      "v": 1,
+      "t": "PropertyId: [int] 该属性的属性ID。PropertyId为999999的属性无法通过GenericBlockSetter更改",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_PropertyName": {
+      "v": 1,
+      "t": "PropertyName: [string] 为该属性指定的名称",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_ReadableId": {
+      "v": 1,
+      "t": "ReadableId: [int] 该属性的可读ID",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_SetId": {
+      "v": 1,
+      "t": "SetId: [int] 该属性的设置ID。SetId为999999的属性无法通过GenericBlockSetter更改",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_StringValue": {
+      "v": 1,
+      "t": "StringValue: [string] 当前属性的值（字符串形式）",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Sum": {
+      "v": 1,
+      "t": "Sum: [float] 返回所有匹配方块值的总和",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Value": {
+      "v": 1,
+      "t": "Value: [string] 当前属性的值",
+      "s": 0,
+      "d": ""
+    },
+    "String_IsASimple": {
+      "v": 1,
+      "t": "下面是一个简单的函数示例，它使用其中一个接口函数向HUD写入“Hello”",
+      "s": 0,
+      "d": ""
+    },
+    "String_IsUsed": {
+      "v": 1,
+      "t": "冒号（:）用于调用函数。因此所有对接口的调用都以I:开头（例如I:RequestWaterForwards(5)）",
+      "s": 0,
+      "d": ""
+    },
+    "String_LoopsInThis": {
+      "v": 1,
+      "t": "For循环（此示例中从0循环到10，每次递增1）的写法如下：",
+      "s": 0,
+      "d": ""
+    },
+    "String_MoreInformationOnThisLibrary": {
+      "v": 1,
+      "t": "Unity的Vector3库完全向你开放。你可以用v =  Vector3(x,y,z)创建新的Vector3，并调用Vector3.Angle(v1,v2)等函数。上网搜索“Unity Vector3”可了解该库的更多信息",
+      "s": 0,
+      "d": ""
+    },
+    "String_PositionsOfFriendlyVehiclesIn": {
+      "v": 1,
+      "t": "以下API将以相同的方式为你提供友方载具的位置",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProjectileWarningTab": {
+      "v": 1,
+      "t": "MissileWarningInfo结构请参见“射弹警告”选项卡",
+      "s": 0,
+      "d": ""
+    },
+    "String_RequireADetector": {
+      "v": 1,
+      "t": "脚本可以使用以下字段获取已知资源区的信息。将来可能会改为需要探测器。",
+      "s": 0,
+      "d": ""
+    },
+    "String_ScriptsBasicInformation": {
+      "v": 1,
+      "t": "舰队感知API为脚本提供该载具所在舰队的基本信息。",
+      "s": 0,
+      "d": ""
+    },
+    "String_SpinBlocksSpinners": {
+      "v": 1,
+      "t": "旋转块有自己的接口，因为它们使用“SubConstruct”标识符",
+      "s": 0,
+      "d": ""
+    },
+    "String_StringConcatenationIsDone": {
+      "v": 1,
+      "t": "字符串拼接使用 ..   例如 'Hello' .. ' Player'   会生成 'Hello Player'。数字会自动转换为字符串。",
+      "s": 0,
+      "d": ""
+    },
+    "String_SubconstructsSetOfFunctions": {
+      "v": 1,
+      "t": "这些函数现已过时，请使用“SubConstructs”系列函数",
+      "s": 0,
+      "d": ""
+    },
+    "String_UseSubconstructIdentifiers": {
+      "v": 1,
+      "t": "活塞有自己的接口，因为它们使用“SubConstruct”标识符",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_AccessingTargetInfo": {
+      "v": 1,
+      "t": "获取目标信息",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Ai": {
+      "v": 1,
+      "t": "AI",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Awareness": {
+      "v": 1,
+      "t": "自身感知",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Basics": {
+      "v": 1,
+      "t": "基础知识",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Components": {
+      "v": 1,
+      "t": "组件",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Editor": {
+      "v": 1,
+      "t": "编辑器",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Editor_Tip": {
+      "v": 1,
+      "t": "编辑你的LUA代码",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Fleet": {
+      "v": 1,
+      "t": "舰队",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Friendlies": {
+      "v": 1,
+      "t": "友军",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_GenericBlockTargeter": {
+      "v": 1,
+      "t": "通用方块设置/读取器",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Help": {
+      "v": 1,
+      "t": "帮助",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Help_Tip": {
+      "v": 1,
+      "t": "查看帮助文档",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Libraries": {
+      "v": 1,
+      "t": "库",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_LuaSyntax": {
+      "v": 1,
+      "t": "LUA语法",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Maths": {
+      "v": 1,
+      "t": "数学",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_MiscFunctions": {
+      "v": 1,
+      "t": "杂项函数",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_ProjectileWarning": {
+      "v": 1,
+      "t": "射弹警告",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Propulsion": {
+      "v": 1,
+      "t": "使用推进",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Resources": {
+      "v": 1,
+      "t": "资源",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Spinners": {
+      "v": 1,
+      "t": "旋转块",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Subconstructs": {
+      "v": 1,
+      "t": "子构造体",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Weapons": {
+      "v": 1,
+      "t": "武器",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ClickToCopyFunction": {
+      "v": 1,
+      "t": "单击将函数调用复制到剪贴板",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ClickToCopyReference": {
+      "v": 1,
+      "t": "单击将字段引用复制到剪贴板",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorTargetID_Functionality": {
+      "v": 1,
+      "t": "将拦截弹的目标设为具有此Id且存在警告的射弹。与SetLuaControlledMissileInterceptorTarget不同，当其他警告出现或结束时，该Id仍指向同一射弹。如果你想自行制导导弹，请使用SetLuaControlledMissileInterceptorStandardGuidanceOnOff关闭制导。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorTargetID_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0为第一个\r\nmissileIndex:[int] 0为第一个，\r\ntargetId:[int] 射弹的Id，由ProjectileWarningInfo.Id给出",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIAimpointSelectionCard_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置瞄准点停留时间。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_3": {
+      "v": 1,
+      "t": "\tint 2   \tget/set \t追踪器分配（0 = 全部用于主要目标，1 = 每个目标两个）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_4": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置速度平均。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_5": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置方位平均。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_6": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置距离平均。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_7": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置所需的最少探测点数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_6": {
+      "v": 1,
+      "t": "\tint 3   \tget     \t获取连接级别（-1 = 无，0 = 自身构造体上的弹药控制器，1 = 主构造体上的弹药控制器，2及以上 = 内置炮弹索引 + 2）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_7": {
+      "v": 1,
+      "t": "           \t \tset     \t设为-1断开连接，或设为2及以上使用对应的内置炮弹。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置引信时间偏移。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置引信高度偏移。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置引信安全距离。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore": {
+      "v": 1,
+      "t": " 44 = 先进加农炮发射器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t强制使用期望口径。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_10": {
+      "v": 2,
+      "t": "\tint 2   \tget     \t获取开火效果（0 = 标准，1 = 火药，2 = 磁轨炮，3 = 两者，4 = 无）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_11": {
+      "v": 1,
+      "t": "\tint 3   \tget     \t获取武器索引。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_12": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置开火所需材料%。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_13": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置待机俯仰角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_14": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置待机方位角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_15": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置期望炮弹口径（米）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_16": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置每分钟最大射速。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_17": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置炮管间距。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_18": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t获取/设置磁轨炮保留能量比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_19": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t获取/设置磁轨炮每发最大能量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t允许炮管旋转。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_20": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t获取/设置磁轨炮用于提高精度的能量比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_3": {
+      "v": 1,
+      "t": "\tbool 2  \tget/set \t允许磁轨炮磁体旋转。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_4": {
+      "v": 1,
+      "t": "\tbool 3  \tget/set \t禁用炮管往复运动。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_5": {
+      "v": 1,
+      "t": "\tbool 4  \tget/set \t反转旋转方向。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_6": {
+      "v": 1,
+      "t": "\tbool 5  \tget/set \t允许磁轨炮在未充满时开火。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_7": {
+      "v": 1,
+      "t": "\tbool 6  \tset     \t设为true清空弹夹。获取时始终为false。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_8": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置炮管数量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_9": {
+      "v": 1,
+      "t": "\tint 1   \tget/set \t获取/设置瞄准类型（0 = 仅低弹道，1 = 优先低弹道，2 = 优先高弹道，3 = 仅高弹道，4 = 直线）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore": {
+      "v": 1,
+      "t": " 50 = 激光合成器与短距离激光合成器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t获取合成器类型（0 = 激光合成器，1 = 短距离激光合成器）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_10": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t获取/设置光束蓝色分量。合成器上的激光着色器会覆盖float 4至7。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_2": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t获取武器索引。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置开火所需材料%。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置停火能量%。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置过热器比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置聚焦距离。仅限短程合成器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置光束宽度系数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置光束红色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t获取/设置光束绿色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置引信时间偏移。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置引信高度偏移。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置引信安全距离。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore": {
+      "v": 1,
+      "t": " 45 = 压填炮发射器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t装填时旋转。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_10": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置待机方位角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_11": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t获取/设置燃烧强度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_12": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t获取/设置燃烧氧化剂。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_13": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t获取/设置曳光红色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_14": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t获取/设置曳光绿色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_15": {
+      "v": 1,
+      "t": "\tfloat 10\tget/set \t获取/设置曳光蓝色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t使用自定义曳光颜色。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_3": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置瞄准类型（0 = 仅低弹道，1 = 优先低弹道，2 = 优先高弹道，3 = 仅高弹道，4 = 直线）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_4": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t获取武器索引。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_5": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置开火所需材料%。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_6": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置最低压填%。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_7": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置最大炮口初速。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_8": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置期望口径。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_9": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置待机俯仰角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore": {
+      "v": 1,
+      "t": " 47 = 压填炮引信盒",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t空尖弹头。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_10": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置高空高度（高于此高度起爆）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_11": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置起爆时间。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_12": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置起爆角度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_13": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置起爆穿透深度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_14": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置自首次撞击表面起至起爆的时间。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t低空高度引信。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_3": {
+      "v": 1,
+      "t": "\tbool 2  \tget/set \t高空高度引信。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_4": {
+      "v": 1,
+      "t": "\tbool 3  \tget/set \t发射后定时引信。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_5": {
+      "v": 1,
+      "t": "\tbool 4  \tget/set \t惯性引信。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_6": {
+      "v": 1,
+      "t": "\tbool 5  \tget/set \t穿透深度引信。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_7": {
+      "v": 1,
+      "t": "\tbool 6  \tget/set \t首次撞击表面后定时引信。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_8": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t获取其所连接发射器的武器索引，否则为-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_9": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置低空高度（低于此高度起爆）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_DetectionComponent_2": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t获取探测类型（0 = 其他，1 = 可见光，2 = 红外，3 = 雷达，4 = 声纳）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ElectricEngine_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置电力优先级。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore": {
+      "v": 1,
+      "t": " 52 = 火焰喷射器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t获取武器索引。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置燃料低于多少%时停火。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置功率使用%。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_4": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置待机俯仰角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_5": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置待机方位角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_6": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置火焰红色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_7": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置火焰绿色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_8": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t获取/设置火焰蓝色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_6": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置电力优先级（-1至1）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_10": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t获取/设置交战距离上限。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_11": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t获取/设置交战角度上限。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_4": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t穿透烟幕开火。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_5": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t高度规则（0 = 任意，1 = 仅水面以上，-1 = 仅水下）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_6": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t目标规则（0 = 全部，1 = 仅导弹，2 = 仅炮弹）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_7": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置交战最小直径（毫米）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_8": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置交战最大直径（毫米）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_9": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置直径优先级倍率。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserOutputRegulatorStore": {
+      "v": 1,
+      "t": " 51 = 激光输出调节器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserOutputRegulatorStore_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置激光腔放电速率%。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserOutputRegulatorStore_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置开始连射前的最低充能%。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserOutputRegulatorStore_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置单发最低伤害。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore": {
+      "v": 1,
+      "t": " 53 = 武器控制器（本地武器控制器与CIWS控制器）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t使用目标加速度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_10": {
+      "v": 1,
+      "t": "\tint 3   \tget/set \t获取/设置待机瞄准（0 = 无，1 = 朝向敌方，2 = 上一方向）。仅限CIWS。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_11": {
+      "v": 1,
+      "t": "\tint 4   \tget     \t获取控制器类型（0 = 本地武器控制器，1 = 一体化本地武器控制器，2 = CIWS，3 = 一体化CIWS）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_12": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置距离范围最小值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_13": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置距离范围最大值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_14": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置高度范围最小值。仅限本地武器控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_15": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置高度范围最大值。仅限本地武器控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_16": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置速度范围最小值。仅限本地武器控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_17": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置速度范围最大值。仅限本地武器控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_18": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t获取/设置方块数量范围最小值。仅限本地武器控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_19": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t获取/设置方块数量范围最大值。仅限本地武器控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t使用转向预测。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_20": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t获取/设置交战的最大探测误差。仅限本地武器控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_21": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t获取/设置探测特征信号范围最小值。仅限本地武器控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_22": {
+      "v": 1,
+      "t": "\tfloat 10\tget/set \t获取/设置探测特征信号范围最大值。仅限本地武器控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_23": {
+      "v": 1,
+      "t": "\tfloat 11\tget/set \t获取/设置特征信号筛选（-1 = 无，0 = 热，1 = 可见光，2 = 雷达，3 = 被动雷达，4 = 声纳，5 = 被动声纳，6 = 无线窥探器）。仅限本地武器控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_24": {
+      "v": 1,
+      "t": "\tfloat 12\tget/set \t获取/设置过度杀伤余量。仅限CIWS。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_25": {
+      "v": 1,
+      "t": "\tfloat 13\tget/set \t获取/设置最大射速。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_26": {
+      "v": 1,
+      "t": "\t控制器不具备的值获取为false、-1或NaN，设置它不起作用。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_3": {
+      "v": 1,
+      "t": "\tbool 2  \tget/set \t优先选择不同目标。仅限本地武器控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_4": {
+      "v": 1,
+      "t": "\tbool 3  \tget/set \t对已锁定目标跳过主规则集。仅限CIWS。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_5": {
+      "v": 1,
+      "t": "\tbool 4  \tget/set \t防止过度杀伤。仅限CIWS。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_6": {
+      "v": 1,
+      "t": "\tbool 5  \tget     \t是否有目标。仅限本地武器控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_7": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置优先级。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_8": {
+      "v": 1,
+      "t": "\tint 1   \tget/set \t获取/设置武器方向搜索（0 = 标准，1 = 左右）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_9": {
+      "v": 1,
+      "t": "\tint 2   \tget/set \t获取/设置无线频道。仅限一体化控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore": {
+      "v": 1,
+      "t": " 48 = 导弹控制器",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t使用所需精度。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置发射模式（0 = 连续，1 = 齐射，2 = 全部齐射）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_3": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t获取已连接发射底座的数量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_4": {
+      "v": 1,
+      "t": "\tint 2   \tget     \t获取控制器的唯一id。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_5": {
+      "v": 1,
+      "t": "\tint 3   \tget     \t获取武器索引。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_6": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置发射所需材料%。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore": {
+      "v": 1,
+      "t": " 49 = 导弹发射底座",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t获取发射底座是否已装填。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_10": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置烟雾绿色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_11": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t获取/设置烟雾蓝色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_12": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t获取/设置烟雾透明度。为0.01或以下时使用默认烟雾颜色。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_13": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t获取/设置火焰红色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_14": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t获取/设置火焰绿色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_15": {
+      "v": 1,
+      "t": "\tfloat 10\tget/set \t获取/设置火焰蓝色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_16": {
+      "v": 1,
+      "t": "\tfloat 11\tget/set \t获取/设置火焰透明度。为0.01或以下时使用默认火焰颜色。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_17": {
+      "v": 1,
+      "t": "\tfloat 12\tget     \t获取距装填完成的秒数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_18": {
+      "v": 1,
+      "t": "\tfloat 13\tget     \t获取导弹直径（米）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_19": {
+      "v": 1,
+      "t": "\tfloat 14\tget     \t获取导弹长度（米）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置弹药装饰id（-1 = 无）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_3": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t获取所连接导弹控制器的唯一id，否则为-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_4": {
+      "v": 1,
+      "t": "\tint 2   \tget     \t获取所连接导弹控制器的武器索引，否则为-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_5": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置战斗部解除保险延迟。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_6": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置制导启动延迟。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_7": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置弹射俯仰角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_8": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置弹射方位角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_9": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置烟雾红色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_4": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置伤害类型（0 = 穿甲，1 = 撞击，2 = 电磁脉冲，3 = 爆炸）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_5": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t获取武器索引。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置开火所需材料%。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置充能时间。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置超频。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget     \t获取聚焦。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_10": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t获取/设置射速上限。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_11": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t获取/设置温度上限。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_12": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置待机俯仰角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_13": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t获取/设置待机方位角。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_14": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t获取/设置红色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_15": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t获取/设置绿色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_16": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t获取/设置蓝色分量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置每发射弹消耗的充能数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_3": {
+      "v": 1,
+      "t": "\tint 1   \tget/set \t获取/设置用于精度提升的能量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_4": {
+      "v": 1,
+      "t": "\tint 2   \tget/set \t获取/设置用于冷却的能量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_5": {
+      "v": 1,
+      "t": "\tint 3   \tget/set \t获取/设置连射数量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_6": {
+      "v": 1,
+      "t": "\tint 4   \tget     \t获取武器索引。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_7": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置开火所需材料%。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_8": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置分裂器误差。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_9": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置加速器每次充能的能量。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_10": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t获取/设置粒子数量系数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_6": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t获取/设置排放类型（0 = 烟雾，1 = 火焰，2 = 停止，3 = 蒸汽）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_7": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t获取/设置存在时间。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_8": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t获取/设置重力。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_9": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t获取/设置阻力。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_7": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t所连接锅炉的压力。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_11": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t获取曲速航行引擎是否已准备好曲速航行。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_12": {
+      "v": 1,
+      "t": "           \t \tset     \t设为true立即曲速航行至目标曲速航行距离。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_13": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t获取/设置曲速航行杆能耗。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_14": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t获取/设置目标曲速航行距离。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_15": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t获取/设置两次曲速航行之间的最短延迟。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Inputs2": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 方块的内部名称。\nPropertyId:[int] 属性的propertyId。\nSetId:[int] 属性的set id。\nValue: 要赋予该属性的新值。对于多值属性，最多可接受4个以逗号分隔的值。Vector3可以直接传入，也可以按逗号拆分传入；布尔值按0/1处理。文本属性接受字符串。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Inputs2": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 方块的内部名称。\nNameFilter:[string] 用于筛选的方块自定义名称。\nPropertyId:[int] 属性的propertyId。\nSetId:[int] 属性的set id。\nValue: 要赋予该属性的新值。对于多值属性，最多可接受4个以逗号分隔的值。Vector3可以直接传入，也可以按逗号拆分传入；布尔值按0/1处理。文本属性接受字符串。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_16": {
+      "v": 1,
+      "t": "\tint 2   \tget/set \t获取/设置其炮弹使用的弹药装饰id（-1 = 无）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_21": {
+      "v": 1,
+      "t": "\tint 4   \tget/set \t获取/设置其炮弹使用的弹药装饰id（-1 = 无）。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructStability_Outputs": {
+      "v": 1,
+      "t": "[float] 构造体的稳定性，范围为0到100。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructStability_Functionality": {
+      "v": 1,
+      "t": "返回构造体的稳定性百分比，保留一位小数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheck_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 0为第一个武器。\nrange: [float] 在武器前方多远的范围内检测障碍物。\nradius: [float] 各条射线之间的间距。激光器不需要大于0的半径",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheck_Outputs": {
+      "v": 1,
+      "t": "[bool] 未发现障碍物时为true，发现障碍物时为false",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheck_Functionality": {
+      "v": 1,
+      "t": "检查武器当前的瞄准方向是否受阻、是否可能伤到自己的载具。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckOnSubobject_Outputs": {
+      "v": 1,
+      "t": "同WeaponFailsafeCheck",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckOnSubobject_Functionality": {
+      "v": 1,
+      "t": "检查武器当前的瞄准方向是否受阻、是否可能伤到自己的载具。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendlies_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 0为第一个武器。\nmargin: [float] 距离友军载具多远才视为安全。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendlies_Outputs": {
+      "v": 1,
+      "t": "[bool] 未发现障碍物时为true，发现障碍物时为false",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendlies_Functionality": {
+      "v": 1,
+      "t": "检查武器按当前瞄准方向开火是否会误伤友军。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendliesOnSubobject_Outputs": {
+      "v": 1,
+      "t": "同WeaponFailsafeCheckForFriendlies",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "'SubConstructIdentifier'是子构造体的标识号。其他参数请参见'AimWeaponInDirection'",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "'SubConstructIdentifier'是子构造体的标识号。其他参数请参见'FireWeapon'",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckOnSubobject_Inputs": {
+      "v": 1,
+      "t": "'SubConstructIdentifier'是子构造体的标识号。其他参数请参见'WeaponFailsafeCheck'",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendliesOnSubobject_Inputs": {
+      "v": 1,
+      "t": "'SubConstructIdentifier'是子构造体的标识号。其他参数请参见'WeaponFailsafeCheckForFriendlies'",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonExtension_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识号。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonVelocity_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识号。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPistonExtension_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 子构造体的持久标识号。\r\nExtensionDistance:[float]活塞的伸出距离（单位为米，必要时会被限制在范围内）",
+      "s": 0,
+      "d": ""
+    },
+    "String_ConnectLuaTransceivers": {
+      "v": 2,
+      "t": "将LUA收发器连接到导弹块，即可向这些导弹块发射的导弹发送LUA制导点",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Types": {
+      "v": 1,
+      "t": "类型",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_SubConstructIdentifier": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 该方块所属子构造体的标识号。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_InterfaceFunctions": {
+      "v": 1,
+      "t": "接口函数 / 方法",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetLocalPosition_Outputs": {
+      "v": 1,
+      "t": "[Vector3i] Vector3i是.x .y 和.z均为整数的Vector3。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Log_Functionality": {
+      "v": 2,
+      "t": "向日志写入一条消息。编辑LUA盒时，日志显示在“错误 / 日志”面板中。保留最近100条消息。输出向量时，必须将其转换为字符串或单独传入。",
+      "s": 0,
+      "d": ""
+    },
+    "String_DeclareAVariableOutside": {
+      "v": 1,
+      "t": "在Update函数之外声明变量，它会在各次调用之间一直保留。下面的示例会不断将计数器写入日志（1,2,3,4,5等）。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Logging_Tip": {
+      "v": 1,
+      "t": "查看用于记录日志和写入消息的接口函数。",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Logging": {
+      "v": 1,
+      "t": "日志和消息",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MissileGuidance_Tip": {
+      "v": 1,
+      "t": "查看用于制导导弹的函数",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_MissileGuidance": {
+      "v": 1,
+      "t": "导弹制导",
+      "s": 0,
+      "d": ""
+    },
+    "Label_Inputs": {
+      "v": 1,
+      "t": "输入：",
+      "s": 0,
+      "d": ""
+    },
+    "Label_Outputs": {
+      "v": 1,
+      "t": "输出：",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Logging": {
+      "v": 1,
+      "t": "日志 / 调试",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MissileGuidance": {
+      "v": 1,
+      "t": "导弹制导",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Errors": {
+      "v": 1,
+      "t": "错误 / 日志",
+      "s": 0,
+      "d": ""
+    },
+    "Reference_ReadOnly": {
+      "v": 1,
+      "t": "（只读）",
+      "s": 0,
+      "d": ""
+    },
+    "Note_Obsolete": {
+      "v": 1,
+      "t": "已过时",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteSeeSubConstructs": {
+      "v": 1,
+      "t": "已过时，请参见“子构造体”系列函数",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteSeeEither": {
+      "v": 1,
+      "t": "已过时，请参见'{0}'或'{1}'函数",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteUseFunction": {
+      "v": 1,
+      "t": "已过时，请使用'{0}'函数",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteUseInstead": {
+      "v": 1,
+      "t": "已过时，请改用'{0}'",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteReplacedBy": {
+      "v": 1,
+      "t": "已过时。已被{0}取代",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Inputs3": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 方块的内部名称。\nPropertyId:[int] 属性的propertyId。\nSetId:[int] 属性的set id。\nValue: 要赋予该属性的新值。对于多值属性，最多可接受4个以逗号分隔的值。Vector3可以直接传入，也可以按逗号拆分传入；布尔值按0/1处理。文本属性接受字符串。Vector2属性接受Vector2，或只取其x和y的Vector3。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Inputs3": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 方块的内部名称。\nNameFilter:[string] 用于筛选的方块自定义名称。\nPropertyId:[int] 属性的propertyId。\nSetId:[int] 属性的set id。\nValue: 要赋予该属性的新值。对于多值属性，最多可接受4个以逗号分隔的值。Vector3可以直接传入，也可以按逗号拆分传入；布尔值按0/1处理。文本属性接受字符串。Vector2属性接受Vector2，或只取其x和y的Vector3。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartName_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0为第一个\nmissileIndex:[int] 0为第一个\npartIndex:[int] 0为导弹的第一个部件",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0为第一个\nmissileIndex:[int] 0为第一个\npartIndex:[int] 0为导弹的第一个部件\npropertyIndex:[int] 0为该部件的第一项设置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissilePartInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0为第一个\nmissileIndex:[int] 0为第一个\npartIndex:[int] 0为导弹的第一个部件\npropertyIndex:[int] 0为该部件的第一项设置\nvalue:[float] 新的值",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartName_Outputs": {
+      "v": 1,
+      "t": "[string] 部件的名称，使用游戏当前语言。没有该部件时为\"NA\"。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartName_Functionality": {
+      "v": 1,
+      "t": "返回你的导弹上某个部件的名称。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartInfo_Outputs": {
+      "v": 1,
+      "t": "[float] 该设置的值。没有该部件或设置时为0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartInfo_Functionality": {
+      "v": 1,
+      "t": "返回你的导弹上某个部件的一项设置。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissilePartInfo_Functionality": {
+      "v": 1,
+      "t": "在导弹飞行时更改其某个部件的一项设置。数值会保持在该设置的范围内。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInputNames_Outputs": {
+      "v": 1,
+      "t": "[table] 载具各事件的名称。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInputNames_Functionality": {
+      "v": 1,
+      "t": "返回GetEventInput可用的名称，即面包板“事件输入”组件中的事件。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInput_Inputs": {
+      "v": 1,
+      "t": "eventName:[string] GetEventInputNames返回的名称。\ndestructive:[bool] 为true时读取后将计数重置为0。省略时为false。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInput_Outputs": {
+      "v": 1,
+      "t": "[float] 自上次重置读取以来（或自首次读取以来）累积的数值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInput_Functionality": {
+      "v": 1,
+      "t": "读取载具事件，例如CramFire或BlockLost。首次读取某个事件会开始计数并返回0。HealthFraction不是计数，始终返回其当前值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_IgnoreTargetAltitude": {
+      "v": 1,
+      "t": "\tbool 6  \tget/set \t距离范围忽略高度差。仅限本地武器控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Inputs4": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 方块的内部名称。\nNameFilter:[string] 用于筛选的方块自定义名称。\nPropertyId:[int] 属性的propertyId。\nSetId:[int] 属性的set id。\nValue: 要赋予该属性的新值。对于多值属性，最多可接受4个以逗号分隔的值。Vector3可以直接传入，也可以按逗号拆分传入；布尔值按0/1处理。文本属性接受字符串。Vector2属性接受Vector2，或只取其x和y的Vector3。旋转接受3个值作为以度为单位的角度，或4个值作为四元数。以3个值给出的颜色，其阿尔法为0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_ForceId": {
+      "v": 1,
+      "t": "ForceId: [int] 构造体所属部队的Id，没有则为-1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Inputs4": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 方块的内部名称。\nPropertyId:[int] 属性的propertyId。\nSetId:[int] 属性的set id。\nValue: 要赋予该属性的新值。对于多值属性，最多可接受4个以逗号分隔的值。Vector3可以直接传入，也可以按逗号拆分传入；布尔值按0/1处理。文本属性接受字符串。Vector2属性接受Vector2，或只取其x和y的Vector3。旋转接受3个值作为以度为单位的角度，或4个值作为四元数。以3个值给出的颜色，其阿尔法为0。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetForceId_Functionality": {
+      "v": 1,
+      "t": "返回此构造体所属部队的Id。对友方构造体，FriendlyInfo.ForceId给出相同的值。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetForceId_Outputs": {
+      "v": 1,
+      "t": "[int] 构造体所属部队的Id，没有则为-1。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Maths": {
+      "v": 1,
+      "t": "数学",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Maths_Tip": {
+      "v": 1,
+      "t": "查看简单的数学函数。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_HoldTime": {
+      "v": 1,
+      "t": "HoldTime: [float] 生成器的最小保持时间（秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_IsSpawning": {
+      "v": 1,
+      "t": "IsSpawning: [bool] 生成器保持着一艘已生成的载具时为true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_MaxAllowedActive": {
+      "v": 1,
+      "t": "MaxAllowedActive: [int] 此生成器同时维持在场的载具数量上限",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_MaxAllowedLifetime": {
+      "v": 1,
+      "t": "MaxAllowedLifetime: [int] 此生成器累计最多可生成的载具数量",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_Spawn": {
+      "v": 1,
+      "t": "Spawn(): 生成该生成器的蓝图",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_SpawnName": {
+      "v": 1,
+      "t": "SpawnName: [string] 生成器生成的蓝图，取自它的'自动控制块生成蓝图名称'设置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawners_Functionality": {
+      "v": 1,
+      "t": "返回载具上的蓝图生成器。对某一项调用Spawn()即可生成它的蓝图。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawners_Outputs": {
+      "v": 1,
+      "t": "[BlueprintSpawnerInfo[]] 载具上每个蓝图生成器对应一项",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DeployAllBalloons_Functionality": {
+      "v": 1,
+      "t": "施放载具上的所有气球。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IdealFleetPosition_Functionality": {
+      "v": 1,
+      "t": "获取或设置舰船相对于旗舰保持的位置。在旗舰上读取为零，在旗舰上设置则没有任何效果。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IdealFleetPosition_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 舰船在编队中相对于旗舰的位置",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IdealFleetRotation_Functionality": {
+      "v": 1,
+      "t": "获取或设置舰船在编队中相对于旗舰的旋转。在旗舰上读取为单位旋转，在旗舰上设置则没有任何效果。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IdealFleetRotation_Outputs": {
+      "v": 1,
+      "t": "[Quaternion] 舰船在编队中相对于旗舰的旋转",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SeverAllBalloons_Functionality": {
+      "v": 1,
+      "t": "切断载具上的所有气球。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Waypoint_Functionality": {
+      "v": 1,
+      "t": "返回舰船正在前往的位置，使用世界东-上-北坐标系。旗舰得到舰队的下一个航点。其他舰船得到自己在编队中的位置。",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Waypoint_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 舰船正在前往的位置",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "BoatName": {
+      "v": 1,
+      "t": "our boat",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Flashing": {
+      "v": 1,
+      "t": "<color=red>flashing red</color>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_Goal": {
+      "v": 2,
+      "t": "In this tutorial you'll learn about tactical controls for your fleet. You'll learn to set movement and attack orders, as well as triggering automatic combat behaviours.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_OpenFleetInterface": {
+      "v": 2,
+      "t": "Tactical controls are given in the <<Fleet interface>> which is accessed by pressing <<{0}>>. Press E now to open it.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_OpenFleetInterface_Completed": {
+      "v": 1,
+      "t": "Well done, you tapped <<{0}>> to enter the Fleet interface",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_SelectBoat": {
+      "v": 4,
+      "t": "Let's select \"{0}\" by clicking it on the list on the left... or literally left clicking on the boat, or using a click and drag selection to select it.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_SelectBoat_Completed": {
+      "v": 1,
+      "t": "Well done, you selected {0}.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_ManualMode": {
+      "v": 2,
+      "t": "Now let's put the vehicle into manual mode so that we can issue it orders. To do this click the {0} button.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_ManualMode_Completed": {
+      "v": 1,
+      "t": "Well done, you've activated manual mode",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_GiveOrders": {
+      "v": 2,
+      "t": "Now that {0} is in manual mode we can give it orders. Once you begin giving an order you'll notice you can set the orientation of the order. For planes you will also be able to set the altitude of the order.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_GiveOrder": {
+      "v": 1,
+      "t": "Give an order using <<right click>> (or <<right click and drag>> to set the orientation of the order).",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_GiveOrder_Completed": {
+      "v": 1,
+      "t": "Well done, the order was given",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_ThreeOrders": {
+      "v": 1,
+      "t": "Give it a chain of orders using <<shift + right click>>. Let's give it three.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_ThreeOrders_Completed": {
+      "v": 1,
+      "t": "Well done, multiple orders have been given",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_CanOrder": {
+      "v": 2,
+      "t": "We now know how to manually order our vehicles around.  A vehicle can be ordered like this as long as it has an AI mainframe on it with a <<manoeuvre>> routine defined within it",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_StopMovement": {
+      "v": 1,
+      "t": "Let's turn the movement off now by pressing the {0} button",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_StopMovement_Completed": {
+      "v": 1,
+      "t": "Well done, movement is disabled",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_ControlKeys": {
+      "v": 3,
+      "t": "We now know how to disable movement. Note that when you press the vehicle control keys (WASDQERF etc) it will automatically disable the movement of the vehicle you are manually controlling for a few seconds.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_Spawning": {
+      "v": 1,
+      "t": "We will now spawn in two (harmless) enemy units to test out the automatic combat behaviours and targeting commands",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_DisableControl": {
+      "v": 1,
+      "t": "We will disable {0}'s AI weapon control for now...",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_PickingTargets": {
+      "v": 1,
+      "t": "{0}'s AI will pick which of the two targets to engage.  The currently target has a red box drawn on it.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_Engage": {
+      "v": 1,
+      "t": "We can force {0} to engage a target by left clicking on the target... we will try that now",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_Target": {
+      "v": 1,
+      "t": "<<Left click>> on the enemy on the <<left>> to target it",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_Target_Completed": {
+      "v": 1,
+      "t": "Well done, you targetted the enemy on the left",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_Target_Right": {
+      "v": 1,
+      "t": "<<Left click>> on the enemy on the <<right>> to target it",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_Target_Right_Completed": {
+      "v": 1,
+      "t": "Well done, you targetted the enemy on the right",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_EnableAutomatic": {
+      "v": 1,
+      "t": "AI mainframes can hold many automatic combat <<behaviour routines>>. The number they can have depends on the number of AI cards they have in their card slots. We've provided one on the {0} so let's enable <<automatic>> mode now to turn on this <<behaviour routine>>.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_EnableAutomatic": {
+      "v": 2,
+      "t": "Begin automatic combat <<behaviours>> by clicking the {0} button",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_EnableAutomatic_Completed": {
+      "v": 1,
+      "t": "Well done, combat behaviours are engaged",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_ForgotWeapons": {
+      "v": 1,
+      "t": "{0} will now automatically begin to engage the enemy vehicles. But we forgot to activate the {0}'s weapons! We will do that next...",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_TurnOnWeapons": {
+      "v": 1,
+      "t": "Let's turn the AI weapon control on by pressing the {0} button",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_TurnOnWeapons_Completed": {
+      "v": 1,
+      "t": "Well done, AI weapon control is enabled.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_AutoShoot": {
+      "v": 1,
+      "t": "{0} will automatically shoot it's weapons at the enemies. This is facilitated by AI detection components and AI Local Weapon Controller blocks that control the weapons.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_DoWhatever": {
+      "v": 1,
+      "t": "Now do whatever you need to do to destroy those two enemy units!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_KillLeft": {
+      "v": 1,
+      "t": "Kill the enemy on the left",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_KillLeft_Completed": {
+      "v": 1,
+      "t": "One enemy down...",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_KillRight": {
+      "v": 1,
+      "t": "Kill the enemy on the right",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_KillRight_Completed": {
+      "v": 1,
+      "t": "two enemies down! We're done!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_LotsOfOptions": {
+      "v": 1,
+      "t": "This <<Fleet interface>> has loads of other options- many of which will be explained in the <<Strategic controls>> tutorial.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_FinalThing": {
+      "v": 1,
+      "t": "One final thing we will look at here is the tactical options provided in the map....",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_ZoomOut": {
+      "v": 1,
+      "t": "Use the <<mouse wheel>> (or <<{0}>> and <<{1}>>) to scroll out until the map opens up, or simply press <<{2} (and zoom in a bit)>>.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_ZoomOut_Completed": {
+      "v": 1,
+      "t": "Well done, the map is open and at it's <<tactical>> level of detail",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_Strategic": {
+      "v": 2,
+      "t": "Scrolling out even further will bring up the <<Strategic>> map view. This is useful for grand fleet strategy in campaign but we are focusing on the <<Tactical>> controls at the moment.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_LastEnemy": {
+      "v": 1,
+      "t": "I've spawned one final enemy for you to destroy. The map's tactical elements are very similar to those you've just used, so you should have no problems defeating this new enemy whilst in the tactical map",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_DoWhatever": {
+      "v": 1,
+      "t": "Do whatever you need to do to destroy this one final enemy unit!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Snippet_DoWhatever_Completed": {
+      "v": 1,
+      "t": "Enemy down!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_Completed": {
+      "v": 1,
+      "t": "Well done this tutorial is complete",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    },
+    "Info_Activated": {
+      "v": 1,
+      "t": "<color=red>You activated AI weapon control- I've disabled it for now...</color>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\TacticalControl\\TacticalTutorial.cs"
+    }
+  },
+  "Language": 1
+}

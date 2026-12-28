@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "Attribute_BearingAveragingTime": {
+      "v": 1,
+      "t": "Medelvärdestid för bäring {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingAveragingTime_tip": {
+      "v": 2,
+      "t": "Den tid som bäringsuppskattningarna medelvärdesbildas över. T.ex. om du ställer in detta på fem används alla bäringsmätningar från de senaste fem sekunderna för att beräkna den aktuella filtrerade bäringen. Låga värden ger lägre fördröjning men större spridning. Höga värden ger noggrannare mätningar mot långsamma mål men större fördröjning mot snabbare mål. Gamla bäringsmätningar korrigeras med din aktuella position och fiendens hastighet innan de används, så du kan ställa in ett ganska högt värde. 1s bör fungera i de flesta situationer.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RangeAveragingTime": {
+      "v": 1,
+      "t": "Medelvärdestid för avstånd {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RangeAveragingTime_tip": {
+      "v": 2,
+      "t": "Den tid som avståndsuppskattningarna medelvärdesbildas över. T.ex. om du ställer in detta på fem används alla avståndsmätningar från de senaste fem sekunderna för att beräkna det aktuella filtrerade avståndet. Låga värden ger lägre fördröjning men större spridning. Höga värden ger noggrannare mätningar mot långsamma mål men större fördröjning mot snabbare mål. Gamla bäringsmätningar korrigeras med din aktuella position och fiendens hastighet innan de används, så du kan ställa in ett ganska högt värde. 1s bör fungera i de flesta situationer.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedAveragingTime": {
+      "v": 1,
+      "t": "Medelvärdestid för hastighet {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedAveragingTime_tip": {
+      "v": 2,
+      "t": "Hastigheten beräknas genom att mäta förändringen i fiendens filtrerade position under de senaste sekunderna som anges i ”Medelvärdestid för hastighet”. Högre värden kan bortse från snabba svängningar i målets rörelse men återhämtar sig dåligt efter att fienden svänger. 2s bör fungera i de flesta situationer.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumDetectionPoints": {
+      "v": 1,
+      "t": "Minsta antal upptäcktspunkter {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumDetectionPoints_tip": {
+      "v": 1,
+      "t": "Minsta antal upptäcktspunkter som används, vilket åsidosätter medelvärdestiderna för bäring/avstånd. Det gör att du kan använda kortare medelvärdestider utan att tappa ett mål eller falla tillbaka på automatisk upptäckt när upptäcktsfrekvensen är låg. T.ex. om du får 5 upptäckter per sekund, ställer medelvärdestiderna på 1s och ställer detta på 10, medelvärdesbildas 2s av upptäckter.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

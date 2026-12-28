@@ -1,0 +1,167 @@
+{
+  "Items": {
+    "Attribute_UseVelocity": {
+      "v": 1,
+      "t": "Use velocity instead of forward",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_UseVelocity_tip": {
+      "v": 2,
+      "t": "Should we manoeuvre based on the velocity of the platform instead of the forward vector? This can often help to stop a plane falling into the water. Only kicks in above 10m/s velocity.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_WanderDistance": {
+      "v": 1,
+      "t": "Wander distance {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_WanderDistance_tip": {
+      "v": 2,
+      "t": "When out of combat and idling around a completed waypoint, how far should we wander from it (or circle it, in the case of Airplane 2.0) before we turn around to aim at it again ? It is useful to set this high for planes so they don't endlessly spiral.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_OrderCompleteDistance": {
+      "v": 1,
+      "t": "Order complete distance {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_OrderCompleteDistance_tip": {
+      "v": 1,
+      "t": "The distance between us and our waypoint before we consider it reached, and move on to the next one",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_MaxPitch": {
+      "v": 2,
+      "t": "Max pitch for altitude control: {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_MaxPitch_tip": {
+      "v": 1,
+      "t": "How much pitch can be used to control altitude",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_BankingTurnsAboveAngle": {
+      "v": 2,
+      "t": "Banking turns above angle: {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_BankingTurnsAboveAngle_tip": {
+      "v": 1,
+      "t": "Use banking turns when the turn is sharper than this angle",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_MaximumRoll": {
+      "v": 2,
+      "t": "Maximum roll for banking turns: {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_MaximumRoll_tip": {
+      "v": 1,
+      "t": "The maximum roll to use when doing banking turns",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_Forward/BackwardsMovement": {
+      "v": 3,
+      "t": "Max pitch for forward/backwards movement: +/-{0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_Forward/BackwardsMovement_tip": {
+      "v": 2,
+      "t": "Maximum pitch magnitude to help in forward/backwards movement. When moving backwards the opposite pitch will be used.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_Left/RightMovement": {
+      "v": 3,
+      "t": "Roll for left/right movement: +/-{0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_Left/RightMovement_tip": {
+      "v": 1,
+      "t": "Maximum roll magnitude to help in side movement",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_BankingTurnGradualRollIncrease": {
+      "v": 2,
+      "t": "Banking turn gradual roll increase over: {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_BankingTurnGradualRollIncrease_tip": {
+      "v": 1,
+      "t": "Banking turn roll angle goes from 0° at the minimum angle to max at minimum+this angle",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_PitchType": {
+      "v": 2,
+      "t": "Pitch type {0}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "String_RollControlModuleNotUsed": {
+      "v": 1,
+      "t": "Roll control module not used",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "String_PitchControlModuleNotUsed": {
+      "v": 1,
+      "t": "Pitch control module not used",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "String_YawControlModuleNotUsed": {
+      "v": 1,
+      "t": "Yaw control module not used",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "String_Forward/BackControlModuleNotUsed": {
+      "v": 1,
+      "t": "Forward/Back control module not used",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "String_StrafeControlModuleNotUsed": {
+      "v": 1,
+      "t": "Strafe control module not used",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "String_HoverControlModuleNotUsed": {
+      "v": 1,
+      "t": "Hover control module not used",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_IgnorePitchLock": {
+      "v": 1,
+      "t": "Ignore pitch demand from behaviour",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    },
+    "Attribute_IgnorePitchLock_tip": {
+      "v": 1,
+      "t": "Some behaviours try to force us to pitch at a certain angle. Toggle this to ignore those commands. This can be useful for helicopters that need to pitch in order to move.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreAbstract.cs"
+    }
+  },
+  "Language": 1
+}

@@ -1,0 +1,593 @@
+{
+  "Items": {
+    "DropDown_PlayerControlled": {
+      "v": 1,
+      "t": "플레이어 제어",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerControlled_Tip": {
+      "v": 1,
+      "t": "이 진영은 플레이어가 제어하며, 함대 명령을 내릴 AI 지배자가 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GeneralPurposeAi": {
+      "v": 1,
+      "t": "범용 AI",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GeneralPurposeAi_Tip": {
+      "v": 1,
+      "t": "이 진영은 AI가 제어합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsPresentInInstance": {
+      "v": 1,
+      "t": "인스턴스에 진영 존재",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsPresentInInstance_Tip": {
+      "v": 1,
+      "t": "이 진영은 인스턴스에 존재합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsRemoved": {
+      "v": 1,
+      "t": "인스턴스에서 진영 제거",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionIsRemoved_Tip": {
+      "v": 1,
+      "t": "이 진영은 인스턴스에서 제거됩니다. 가능한 경우 게임 내에서 이 진영을 참조하는 항목도 제거됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_WorldPosition": {
+      "v": 1,
+      "t": "월드 위치",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_WorldPosition_Tip": {
+      "v": 1,
+      "t": "좌표는 월드 위치 좌표입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnOnForce": {
+      "v": 1,
+      "t": "기체 유닛에 스폰",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnOnForce_Tip": {
+      "v": 1,
+      "t": "좌표는 특정 기체 유닛을 기준으로 한 상대 좌표입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsSet": {
+      "v": 1,
+      "t": "깃발 및 함대 색상 고정",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsSet_Tip": {
+      "v": 1,
+      "t": "플레이어 캐릭터는 진영의 깃발과 팀 색상을 덮어쓸 수 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsOverrideable": {
+      "v": 1,
+      "t": "깃발 및 함대 색상 변경 가능",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetColorsOverrideable_Tip": {
+      "v": 1,
+      "t": "플레이어 캐릭터는 진영의 깃발과 팀 색상을 덮어쓸 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UsableOnMapStart": {
+      "v": 1,
+      "t": "스폰 지점은 맵 시작 시에만 사용할 수 있음",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UsableOnMapStart_Tip": {
+      "v": 1,
+      "t": "초기 스폰 지점으로, 이후에는 사용할 수 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusable": {
+      "v": 1,
+      "t": "스폰 지점은 사망 후와 맵 시작 시 다시 사용할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusable_Tip": {
+      "v": 1,
+      "t": "맵 시작 시와 사망 후 모두 사용할 수 있는 스폰 지점입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusableAfterDeath": {
+      "v": 1,
+      "t": "스폰 지점은 죽은 후에만 재사용 가능",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SpawnPointReusableAfterDeath_Tip": {
+      "v": 1,
+      "t": "시작 스폰 지점으로 선택할 수 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected": {
+      "v": 1,
+      "t": "선택된 기체 유닛 없음",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected_Tip": {
+      "v": 1,
+      "t": "기체 유닛을 선택하거나 월드 기준 프레임으로 다시 전환해야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Name": {
+      "v": 1,
+      "t": "{0} {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ErrorChecking": {
+      "v": 1,
+      "t": "오류 검사",
+      "s": 0,
+      "d": ""
+    },
+    "String_NameDesc": {
+      "v": 1,
+      "t": "{0} ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FactionSelector": {
+      "v": 1,
+      "t": "진영 선택기",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FactionSetup": {
+      "v": 1,
+      "t": "진영 구성",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Material": {
+      "v": 2,
+      "t": "시작 원자재",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Material_Tip": {
+      "v": 2,
+      "t": "진영의 시작 원자재이자 사용 가능한 자재입니다. 플레이어 기본값은 1000이고 AI 진영은 무한입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MultiplayerMaterialFactor": {
+      "v": 1,
+      "t": "멀티플레이어 자재 계수",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MultiplayerMaterialFactor_Tip": {
+      "v": 1,
+      "t": "이 진영에 다른 진영보다 많거나 적은 자재를 부여합니다. 기본값 1은 100%에 해당합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetResourcesInfinite": {
+      "v": 1,
+      "t": "자원 무한 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetResourcesInfinite_Tip": {
+      "v": 1,
+      "t": "모든 자원을 무한으로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_VolumeAllowance": {
+      "v": 1,
+      "t": "부피 한도",
+      "s": 0,
+      "d": ""
+    },
+    "Option_VolumeAllowance_Tip": {
+      "v": 2,
+      "t": "모든 기체 유닛에 적용할 부피 한도를 설정합니다. 기체가 이 부피에 도달하면 플레이어는 더 이상 블록을 건설할 수 없습니다. 살아 있는 블록의 부피가 이 값에 도달하면 수리도 중단됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetVolumeAllowanceInfinite": {
+      "v": 1,
+      "t": "부피 한도 무한 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetVolumeAllowanceInfinite_Tip": {
+      "v": 1,
+      "t": "모든 부피 한도를 무한으로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PlayerSpawnPointSelect": {
+      "v": 1,
+      "t": "플레이어 스폰 포인트 선택",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewSpawnPoint": {
+      "v": 1,
+      "t": "새 스폰 지점 추가",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewSpawnPoint_Tip": {
+      "v": 1,
+      "t": "이 진영의 플레이어를 위한 새 스폰 지점을 추가합니다. 스폰 지점은 스토리 미션과 멀티플레이어 모드에서 선택할 수 있습니다. 팀 0의 첫 번째 스폰 지점은 싱글 플레이어 캠페인에 사용됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_NewSpawnPoint": {
+      "v": 1,
+      "t": "새 스폰 지점",
+      "s": 0,
+      "d": ""
+    },
+    "String_NewSpawnPoint_Desc": {
+      "v": 1,
+      "t": "설명 없음",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PlayerSpawnEdit": {
+      "v": 1,
+      "t": "플레이어 스폰 편집",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ReferenceFrameForce": {
+      "v": 1,
+      "t": "기준 프레임을 기체 유닛, 위치를 [0,0,0]으로 설정하면 가능한 경우 선택한 기체 유닛의 의자에 플레이어가 스폰됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ChairIndex": {
+      "v": 1,
+      "t": "의자 인덱스",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ChairIndex_Tip": {
+      "v": 1,
+      "t": "스폰할 의자를 선택합니다. 이를 통해 기체에 운전자와 사수 스폰을 설정할 수 있습니다. 시행착오를 통해 어떤 의자가 어느 역할인지 판단하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ReferenceFrameForce2": {
+      "v": 1,
+      "t": "기준 프레임을 기체 유닛으로 설정하고 [0,0,0] 이외의 위치를 지정하면 플레이어가 기체 유닛 기준 상대 위치(우측, 상단, 전방)에 스폰됩니다. 의자에 자동으로 스폰하려면 위치를 [0,0,0]으로 설정하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnEast/West": {
+      "v": 1,
+      "t": "플레이어 스폰 동(+)/서(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnRelativeEastWest": {
+      "v": 1,
+      "t": "플레이어 스폰 위치(기체 유닛 기준): 우(+)/좌(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayeSpawnEast/West_Tip": {
+      "v": 1,
+      "t": "이 팀 플레이어의 기본 동/서 스폰 위치입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnNorth/South": {
+      "v": 1,
+      "t": "플레이어 스폰 북(+)/남(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnRelativeNorthSouth": {
+      "v": 1,
+      "t": "플레이어 스폰 위치(기체 유닛 기준): 전(+)/후(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnNorth/South_Tip": {
+      "v": 1,
+      "t": "이 팀 플레이어의 기본 북/남 스폰 위치입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerAltitude": {
+      "v": 1,
+      "t": "플레이어 고도(해수면 0)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerSpawnRelativeUpDown": {
+      "v": 1,
+      "t": "플레이어 스폰 위치(기체 유닛 기준): 상(+)/하(-)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerAltitude_Tip": {
+      "v": 1,
+      "t": "이 팀 플레이어의 스폰 고도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerRotationYawAngle": {
+      "v": 1,
+      "t": "플레이어 스폰 시 바라보는 방향(0은 북쪽, 90은 동쪽)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerRotationRelative": {
+      "v": 1,
+      "t": "플레이어 스폰 시 바라보는 방향(기체 기준: 0은 전방, 90은 우측)",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlayerRotationYawAngle2": {
+      "v": 1,
+      "t": "이 팀 플레이어가 스폰 시 바라보는 방향입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnPlayer": {
+      "v": 1,
+      "t": "이 위치에 플레이어 스폰",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnPlayer_Tip": {
+      "v": 1,
+      "t": "이 스폰 지점에 직접 스폰하여 테스트합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisSpawnPoint": {
+      "v": 1,
+      "t": "이 스폰 지점 삭제",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisSpawnPoint_Tip": {
+      "v": 1,
+      "t": "이 스폰 지점을 제거합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointDeletion": {
+      "v": 1,
+      "t": "스폰 지점 삭제",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointDeletion_Desc": {
+      "v": 1,
+      "t": "다음 스폰 지점을 삭제하시겠습니까? {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointPosition": {
+      "v": 1,
+      "t": "스폰 지점 위치를 확인할 수 없음",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointPosition_Desc": {
+      "v": 1,
+      "t": "스폰 지점 위치를 올바르게 확인할 수 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointRotation": {
+      "v": 1,
+      "t": "스폰 지점 회전을 확인할 수 없음",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpawnPointRotation_Desc": {
+      "v": 1,
+      "t": "스폰 지점 회전을 올바르게 확인할 수 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FavouriteEditor": {
+      "v": 1,
+      "t": "즐겨찾기 편집기",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Blueprint_Tip": {
+      "v": 1,
+      "t": "블루프린트 이름은 특정 조건에서 정보 이미지를 선택하는 데 사용되며, 디스크에 저장된 기체 파일 이름과 같아야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Unlock": {
+      "v": 1,
+      "t": "[s] 이후 잠금 해제",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Unlock_Tip": {
+      "v": 1,
+      "t": "이 즐겨찾기 항목이 해금되어 사용할 수 있게 되는 인스턴스 경과 시간을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveThisFavourite": {
+      "v": 1,
+      "t": "이 즐겨찾기 제거",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveThisFavourite_Tip": {
+      "v": 2,
+      "t": "이 즐겨찾기 디자인을 영구적으로 제거합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FavouritesBarSelect": {
+      "v": 1,
+      "t": "즐겨찾기 바 선택",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFavourite": {
+      "v": 1,
+      "t": "새 즐겨찾기 추가",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFavourite_Tip": {
+      "v": 1,
+      "t": "새 '즐겨찾기 디자인'을 추가합니다. 이 디자인은 인스턴스에서 사용할 수 있도록 플레이어의 '빌드 바'에 배치됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Short": {
+      "v": 1,
+      "t": "짧은 이름...",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LineDescription": {
+      "v": 1,
+      "t": "한 줄 설명...",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LargerDescription": {
+      "v": 1,
+      "t": "조금 더 긴 설명(짧게 작성, 선택 사항)...",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Blueprint": {
+      "v": 1,
+      "t": "블루프린트 이름: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DeleteFaction": {
+      "v": 1,
+      "t": "본부 상실 시 진영 삭제",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DeleteFaction_Tip": {
+      "v": 1,
+      "t": "진영이 주 본부를 잃었거나 처음부터 주 본부가 없으면 해당 진영과 모든 기체 유닛이 삭제됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DontDeleteFaction": {
+      "v": 1,
+      "t": "본부 상실 시 진영 유지",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DontDeleteFaction_Tip": {
+      "v": 1,
+      "t": "진영에 주 본부가 없어도 해당 진영과 기체 유닛은 삭제되지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DropPod": {
+      "v": 1,
+      "t": "드롭 포드",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DropPod_Tip": {
+      "v": 1,
+      "t": "플레이어는 드롭 포드에 스폰됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Instant": {
+      "v": 1,
+      "t": "즉시",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Instant_Tip": {
+      "v": 1,
+      "t": "플레이어는 즉시 스폰됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerOnly": {
+      "v": 1,
+      "t": "플레이어 전용(아바타 없음)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerOnly_Tip": {
+      "v": 1,
+      "t": "여기서 아바타를 스폰할 수 없고, 플레이어/카메라만 스폰됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_BothPlayerAndAvatar": {
+      "v": 1,
+      "t": "플레이어와 아바타",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_BothPlayerAndAvatar_Tip": {
+      "v": 1,
+      "t": "플레이어가 스폰되며 즉시 아바타도 스폰됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerAndAvailableForAvatar": {
+      "v": 1,
+      "t": "플레이어 및 아바타 사용 가능",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerAndAvailableForAvatar_Tip": {
+      "v": 1,
+      "t": "플레이어는 즉시 스폰되며, 이 스폰 지점은 아바타 스폰에도 사용할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

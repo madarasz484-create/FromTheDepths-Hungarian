@@ -1,0 +1,257 @@
+{
+  "Items": {
+    "Attribute_Playback": {
+      "v": 1,
+      "t": "Lecture",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Playback_tip": {
+      "v": 1,
+      "t": "Joue un extrait sonore lorsque la première entrée est supérieure à 0. La deuxième entrée permet de régler le volume et la troisième la hauteur du son.",
+      "s": 0,
+      "d": ""
+    },
+    "Input": {
+      "v": 1,
+      "t": "Toute entrée supérieure à zéro joue un fichier son.",
+      "s": 0,
+      "d": ""
+    },
+    "VolumeInput": {
+      "v": 1,
+      "t": "La distance d'audibilité est multipliée par cette valeur",
+      "s": 0,
+      "d": ""
+    },
+    "PitchInput": {
+      "v": 1,
+      "t": "La hauteur du son est multipliée par cette valeur",
+      "s": 0,
+      "d": ""
+    },
+    "Output": {
+      "v": 1,
+      "t": "L'entrée 1 est transmise telle quelle",
+      "s": 0,
+      "d": ""
+    },
+    "OutputVolume": {
+      "v": 1,
+      "t": "L'entrée de volume est transmise telle quelle",
+      "s": 0,
+      "d": ""
+    },
+    "OutputPitch": {
+      "v": 1,
+      "t": "L'entrée de hauteur est transmise telle quelle",
+      "s": 0,
+      "d": ""
+    },
+    "OutputLink": {
+      "v": 1,
+      "t": "L'entrée, renvoyée telle quelle en sortie",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Delay": {
+      "v": 1,
+      "t": "Délai {0}->{1} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Delay_tip": {
+      "v": 1,
+      "t": "Valeurs min. et max. du délai avant la lecture",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AudibleDistance": {
+      "v": 1,
+      "t": "Distance d'audibilité {0}->{1} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AudibleDistance_tip": {
+      "v": 1,
+      "t": "La distance à laquelle le son peut être entendu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pitch": {
+      "v": 1,
+      "t": "Hauteur {0}->{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pitch_tip": {
+      "v": 1,
+      "t": "Le multiplicateur de hauteur du son",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoCharacter_Tip": {
+      "v": 1,
+      "t": "Ne fait référence à aucun fichier son de personnage, ce qui permet d'utiliser n'importe quel extrait audio (si vous connaissez son #hashtag)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoCharacter": {
+      "v": 1,
+      "t": "Aucun personnage",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Locked_Tip": {
+      "v": 1,
+      "t": "{0} (débloqué par le DLC {1})",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Locked": {
+      "v": 2,
+      "t": "[VERROUILLÉ, DLC {1}] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_MultipleSoundFiles": {
+      "v": 1,
+      "t": "Nom de l'extrait (plusieurs fichiers son peuvent y être associés)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Test": {
+      "v": 1,
+      "t": "Tester",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Test_Tip": {
+      "v": 1,
+      "t": "Tester le son",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Red": {
+      "v": 2,
+      "t": "Nombre. Booléen. Entier. Rouge pour une couleur. x OU le vector3 entier pour un vector3. Tangage pour un quaternion. x OU le vector3 entier (seuls x,y sont utilisés) pour un Vector2.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Green": {
+      "v": 2,
+      "t": "Vert pour une couleur. Y pour un vector3. Lacet pour un quaternion. Y pour un vector2.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Blue": {
+      "v": 1,
+      "t": "Bleu pour une couleur. Z pour un vector3. Roulis pour un quaternion.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Alpha": {
+      "v": 1,
+      "t": "Alpha pour une couleur.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_InputIsNonzero": {
+      "v": 1,
+      "t": "<color=orange>Impulsion de déclenchement</color>. Laissez-la non connectée pour l'ignorer. Une fois connectée, rien ne se passe tant que l'entrée est nulle",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Output": {
+      "v": 1,
+      "t": "Les entrées sont transmises à la sortie associée",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Règle les données d'un bloc. Utilise une entrée pour les booléens, les flottants et les entiers. Utilise jusqu'à 3 entrées pour les vecteurs et les quaternions, et jusqu'à 4 entrées pour les couleurs.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PickABlock": {
+      "v": 1,
+      "t": "[choisir un bloc]",
+      "s": 0,
+      "d": ""
+    },
+    "String_PickAProperty": {
+      "v": 1,
+      "t": "[choisir une propriété]",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoEffect": {
+      "v": 1,
+      "t": "[aucun effet]",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoBlocks": {
+      "v": 1,
+      "t": "[aucun bloc]",
+      "s": 0,
+      "d": ""
+    },
+    "Error_CannotWriteGUID": {
+      "v": 1,
+      "t": "Impossible d'écrire dans les GUID",
+      "s": 0,
+      "d": ""
+    },
+    "String_UnnamedVariable": {
+      "v": 1,
+      "t": "[variable sans nom]",
+      "s": 0,
+      "d": ""
+    },
+    "String_Slider": {
+      "v": 1,
+      "t": " [{0} à {1}]",
+      "s": 0,
+      "d": ""
+    },
+    "String_Locked": {
+      "v": 1,
+      "t": "[VERROUILLÉ] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Locked2": {
+      "v": 1,
+      "t": "[VERROUILLÉ] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Input_BlockNameFilter": {
+      "v": 1,
+      "t": "Filtre de nom de bloc",
+      "s": 0,
+      "d": ""
+    },
+    "Input_BlockNameFilter_Tip": {
+      "v": 1,
+      "t": "Si le texte du filtre figure dans le nom d'un bloc, ce bloc est sélectionné",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Doppler": {
+      "v": 1,
+      "t": "Doppler {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Doppler_tip": {
+      "v": 1,
+      "t": "L'intensité de l'effet Doppler pour le son",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

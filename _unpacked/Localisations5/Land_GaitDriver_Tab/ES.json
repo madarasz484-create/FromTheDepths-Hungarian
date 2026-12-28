@@ -1,0 +1,581 @@
+{
+  "Items": {
+    "Button_Configure": {
+      "v": 1,
+      "t": "Preparar toda la máquina para caminar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Configure_Tip": {
+      "v": 1,
+      "t": "Busca, mide y ajusta la fase de cada pata para la marcha de arriba, y copia el agarre a cada pie. Sobrescribe las patas ajustadas a mano, así que púlsalo antes de ajustar, no después. Los detalles van al registro.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace": {
+      "v": 1,
+      "t": "Grabar la marcha durante {0} segundos",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace_Tip": {
+      "v": 1,
+      "t": "Registra {0} segundos de cada pata, por eje y por paso de física: posición en el ciclo, fase, apoyo, y dónde se pide que vaya el pie frente a dónde está. A diferencia de la grabación del pie de anclaje, incluye los pies en el aire. Camina, detente y deja que siga.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Attitude": {
+      "v": 1,
+      "t": "Inclinada {0}° morro abajo y {1}° hacia su izquierda, a {2}m de altura",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Channel": {
+      "v": 1,
+      "t": "Controlando el canal '{0}'",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Clash": {
+      "v": 1,
+      "t": "<!¡{0} controladores usan '{1}'!> Solo funciona el primero. Da a cada uno su propio nombre.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Grip": {
+      "v": 2,
+      "t": "El agarre limita la aceleración: aproximadamente estos g con todos los pies apoyados. El botón de configuración lo copia a cada pie de anclaje. Si el caminante avanza más despacio de lo que dan pasos sus patas, los pies resbalan: súbelo.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HeightError": {
+      "v": 1,
+      "t": ", que está a {0}m de la altura del cuerpo",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HowTo": {
+      "v": 1,
+      "t": "Configuración a mano: elige Manual y activa 'funcionar siempre'. En la pestaña Marcha de cada articulación, da fase 0 a un lado y 0.5 al otro, y apoya cada pie de anclaje durante la parte del ciclo que barre su pata. Desactiva 'funcionar siempre' al terminar.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Ejecuta un ciclo de marcha en un canal con nombre. Cada rótula, bloque giratorio y pie de anclaje de ese canal lo sigue con su propia fase.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Left": {
+      "v": 1,
+      "t": "izquierda",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoChannel": {
+      "v": 1,
+      "t": "No hay nombre de canal, así que nada puede seguir a este controlador",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoSidestep": {
+      "v": 1,
+      "t": "No se piden pasos laterales.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Pattern": {
+      "v": 2,
+      "t": "Elige una marcha y pulsa 'Preparar toda la máquina para caminar'. Encuentra cada pata (una articulación, otra debajo y un pie de anclaje al final), la mide y le asigna fase según dónde está en el caminante.\n\nEl trote va bien a la mayoría de caminantes. La onda mantiene más pies en el suelo, así que úsala si el caminante se cae. Vuelve a pulsarlo tras cambiar la marcha o al añadir o perder una pata.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Position": {
+      "v": 1,
+      "t": "Posición en el ciclo {0} de 1",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Power": {
+      "v": 1,
+      "t": "Las articulaciones giran 45°/s gratis y pagan potencia por cualquier velocidad mayor, más cuanto más pesadas son las patas. Esto limita lo que puede consumir la marcha; si falta, todas las patas se ralentizan a la vez. Cero significa sin límite. Ajústalo para que caminar no deje sin potencia a escudos o motores.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerDraw": {
+      "v": 1,
+      "t": "Las patas consumen {0} de {1} de potencia/s permitida.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerDrawNoLimit": {
+      "v": 1,
+      "t": "Las patas consumen {0} de potencia/s, sin límite.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerNotStarved": {
+      "v": 1,
+      "t": " Todas las patas tienen potencia para girar tan rápido como se les pide.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerSomeStarved": {
+      "v": 1,
+      "t": " <!Algunas patas no tienen potencia suficiente y giran más despacio de lo pedido.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Rate": {
+      "v": 1,
+      "t": "Funcionando a {0} ciclos por segundo",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Right": {
+      "v": 1,
+      "t": "derecha",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Sidestep": {
+      "v": 1,
+      "t": "Paso lateral {0} hacia la {1}; patas apuntando {2}° fuera de la dirección recta.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepHinged": {
+      "v": 1,
+      "t": " {0} de {1} caderas no pueden dar pasos laterales: sus patas cuelgan de una bisagra, que no puede orientar un paso de lado. Las patas que cuelgan de una rótula sí pueden.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepNotAiming": {
+      "v": 1,
+      "t": " Las patas no están orientadas, así que no se moverá de lado.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed": {
+      "v": 1,
+      "t": "La velocidad es la frecuencia de ciclo por la zancada, así que sube la frecuencia de ciclo para ir más rápido. Un ciclo más rápido cuesta potencia: las articulaciones pueden comprar hasta tres veces su velocidad sin potencia. Se te avisa si las patas no pueden girar lo bastante rápido o no pueden pagarlo.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit": {
+      "v": 1,
+      "t": " Ese es el límite de las patas. Para más, dales más potencia, patas más ligeras o patas más largas; una zancada más larga por sí sola no ayudará.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedCould": {
+      "v": 2,
+      "t": " Las patas podrían seguir {0} ciclos/s (aprox. {1}m/s). Sube la frecuencia de ciclo.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedNow": {
+      "v": 1,
+      "t": "Acelerador a fondo: aprox. {0}m/s ({1}m por ciclo a {2} ciclos/s).",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StandHeight": {
+      "v": 2,
+      "t": "Altura de pie, como fracción del alcance de la pata. Demasiado alta y las patas no tienen margen para dar pasos, así que el caminante tiembla a cadencia alta. Empieza en torno a 0.75. Cero mantiene la altura con la que se construyeron las patas.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Stride": {
+      "v": 1,
+      "t": "La zancada de cada pata se mide a partir de su alcance al configurarla. Esto ajusta cuánta pierden las patas con poco acelerador; cero mantiene la zancada completa a cualquier velocidad. La velocidad es zancada por cadencia, así que subir esto hace mucho más lento el acelerador bajo.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Legs": {
+      "v": 1,
+      "t": "Patas que siguen este canal",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Legs_Tip": {
+      "v": 1,
+      "t": "Cada eje que sigue este canal y dónde está en el ciclo. Activa 'funcionar siempre' para comprobar el reparto",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Now": {
+      "v": 1,
+      "t": "Estado actual",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Now_Tip": {
+      "v": 1,
+      "t": "Lo que hace el ciclo en este momento",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Pattern": {
+      "v": 1,
+      "t": "Cómo camina esta máquina",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Pattern_Tip": {
+      "v": 1,
+      "t": "Elige una marcha y pulsa el botón de configuración para ajustar cada pata a ella",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_None": {
+      "v": 1,
+      "t": "Aún nada sigue este canal. Pon este nombre de canal en la pestaña Marcha de una articulación.",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Numbered": {
+      "v": 1,
+      "t": "Pata {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Planted": {
+      "v": 1,
+      "t": "apoyada",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Row": {
+      "v": 1,
+      "t": "{0} {1}: fase {2}, en {3} de su ciclo, {4}",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Swinging": {
+      "v": 1,
+      "t": "en el aire",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Swivel": {
+      "v": 1,
+      "t": "giro",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Tilt": {
+      "v": 1,
+      "t": "inclinación",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Unnumbered": {
+      "v": 1,
+      "t": "Pata sin número",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Alternating": {
+      "v": 1,
+      "t": "Alterna (por número de pata)",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Alternating_Tip": {
+      "v": 2,
+      "t": "Patrón antiguo: primero dan el paso las patas impares y luego las pares. Se mantiene para caminantes antiguos. Usa Trote en su lugar.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Amble": {
+      "v": 1,
+      "t": "Ambladura suave",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Amble_Tip": {
+      "v": 2,
+      "t": "Una ambladura con las patas de cada lado algo desfasadas, así que el caminante nunca se apoya solo en un lado. Mucho más estable que la ambladura.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Bound": {
+      "v": 1,
+      "t": "Salto",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Bound_Tip": {
+      "v": 1,
+      "t": "Las patas delanteras juntas y luego las traseras juntas.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_FrontThenBack": {
+      "v": 1,
+      "t": "Delante y luego detrás",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_FrontThenBack_Tip": {
+      "v": 2,
+      "t": "Da el paso la mitad delantera y luego la trasera, sin tener en cuenta los lados. Para caminantes sin dos lados iguales, como un trípode.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Gallop": {
+      "v": 1,
+      "t": "Galope",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Gallop_Tip": {
+      "v": 2,
+      "t": "Patas traseras y luego delanteras, con un lado adelantado. La más rápida y la menos estable: a menudo sobre dos pies o menos.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Manual": {
+      "v": 1,
+      "t": "Manual",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Manual_Tip": {
+      "v": 1,
+      "t": "Deja la fase de cada articulación como está escrita.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Pace": {
+      "v": 1,
+      "t": "Ambladura",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Pace_Tip": {
+      "v": 2,
+      "t": "Las dos patas de un lado a la vez. El caminante se balancea de lado a lado.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Ripple": {
+      "v": 1,
+      "t": "Ondulación alrededor de la máquina",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Ripple_Tip": {
+      "v": 1,
+      "t": "Una pata cada vez alrededor del exterior, y cada una pasa el turno a su vecina. La marcha más estable para un número impar de patas.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot": {
+      "v": 1,
+      "t": "Trote",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot_Tip": {
+      "v": 1,
+      "t": "Pares diagonales a la vez. Adecuado para la mayoría de máquinas. Con seis patas es el trípode alterno; con dos, un paso normal.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition": {
+      "v": 1,
+      "t": "Onda",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition_Tip": {
+      "v": 1,
+      "t": "Un pie cada vez, de atrás hacia delante. La más lenta y estable: ideal para máquinas pesadas o con muchas patas.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "El reloj de un ciclo de marcha",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Controlador de marcha",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Roll": {
+      "v": 1,
+      "t": "alabeo",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Power2": {
+      "v": 1,
+      "t": "Las articulaciones giran hasta {0}°/s gratis. Más rápido cuesta una cantidad constante, más cuanto más pesadas son las patas y más rápido es el ciclo. La pestaña 'Potencia de las patas' muestra cada pata. Esto limita lo que puede consumir la marcha; si falta, todas las patas se ralentizan a la vez. Cero significa sin límite.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Stroke": {
+      "v": 1,
+      "t": "Movimiento de cadera: cómo las caderas con los pies hacia los lados llevan el pie hacia delante y hacia atrás. Guiñada y Ambos necesitan una cadera de rótula con el vástago hacia abajo. Las demás patas mantienen Alabeo.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Wave": {
+      "v": 1,
+      "t": "Trípode de insecto: 0.5 y 0.5. Marcha tetrápoda: 0.33 y 0.33. Milpiés: 0.1 y 0. Ciempiés: 0.1 y 0.5, de delante hacia atrás.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Metachronal": {
+      "v": 1,
+      "t": "Onda metacrónica",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Metachronal_Tip": {
+      "v": 1,
+      "t": "Una onda de pasos a lo largo de cada lado, con el desfase que ajustes abajo. Sirve para insectos, milpiés y ciempiés.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Tetrapod": {
+      "v": 1,
+      "t": "Marcha tetrápoda",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Tetrapod_Tip": {
+      "v": 1,
+      "t": "Las patas se levantan por pares diagonales, en tres tiempos por ciclo, así que siempre hay cuatro pies apoyados. Así caminan despacio los insectos.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot_Tip2": {
+      "v": 1,
+      "t": "Pares diagonales a la vez. Adecuado para la mayoría de caminantes. Con seis patas es el trípode de un insecto; con ocho, la marcha de una araña o un escorpión; con dos, un paso normal.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition_Tip2": {
+      "v": 1,
+      "t": "Un pie cada vez, de atrás hacia delante. La más lenta y estable. Con cuatro patas es la marcha de un lagarto; con seis, la de un insecto lento.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Both": {
+      "v": 1,
+      "t": "Ambos",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Both_Tip": {
+      "v": 1,
+      "t": "Guiñada y alabeo a la vez, como se mueve el muslo de un lagarto.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Roll": {
+      "v": 1,
+      "t": "Alabeo",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Roll_Tip": {
+      "v": 1,
+      "t": "La pata gira sobre su propio eje longitudinal y balancea el pie por debajo como un péndulo.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Yaw": {
+      "v": 1,
+      "t": "Guiñada",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Yaw_Tip": {
+      "v": 1,
+      "t": "Toda la pata barre hacia delante y hacia atrás en torno a la cadera, como dan el paso los insectos, las arañas y los cangrejos de río. Usa el eje de alabeo de la rótula.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit2": {
+      "v": 1,
+      "t": " Ese es el límite de las patas. Para más, construye patas más ligeras o más largas; una zancada más larga por sí sola no ayudará.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed2": {
+      "v": 1,
+      "t": "La velocidad es la frecuencia de ciclo por la zancada, así que sube la frecuencia de ciclo para ir más rápido. Se te avisa si las patas no pueden girar lo bastante rápido para seguir el ritmo.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Cycle": {
+      "v": 1,
+      "t": "El ciclo de marcha",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Cycle_Tip": {
+      "v": 1,
+      "t": "A qué velocidad corre el ciclo y a qué responde",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed3": {
+      "v": 1,
+      "t": "La velocidad es la frecuencia de ciclo por la zancada, así que sube la frecuencia de ciclo para ir más rápido. Se te avisa cuando las patas necesitan potencia para seguir el ritmo.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit3": {
+      "v": 1,
+      "t": " Esa es la velocidad a la que las patas siguen gratis. Ir más rápido cuesta potencia, que se muestra en cada articulación.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WalkingCost": {
+      "v": 1,
+      "t": " Sostener el vehículo cuesta {0} de potencia al caminar.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConfigureKeeping": {
+      "v": 1,
+      "t": "Preparar, conservando mis ajustes",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConfigureKeeping_Tip": {
+      "v": 1,
+      "t": "Lo mismo, pero los límites de ángulo que hayas cambiado no se tocan, y las patas ya configuradas conservan su altura de pie, altura del paso, sentido de la rodilla, separación y desplazamiento del pie. La zancada se acorta para caber dentro de los límites. Los detalles van al registro.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepSpinBlocks": {
+      "v": 1,
+      "t": " {0} de {1} caderas no pueden dar pasos laterales: una cadera de bloque giratorio solo mueve su pata en un sentido. Las caderas de rótula sí pueden.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip": {
+      "v": 1,
+      "t": "Agarre en todos los pies",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip_Applied": {
+      "v": 1,
+      "t": "Se aplica a cada pie de anclaje mientras lo mueves.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

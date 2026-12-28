@@ -1,0 +1,89 @@
+{
+  "Items": {
+    "Attribute_Threshold": {
+      "v": 1,
+      "t": "Limiar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OpenValue": {
+      "v": 1,
+      "t": "Valor aberto",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Input": {
+      "v": 1,
+      "t": "A entrada",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Switch": {
+      "v": 1,
+      "t": "Interruptor",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LogicGate": {
+      "v": 1,
+      "t": "Porta lógica",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Threshold_tip": {
+      "v": 2,
+      "t": "Limiar do sinal de comutação para que o interruptor feche e a entrada principal passe para a saída",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OpenValue_tip": {
+      "v": 1,
+      "t": "Valor passado para a saída quando o interruptor está aberto (o valor de comutação não ultrapassa o limiar).",
+      "s": 0,
+      "d": ""
+    },
+    "Return_SwitchIsClosed": {
+      "v": 1,
+      "t": "O sinal que será passado para a saída quando o interruptor estiver 'fechado'",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ThresholdOfInOrder": {
+      "v": 1,
+      "t": "O sinal de comutação. Deve ultrapassar o 'limiar' de {0} para 'fechar' o interruptor e passar o outro sinal para a saída",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DefaultOpenValue": {
+      "v": 1,
+      "t": "O valor aberto predefinido",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DefaultValueOfIsPassed": {
+      "v": 1,
+      "t": "O primeiro sinal de entrada sai aqui quando o interruptor está 'fechado'. Quando 'aberto', é passado um valor predefinido de {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Interruptor - passa a entrada principal para todas as saídas somente quando o 'comutador' tem um sinal acima de {0}. Caso contrário, passa um valor constante de {1} para todas as saídas.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Switch_tip": {
+      "v": 2,
+      "t": "Passa a entrada principal para todas as saídas somente quando o 'comutador' tem um sinal acima de um limiar. Caso contrário, passa um valor constante à sua escolha para todas as saídas",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LogicGate_tip": {
+      "v": 1,
+      "t": "Uma porta lógica multiuso com um número variável de entradas.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Depósito de lastro",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth": {
+      "v": 1,
+      "t": "Profundidade de flutuação (0 para ignorar)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy": {
+      "v": 1,
+      "t": "Flutuabilidade final",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "O depósito de lastro tem 2 modificadores: profundidade e flutuabilidade. O modificador de profundidade vai de 0 a 500 e altera a profundidade em que o míssil vai flutuar. O modificador de flutuabilidade altera a flutuabilidade do míssil para flutuar (valor positivo), neutra (0) ou afundar (valor negativo). Deixar os dois modificadores em 0 resulta num míssil de flutuabilidade neutra, útil para fazer torpedos.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth_Desc": {
+      "v": 1,
+      "t": "O lastro ajusta a flutuabilidade para manter o míssil nesta profundidade (substitui a alteração de flutuabilidade)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy_Desc": {
+      "v": 1,
+      "t": "Força de flutuabilidade final do torpedo, em relação à gravidade. -0.5: metade da gravidade, 0: neutra, 0.5: metade da gravidade aplicada para cima. Um míssil sem lastro tem 0.1",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

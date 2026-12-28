@@ -1,0 +1,275 @@
+{
+  "Items": {
+    "Attribute_PermanentlyRemove": {
+      "v": 1,
+      "t": "Ta bort permanent",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PermanentlyRemove_tip": {
+      "v": 1,
+      "t": "Ska vi ta bort blocken vi kopplar från permanent? Eller bara skada dem så att de kan repareras?",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Separator",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Gör det möjligt att separera alla block som sitter på framsidan från fordonet",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToTrigger": {
+      "v": 1,
+      "t": "Tryck <<Q>> för att utlösa separationen!",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReadFromAttachedVehicle": {
+      "v": 1,
+      "t": "Läs från anslutet fordon",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReadFromAttachedVehicle_tip": {
+      "v": 1,
+      "t": "Om aktiverad och ett fordon är anslutet till separatorn skrivs alla inställningar i separatorn över med informationen från det anslutna fordonet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleName": {
+      "v": 1,
+      "t": "Namn",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleName_tip": {
+      "v": 1,
+      "t": "Namnet på fordonet som skapas vid separationen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SupplyType": {
+      "v": 1,
+      "t": "Försörjningstyp",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SupplyType_tip": {
+      "v": 1,
+      "t": "Försörjningstypen för det skapade fordonet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SupplyChainIndex": {
+      "v": 1,
+      "t": "Försörjningskedjeindex",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SupplyChainIndex_tip": {
+      "v": 1,
+      "t": "Försörjningskedjeindexet för det skapade fordonet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaterialProcurement": {
+      "v": 1,
+      "t": "Materialanskaffning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaterialProcurement_tip": {
+      "v": 1,
+      "t": "Materialanskaffningen för det skapade fordonet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyProcurement": {
+      "v": 1,
+      "t": "Energianskaffning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyProcurement_tip": {
+      "v": 1,
+      "t": "Energianskaffningen för det skapade fordonet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisablePropulsionOnAttaching": {
+      "v": 1,
+      "t": "Inaktivera framdrivning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisablePropulsionOnAttaching_tip": {
+      "v": 1,
+      "t": "Om aktiverad och ett fordon är anslutet till separatorn sätts effektskalan för alla framdrivningskomponenter på det anslutna fordonet till 0 för att inaktivera dem",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnablePropulsionOnSeparating": {
+      "v": 1,
+      "t": "Aktivera framdrivning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnablePropulsionOnSeparating_tip": {
+      "v": 1,
+      "t": "Om aktiverad och ett fordon separeras från separatorn sätts effektskalan för alla framdrivningskomponenter på det anslutna fordonet till sitt högsta värde för att aktivera dem",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OnlySeparateIfRepaired": {
+      "v": 1,
+      "t": "Vänta på reparationer",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OnlySeparateIfRepaired_tip": {
+      "v": 3,
+      "t": "Om aktiverad separeras ingenting så länge något block som skulle kapas är förstört. Om inaktiverad stannar kapningen vid förstörda block och de blir kvar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeparatorMode": {
+      "v": 1,
+      "t": "Separationsläge",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeparatorMode_tip": {
+      "v": 1,
+      "t": "Läget som avgör vilka block som separeras",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_TooManyBlocks": {
+      "v": 1,
+      "t": "För många block",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_TooManyBlocks_Tip": {
+      "v": 1,
+      "t": "Du försöker separera för många block. Se till att delen du vill separera inte är ansluten till huvudfordonet",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ConnectedToMainVehicle": {
+      "v": 1,
+      "t": "Ansluten till huvudfordonet",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ConnectedToMainVehicle_Tip": {
+      "v": 1,
+      "t": "Kan inte separera eftersom delen av fordonet du vill separera är ansluten till huvudfordonet",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SeparatingDeadBlock": {
+      "v": 1,
+      "t": "Separerar förstört block",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SeparatingDeadBlock_Tip": {
+      "v": 1,
+      "t": "Det finns fortfarande block som behöver repareras",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_NoVehicle": {
+      "v": 1,
+      "t": "Inget fordon",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_NoVehicle_Tip": {
+      "v": 1,
+      "t": "Det finns inget fordon med en fästpunkt att fästa vid",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_OutOfRange": {
+      "v": 1,
+      "t": "Utom räckvidd",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_OutOfRange_Tip": {
+      "v": 1,
+      "t": "Fordonet är för långt bort för att fästas",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Rotation": {
+      "v": 1,
+      "t": "Fel rotation",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Rotation_Tip": {
+      "v": 1,
+      "t": "Fordonets rotation stämmer inte med det här fordonets rotation",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_NoSpace": {
+      "v": 1,
+      "t": "Inget utrymme",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_NoSpace_Tip": {
+      "v": 1,
+      "t": "Det finns inte tillräckligt med fritt utrymme för att fästa fordonet",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SeparatingRoot": {
+      "v": 1,
+      "t": "Separerar delkonstruktionens rot",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SeparatingRoot_Tip": {
+      "v": 1,
+      "t": "Kan inte separera en konstruktions rotblock från konstruktionen själv",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Separate": {
+      "v": 1,
+      "t": "Separera nu (om möjligt)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Separate_tip": {
+      "v": 1,
+      "t": "Alla ingångsvärden utom 0 utlöser detta",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reattachment": {
+      "v": 1,
+      "t": "Fäst igen nu (om möjligt)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reattachment_tip": {
+      "v": 1,
+      "t": "Alla ingångsvärden utom 0 utlöser detta",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

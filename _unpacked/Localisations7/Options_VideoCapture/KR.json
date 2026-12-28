@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "비디오 캡처",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "비디오 녹화 옵션",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoMicrophoneRecording": {
+      "v": 1,
+      "t": "<b>비실시간 녹화:</b> 프레임 속도와 게임 속도를 유지합니다. 프레임을 누락하지 않습니다. 마이크는 녹음하지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoMicrophoneRecording_Tip": {
+      "v": 1,
+      "t": "물리 프레임마다 영상 프레임을 하나씩 기록합니다. 비실시간 녹화 방식에서는 실시간 마이크 입력(예: 음성)을 처리할 수 없으므로 마이크는 녹음할 수 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SlowsGameSpeed": {
+      "v": 1,
+      "t": "<b>실시간 녹화:</b> 필요 시 프레임을 생략하고 게임 속도를 낮춥니다. 마이크 녹음이 가능합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SlowsGameSpeed_Tip": {
+      "v": 1,
+      "t": "마이크를 녹음할 수 있지만, 영상의 프레임 속도와 게임 진행 속도는 화면에 보이는 그대로 기록됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAudioCapture": {
+      "v": 1,
+      "t": "추가 오디오 캡처 없음",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAudioCapture_Tip": {
+      "v": 1,
+      "t": "게임 소리만 녹음합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RecordMicrophoneIncludesOptions": {
+      "v": 1,
+      "t": "마이크 녹음 (루프백을 통한 전체 시스템 소리 녹음 옵션 포함)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_StoreRelative": {
+      "v": 1,
+      "t": "\"Videos\" 폴더를 기준으로 상대 경로에 저장",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_StoreRelative2": {
+      "v": 1,
+      "t": "\"바탕 화면\" 폴더를 기준으로 상대 경로에 저장",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AbsolutePath": {
+      "v": 1,
+      "t": "절대 경로",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DontLimitVideoLength": {
+      "v": 1,
+      "t": "영상 길이 무제한",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LimitVideoLength": {
+      "v": 1,
+      "t": "영상 길이로 제한",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RealWorldDurationOfCapture": {
+      "v": 1,
+      "t": "실제 경과 시간으로 제한",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RealWorldDurationOfCapture_Tip": {
+      "v": 1,
+      "t": "예를 들어 실제 시계 기준 10초입니다. 비실시간 녹화 방식에서는 영상 길이가 10초보다 짧아질 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_CaptureModes": {
+      "v": 1,
+      "t": "캡처 모드",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CaptureOneFrameOfVideo": {
+      "v": 1,
+      "t": "From the Depths는 내장 동영상 녹화를 지원합니다. \"실시간 녹화\" 방식에서는 마이크를 녹음할 수 있습니다. \"비실시간 녹화\" 방식에서는 게임 플레이 프레임마다 영상 프레임을 하나씩 기록하여 장면의 복잡도와 화면에 표시되는 프레임 속도에 상관없이 부드러운 영상을 만듭니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FrameRateHz": {
+      "v": 1,
+      "t": "프레임 속도 {0} Hz",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FrameRateHz_Tip": {
+      "v": 1,
+      "t": "영상의 프레임 속도를 변경합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ConfigureBitrate": {
+      "v": 1,
+      "t": "비트레이트 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ConfigureBitrate_Tip": {
+      "v": 1,
+      "t": "비활성화하면 코덱의 기본값을 사용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_AverageBitrate": {
+      "v": 1,
+      "t": "목표 평균 비트레이트 {0} Mbps",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MaximumBitrateMbps": {
+      "v": 1,
+      "t": "최대 비트레이트 {0} Mbps",
+      "s": 0,
+      "d": ""
+    },
+    "Table_AudioSource": {
+      "v": 1,
+      "t": "오디오 소스",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AudioChannel": {
+      "v": 1,
+      "t": "녹음할 오디오 채널을 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_StorageLocation": {
+      "v": 1,
+      "t": "저장 위치",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Pick": {
+      "v": 1,
+      "t": "영상을 저장할 위치를 지정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Input_AbsolutePathDirectory": {
+      "v": 1,
+      "t": "절대 경로 (디렉터리가 있어야 함)",
+      "s": 0,
+      "d": ""
+    },
+    "Input_AbsolutePath_Tip": {
+      "v": 1,
+      "t": "영상을 저장할 절대 경로를 지정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ValidPath": {
+      "v": 1,
+      "t": "<color=green>유효한 경로</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_InvalidPath": {
+      "v": 1,
+      "t": "<color=red>유효하지 않은 경로</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Subfolder": {
+      "v": 1,
+      "t": "하위 폴더",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Subfolder_Tip": {
+      "v": 1,
+      "t": "영상을 저장할 하위 폴더 이름을 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CurrentlyTargetedDrive": {
+      "v": 1,
+      "t": "현재 저장 대상 드라이브에 {0} MB가 남아 있으며, 현재 위치의 영상 파일이 {1} MB를 차지하고 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TakingUpMb": {
+      "v": 1,
+      "t": "현재 위치의 영상 파일이 {0} MB를 차지하고 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BelowMbDiskSpace": {
+      "v": 1,
+      "t": "디스크 여유 공간이 {0} MB 미만이면 녹화를 중지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BelowMbDiskSpace_Tip": {
+      "v": 1,
+      "t": "디스크 공간이 가득 차지 않도록 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_BrowseRecordedFiles": {
+      "v": 1,
+      "t": "녹화 파일 탐색",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenLatestFile": {
+      "v": 1,
+      "t": "최신 파일 열기",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Triggering": {
+      "v": 1,
+      "t": "캡처 실행",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaximumRecordingLengthInOrder": {
+      "v": 1,
+      "t": "<color=magenta>{0}</color> 키를 눌러 비디오 캡처를 시작하거나 중지합니다. 이 키는 \"키 매핑\" 탭에서 다시 지정할 수 있습니다. 디스크 공간을 절약하기 위해 최대 녹화 시간을 제한할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MaximumRecordingLengthSeconds": {
+      "v": 1,
+      "t": "최대 녹화 시간 {0}초",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MaximumRecordingLengthSeconds_Tip": {
+      "v": 1,
+      "t": "녹화 시간을 변경합니다. 실수로 시작한 녹화가 디스크 공간을 가득 채우는 일을 방지하는 데 유용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Record": {
+      "v": 1,
+      "t": "지금 녹화",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StopNow": {
+      "v": 1,
+      "t": "녹화 중지",
+      "s": 0,
+      "d": ""
+    },
+    "Linux": {
+      "v": 1,
+      "t": "안타깝게도 내장 비디오 캡처 소프트웨어는 리눅스에서 지원되지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RecordWWise": {
+      "v": 1,
+      "t": "Wwise 오디오 녹음",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

@@ -1,0 +1,233 @@
+{
+  "Items": {
+    "Attribute_AvoidReversing": {
+      "v": 1,
+      "t": "Evitar andar em marcha-atrás",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeastWorthwhileDemand": {
+      "v": 1,
+      "t": "Mover-se só a partir de {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MostOfTheTurn": {
+      "v": 1,
+      "t": "Girar com no máximo {0} do comando",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Voltar a andar {0}m além disso",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SidestepWithin": {
+      "v": 1,
+      "t": "Andar direto a um objetivo dentro de {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Sidestepping": {
+      "v": 1,
+      "t": "Passos laterais {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Ficar parado dentro de {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnOnTheSpot": {
+      "v": 1,
+      "t": "Girar no lugar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WalkerMovement": {
+      "v": 1,
+      "t": "Movimento do andante",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance": {
+      "v": 1,
+      "t": "Distância de bloqueio de guinada: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NotSidestepping": {
+      "v": 1,
+      "t": "Sem passos laterais.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SteppingLeft": {
+      "v": 1,
+      "t": "Passo à esquerda {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SteppingRight": {
+      "v": 1,
+      "t": "Passo à direita {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AvoidReversing_tip": {
+      "v": 1,
+      "t": "Dá meia-volta e anda para a frente em vez de andar para trás. Mudar de direção custa ao andante alguns passos sem sair do lugar. Trajetos curtos ainda são feitos em marcha-atrás, veja 'Só dar meia-volta em trajetos acima de'.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeastWorthwhileDemand_tip": {
+      "v": 1,
+      "t": "A menor potência com que o andante se move. Comandos pequenos fazem o andante dar passos curtos e lentos, arrastando os pés. Isto faz com que ele fique parado ou ande direito.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MostOfTheTurn_tip": {
+      "v": 2,
+      "t": "Limita o quanto o andante gira. Curvas fechadas consomem a aderência de que ele precisa para andar, por isso isto reserva uma parte. Só se aplica a andantes que podem dar passos laterais. Os outros giram o máximo que puderem.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Quanto o andante pode afastar-se além da distância de parada antes de voltar a andar. Essa margem impede que as pernas fiquem a subir e a descer enquanto ele tenta acomodar-se.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SidestepWithin_tip": {
+      "v": 1,
+      "t": "Dentro deste ângulo a partir da frente, o andante anda diretamente até ao objetivo. Mais para o lado, ele anda menos e dá mais passos laterais, até que um objetivo a 90° é alcançado só com passos laterais. Não tem efeito em andantes que não podem dar passos laterais.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Sidestepping_tip": {
+      "v": 1,
+      "t": "Se o andante dá passos laterais em direção ao alvo em vez de girar para encará-lo primeiro.\n\n'Quando as ancas permitirem' decide pelas pernas: pernas presas a uma articulação esférica podem dar passos laterais, pernas presas a uma dobradiça não.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "Quão perto do ponto de rota o andante precisa de estar para parar e ficar parado.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnOnTheSpot_tip": {
+      "v": 1,
+      "t": "Se o andante pode girar no lugar. Quando desligado, ele nunca gira e precisa de contornar com passos laterais, então os passos laterais devem estar disponíveis.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnsRoundBeyond": {
+      "v": 1,
+      "t": "Só dar meia-volta em trajetos acima de {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnsRoundBeyond_tip": {
+      "v": 1,
+      "t": "Com 'evitar andar em marcha-atrás' ligado, trajetos mais curtos que isto ainda são feitos em marcha-atrás (ou com passos laterais), porque dar meia-volta e voltar levaria mais tempo. Defina como 0 para sempre dar meia-volta.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WalkerMovement_desc": {
+      "v": 1,
+      "t": "Para andantes. Prefere passos laterais a girar, e anda direito ou fica parado em vez de arrastar os pés.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance_tip": {
+      "v": 1,
+      "t": "Fora de combate e mais longe que isto do ponto de rota, o andante vira-se para o ponto de rota e anda até ele, em vez de andar de lado como um caranguejo o caminho todo.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_FinerThanAStep": {
+      "v": 1,
+      "t": "Um ciclo de passada move este andante {0}m, então ele não consegue parar mais perto do que cerca de {1}m. A distância de parada é menor que isso, então {1}m é usado no seu lugar.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForcedSidestep": {
+      "v": 1,
+      "t": "Os passos laterais estão em 'sempre', mas este veículo não consegue fazer <<deslocamento lateral>>. Pernas presas a uma dobradiça não podem dar passos laterais. Defina os passos laterais como 'quando as ancas permitirem'.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeitherTurnNorStep": {
+      "v": 1,
+      "t": "<<girar no lugar>> e passos laterais estão ambos desligados, então este andante não tem como virar-se para o alvo. Permita um deles.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_Reverse": {
+      "v": 1,
+      "t": "Esta manobra pode pedir <<marcha-atrás>>: ou 'evitar andar em marcha-atrás' está desligado, ou o andante ainda anda em marcha-atrás em trajetos curtos.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStationary": {
+      "v": 1,
+      "t": "<<ficar parado sem bater>> é necessário, pois esta manobra para o andante de vez quando ele chega.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_TurnOnTheSpot": {
+      "v": 1,
+      "t": "Esta manobra gira o andante com as pernas, o que exige <<girar no lugar>>. Sem isto o andante vai girar devagar.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_TurnRateMismatch": {
+      "v": 1,
+      "t": "As pernas deste andante só conseguem girá-lo a cerca de {0}° por segundo, mas os pés estão definidos para pedir até {1}. A IA não vai pedir mais do que as pernas conseguem, mas terá dificuldade para se manter virada para algo próximo e rápido. Passadas mais longas, um ciclo mais rápido, mais <<autoridade de direção>> no controlador de marcha ou uma postura mais estreita vão ajudar.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_DesiredRotation": {
+      "v": 1,
+      "t": "A girar para a rotação que foi pedida",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NotTurning": {
+      "v": 1,
+      "t": "Sem girar no lugar. A contornar com passos.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WaypointYawLock": {
+      "v": 1,
+      "t": "A apontar para o ponto de rota (bloqueio de guinada)",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "A distância à frente até ao ponto de rota é a variável de processo, com ponto de ajuste 0. Um valor de controlo NEGATIVO é um comando para a frente. A propulsão para a frente é reduzida para objetivos ao lado (até 30% a 90°) e recusada quando 'evitar andar em marcha-atrás' se aplica. Depois é elevada ao mínimo de 'mover-se só a partir de', ou reduzida a zero dentro da distância de parada.",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeUsage": {
+      "v": 1,
+      "t": "A distância esquerda/direita até ao ponto de rota é a variável de processo, com ponto de ajuste 0. Um valor de controlo POSITIVO dá passos à direita. Fora de combate, além da distância de bloqueio de guinada, só cancela a deriva lateral. Não é usado se as ancas não permitem passos laterais.",
+      "s": 0,
+      "d": ""
+    },
+    "String_YawUsage": {
+      "v": 1,
+      "t": "O azimute até ao alvo é a variável de processo, com ponto de ajuste 0. Um valor de controlo NEGATIVO gira para a direita. O resultado é limitado por 'girar com no máximo' (a menos que o andante não possa dar passos laterais) e pelo giro mais rápido que as pernas conseguem.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

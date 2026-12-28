@@ -1,0 +1,137 @@
+{
+  "Items": {
+    "Attribute_Plane": {
+      "v": 2,
+      "t": "Airplane 1.0",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Attribute_Plane_desc": {
+      "v": 2,
+      "t": "Controls motion for traditional aircraft.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "String_SettingAFakeSetPoint": {
+      "v": 1,
+      "t": "The roll controller will be used to roll the vehicle to specific angles (as defined above). Setting a fake set point will replace these specific angles",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "String_PlaneIsSufficientlyFlat": {
+      "v": 1,
+      "t": "When the plane is sufficiently flat ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "String_NotRolling": {
+      "v": 1,
+      "t": "When we are not rolling to turn ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Display_YawRightNoseUpInTurn": {
+      "v": 1,
+      "t": "Yaw right to nose up in turn",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Display_YawLeftNoseDownInTurn": {
+      "v": 1,
+      "t": "Yaw left to nose down in turn",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Display_YawLeftNoseUpInTurn": {
+      "v": 1,
+      "t": "Yaw left to nose up in turn",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Display_YawRightNoseDownInTurn": {
+      "v": 1,
+      "t": "Yaw right to nose down in turn",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Display_Roll": {
+      "v": 1,
+      "t": "Roll {0}°, elevating to turn.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Display_RightTurn": {
+      "v": 1,
+      "t": "Rolling to {0}° for right turn",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Display_LeftTurn": {
+      "v": 1,
+      "t": "Rolling to {0}° for left turn",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Display_YawLeft": {
+      "v": 1,
+      "t": "Leveling out to yaw left",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Display_YawRight": {
+      "v": 1,
+      "t": "Leveling out to yaw right",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Display_SteadyFlight": {
+      "v": 1,
+      "t": "Leveling out for steady flight",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Display_Steady": {
+      "v": 1,
+      "t": "Steady the nose during turn",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Display_NoseUp": {
+      "v": 1,
+      "t": "Nose up to hit waypoint",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Display_NoseDown": {
+      "v": 1,
+      "t": "Nose down to hit waypoint",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Attribute_YawingTurnAboveAzimuth": {
+      "v": 1,
+      "t": "Yawing turn above {0}° azimuth. Banking turn above {1}° azimuth",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Attribute_YawingTurnAboveAzimuth_tip": {
+      "v": 1,
+      "t": "When azimuth angle to target is above the lower value we yaw to turn... until we reach the upper value where we do banking turns.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Issue_VehicleHasSitStationary": {
+      "v": 1,
+      "t": "If vehicle has <<sit stationary without crashing>> consider six axis or hover manoeuvres. This manoeuvre will keep you in constant forward motion.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    },
+    "Issue_InConstantForwardMotion": {
+      "v": 1,
+      "t": "If vehicle has <<reverse>> consider six axis or hover manoeuvres. This manoeuvre will keep you in constant forward motion.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\FtdAerialMovement.cs"
+    }
+  },
+  "Language": 1
+}

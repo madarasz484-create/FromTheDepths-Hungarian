@@ -1,0 +1,191 @@
+{
+  "Items": {
+    "Attribute_IdleThrust": {
+      "v": 2,
+      "t": "Leerlaufschub: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance_tip": {
+      "v": 1,
+      "t": "Im Leerlauf kreist es in dieser Entfernung um den letzten Wegpunkt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance": {
+      "v": 2,
+      "t": "Kreisdistanz im Leerlauf: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleThrust_tip": {
+      "v": 1,
+      "t": "Verwendet so viel Schub, wenn nicht im Kampf und nicht auf dem Weg zu einem Wegpunkt.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_InForwardMotionOnly": {
+      "v": 1,
+      "t": "Wenn das Fahrzeug <<rückwärts fahren>> kann, erwäge Sechsachsen- oder Schwebemanöver. Dieses Manöver bewegt dich nur vorwärts.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_OptionalFeatureOfThisAi": {
+      "v": 1,
+      "t": "<<Höhensteuerung>> ist eine nützliche (optionale) Funktion dieser KI.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_BankingTurnsBenefit": {
+      "v": 1,
+      "t": "Rolldrehungen profitieren von einem guten <<Schwebe-PID>>, um die Neigung (mithilfe des Gierreglers) während der Kurve zu steuern",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReliesOnHoverPid": {
+      "v": 1,
+      "t": "{0} stützt sich sowohl auf den <<Schwebe-PID>> als auch auf den Nickregler.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_CannotSitStationary": {
+      "v": 1,
+      "t": "{0} führt zu einem Absturz, wenn du nicht <<stillstehen kannst, ohne abzustürzen>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Unused": {
+      "v": 1,
+      "t": "Ungenutzt",
+      "s": 0,
+      "d": ""
+    },
+    "String_VehicleRolledAbove45Strafing": {
+      "v": 1,
+      "t": "Wenn das Fahrzeug über 45° gerollt ist, wird die Seitwärtsbewegung verwendet, um die gewünschte Höhe zu erreichen, indem die Ausrüstung der Seitwärtsachse gesteuert wird.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurAltitude": {
+      "v": 1,
+      "t": "Sollwert ist unsere Zielhöhe, Regelgröße ist unsere Höhe. Die Stellgröße steuert die Ausrüstung der Schwebeachse. Die Stellgröße wird auch genutzt, um den Neigungssollwert des Gier-Moduls während einer Rolldrehung einzustellen. Im Modus \"Nicken, um die Zielhöhe zu erreichen\" wird die Stellgröße des Schwebereglers (multipliziert mit dem maximalen Neigungswert) als Sollwert in den Neigungsregler gespeist.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurRoll": {
+      "v": 1,
+      "t": "Sollwert ist ein Zielrollwinkel, Regelgröße ist der Rollwinkel. Steuert die Ausrüstung der Rollachse.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Banking": {
+      "v": 2,
+      "t": "Rollen zu {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_BringVehiclePitchControlVariable": {
+      "v": 1,
+      "t": "In einer Rolldrehung wird dieses Modul verwendet, um die Fahrzeugneigung (Regelgröße) auf den gewünschten Sollwert zu bringen. Ansonsten wird es genutzt, um den Gierfehler auf 0 zu bringen.",
+      "s": 0,
+      "d": ""
+    },
+    "String_SetPointIs": {
+      "v": 1,
+      "t": "Sollwert ist der Zielneigungswinkel, Regelgröße ist die aktuelle Neigung. Während einer Rolldrehung ist die Regelgröße der Gierwinkelfehler und der Sollwert ist 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingLeft": {
+      "v": 1,
+      "t": "{0}. Giert links ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingRight": {
+      "v": 1,
+      "t": "{0}. Giert rechts ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Yawing": {
+      "v": 1,
+      "t": "Gieren zum Wegpunkt",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ControlPitch": {
+      "v": 1,
+      "t": "Gieren, um die Neigung zu steuern",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingLeft": {
+      "v": 1,
+      "t": "{0}. Rollt nach links ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingRight": {
+      "v": 1,
+      "t": "{0}. Rollt nach rechts ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AchievingRollDemandOf": {
+      "v": 2,
+      "t": "Rollvorgabe von {0} erreichen",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Roll": {
+      "v": 1,
+      "t": "Rollwinkel 0 beibehalten",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingDown": {
+      "v": 1,
+      "t": "{0}. Nickt nach unten ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingUp": {
+      "v": 1,
+      "t": "{0}. Nickt nach oben ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ReachWaypointAltitude": {
+      "v": 1,
+      "t": "Nicken, um Wegpunkthöhe zu erreichen",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Pitching": {
+      "v": 1,
+      "t": "Nicken, um auf Wegpunkt zu zeigen",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AdjustYaw": {
+      "v": 1,
+      "t": "Nicken, um das Gieren einzustellen",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchDemandOf": {
+      "v": 2,
+      "t": "Nickvorgabe von {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Pitch": {
+      "v": 1,
+      "t": "Nickwinkel 0 beibehalten",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

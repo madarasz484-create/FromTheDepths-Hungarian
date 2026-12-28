@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "Autoriser la sustentation",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "Utilise l'équipement réglé sur l'« axe de sustentation », comme les ballasts de sous-marin ou la portance d'aéroglisseur, pour tenir une profondeur ou une hauteur. Réglez l'altitude voulue dans l'onglet Ajustements.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdealPitch": {
+      "v": 1,
+      "t": "Assiette idéale {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdealPitch_tip": {
+      "v": 1,
+      "t": "Angle de tangage à tenir. Avec « Utiliser les commandes de tangage » activé, l'axe de tangage sert à l'atteindre. Désactivé, le navire réduit les gaz quand son tangage dépasse cet angle.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Reprendre la route {0} m au-delà",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Distance au-delà de la distance de maintien en position sur laquelle le navire peut dériver avant de repartir. Cette marge l'empêche de démarrer et de s'arrêter sans cesse à la limite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Ship": {
+      "v": 1,
+      "t": "Mouvement de navire",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Ship_desc": {
+      "v": 1,
+      "t": "Pour les bâtiments en surface ou sous l'eau. Ralentit à l'approche de son dernier point de passage pour s'y arrêter au lieu de le dépasser.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast": {
+      "v": 1,
+      "t": "Ralentir sur les {0} derniers m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast_tip": {
+      "v": 1,
+      "t": "Distance du dernier point de passage à laquelle le navire commence à ralentir. Sa vitesse visée baisse à mesure qu'il approche et atteint zéro à la distance de maintien en position.\n\nSi votre navire dépasse encore le point, augmentez cette valeur. Les navires rapides ou lourds ont besoin de plus de place. Réglez sur 0 pour aller à pleine puissance jusqu'au bout.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Tenir la position à moins de {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "Distance au dernier point de passage à partir de laquelle le navire est considéré comme arrivé. Le navire vise à être arrêté en arrivant à cette distance : soyez généreux pour les grands navires.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePitchControls": {
+      "v": 1,
+      "t": "Utiliser les commandes de tangage",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePitchControls_tip": {
+      "v": 1,
+      "t": "Utilise l'équipement de l'« axe de tangage », comme les barres de plongée ou les propulseurs, pour tenir l'assiette. Désactivé, l'angle sert seulement à décider quand réduire les gaz.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "Si nous pouvons <<rester immobiles sans nous écraser>>, nous n'avons pas besoin de {0} (c'est un gaspillage de carburant).",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "Le <<contrôle de sustentation>> est nécessaire pour {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReverseHelpsTheRunIn": {
+      "v": 1,
+      "t": "Le ralentissement avant un point de passage freine avec la <<marche arrière>>. Sans elle, le navire ne peut que s'arrêter sur son erre : augmentez donc {0} pour lui laisser plus de place.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SpotIsNeeded": {
+      "v": 1,
+      "t": "Le <<virage sur place>> est nécessaire pour que {0} puisse contrôler le lacet pendant le maintien en position.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Astern": {
+      "v": 1,
+      "t": "Ordre de marche arrière - en arrière toute",
+      "s": 0,
+      "d": ""
+    },
+    "Message_HoldingStation": {
+      "v": 1,
+      "t": "Maintien en position au point de passage",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RunningIn": {
+      "v": 1,
+      "t": "Ralentissement : objectif {0} m/s à {1} m",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Utilisé pendant le ralentissement vers le dernier point de passage et pendant le maintien en position. La consigne est une vitesse en m/s qui tombe à zéro à la distance de maintien en position, la variable de contrôle est notre vitesse avant. Plus loin, les gaz sont réglés directement.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverUsage": {
+      "v": 1,
+      "t": "Utilisé uniquement si « Autoriser la sustentation » est coché. La consigne est l'altitude du point de passage (réglée dans l'onglet Ajustements), la variable de contrôle est notre altitude. Une fausse consigne tient à la place une hauteur fixe au-dessus du niveau de la mer.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 1,
+      "t": "Avec « Utiliser les commandes de tangage » coché, le contrôleur de tangage commande l'axe de réponse en tangage pour tenir l'assiette. Sinon, le tangage décide seulement de combien réduire les gaz.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SettingOff": {
+      "v": 1,
+      "t": "Départ : {0} m à parcourir et pas encore d'erre",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

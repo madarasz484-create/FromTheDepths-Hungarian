@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "Return_ShipStayOnWaterAndShallowLand": {
+      "v": 1,
+      "t": "Das Schiff bleibt auf dem Wasser <<und auf Land bis {0}m Höhe>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_StayOnWater": {
+      "v": 1,
+      "t": "Das Schiff bleibt nur auf Wasser mit einer Tiefe von mehr als {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLandAndShallowWater": {
+      "v": 1,
+      "t": "Das Landfahrzeug kann an Land <<und in Wasser nicht tiefer als {0}m>> fahren.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLand": {
+      "v": 1,
+      "t": "Das Landfahrzeug bleibt auf Land, das mehr als {0}m über dem Wasser liegt.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TurningCircle": {
+      "v": 1,
+      "t": "Das Fahrzeug hat einen Wendekreis von {0}m. Die Wegfindung nutzt eine Gittergröße von {1}m, die einer Schrittgröße auf dem Raster mit voller Auflösung von {2} Elementen entspricht.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConverted": {
+      "v": 1,
+      "t": "<<Wegpunkte werden aufgrund der Oberflächenwegfindung in Ozean-/Geländehöhe umgewandelt>>. Die Höhe von Wegpunkten ist dann <<auf {0}m begrenzt>>. Anschließend werden sie so eingestellt, dass sie <<mindestens {1}m über dem Land>> liegen, und schließlich so eingestellt, dass sie <<{2}m {3} dem Wellenpegel>> liegen.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Above": {
+      "v": 1,
+      "t": "über",
+      "s": 0,
+      "d": ""
+    },
+    "String_Below": {
+      "v": 1,
+      "t": "unter",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimited": {
+      "v": 1,
+      "t": "Die Höhe von Wegpunkten ist <<auf {0}m begrenzt>>. Anschließend werden sie so eingestellt, dass sie <<mindestens {1}m über dem Land>> liegen, und schließlich so eingestellt, dass sie <<{2}m {3} dem Wellenpegel>> liegen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime_tip": {
+      "v": 1,
+      "t": "Die Zeit, die zur Schätzung der zukünftigen Geländehöhe verwendet wird. Wenn dies beispielsweise auf 2 Sekunden eingestellt ist, wird die Geländehöhe unter dem Fahrzeug 2 Sekunden in der Zukunft überprüft und damit die Wegpunkthöhe angepasst, um ein Aufschlagen auf das Gelände zu vermeiden.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime": {
+      "v": 1,
+      "t": "Vorhersagezeit für Geländehöhe {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle_tip": {
+      "v": 3,
+      "t": "Der engste Kreis, in dem dieses Fahrzeug tatsächlich wenden kann. Die Wegfindung plant ihre Routen danach.\n\nEin kleinerer Wert lässt das Fahrzeug nicht schneller wenden. Es bekommt nur Routen mit Kurven, die es nicht schafft, und das zeigt sich meist als Warnung <<außer Kontrolle>>. Wenn ein großes Schiff diese Warnung immer wieder bekommt, erhöhe zuerst diesen Wert. Schiffsbewegung und Landbewegung zeigen den Kreis, in dem das Fahrzeug tatsächlich gewendet hat.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle": {
+      "v": 1,
+      "t": "Wendekreis {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding_tip": {
+      "v": 1,
+      "t": "Segelboote können oft nicht gegen den Wind fahren. Auswahl abwählen, wenn das Fahrzeug stark auf Segel angewiesen ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding": {
+      "v": 1,
+      "t": "Pfadfindung im Gegenwind zulassen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse_tip": {
+      "v": 1,
+      "t": "Auswahl abwählen, wenn das Fahrzeug sich nicht rückwärts bewegen kann.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse": {
+      "v": 1,
+      "t": "Rückwärts zulassen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired_tip": {
+      "v": 1,
+      "t": "Die Höhe des Landes, das befahren werden kann. Wenn dieser Wert auf -2 eingestellt ist, kann die Wegfindung bis 2m Wassertiefe einbeziehen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired": {
+      "v": 1,
+      "t": "{0}m Landhöhe erforderlich",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired_tip": {
+      "v": 1,
+      "t": "Wenn dieser Wert negativ ist, kann das Ufer befahren werden (-2 = Ufer mit einer Höhe von 2 m).",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired": {
+      "v": 1,
+      "t": "{0}m Wassertiefe erforderlich",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max_tip": {
+      "v": 1,
+      "t": "Maximale Höhe über dem Meeresspiegel",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max": {
+      "v": 1,
+      "t": "Max. Höhe {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater_tip": {
+      "v": 2,
+      "t": "Minimum beschränkt, wie tief wir über Wasser gehen können. Negative Werte erlauben Bewegung unter Wasser.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater": {
+      "v": 1,
+      "t": "Mindesthöhe über Wasser {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveLand_tip": {
+      "v": 2,
+      "t": "Minimum beschränkt, wie tief wir über Land gehen können.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveLand": {
+      "v": 1,
+      "t": "Mindesthöhe über Land {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "String_xzAdjustedSea": {
+      "v": 1,
+      "t": "Kollisionsvermeidung (Kurs)",
+      "s": 0,
+      "d": ""
+    },
+    "String_seaSurfacePathfinding": {
+      "v": 1,
+      "t": "Wegfindung auf Meeresoberfläche",
+      "s": 0,
+      "d": ""
+    },
+    "String_colissionAdjusted": {
+      "v": 1,
+      "t": "Kollisionsvermeidung (vertikal)",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedSea": {
+      "v": 1,
+      "t": "Höhenanpassung",
+      "s": 0,
+      "d": ""
+    },
+    "String_xZAdjustedLand": {
+      "v": 1,
+      "t": "Kollisionsvermeidung (Kurs)",
+      "s": 0,
+      "d": ""
+    },
+    "String_landSurfacePathfinding": {
+      "v": 1,
+      "t": "Wegfindung auf Landoberfläche",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAdjustedLand": {
+      "v": 1,
+      "t": "Kollisionsvermeidung (vertikal)",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedLand": {
+      "v": 1,
+      "t": "Höhenanpassung",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAvoidanceXz": {
+      "v": 1,
+      "t": "Kollisionsvermeidung (Kurs)",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin": {
+      "v": 1,
+      "t": "Wegpunkt auf {0}m herangerückt",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin2": {
+      "v": 1,
+      "t": "Wegpunkt auf {0}m herangerückt",
+      "s": 0,
+      "d": ""
+    },
+    "String_caVertical": {
+      "v": 1,
+      "t": "Kollisionsvermeidung (vertikal)",
+      "s": 0,
+      "d": ""
+    },
+    "String_caAltAdj": {
+      "v": 1,
+      "t": "Höhenanpassung",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Vorausschauzeit Höhe {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Kollisionen, die innerhalb dieser Zeit erwartet werden, lösen Ausweichroutinen per Höhenänderung aus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Vorausschauzeit Kurs {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Kollisionen, die innerhalb dieser Zeit erwartet werden, lösen Ausweichroutinen per Kursänderung aus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel": {
+      "v": 1,
+      "t": "Ab mittlerem Meeresspiegel messen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel_tip": {
+      "v": 2,
+      "t": "Die Mindesthöhe über Wasser wird vom mittleren Meeresspiegel aus gemessen statt von den Wellen unter dem Fahrzeug, damit Wellen die Schwebesteuerung im schnellen Tiefflug nicht unruhig machen. Stelle das Minimum hoch genug ein, um über die Wellen zu kommen. Standardmäßig an.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimitedMeanSea": {
+      "v": 1,
+      "t": "Die Höhe von Wegpunkten ist <<auf {0}m begrenzt>>. Anschließend werden sie so eingestellt, dass sie <<mindestens {1}m über dem Land>> liegen, und schließlich so eingestellt, dass sie <<{2}m {3} dem mittleren Meeresspiegel>> liegen.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConvertedMeanSea": {
+      "v": 1,
+      "t": "<<Wegpunkte werden wegen der Oberflächenwegfindung auf Meeres-/Geländehöhe umgerechnet>>. Die Höhe von Wegpunkten ist dann <<auf {0}m begrenzt>>. Anschließend werden sie so eingestellt, dass sie <<mindestens {1}m über dem Land>> liegen, und schließlich so eingestellt, dass sie <<{2}m {3} dem mittleren Meeresspiegel>> liegen.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

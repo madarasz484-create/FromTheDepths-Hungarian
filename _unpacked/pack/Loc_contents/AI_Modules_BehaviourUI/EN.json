@@ -1,0 +1,161 @@
+{
+  "Items": {
+    "String_Target": {
+      "v": 1,
+      "t": " the target",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "String_TargetWillBe": {
+      "v": 1,
+      "t": "where the target will be (unless we are closer than {0}m to the target)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "String_GroundDistance": {
+      "v": 1,
+      "t": "(Based on ground distance)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "String_AttackRunsBegins": {
+      "v": 1,
+      "t": "Attack runs begins when we move further than {0}m away from the enemy{2} or if we have gone {1} seconds without a run. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "String_AttackRunAltitudeActive": {
+      "v": 1,
+      "t": "We conduct the attack run at an altitude of {0}m. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "String_TargetSupportedManoeuvresOnly": {
+      "v": 1,
+      "t": "Below {0}m we control our pitch to look at {1} (supported manoeuvres only). ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "String_AttackRun": {
+      "v": 1,
+      "t": "We abort the attack run if we get below {0}m from the the target{1}. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "String_AttackRunAltitude": {
+      "v": 1,
+      "t": "We abort the attack run if we are below {0}m altitude. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "String_ThisTimerIsUp": {
+      "v": 1,
+      "t": "Below {0}m from the target we start a timer for {1}s. Once this timer is up we abort the run. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "String_NotOn": {
+      "v": 1,
+      "t": "When not on an attack run we flee by flying over the target. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "String_On": {
+      "v": 1,
+      "t": "When not on an attack run we flee by doing a U-turn and flying away from the target. ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "String_AttackRunCAWarning": {
+      "v": 1,
+      "t": " \n <color=red>PLEASE BE AWARE OF COLLISION AVOIDANCE SETTINGS IN THE ADJUSTMENTS TAB</color>",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Bombing run",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "Header_EngagementSettings": {
+      "v": 1,
+      "t": "Engagement settings",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "Header_EngagementSettings_Tip": {
+      "v": 1,
+      "t": "Configure how the AI will engage the enemy",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "DropDown_Flyover": {
+      "v": 1,
+      "t": "Flyover",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "DropDown_Flyover_Tip": {
+      "v": 1,
+      "t": "We disengage by flying over the enemy",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "DropDown_U-turn": {
+      "v": 1,
+      "t": "U-turn",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "DropDown_U-turn_Tip": {
+      "v": 1,
+      "t": "We disengage by turning away from the enemy",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "String_AttackRunAltitudeWarning": {
+      "v": 1,
+      "t": "<color=red>CANNOT COMPLETE ATTACK RUN, ENGAGEMENT ALTITUDE EXCEEDS BREAKOFF DISTANCE.\n ACTIVATE PITCH TO TARGET OR ACTIVATE \"IGNORE ALTITUDE\" TOGGLE</color>",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "Header_ReengagementSettings": {
+      "v": 1,
+      "t": "Reengagment settings",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "Header_PredictionSettings": {
+      "v": 1,
+      "t": "Prediction settings",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "Header_PredictionSettings_Tip": {
+      "v": 1,
+      "t": "Configure the Prediction behaviour of the AI",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "Header_DisengageTimer": {
+      "v": 1,
+      "t": "Disengage timer",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "Header_DisengageTimer_Tip": {
+      "v": 1,
+      "t": "Disengage if we take too long",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    },
+    "Header_ReengagementSettings_Tip": {
+      "v": 1,
+      "t": "Configure how the AI will Reengage the enemy",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\AircraftBehaviourUi.cs"
+    }
+  },
+  "Language": 1
+}

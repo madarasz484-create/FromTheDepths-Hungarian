@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Barlasttank",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Barlasttanken har 2 faktorer: djup och flytkraft. Djupfaktorn går från 0 till 500 och ändrar djupet där missilen flyter. Flytkraftsfaktorn ändrar missilens flytkraft så att den antingen flyter (positivt värde), är neutral (0) eller sjunker (negativt värde). Om båda faktorerna lämnas på 0 får missilen neutral flytkraft, vilket är användbart för att bygga torpeder.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth": {
+      "v": 1,
+      "t": "Flytdjup (0 för att ignorera)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth_Desc": {
+      "v": 1,
+      "t": "Barlasten justerar flytkraften för att hålla missilen på detta djup (åsidosätter ändring av flytkraft)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy": {
+      "v": 1,
+      "t": "Slutlig flytkraft",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy_Desc": {
+      "v": 1,
+      "t": "Torpedens slutliga flytkraft i förhållande till gravitationen. -0,5: halv gravitation, 0: neutral, 0,5: halv gravitation riktad uppåt. En missil utan barlast har 0,1",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

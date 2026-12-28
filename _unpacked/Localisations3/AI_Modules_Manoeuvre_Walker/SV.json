@@ -1,0 +1,233 @@
+{
+  "Items": {
+    "Attribute_AvoidReversing": {
+      "v": 1,
+      "t": "Undvik att backa",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AvoidReversing_tip": {
+      "v": 1,
+      "t": "Vänd och gå framåt i stället för att gå bakåt. Att byta riktning kostar ett gångfordon några steg på stället. Korta förflyttningar sker ändå bakåt, se ”Vänd bara för förflyttningar över”.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeastWorthwhileDemand": {
+      "v": 1,
+      "t": "Rör dig bara vid minst {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeastWorthwhileDemand_tip": {
+      "v": 1,
+      "t": "Den lägsta effekt gångfordonet rör sig med. Små krav får ett gångfordon att ta korta, långsamma steg så att det släpar fötterna. Det här gör att det antingen står still eller går ordentligt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MostOfTheTurn": {
+      "v": 1,
+      "t": "Sväng med högst {0} av kravet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MostOfTheTurn_tip": {
+      "v": 2,
+      "t": "Begränsar hur kraftigt gångfordonet svänger. Kraftiga svängar tar det grepp det behöver för att gå, så det här sparar en del. Gäller bara gångfordon som kan gå i sidled. Övriga svänger så kraftigt de kan.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Gå igen {0}m bortom det",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Hur långt förbi stillastående-avståndet gångfordonet kan driva innan det börjar gå igen. Marginalen hindrar benen från att pumpa upp och ned när det försöker komma till ro.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SidestepWithin": {
+      "v": 1,
+      "t": "Gå rakt mot mål inom {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SidestepWithin_tip": {
+      "v": 1,
+      "t": "Inom den här vinkeln från nosen går gångfordonet rakt mot sitt mål. Längre åt sidan går det mindre framåt och mer i sidled, tills ett mål vid 90° nås enbart med sidsteg. Ingen effekt på gångfordon som inte kan gå i sidled.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Sidestepping": {
+      "v": 1,
+      "t": "Sidsteg {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Sidestepping_tip": {
+      "v": 1,
+      "t": "Om gångfordonet ska ta steg i sidled mot sitt mål i stället för att först vända sig mot det.\n\n”När höfterna tillåter” avgör det utifrån benen: ben som hänger i en kulled kan ta sidsteg, ben som hänger i ett gångjärn kan det inte.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Stå still inom {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "Hur nära sin vägpunkt gångfordonet måste vara innan det stannar och står still.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnOnTheSpot": {
+      "v": 1,
+      "t": "Sväng på stället",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnOnTheSpot_tip": {
+      "v": 1,
+      "t": "Om gångfordonet kan svänga på stället. När det är av svänger det aldrig utan måste ta sidsteg runt i stället, så sidsteg måste vara tillgängligt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnsRoundBeyond": {
+      "v": 1,
+      "t": "Vänd bara för förflyttningar över {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnsRoundBeyond_tip": {
+      "v": 1,
+      "t": "Med ”undvik att backa” på går fordonet ändå bakåt (eller i sidled) på förflyttningar kortare än så här, eftersom det skulle ta längre tid att vända och vända tillbaka. Ställ på 0 för att alltid vända.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WalkerMovement": {
+      "v": 1,
+      "t": "Gångfordonsrörelse",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WalkerMovement_desc": {
+      "v": 1,
+      "t": "För gångfordon. Föredrar sidsteg framför att svänga och går antingen ordentligt eller står still i stället för att släpa fötterna.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance": {
+      "v": 1,
+      "t": "Avstånd för girlås: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance_tip": {
+      "v": 1,
+      "t": "Utanför strid och längre bort än så här från sin vägpunkt vänder gångfordonet sig mot vägpunkten och går dit, i stället för att gå snett i sidled hela vägen.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_FinerThanAStep": {
+      "v": 1,
+      "t": "En gångcykel flyttar det här gångfordonet {0}m, så det kan inte stanna närmare än ungefär {1}m. Stillastående-avståndet är lägre än så, så {1}m används i stället.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForcedSidestep": {
+      "v": 1,
+      "t": "Sidsteg är inställt på ”alltid”, men fordonet kan inte <<förflytta sig i sidled>>. Ben som hänger i ett gångjärn kan inte ta steg åt sidan. Ställ in sidsteg på ”när höfterna tillåter”.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeitherTurnNorStep": {
+      "v": 1,
+      "t": "<<svänga på stället>> och sidsteg är båda av, så gångfordonet har inget sätt att vända sig mot sitt mål. Tillåt ett av dem.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_Reverse": {
+      "v": 1,
+      "t": "Den här manövern kan begära <<backa>>: antingen är ”undvik att backa” av, eller så backar gångfordonet ändå på korta förflyttningar.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStationary": {
+      "v": 1,
+      "t": "<<stå still utan att krascha>> krävs, eftersom den här manövern tvärstannar gångfordonet när det är framme.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_TurnOnTheSpot": {
+      "v": 1,
+      "t": "Den här manövern svänger gångfordonet med benen, vilket kräver <<svänga på stället>>. Utan det svänger gångfordonet långsamt.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_TurnRateMismatch": {
+      "v": 1,
+      "t": "Gångfordonets ben kan bara svänga det med ungefär {0}° per sekund, men fötterna är inställda på att begära upp till {1}. AI:n begär inte mer än benen klarar, men den får svårt att hålla något nära och snabbt framför sig. Längre kliv, en snabbare cykel, mer <<styrförmåga>> på gångartsdrivningen eller en smalare benställning hjälper.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_DesiredRotation": {
+      "v": 1,
+      "t": "Vänder mot den riktning vi fick order om",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NotSidestepping": {
+      "v": 1,
+      "t": "Inga sidsteg.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NotTurning": {
+      "v": 1,
+      "t": "Svänger inte på stället. Tar sidsteg runt i stället.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SteppingLeft": {
+      "v": 1,
+      "t": "Sidsteg vänster {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SteppingRight": {
+      "v": 1,
+      "t": "Sidsteg höger {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WaypointYawLock": {
+      "v": 1,
+      "t": "Pekar mot vägpunkten (girlås)",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Avståndet framåt till vägpunkten är ärvärdet, med börvärdet 0. Ett NEGATIVT styrvärde är ett kommando framåt. Drivningen framåt minskas för mål åt sidan (ned till 30% vid 90°) och nekas när ’undvik att backa’ gäller. Den höjs sedan till minimivärdet för ’bestäm dig för en förflyttning’, eller sänks till noll inom stillastående-avståndet.",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeUsage": {
+      "v": 1,
+      "t": "Avståndet åt vänster/höger till vägpunkten är ärvärdet, med börvärdet 0. Ett POSITIVT styrvärde tar steg åt höger. Utanför strid och bortom girlåsningsavståndet tar det bara bort drift i sidled. Används inte om höfterna inte kan ta steg i sidled.",
+      "s": 0,
+      "d": ""
+    },
+    "String_YawUsage": {
+      "v": 1,
+      "t": "Azimuten till målet är ärvärdet, med börvärdet 0. Ett NEGATIVT styrvärde girar åt höger. Resultatet begränsas av ’sväng med högst’ (om inte gångfordonet saknar steg i sidled) och av den snabbaste sväng benen klarar.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "Permitir vertical",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "Usa el equipo que responde al 'eje vertical', como el lastre de un submarino o la sustentación de un aerodeslizador, para mantener la profundidad o la altura. Ajusta la altitud deseada en la pestaña Ajustes.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdealPitch": {
+      "v": 1,
+      "t": "Ángulo de asiento ideal {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdealPitch_tip": {
+      "v": 1,
+      "t": "El ángulo de cabeceo que se debe mantener. Con 'Usar controles de cabeceo' activado, se usa el eje de cabeceo para alcanzarlo. Desactivado, el barco afloja el acelerador cuando cabecea más allá de este ángulo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Volver a navegar {0}m más allá",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Cuánto puede derivar el barco más allá de la distancia de mantener posición antes de volver a moverse. Este margen evita que arranque y se detenga una y otra vez en el límite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Ship": {
+      "v": 1,
+      "t": "Movimiento de barco",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Ship_desc": {
+      "v": 1,
+      "t": "Para embarcaciones en el agua o bajo ella. Reduce la velocidad al acercarse a su último punto de ruta para detenerse allí en vez de pasarse de largo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast": {
+      "v": 1,
+      "t": "Frenar en los últimos {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Mantener posición a menos de {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "A qué distancia del último punto de ruta se considera que ha llegado. El barco intenta estar detenido cuando llega a esta distancia, así que sé generoso con los barcos grandes.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePitchControls": {
+      "v": 1,
+      "t": "Usar controles de cabeceo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePitchControls_tip": {
+      "v": 1,
+      "t": "Usa el equipo del 'eje de cabeceo', como timones de profundidad o propulsores, para mantener el ángulo de asiento. Desactivado, el ángulo solo decide cuándo aflojar el acelerador.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "Si podemos <<quedarnos inmóviles sin estrellarnos>>, no necesitamos {0} (es un desperdicio de combustible).",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "Se necesita <<control vertical>> para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReverseHelpsTheRunIn": {
+      "v": 1,
+      "t": "Al frenar para un punto de ruta se usa la <<marcha atrás>> para frenar. Sin ella, el barco solo puede detenerse por inercia, así que sube {0} para darle más espacio.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SpotIsNeeded": {
+      "v": 1,
+      "t": "Se necesita <<girar sobre sí mismo>> para que {0} pueda controlar la guiñada mientras mantiene la posición.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Astern": {
+      "v": 1,
+      "t": "Orden de marcha atrás: navegando hacia atrás",
+      "s": 0,
+      "d": ""
+    },
+    "Message_HoldingStation": {
+      "v": 1,
+      "t": "Manteniendo posición en el punto de ruta",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RunningIn": {
+      "v": 1,
+      "t": "Frenando: busco {0}m/s a {1}m",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 1,
+      "t": "Con 'Usar controles de cabeceo' marcado, el controlador de cabeceo mueve el eje de respuesta de cabeceo para mantener el ángulo de asiento. Sin ello, el cabeceo solo decide cuánto reducir el acelerador.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SettingOff": {
+      "v": 1,
+      "t": "Arrancando: faltan {0}m y aún sin arrancada",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast_tip": {
+      "v": 1,
+      "t": "A qué distancia del último punto de ruta empieza a frenar el barco. Su velocidad objetivo baja al acercarse y llega a cero en la distancia de mantener posición.\n\nSi tu barco aún se pasa de largo, aumenta este valor. Los barcos rápidos o pesados necesitan más espacio. Ajústalo a 0 para ir a toda potencia hasta el final.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Se usa al frenar para el último punto de ruta y al mantener posición. La consigna es una velocidad en m/s que baja a cero en la distancia de mantener posición; la variable de control es nuestra velocidad hacia delante. Más lejos, el acelerador se ajusta directamente.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverUsage": {
+      "v": 1,
+      "t": "Solo se usa con 'Permitir vertical' marcado. La consigna es la altitud del punto de ruta (ajustada en la pestaña Ajustes); la variable de control es nuestra altitud. Una consigna ficticia mantiene en su lugar una altura fija sobre el nivel del mar.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Return_Description": {
+      "v": 1,
+      "t": "Ändrar vilken {0} som styrs.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TriggerPulse": {
+      "v": 1,
+      "t": "<color=orange>Utlösarpuls</color>. Allt annat än 0 utlöser valet av den {0} som visas i rullgardinsmenyn. Du behöver inte denna ingång om du använder <<Stegningssignal>> eller <<Valsignal>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_CyclingSignal": {
+      "v": 1,
+      "t": "<color=orange>Stegningssignal</color>. Avrundas till ett heltal och används för att stega till en ny {0}. Värdet 1 väljer alltså nästa {0} i listan och -1 föregående {0} i listan. Om <<Utlösarpuls>> är ansluten sker detta bara när pulsen är > 0. Denna ingång ignoreras om <<Valsignal>> är ansluten.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_SelectionSignal": {
+      "v": 1,
+      "t": "<color=orange>Valsignal</color>. Avrundas till ett heltal och används för att välja en ny {0}. Värdet 1 väljer alltså den första {0} i listan. Ett värde under 1 gör ingenting. Om värdet är 3 men det bara finns 2 av typen {0} börjar den om och väljer den första {0}. Om <<Utlösarpuls>> är ansluten sker detta bara när pulsen är > 0. Denna ingång har företräde framför <<Stegningssignal>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IndexSelect": {
+      "v": 1,
+      "t": "{0}: val av index\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IndexCycle": {
+      "v": 1,
+      "t": "{0}: stegning av index\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IDSelect": {
+      "v": 1,
+      "t": "{0}: val av ID\n{1}\nID: {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Changer": {
+      "v": 1,
+      "t": "{0}: växlare\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_WhatClickingDoes": {
+      "v": 1,
+      "t": "Välj denna {0} när en <<Utlösarpuls>> > 0 tas emot (om ingen annan ingång är ansluten)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_OwnACharacterPackDlc": {
+      "v": 1,
+      "t": "<color=orange>Du måste äga ett DLC med figurpaket för att använda den här funktionen</color>",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

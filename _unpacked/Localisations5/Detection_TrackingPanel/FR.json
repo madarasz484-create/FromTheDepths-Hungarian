@@ -1,0 +1,359 @@
+{
+  "Items": {
+    "Attribute_TrackIndex": {
+      "v": 1,
+      "t": "Indice de suivi {0}",
+      "s": 0,
+      "d": ""
+    },
+    "1_ThinWhiteLineIs": {
+      "v": 1,
+      "t": "La fine ligne blanche représente la vitesse réelle du véhicule et n'est affichée qu'à titre de référence. La ligne cyan plus épaisse est la <b>vitesse filtrée</b>, celle que l'IA utilise pour engager la cible.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MainframeIndex": {
+      "v": 1,
+      "t": "Indice de mainframe {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MainframeIndex_tip": {
+      "v": 1,
+      "t": "Consulter et modifier les données de ce mainframe",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowDetections": {
+      "v": 1,
+      "t": "Afficher {0} détections",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowDetections_tip": {
+      "v": 1,
+      "t": "Nombre maximal de détections à représenter simultanément",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrackIndex_tip": {
+      "v": 1,
+      "t": "Faire défiler les cibles détectées par votre construction",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mainframe": {
+      "v": 1,
+      "t": "Mainframe <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mainframe_Tip": {
+      "v": 1,
+      "t": "Changez de mainframe avec le curseur d'indice de mainframe",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TrackerMode": {
+      "v": 1,
+      "t": "Mode d'assignation des pisteurs :",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TrackerMode_Tip": {
+      "v": 1,
+      "t": "Détermine la façon dont le mainframe répartit les pisteurs. Quel que soit le réglage, un pisteur ne sera assigné qu'aux cibles pour lesquelles il dispose d'une ligne de visée et d'une probabilité de détection non nulle.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_BearingAngularError": {
+      "v": 1,
+      "t": "Erreur angulaire de relèvement [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_BearingAngularError_Tip": {
+      "v": 1,
+      "t": "Les croix représentent l'erreur angulaire, en degrés, entre la direction mesurée vers la cible et sa direction réelle. La ligne cyan est l'erreur angulaire en sortie du filtre de suivi. Des valeurs proches de 0 degré sont évidemment idéales.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError": {
+      "v": 1,
+      "t": "Erreur de position [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError5S": {
+      "v": 1,
+      "t": "Erreur de position dans 5 secondes, d'après la vitesse actuelle de la cible [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError5S_Tip": {
+      "v": 1,
+      "t": "La ligne montre l'erreur, en mètres, du pisteur une fois convertie en estimation de la position de la cible dans 5 secondes. Des valeurs proches de 0 indiquent une bonne précision des mesures et un temps d'estimation de vitesse adapté dans le mainframe.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError_Tip": {
+      "v": 1,
+      "t": "Les croix représentent l'erreur, en mètres, de chaque détection individuelle une fois convertie en position estimée de la cible. La ligne cyan épaisse est l'erreur d'estimation de position filtrée. Des valeurs proches de 0 indiquent une bonne précision du relèvement et de la distance.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetRange": {
+      "v": 1,
+      "t": "Distance de la cible [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetRange_Tip": {
+      "v": 1,
+      "t": "Les croix sont les mesures instantanées réelles de la distance à la cible (de votre centre de masse au sien). La fine ligne blanche est la distance réelle et n'est affichée qu'à titre de référence. La ligne cyan plus épaisse est la <b>distance filtrée</b>, celle que l'IA utilise pour engager la cible.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetSpeed": {
+      "v": 1,
+      "t": "Vitesse de la cible [m/s]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_VelocityVectorAngularError": {
+      "v": 1,
+      "t": "Erreur angulaire du vecteur vitesse [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_VelocityVectorAngularError_Tip": {
+      "v": 1,
+      "t": "La ligne montre l'erreur angulaire, en degrés, entre le vecteur vitesse filtré de la cible et son vecteur vitesse réel. Des valeurs proches de 0 degré sont évidemment idéales.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoMainframe": {
+      "v": 1,
+      "t": "Aucun mainframe",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoTarget": {
+      "v": 1,
+      "t": "Aucune cible. Mainframe {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError": {
+      "v": 1,
+      "t": "Erreur instantanée d'estimation de position : <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError5S": {
+      "v": 1,
+      "t": "Erreur instantanée d'estimation de position à 5 s : <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError5S_Tip": {
+      "v": 1,
+      "t": "Distance entre la position estimée dans 5 s et la position réelle dans 5 s, en supposant que la vitesse de la cible ne change pas",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError_Tip": {
+      "v": 1,
+      "t": "Distance entre la position estimée et la position réelle",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TrackingOf": {
+      "v": 1,
+      "t": "Suivi de {0} par {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ViewMainframeInformation": {
+      "v": 1,
+      "t": "Aucune cible. Il vous faut une cible avant de pouvoir consulter les informations du mainframe.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ErrorIn5s": {
+      "v": 1,
+      "t": "Erreur de position prédite à 5 s",
+      "s": 0,
+      "d": ""
+    },
+    "String_ErrorOfFilteredDirection": {
+      "v": 1,
+      "t": "Erreur de direction filtrée",
+      "s": 0,
+      "d": ""
+    },
+    "String_ErrorOfFilteredPosition": {
+      "v": 1,
+      "t": "Erreur de position filtrée",
+      "s": 0,
+      "d": ""
+    },
+    "String_FilteredRange": {
+      "v": 1,
+      "t": "Distance filtrée",
+      "s": 0,
+      "d": ""
+    },
+    "String_FilteredSpeed": {
+      "v": 1,
+      "t": "Vitesse filtrée",
+      "s": 0,
+      "d": ""
+    },
+    "String_InstrumentsAttached": {
+      "v": 1,
+      "t": "{0}\n{1} instruments reliés à ce mainframe fournissent des détections pour cette cible.",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoTarget": {
+      "v": 1,
+      "t": "Aucune cible",
+      "s": 0,
+      "d": ""
+    },
+    "String_TrueRange": {
+      "v": 1,
+      "t": "Distance réelle",
+      "s": 0,
+      "d": ""
+    },
+    "String_TrueSpeed": {
+      "v": 1,
+      "t": "Vitesse réelle",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MainframeInformation": {
+      "v": 1,
+      "t": "Informations sur la cible et le mainframe",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BearingError": {
+      "v": 1,
+      "t": "Erreur de relèvement",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BearingError_Tip": {
+      "v": 1,
+      "t": "Consultez l'erreur, en degrés, entre le relèvement réel de la cible et celui qui a été détecté. Vous pouvez aussi vérifier comment le filtre de relèvement de votre mainframe améliore la précision.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FuturePositionError": {
+      "v": 1,
+      "t": "Erreur de position future",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FuturePositionError_Tip": {
+      "v": 1,
+      "t": "Consultez l'erreur, en mètres, de votre estimation de position dans 5 secondes. Elle découle de vos estimations de relèvement et de distance, et de leur précision dans le temps.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PositionError": {
+      "v": 1,
+      "t": "Erreur de position",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PositionError_Tip": {
+      "v": 1,
+      "t": "Consultez l'erreur, en mètres, de votre estimation de position. Elle découle de vos estimations de relèvement et de distance.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryTarget": {
+      "v": 1,
+      "t": "Cible principale",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryTarget_Tip": {
+      "v": 1,
+      "t": "Assigne tous les pisteurs à la cible la plus prioritaire qu'ils peuvent voir.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Range": {
+      "v": 1,
+      "t": "Distance",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Range_Tip": {
+      "v": 1,
+      "t": "Consultez la distance renvoyée par les composants de détection. Vous pouvez aussi vérifier comment le filtre de distance de votre mainframe améliore la précision.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Speed": {
+      "v": 1,
+      "t": "Vitesse",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Speed_Tip": {
+      "v": 1,
+      "t": "Consultez la vitesse de la cible telle que calculée par le filtre de vitesse de votre mainframe, et comparez-la à sa vitesse réelle.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TwoPerTarget": {
+      "v": 1,
+      "t": "Deux par cible",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TwoPerTarget_Tip": {
+      "v": 1,
+      "t": "Assigne un pisteur orienté relèvement et un pisteur orienté distance à chaque cible, par ordre de priorité décroissant (en ignorant les cibles qu'aucun pisteur ne voit), et recommence jusqu'à ce que tous les pisteurs soient assignés.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VelocityVectorError": {
+      "v": 1,
+      "t": "Erreur du vecteur vitesse",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VelocityVectorError_Tip": {
+      "v": 1,
+      "t": "Consultez l'erreur angulaire, en degrés, entre la direction de déplacement de la cible donnée par le filtre de vitesse du mainframe et sa direction de déplacement réelle",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_M": {
+      "v": 1,
+      "t": "m",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_M/S": {
+      "v": 1,
+      "t": "m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_S": {
+      "v": 1,
+      "t": "s",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

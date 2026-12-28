@@ -1,0 +1,1607 @@
+{
+  "Items": {
+    "AreaTitle_ShellStatistics": {
+      "v": 2,
+      "t": "炮弹统计信息",
+      "s": 0,
+      "d": ""
+    },
+    "Box_HealthModifier": {
+      "v": 1,
+      "t": "生命值系数{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_InaccuracyModifier": {
+      "v": 1,
+      "t": "误差系数{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_SpeedModifier": {
+      "v": 1,
+      "t": "速度系数{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost_Tip": {
+      "v": 2,
+      "t": "制作此口径炮弹的材料成本",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_Tip": {
+      "v": 2,
+      "t": "炮口速度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity": {
+      "v": 2,
+      "t": "预计炮口速度",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ShellDiameter_Tip": {
+      "v": 1,
+      "t": "炮弹直径影响炮弹数据。使用滑块可以查看所有可能炮弹直径的炮弹数据",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ShellDiameter": {
+      "v": 1,
+      "t": "炮弹直径 [毫米]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SpecialFactor_Tip": {
+      "v": 3,
+      "t": "当高爆弹头位于特殊弹头(聚能装药或碎甲弹头)后面时，其爆炸力会汇入那个弹头。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset": {
+      "v": 2,
+      "t": "破片仰角偏移{0}[度]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeAbove": {
+      "v": 2,
+      "t": "在{0}米高度以上爆炸。",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Invalid": {
+      "v": 2,
+      "t": "此炮弹设计无效。鼻锥必须在前，推进部(推进剂)必须在后，并且它必须至少有一个炮弹组件。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump_Tip": {
+      "v": 1,
+      "t": "碎甲弹头爆炸造成的动能冲击伤害。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP": {
+      "v": 2,
+      "t": "冲击穿甲值 (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_Tip": {
+      "v": 2,
+      "t": "造成的冲击伤害，与炮弹速度成正比。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump": {
+      "v": 2,
+      "t": "预期的冲击伤害",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP": {
+      "v": 2,
+      "t": "预计穿甲值 (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic": {
+      "v": 2,
+      "t": "预计动能伤害",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FirePowerPerIntake_Tip": {
+      "v": 1,
+      "t": "每个充分利用的弹药输入器会增加这么多火力（1火力 = 每秒1个小型导弹弹头的伤害）。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailDraw": {
+      "v": 1,
+      "t": "磁轨炮能量汲取",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellInaccuracy_Tip": {
+      "v": 3,
+      "t": "炮弹部件更改基本精度为此值。\n不包括在炮管段的精度显示内。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellPower_Tip": {
+      "v": 1,
+      "t": "每个炮弹大约会造成相当于这么多小型导弹弹头的伤害。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailDraw_Tip": {
+      "v": 1,
+      "t": "磁轨炮汲取磁轨炮装药单位。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthFor0.3_Tip": {
+      "v": 3,
+      "t": "在应用任何系数之前。\n错误为0.3 * (这个_长度 /炮管_长度)^0.4",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeBelow": {
+      "v": 2,
+      "t": "在{0}米高度以下爆炸。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_TimedFuse": {
+      "v": 2,
+      "t": "定时引信{0}[秒]",
+      "s": 0,
+      "d": ""
+    },
+    "Box_APModifier": {
+      "v": 1,
+      "t": "穿甲系数 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_MaxLength": {
+      "v": 1,
+      "t": "部件最大长度{0}毫米",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ShellHealth": {
+      "v": 1,
+      "t": "炮弹的生命值乘以系数{0}（用于抵御激光反弹药系统）",
+      "s": 0,
+      "d": ""
+    },
+    "Box_SelectOrMove": {
+      "v": 1,
+      "t": "选择一个部件或将鼠标移到该部件上以显示信息",
+      "s": 0,
+      "d": ""
+    },
+    "AreaTitle_PartInfo": {
+      "v": 1,
+      "t": "部件信息",
+      "s": 0,
+      "d": ""
+    },
+    "Label_InvalidDesign": {
+      "v": 1,
+      "t": "无效的设计",
+      "s": 0,
+      "d": ""
+    },
+    "DisplayAttribute_Health": {
+      "v": 4,
+      "t": "炮弹生命值({0}装甲值）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange": {
+      "v": 2,
+      "t": "检测范围",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength": {
+      "v": 3,
+      "t": "{0} (激光强度降低至{1}％）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EMPStrength_Tip": {
+      "v": 1,
+      "t": "电磁脉冲峰值的强度。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_Tip": {
+      "v": 2,
+      "t": "穿甲值，直接与炮弹速度成正比。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_Tip": {
+      "v": 2,
+      "t": "造成的动能伤害与炮弹速度成正比。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailDraw_Tip": {
+      "v": 1,
+      "t": "在不破坏炮弹的情况下可以使用的最大轨道能量，可通过添加磁轨炮推进部来提高。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CoolDown_Tip": {
+      "v": 1,
+      "t": "如果增加推进剂的体积，冷却时间将增加。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime_Tip": {
+      "v": 1,
+      "t": "将炮弹从自动装弹机移动到发射器以及从弹药输入器移到自动装弹机/弹夹的时间",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimeAndRange_Tip": {
+      "v": 1,
+      "t": "在阻力开始影响弹丸并使其减速之前的时间",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize_Tip": {
+      "v": 1,
+      "t": "弹径这么大的话，要容纳下此炮弹所需的弹药架长度。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_lengthForFullBurn_Tip": {
+      "v": 1,
+      "t": "这种炮管长度将使用所有推进剂，并确保炮弹达到最大的炮口速度。公式为6 * 推进剂长度^0.75",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakDamage_Tip": {
+      "v": 1,
+      "t": "触发炮弹时产生的高射爆炸伤害",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Detectability": {
+      "v": 1,
+      "t": "可检测性因数{0}（用于敌方警告系统）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakRadius_Tip": {
+      "v": 1,
+      "t": "触发炮弹时产生的高射爆炸半径",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHERadius_Tip": {
+      "v": 1,
+      "t": "触发炮弹时产生的通用爆炸半径",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHEDamage_Tip": {
+      "v": 1,
+      "t": "触发炮弹时产生的通用爆炸性伤害",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedRecoil_Tip": {
+      "v": 1,
+      "t": "后坐力- 特定的炮管类型对后坐力有调节，磁轨炮会增加后坐力",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SecPenFactor": {
+      "v": 2,
+      "t": "二次HEAT穿透因数{0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragCount_Tip": {
+      "v": 1,
+      "t": "爆炸过程中产生的破片数",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PenFactor": {
+      "v": 1,
+      "t": "穿透因数[-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PropellantAmount_Tip": {
+      "v": 1,
+      "t": "减少推进剂量以减慢炮弹的速度并缩短其长度。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PropellantAmount": {
+      "v": 2,
+      "t": "推进剂数量{0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SpecialFactor": {
+      "v": 2,
+      "t": "高爆特殊因数{0}[-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Color": {
+      "v": 1,
+      "t": "颜色[-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FirstSurface_Tip": {
+      "v": 2,
+      "t": "炮弹将在击中第一个表面后经过此秒数爆炸。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FirstSurface": {
+      "v": 2,
+      "t": "第一表面时间{0} [秒]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_DepthDistance_Tip": {
+      "v": 1,
+      "t": "炮弹爆炸之前达到的穿透深度。如果炮弹在达到此深度之前动能耗尽，将会自动爆炸。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_DepthDistance": {
+      "v": 2,
+      "t": "深度距离{0}[米]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ProxFuseDistance_Tip": {
+      "v": 1,
+      "t": "近炸引信直接从前面检查，非常不可靠。数字设置高了很可能会爆炸。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ProxFuseDistance": {
+      "v": 1,
+      "t": "近炸引信距离[米]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_2_Tip": {
+      "v": 1,
+      "t": "圆锥体的高度偏移。用于向上或向下爆破。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_2": {
+      "v": 1,
+      "t": "高度偏移[度]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_2_Tip": {
+      "v": 1,
+      "t": "破片扩散的半锥角。180会把破片炸成一个完整的球体。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_2": {
+      "v": 1,
+      "t": "锥角[度]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_Tip": {
+      "v": 1,
+      "t": "破片扩散的半锥角。180会把破片炸成一个完整的球体。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle": {
+      "v": 2,
+      "t": "破片锥角{0}[度]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeBelow_Tip": {
+      "v": 1,
+      "t": "炮弹将在此高度以下自动爆炸",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeAbove_Tip": {
+      "v": 1,
+      "t": "炮弹将在此高度以上自动爆炸",
+      "s": 0,
+      "d": ""
+    },
+    "Box_KineticModifier": {
+      "v": 1,
+      "t": "动能伤害系数{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LengthCap": {
+      "v": 1,
+      "t": "弹径大于{0}毫米的炮弹将其{1}的长度限制为{0}毫米",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Color_Tip": {
+      "v": 1,
+      "t": "诱饵弹的颜色。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_AngleTolerance_Tip": {
+      "v": 1,
+      "t": "惯性引信触发之前，炮弹可以偏转的角度。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_AngleTolerance": {
+      "v": 2,
+      "t": "角公差{0}[°]",
+      "s": 0,
+      "d": ""
+    },
+    "AreaTitle_CustomisePart": {
+      "v": 1,
+      "t": "自定义您的<b> {0} </b>",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle_Tip": {
+      "v": 1,
+      "t": "破片散布的角度。这是此炮弹所有弹头的平均值。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_Tip": {
+      "v": 1,
+      "t": "锥体的仰角偏移量。用于向上或向下爆破。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength_Tip": {
+      "v": 2,
+      "t": "在计算强度降低值之前，会先将影响激光的烟雾和护盾的强度总和相加。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_Tip": {
+      "v": 2,
+      "t": "冲击伤害忽略了护甲堆叠加成和撞击角。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragDamage_Tip": {
+      "v": 1,
+      "t": "破片的伤害。破片的锥角越大，伤害就越大。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange_Tip": {
+      "v": 1,
+      "t": "比这距离近的炮弹会被弹药警告器探测到。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction_Tip": {
+      "v": 1,
+      "t": "当前护盾强度的乘积叠加减益效果。",
+      "s": 0,
+      "d": ""
+    },
+    "DisplayAttribute_Health_Desc": {
+      "v": 2,
+      "t": "炮弹在被毁之前可以承受的伤害。它取决于炮弹体积和炮弹内的特定模块。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHSpall_Tip": {
+      "v": 5,
+      "t": "产生的破片造成的总伤害是该值除以穿过的区块装甲总和的平方根。\n产生破片的穿甲值等于黏着榴弹冲击波所穿过的区块装甲厚度的加权平均值，装甲层在三次计数后产生破片。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_TimedFuse_Tip": {
+      "v": 1,
+      "t": "发射后这么多秒，炮弹会自动爆炸",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATFragCount": {
+      "v": 1,
+      "t": "二次破甲弹破片计数{0}（{1}伤害/{2} 穿甲）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATPenMetric": {
+      "v": 2,
+      "t": "二次HEAT穿透指标",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATFragCount": {
+      "v": 2,
+      "t": "{0} ({1}伤害/{2}穿甲值）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATPenMetric": {
+      "v": 2,
+      "t": "HEAT穿透指标",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactor_Desc": {
+      "v": 1,
+      "t": "更改铜的体积（破片数）和穿透深度之间的平衡。将其设置为高允许巨大的穿透深度（可以毁伤甚至击毁某些方块），但产生的崩落少。将其设置为低则意味着穿透深较浅但崩落更多。举个实例， 将其设置为低，100%的排放可在1米装甲后产生大量崩落；而将其设置为高，100%的排放则可在4米装甲后产生少量崩落。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction": {
+      "v": 1,
+      "t": "护盾强度降低到当前值的{0}％",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EMPStrength": {
+      "v": 2,
+      "t": "电磁脉冲强度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle": {
+      "v": 2,
+      "t": "破片锥角",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragDamage": {
+      "v": 3,
+      "t": "每个破片的伤害 ({0}穿甲值 )",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragCount": {
+      "v": 2,
+      "t": "破片计数",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump": {
+      "v": 1,
+      "t": "碎甲弹震击伤害为{0}（{1}穿甲）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHSpall": {
+      "v": 2,
+      "t": "碎甲弹崩落基础伤害",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakRadius": {
+      "v": 4,
+      "t": "反弹药爆炸半径",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakDamage": {
+      "v": 4,
+      "t": "反弹药伤害",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHERadius": {
+      "v": 3,
+      "t": "预计爆炸半径",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHEDamage": {
+      "v": 3,
+      "t": "预计爆炸伤害",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedRecoil": {
+      "v": 2,
+      "t": "预期后坐力",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailDraw": {
+      "v": 2,
+      "t": "最大轨道能量汲取",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CoolDown": {
+      "v": 2,
+      "t": "炮管冷却",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime": {
+      "v": 2,
+      "t": "{0}秒(每个输入器每分钟{1}发 ）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimeAndRange": {
+      "v": 1,
+      "t": "有效时间{0}秒，范围{1}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost": {
+      "v": 3,
+      "t": "{0} (每个输入器{1}/秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Label_Color": {
+      "v": 1,
+      "t": "颜色",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthForFullBurn": {
+      "v": 2,
+      "t": "推进剂完全燃烧所需的炮管长度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthFor0.3": {
+      "v": 2,
+      "t": "达到0.3°基本误差所需的炮管长度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellInaccuracy": {
+      "v": 2,
+      "t": "炮弹误差系数",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellPower": {
+      "v": 2,
+      "t": "炮弹威力",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FirepowerPerIntake": {
+      "v": 2,
+      "t": "每个输入器的火力",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize": {
+      "v": 1,
+      "t": "此{1}毫米的炮弹（除去推进部是{2}毫米）用{0}米的炮弹架",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Width": {
+      "v": 3,
+      "t": "曳光弹宽度系数{0}[-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorB": {
+      "v": 1,
+      "t": "蓝色 [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorG": {
+      "v": 1,
+      "t": "绿色 [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorR": {
+      "v": 1,
+      "t": "红色[-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Width_Tip": {
+      "v": 2,
+      "t": "曳光的宽度，相对于一个标准炮弹",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ShellEditor": {
+      "v": 2,
+      "t": "炮弹编辑器",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Exit_Tip": {
+      "v": 1,
+      "t": "关闭用户界面",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Exit": {
+      "v": 1,
+      "t": "退出",
+      "s": 0,
+      "d": ""
+    },
+    "Button_EditShell_Tip": {
+      "v": 1,
+      "t": "编辑炮弹",
+      "s": 0,
+      "d": ""
+    },
+    "Button_EditShell": {
+      "v": 1,
+      "t": "编辑炮弹",
+      "s": 0,
+      "d": ""
+    },
+    "String_ShellNoseOnly_Tip": {
+      "v": 1,
+      "t": "仅适合炮弹鼻部的模块",
+      "s": 0,
+      "d": ""
+    },
+    "String_ShellNoseOnly": {
+      "v": 1,
+      "t": "仅炮弹鼻部",
+      "s": 0,
+      "d": ""
+    },
+    "String_ShellMiddle_Tip": {
+      "v": 1,
+      "t": "可以放在炮弹中部或后部的模块",
+      "s": 0,
+      "d": ""
+    },
+    "String_ShellMiddle": {
+      "v": 1,
+      "t": "炮弹中部",
+      "s": 0,
+      "d": ""
+    },
+    "String_ShellRearOnly_Tip": {
+      "v": 1,
+      "t": "仅适合炮弹背面的模块",
+      "s": 0,
+      "d": ""
+    },
+    "String_ShellRearOnly": {
+      "v": 1,
+      "t": "仅炮弹后部",
+      "s": 0,
+      "d": ""
+    },
+    "String_AllParts": {
+      "v": 1,
+      "t": "所有部件",
+      "s": 0,
+      "d": ""
+    },
+    "String_Casing": {
+      "v": 1,
+      "t": "推进部",
+      "s": 0,
+      "d": ""
+    },
+    "String_AllParts_Tip": {
+      "v": 1,
+      "t": "显示所有模块",
+      "s": 0,
+      "d": ""
+    },
+    "String_Casing_Tip": {
+      "v": 1,
+      "t": "推进剂位于炮弹最后面的推进部中",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Color": {
+      "v": 1,
+      "t": "颜色",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Apply": {
+      "v": 1,
+      "t": "应用",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SelectTracerColor": {
+      "v": 1,
+      "t": "选择曳光弹颜色",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellLength_Tip": {
+      "v": 1,
+      "t": "仅炮弹(不是推进部)的长度",
+      "s": 0,
+      "d": ""
+    },
+    "Casing_Header": {
+      "v": 1,
+      "t": "推进部",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellAndCasingLength_Name": {
+      "v": 1,
+      "t": "炮弹+推进部长度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellAndCasingLength_Tip": {
+      "v": 1,
+      "t": "炮弹加上推进部的长度",
+      "s": 0,
+      "d": ""
+    },
+    "Shell_Header": {
+      "v": 1,
+      "t": "炮弹",
+      "s": 0,
+      "d": ""
+    },
+    "Table_HESH": {
+      "v": 1,
+      "t": "高爆碎甲弹头",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump_Name": {
+      "v": 1,
+      "t": "碎甲冲击伤害（{0}穿甲值）",
+      "s": 0,
+      "d": ""
+    },
+    "EightMShell": {
+      "v": 1,
+      "t": "{0}毫米(用于8米弹夹)",
+      "s": 0,
+      "d": ""
+    },
+    "SizMShell": {
+      "v": 1,
+      "t": "{0}毫米(用于6米弹夹)",
+      "s": 0,
+      "d": ""
+    },
+    "FourMShell": {
+      "v": 1,
+      "t": "{0}毫米(用于4米弹夹)",
+      "s": 0,
+      "d": ""
+    },
+    "ThreeMShell": {
+      "v": 1,
+      "t": "{0}毫米(用于3米弹夹)",
+      "s": 0,
+      "d": ""
+    },
+    "TwoMShell": {
+      "v": 1,
+      "t": "{0}毫米(用于2米弹夹)",
+      "s": 0,
+      "d": ""
+    },
+    "OneMShell_Tip": {
+      "v": 1,
+      "t": "查看适合1米弹夹的炮弹的统计信息",
+      "s": 0,
+      "d": ""
+    },
+    "OneMShell": {
+      "v": 1,
+      "t": "{0}毫米(用于1米弹夹)",
+      "s": 0,
+      "d": ""
+    },
+    "ApsStatView": {
+      "v": 1,
+      "t": "查看使用此武器口径的炮弹的统计信息",
+      "s": 0,
+      "d": ""
+    },
+    "APS Key": {
+      "v": 1,
+      "t": "查看发射器{0}的统计信息 ({1}毫米)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDownExplanation_Tip": {
+      "v": 1,
+      "t": "使用此下拉列表选择你的一种武器使用的口径，或找到可以完美填满弹夹长度的口径。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDownExplanation": {
+      "v": 1,
+      "t": "口径预设下拉",
+      "s": 0,
+      "d": ""
+    },
+    "SliderPurpose": {
+      "v": 3,
+      "t": "选择使用于数据统计中的口径和轨道充能。不影响加农炮的行为。",
+      "s": 0,
+      "d": ""
+    },
+    "RightClick": {
+      "v": 1,
+      "t": "<color=magenta>右键单击可在此处快速指派<color=orange>“{0}”</color></color>",
+      "s": 0,
+      "d": ""
+    },
+    "TracerColor": {
+      "v": 1,
+      "t": "曳光弹颜色选择器",
+      "s": 0,
+      "d": ""
+    },
+    "Pick color button": {
+      "v": 1,
+      "t": "选择曳光弹颜色",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PriPenFactor": {
+      "v": 1,
+      "t": "主HEAT穿透因数{0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength_Name": {
+      "v": 1,
+      "t": "烟幕强度",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Smoke": {
+      "v": 1,
+      "t": "烟幕",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction_Name": {
+      "v": 1,
+      "t": "护盾强度降低",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Shield": {
+      "v": 1,
+      "t": "护盾破坏",
+      "s": 0,
+      "d": ""
+    },
+    "Table_EMP": {
+      "v": 1,
+      "t": "电磁脉冲（EMP）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATFragCount_Name": {
+      "v": 1,
+      "t": "二次HEAT破片计数",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATFragCount_Name": {
+      "v": 1,
+      "t": "HEAT破片计数",
+      "s": 0,
+      "d": ""
+    },
+    "Table_HEAT": {
+      "v": 1,
+      "t": "高爆防坦克（HEAT）",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Degrees": {
+      "v": 1,
+      "t": "{0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Fragments": {
+      "v": 1,
+      "t": "破片",
+      "s": 0,
+      "d": ""
+    },
+    "Table_High_Explosive": {
+      "v": 1,
+      "t": "高爆（HE）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime_Name": {
+      "v": 1,
+      "t": "再装填时间",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Reload": {
+      "v": 1,
+      "t": "再装填",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Kinetic": {
+      "v": 1,
+      "t": "{0}（系数是x{1}）",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Kinetic": {
+      "v": 1,
+      "t": "动能",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP2": {
+      "v": 1,
+      "t": "{0}（系数是x{1}）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost_Name": {
+      "v": 1,
+      "t": "材料成本",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP2": {
+      "v": 1,
+      "t": "{0}（系数是x{1}）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellLength_Name": {
+      "v": 1,
+      "t": "炮弹长度",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_LengthMm": {
+      "v": 1,
+      "t": "{0} [毫米]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize_Name": {
+      "v": 1,
+      "t": "所需弹夹长度",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Gun": {
+      "v": 1,
+      "t": "枪炮要求",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Firepower": {
+      "v": 1,
+      "t": "火力",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Percent": {
+      "v": 1,
+      "t": "{0}％",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Range_Tip": {
+      "v": 1,
+      "t": "阻力开始影响射弹并减慢其速度之前的飞行距离（基于炮口速度）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Range_Name": {
+      "v": 1,
+      "t": "有效射程（估计）",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Seconds": {
+      "v": 1,
+      "t": "{0} [秒]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Time_Tip": {
+      "v": 1,
+      "t": "阻力将开始影响射弹并减慢其速度之前的时间",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Time_Name": {
+      "v": 1,
+      "t": "有效时间",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_LengthMeter": {
+      "v": 1,
+      "t": "{0} [米]",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Speed_Modifier": {
+      "v": 1,
+      "t": "{0} [米/秒]（系数是x{1}）",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Basics": {
+      "v": 1,
+      "t": "基本",
+      "s": 0,
+      "d": ""
+    },
+    "StatsError": {
+      "v": 1,
+      "t": "有效炮弹被创建时将显示炮弹统计信息。",
+      "s": 0,
+      "d": ""
+    },
+    "EightMShell_Tip": {
+      "v": 1,
+      "t": "查看适合8米弹夹的炮弹的统计信息",
+      "s": 0,
+      "d": ""
+    },
+    "SixMShell_Tip": {
+      "v": 1,
+      "t": "查看适合6米弹夹的炮弹的统计信息",
+      "s": 0,
+      "d": ""
+    },
+    "FourMShell_Tip": {
+      "v": 1,
+      "t": "查看适合4米弹夹的炮弹的统计信息",
+      "s": 0,
+      "d": ""
+    },
+    "ThreeMShell_Tip": {
+      "v": 1,
+      "t": "查看适合3米弹夹的炮弹的统计信息",
+      "s": 0,
+      "d": ""
+    },
+    "TwoMShell_Tip": {
+      "v": 1,
+      "t": "查看适合2米弹夹的炮弹的统计信息",
+      "s": 0,
+      "d": ""
+    },
+    "String_Rear": {
+      "v": 1,
+      "t": "后部",
+      "s": 0,
+      "d": ""
+    },
+    "String_Warhead": {
+      "v": 1,
+      "t": "弹头",
+      "s": 0,
+      "d": ""
+    },
+    "String_Utility": {
+      "v": 1,
+      "t": "功能部件",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fuse": {
+      "v": 1,
+      "t": "引信",
+      "s": 0,
+      "d": ""
+    },
+    "String_Cap": {
+      "v": 1,
+      "t": "被帽",
+      "s": 0,
+      "d": ""
+    },
+    "String_Propellant": {
+      "v": 1,
+      "t": "推进剂",
+      "s": 0,
+      "d": ""
+    },
+    "String_Nose": {
+      "v": 1,
+      "t": "头部",
+      "s": 0,
+      "d": ""
+    },
+    "String_Body": {
+      "v": 1,
+      "t": "弹体",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyLastPart": {
+      "v": 1,
+      "t": "在{1}位置上添加 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP_Tip": {
+      "v": 1,
+      "t": "冲击伤害，乘以穿透装甲的数值",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP": {
+      "v": 1,
+      "t": "预期的TD * AP",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP_Tip": {
+      "v": 1,
+      "t": "动能伤害，乘以穿透装甲值",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP": {
+      "v": 1,
+      "t": "预期的KD * AP",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactorSec_Desc": {
+      "v": 1,
+      "t": "更改铜的体积（破片数）和穿透深度之间的平衡。将其设置为高可获得巨大的穿透深度（可以毁伤甚至击毁某些方块），但产生的崩落少。将其设置为低则意味着穿透深度较浅但崩落更多。举个实例，将其设置为低，可在穿透1米装甲后100%释放大量崩落；而将其设置为高，则可在穿透4米金属装甲后100%释放少量崩落。",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactorShaped_Desc": {
+      "v": 1,
+      "t": "改变铜的体积（破片数量）和穿透深度之间的平衡。把它设置得高一点，就可以有很大的穿透距离，但崩落的量更低。设置得低意味着穿透深度低，但崩落更多。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FixInvalid_Tip": {
+      "v": 1,
+      "t": "将炮弹前面的推进部模块移到炮弹后面，用最常见的弹头替换中间的鼻锥/推进部部件（如果没有发现弹头，则为高爆弹）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FixInvalid": {
+      "v": 1,
+      "t": "修复炮弹",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FillWithLastPart_Tip": {
+      "v": 1,
+      "t": "在每个槽中复制最后放置的模块，直到到达头部位置",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FillWithLastPart": {
+      "v": 1,
+      "t": "用{0}填充至头部",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyLastPart_Tip": {
+      "v": 1,
+      "t": "在最后放置的部件之后再添加一个相同的部件",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Length": {
+      "v": 1,
+      "t": "曳光长度倍率{0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Length_Tip": {
+      "v": 1,
+      "t": "曳光光迹的长度，以标准炮弹为基准",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryIntensity": {
+      "v": 1,
+      "t": "燃烧强度{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryIntensity_Tip": {
+      "v": 1,
+      "t": "炮弹引燃的火焰强度。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryOxidizer": {
+      "v": 1,
+      "t": "燃烧氧化剂{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryOxidizer_Tip": {
+      "v": 1,
+      "t": "炮弹内装填的氧化剂量。",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Fire": {
+      "v": 1,
+      "t": "燃烧",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireFuel": {
+      "v": 1,
+      "t": "燃烧燃料",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireFuel_Tip": {
+      "v": 1,
+      "t": "炮弹携带的燃烧燃料量。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireIntensity": {
+      "v": 1,
+      "t": "燃烧强度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireIntensity_Tip": {
+      "v": 1,
+      "t": "强度越高的火焰燃料消耗越快，对耐火材料造成的伤害也越大。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireOxidizer": {
+      "v": 1,
+      "t": "燃烧氧化剂",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireOxidizer_Tip": {
+      "v": 1,
+      "t": "每单位氧化剂可使1单位燃料在水下燃烧。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange_v2": {
+      "v": 1,
+      "t": "探测距离",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_Tip_v2": {
+      "v": 1,
+      "t": "穿甲值，与炮弹速度成正比。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_v2": {
+      "v": 1,
+      "t": "预期穿甲值（AP）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_Tip_v2": {
+      "v": 1,
+      "t": "造成的动能伤害，与炮弹速度成正比。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_v2": {
+      "v": 1,
+      "t": "预期动能伤害",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_Tip_v2": {
+      "v": 1,
+      "t": "造成的冲击伤害，与炮弹速度成正比",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_v2": {
+      "v": 1,
+      "t": "预期冲击伤害",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_Tip_v2": {
+      "v": 1,
+      "t": "炮口初速",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_v2": {
+      "v": 1,
+      "t": "预期炮口初速",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATPenMetric_v2": {
+      "v": 1,
+      "t": "破甲穿透指标",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailCasingDraw": {
+      "v": 1,
+      "t": "磁轨药筒能量汲取",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailCasingDraw_Tip": {
+      "v": 1,
+      "t": "因磁轨药筒而后坐力仅为{0}%的磁轨能量数值",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed": {
+      "v": 1,
+      "t": "每米穿透损耗",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed2": {
+      "v": 1,
+      "t": "剩余部分的{0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed_Tip": {
+      "v": 2,
+      "t": "炮弹在穿透时，每穿过1米结构方块，就会消耗其剩余动能伤害的这一比例。这部分伤害以炮弹的穿甲值向侧面造成冲击伤害，并从其动能预算中扣除。这可防止穿甲值过剩的炮弹干净利落地贯穿整个载具。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATPenMetric_v2": {
+      "v": 1,
+      "t": "次级破甲穿透指标",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_Tip_v2": {
+      "v": 1,
+      "t": "冲击伤害无视装甲叠加加成和撞击角度。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_v2": {
+      "v": 1,
+      "t": "冲击穿甲值（AP）",
+      "s": 0,
+      "d": ""
+    },
+    "Box_FinInaccuracy": {
+      "v": 1,
+      "t": "误差系数随弹体中尾翼所占比例的增加而降低，且收益递减：五分之一弹体为尾翼时为{0}，一半时为{1}，全部为尾翼时为{2}。最先装上的尾翼最有价值。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailChargeCapacity": {
+      "v": 1,
+      "t": "磁轨充能容量{0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailChargeCapacity_Tip": {
+      "v": 1,
+      "t": "调整磁轨充能容量。会降低最大磁轨能量汲取和药筒长度。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyShell": {
+      "v": 1,
+      "t": "复制炮弹",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyShell_Tip": {
+      "v": 1,
+      "t": "复制此炮弹设计，以便粘贴到任意载具的内置炮弹中",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell": {
+      "v": 1,
+      "t": "粘贴炮弹",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell_Tip": {
+      "v": 1,
+      "t": "用已复制的炮弹<<{0}>>替换此炮弹设计",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell_TipEmpty": {
+      "v": 1,
+      "t": "请先复制一个炮弹",
+      "s": 0,
+      "d": ""
+    },
+    "Box_PayloadModifier": {
+      "v": 1,
+      "t": "有效载荷伤害系数{0}（高爆、破片、防空弹、电磁脉冲、燃烧、聚能装药和碎甲）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold": {
+      "v": 1,
+      "t": "每{0}秒一发炮弹",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold_Name": {
+      "v": 1,
+      "t": "保持烟幕满强度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold_Tip": {
+      "v": 1,
+      "t": "如果这种炮弹以此频率落入同一片烟幕，每一发都会把烟幕重新补满。一片烟幕最多可达{0}，并会在两发炮弹之间逐渐消散。",
+      "s": 0,
+      "d": ""
+    },
+    "Box_FinInaccuracy2": {
+      "v": 2,
+      "t": "误差系数随弹体中尾翼所占比例的增加而降低，且收益递减：五分之一弹体为尾翼时为{0}，一半时为{1}，全部为尾翼时为{2}。弹体指除头部和推进部以外的所有模块。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

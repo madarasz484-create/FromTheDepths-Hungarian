@@ -1,0 +1,185 @@
+{
+  "Items": {
+    "TechInfo_ClampToGroun": {
+      "v": 1,
+      "t": "Pode se fixar ao terreno",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_SimpleWalker/Crawler": {
+      "v": 1,
+      "t": "Útil para criar um andante / rastejador simples.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Pé de fixação",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Disabled": {
+      "v": 1,
+      "t": "<!Desativado!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Clamped": {
+      "v": 1,
+      "t": "<<Fixado>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ReadyToClamp": {
+      "v": 1,
+      "t": "Pronto para fixar",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_ForwardNull": {
+      "v": 1,
+      "t": "Não corrige o movimento do pé para a frente",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_BackwardNull": {
+      "v": 1,
+      "t": "Não corrige o movimento do pé para trás",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_YawNull": {
+      "v": 1,
+      "t": "Não aplica torque de guinada",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_PitchNull": {
+      "v": 1,
+      "t": "Não aplica torque de arfagem",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Unweighted": {
+      "v": 1,
+      "t": "Sem carga, então não empurra",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_PointsHolding": {
+      "v": 1,
+      "t": "Fixado em {0} de {1} pontos",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_OnlyOneclamped": {
+      "v": 2,
+      "t": "Só um pé de fixação sem sincronização pode estar fixado por vez. Pés sincronizados com um ciclo de caminhada fixam-se juntos, pelo que um andante pode apoiar-se em vários ao mesmo tempo",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Um pé de andante que pode fixar-se ao terreno",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToInteract": {
+      "v": 1,
+      "t": "Prima <<Q>> para interagir com o pé e alterar algumas definições.",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_6Axis": {
+      "v": 1,
+      "t": "Permite controlar rolamento, arfagem e guinada quando fixado",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Forward": {
+      "v": 1,
+      "t": "A corrigir {0}% do movimento do pé para a frente",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Backward": {
+      "v": 1,
+      "t": "A corrigir {0}% do movimento do pé para trás",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Right": {
+      "v": 1,
+      "t": "A corrigir {0}% do movimento do pé em deslocamento lateral à direita",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_RightNull": {
+      "v": 1,
+      "t": "Não corrige o movimento do pé em deslocamento lateral à direita",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Left": {
+      "v": 1,
+      "t": "A corrigir {0}% do movimento do pé em deslocamento lateral à esquerda",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_LeftNull": {
+      "v": 1,
+      "t": "Não corrige o movimento do pé em deslocamento lateral à esquerda",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Yaw": {
+      "v": 1,
+      "t": "A aplicar {0}% do torque de guinada",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Pitch": {
+      "v": 1,
+      "t": "A aplicar {0}% do torque de arfagem",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Roll": {
+      "v": 1,
+      "t": "A aplicar {0}% do torque de rolamento",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_RollNull": {
+      "v": 1,
+      "t": "Não aplica torque de rolamento",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Bearing": {
+      "v": 1,
+      "t": "A sustentar {0}kN",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Slipping": {
+      "v": 1,
+      "t": "A sustentar {0}kN e a escorregar: aumente a aderência ou exija menos dele",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_FootWithNoHip": {
+      "v": 1,
+      "t": "Este pé está na perna '{0}', mas nenhuma anca tem esse nome de perna, então o pé não sabe quando se apoiar. Verifique se o nome da perna é exatamente igual ao da anca.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_FootWithNoLeg": {
+      "v": 2,
+      "t": "Este pé segue um ciclo de caminhada, mas não tem nome de perna, por isso apoia-se e levanta-se juntamente com todos os outros pés e o andante não consegue dar passos. Prima <<Q>> no pé e escreva o nome da perna da anca em 'nome da perna'. Dar nome à anca não basta.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

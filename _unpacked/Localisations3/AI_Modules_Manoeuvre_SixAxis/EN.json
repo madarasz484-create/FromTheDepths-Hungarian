@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Attribute_SixAxis": {
+      "v": 1,
+      "t": "Six axis",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\ManoeuvreSixAxis.cs"
+    },
+    "Attribute_SixAxis_desc": {
+      "v": 1,
+      "t": "A six axis controller for controlling roll, pitch, yaw, hover, strafe and forwards axes.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\ManoeuvreSixAxis.cs"
+    },
+    "Attribute_LookAhead": {
+      "v": 1,
+      "t": "Look ahead {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\ManoeuvreSixAxis.cs"
+    },
+    "Attribute_LookAhead_tip": {
+      "v": 1,
+      "t": "Yaw and pitch can either be controlled by looking in the direction we have been told to look, or in the direction we have been told to move. The higher this value the more we will look in the direction we have been told to look.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\ManoeuvreSixAxis.cs"
+    },
+    "String_Forward/BackwardControllerIsUsed": {
+      "v": 1,
+      "t": "The forward/backward controller is used to move us so that we are on our waypoint. A fake set point of 10 would aim us 10 meters past the waypoint. A constant output from the 'none' controller would provide a constant value for the forward/backward response axis",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\ManoeuvreSixAxis.cs"
+    },
+    "String_ProvideAConstantValue": {
+      "v": 1,
+      "t": "The strafe controller is used to move us so that we are on our waypoint. A fake set point of 10 would aim us 10 meters to the right of the waypoint. A constant output from the 'none' controller would provide a constant value for the strafe response axis",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\ManoeuvreSixAxis.cs"
+    },
+    "Message_ALookAheadDistanceOf": {
+      "v": 1,
+      "t": "Using a look ahead distance of {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\ManoeuvreSixAxis.cs"
+    },
+    "Issue_ReachOurWaypoint": {
+      "v": 1,
+      "t": "{0} without <<strafing>> makes it difficult to reach our waypoint as we will not be pointing at it",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\ManoeuvreSixAxis.cs"
+    },
+    "Issue_ReverseOrders": {
+      "v": 1,
+      "t": "Vehicle should be able to <<reverse>> as reverse orders will be given",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\ManoeuvreSixAxis.cs"
+    },
+    "Issue_NegativePropulsionOrders": {
+      "v": 1,
+      "t": "Vehicle should be able to <<sit stationary without crashing>> as zero/negative propulsion orders will be given.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\ManoeuvreSixAxis.cs"
+    }
+  },
+  "Language": 1
+}

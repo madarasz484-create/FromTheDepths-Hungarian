@@ -1,0 +1,227 @@
+{
+  "Items": {
+    "Attribute_FriendlyVehicle": {
+      "v": 1,
+      "t": "友方载具（按距离）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FriendlyVehicle_tip": {
+      "v": 1,
+      "t": "你队伍中某辆友方载具的信息，按距离排序。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SelectionMode": {
+      "v": 1,
+      "t": "选择模式",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SelectionMode_tip": {
+      "v": 1,
+      "t": "如何选择要获取哪辆友方载具的信息",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleIndex": {
+      "v": 1,
+      "t": "载具索引：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleIndex_tip": {
+      "v": 1,
+      "t": "使用索引模式时选择哪辆友方载具（0 = 按距离第一辆，1 = 按距离第二辆，以此类推）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter": {
+      "v": 1,
+      "t": "名称筛选",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter_tip": {
+      "v": 1,
+      "t": "按蓝图名称筛选友军载具（使用“~”或“!”反向筛选）",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "输出你队伍中一辆友军载具的信息。载具按距离排序（动态排序）。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_FriendlyVehicle": {
+      "v": 1,
+      "t": "友军（距离）\n{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_VehicleIndexInput": {
+      "v": 1,
+      "t": "按距离排序列表中的载具索引输入（0 = 最近，1 = 第二近，以此类推；连接后自动切换为索引模式）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly": {
+      "v": 1,
+      "t": "是否有友军载具（0/1）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance": {
+      "v": 1,
+      "t": "到友军的距离（米）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude": {
+      "v": 1,
+      "t": "友军高度（米）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed": {
+      "v": 1,
+      "t": "友军速度（米/秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position": {
+      "v": 1,
+      "t": "友军位置（Vector3）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity": {
+      "v": 1,
+      "t": "友军速度矢量（Vector3）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing": {
+      "v": 1,
+      "t": "到友军的方位角（度）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID": {
+      "v": 1,
+      "t": "友军载具唯一ID",
+      "s": 0,
+      "d": ""
+    },
+    "Return_BlueprintName": {
+      "v": 1,
+      "t": "友军蓝图名称（文本）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoFriendly": {
+      "v": 1,
+      "t": "无友军：不适用",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter": {
+      "v": 1,
+      "t": "载具名称筛选",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter_Tip": {
+      "v": 1,
+      "t": "按蓝图名称筛选（部分匹配）。使用“~”或“!”排除。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Nearest": {
+      "v": 1,
+      "t": "最近",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Nearest_Tip": {
+      "v": 1,
+      "t": "选择最近的友军载具",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Index": {
+      "v": 1,
+      "t": "索引",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Index_Tip": {
+      "v": 1,
+      "t": "按索引选择友军载具（0、1、2……）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly2": {
+      "v": 1,
+      "t": "有友军：是",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance2": {
+      "v": 1,
+      "t": "距离：{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude2": {
+      "v": 1,
+      "t": "高度：{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed2": {
+      "v": 1,
+      "t": "速度：{0}米/秒",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position2": {
+      "v": 1,
+      "t": "位置：({0:F0}, {1:F0}, {2:F0})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity2": {
+      "v": 1,
+      "t": "速度矢量：({0:F1}, {1:F1}, {2:F1})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing2": {
+      "v": 1,
+      "t": "方位：{0:F1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID2": {
+      "v": 1,
+      "t": "唯一ID：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Blueprint2": {
+      "v": 1,
+      "t": "蓝图：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Select_Tip": {
+      "v": 1,
+      "t": "选择{0}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

@@ -1,0 +1,305 @@
+{
+  "Items": {
+    "Attribute_AlwaysRun": {
+      "v": 1,
+      "t": "Kör alltid",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AlwaysRun_tip": {
+      "v": 1,
+      "t": "Kör cykeln i full fart och struntar i gaspådraget. För att kontrollera gången innan du kör.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChannelName": {
+      "v": 1,
+      "t": "Kanalnamn",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChannelName_tip": {
+      "v": 1,
+      "t": "Namnet på den här gångcykeln. Leder och fötter med samma namn följer den.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DeadZone": {
+      "v": 1,
+      "t": "Dödzon {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DeadZone_tip": {
+      "v": 1,
+      "t": "Insignal som krävs innan benen rör sig. Hindrar trippande när spaken är nästan centrerad.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FullStrideAt": {
+      "v": 1,
+      "t": "Fullt steg vid {0} av toppfarten",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FullStrideAt_tip": {
+      "v": 2,
+      "t": "Andel av toppfarten där gångfordonet når fullt steg och full stegtakt. Lågt når dit nästan direkt, högt tar längre tid. Noll stänger av växlingen. Grafen visar var gångfordonet är på kurvan.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Grepp på alla fötter {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "Kraft längs marken per newton nedåtkraft, ungefär hur många g gångfordonet som mest kan accelerera med. Inställningsknappen kopierar den till alla gripfötter. Höj den om fötterna slirar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoldRideHeight": {
+      "v": 1,
+      "t": "Håll en markfrigång",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoldRideHeight_tip": {
+      "v": 2,
+      "t": "Ben på den här kanalen håller gångfordonet på markfrigången. Varje bens flik Gångart anger hur mycket det hjälper till.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegCount": {
+      "v": 1,
+      "t": "Ben {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegCount_tip": {
+      "v": 2,
+      "t": "Hur många ben gångfordonet har. Fylls i av inställningsknappen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LongestStride": {
+      "v": 1,
+      "t": "Längsta steg {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LongestStride_tip": {
+      "v": 2,
+      "t": "Andel av det uppmätta steget som tas i fart. Ett är benets fulla räckvidd. Sänk den om gångfordonet snubblar på sig självt i fart.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pattern": {
+      "v": 1,
+      "t": "Benmönster",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pattern_tip": {
+      "v": 1,
+      "t": "Hur benen fördelas över cykeln. Tillämpas av ”Ställ in hela maskinen för att gå”. Manuell lämnar inskrivna faser orörda.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerBudget": {
+      "v": 1,
+      "t": "Effekt för gång {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerBudget_tip": {
+      "v": 1,
+      "t": "Högsta effekt per sekund som alla ben tillsammans får dra. Fördelas efter behov; när den inte räcker saktar alla ben in samtidigt. Noll betyder ingen gräns.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RideHeight": {
+      "v": 1,
+      "t": "Markfrigång {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RideHeight_tip": {
+      "v": 1,
+      "t": "Tyngdpunktens höjd över marken. Högre klarar ojämn mark; lägre är stabilare.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShortestStride": {
+      "v": 1,
+      "t": "Kortaste steg {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShortestStride_tip": {
+      "v": 2,
+      "t": "Andel av steget som tas från stillastående. Följer verklig hastighet, inte gaspådrag, så ett gångfordon som fastnat mot en vägg håller stegen korta. Sätt lika med Längsta steg för att stänga av detta.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowestCadence": {
+      "v": 1,
+      "t": "Lägsta stegtakt {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowestCadence_tip": {
+      "v": 1,
+      "t": "Andel av full cykeltakt som används från stillastående. Multipliceras med Kortaste steg, så båda låga ger en långsam start. Sväng på stället växlas inte. Sätt till ett för att bara växla steget.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Speed": {
+      "v": 1,
+      "t": "Full fart {0} cykler/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Speed_tip": {
+      "v": 2,
+      "t": "Gångcykler per sekund vid fullt gaspådrag. Varje ben tar ett steg per cykel, så stora långsamma gångfordon vill ha ett lågt tal.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandFraction": {
+      "v": 1,
+      "t": "Stå på {0} av benets räckvidd",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandFraction_tip": {
+      "v": 2,
+      "t": "Ståhöjd som andel av benets räckvidd. Nära full räckvidd lämnar inget utrymme att kliva, så gångfordonet skakar vid hög stegtakt. Börja kring 0,75. Noll behåller den byggda höjden.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StrideRamp": {
+      "v": 1,
+      "t": "Steget växer med gaspådrag {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StrideRamp_tip": {
+      "v": 1,
+      "t": "Hur mycket kortare stegen är vid lågt gaspådrag. Noll behåller fullt steg i alla hastigheter; ett kliver knappt förrän den körs. Hastighet är steg gånger stegtakt, så detta gör lågt gaspådrag mycket långsammare.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnAuthority": {
+      "v": 1,
+      "t": "Styr med benen {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnAuthority_tip": {
+      "v": 1,
+      "t": "Stegstorlek vid sväng: ena sidan kliver framåt, den andra bakåt, så en ren sväng sker på stället. Lågt ger många små steg och en långsam sväng; högt ger färre långa steg och en snabb. Noll stänger av styrning med benen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke": {
+      "v": 1,
+      "t": "Höftrörelse",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke_tip": {
+      "v": 1,
+      "t": "Hur höfter med fötterna ut åt sidan flyttar foten framåt och bakåt. Tillämpas av ”Ställ in hela maskinen för att gå”.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAcross": {
+      "v": 1,
+      "t": "Avstånd mellan sidorna {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAcross_tip": {
+      "v": 1,
+      "t": "Hur långt isär de två sidorna kliver. 0,5 gör dem motsatta, som insekter och enkelfotingar går. 0 håller ihop varje par, som dubbelfotingar går.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAlongASide": {
+      "v": 1,
+      "t": "Avstånd längs en sida {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAlongASide_tip": {
+      "v": 1,
+      "t": "Hur långt efter sin granne varje ben kliver, som andel av cykeln. 0,5 är en insekts trebensstöd, 0,33 dess fyrbensstöd, små värden en långsam våg.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveRunsForwards": {
+      "v": 1,
+      "t": "Vågen går bakifrån och framåt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveRunsForwards_tip": {
+      "v": 1,
+      "t": "På: varje sida kliver från bakbenet och framåt, som insekter och dubbelfotingar gör. Av: framifrån och bakåt, som enkelfotingar gör.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandTallWhenStopped": {
+      "v": 1,
+      "t": "Stå rak vid stillastående",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandTallWhenStopped_tip": {
+      "v": 1,
+      "t": "Rätar ut benen när gångfordonet stannar. De böjs igen när det börjar gå.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandLowWhenStopped": {
+      "v": 1,
+      "t": "Stå lågt vid stillastående",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandLowWhenStopped_tip": {
+      "v": 1,
+      "t": "Böjer benen för att sänka gångfordonet när det stannar. De rätas ut igen när det börjar gå. Tryck på inställningsknappen efter att du slagit på detta så att lederna kan böjas tillräckligt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PauseOnEachStep": {
+      "v": 1,
+      "t": "Paus vid varje steg {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PauseOnEachStep_tip": {
+      "v": 1,
+      "t": "För en tung gång: varje fot sätts mjukt ned, gångfordonet vilar på den och skjuter sedan ifrån. Noll är en jämn gång. Fötterna behöver grepp för att stoppa gångfordonet vid varje steg; utan tillräckligt slirar de. Ingen paus vid steg i sidled.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_On": {
+      "v": 1,
+      "t": "Gångartsgenerator på",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_On_tip": {
+      "v": 1,
+      "t": "Stäng av för att stoppa benen och stå still, vad reglagen än begär. Ett kopplingsdäck kan slå av och på detta.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

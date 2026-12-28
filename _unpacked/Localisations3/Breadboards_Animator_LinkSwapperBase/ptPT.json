@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Return_Description": {
+      "v": 1,
+      "t": "Altera qual {0} está a ser controlado.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IndexSelect": {
+      "v": 1,
+      "t": "Seleção por índice de {0}\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IndexCycle": {
+      "v": 1,
+      "t": "Ciclo por índice de {0}\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IDSelect": {
+      "v": 1,
+      "t": "Seleção por ID de {0}\n{1}\nId: {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Changer": {
+      "v": 1,
+      "t": "Trocador de {0}\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TriggerPulse": {
+      "v": 1,
+      "t": "<color=orange>Pulso de acionamento</color>. Qualquer valor diferente de 0 aciona a seleção de {0} indicado no menu suspenso. Não precisa desta entrada se usar o <<Sinal de ciclo>> ou o <<Sinal de seleção>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_CyclingSignal": {
+      "v": 1,
+      "t": "<color=orange>Sinal de ciclo</color>. Arredondado para um inteiro e usado para passar a outro {0}. Ou seja, um valor de 1 escolhe o próximo {0} da lista e -1 o {0} anterior da lista. Se o <<Pulso de acionamento>> estiver conectado, isto só acontece quando o pulso for > 0. Esta entrada é ignorada se o <<Sinal de seleção>> estiver conectado.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_SelectionSignal": {
+      "v": 1,
+      "t": "<color=orange>Sinal de seleção</color>. Arredondado para um inteiro e usado para escolher um novo {0}. Ou seja, um valor de 1 escolhe o primeiro {0} da lista. Um valor abaixo de 1 não faz nada. Se o valor for 3 mas houver apenas 2 do tipo {0}, volta ao início e escolhe o primeiro {0}. Se o <<Pulso de acionamento>> estiver conectado, isto só acontece quando o pulso for > 0. Esta entrada substitui o <<Sinal de ciclo>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WhatClickingDoes": {
+      "v": 1,
+      "t": "Selecionar este {0} ao receber um <<Pulso de acionamento>> > 0 (se nenhuma outra entrada estiver ligada)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_OwnACharacterPackDlc": {
+      "v": 1,
+      "t": "<color=orange>Precisa de possuir uma DLC de pacote de personagens para usar este recurso</color>",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

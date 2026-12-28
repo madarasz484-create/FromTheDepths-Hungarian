@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Attribute_SixAxis": {
+      "v": 1,
+      "t": "Sex axlar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SixAxis_desc": {
+      "v": 1,
+      "t": "En sexaxlad regulator som styr axlarna för roll, tippning, girning, svävning, sidled och framåt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LookAhead": {
+      "v": 1,
+      "t": "Framförhållning {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LookAhead_tip": {
+      "v": 1,
+      "t": "Girning och tippning kan styras antingen genom att titta i den riktning vi har fått order att titta, eller i den riktning vi har fått order att röra oss. Ju högre värde, desto mer tittar vi i den riktning vi har fått order att titta.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Forward/BackwardControllerIsUsed": {
+      "v": 1,
+      "t": "Regulatorn för framåt/bakåt används för att flytta oss så att vi hamnar på vägpunkten. Ett falskt börvärde på 10 riktar oss 10 meter förbi vägpunkten. En konstant utgång från regulatorn ”ingen” ger ett konstant värde för axeln framåt/bakåt",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProvideAConstantValue": {
+      "v": 1,
+      "t": "Sidledsregulatorn används för att flytta oss så att vi hamnar på vägpunkten. Ett falskt börvärde på 10 riktar oss 10 meter till höger om vägpunkten. En konstant utgång från regulatorn ”ingen” ger ett konstant värde för sidledsaxeln",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ALookAheadDistanceOf": {
+      "v": 1,
+      "t": "Använder ett framförhållningsavstånd på {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReachOurWaypoint": {
+      "v": 1,
+      "t": "{0} utan <<förflyttning i sidled>> gör det svårt att nå vägpunkten, eftersom vi inte pekar mot den",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReverseOrders": {
+      "v": 1,
+      "t": "Fordonet bör kunna <<backa>>, eftersom order om att backa kommer att ges",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NegativePropulsionOrders": {
+      "v": 1,
+      "t": "Fordonet bör kunna <<stå still utan att krascha>>, eftersom order om noll eller negativ framdrivning kommer att ges.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

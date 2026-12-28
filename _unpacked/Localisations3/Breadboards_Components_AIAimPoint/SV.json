@@ -1,0 +1,95 @@
+{
+  "Items": {
+    "Attribute_AIBehaviourInput": {
+      "v": 1,
+      "t": "AI-beteendeingång",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AIBehaviourInput_tip": {
+      "v": 1,
+      "t": "Skickar styrpunktsinformation till AI-moduler av typen kopplingsdäcksbeteendelänk",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Filter": {
+      "v": 1,
+      "t": "Filtertext",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Skickar styrpunktsinformation till AI-beteenden av typen kopplingsdäcksbeteendelänk",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AimPointInput": {
+      "v": 1,
+      "t": "Siktpunkten som skickas till gränssnittet (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ImpliedDistanceInput": {
+      "v": 1,
+      "t": "Färdens totala sträcka (float)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookAtInputOffset": {
+      "v": 2,
+      "t": "[Valfri] Hur mycket farkostens rotation ska förskjutas relativt punkten den tittar mot, användbart för bredsida. Vektorer tolkas som eulervinklar för tippning/girning/roll (Quaternion/Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PriorityInput": {
+      "v": 1,
+      "t": "[Valfri] Denna moduls prioritet, som avgör vilken modul som förser AI:n med data. Lägre värde ger högre prioritet.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Displayed": {
+      "v": 2,
+      "t": "Filter: {0}\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Input_FilterString": {
+      "v": 1,
+      "t": "Filtertext",
+      "s": 0,
+      "d": ""
+    },
+    "Input_FilterString_Tip": {
+      "v": 1,
+      "t": "Ange ett nyckelord som AI:n kan använda för att söka efter denna modul",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasNoOutputs": {
+      "v": 1,
+      "t": "Har inga utgångar",
+      "s": 0,
+      "d": ""
+    },
+    "Return_FullRotation": {
+      "v": 1,
+      "t": "[Valfri] Farkostens önskade slutrotation om en quaternion används, eller eulervinklarna för en sådan rotation om en vektor används. Bara en riktningsingång behövs. (Quaternion/Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookDirection": {
+      "v": 1,
+      "t": "[Valfri] Riktningen att titta åt. Bara en riktningsingång behövs. (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookCoordinate": {
+      "v": 1,
+      "t": "[Valfri] Koordinaten att titta mot. Bara en riktningsingång behövs. (Vector3)",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

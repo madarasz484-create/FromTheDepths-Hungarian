@@ -1,0 +1,467 @@
+{
+  "Items": {
+    "Button_AutoConfigure": {
+      "v": 1,
+      "t": "Skonfiguruj całą nogę wg jej budowy",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigure_Tip": {
+      "v": 1,
+      "t": "Mierzy tę nogę i konfiguruje jej biodro, kolano, kostkę i stopę. Naciśnij raz, na dowolnym przegubie nogi. Dobiera krok i wysokość kroku możliwe dla przegubów, nadaje nazwę nodze i poszerza zakres przegubu, jeśli nie utrzyma zbudowanej pozy. Szczegóły w logu.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Opposite": {
+      "v": 1,
+      "t": "Zrób z tego przeciwną nogę",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Opposite_Tip": {
+      "v": 1,
+      "t": "Przesuwa ten przegub o pół cyklu i odwraca jego wychylenie, zamieniając skopiowaną nogę w przeciwną. Skopiuj gotową nogę na drugą stronę, a potem naciśnij ten przycisk na kopiach.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Report": {
+      "v": 1,
+      "t": "Zapisz raport chodu do logu",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Report_Tip": {
+      "v": 2,
+      "t": "Zapisuje do logu wszystko o chodzie tego pojazdu kroczącego: generator, montaż każdego przegubu, czego żąda każda oś i które stopy są podparte. Wyślij go, gdy pojazd kroczący nie chce chodzić.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ShapeToAll": {
+      "v": 1,
+      "t": "Zastosuj ten kształt do pozostałych przegubów",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ShapeToAll_Tip": {
+      "v": 1,
+      "t": "Kopiuje sterowanie, kanał, wychylenie, środek, krzywą i podparcie tego przegubu do wszystkich pozostałych przegubów pojazdu. Fazy pozostają bez zmian.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Sine": {
+      "v": 1,
+      "t": "Sinusoida",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Sine_Tip": {
+      "v": 1,
+      "t": "Płynnie tam i z powrotem. Dla kołysania kadłuba, przeciwwagi lub przegubu, który nigdy nie stawia stopy.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_StanceSwing": {
+      "v": 1,
+      "t": "Podparcie i przenoszenie",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_StanceSwing_Tip": {
+      "v": 1,
+      "t": "Dla przegubu, którego stopa dotyka ziemi. Równomiernie wychyla się przy podparciu, potem szybko wraca w powietrzu.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_SwingLift": {
+      "v": 1,
+      "t": "Uniesienie przy przenoszeniu (kolana)",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_SwingLift_Tip": {
+      "v": 1,
+      "t": "Dla kolana. Trzyma pozę przy podparciu, potem zgina się raz, aby unieść stopę przy przenoszeniu. Nadaj mu tę samą fazę i podparcie co jego biodru.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Triangle": {
+      "v": 1,
+      "t": "Trójkąt",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Triangle_Tip": {
+      "v": 1,
+      "t": "Stałe tempo w jedną stronę i stałe z powrotem, z ostrym zwrotem na każdym końcu.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Ankle": {
+      "v": 1,
+      "t": "Umieść przegub kulowy na dole nogi, skierowany w dół, ze stopą pod nim, i ustaw go na „Poziomowanie stopy”. Znosi nachylenie od przegubów powyżej, aby stopa leżała płasko. Używa obu osi, więc ustawienie jednej ustawia drugą.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Arrived": {
+      "v": 1,
+      "t": "nie sięga (stopa jest już dość nisko)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FootNow": {
+      "v": 1,
+      "t": "Stopa jest {0}m w górze, ta noga jest {1} i {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_GroundSeek": {
+      "v": 2,
+      "t": "Pozwala tej nodze sięgać w dół, gdy jej stopa jest nad podłożem, aby mogła opaść w zagłębienie. Nadaj tę samą nazwę nogi stopie z zaciskiem poniżej. Sięga tylko w dół i tylko przy podparciu. Użyj przegubu wydłużającego nogę, zwykle kolana, nie biodra.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMounting": {
+      "v": 1,
+      "t": "Biodro musi być przegubem kulowym. Ustawienie jednej osi na stawianie stopy ustawia obie.\n\nTrzon może być skierowany w dół dla nogi pod maszyną lub w bok dla nogi obok niej. Przegub musi być skierowany do przodu lub do tyłu wzdłuż pojazdu, inaczej noga wiosłuje na boki. Gdy ta zakładka jest otwarta, kierunek kroku jest rysowany na maszynie, na czerwono, jeśli przegub jest za bardzo obrócony.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Wybierz, co steruje każdą osią: jej własny kontroler, cykl chodu, położenie stopy lub poziomowanie stopy. Widoczne są tylko ustawienia tego wyboru. Korekta poziomu jest dodawana do wszystkich opcji poza poziomowaniem stopy.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_KneeFit": {
+      "v": 1,
+      "t": "Włącz „zamontowane odwrotnie” tylko, jeśli ten przegub obraca się odwrotnie, niż potrzebuje noga. Użyj środka, aby zniwelować kąt, pod jakim stoi przy wyprostowanej nodze.\n\nAby wybrać kolano ludzkie lub ptasie, użyj „kolano zgina się do przodu” na biodrze. Odwrócenie kolana zamiast tego składa nogę na pół.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Levelling": {
+      "v": 2,
+      "t": "Te ustawienia sprawiają, że ta oś koryguje przechylanie się pojazdu kroczącego. Przednie i tylne nogi potrzebują przeciwnych znaków przód-tył, a lewe i prawe przeciwnych znaków na boki. Jeśli ustawienie pogarsza sprawę, odwróć jego znak.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoFoot": {
+      "v": 1,
+      "t": "Żadna stopa z zaciskiem nie nazywa się „{0}”, więc nie ma do czego sięgać",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoLeg": {
+      "v": 1,
+      "t": "Brak nazwy nogi, więc ta oś do niczego nie sięga",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoReach": {
+      "v": 1,
+      "t": "<!Noga w pełni wyprostowana, brak miejsca na krok. Obniż wysokość postawy poniżej {0}m.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Now": {
+      "v": 1,
+      "t": "Pozycja tej osi w cyklu: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PlaceFoot": {
+      "v": 1,
+      "t": "Ta oś jest wyliczana z położenia, w którym ma być stopa: ustaw krok i wysokość kroku, a kąty się dopasują. Ustaw górny przegub nogi jako biodro, a ten poniżej jako kolano, z tą samą nazwą nogi na obu.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Planted": {
+      "v": 1,
+      "t": "podparta",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Reach": {
+      "v": 1,
+      "t": "Na tej wysokości noga da radę zrobić krok do {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Reaching": {
+      "v": 1,
+      "t": "sięga {0}m niżej",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Swinging": {
+      "v": 1,
+      "t": "w przenoszeniu",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TooLong": {
+      "v": 1,
+      "t": "<!Żądany krok {0}m, ale na tej wysokości noga da radę tylko {1}m. Stopa nie doniesie.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Trim": {
+      "v": 1,
+      "t": "Bieżąca korekta: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Ankle": {
+      "v": 1,
+      "t": "Poziomowanie stopy",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Ankle_Tip": {
+      "v": 1,
+      "t": "Znosi nachylenie nadawane nodze przez przeguby powyżej, utrzymując stopę płasko. Używa obu osi. Korekta poziomu nie jest dodawana.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Controller": {
+      "v": 1,
+      "t": "Własny kontroler",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Controller_Tip": {
+      "v": 2,
+      "t": "Utrzymuje kąt, którego żąda jego kontroler, jak zwykły blok obrotowy. Korekta poziomu jest nadal dodawana.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Cycle": {
+      "v": 1,
+      "t": "Cykl chodu",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Cycle_Tip": {
+      "v": 1,
+      "t": "Podąża za nazwanym cyklem z fazą, wychyleniem, środkiem i krzywą, strojonymi ręcznie. Dla nóg zwykle lepsze jest „Położenie stopy”, którego używa przycisk konfiguracji. Użyj tego dla ogonów, kołysania kadłuba i przegubów, które nigdy się nie opierają.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_PlaceFoot": {
+      "v": 1,
+      "t": "Położenie stopy",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_PlaceFoot_Tip": {
+      "v": 1,
+      "t": "Wyliczane z toru stopy: ustaw krok i wysokość kroku, a kąty biodra i kolana się dopasują, bez dostrajania przegubów względem siebie.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ankle": {
+      "v": 1,
+      "t": "Kostka",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ankle_Tip": {
+      "v": 1,
+      "t": "Uczyń ten przegub tym, który trzyma stopę płasko, gdy reszta nogi się wychyla",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Swivel": {
+      "v": 1,
+      "t": "Oś obrotu",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Swivel_Tip": {
+      "v": 1,
+      "t": "Oś, wokół której obraca się zwykły blok obrotowy",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Tilt": {
+      "v": 1,
+      "t": "Oś nachylenia",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Tilt_Tip": {
+      "v": 1,
+      "t": "Druga oś przegubu kulowego, która odchyla go od jego własnej osi",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Gravity": {
+      "v": 1,
+      "t": "Grawitacja",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Gravity_Tip": {
+      "v": 1,
+      "t": "Trzyma stopę równolegle do horyzontu. Tańsze; wystarcza na płaskim terenie.",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Ground": {
+      "v": 1,
+      "t": "Podłoże pod spodem",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Ground_Tip": {
+      "v": 1,
+      "t": "Kładzie stopę płasko na zboczu, aby podeszwa zachowała pełny kontakt na stoku.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Hip": {
+      "v": 1,
+      "t": "Biodro, górny przegub",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Hip_Tip": {
+      "v": 1,
+      "t": "Górny przegub nogi. Przechowuje wymiary nogi i wylicza całą pozę.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Knee": {
+      "v": 1,
+      "t": "Kolano, przegub poniżej",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Knee_Tip": {
+      "v": 1,
+      "t": "Przegub pod biodrem. Podąża za biodrem i potrzebuje tylko tej samej nazwy nogi.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Niech cykl chodu steruje tym przegubem zamiast płytki stykowej",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Chód",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Roll": {
+      "v": 1,
+      "t": "Oś przechylenia",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Roll_Tip": {
+      "v": 1,
+      "t": "Trzecia oś przegubu kulowego. Położenie stopy i poziomowanie stopy nigdy jej nie poruszają, więc może podążać tylko za własnym kontrolerem lub cyklem chodu.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FootStands": {
+      "v": 1,
+      "t": "Gdzie stopa stoi względem biodra. Konfiguracja nogi mierzy to na podstawie jej budowy.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMountingQuarterTurn": {
+      "v": 1,
+      "t": "Biodro musi być przegubem kulowym. Ustawienie jednej osi na stawianie stopy ustawia obie.\n\nTrzon może być skierowany w dół dla nogi pod pojazdem kroczącym lub w bok dla nogi obok niego. Biodro skierowane na zewnątrz boku odchyla udo na bok, jak noga kraba. Gdy ta zakładka jest otwarta, kierunek kroku jest rysowany na pojeździe kroczącym, na czerwono, jeśli przegub jest za bardzo obrócony.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToLegJoints": {
+      "v": 1,
+      "t": "Kopiuj do pozostałych bioder lub kolan",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToLegJoints_Tip": {
+      "v": 1,
+      "t": "Ustaw ten przegub jako biodro lub kolano, aby kopiować jego ustawienia do pozostałych.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToHips": {
+      "v": 1,
+      "t": "Kopiuj do pozostałych bioder ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToKnees": {
+      "v": 1,
+      "t": "Kopiuj do pozostałych kolan ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToHips_Tip": {
+      "v": 1,
+      "t": "Kopiuje ustawienia tego biodra do wszystkich pozostałych bioder pojazdu. Każde zachowuje własną nazwę nogi, fazę i wymiary, a jego poziomowanie zachowuje swój kierunek.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToKnees_Tip": {
+      "v": 1,
+      "t": "Kopiuje ustawienia tego kolana do wszystkich pozostałych kolan pojazdu. Każde zachowuje własną nazwę nogi, fazę i wymiary, a jego poziomowanie zachowuje swój kierunek.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigureKeeping": {
+      "v": 1,
+      "t": "Skonfiguruj tę nogę, zachowując moje ustawienia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigureKeeping_Tip": {
+      "v": 1,
+      "t": "To samo, ale zmienione przez ciebie limity kątów zostają bez zmian, a już skonfigurowana noga zachowuje wysokość postawy, wysokość kroku, kierunek kolana, rozstaw i przesunięcie stopy. Krok jest skracany tak, aby zmieścił się w limitach. Szczegóły w logu.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMountingEitherJoint": {
+      "v": 2,
+      "t": "Biodro to przegub kulowy albo blok obrotowy z osią wychodzącą z boku pojazdu. Na przegubie kulowym ustawienie jednej osi na stawianie stopy ustawia obie.\n\nTrzon może być skierowany w dół dla nogi pod pojazdem kroczącym lub w bok dla nogi obok niego. Biodro skierowane na zewnątrz boku odchyla udo na bok, jak noga kraba. Gdy ta zakładka jest otwarta, kierunek kroku jest rysowany na pojeździe kroczącym, na czerwono, jeśli przegub jest za bardzo obrócony.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToSecondKnees": {
+      "v": 1,
+      "t": "Kopiuj do pozostałych drugich kolan ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToSecondKnees_Tip": {
+      "v": 1,
+      "t": "Kopiuje ustawienia tego drugiego kolana do wszystkich pozostałych drugich kolan pojazdu. Każde zachowuje własną nazwę nogi i swój kierunek obrotu.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SecondKnee": {
+      "v": 1,
+      "t": "Ten przegub obraca się, gdy zgina się kolano powyżej. Wybierz, o ile, opcją „Podąża za kolanem”. Konfiguracja nogi z jej biodra ustawia resztę.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_SecondKnee": {
+      "v": 1,
+      "t": "Drugie kolano, poniżej kolana",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_SecondKnee_Tip": {
+      "v": 1,
+      "t": "Przegub pod kolanem. Obraca się, gdy zgina się kolano, i potrzebuje tej samej nazwy nogi.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

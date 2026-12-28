@@ -1,0 +1,191 @@
+{
+  "Items": {
+    "Attribute_IdleThrust": {
+      "v": 2,
+      "t": "Impulso em repouso: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance": {
+      "v": 2,
+      "t": "Distância de circulação em repouso: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchDemandOf": {
+      "v": 2,
+      "t": "Demanda de arfagem de {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Unused": {
+      "v": 1,
+      "t": "Não usado",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReliesOnHoverPid": {
+      "v": 1,
+      "t": "{0} depende do <<PID de pairar>>, além do controlador de arfagem.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleThrust_tip": {
+      "v": 1,
+      "t": "Usa esta quantidade de impulso quando não está em combate nem a mover-se para um ponto de rota.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance_tip": {
+      "v": 1,
+      "t": "Em repouso, circula a esta distância em torno do último ponto de rota.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Pitch": {
+      "v": 1,
+      "t": "A manter arfagem 0",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AdjustYaw": {
+      "v": 1,
+      "t": "A arfar para ajustar a guinada",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Pitching": {
+      "v": 1,
+      "t": "A arfar para apontar para o ponto de rota",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ReachWaypointAltitude": {
+      "v": 1,
+      "t": "A arfar para atingir a altitude do ponto de rota",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingUp": {
+      "v": 1,
+      "t": "{0}. A arfar para cima ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingDown": {
+      "v": 1,
+      "t": "{0}. A arfar para baixo ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Roll": {
+      "v": 1,
+      "t": "A manter rolamento 0",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AchievingRollDemandOf": {
+      "v": 2,
+      "t": "A atingir demanda de rolamento de {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Banking": {
+      "v": 2,
+      "t": "A inclinar para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingRight": {
+      "v": 1,
+      "t": "{0}. A rolar para a direita ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingLeft": {
+      "v": 1,
+      "t": "{0}. A rolar para a esquerda ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ControlPitch": {
+      "v": 1,
+      "t": "A guinar para controlar a arfagem",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Yawing": {
+      "v": 1,
+      "t": "A guinar para o ponto de rota",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingRight": {
+      "v": 1,
+      "t": "{0}. A guinar para a direita ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingLeft": {
+      "v": 1,
+      "t": "{0}. A guinar para a esquerda ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "String_SetPointIs": {
+      "v": 1,
+      "t": "O ponto de ajuste é a arfagem alvo, a variável controlada é a arfagem atual. Durante uma curva inclinada, o valor de controlo é o erro do ângulo de guinada e o ponto de ajuste é 0.",
+      "s": 0,
+      "d": ""
+    },
+    "String_BringVehiclePitchControlVariable": {
+      "v": 1,
+      "t": "Numa curva inclinada, este módulo é usado para levar a arfagem do veículo (variável controlada) ao ponto de ajuste desejado. Caso contrário, é usado para levar o erro de guinada a 0.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurRoll": {
+      "v": 1,
+      "t": "O ponto de ajuste é um rolamento alvo. A variável controlada é o nosso rolamento. Controla os equipamentos do eixo de rolamento",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurAltitude": {
+      "v": 1,
+      "t": "O ponto de ajuste é a nossa altitude alvo, a variável controlada é a nossa altitude. A saída controla os equipamentos do eixo de pairar. A saída também é usada para determinar o ponto de ajuste de arfagem do módulo de guinada durante uma curva inclinada. No modo \"arfar para atingir a altitude alvo\", a saída de pairar (multiplicada pelo valor máximo de arfagem) é enviada ao controlador de arfagem como ponto de ajuste.",
+      "s": 0,
+      "d": ""
+    },
+    "String_VehicleRolledAbove45Strafing": {
+      "v": 1,
+      "t": "Quando o veículo estiver rolado acima de 45°, o deslocamento lateral será usado para atingir a altitude desejada, controlando os equipamentos do eixo de deslocamento lateral.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_CannotSitStationary": {
+      "v": 1,
+      "t": "{0} resultará em queda se não puder <<ficar parado sem cair>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_BankingTurnsBenefit": {
+      "v": 1,
+      "t": "Curvas inclinadas beneficiam de um bom <<PID de pairar>> para ajudar a controlar a arfagem (usando o controlador de guinada) durante a curva",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_OptionalFeatureOfThisAi": {
+      "v": 1,
+      "t": "<<controlo de altitude>> é um recurso útil (opcional) desta IA.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_InForwardMotionOnly": {
+      "v": 1,
+      "t": "Se o veículo tem <<marcha-atrás>>, considere as manobras de seis eixos ou de pairar. Esta manobra manterá o veículo apenas em movimento para a frente.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

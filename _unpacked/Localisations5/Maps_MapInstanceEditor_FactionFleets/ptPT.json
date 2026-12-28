@@ -1,0 +1,977 @@
+{
+  "Items": {
+    "DropDown_InPlay": {
+      "v": 1,
+      "t": "Em jogo",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OfPlay": {
+      "v": 1,
+      "t": "Fora de jogo",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Prescribed": {
+      "v": 1,
+      "t": "Prescrita (sem escolha)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Similar": {
+      "v": 1,
+      "t": "Semelhante (mesmo tipo de construção)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Optional": {
+      "v": 1,
+      "t": "Opcional (remover ou trocar)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Cartesian": {
+      "v": 1,
+      "t": "Cartesiano [relativo ao referencial da instância]",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Polar": {
+      "v": 1,
+      "t": "Polar [relativo ao referencial da instância]",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedClockwise": {
+      "v": 1,
+      "t": "Aplicado no sentido horário",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedAnticlockwise": {
+      "v": 1,
+      "t": "Aplicado no sentido anti-horário",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SameFaction": {
+      "v": 1,
+      "t": "Mesma facção",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AllFactions": {
+      "v": 1,
+      "t": "Todas as facções",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialInstructions": {
+      "v": 1,
+      "t": "Sem instruções especiais",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialInstructions_Tip": {
+      "v": 1,
+      "t": "Sem instruções especiais para esta força ao surgir",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoRawResources": {
+      "v": 1,
+      "t": "Surgir sem recursos brutos",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAiModeOverride": {
+      "v": 1,
+      "t": "Sem substituição do modo de IA ao surgir",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetMoveMode": {
+      "v": 1,
+      "t": "Forçar modo de movimento de frota.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Design": {
+      "v": 1,
+      "t": "Projeto",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Design_Tip": {
+      "v": 1,
+      "t": "Selecione um projeto que podemos construir",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Corporation": {
+      "v": 1,
+      "t": "Corporação",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Corporation_Tip": {
+      "v": 1,
+      "t": "Selecione uma corporação que podemos construir",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None": {
+      "v": 1,
+      "t": "Nenhum (útil apenas para mapas MP)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialFleet": {
+      "v": 1,
+      "t": "Sem frota especial",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ReferenceFrameAdjustment": {
+      "v": 1,
+      "t": "Ajuste do referencial",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MoveAllFleetsAndZones": {
+      "v": 1,
+      "t": "Mover todas as frotas e zonas de recursos",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelMove": {
+      "v": 1,
+      "t": "Cancelar movimento",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelMove_Tip": {
+      "v": 1,
+      "t": "Clique para cancelar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetReferenceFrame": {
+      "v": 1,
+      "t": "Definir referencial",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveReferenceFrame": {
+      "v": 1,
+      "t": "Remover referencial",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelSetReferenceFrame": {
+      "v": 1,
+      "t": "Cancelar definição do referencial",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelSetReferenceFrame_Tip": {
+      "v": 1,
+      "t": "Clique para interromper a definição do referencial.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Wsf&": {
+      "v": 1,
+      "t": "WSF&F",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Wsf&_Tip": {
+      "v": 1,
+      "t": "Saiba como posicionar frotas e forças.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Errors": {
+      "v": 1,
+      "t": "Erros",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ForceEditor": {
+      "v": 1,
+      "t": "Editor de forças",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TypeOfConstructable_Tip": {
+      "v": 1,
+      "t": "O tipo de construção",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Tag": {
+      "v": 1,
+      "t": "Etiqueta",
+      "s": 0,
+      "d": ""
+    },
+    "Display_UniqueId": {
+      "v": 1,
+      "t": "ID único",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveFlagship": {
+      "v": 1,
+      "t": "Remover navio capitânia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveFlagship_Tip": {
+      "v": 1,
+      "t": "Deixar esta força sem navio capitânia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MakeFlagship": {
+      "v": 1,
+      "t": "Tornar capitânia",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MakeFlagship_Tip": {
+      "v": 1,
+      "t": "Tornar esta força o navio capitânia",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumFractionalRpCost": {
+      "v": 1,
+      "t": "Custo fracionário mín. de RP",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisForce": {
+      "v": 1,
+      "t": "Focar nesta força",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenDesignInfo": {
+      "v": 1,
+      "t": "Abrir informações do projeto desta força",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnThisForce": {
+      "v": 1,
+      "t": "Fazer esta força surgir [30s]",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FactionSelection": {
+      "v": 1,
+      "t": "Seleção de facção",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Fleet": {
+      "v": 1,
+      "t": "<color=cyan>[{0}]</color>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FleetSelection": {
+      "v": 1,
+      "t": "Seleção de frota",
+      "s": 0,
+      "d": ""
+    },
+    "Object_InPlay": {
+      "v": 1,
+      "t": "{0} + {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewFleet": {
+      "v": 1,
+      "t": "Adicionar nova frota",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewFleet_Tip": {
+      "v": 1,
+      "t": "Adicionar uma nova frota para {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_NewFleet": {
+      "v": 1,
+      "t": "Nova frota",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FleetEditor": {
+      "v": 1,
+      "t": "Editor de frotas",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Flagship": {
+      "v": 1,
+      "t": "<color=cyan>[C]</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoValidDesign": {
+      "v": 1,
+      "t": "Nenhum projeto válido",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForce": {
+      "v": 1,
+      "t": "Adicionar força",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForceToSpecialFleet": {
+      "v": 1,
+      "t": "Adicionar força à frota especial",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Order_Tip": {
+      "v": 1,
+      "t": "Selecione esta ordem para poder alterá-la",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder": {
+      "v": 1,
+      "t": "Adicionar nova ordem",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpawnTime": {
+      "v": 1,
+      "t": "Tempo de surgimento",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FactionHq": {
+      "v": 1,
+      "t": "Quartel-general da facção?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawningConstraint": {
+      "v": 1,
+      "t": "Criar uma restrição de surgimento",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisFleet": {
+      "v": 1,
+      "t": "Focar nesta frota",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FortressEditor": {
+      "v": 1,
+      "t": "Editor de fortalezas",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IsPrimaryHq": {
+      "v": 1,
+      "t": "É o quartel-general principal?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewCategoryOfThing": {
+      "v": 1,
+      "t": "Adicionar nova categoria de item a construir",
+      "s": 0,
+      "d": ""
+    },
+    "Area_BuildEditor": {
+      "v": 1,
+      "t": "Editor de itens a construir",
+      "s": 0,
+      "d": ""
+    },
+    "Area_OrderEditor": {
+      "v": 1,
+      "t": "Editor de ordens",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SpawnConstraintEditor": {
+      "v": 1,
+      "t": "Editor de restrições de surgimento",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumAltitude": {
+      "v": 1,
+      "t": "Altitude mínima",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaximumAltitude": {
+      "v": 1,
+      "t": "Altitude máxima",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RectangleRotation": {
+      "v": 1,
+      "t": "Rotação do retângulo",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RectangleRotation_Tip": {
+      "v": 1,
+      "t": "Define a rotação do retângulo (-180 a 180)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy": {
+      "v": 1,
+      "t": "Copiar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste": {
+      "v": 1,
+      "t": "Colar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste_Tip": {
+      "v": 1,
+      "t": "Cola a restrição copiada anteriormente sobre esta",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SpecialFleet": {
+      "v": 1,
+      "t": "Frota especial?",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Forces": {
+      "v": 1,
+      "t": "Forças",
+      "s": 0,
+      "d": ""
+    },
+    "Header_MovementOrders": {
+      "v": 1,
+      "t": "Ordens de movimento",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Order": {
+      "v": 1,
+      "t": "Ordem: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoLimitations": {
+      "v": 1,
+      "t": "Sem limitações",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoLimitations_Tip": {
+      "v": 1,
+      "t": "Sem limitações quando controlada pelo jogador",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Origin": {
+      "v": 1,
+      "t": "{0}m da origem",
+      "s": 0,
+      "d": ""
+    },
+    "ProtectFromDestruct": {
+      "v": 1,
+      "t": "Proteger da destruição automática",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition": {
+      "v": 1,
+      "t": "Manter posição?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Patrol": {
+      "v": 1,
+      "t": "Patrulhar?",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_InPlay_Tip": {
+      "v": 1,
+      "t": "Faz esta força surgir em jogo. Útil para o equipamento inicial do jogador. Em missões de história e mapas multijogador, todas as forças devem estar em jogo depois de surgirem.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OfPlay_Tip": {
+      "v": 1,
+      "t": "Faz esta força surgir fora de jogo. É o estado adequado para forças que não são do jogador e estão longe do local de início.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Prescribed_Tip": {
+      "v": 1,
+      "t": "A força é prescrita ao jogador e a planta não pode ser alterada.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Similar_Tip": {
+      "v": 1,
+      "t": "A força pode ser alterada, mas a escolha do jogador deve ser do mesmo tipo (veículo, estrutura, fortaleza) da escolha original.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Optional_Tip": {
+      "v": 1,
+      "t": "A força pode ser removida do jogo por completo ou trocada por qualquer outra planta",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Cartesian_Tip": {
+      "v": 1,
+      "t": "Especifica um retângulo de surgimento nos eixos norte, leste e vertical e, opcionalmente, aplica uma rotação a ele",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Polar_Tip": {
+      "v": 1,
+      "t": "Especifica um setor de surgimento relativo ao centro da origem da instância.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCanSpawnHere": {
+      "v": 1,
+      "t": "PODE surgir aqui",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCanSpawnHere_Tip": {
+      "v": 1,
+      "t": "Esta zona será marcada em verde e será possível surgir dentro dela",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCannotSpawnHere": {
+      "v": 1,
+      "t": "NÃO PODE surgir aqui",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCannotSpawnHere_Tip": {
+      "v": 1,
+      "t": "Esta zona será marcada em vermelho e não será possível surgir dentro dela. Ela tem precedência sobre uma zona verde.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedClockwise_Tip": {
+      "v": 1,
+      "t": "Aplicado do ângulo inicial ao ângulo final no sentido horário",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedAnticlockwise_Tip": {
+      "v": 1,
+      "t": "Aplicado do ângulo inicial ao ângulo final no sentido anti-horário",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated": {
+      "v": 1,
+      "t": "Criados pelo utilizador e todas as facções",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated_Tip": {
+      "v": 1,
+      "t": "As substituições podem ser escolhidas entre projetos criados pelo utilizador e projetos de todas as facções",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreatedSameFaction": {
+      "v": 1,
+      "t": "Criados pelo utilizador e mesma facção",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreatedSameFaction_Tip": {
+      "v": 1,
+      "t": "As substituições podem ser escolhidas entre projetos criados pelo utilizador e projetos desta facção",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SameFaction_Tip": {
+      "v": 1,
+      "t": "As substituições podem ser escolhidas entre projetos desta facção",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AllFactions_Tip": {
+      "v": 1,
+      "t": "As substituições podem ser escolhidas entre projetos de todas as facções",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated2": {
+      "v": 1,
+      "t": "Criados pelo utilizador",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated2_Tip": {
+      "v": 1,
+      "t": "As substituições podem ser escolhidas entre projetos criados pelo utilizador",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoRawResources_Tip": {
+      "v": 1,
+      "t": "Esvazia todos os contentores de recursos brutos ao surgir",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAiModeOverride_Tip": {
+      "v": 1,
+      "t": "Deixa a natureza seguir o seu curso; o projeto provavelmente acabará no modo de combate.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetMoveMode_Tip": {
+      "v": 1,
+      "t": "Força o modo de movimento de frota, para que projetos em jogo possam receber no editor pontos de rota que seguirão ao surgir. Útil para missões.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None_Tip": {
+      "v": 1,
+      "t": "Em mapas multijogador, pode ser útil remover os surgimentos predefinidos",
+      "s": 0,
+      "d": ""
+    },
+    "GenericFleet": {
+      "v": 1,
+      "t": "Uma frota genérica (não especial) pode ser personalizada como quiser",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MoveAllFleetsAndZones_Tip": {
+      "v": 1,
+      "t": "Move todas as frotas e zonas de recursos para uma nova posição. Clique com o botão esquerdo para mover a posição; clique com o botão direito e mantenha premido para ajustar também a rotação.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetReferenceFrame_Tip": {
+      "v": 1,
+      "t": "Clique para permitir a definição do referencial (feita depois com um clique esquerdo no mapa). Dar um referencial a um cenário permite mover facilmente todas as frotas e forças e também mostra a instância em alguns separadores do editor de mapas, para ajudar a evitar que alterações nos mapas de altura estraguem missões. ",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveReferenceFrame_Tip": {
+      "v": 2,
+      "t": "Remover o referencial pode ser desejável se tiver uma campanha que cubra grandes partes do mundo do jogo",
+      "s": 0,
+      "d": ""
+    },
+    "Area_CurrentlyControlling": {
+      "v": 1,
+      "t": "A controlar neste momento...",
+      "s": 0,
+      "d": ""
+    },
+    "String_Order": {
+      "v": 1,
+      "t": "Clique com o botão direito para mover a ordem de movimento da frota",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fleet": {
+      "v": 1,
+      "t": "Clique com o botão direito para mover a frota",
+      "s": 0,
+      "d": ""
+    },
+    "String_Force": {
+      "v": 1,
+      "t": "Clique com o botão direito para mover a força",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForceCannotBecauseSpecial": {
+      "v": 1,
+      "t": "Não é possível mover forças de uma frota especial",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForceMoveFleetBecauseFlagship": {
+      "v": 1,
+      "t": "Clique com o botão direito para mover a força capitânia, o que também moverá a frota",
+      "s": 0,
+      "d": ""
+    },
+    "String_FleetConstraint": {
+      "v": 1,
+      "t": "Clique com o botão direito e arraste para definir as restrições de posicionamento da frota",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Tag_Tip": {
+      "v": 1,
+      "t": "Em missões de história, forças de missões seguintes que partilham a mesma etiqueta partilharão automaticamente os mesmos projetos do jogador. Assim, se vencer uma missão usando a planta A e a próxima missão tiver um veículo com a mesma etiqueta, o jogo tentará atribuir automaticamente a planta A à missão",
+      "s": 0,
+      "d": ""
+    },
+    "Display_UniqueId_Tip": {
+      "v": 1,
+      "t": "O ID único nunca deve ser igual para duas forças, e não deve pensar em alterá-lo em nenhum momento",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumFractionalRpCost_Tip": {
+      "v": 1,
+      "t": "O custo mínimo de RP que esta força pode ter. Usado em jogos multijogador para garantir gastos aproximadamente iguais numa frota. Defina como 0 para ignorar este valor.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisForce": {
+      "v": 1,
+      "t": "Eliminar esta força",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisForce_Tip": {
+      "v": 2,
+      "t": "Remove permanentemente esta força da frota. Só é possível se a frota não for especial ou tiver um número não especificado de forças",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete": {
+      "v": 1,
+      "t": "Eliminar {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete_Desc": {
+      "v": 1,
+      "t": "Tem a certeza de que deseja eliminar {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisForce_Tip": {
+      "v": 1,
+      "t": "Move a câmara para ver esta força",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenDesignInfo_Tip": {
+      "v": 1,
+      "t": "Volta para o separador de especificação de facções e abre este projeto",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnThisForce_Tip": {
+      "v": 1,
+      "t": "Faz a força surgir por 30 segundos para ver como fica o posicionamento dela.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpecialFleet_Tip": {
+      "v": 1,
+      "t": "Registar como frota especial define quais forças estão na frota. Se a frota especial não tiver um número definido de forças, poderá adicionar forças a ela. Se não registar como frota especial, poderá selecionar qualquer combinação de forças que quiser para a frota.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Forces_Tip": {
+      "v": 1,
+      "t": "Abaixo está a lista de forças da frota e os botões para adicionar novas forças (se for o caso). Selecione uma força para abrir o painel do editor de forças e controlar a posição da força (clique com o botão direito no mapa)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForce_Tip": {
+      "v": 1,
+      "t": "Adiciona uma força à frota. Só é possível em frotas \"genéricas\"",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForceToSpecialFleet_Tip": {
+      "v": 1,
+      "t": "Adiciona uma força à frota. Só é possível quando \"Número exato de forças\" está desativado para a frota especial.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpecialFleetNotFound_Desc": {
+      "v": 1,
+      "t": "A frota ({0}) tinha um vínculo de frota especial, mas ele não apontava para uma frota especial válida. O vínculo foi removido.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpawnTime_Tip": {
+      "v": 1,
+      "t": "O tempo de surgimento da frota define quando ela entrará no mundo. Útil para missões de história ou campanhas. Não é possível atribuir um ponto de surgimento a uma força que não surge no tempo 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawningConstraint_Tip": {
+      "v": 1,
+      "t": "As restrições de surgimento são usadas em jogos multijogador para permitir que os jogadores alterem as posições de surgimento das suas frotas antes do início da batalha.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisFleet_Tip": {
+      "v": 1,
+      "t": "Move a câmara para ver esta frota",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisFleet": {
+      "v": 1,
+      "t": "Eliminar esta frota",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisFleet_Tip": {
+      "v": 2,
+      "t": "Eliminar permanentemente esta frota",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete2": {
+      "v": 1,
+      "t": "Eliminar {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete2_Desc": {
+      "v": 1,
+      "t": "Tem a certeza de que deseja eliminar {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IsPrimaryHq_Desc": {
+      "v": 1,
+      "t": "Selecione um quartel-general principal por equipa; isso ajudará a IA estratégica a entender a situação.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewCategoryOfThing_Tip": {
+      "v": 2,
+      "t": "Sem uma categoria, a fortaleza construirá todo tipo de coisa (frotas especiais, frotas genéricas). Pode especificar uma categoria, e isso fará com que construa apenas itens dessa categoria.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisThing": {
+      "v": 1,
+      "t": "Eliminar este item a construir",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisThing_Tip": {
+      "v": 2,
+      "t": "Eliminar permanentemente esta categoria de item a construir",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisOrder": {
+      "v": 1,
+      "t": "Eliminar esta ordem",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisOrder_Tip": {
+      "v": 2,
+      "t": "Eliminar permanentemente esta ordem",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumAltitude_Tip": {
+      "v": 1,
+      "t": "Define a altitude mínima em que esta frota pode surgir",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaximumAltitude_Tip": {
+      "v": 1,
+      "t": "Define a altitude máxima em que esta frota pode surgir",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy_Tip": {
+      "v": 1,
+      "t": "Copia esta restrição para poder colá-la em outro lugar",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAccess": {
+      "v": 1,
+      "t": "Sem acesso aos seus materiais ",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAccess_Tip": {
+      "v": 1,
+      "t": "Não pode trocar materiais com ela nem desmontá-la",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder_Tip2": {
+      "v": 1,
+      "t": "Adiciona uma ordem de movimento ao fim da rota da frota. Clique com o botão direito no mapa para definir para onde ela vai.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MovementOrders_Tip2": {
+      "v": 1,
+      "t": "A frota segue estas ordens uma após a outra quando chega. Uma facção de IA deixa-a em paz até que as tenha cumprido.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderHoldsAtEnd": {
+      "v": 1,
+      "t": "Esta frota mantém a posição na sua última ordem.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderHowTo": {
+      "v": 1,
+      "t": "Clique com o botão direito no mapa para definir para onde esta ordem envia a frota.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderPatrols": {
+      "v": 1,
+      "t": "Esta frota patrulha seguindo as suas ordens.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition_Tip2": {
+      "v": 1,
+      "t": "A IA da facção mantém esta frota onde ela foi colocada, ou no fim das suas ordens de movimento. Recolhe e defende ali, e nunca é enviada para outro lugar. Desligado: a IA usa-a onde for necessária.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Patrol_Tip": {
+      "v": 1,
+      "t": "A IA da facção envia esta frota pelas suas ordens de movimento e de volta ao lugar onde foi colocada, repetidamente. Só sai da rota para reabastecer ou para defender um lugar próximo.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

@@ -1,0 +1,455 @@
+{
+  "Items": {
+    "Area_Pages": {
+      "v": 1,
+      "t": "Hjälpsidor",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetFundamentals": {
+      "v": 1,
+      "t": "Grunder om planeter, spara och läsa in",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetFundamentals_Tip": {
+      "v": 1,
+      "t": "Lär dig hur planeter sparas och läses in. Det finns några grundbegrepp du behöver förstå innan du börjar.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetCoreSettings": {
+      "v": 1,
+      "t": "Grundinställningar för planeten",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetCoreSettings_Tip": {
+      "v": 1,
+      "t": "Lär dig om inställningarna som definierar grunderna för en planet. Det lönar sig att få dem rätt innan du skapar mycket innehåll för din planet.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_InstanceFleets&Forces": {
+      "v": 1,
+      "t": "Instansens flottor och styrkor",
+      "s": 0,
+      "d": ""
+    },
+    "Button_InstanceFleets&Forces_Tip": {
+      "v": 1,
+      "t": "Lär dig hur du anger flottorna och styrkorna i en instans.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Back": {
+      "v": 1,
+      "t": "Tillbaka",
+      "s": 0,
+      "d": ""
+    },
+    "Area_LoadingPlanets": {
+      "v": 1,
+      "t": "Spara och läsa in planeter",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Identifiers": {
+      "v": 1,
+      "t": "Identifierare",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Filename": {
+      "v": 1,
+      "t": "Filnamn",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Filename_Tip": {
+      "v": 1,
+      "t": "Samma planet kan sparas under flera olika filnamn. Så kan du skapa egna säkerhetskopior eller ett eget versionssystem.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Planet": {
+      "v": 1,
+      "t": "Planetens namn",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Planet_Tip": {
+      "v": 1,
+      "t": "Planeter har ett attribut <<Namn>> i sin <<huvudfil>>. Det identifierar INTE din planet unikt och du kan ändra det som du vill. Det behöver inte stämma med <<filnamnet>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier": {
+      "v": 1,
+      "t": "Unik identifierare – och vad den gör.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2": {
+      "v": 1,
+      "t": "Unik identifierare",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2_Tip": {
+      "v": 1,
+      "t": "<<Huvudfilen>> innehåller ett <<GUID>> (en unik kod) som <<FtD>> använder för att hålla reda på de <<planeter>> det ser.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Sharing": {
+      "v": 1,
+      "t": "Dela en identifierare",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Sharing_Tip": {
+      "v": 1,
+      "t": "Om Neter1.planet och Neter2.planet har samma <<unika identifierare>> delar de samma <<InstancePersistentStorage>>-objekt och samma uppsättning sparfiler. Det betyder att du kan spara ett spel som du startade i Neter1 och läsa in det i Neter2. Det betyder också att framstegen genom uppdragen i Neter1 delas med Neter2. Det är helt i sin ordning om Neter1 bara är en säkerhetskopia eller ett tidigare tillstånd av Neter2.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_ChangingIdentifier": {
+      "v": 1,
+      "t": "Ändra identifierare",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_ChangingIdentifier_Tip": {
+      "v": 1,
+      "t": "Om Neter2.planet används för att skapa HistoricalBattlesOfThe19thCentry.planet vill du troligen INTE behålla samma <<unika identifierare>>. Det finns en knapp under Inställningar->Redigera för att skapa en ny unik identifierare. Planeten skapar då en ny <<InstancePersistenceStoreage>> och sparar och läser in kampanjtillstånd från en annan mapp.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier": {
+      "v": 1,
+      "t": "Unik versionsidentifierare – och vad den gör.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier2": {
+      "v": 1,
+      "t": "Unik versionsidentifierare",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier2_Tip": {
+      "v": 1,
+      "t": "<<Huvudfilen>> innehåller ett andra <<GUID>> (en unik kod) som <<FtD>> använder för att hålla reda på versionen av de <<planeter>> det ser.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_VersionIdentifier": {
+      "v": 1,
+      "t": "Spara, och versionsidentifieraren",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_VersionIdentifier_Tip": {
+      "v": 1,
+      "t": "Varje gång du sparar din planet ändras versionens <<GUID>>, även om inget ändrats. Om du använder egna planeter i flerspelare måste alla spelare läsa från planeter med samma GUID-identifierare och samma GUID-versionsidentifierare.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FileStructureOf": {
+      "v": 1,
+      "t": "En sparad planets filstruktur",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_HeaderFile": {
+      "v": 1,
+      "t": "Huvudfil",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_HeaderFile_Tip": {
+      "v": 1,
+      "t": "Får namnet <<Filnamn>>.planet. Spelet letar efter dessa filer när du bläddrar bland dina installerade planeter. Innehåller enkel information om planeten som kan läsas in och visas i planetbläddraren.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldFile": {
+      "v": 1,
+      "t": "Världsfil",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldFile_Tip": {
+      "v": 1,
+      "t": "Får namnet <<Filnamn>>.world. Innehåller terräng, faser, väder, områden och fysikinställningar",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FactionFile": {
+      "v": 1,
+      "t": "Fraktionsfil",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FactionFile_Tip": {
+      "v": 1,
+      "t": "Får namnet <<Filnamn>>.faction. Innehåller information om fraktionerna på planeten: designer, specialflottor, generiska flottor, bilder, färger, beskrivningar osv.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_CampaignFile": {
+      "v": 1,
+      "t": "Kampanjfil",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_CampaignFile_Tip": {
+      "v": 1,
+      "t": "Får namnet <<Filnamn>>.campaign. Innehåller kampanjens <<instansspecifikation>>",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_MissionFile": {
+      "v": 1,
+      "t": "Uppdragsfil",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_MissionFile_Tip": {
+      "v": 1,
+      "t": "Får namnet <<Filnamn>>.mission. Innehåller uppdragens <<instansspecifikationer>>",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DesignerFile": {
+      "v": 1,
+      "t": "Konstruktionslägesfil",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DesignerFile_Tip": {
+      "v": 1,
+      "t": "Får namnet <<Filnamn>>.designer. Innehåller konstruktionslägets <<instansspecifikationer>>",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification": {
+      "v": 1,
+      "t": "Planet, instansspecifikation och instans",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Planet": {
+      "v": 1,
+      "t": "Planet",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Planet_Tip": {
+      "v": 1,
+      "t": "Innehåller information som är densamma oavsett spelläge. Väder, faser, kartområden, terräng, fysik osv. lagras en enda gång i planeten.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification2": {
+      "v": 1,
+      "t": "Instansspecifikation",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification2_Tip": {
+      "v": 1,
+      "t": "Kampanjer, uppdrag, konstruktionsvärldar och flerspelarkartor anges i instansspecifikationer, som till stor del är likadana. De ändras i redigeraren men ändras aldrig under spelet.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Instance": {
+      "v": 1,
+      "t": "Instans",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Instance_Tip": {
+      "v": 1,
+      "t": "Kampanjer, uppdrag, konstruktionsvärldar och flerspelarkartor körs från en djup kopia av den valda instansspecifikationen. När den kopierats för att ändras kallas den en instans. I kampanjen kan du spara och läsa in din instans till disk.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_CoreSettings": {
+      "v": 1,
+      "t": "Grundinställningar",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FtdWorldWorks": {
+      "v": 1,
+      "t": "Hur världen i FtD fungerar",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSections": {
+      "v": 1,
+      "t": "Kartrutor",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSections_Tip": {
+      "v": 1,
+      "t": "Kartrutor innehåller rutnät med n gånger n <<terrängsektioner>>. Kartrutor är de objekt som fraktioner erövrar och som hör till specifika <<kartområden>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainSections": {
+      "v": 1,
+      "t": "Terrängsektioner",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainSections_Tip": {
+      "v": 1,
+      "t": "Terrängsektioner definierar världens höjdkarta och biom.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldDimensions": {
+      "v": 1,
+      "t": "Världens storlek",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSectionCount": {
+      "v": 1,
+      "t": "Antal kartrutor",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSectionCount_Tip": {
+      "v": 1,
+      "t": "Antalet kartrutor åt öster och norr avgör inte bara hur stor planeten blir, utan också hur många separata kartrutor det finns att tilldela olika områden eller fraktioner. Standard är 15.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainsPerBoardSection": {
+      "v": 1,
+      "t": "Terränger per kartruta",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainsPerBoardSection_Tip": {
+      "v": 1,
+      "t": "Vanligtvis finns det 5 terränger på 1024 meter längs varje sida av en kartruta (25 terränger totalt). En kartruta är därför oftast ungefär 5km stor.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary": {
+      "v": 1,
+      "t": "Namn, sammanfattning, identifierare",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Name": {
+      "v": 1,
+      "t": "Namn",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Name_Tip": {
+      "v": 1,
+      "t": "Ge din planet ett namn. Det behöver inte identifiera den unikt och det gör inget om det ändras.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary2": {
+      "v": 1,
+      "t": "Sammanfattning",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary2_Tip": {
+      "v": 1,
+      "t": "Ge din planet en sammanfattning. Den visas i planetbläddraren, så att du vet vad planeten handlar om innan du läser in den.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2_Tip2": {
+      "v": 1,
+      "t": "Se till att du verkligen förstår vad den här identifieraren betyder. Se fliken <<Grunder om planeter, spara och läsa in>> i den här hjälpen för mer information. .",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DefaultOrigin": {
+      "v": 1,
+      "t": "Standardursprung",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseOne": {
+      "v": 1,
+      "t": "Användning 1",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseOne_Tip": {
+      "v": 1,
+      "t": "När du startar konstruktionsläget i standardläge, startar en handledning eller öppnar huvudmenyn placeras de ut vid denna ursprungspunkt.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseTwo": {
+      "v": 1,
+      "t": "Användning 2",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseTwo_Tip": {
+      "v": 1,
+      "t": "När du ber kartredigeraren att placera ut och spara om alla fordon placeras de ut här.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Requirements": {
+      "v": 1,
+      "t": "Krav",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Requirements_Tip": {
+      "v": 1,
+      "t": "Det bör vara ett stort vattenområde med milt väder. Startpunkten bör ligga vid vattenytan (höjd 0).",
+      "s": 0,
+      "d": ""
+    },
+    "Area_InstanceFleets&Forces": {
+      "v": 1,
+      "t": "Instansens flottor och styrkor",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceFleets": {
+      "v": 1,
+      "t": "Vad är instansens flottor och styrkor",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets&Forces": {
+      "v": 1,
+      "t": "Flottor och styrkor",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets&Forces_Tip": {
+      "v": 1,
+      "t": "Dessa definierar startenheterna för varje fraktion i en instans (kampanj, uppdrag, konstruktionsläge, flerspelarkarta). De kan ha en fördröjd utplaceringstid. Det är det enda sättet att skapa fraktionshögkvarter i kampanjer.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets": {
+      "v": 1,
+      "t": "Flottor",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

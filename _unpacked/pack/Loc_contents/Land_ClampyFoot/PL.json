@@ -1,0 +1,185 @@
+{
+  "Items": {
+    "TechInfo_ClampToGroun": {
+      "v": 1,
+      "t": "Może zaczepiać się o teren",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_SimpleWalker/Crawler": {
+      "v": 1,
+      "t": "Przydaje się do budowy prostego pojazdu kroczącego lub pełzającego.",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_OnlyOneclamped": {
+      "v": 2,
+      "t": "Naraz może być zaciśnięta tylko jedna stopa z zaciskiem niezsynchronizowana z cyklem chodu. Stopy zsynchronizowane z cyklem chodu zaciskają się razem, więc pojazd kroczący może stać na kilku naraz",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Stopa z zaciskiem",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Stopa pojazdu kroczącego, która może zaczepiać się o teren",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToInteract": {
+      "v": 1,
+      "t": "Naciśnij <<Q>>, aby zmienić ustawienia stopy.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Disabled": {
+      "v": 1,
+      "t": "<!Wyłączona!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Clamped": {
+      "v": 1,
+      "t": "<<Zaciśnięta>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ReadyToClamp": {
+      "v": 1,
+      "t": "Gotowa do zaciśnięcia",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_6Axis": {
+      "v": 1,
+      "t": "Po zaciśnięciu pozwala sterować przechyleniem, pochyleniem i odchyleniem",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Forward": {
+      "v": 1,
+      "t": "Korekta ruchu stopy do przodu: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_ForwardNull": {
+      "v": 1,
+      "t": "Brak korekty ruchu stopy do przodu",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Backward": {
+      "v": 1,
+      "t": "Korekta ruchu stopy do tyłu: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_BackwardNull": {
+      "v": 1,
+      "t": "Brak korekty ruchu stopy do tyłu",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Right": {
+      "v": 1,
+      "t": "Korekta ruchu bocznego stopy w prawo: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_RightNull": {
+      "v": 1,
+      "t": "Brak korekty ruchu bocznego stopy w prawo",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Left": {
+      "v": 1,
+      "t": "Korekta ruchu bocznego stopy w lewo: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_LeftNull": {
+      "v": 1,
+      "t": "Brak korekty ruchu bocznego stopy w lewo",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Yaw": {
+      "v": 1,
+      "t": "Moment obrotowy odchylenia: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_YawNull": {
+      "v": 1,
+      "t": "Brak momentu obrotowego odchylenia",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Pitch": {
+      "v": 1,
+      "t": "Moment obrotowy pochylenia: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_PitchNull": {
+      "v": 1,
+      "t": "Brak momentu obrotowego pochylenia",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Roll": {
+      "v": 1,
+      "t": "Moment obrotowy przechylenia: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_RollNull": {
+      "v": 1,
+      "t": "Brak momentu obrotowego przechylenia",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Bearing": {
+      "v": 1,
+      "t": "Obciążenie {0}kN",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Slipping": {
+      "v": 1,
+      "t": "Obciążenie {0}kN, stopa się ślizga: zwiększ przyczepność lub zmniejsz wymagania",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_Unweighted": {
+      "v": 1,
+      "t": "Nie dźwiga ciężaru, więc nie może pchać",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_FootWithNoHip": {
+      "v": 1,
+      "t": "Ta stopa jest na nodze „{0}”, ale żadne biodro nie ma takiej nazwy nogi, więc stopa nie wie, kiedy stanąć. Sprawdź, czy nazwa nogi dokładnie odpowiada nazwie w biodrze.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_FootWithNoLeg": {
+      "v": 2,
+      "t": "Ta stopa podąża za cyklem chodu, ale nie ma nazwy nogi, więc staje i unosi się jednocześnie z każdą inną stopą, a pojazd kroczący nie może zrobić kroku. Naciśnij <<Q>> na stopie i wpisz nazwę nogi z biodra w polu „Nazwa nogi”. Nazwanie biodra nie wystarczy.",
+      "s": 0,
+      "d": ""
+    },
+    "Remark_PointsHolding": {
+      "v": 1,
+      "t": "Zaciśnięta w {0} z {1} punktów",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

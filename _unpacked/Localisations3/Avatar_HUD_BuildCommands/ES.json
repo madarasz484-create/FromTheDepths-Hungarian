@@ -1,0 +1,773 @@
+{
+  "Items": {
+    "String_DismissThisPrompt": {
+      "v": 1,
+      "t": "<color=red> Haz clic derecho para descartar este mensaje (los mensajes se pueden volver a activar en la pestaña 'construir' del menú de opciones).</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_ScrollDown": {
+      "v": 1,
+      "t": "<i>Pulsa <color=cyan>{0}</color> para bajar...</i>",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SavePrefab": {
+      "v": 1,
+      "t": "Guardar prefabricado",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Redo_Desc": {
+      "v": 1,
+      "t": "Rehacer",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Undo_Tip": {
+      "v": 1,
+      "t": "Revertir la última acción de construcción.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PrimaryAction_Place2": {
+      "v": 1,
+      "t": "Colocar {0}",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PrimaryAction_Place": {
+      "v": 1,
+      "t": "<b>Colocar {0}</b>",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PreviousVehicle_Desc": {
+      "v": 1,
+      "t": "Para volver a editar el casco",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Inv_Desc": {
+      "v": 1,
+      "t": "Abrir el inventario",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Mirror_MoveRemove": {
+      "v": 1,
+      "t": "Mover/quitar espejo",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Fill_Tip": {
+      "v": 1,
+      "t": "Llenar",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Replace_Tip": {
+      "v": 1,
+      "t": "Reemplaza los bloques, en lugar de eliminarlos, si mantienes esta tecla al construir.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Extra_ExtraFunctions": {
+      "v": 1,
+      "t": "Funciones extra",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SubObject_SaveLoad": {
+      "v": 1,
+      "t": "Guardar/cargar subobjeto",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Prefab_PrefabMode": {
+      "v": 1,
+      "t": "Modo de prefabricados",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Shrink_ShrinkBlocks": {
+      "v": 1,
+      "t": "Encoger los bloques para ver mejor",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SpecialBuildViews_ViewBlockDensity": {
+      "v": 1,
+      "t": "Para ver la densidad del bloque",
+      "s": 0,
+      "d": ""
+    },
+    "UI_DetectionRanges_ViewingVisible": {
+      "v": 1,
+      "t": "Viendo el alcance visual. Cambia para ver el alcance del radar",
+      "s": 0,
+      "d": ""
+    },
+    "UI_DetectionRanges_Tip": {
+      "v": 1,
+      "t": "Ver diferentes rangos de detección",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PlaceRemove_LeavePermaRemove": {
+      "v": 1,
+      "t": "Salir de eliminar permanente",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PlaceRemove_ActivatePermaRemove": {
+      "v": 1,
+      "t": "Activar eliminar permanente",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PlaceRemove_ActivatePermaBuild": {
+      "v": 1,
+      "t": "Activar construir permanente",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Author_Tip": {
+      "v": 1,
+      "t": "Esta es la información de autoría de la parte del vehículo en la que estás construyendo.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Rename_Desc": {
+      "v": 1,
+      "t": "Renombrar bloque",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Freeze_Tip_Desc_Desc": {
+      "v": 1,
+      "t": "Congelar vehículo",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Freeze_Desc": {
+      "v": 1,
+      "t": "Descongelar vehículo",
+      "s": 0,
+      "d": ""
+    },
+    "UI_BuildStyle_Tip_Desc_Desc": {
+      "v": 1,
+      "t": "Cambiar a basado en mouse",
+      "s": 0,
+      "d": ""
+    },
+    "UI_BuildStyle_Desc": {
+      "v": 1,
+      "t": "Cambiar a basado en teclas",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ForceVisualisation_Tip_Desc_Desc": {
+      "v": 1,
+      "t": "Ver fuerzas propulsoras.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ForceVisualisation_Desc": {
+      "v": 1,
+      "t": "Eliminar la vista de las fuerzas de propulsión",
+      "s": 0,
+      "d": ""
+    },
+    "UI_CutAways_Desc": {
+      "v": 1,
+      "t": "Configurar las vistas en corte.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_CutAways_Tip": {
+      "v": 1,
+      "t": "Activar las vistas en corte. Son ideales para hacer capturas interesantes y enseñar cómo funciona tu vehículo.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Rotation_Buttons": {
+      "v": 1,
+      "t": "Cambia la orientación al colocar con <b>WS AD QE</b>",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Rotation_Tip": {
+      "v": 1,
+      "t": "Cambiar rotación",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Align_Tip": {
+      "v": 1,
+      "t": "Alinear o bloquear la rotación",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PrefabLength_Bar": {
+      "v": 1,
+      "t": "Longitud del prefabricado",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PrefabHeight_Bar": {
+      "v": 1,
+      "t": "Altura del prefabricado",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PrefabHeight_Tip": {
+      "v": 1,
+      "t": "La altura del prefabricado que estás capturando",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PrefabWidth_Tip": {
+      "v": 1,
+      "t": "El ancho del prefabricado que estás capturando",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PrefabWidth_Bar": {
+      "v": 1,
+      "t": "Anchura del prefabricado ",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PrefabLength_Tip": {
+      "v": 1,
+      "t": "La longitud del prefabricado que estás capturando",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Align_Desc": {
+      "v": 1,
+      "t": "Alinear el bloque con la cámara",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Rotation_HoldToChange": {
+      "v": 1,
+      "t": "Mantén pulsado para cambiar la orientación de colocación",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ForceVisualisation_Tip": {
+      "v": 1,
+      "t": "Habilita la visualización de la propulsión, la sustentación y todas las demás fuerzas que actúan sobre el vehículo.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "UI_BuildStyle_Tip": {
+      "v": 1,
+      "t": "Cambia entre construir con el ratón y construir con el teclado.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Freeze_Tip": {
+      "v": 1,
+      "t": "Congela el vehículo para construir de forma más controlada",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Rename_Tip": {
+      "v": 1,
+      "t": "Renombra el bloque sobre el que está el cursor. Puede ser útil para filtrar los bloques a los que afecta un BCA.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PlaceRemove_Tip": {
+      "v": 1,
+      "t": "Coloca bloques en todas las posiciones disponibles o quita todos los bloques existentes.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PlaceRemove_LeavePermaBuild": {
+      "v": 1,
+      "t": "Salir de construcción continua",
+      "s": 0,
+      "d": ""
+    },
+    "UI_DetectionRanges_ViewingHeat": {
+      "v": 1,
+      "t": "Viendo calor. Alterna para ver el alcance de detección visual",
+      "s": 0,
+      "d": ""
+    },
+    "UI_DetectionRanges_ViewingRadar": {
+      "v": 2,
+      "t": "Viendo radar. Alterna para ver el alcance del radar pasivo",
+      "s": 0,
+      "d": ""
+    },
+    "UI_DetectionRanges_ViewingSonar": {
+      "v": 2,
+      "t": "Viendo sónar. Alterna para ver el alcance del sónar pasivo",
+      "s": 0,
+      "d": ""
+    },
+    "UI_DetectionRanges_ViewingWireless": {
+      "v": 1,
+      "t": "Viendo alcance de rastreo inalámbrico. Alterna para desactivar la vista de detección",
+      "s": 0,
+      "d": ""
+    },
+    "UI_DetectionRanges_Cycle": {
+      "v": 1,
+      "t": "Alternar entre alcances de detección",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SpecialBuildViews_Tip": {
+      "v": 1,
+      "t": "Ver distintas vistas especiales de construcción",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SpecialBuildViews_ViewingDensity": {
+      "v": 1,
+      "t": "Viendo densidad- alterna para ver la resistencia frontal",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SpecialBuildViews_ViewingDrag": {
+      "v": 1,
+      "t": "Viendo resistencia- alterna para ver la densidad de coste de los bloques",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SpecialBuildViews_ViewingCostDensity": {
+      "v": 1,
+      "t": "Viendo densidad de coste- alterna para ver sin estructurales ",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SpecialBuildViews_ViewingNoStructural": {
+      "v": 1,
+      "t": "Viendo sin estructurales- alterna para ver solo lo importante",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SpecialBuildViews_ViewingOnlyImportant": {
+      "v": 1,
+      "t": "Viendo solo bloques importantes- alterna para ver superficies",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SpecialBuildViews_ViewingSurfaceComponents": {
+      "v": 2,
+      "t": "Viendo componentes de superficie- alterna para ver imitadores",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Shrink_Tip": {
+      "v": 1,
+      "t": "Encoge los bloques del vehículo para ver mejor",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Shrink_UnshrinkBlocks": {
+      "v": 1,
+      "t": "Restaurar tamaño de bloques",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Prefab_Tip": {
+      "v": 1,
+      "t": "Entra en el modo prefabricado, que permite guardar y reutilizar grandes partes del vehículo.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Prefab_InMode": {
+      "v": 1,
+      "t": "Ahora en modo prefabricado",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SubObject_Tip": {
+      "v": 1,
+      "t": "Cargar y guardar subobjetos",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SubObject_InMode": {
+      "v": 1,
+      "t": "Ahora en modo subobjeto",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Extra_Tip": {
+      "v": 1,
+      "t": "Muestra todo tipo de funciones adicionales y un cursor del ratón",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Extra_DisplayingFunctions": {
+      "v": 1,
+      "t": "Mostrando funciones adicionales",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Swap_Tip": {
+      "v": 1,
+      "t": "Cambia al bloque bajo el cursor",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Swap_Desc": {
+      "v": 1,
+      "t": "Cambiar al bloque bajo el cursor",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Replace_ReplaceBlocks": {
+      "v": 1,
+      "t": "Reemplazando bloques (en lugar de solo quitarlos)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Replace_HoldToReplace": {
+      "v": 1,
+      "t": "Mantén pulsado para reemplazar",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Fill_Desc": {
+      "v": 1,
+      "t": "Rellenar zona (puede no ser posible)",
+      "s": 0,
+      "d": ""
+    },
+    "LayDown": {
+      "v": 1,
+      "t": "Colocar un espejo",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Mirror_Activate": {
+      "v": 1,
+      "t": "Activar construcción en espejo",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Inv_Tip": {
+      "v": 1,
+      "t": "Abrir inventario",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Torch_Tip": {
+      "v": 1,
+      "t": "Activa tu linterna frontal",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Torch_Deactivate": {
+      "v": 1,
+      "t": "Desactivar linterna frontal",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Torch_Activate": {
+      "v": 1,
+      "t": "Activar linterna frontal",
+      "s": 0,
+      "d": ""
+    },
+    "UI_NextVehicle_Tip": {
+      "v": 1,
+      "t": "Vehículo siguiente",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PreviousVehicle_Tip": {
+      "v": 1,
+      "t": "Vehículo anterior",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PrimaryAction_Tip": {
+      "v": 1,
+      "t": "Información sobre la acción principal",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PrimaryAction_Remove": {
+      "v": 1,
+      "t": "<b>Quitar {0}</b>",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PrimaryAction_PlacementImpossible": {
+      "v": 1,
+      "t": "<b>No se puede colocar {0}</b>",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PrimaryAction_FreePaint": {
+      "v": 1,
+      "t": "Pintura libre",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PrimaryAction_CannotAfford": {
+      "v": 1,
+      "t": "No puedes permitirte {0}",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Copy_Tip": {
+      "v": 1,
+      "t": "Copia la configuración del bloque bajo el cursor.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Copy_Desc": {
+      "v": 1,
+      "t": "Copiar configuración del bloque bajo el cursor",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Paste_Tip": {
+      "v": 1,
+      "t": "Pega la configuración copiada en el bloque bajo el cursor.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Paste_Desc": {
+      "v": 1,
+      "t": "Pegar configuración copiada en el bloque bajo el cursor",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Undo_Desc": {
+      "v": 1,
+      "t": "Deshacer",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Redo_Tip": {
+      "v": 1,
+      "t": "Vuelve a realizar la última acción de construcción deshecha.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Key": {
+      "v": 1,
+      "t": "<b>{0}</b>",
+      "s": 0,
+      "d": ""
+    },
+    "Label_PressMiddleMouseButton": {
+      "v": 1,
+      "t": "<i>Pulsa el botón central del ratón para liberar el cursor e interactuar aquí</i>",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SavePrefab_Desc": {
+      "v": 1,
+      "t": "Nuevo prefabricado",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_LoadPrefab": {
+      "v": 1,
+      "t": "Cargar prefabricado",
+      "s": 0,
+      "d": ""
+    },
+    "UI_EraseGroup_Tip": {
+      "v": 1,
+      "t": "Borra todos los bloques del grupo de bloques conectados seleccionado.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "UI_EraseGroup_Desc": {
+      "v": 1,
+      "t": "Borrar grupo de bloques",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ForceVisualisation_RemoveView": {
+      "v": 1,
+      "t": "Ocultar las fuerzas de propulsión",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ForceVisualisation_View": {
+      "v": 1,
+      "t": "Ver las fuerzas de propulsión.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_BuildStyle_KeyBased": {
+      "v": 1,
+      "t": "Cambiar a teclado",
+      "s": 0,
+      "d": ""
+    },
+    "UI_BuildStyle_MouseBased": {
+      "v": 1,
+      "t": "Cambiar a ratón",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Freeze_Unfreeze": {
+      "v": 1,
+      "t": "Descongelar vehículo",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Freeze_Freeze": {
+      "v": 1,
+      "t": "Congelar vehículo",
+      "s": 0,
+      "d": ""
+    },
+    "UI_NextVehicle_EditNext": {
+      "v": 1,
+      "t": "Para editar la siguiente torreta/rotor",
+      "s": 0,
+      "d": ""
+    },
+    "UI_NextVehicle_EditThis": {
+      "v": 1,
+      "t": "Para editar esta torreta/rotor pulsa",
+      "s": 0,
+      "d": ""
+    },
+    "UI_NextVehicle_EditA": {
+      "v": 1,
+      "t": "Para editar una torreta/rotor",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SpecialBuildViews_ViewingMimics": {
+      "v": 1,
+      "t": "Viendo imitadores- alterna para volver a la vista normal",
+      "s": 0,
+      "d": ""
+    },
+    "UI_DetectionRanges_ViewingPassiveRadar": {
+      "v": 1,
+      "t": "Viendo radar pasivo. Alterna para ver el alcance del sónar",
+      "s": 0,
+      "d": ""
+    },
+    "UI_DetectionRanges_ViewingPassiveSonar": {
+      "v": 1,
+      "t": "Viendo sónar pasivo. Alterna para ver el alcance de rastreo inalámbrico",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ConnectionMode_Tip": {
+      "v": 1,
+      "t": "Activa/desactiva la aplicación de las reglas de conexión. Con las reglas de conexión desactivadas puedes colocar bloques en cualquier lugar, y simplemente te avisarán brillando en rojo si acabarán cayéndose.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ConnectionRules_Off": {
+      "v": 1,
+      "t": "Reglas de conexión desactivadas\n<color=red>¡Evita el daño a toda costa!</color>",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ConnectionRules_On": {
+      "v": 1,
+      "t": "Reglas de conexión activadas",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ConnectionRules_OnForced": {
+      "v": 1,
+      "t": "<color=red>Un daño reciente ha forzado la activación de las reglas</color>",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Decorations_Tip": {
+      "v": 1,
+      "t": "Coloca una nueva decoración y edita las decoraciones existentes",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Decorations_Available": {
+      "v": 1,
+      "t": "Colocar/editar decoración",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Decorations_Unavailable": {
+      "v": 1,
+      "t": "Decoraciones no disponibles aquí",
+      "s": 0,
+      "d": ""
+    },
+    "UI_CreateADecorationOn_Tip": {
+      "v": 1,
+      "t": "Crea una decoración en el bloque más cercano con la malla, posición, rotación y color del objeto actual.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PlaceAsDecoration_Desc": {
+      "v": 1,
+      "t": "Colocar como decoración",
+      "s": 0,
+      "d": ""
+    },
+    "UI_BuildT_Tip": {
+      "v": 1,
+      "t": "Abrir herramientas de construcción avanzadas",
+      "s": 0,
+      "d": ""
+    },
+    "UI_buildT_DisplayingFunctions": {
+      "v": 1,
+      "t": "Mostrando herramientas de construcción",
+      "s": 0,
+      "d": ""
+    },
+    "UI_buildT_buildTools": {
+      "v": 1,
+      "t": "Herramientas de construcción avanzadas",
+      "s": 0,
+      "d": ""
+    },
+    "LayDownHorizontal": {
+      "v": 1,
+      "t": "Colocar un espejo horizontal",
+      "s": 0,
+      "d": ""
+    },
+    "UI_MirrorHorizontal_Activate": {
+      "v": 1,
+      "t": "Activar espejo horizontal",
+      "s": 0,
+      "d": ""
+    },
+    "UI_MirrorHorizontal_MoveRemove": {
+      "v": 1,
+      "t": "Mover/quitar espejo horizontal",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrefabMoveAfterPlacing": {
+      "v": 1,
+      "t": "Avanzar tras colocar",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrefabMoveAfterPlacing_Tip": {
+      "v": 1,
+      "t": "Después de colocar un prefabricado, el marcador de construcción pasa más allá en la dirección en la que miras, para que el siguiente quede a su lado.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

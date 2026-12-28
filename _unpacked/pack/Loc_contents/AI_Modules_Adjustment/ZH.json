@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "Attribute_AltitudeAboveLand": {
+      "v": 1,
+      "t": "陆上最低高度{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ShipStayOnWaterAndShallowLand": {
+      "v": 1,
+      "t": "船将停留在水上<<和深度不超过{0}米的陆地上 >>。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_StayOnWater": {
+      "v": 1,
+      "t": "船将停留在深度大于{0}米的水上。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLandAndShallowWater": {
+      "v": 1,
+      "t": "坦克可以在陆地上<<和不超过{0}米深的水中>>行驶。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLand": {
+      "v": 1,
+      "t": "坦克将停留在高出水面{0}米以上的陆地上。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TurningCircle": {
+      "v": 1,
+      "t": "载具的回转圈为{0}米。它将使用{1}米大小的寻路网格，这相当于在全分辨率网格上步长为{2}个元素。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConverted": {
+      "v": 1,
+      "t": "<<由于表面寻路，航路点被转换为海洋/地形高度>>。然后，航路点的高度<<限制为{0}米>>。之后其被调节为<<高于地面至少{1}米>>，最后被调节为<<{3}浪层{2}米>>。",
+      "s": 0,
+      "d": ""
+    },
+    "String_Below": {
+      "v": 1,
+      "t": "低于",
+      "s": 0,
+      "d": ""
+    },
+    "String_Above": {
+      "v": 1,
+      "t": "高于",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimited": {
+      "v": 1,
+      "t": "航路点的高度<<限制为{0}米>>。之后被调节为<<高于地面至少{1}米>>，最后被调为<<{3}浪层{2}米>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime_tip": {
+      "v": 1,
+      "t": "用于估计未来地形高度的时间。例如，如果将其设置为2秒，它将探测在未来2秒时载具下方的地形高度，并使用此高度来调节航路点高度以避免撞到地形。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime": {
+      "v": 1,
+      "t": "地形高度预测时间{0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle_tip": {
+      "v": 3,
+      "t": "此载具实际能做到的最小回转圈。寻路会据此规划路线。\n\n将其设得更小并不会让载具转弯更快，只会让它得到无法完成转弯的路线，这通常表现为<<失控>>警告。如果大型舰船一直出现该警告，请先尝试调大此值。“舰船移动”和“陆地移动”会显示载具实际转过的回转圈。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle": {
+      "v": 1,
+      "t": "回转圈{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding_tip": {
+      "v": 1,
+      "t": "帆船通常不能逆风行驶。如果你的载具非常依赖风帆，取消勾选此框。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding": {
+      "v": 1,
+      "t": "允许逆风寻路",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse_tip": {
+      "v": 1,
+      "t": "如果你的载具无法倒退，取消勾选此框。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse": {
+      "v": 1,
+      "t": "允许倒退",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired_tip": {
+      "v": 1,
+      "t": "你需要的陆地高度。如果你将其设置为-2，你将可以在2米深的水中寻路。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired": {
+      "v": 1,
+      "t": "需要{0}米的地面高度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired_tip": {
+      "v": 1,
+      "t": "如果你将此设置为负值，则可以上岸(-2 = 2米高的岸）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired": {
+      "v": 1,
+      "t": "需要水深{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max_tip": {
+      "v": 1,
+      "t": "最高海拔高度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max": {
+      "v": 1,
+      "t": "最高高度{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater_tip": {
+      "v": 2,
+      "t": "我们在水面上方的最低飞行高度限制。设置为负数则允许在水下行进。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater": {
+      "v": 1,
+      "t": "水上最低高度{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveLand_tip": {
+      "v": 2,
+      "t": "我们在陆地上方的最低飞行高度限制。",
+      "s": 0,
+      "d": ""
+    },
+    "String_xzAdjustedSea": {
+      "v": 1,
+      "t": "碰撞躲避 （方位）",
+      "s": 0,
+      "d": ""
+    },
+    "String_seaSurfacePathfinding": {
+      "v": 1,
+      "t": "海面寻路",
+      "s": 0,
+      "d": ""
+    },
+    "String_colissionAdjusted": {
+      "v": 1,
+      "t": "碰撞躲避 （垂直）",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedSea": {
+      "v": 1,
+      "t": "高度调节",
+      "s": 0,
+      "d": ""
+    },
+    "String_xZAdjustedLand": {
+      "v": 1,
+      "t": "碰撞躲避 （方位）",
+      "s": 0,
+      "d": ""
+    },
+    "String_landSurfacePathfinding": {
+      "v": 1,
+      "t": "陆面寻路",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAdjustedLand": {
+      "v": 1,
+      "t": "碰撞躲避 （垂直）",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedLand": {
+      "v": 1,
+      "t": "高度调节",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAvoidanceXz": {
+      "v": 1,
+      "t": "碰撞躲避 （方位）",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin": {
+      "v": 1,
+      "t": "航路点置于{0}米以内",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin2": {
+      "v": 1,
+      "t": "航路点置于{0}米以内",
+      "s": 0,
+      "d": ""
+    },
+    "String_caVertical": {
+      "v": 1,
+      "t": "碰撞躲避 （垂直）",
+      "s": 0,
+      "d": ""
+    },
+    "String_caAltAdj": {
+      "v": 1,
+      "t": "高度调节",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "高度展望时间{0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "预计在这段时间内会发生的碰撞将触发高度变更躲避例程",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "方位展望时间{0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "预计在这段时间内会发生的碰撞将触发方位变更躲避例程",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel": {
+      "v": 1,
+      "t": "从平均海平面起算",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel_tip": {
+      "v": 2,
+      "t": "“水上最低高度”从平均海平面起算，而不是从载具下方的波浪起算，这样低空高速飞行时波浪不会让悬停控制器反应跳动。请将最低高度设得足够高以越过波浪。默认开启。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimitedMeanSea": {
+      "v": 1,
+      "t": "航路点的高度<<限制为{0}米>>。之后被调节为<<高于地面至少{1}米>>，最后被调节为<<{3}平均海平面{2}米>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConvertedMeanSea": {
+      "v": 1,
+      "t": "<<由于表面寻路，航路点被转换为海洋/地形高度>>。然后，航路点的高度<<限制为{0}米>>。之后被调节为<<高于地面至少{1}米>>，最后被调节为<<{3}平均海平面{2}米>>。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

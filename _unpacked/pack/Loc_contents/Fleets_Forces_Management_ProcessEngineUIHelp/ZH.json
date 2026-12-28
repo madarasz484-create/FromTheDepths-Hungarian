@@ -1,0 +1,383 @@
+{
+  "Items": {
+    "String_First": {
+      "v": 1,
+      "t": "第一",
+      "s": 0,
+      "d": ""
+    },
+    "String_RtgCreationEnergyPerMinute": {
+      "v": 1,
+      "t": "<b> 放射性同位素热电机</b>创造<< {0}能量/分钟>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoRtgProductionCapability": {
+      "v": 1,
+      "t": "没有放射性同位素热电机生产能力",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_SteamTurbineBatteryCharge%": {
+      "v": 1,
+      "t": "汽轮机电池电量{0}％",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_SteamTurbineBatteryCharge%_Tip2": {
+      "v": 1,
+      "t": "更改用于为电池充电的汽轮机的比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_SteamTurbineBatteryCharge%_Tip": {
+      "v": 1,
+      "t": "更改用于为电池充电的汽轮机的比例。",
+      "s": 0,
+      "d": ""
+    },
+    "String_EnergyPerMaterial": {
+      "v": 1,
+      "t": "<b>汽轮机</b>输出<<{0}能量/分钟>> (最大值的{1}％) (<<每材料{2}能量>>)",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoSteamTurbineEnergyProvision": {
+      "v": 1,
+      "t": "没有汽轮机能源供应",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_TopSpeed": {
+      "v": 1,
+      "t": "最高速度",
+      "s": 0,
+      "d": ""
+    },
+    "String_CostsNoPower": {
+      "v": 2,
+      "t": "无需消耗动力或材料即可移动",
+      "s": 0,
+      "d": ""
+    },
+    "String_CruiseSpeed": {
+      "v": 1,
+      "t": "\n巡航速度({0}米/秒)移动成本：\n\t",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaterialPerMinute4": {
+      "v": 2,
+      "t": "<<每分钟{0}材料用于蒸汽引擎>> {1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaterialPerMinute3": {
+      "v": 2,
+      "t": "<<每分钟{0}材料用于蒸汽引擎>> {1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_FuelPerMinute": {
+      "v": 2,
+      "t": "<<每分钟{0}材料用于自定义喷气发动机>> {1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Power": {
+      "v": 1,
+      "t": "<<{0}动力>> {1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Utilisation%3": {
+      "v": 1,
+      "t": " <color=green>(利用率{0}％)</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Utilisation%2": {
+      "v": 1,
+      "t": " <color=green>(利用率{0}％)</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Utilisation%": {
+      "v": 1,
+      "t": " <color=green>(利用率{0}％)</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoAmmoProductionCapability": {
+      "v": 1,
+      "t": "没有弹药生产能力",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaterialPerMinute2": {
+      "v": 1,
+      "t": "<b>弹药生产</b> of <<每分钟{0}弹药>>，每分钟使用{1}材料（需要{2}功率）",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoMaterialHarvestingCapability": {
+      "v": 1,
+      "t": "没有材料收集能力",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaterialPerMinute": {
+      "v": 1,
+      "t": "(在资源区)<b>收获</b><<{0}材料/分钟>>，但需要{1}动力",
+      "s": 0,
+      "d": ""
+    },
+    "String_FuelProductionFuelPerMinute": {
+      "v": 2,
+      "t": "精炼厂以每分钟消耗{1}材料的成本生成<<每分钟{0}>>全球商品",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoFuelProductionCapability": {
+      "v": 1,
+      "t": "没有燃料生产能力",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoFuelEnginePowerProvision": {
+      "v": 1,
+      "t": "没有提供燃料引擎动力",
+      "s": 0,
+      "d": ""
+    },
+    "String_FuelEngineOutputPower": {
+      "v": 2,
+      "t": "<b>燃料引擎</b>输出<<{0}动力>>({1}％电池电量)(<<每材料{2}动力>>)<i>(优先级{3})</i>",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoSteamEnginePowerProvision": {
+      "v": 1,
+      "t": "没有提供蒸汽引擎动力",
+      "s": 0,
+      "d": ""
+    },
+    "String_SteamEngineOutputPower": {
+      "v": 1,
+      "t": "<b>蒸汽引擎</b>输出<<{0}动力>>({1}％电池电量) (<<每材料{2}动力>>) <i>(优先级{3})</i>",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoElectricEnginePowerProvision": {
+      "v": 1,
+      "t": "没有提供电动引擎动力",
+      "s": 0,
+      "d": ""
+    },
+    "String_ElectricEngineOutputPower": {
+      "v": 1,
+      "t": "<b>电动引擎</b>输出<<{0}动力>> <i>(优先级{1})</i>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Undefined": {
+      "v": 1,
+      "t": "未定义",
+      "s": 0,
+      "d": ""
+    },
+    "String_Middle": {
+      "v": 1,
+      "t": "中间",
+      "s": 0,
+      "d": ""
+    },
+    "String_Last": {
+      "v": 1,
+      "t": "最后",
+      "s": 0,
+      "d": ""
+    },
+    "String_Deactivated": {
+      "v": 1,
+      "t": "停用",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_SteamEngineBatteryCharge%_Tip2": {
+      "v": 1,
+      "t": "更改用于为电池充电的蒸汽引擎的比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_SteamEngineBatteryCharge%_Tip": {
+      "v": 1,
+      "t": "更改用于为电池充电的蒸汽引擎的比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_SteamEngineBatteryCharge%": {
+      "v": 1,
+      "t": "蒸汽引擎电池电量{0}％",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FuelEngineBatteryCharge%_Tip2": {
+      "v": 1,
+      "t": "更改用于为电池充电的燃料引擎的比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FuelEngineBatteryCharge%_Tip": {
+      "v": 1,
+      "t": "更改用于为电池充电的燃料引擎的比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FuelEngineBatteryCharge%": {
+      "v": 1,
+      "t": "燃料引擎电池电量{0}％",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PriorityHigh_Tip": {
+      "v": 1,
+      "t": "在游戏外时，先运行{0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PriorityHigh": {
+      "v": 1,
+      "t": "{0}优先级=高",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PriorityMiddle_Tip": {
+      "v": 1,
+      "t": "在游戏外时，在第二阶段运行{0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PriorityMiddle": {
+      "v": 1,
+      "t": "{0}优先级=中等",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PriorityLowest_Tip": {
+      "v": 1,
+      "t": "在游戏外时，(仅在需要时)最后运行{0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PriorityLowest": {
+      "v": 1,
+      "t": "{0}优先级=最低",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Disable_Tip": {
+      "v": 1,
+      "t": "禁用游戏外{0}管道的使用",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Disable": {
+      "v": 1,
+      "t": "禁用{0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CruiseSpeed_Tip": {
+      "v": 1,
+      "t": "在游戏外时，以测得的巡航速度移动(如果你明智的话，可能会减少资源消耗)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CruiseSpeed": {
+      "v": 1,
+      "t": "巡航速度，如果测得",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_TopSpeed_Tip": {
+      "v": 1,
+      "t": "在游戏外时，以曾记录到的最高速度移动",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_CjeGeneratorBatteryCharge%": {
+      "v": 1,
+      "t": "自定义喷气发动机发电机电池充电{0}％",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_CjeGeneratorBatteryCharge%_Tip": {
+      "v": 1,
+      "t": "更改用于电池充电的(在能量模式下)自定义喷气发动机发电机的比例。",
+      "s": 0,
+      "d": ""
+    },
+    "String_CjeGenerator": {
+      "v": 1,
+      "t": "<b>自定义喷气发动机发电机</b>输出<<每分钟{0}能量>>(最大值的{1}％) (<<每材料{2}能量>>)",
+      "s": 0,
+      "d": ""
+    },
+    "String_CjeGeneratorEngineOutputPower": {
+      "v": 1,
+      "t": "<b>自定义喷气发动机发电机引擎</b>输出<<{0}动力>>(<<每材料{1}动力>>) <i>(优先级{2})</i>",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoCjeGeneratorEnergyProvision": {
+      "v": 1,
+      "t": "没有自定义喷气发动机发电机能量",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoCjeGeneratorPowerProvision": {
+      "v": 1,
+      "t": "没有自定义喷气发动机发电机动力",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_CjeGenBatteryCharge%_Tip2": {
+      "v": 1,
+      "t": "更改用于电池充电的(在能量模式下)自定义喷气发动机发电机的比例。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_CjeGenBatteryCharge%": {
+      "v": 1,
+      "t": "自定义喷气发动机发电机电池充电{0}％",
+      "s": 0,
+      "d": ""
+    },
+    "String_Materials": {
+      "v": 1,
+      "t": "你<<需要{0}材料>>，精炼厂才能开始运营。你有{1}。",
+      "s": 0,
+      "d": ""
+    },
+    "String_TopSpeed": {
+      "v": 1,
+      "t": "最高速度({0}米/秒)的移动成本：\n\t",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrategicAntennas": {
+      "v": 1,
+      "t": "<b>战略天线</b>最多使用<<{0}动力>>，仅使用富余动力",
+      "s": 0,
+      "d": ""
+    },
+    "String_AntennaSupply": {
+      "v": 1,
+      "t": " <color=green>(供给率{0}％)</color>",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Zbiornik balastowy",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Zbiorniki balastowe mają 2 modyfikatory: głębokość i wypór. Modyfikator głębokości przyjmuje wartości od 0 do 500 i ustala głębokość, na której rakieta będzie się unosić. Modyfikator wyporu sprawia, że rakieta unosi się (wartość dodatnia), ma wypór neutralny (0) lub tonie (wartość ujemna). Pozostawienie obu modyfikatorów na 0 daje rakietę o neutralnym wyporze, co przydaje się przy budowie torped.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth": {
+      "v": 1,
+      "t": "Głębokość pływania (0 = ignoruj)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth_Desc": {
+      "v": 1,
+      "t": "Balast dostosuje wypór, aby utrzymać rakietę na tej głębokości (zastępuje zmianę wyporu)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy": {
+      "v": 1,
+      "t": "Końcowy wypór",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy_Desc": {
+      "v": 1,
+      "t": "Końcowa siła wyporu torpedy względem grawitacji. -0.5: połowa grawitacji, 0: neutralny, 0.5: połowa grawitacji skierowana w górę. Rakieta bez balastu ma 0.1",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

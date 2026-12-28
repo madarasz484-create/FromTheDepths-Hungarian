@@ -1,0 +1,89 @@
+{
+  "Items": {
+    "Attribute_Threshold": {
+      "v": 1,
+      "t": "Seuil",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Threshold_tip": {
+      "v": 2,
+      "t": "Seuil du signal de commutation au-delà duquel l'interrupteur se ferme et l'entrée principale est transmise à la sortie",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OpenValue": {
+      "v": 1,
+      "t": "Valeur ouverte",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OpenValue_tip": {
+      "v": 1,
+      "t": "Valeur transmise à la sortie quand l'interrupteur est ouvert (la valeur de commutation ne dépasse pas le seuil).",
+      "s": 0,
+      "d": ""
+    },
+    "Return_SwitchIsClosed": {
+      "v": 1,
+      "t": "Signal transmis à la sortie quand l'interrupteur est « fermé \u0001",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ThresholdOfInOrder": {
+      "v": 1,
+      "t": "Le signal de commutation. Il doit dépasser le « seuil \u0001 de {0} pour « fermer \u0001 l'interrupteur et transmettre l'autre signal à la sortie",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Input": {
+      "v": 1,
+      "t": "L'entrée",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DefaultOpenValue": {
+      "v": 1,
+      "t": "Valeur ouverte par défaut",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DefaultValueOfIsPassed": {
+      "v": 1,
+      "t": "Le premier signal d'entrée sort ici quand l'interrupteur est « fermé \u0001. Quand il est « ouvert \u0001, une valeur par défaut de {0} est transmise",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Interrupteur - transmet l'entrée principale à toutes les sorties uniquement quand le « commutateur \u0001 reçoit un signal supérieur à {0}. Sinon, transmet une valeur constante de {1} à toutes les sorties.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Switch": {
+      "v": 1,
+      "t": "Interrupteur",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Switch_tip": {
+      "v": 2,
+      "t": "Transmet l'entrée principale à toutes les sorties uniquement quand le « commutateur \u0001 reçoit un signal supérieur à un seuil. Sinon, transmet une valeur constante de votre choix à toutes les sorties",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LogicGate": {
+      "v": 1,
+      "t": "Porte logique",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LogicGate_tip": {
+      "v": 1,
+      "t": "Une porte logique polyvalente avec un nombre variable d'entrées.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

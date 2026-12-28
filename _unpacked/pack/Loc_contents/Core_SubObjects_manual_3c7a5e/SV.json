@@ -1,0 +1,119 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Ben, gångcykler och lederna som skapar dem",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Gångfordon",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "System",
+      "s": 0,
+      "d": ""
+    },
+    "9f1c0a52-4d3b-4e17-8a26-1b7c05d9e340_header": {
+      "v": 1,
+      "t": "Vad ett gångfordon består av",
+      "s": 0,
+      "d": ""
+    },
+    "9f1c0a52-4d3b-4e17-8a26-1b7c05d9e340_paragraph": {
+      "v": 2,
+      "t": "Ett gångfordon är en <<gångartsgenerator>> och några ben. Generatorn kör en klocka på en namngiven kanal, och varje led och fot på den kanalen följer den med sin egen fas. Två ben en halv cykel isär är en gång. Inget kopplingsdäck behövs.\n\nEtt ben är en led för höften, oftast en andra för knät, ofta en tredje för fotleden, och en <<gripfot>> längst ned som håller fast i marken. Bara höften och knät behövs för att gå. Vilken led du använder för höften beror på hur benet hänger: se nästa avsnitt.\n\n<<Ingenting behöver kopplas in för att driva den.>> Håll framåt för att gå, bakåt för att gå baklänges och släpp för att stanna. AI:n kan köra den på samma sätt. Medan du bygger kan du kryssa i <<kör alltid>> på generatorn för att se cykeln utan att köra.",
+      "s": 0,
+      "d": ""
+    },
+    "2b8e6d14-77af-42c0-9c58-3ea1d0b95f76_header": {
+      "v": 1,
+      "t": "Åt vilket håll ska lederna sitta?",
+      "s": 0,
+      "d": ""
+    },
+    "2b8e6d14-77af-42c0-9c58-3ea1d0b95f76_paragraph": {
+      "v": 2,
+      "t": "Det finns två sätt att hänga ett ben från en led. Spelet räknar ut vilket du har byggt, och byggläget säger till om du har hamnat mittemellan.\n\n<<Hängande bredvid axeln.>> Skruva fast leden på sidan, så att axeln pekar ut ur fordonets sida och benet hänger ned bredvid den som en dörr på sitt gångjärn. Att vrida leden är steget, så ett vanligt <<rotationsblock>> duger. Axeln måste ligga tvärs över gångfordonet: låter du den peka i längdriktningen svänger benet ut åt sidan och gångfordonet paddlar.\n\n<<Hängande från axelns ände.>> Vänd leden så att dess skaft pekar nedåt och bygg benet nedåt längs det. Nu rollar vridningen av leden bara benet runt sin egen längd, så steget behöver en andra axel: använd en <<kulled>>. Skaftet måste peka nedåt, eftersom ståhöjden mäts längs det. Leden måste vara vänd längs fordonet, eftersom det är det plan som benet svänger i. Rolla den ett kvarts varv så svänger benet ut åt sidan.\n\nAtt vara vänd framåt eller bakåt spelar ingen roll, och en höft har ingen backbrytare. En led som är något snedställd kan justeras med reglaget för benets roll på fliken Gångart.\n\nEtt <<knä>> är enklare. Om benet viks åt fel håll, slå på <<omvänd>>. Om leden står i en vinkel när benet är rakt, justera bort det med <<centrum>>.",
+      "s": 0,
+      "d": ""
+    },
+    "60d4a7fb-1e95-4f38-b0c7-8d2569ae31c4_header": {
+      "v": 1,
+      "t": "Vilket block till höften?",
+      "s": 0,
+      "d": ""
+    },
+    "60d4a7fb-1e95-4f38-b0c7-8d2569ae31c4_paragraph": {
+      "v": 2,
+      "t": "Det beror bara på hur benet hänger.\n\nEtt ben som hänger bredvid leden svängs av ledens vridning, så ett <<rotationsblock>> är en bra höft.\n\nEtt ben som hänger i änden av axeln behöver en <<kulled>>. Den ena axeln svänger benet och den andra håller benets roll stilla, eftersom knät, fotleden och foten alla vrids med den rollen. Vridningen stannar där du ställer in den och rör sig inte med cykeln. Ställer du in en av kulledens axlar som höft ställs den andra in också.\n\nEn <<fotled>> följer samma uppdelning. Hängande bredvid sin axel håller den foten plan genom att vrida bort det som lederna ovanför vred. I änden av en axel är den en <<kulled>> riktad mot marken, och den kan också lägga foten plant mot en sluttning.",
+      "s": 0,
+      "d": ""
+    },
+    "a37f2c08-5b61-4d92-8e70-c419af6d8b25_header": {
+      "v": 1,
+      "t": "Ställa in ett ben",
+      "s": 0,
+      "d": ""
+    },
+    "a37f2c08-5b61-4d92-8e70-c419af6d8b25_paragraph": {
+      "v": 2,
+      "t": "På höften öppnar du <<Gångart>> och väljer <<var foten ska vara>>, sedan <<höft>>. Ge benet ett namn. Skriv in lårets och skenbenets längd, hur högt gångfordonet ska stå, hur långt steg du vill ha och hur högt foten ska lyftas.\n\nPå knät väljer du <<var foten ska vara>> och <<knä>>, och ger det samma bennamn. Det behöver inget annat: höften räknar ut hur mycket det böjs.\n\nPå fotleden väljer du <<håll foten plan>>. Montera den vänd nedåt ut ur skenbenets undersida med foten under den, åt samma håll som de andra lederna på benet. Den tar ut lutningen från lederna ovanför så att foten står plant. Det kräver båda ledens axlar, så ställer du in den ena ställs den andra in också.\n\nI en brant sidolutning blir foten plan men pekar tvärs över gångfordonet. I längdriktningen är det exakt.\n\nPå foten slår du på <<tajma med en gångartskanal>>, ger den samma kanal och samma <<bennamn>> som höften, och ställer in dess fäst-fönster så att det matchar höftens ståandel. Utan bennamnet griper och lyfter alla fötter i samma ögonblick och gångfordonet kan inte ta ett steg.",
+      "s": 0,
+      "d": ""
+    },
+    "7c4e1a90-63bd-4f52-9de8-2a0f5c81b743_header": {
+      "v": 1,
+      "t": "Svänga",
+      "s": 0,
+      "d": ""
+    },
+    "7c4e1a90-63bd-4f52-9de8-2a0f5c81b743_paragraph": {
+      "v": 2,
+      "t": "Ett gångfordon styr med benen. När det svänger förkortar benen på svängens insida sina steg medan de på utsidan behåller sina.\n\n<<Styr med benen>> på generatorn anger hur mycket. Vid en halv trampar de inre benen på stället och gångfordonet svänger runt dem. Vid ett går de baklänges och det snurrar på stället. Vid noll tar benen lika långa steg och det svänger enbart på sina <<gripfötter>>.\n\nSteget förkortas bara, det förlängs aldrig. Ett ben på mittlinjen deltar inte i en sväng.",
+      "s": 0,
+      "d": ""
+    },
+    "c58b1e73-9042-4a6d-bf31-72e0d4a95c68_header": {
+      "v": 1,
+      "t": "Titta på det innan du kör det",
+      "s": 0,
+      "d": ""
+    },
+    "c58b1e73-9042-4a6d-bf31-72e0d4a95c68_paragraph": {
+      "v": 2,
+      "t": "Medan fliken <<Gångart>> är öppen ritas benet ut i världen i verklig storlek.\n\nDen <<blå linjen>> är skaftet: den riktning benet löper i. De <<orange strecken>> visar den riktning foten stiger framåt. <<Slingan>> är den bana foten kommer att följa, och det <<magenta korset>> är var foten befinner sig i cykeln just nu.\n\nTvå saker blir <<röda>>. En röd slinga betyder att benet är för kort för att nå den delen, så foten kommer inte fram och skrapar. Röda streck betyder att leden är rollad och att benet skulle svänga åt sidan. Åtgärda båda innan du bygger fler ben på samma sätt.",
+      "s": 0,
+      "d": ""
+    },
+    "e2917d4a-b358-4c06-9d71-05af8362ce19_header": {
+      "v": 1,
+      "t": "Fler än två ben",
+      "s": 0,
+      "d": ""
+    },
+    "e2917d4a-b358-4c06-9d71-05af8362ce19_paragraph": {
+      "v": 2,
+      "t": "Ställ in antalet ben på generatorn och välj ett mönster, numrera sedan varje ben på dess höft. <<Växelvis>> lägger de udda benen en halv cykel från de jämna: en tvåbent gång eller ett fyrbent trav. <<Våg>> sprider benen jämnt över cykeln, för sex eller åtta ben.\n\nMed ett valt mönster räknas fasen ut från bennumret, så du behöver inte skriva in en fas i varje led.",
+      "s": 0,
+      "d": ""
+    },
+    "7d0a63c5-4e18-49bf-a2c9-1b6e57d0842f_header": {
+      "v": 1,
+      "t": "När det inte går",
+      "s": 0,
+      "d": ""
+    },
+    "7d0a63c5-4e18-49bf-a2c9-1b6e57d0842f_paragraph": {
+      "v": 2,
+      "t": "Om ingenting rör sig alls, titta först på generatorn. Cykeln körs bara när gångfordonet körs, så utan gaspådrag står det still. Slå på <<kör alltid>> medan du bygger. Generatorns flik visar cykelns position och listar varje axel som följer den, med dess fas och om den står i marken eller svingar. Två ben som borde växla visar samma fas om de är fel inställda.\n\nOm den rör sig fel varnar byggläget för de flesta misstag: ett ben utan namn, ett knä vars ben saknar höft, två höfter på samma ben, en höft på ett block som inte kan vara en, en höft som är rollad så att benet svänger åt sidan, en höft vars ben inte hänger nedåt, ett steg längre än benet kan nå, ett gångfordon som står helt utsträckt.\n\nOm benen rör sig men gångfordonet står kvar, titta på fötterna. De håller i marken medan benet sveper bakåt, och varje fot behöver bennamnet för höften ovanför för att lämna över från ett ben till nästa. En fot utan det flaggas i byggläget.\n\nOm den går men vinglar, titta på inställningarna för <<nivellering>> på lederna. De korrigerar cykeln för att hålla gångfordonet plant och på markfrigången.\n\n<<Den går, men lutar mer och mer.>> Ett ben som står under gångfordonets mitt kan inte hålla dess tippning. Med benen sida vid sida kan gångfordonet bara hålla sin tippning genom att flytta fötterna framåt och bakåt. Det är vad <<nivellera i längdled>> på höften gör. Inställningsknappen ställer in det åt dig, och byggläget varnar om ingenting håller tippningen. För att stå still i en sluttning, sprid ut benen längs fordonet: inställningsknappen skriver ut hur mycket tippning varje ben kan hålla, stående och stegande.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

@@ -1,0 +1,83 @@
+{
+  "Items": {
+    "Body_Cone": {
+      "v": 1,
+      "t": "Die Strahlbreite tauscht Abdeckung gegen Stärke: Die vierfache Fläche bewirkt bei jeder Rakete darin nur ein Viertel des Zielfehlers. Schmale Strahlen wirken stark, aber der Kopf muss eine Rakete darin halten. Ein Störsender kann einer Rakete höchstens {0}m Fehler hinzufügen.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Controller": {
+      "v": 2,
+      "t": "Der Controller wählt die Rakete anhand seiner Regelsätze aus und dreht den Kopf zu ihr, nach denselben Regeln wie bei seinen anderen Waffen: mit einem Mainframe verbunden, Feuern eingeschaltet und innerhalb des eigenen Schussfelds des Störsenders. Er nimmt nur ferngelenkte oder Lua-gelenkte Raketen in seiner Reichweite an, kann sich also einen Controller mit Geschützen teilen und erhält die beste Rakete auf der Liste, die er stören kann.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_PowerWhileAimed": {
+      "v": 1,
+      "t": "Leistung wird nur aufgenommen, solange ein Controller ihn auf eine Rakete ausgerichtet hat, die er stören kann. Der Strahl stört dann jede erkannte ferngelenkte oder Lua-gelenkte Rakete in seinem Kegel, nicht nur diese eine.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_State": {
+      "v": 1,
+      "t": "Stört {0} Rakete(n), nimmt {1} von {2} Leistung auf",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Strength": {
+      "v": 1,
+      "t": "Stärke x{0} eines Strahls mit {1}° Halbwinkel. Ein Störsender fügt einer Rakete höchstens {2}m Fehler hinzu. Reichweite {3}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Jammer": {
+      "v": 1,
+      "t": "Störsender",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Jammer_Tip": {
+      "v": 1,
+      "t": "Stellt Leistung und Strahlbreite des Störsenders ein",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Controller2": {
+      "v": 2,
+      "t": "Der Controller dreht den Kopf zur besten Rakete auf seiner Liste, die der Störsender stören kann: eine mit Fernlenkung, Lua-Empfänger oder Steckplatinen-Empfänger in Reichweite. Es gelten die üblichen Waffenregeln: mit einem Mainframe verbunden, Feuern eingeschaltet und die Rakete innerhalb des Schussfelds des Störsenders. Er kann sich einen Controller mit Geschützen teilen.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_PowerWhileAimed2": {
+      "v": 1,
+      "t": "Leistung wird nur aufgenommen, solange ein Controller ihn auf eine Rakete ausgerichtet hat, die er stören kann. Der Strahl stört dann jede erkannte Rakete mit Fernlenkung, Lua-Empfänger oder Steckplatinen-Empfänger in seinem Kegel, nicht nur diese eine.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Sight": {
+      "v": 2,
+      "t": "Der Strahl braucht freie Sicht auf jede Rakete. Gelände und Fahrzeugblöcke halten ihn auf, auch die dieses Fahrzeugs. Montiere den Störsender deshalb dort, wo er den Himmel sehen kann.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Breadboard": {
+      "v": 1,
+      "t": "Wenn nichts ihn ausrichtet, ruht der Kopf in den Ruhewinkeln. Eine Steckplatine kann den Kopf drehen, indem sie diese setzt, und den Strahl mit 'Jetzt feuern' einschalten.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_PowerWhileAimed3": {
+      "v": 2,
+      "t": "Leistung wird nur aufgenommen, solange der Strahl an ist: wenn ein Controller ihn auf eine Rakete ausgerichtet hat, die er stören kann, oder eine Steckplatine ihn feuert. Der Strahl stört dann jede erfasste Rakete in seinem Kegel, die Fernlenkung, Lua-Empfänger oder Steckplatinen-Empfänger hat.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Jammer_Tip2": {
+      "v": 1,
+      "t": "Stellt Leistung, Strahlbreite und Ruhewinkel des Störsenders ein",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

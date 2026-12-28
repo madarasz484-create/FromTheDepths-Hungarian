@@ -1,0 +1,167 @@
+{
+  "Items": {
+    "Attribute_UseVelocity": {
+      "v": 1,
+      "t": "Usar velocidad en vez de dirección frontal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseVelocity_tip": {
+      "v": 2,
+      "t": "¿Debemos maniobrar según la velocidad de la plataforma en vez del vector frontal? Esto suele ayudar a evitar que un avión caiga al agua. Solo actúa por encima de 10m/s de velocidad.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WanderDistance": {
+      "v": 1,
+      "t": "Distancia de deambulación {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrderCompleteDistance": {
+      "v": 1,
+      "t": "Distancia de orden completada {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrderCompleteDistance_tip": {
+      "v": 1,
+      "t": "La distancia entre nosotros y nuestro punto de ruta a la que lo consideramos alcanzado y pasamos al siguiente",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch": {
+      "v": 2,
+      "t": "Cabeceo máx. para control de altitud: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch_tip": {
+      "v": 1,
+      "t": "Cuánto cabeceo se puede usar para controlar la altitud",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnsAboveAngle": {
+      "v": 2,
+      "t": "Virajes inclinados por encima de: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnsAboveAngle_tip": {
+      "v": 1,
+      "t": "Usa virajes inclinados cuando el giro es más cerrado que este ángulo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRoll": {
+      "v": 2,
+      "t": "Alabeo máximo en virajes inclinados: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRoll_tip": {
+      "v": 1,
+      "t": "El alabeo máximo que se usa al hacer virajes inclinados",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Forward/BackwardsMovement": {
+      "v": 3,
+      "t": "Cabeceo máx. para avanzar/retroceder: +/-{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Forward/BackwardsMovement_tip": {
+      "v": 2,
+      "t": "Magnitud máxima de cabeceo para ayudar al movimiento adelante/atrás. Al moverse hacia atrás se usará el cabeceo opuesto.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Left/RightMovement": {
+      "v": 3,
+      "t": "Alabeo para izquierda/derecha: +/-{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Left/RightMovement_tip": {
+      "v": 1,
+      "t": "Magnitud máxima de alabeo para ayudar al movimiento lateral",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnGradualRollIncrease": {
+      "v": 2,
+      "t": "Aumento gradual del alabeo en viraje a lo largo de: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnGradualRollIncrease_tip": {
+      "v": 1,
+      "t": "El ángulo de alabeo del viraje inclinado va de 0° en el ángulo mínimo al máximo en el mínimo más este ángulo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchType": {
+      "v": 2,
+      "t": "Tipo de cabeceo {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollControlModuleNotUsed": {
+      "v": 1,
+      "t": "Módulo de control de alabeo no usado",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchControlModuleNotUsed": {
+      "v": 1,
+      "t": "Módulo de control de cabeceo no usado",
+      "s": 0,
+      "d": ""
+    },
+    "String_YawControlModuleNotUsed": {
+      "v": 1,
+      "t": "Módulo de control de guiñada no usado",
+      "s": 0,
+      "d": ""
+    },
+    "String_Forward/BackControlModuleNotUsed": {
+      "v": 1,
+      "t": "Módulo de control adelante/atrás no usado",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeControlModuleNotUsed": {
+      "v": 1,
+      "t": "Módulo de control lateral no usado",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverControlModuleNotUsed": {
+      "v": 1,
+      "t": "Módulo de control vertical no usado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnorePitchLock": {
+      "v": 1,
+      "t": "Ignorar el cabeceo pedido por el comportamiento",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnorePitchLock_tip": {
+      "v": 1,
+      "t": "Algunos comportamientos intentan forzarnos a cabecear a cierto ángulo. Activa esto para ignorar esas órdenes. Puede ser útil para helicópteros que necesitan cabecear para moverse.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WanderDistance_tip": {
+      "v": 2,
+      "t": "Fuera de combate y en reposo alrededor de un punto de ruta completado, ¿cuánto debemos alejarnos de él (o rodearlo, en el caso de Avión 2.0) antes de dar la vuelta para apuntar a él de nuevo? Conviene ajustarlo alto para aviones, para que no den vueltas en espiral sin fin.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

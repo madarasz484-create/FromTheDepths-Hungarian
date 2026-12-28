@@ -1,0 +1,59 @@
+{
+  "Items": {
+    "Tip_Tracking": {
+      "v": 1,
+      "t": "Tracking {0} (and is currently {1})",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\DetectionComponents\\AiTrackerComponent.cs"
+    },
+    "Tip_Locked": {
+      "v": 1,
+      "t": "Locked on!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\DetectionComponents\\AiTrackerComponent.cs"
+    },
+    "Tip_Struggling": {
+      "v": 1,
+      "t": "Struggling to accept the target handover",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\DetectionComponents\\AiTrackerComponent.cs"
+    },
+    "Tip_BeamWasObscured": {
+      "v": 1,
+      "t": "<!The laser beam was obscurred by smoke the last time it was fired!>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\DetectionComponents\\AiTrackerComponent.cs"
+    },
+    "Tip_TrackingNothing": {
+      "v": 1,
+      "t": "Tracking nothing",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\DetectionComponents\\AiTrackerComponent.cs"
+    },
+    "TechInfo_TrackingComponentsRequireActualLine": {
+      "v": 2,
+      "t": "Tracking components cannot create initial detections on a target- you must have wider field of view systems to provide these. Tracking components require actual line of sight to their targets in order to produce detections on them. All tracking components have a field of view of 10x10 degrees so to successfully hand over to a tracker you need to have a reasonably good bearing accuracy.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\DetectionComponents\\AiTrackerComponent.cs"
+    },
+    "TechInfo_BearingFocus": {
+      "v": 1,
+      "t": "Counts as a bearing-focused tracker in tracker assignment.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\DetectionComponents\\AiTrackerComponent.cs"
+    },
+    "TechInfo_RangeFocus": {
+      "v": 1,
+      "t": "Counts as a range-focused tracker in tracker assignment.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\DetectionComponents\\AiTrackerComponent.cs"
+    },
+    "TechInfo_DegradedBySmoke": {
+      "v": 2,
+      "t": "Enemy smoke between it and its target makes its tracking less accurate, but never blinds it. It sees through its own side's smoke, like other lasers.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Ai\\DetectionComponents\\AiTrackerComponent.cs"
+    }
+  },
+  "Language": 1
+}

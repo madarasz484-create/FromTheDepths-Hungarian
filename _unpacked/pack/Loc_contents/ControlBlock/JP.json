@@ -1,0 +1,6563 @@
+{
+  "Items": {
+    "Status_Disabled": {
+      "v": 1,
+      "t": "<color=red><b>無効化</b></color>",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SlaveCondition": {
+      "v": 1,
+      "t": "スレーブ条件は、「AND」ロジックゲートを使用して接続されている通常のACBにその条件を「追加」するため、通常のACBを実行するには両方の条件を満たす必要がある",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SlaveAction": {
+      "v": 1,
+      "t": "接続されている通常のACBが実行されると、スレーブアクションが実行される。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ConnectionRequirements": {
+      "v": 1,
+      "t": "スレーブACBが接続されるためには、通常のACBに到達するまで、スレーブACBが他のACBに接触する必要がある",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ConnectionMultiple": {
+      "v": 1,
+      "t": "スレーブACBは複数の通常のACBに接続することが可能",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Modes": {
+      "v": 7,
+      "t": "ACBには3つのモードがある：\n\t・通常のACB（条件とアクションが設定されている）\n\t・スレーブアクション（アクションのみ設定）\n\t・スレーブ構成（構成のみ設定）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TooSoon": {
+      "v": 1,
+      "t": "<&すぐには実行できない&>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_DelayedExecution": {
+      "v": 1,
+      "t": "<<進行中の実行遅延>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Executing": {
+      "v": 1,
+      "t": "<*実行中*>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Activate": {
+      "v": 1,
+      "t": "作動させる",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SlaveAction": {
+      "v": 1,
+      "t": "これはスレーブアクションのACB",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SlaveCondition": {
+      "v": 1,
+      "t": "これはスレーブ条件のACB",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Priority": {
+      "v": 1,
+      "t": "優先度：",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Disabled": {
+      "v": 1,
+      "t": "<!無効化!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Description": {
+      "v": 1,
+      "t": "制御可能なブロックの自動化を可能にする",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Name": {
+      "v": 1,
+      "t": "自動制御ブロック（ACB）",
+      "s": 0,
+      "d": ""
+    },
+    "Status_Enabled": {
+      "v": 1,
+      "t": "有効化",
+      "s": 0,
+      "d": ""
+    },
+    "Status_TooSoon": {
+      "v": 1,
+      "t": "<color=grey>すぐには実行できない</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Status_DelayedExecution": {
+      "v": 1,
+      "t": "<color=cyan><i>遅延処理中</i></color>",
+      "s": 0,
+      "d": ""
+    },
+    "Status_Executing": {
+      "v": 1,
+      "t": "<color=lime><b>実行中</b></color>",
+      "s": 0,
+      "d": ""
+    },
+    "ActionNone": {
+      "v": 1,
+      "t": "なし",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AffectRange_Tip": {
+      "v": 1,
+      "t": "ブロックが影響を受ける範囲を変更する。このスライダが一杯になると、ビークル上のすべてのブロックが影響される。距離はブロック単位で測定される（ユークリッド距離ではなくマンハッタン距離を使用する）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AffectRange": {
+      "v": 1,
+      "t": "効果範囲 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EffectDelay_Tip": {
+      "v": 1,
+      "t": "トリガーパルスが発生してから実際に効果が発生するまでの遅延時間（秒単位）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EffectDelay": {
+      "v": 1,
+      "t": "効果の遅延 {0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Enabled_Tip": {
+      "v": 1,
+      "t": "自動制御ブロックをオンオフにする",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Enabled": {
+      "v": 1,
+      "t": "有効化",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Priority_Tip": {
+      "v": 1,
+      "t": "ACB は優先順位の高い順に実行される。2 つの ACB が同じ優先順位の場合は、先に配置された ACB が先に実行される",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Priority": {
+      "v": 1,
+      "t": "優先度 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Description_Pressed": {
+      "v": 1,
+      "t": "押されたら",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "<<Q>>を押して設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ConnectionRequired": {
+      "v": 1,
+      "t": "スレーブACBは、少なくとも1つの通常ACBに「接続」されていなければならない",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToRandom": {
+      "v": 1,
+      "t": "ランダムにセット",
+      "s": 0,
+      "d": ""
+    },
+    "Detector_SetOnOff_ToolTip": {
+      "v": 1,
+      "t": "索敵機器のオン／オフ切り替え",
+      "s": 0,
+      "d": ""
+    },
+    "Detector_SetOnOff_Description": {
+      "v": 1,
+      "t": "検知コンポーネントを[value]にする",
+      "s": 0,
+      "d": ""
+    },
+    "Detector_SetOnOff": {
+      "v": 1,
+      "t": "オン／オフ切り替え",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBehaviour_ToolTip": {
+      "v": 1,
+      "t": "選択したビヘイビアをメインフレームにセット（ある場合）",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBehaviour": {
+      "v": 1,
+      "t": "ビヘイビアをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBehaviour_Description": {
+      "v": 1,
+      "t": "メインフレームのビヘイビアを [value] に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseMovement_ToolTip": {
+      "v": 1,
+      "t": "動きを止める",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseMovement_Description": {
+      "v": 1,
+      "t": "動きをオフに切り替え",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseMovement": {
+      "v": 1,
+      "t": "動きを止める",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_Fire_ToolTip": {
+      "v": 1,
+      "t": "武器制御を有効化",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_Fire_Description": {
+      "v": 1,
+      "t": "武器をオンに切り替え",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_Fire": {
+      "v": 1,
+      "t": "射撃を許可",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseFire_ToolTip": {
+      "v": 1,
+      "t": "武器制御を無効化",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseFire_Description": {
+      "v": 1,
+      "t": "武器をオフに切り替え",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseFire": {
+      "v": 1,
+      "t": "射撃停止",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_FLEET_MOVE_ToolTip": {
+      "v": 1,
+      "t": "メインフレームを艦隊移動モードにセット",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_FLEET_MOVE_Description": {
+      "v": 1,
+      "t": "メインフレームを艦隊移動に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_FLEET_MOVE": {
+      "v": 1,
+      "t": "艦隊移動",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_PATROL_ToolTip": {
+      "v": 1,
+      "t": "メインフレームをパトロールモードにセット",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_PATROL_Description": {
+      "v": 1,
+      "t": "メインフレームをパトロールに設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_PATROL": {
+      "v": 1,
+      "t": "パトロール",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_COMBAT_ToolTip": {
+      "v": 1,
+      "t": "メインフレームを戦闘モードにセット",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_COMBAT_Description": {
+      "v": 1,
+      "t": "メインフレームを戦闘に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_COMBAT": {
+      "v": 1,
+      "t": "戦闘",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_OFF_ToolTip": {
+      "v": 1,
+      "t": "メインフレームをオフにする",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_OFF_Description": {
+      "v": 1,
+      "t": "武器の使用や動作をしない",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_OFF": {
+      "v": 1,
+      "t": "オフ",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_ON_ToolTip": {
+      "v": 1,
+      "t": "武器制御を有効にして、動作を無効化",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_ON_Description": {
+      "v": 1,
+      "t": "武器は有効だが移動は無効",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_ON": {
+      "v": 1,
+      "t": "武器のみ",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_SetSizeTo_ToolTip": {
+      "v": 1,
+      "t": "気球の大きさの比率をセット（0から1）",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_SetSizeTo_Description": {
+      "v": 1,
+      "t": "気球の大きさを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_SetSizeTo": {
+      "v": 1,
+      "t": "大きさをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Disable_ToolTip": {
+      "v": 1,
+      "t": "気球を切り離す",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Disable_Description": {
+      "v": 1,
+      "t": "気球を無効化",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Disable": {
+      "v": 1,
+      "t": "無効化",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Activate_ToolTip": {
+      "v": 1,
+      "t": "気球を有効化",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Activate_Description": {
+      "v": 1,
+      "t": "気球を有効化",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Activate": {
+      "v": 1,
+      "t": "作動させる",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoil_Set_ToolTip": {
+      "v": 1,
+      "t": "水中翼の角度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoil_Set_Description": {
+      "v": 1,
+      "t": "水中翼の角度を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoil_Set": {
+      "v": 1,
+      "t": "角度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_SetValue_ToolTip": {
+      "v": 1,
+      "t": "ヘリウムポンプの比率をセット",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_SetValue_Description": {
+      "v": 1,
+      "t": "ヘリウムポンプを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_SetValue": {
+      "v": 1,
+      "t": "浮力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_Disable_ToolTip": {
+      "v": 1,
+      "t": "ヘリウムポンプを無効化",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_Disable_Description": {
+      "v": 1,
+      "t": "ヘリウムポンプを無効化",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_Disable": {
+      "v": 1,
+      "t": "無効化",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_ActivateAtFull_ToolTip": {
+      "v": 1,
+      "t": "ヘリウムポンプを100%にセット",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_ActivateAtFull_Description": {
+      "v": 1,
+      "t": "ヘリウムポンプを100%で作動させる",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_ActivateAtFull": {
+      "v": 1,
+      "t": "100%で作動させる",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_SetValue_ToolTip": {
+      "v": 1,
+      "t": "エアポンプの比率をセット",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_SetValue_Description": {
+      "v": 1,
+      "t": "エアポンプを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_SetValue": {
+      "v": 1,
+      "t": "浮力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_Disable_ToolTip": {
+      "v": 1,
+      "t": "エアポンプを無効化",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_Disable_Description": {
+      "v": 1,
+      "t": "エアポンプを無効化",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_Disable": {
+      "v": 1,
+      "t": "無効化",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_ActivateAtFull_ToolTip": {
+      "v": 1,
+      "t": "エアポンプを100%にセット",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_ActivateAtFull_Description": {
+      "v": 1,
+      "t": "エアポンプを100%で作動させる",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_ActivateAtFull": {
+      "v": 1,
+      "t": "100%で作動させる",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlocks_Tooltip": {
+      "v": 1,
+      "t": "音ブロックの動作",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlocks": {
+      "v": 1,
+      "t": "音ブロック",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispensers_Tooltip": {
+      "v": 1,
+      "t": "スモークディスペンサーの動作",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispensers": {
+      "v": 1,
+      "t": "スモークディスペンサー",
+      "s": 0,
+      "d": ""
+    },
+    "MissileLaserEmitters_Tooltip": {
+      "v": 1,
+      "t": "ミサイルレーザーエミッターの動作",
+      "s": 0,
+      "d": ""
+    },
+    "MissileLaserEmitters": {
+      "v": 1,
+      "t": "ミサイルレーザーエミッター",
+      "s": 0,
+      "d": ""
+    },
+    "HologramProjectors_Tooltip": {
+      "v": 1,
+      "t": "ホログラムプロジェクターの動作",
+      "s": 0,
+      "d": ""
+    },
+    "HologramProjectors": {
+      "v": 1,
+      "t": "ホログラムプロジェクター",
+      "s": 0,
+      "d": ""
+    },
+    "VideoScreens_Tooltip": {
+      "v": 1,
+      "t": "ビデオスクリーンの動作",
+      "s": 0,
+      "d": ""
+    },
+    "VideoScreens": {
+      "v": 1,
+      "t": "ビデオスクリーン",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerators_Tooltip": {
+      "v": 1,
+      "t": "煙生成器の動作",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerators": {
+      "v": 1,
+      "t": "煙生成器",
+      "s": 0,
+      "d": ""
+    },
+    "Spotlights_Tooltip": {
+      "v": 1,
+      "t": "スポットライトの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Spotlights": {
+      "v": 1,
+      "t": "スポットライト",
+      "s": 0,
+      "d": ""
+    },
+    "Lights_Tooltip": {
+      "v": 1,
+      "t": "ライトの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Lights": {
+      "v": 1,
+      "t": "ライト",
+      "s": 0,
+      "d": ""
+    },
+    "Misc_ActionCategory": {
+      "v": 1,
+      "t": "その他",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValves_Tooltip": {
+      "v": 1,
+      "t": "蒸気バルブの動作",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValves": {
+      "v": 1,
+      "t": "蒸気バルブ",
+      "s": 0,
+      "d": ""
+    },
+    "SteamBoilers_Tooltip": {
+      "v": 2,
+      "t": "蒸気ボイラーコントローラーの動作",
+      "s": 0,
+      "d": ""
+    },
+    "SteamBoilers": {
+      "v": 1,
+      "t": "蒸気ボイラー",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngines_Tooltip": {
+      "v": 1,
+      "t": "燃料エンジンの動作",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngines": {
+      "v": 1,
+      "t": "燃料エンジン",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngines_Tooltip": {
+      "v": 1,
+      "t": "電気エンジンの動作",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngines": {
+      "v": 1,
+      "t": "電気エンジン",
+      "s": 0,
+      "d": ""
+    },
+    "Power_ActionCategory": {
+      "v": 1,
+      "t": "出力",
+      "s": 0,
+      "d": ""
+    },
+    "Refineries_Tooltip": {
+      "v": 1,
+      "t": "精製装置の動作",
+      "s": 0,
+      "d": ""
+    },
+    "Refineries": {
+      "v": 1,
+      "t": "精製装置",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessors_Tooltip": {
+      "v": 1,
+      "t": "弾薬生成器の動作",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessors": {
+      "v": 1,
+      "t": "弾薬生成器",
+      "s": 0,
+      "d": ""
+    },
+    "Resources_ActionCategory": {
+      "v": 1,
+      "t": "リソース",
+      "s": 0,
+      "d": ""
+    },
+    "SimpleWeapons_Tooltip": {
+      "v": 1,
+      "t": "シンプルウェポンの動作",
+      "s": 0,
+      "d": ""
+    },
+    "SimpleWeapons": {
+      "v": 1,
+      "t": "シンプルウェポン",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffDecoys_Tooltip": {
+      "v": 1,
+      "t": "チャフエミッターの動作",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffDecoys": {
+      "v": 1,
+      "t": "チャフエミッター",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoys_Tooltip": {
+      "v": 1,
+      "t": "ソナーデコイの動作",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoys": {
+      "v": 1,
+      "t": "ソナーデコイ",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoys_Tooltip": {
+      "v": 1,
+      "t": "レーダーデコイの動作",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoys": {
+      "v": 1,
+      "t": "レーダーデコイ",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoys_Tooltip": {
+      "v": 1,
+      "t": "ヒートデコイの動作",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoys": {
+      "v": 1,
+      "t": "ヒートデコイ",
+      "s": 0,
+      "d": ""
+    },
+    "PoweredDecoys_Tooltip": {
+      "v": 1,
+      "t": "すべての出力デコイの動作（ヒート、レーダー、ソナー）",
+      "s": 0,
+      "d": ""
+    },
+    "PoweredDecoys": {
+      "v": 1,
+      "t": "出力デコイ",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoIntakes_Tooltip": {
+      "v": 1,
+      "t": "弾薬供給機の動作",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoIntakes": {
+      "v": 1,
+      "t": "弾薬供給機",
+      "s": 0,
+      "d": ""
+    },
+    "Lasers_Tooltip": {
+      "v": 1,
+      "t": "レーザーの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Lasers": {
+      "v": 1,
+      "t": "レーザー",
+      "s": 0,
+      "d": ""
+    },
+    "APS_Tooltip": {
+      "v": 1,
+      "t": "アドバンスドキャノンの動作",
+      "s": 0,
+      "d": ""
+    },
+    "APS": {
+      "v": 1,
+      "t": "アドバンスドキャノン",
+      "s": 0,
+      "d": ""
+    },
+    "Missiles_Tooltip": {
+      "v": 1,
+      "t": "ミサイルの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Missiles": {
+      "v": 1,
+      "t": "ミサイル",
+      "s": 0,
+      "d": ""
+    },
+    "Weapons_Tooltip": {
+      "v": 1,
+      "t": "武器の動作",
+      "s": 0,
+      "d": ""
+    },
+    "Weapons": {
+      "v": 1,
+      "t": "武器",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_Tooltip": {
+      "v": 1,
+      "t": "LAMSの動作",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS": {
+      "v": 1,
+      "t": "LAMS",
+      "s": 0,
+      "d": ""
+    },
+    "Shields_Tooltip": {
+      "v": 1,
+      "t": "シールドプロジェクターの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Shields": {
+      "v": 1,
+      "t": "シールドプロジェクター",
+      "s": 0,
+      "d": ""
+    },
+    "WeaponsDefenses_ActionCategory": {
+      "v": 1,
+      "t": "武器／防御",
+      "s": 0,
+      "d": ""
+    },
+    "Sails_Tooltip": {
+      "v": 1,
+      "t": "帆の動作",
+      "s": 0,
+      "d": ""
+    },
+    "Sails": {
+      "v": 1,
+      "t": "帆",
+      "s": 0,
+      "d": ""
+    },
+    "Warp_Tooltip": {
+      "v": 1,
+      "t": "ワープドライブの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Warp": {
+      "v": 1,
+      "t": "ワープドライブ",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_Tooltip": {
+      "v": 1,
+      "t": "推力コンポーネントの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion": {
+      "v": 1,
+      "t": "推力コンポーネント",
+      "s": 0,
+      "d": ""
+    },
+    "Controls_ActionCategory": {
+      "v": 1,
+      "t": "コントロール",
+      "s": 0,
+      "d": ""
+    },
+    "Turrets_Tooltip": {
+      "v": 1,
+      "t": "タレットの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Turrets": {
+      "v": 1,
+      "t": "タレット",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Tooltip": {
+      "v": 1,
+      "t": "ドッキングステーションの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Docking": {
+      "v": 1,
+      "t": "ドッキングステーション",
+      "s": 0,
+      "d": ""
+    },
+    "Spawners_Tooltip": {
+      "v": 1,
+      "t": "ビークルスポナーの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Spawners": {
+      "v": 1,
+      "t": "ビークルブループリントスポナー",
+      "s": 0,
+      "d": ""
+    },
+    "Pistons_Tooltip": {
+      "v": 1,
+      "t": "ピストンの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Pistons": {
+      "v": 1,
+      "t": "ピストン",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblocks_Tooltip": {
+      "v": 1,
+      "t": "スピンブロックの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblocks": {
+      "v": 1,
+      "t": "スピンブロック",
+      "s": 0,
+      "d": ""
+    },
+    "MovingPartsDrones_ActionCategory": {
+      "v": 1,
+      "t": "可動部／ドローン",
+      "s": 0,
+      "d": ""
+    },
+    "Simulators_Tooltip": {
+      "v": 1,
+      "t": "エネミーシミュレーターの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Simulators": {
+      "v": 1,
+      "t": "エネミーシミュレーター",
+      "s": 0,
+      "d": ""
+    },
+    "_Tooltip": {
+      "v": 1,
+      "t": "無線受信機の動作",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceivers": {
+      "v": 1,
+      "t": "無線受信機",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitters_Tooltip": {
+      "v": 1,
+      "t": "無線送信機の動作",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitters": {
+      "v": 1,
+      "t": "無線送信機",
+      "s": 0,
+      "d": ""
+    },
+    "GPPIDs_Tooltip": {
+      "v": 1,
+      "t": "汎用PIDの動作",
+      "s": 0,
+      "d": ""
+    },
+    "GPPIDs": {
+      "v": 1,
+      "t": "汎用PID",
+      "s": 0,
+      "d": ""
+    },
+    "ACBs_Tooltip": {
+      "v": 1,
+      "t": "ACBの動作",
+      "s": 0,
+      "d": ""
+    },
+    "ACBs": {
+      "v": 1,
+      "t": "ACB",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_Tooltip": {
+      "v": 1,
+      "t": "照準位置選択カードの動作",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint": {
+      "v": 1,
+      "t": "照準位置選択カード",
+      "s": 0,
+      "d": ""
+    },
+    "Detection_Tooltip": {
+      "v": 1,
+      "t": "索敵装置の動作",
+      "s": 0,
+      "d": ""
+    },
+    "Detection": {
+      "v": 1,
+      "t": "検知コンポーネント",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframes_Tooltip": {
+      "v": 1,
+      "t": "メインフレームの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframes": {
+      "v": 1,
+      "t": "メインフレーム",
+      "s": 0,
+      "d": ""
+    },
+    "AI_ActionCategory": {
+      "v": 1,
+      "t": "AI",
+      "s": 0,
+      "d": ""
+    },
+    "Balloons_Tooltip": {
+      "v": 1,
+      "t": "熱気球の動作",
+      "s": 0,
+      "d": ""
+    },
+    "Balloons": {
+      "v": 1,
+      "t": "気球",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoils_Tooltip": {
+      "v": 1,
+      "t": "水中翼の動作",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoils": {
+      "v": 1,
+      "t": "水中翼",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPumps_Tooltip": {
+      "v": 1,
+      "t": "ヘリウムポンプの動作",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPumps": {
+      "v": 1,
+      "t": "ヘリウムポンプ",
+      "s": 0,
+      "d": ""
+    },
+    "AirPumps_Tooltip": {
+      "v": 1,
+      "t": "エアポンプの動作",
+      "s": 0,
+      "d": ""
+    },
+    "AirPumps": {
+      "v": 1,
+      "t": "エアポンプ",
+      "s": 0,
+      "d": ""
+    },
+    "Buoyancy_ActionCategory": {
+      "v": 1,
+      "t": "浮力",
+      "s": 0,
+      "d": ""
+    },
+    "ActionNone_ToolTip": {
+      "v": 1,
+      "t": "何もしない",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBattery": {
+      "v": 1,
+      "t": "バッテリー",
+      "s": 0,
+      "d": ""
+    },
+    "Control_ConditionCategory": {
+      "v": 1,
+      "t": "コントロール",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemySpeed": {
+      "v": 1,
+      "t": "速度",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySpeed": {
+      "v": 1,
+      "t": "速度",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleSpeed": {
+      "v": 1,
+      "t": "速度",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyPower": {
+      "v": 1,
+      "t": "出力",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyPower": {
+      "v": 1,
+      "t": "出力",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePower": {
+      "v": 1,
+      "t": "出力",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_Fire": {
+      "v": 1,
+      "t": "発射",
+      "s": 0,
+      "d": ""
+    },
+    "MLE_SetTypeTo_ToolTip": {
+      "v": 1,
+      "t": "ミサイルレーザーエミッターの種類をセット",
+      "s": 0,
+      "d": ""
+    },
+    "MLE_SetTypeTo_Description": {
+      "v": 1,
+      "t": "ミサイルレーザーエミッターを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePitch": {
+      "v": 1,
+      "t": "ピッチ",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleRoll": {
+      "v": 1,
+      "t": "ロール",
+      "s": 0,
+      "d": ""
+    },
+    "MissileWirelessTransmitters": {
+      "v": 1,
+      "t": "ミサイル無線送信機",
+      "s": 0,
+      "d": ""
+    },
+    "MissileWirelessReceivers": {
+      "v": 1,
+      "t": "ミサイル無線受信機",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterial": {
+      "v": 1,
+      "t": "マテリアル",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuel": {
+      "v": 2,
+      "t": "使用可能な燃料",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleHealth": {
+      "v": 1,
+      "t": "耐久値",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyHealth": {
+      "v": 1,
+      "t": "耐久値",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyHealth": {
+      "v": 1,
+      "t": "耐久値",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyVolume": {
+      "v": 1,
+      "t": "体積",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyVolume": {
+      "v": 1,
+      "t": "体積",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannons": {
+      "v": 1,
+      "t": "粒子砲",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessor_TurnOff": {
+      "v": 1,
+      "t": "停止",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Off": {
+      "v": 1,
+      "t": "停止",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_Off": {
+      "v": 1,
+      "t": "停止",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Seconds": {
+      "v": 1,
+      "t": "秒",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyRange": {
+      "v": 1,
+      "t": "範囲",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyRange": {
+      "v": 1,
+      "t": "範囲",
+      "s": 0,
+      "d": ""
+    },
+    "ConditionNone": {
+      "v": 1,
+      "t": "なし",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Stop": {
+      "v": 1,
+      "t": "停止",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Rewind": {
+      "v": 1,
+      "t": "巻き戻し",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Play": {
+      "v": 1,
+      "t": "再生",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Pause": {
+      "v": 1,
+      "t": "一時停止",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetTrackerMode_ToolTip": {
+      "v": 1,
+      "t": "トラッカーの割り当てモードをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Meters": {
+      "v": 1,
+      "t": "m",
+      "s": 0,
+      "d": ""
+    },
+    "Units_MetersPerSeconds": {
+      "v": 1,
+      "t": "m/s",
+      "s": 0,
+      "d": ""
+    },
+    "RingShields": {
+      "v": 1,
+      "t": "リングシールド",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Open": {
+      "v": 1,
+      "t": "開ける",
+      "s": 0,
+      "d": ""
+    },
+    "Refinery_SetOnOff": {
+      "v": 1,
+      "t": "オン／オフ切り替え",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestSubconstructHealth": {
+      "v": 2,
+      "t": "最も近いサブオブジェクトの耐久値",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestSubconstructHealth_ToolTip": {
+      "v": 1,
+      "t": "最も近いサブオブジェクトの耐久値（割合）が特定の範囲内にあるときに発動する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Emp": {
+      "v": 1,
+      "t": "EMP（電磁パルス）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToActivate": {
+      "v": 1,
+      "t": "<<Q>>を押して発動する",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitude": {
+      "v": 1,
+      "t": "高度",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyAltitude": {
+      "v": 1,
+      "t": "高度",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyAltitude": {
+      "v": 1,
+      "t": "高度",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Heat": {
+      "v": 1,
+      "t": "ヒート",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Visible": {
+      "v": 1,
+      "t": "可視",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Radar": {
+      "v": 1,
+      "t": "レーダー",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PassiveRadar": {
+      "v": 1,
+      "t": "パッシブレーダー",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Sonar": {
+      "v": 1,
+      "t": "ソナー",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PassiveSonar": {
+      "v": 1,
+      "t": "パッシブソナー",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WirelessSnoop": {
+      "v": 1,
+      "t": "無線傍受器",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_None": {
+      "v": 1,
+      "t": "なし",
+      "s": 0,
+      "d": ""
+    },
+    "Units_RPM": {
+      "v": 1,
+      "t": "回転数",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AltitudeAbove": {
+      "v": 1,
+      "t": "平均海面上の高度",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AltitudeAboveTerrain": {
+      "v": 1,
+      "t": "地形上の高度",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AltitudeAboveWaves": {
+      "v": 1,
+      "t": "波上の高度",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AltitudeAboveTerrain2": {
+      "v": 1,
+      "t": "地形または波上の高度",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Clamp": {
+      "v": 1,
+      "t": "クランプ",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Roll": {
+      "v": 1,
+      "t": "ロール",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Yaw": {
+      "v": 1,
+      "t": "ヨー",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Pitch": {
+      "v": 1,
+      "t": "ピッチ",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_ON": {
+      "v": 1,
+      "t": "作動させる",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_ActivateFor": {
+      "v": 1,
+      "t": "作動させる",
+      "s": 0,
+      "d": ""
+    },
+    "ComplexController_ActivateControl": {
+      "v": 1,
+      "t": "作動させる",
+      "s": 0,
+      "d": ""
+    },
+    "Timer": {
+      "v": 1,
+      "t": "タイマー",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Forward": {
+      "v": 1,
+      "t": "前進",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Up": {
+      "v": 1,
+      "t": "上昇",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Down": {
+      "v": 1,
+      "t": "下降",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RollRight": {
+      "v": 1,
+      "t": "右ロール",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RollLeft": {
+      "v": 1,
+      "t": "左ロール",
+      "s": 0,
+      "d": ""
+    },
+    "Separator": {
+      "v": 1,
+      "t": "セパレーター",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Percent": {
+      "v": 1,
+      "t": "%",
+      "s": 0,
+      "d": ""
+    },
+    "Units_DegreesPerSecond": {
+      "v": 1,
+      "t": "°/秒",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Degrees": {
+      "v": 1,
+      "t": "°",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Hours": {
+      "v": 1,
+      "t": "時間",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Close": {
+      "v": 1,
+      "t": "閉じる",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_OFF_ToolTip": {
+      "v": 1,
+      "t": "ACBを無効化",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_ON_ToolTip": {
+      "v": 1,
+      "t": "ACBを有効化",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_Execute_Description": {
+      "v": 1,
+      "t": "ACBを実行",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_Execute": {
+      "v": 1,
+      "t": "実行",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_OFF_Description": {
+      "v": 1,
+      "t": "ACBをオフ",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_OFF": {
+      "v": 1,
+      "t": "無効化",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_ON_Description": {
+      "v": 1,
+      "t": "ACBをオン",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToSpecific_Description": {
+      "v": 1,
+      "t": "照準位置選択カードを特定の位置の照準に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToSpecific": {
+      "v": 1,
+      "t": "特定の位置の照準にセット",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToRandom_Description": {
+      "v": 1,
+      "t": "照準位置選択カードをランダムに設定する",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_Disable": {
+      "v": 1,
+      "t": "無効化",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_Disable": {
+      "v": 1,
+      "t": "無効化",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Spawn": {
+      "v": 1,
+      "t": "デフォルトビークルをスポーン",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Spawn_Description": {
+      "v": 1,
+      "t": "デフォルトビークルをスポーン",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispenser_Release_ToolTip": {
+      "v": 1,
+      "t": "スモークディスペンサーから煙幕を噴霧させる",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispenser_Release_Description": {
+      "v": 1,
+      "t": "スモークディスペンサーから煙幕を噴霧",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Right": {
+      "v": 1,
+      "t": "右",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Left": {
+      "v": 1,
+      "t": "左",
+      "s": 0,
+      "d": ""
+    },
+    "Description_If": {
+      "v": 1,
+      "t": "もし",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessor_TurnOff_ToolTip": {
+      "v": 1,
+      "t": "弾薬生成器を停止",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessor_TurnOn_Description": {
+      "v": 1,
+      "t": "弾薬生成器を起動",
+      "s": 0,
+      "d": ""
+    },
+    "AllDecoy_SetPower": {
+      "v": 1,
+      "t": "消費量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceiver_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "無線受信機のチャンネルをセット",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessor_TurnOff_Description": {
+      "v": 1,
+      "t": "弾薬生成器を停止させる",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessor_TurnOn_ToolTip": {
+      "v": 1,
+      "t": "弾薬生成器を稼動",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessor_TurnOn": {
+      "v": 1,
+      "t": "稼動",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitter_SetChannel": {
+      "v": 1,
+      "t": "チャンネルをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetAmmoInputFeederTo": {
+      "v": 1,
+      "t": "弾薬供給機をセット",
+      "s": 0,
+      "d": ""
+    },
+    "APS_ClearClips_Description": {
+      "v": 1,
+      "t": "すべての砲弾を排除",
+      "s": 0,
+      "d": ""
+    },
+    "APS_ClearClips": {
+      "v": 1,
+      "t": "砲弾を排除",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScrambler_SetPower": {
+      "v": 1,
+      "t": "消費量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffEmitter_SetMaterial": {
+      "v": 1,
+      "t": "消費量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoy_SetPower": {
+      "v": 1,
+      "t": "消費量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoy_SetPower": {
+      "v": 1,
+      "t": "消費量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoy_SetPower": {
+      "v": 1,
+      "t": "消費量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_On": {
+      "v": 1,
+      "t": "つける",
+      "s": 0,
+      "d": ""
+    },
+    "Video_On": {
+      "v": 1,
+      "t": "つける",
+      "s": 0,
+      "d": ""
+    },
+    "Video_SetChannel": {
+      "v": 1,
+      "t": "チャンネルをセット",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceiver_SetChannel": {
+      "v": 1,
+      "t": "チャンネルをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_ReverseInstaSpin": {
+      "v": 1,
+      "t": "瞬間後退旋回",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_InstaSpinTo_ToolTip": {
+      "v": 1,
+      "t": "スピンブロックを瞬間旋回させる",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_InstaSpinTo_Description": {
+      "v": 1,
+      "t": "スピンブロックを瞬間旋回させる",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_InstaSpinTo": {
+      "v": 1,
+      "t": "瞬間旋回",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetContinuousSpeed_ToolTip": {
+      "v": 1,
+      "t": "スピンブロックの速度をセット (スピンブロックが「継続モード」の場合のみ)",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetContinuousSpeed_Description": {
+      "v": 2,
+      "t": "スピンブロックの速度を [value] に設定する (継続モードの場合)",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetContinuousSpeed": {
+      "v": 1,
+      "t": "回転速度をセット（継続モードの場合）",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetRotationSpeed_ToolTip": {
+      "v": 1,
+      "t": "スピンブロックの回転速度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetRotationSpeed_Description": {
+      "v": 1,
+      "t": "スピンブロックの回転速度を [value] に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetRotationSpeed": {
+      "v": 1,
+      "t": "回転速度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_RotateTo_ToolTip": {
+      "v": 1,
+      "t": "スピンブロックを回転させる",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_RotateTo_Description": {
+      "v": 1,
+      "t": "スピンブロックを [value]度まで回転させる",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_RotateTo": {
+      "v": 1,
+      "t": "回転させる",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Spawn_ToolTip": {
+      "v": 1,
+      "t": "デフォルトビークルをスポーン",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_Execute_ToolTip": {
+      "v": 2,
+      "t": "ACBを強制的に動作させる（'テスト' ボタンが押された時と同じような挙動）",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTimeTo_ToolTip": {
+      "v": 1,
+      "t": "照準位置選択カードが同ビークル内のブロックを再選択するまでの時間をセット",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTimeTo_Description": {
+      "v": 1,
+      "t": "照準位置選択カードのタイマーを [value] に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTimeTo": {
+      "v": 1,
+      "t": "タイマーをセット：",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToSpecific_ToolTip": {
+      "v": 1,
+      "t": "照準位置選択カードはランダムに対象のブロックを選ぶ",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToRandom_ToolTip": {
+      "v": 1,
+      "t": "照準位置選択カードはランダムに対象のブロックを選ぶ",
+      "s": 0,
+      "d": ""
+    },
+    "Description_Or": {
+      "v": 1,
+      "t": "また",
+      "s": 0,
+      "d": ""
+    },
+    "Description_OrIf": {
+      "v": 1,
+      "t": "またはもし",
+      "s": 0,
+      "d": ""
+    },
+    "OnStart": {
+      "v": 1,
+      "t": "開始",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_ReverseInstaSpin_Description": {
+      "v": 1,
+      "t": "スピンブロックを瞬間後退旋回させる",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_ReverseInstaSpin_ToolTip": {
+      "v": 1,
+      "t": "スピンブロックを瞬間に後退旋回させる",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtension": {
+      "v": 1,
+      "t": "伸長をセット（％）",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtension_Description": {
+      "v": 1,
+      "t": "ピストンの伸長を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtension_ToolTip": {
+      "v": 1,
+      "t": "ピストンの伸長をセット（比率を入力として使用）",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtensionTo": {
+      "v": 1,
+      "t": "伸長をセット（m）",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtensionTo_Description": {
+      "v": 1,
+      "t": "ピストンの伸長を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtensionTo_ToolTip": {
+      "v": 1,
+      "t": "ピストンの伸長をセット（距離を入力として使用）",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetVelocity": {
+      "v": 1,
+      "t": "速度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetVelocity_Description": {
+      "v": 1,
+      "t": "ピストンの伸長速度を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetVelocity_ToolTip": {
+      "v": 1,
+      "t": "ピストンの伸長速度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleAzimuth": {
+      "v": 1,
+      "t": "タレットの方位角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleAzimuth_Description": {
+      "v": 1,
+      "t": "タレットの待機方位角を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleAzimuth_ToolTip": {
+      "v": 1,
+      "t": "タレットの待機方位角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleElevation": {
+      "v": 1,
+      "t": "タレットの仰俯角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleElevation_Description": {
+      "v": 1,
+      "t": "タレットの待機仰俯角を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleElevation_ToolTip": {
+      "v": 1,
+      "t": "タレットの待機仰俯角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "APS_IdleElevation": {
+      "v": 1,
+      "t": "APS仰俯角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "APS_IdleElevation_Description": {
+      "v": 1,
+      "t": "APS発砲装置の待機仰俯角を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "APS_IdleElevation_ToolTip": {
+      "v": 1,
+      "t": "APS発砲装置の待機仰俯角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleAzimuth": {
+      "v": 1,
+      "t": "シンプルウェポンの方位角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleAzimuth_Description": {
+      "v": 1,
+      "t": "シンプルウェポンの待機方位角を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleAzimuth_ToolTip": {
+      "v": 1,
+      "t": "シンプルウェポンの待機方位角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleElevation": {
+      "v": 1,
+      "t": "シンプルウェポンの仰俯角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleElevation_Description": {
+      "v": 1,
+      "t": "シンプルウェポンの待機仰俯角を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleElevation_ToolTip": {
+      "v": 1,
+      "t": "シンプルウェポンの待機仰俯角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_MainDrive": {
+      "v": 1,
+      "t": "メインドライブの命令をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_MainDrive_Description": {
+      "v": 1,
+      "t": "メインドライブの命令を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_MainDrive_ToolTip": {
+      "v": 1,
+      "t": "メインドライブの命令をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_SecondaryDrive": {
+      "v": 1,
+      "t": "セカンドドライブの命令をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_SecondaryDrive_Description": {
+      "v": 1,
+      "t": "セカンドドライブの命令を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_SecondaryDrive_ToolTip": {
+      "v": 1,
+      "t": "セカンドドライブの命令をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_TertiaryDrive": {
+      "v": 1,
+      "t": "サードドライブの命令をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_TertiaryDrive_Description": {
+      "v": 1,
+      "t": "サードドライブの命令を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_TertiaryDrive_ToolTip": {
+      "v": 1,
+      "t": "サードドライブの命令をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_FortressControl": {
+      "v": 1,
+      "t": "フォートレスタービンの命令をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_FortressControl_Description": {
+      "v": 1,
+      "t": "フォートレスタービンの命令を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_FortressControl_ToolTip": {
+      "v": 1,
+      "t": "フォートレスタービンの命令をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_ReleaseAll": {
+      "v": 1,
+      "t": "すべての割り当てられたビークルを解除",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_ReleaseAll_Description": {
+      "v": 1,
+      "t": "すべての割り当てられたビークルを解除",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_ReleaseAll_ToolTip": {
+      "v": 1,
+      "t": "ドッキングされたビークルを解放",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_RecallAll": {
+      "v": 1,
+      "t": "すべての割り当てられたビークルを召還",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_RecallAll_Description": {
+      "v": 1,
+      "t": "すべての割り当てられたビークルを召還",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_RecallAll_ToolTip": {
+      "v": 1,
+      "t": "ビークルをドッキングするために召還",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Undock": {
+      "v": 1,
+      "t": "母艦とドッキングを解除",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Undock_Description": {
+      "v": 1,
+      "t": "母艦とドッキングを解除",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Undock_ToolTip": {
+      "v": 1,
+      "t": "母艦からビークルのドッキングを解除",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Dock": {
+      "v": 1,
+      "t": "母艦とドッキング",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Dock_Description": {
+      "v": 1,
+      "t": "母艦とドッキングする",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Dock_ToolTip": {
+      "v": 1,
+      "t": "ビークルを母艦にドッキングさせる",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Distance": {
+      "v": 1,
+      "t": "距離をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Distance_Description": {
+      "v": 1,
+      "t": "トラクタービームの距離を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Distance_ToolTip": {
+      "v": 1,
+      "t": "ドッキング距離をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetTypeTo": {
+      "v": 1,
+      "t": "タイプをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetTypeTo_Description": {
+      "v": 1,
+      "t": "シールドタイプを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetTypeTo_ToolTip": {
+      "v": 1,
+      "t": "シールドタイプをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveTo": {
+      "v": 1,
+      "t": "ドライブをセット（1未満は無効にする）",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveTo_Description": {
+      "v": 1,
+      "t": "シールドドライブを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveTo_ToolTip": {
+      "v": 1,
+      "t": "シールドの強度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveFactoredBy": {
+      "v": 1,
+      "t": "ドライブ係数をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveFactoredBy_Description": {
+      "v": 1,
+      "t": "[value]でシールドドライブ係数をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveFactoredBy_ToolTip": {
+      "v": 1,
+      "t": "シールドドライブ係数をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetColorTo": {
+      "v": 1,
+      "t": "色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetColorTo_Description": {
+      "v": 1,
+      "t": "シールドの色を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "シールドの色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_ActivateFor_Description": {
+      "v": 1,
+      "t": "[value]でエネミーシミュレーションを起動",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_ActivateFor_ToolTip": {
+      "v": 1,
+      "t": "エネミーシミュレーションを起動",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_Disable_Description": {
+      "v": 1,
+      "t": "エネミーシミュレーションを無効にする",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_Disable_ToolTip": {
+      "v": 1,
+      "t": "エネミーシミュレーションを停止",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngine_SetOutputTo": {
+      "v": 1,
+      "t": "出力モードをセット",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngine_SetOutputTo_Description": {
+      "v": 1,
+      "t": "電気エンジンの出力モードを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngine_SetOutputTo_ToolTip": {
+      "v": 1,
+      "t": "電気エンジンの出力比率をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_Fire_Description": {
+      "v": 1,
+      "t": "武器を発射",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_Fire_ToolTip": {
+      "v": 1,
+      "t": "武器を発射",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetLasersColorTo": {
+      "v": 1,
+      "t": "レーザーの色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetLasersColorTo_Description": {
+      "v": 1,
+      "t": "レーザーの色を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetLasersColorTo_ToolTip": {
+      "v": 1,
+      "t": "レーザーの色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_OpenHatches": {
+      "v": 1,
+      "t": "ハッチを強制的に開ける",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_OpenHatches_Description": {
+      "v": 1,
+      "t": "ハッチを強制的に開ける",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_OpenHatches_ToolTip": {
+      "v": 1,
+      "t": "ハッチを強制的に開ける",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_CloseHatches": {
+      "v": 1,
+      "t": "ハッチを自動化",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_CloseHatches_Description": {
+      "v": 1,
+      "t": "ハッチを自動化する",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_CloseHatches_ToolTip": {
+      "v": 1,
+      "t": "ハッチが強制的に開くことを止める。AIが敵を検知した場合や武器が選択された場合には開く",
+      "s": 0,
+      "d": ""
+    },
+    "APS_ClearClips_ToolTip": {
+      "v": 1,
+      "t": "この武器の砲弾とクリップをすべて排除",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetAmmoInputFeederTo_Description": {
+      "v": 1,
+      "t": "弾薬供給機を弾薬設計器のID[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetAmmoInputFeederTo_ToolTip": {
+      "v": 1,
+      "t": "接続された弾薬設計器をセット",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitter_SetChannel_Description": {
+      "v": 1,
+      "t": "送信機のチャンネルを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitter_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "無線送信機のチャンネルをセット",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceiver_SetChannel_Description": {
+      "v": 1,
+      "t": "受信機のチャンネルを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetDrive": {
+      "v": 1,
+      "t": "推力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetDrive_Description": {
+      "v": 1,
+      "t": "ドライブを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetDrive_ToolTip": {
+      "v": 1,
+      "t": "推力ブロックの出力スケールをセット",
+      "s": 0,
+      "d": ""
+    },
+    "AllDecoy_SetPower_Description": {
+      "v": 1,
+      "t": "すべての出力デコイの出力を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "AllDecoy_SetPower_ToolTip": {
+      "v": 1,
+      "t": "出力デコイの消費エネルギーをセット（HEAT、ソナー、レーダーデコイ）",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoy_SetPower_Description": {
+      "v": 1,
+      "t": "ヒートデコイの出力を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoy_SetPower_ToolTip": {
+      "v": 1,
+      "t": "ヒートデコイの消費エネルギーをセット",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoy_SetPower_Description": {
+      "v": 1,
+      "t": "レーダーデコイの出力を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoy_SetPower_ToolTip": {
+      "v": 1,
+      "t": "レーダーデコイの消費エネルギーをセット",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoy_SetPower_Description": {
+      "v": 1,
+      "t": "ソナーデコイの出力を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoy_SetPower_ToolTip": {
+      "v": 1,
+      "t": "ソナーデコイの消費エネルギーをセット",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffEmitter_SetMaterial_Description": {
+      "v": 1,
+      "t": "チャフエミッターのマテリアルを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffEmitter_SetMaterial_ToolTip": {
+      "v": 1,
+      "t": "チャフエミッターのマテリアル消費をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Refinery_SetOnOff_Description": {
+      "v": 1,
+      "t": "精製装置を[value]に切り替える",
+      "s": 0,
+      "d": ""
+    },
+    "Refinery_SetOnOff_ToolTip": {
+      "v": 2,
+      "t": "精製装置をオン/オフに切り替え",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_TurnFakePointOnOff": {
+      "v": 1,
+      "t": "フェイクポイントのオン/オフを切り替え",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_TurnFakePointOnOff_Description": {
+      "v": 1,
+      "t": "フェイクポイントを[value]に切り替える",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_TurnFakePointOnOff_ToolTip": {
+      "v": 1,
+      "t": "フェイクポイントをオン/オフに切り替える",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTo": {
+      "v": 1,
+      "t": "フェイクポイント値をセット",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTo_Description": {
+      "v": 1,
+      "t": "GP PIDのフェイクポイントの値を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTo_ToolTip": {
+      "v": 1,
+      "t": "汎用PIDテスト出力をセット（これはテスト出力の使用を有効にするものではない）",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetChangeTo": {
+      "v": 1,
+      "t": "点値の変更をセット",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetChangeTo_Description": {
+      "v": 1,
+      "t": "GP PIDの点値の変更を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetChangeTo_ToolTip": {
+      "v": 1,
+      "t": "この値は、それが加えられることによって汎用PIDのフェイクポイントを変更するために使用される",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetMulTo": {
+      "v": 1,
+      "t": "点値乗算器をセット",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetMulTo_Description": {
+      "v": 1,
+      "t": "GP PIDの点値乗算器を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetMulTo_ToolTip": {
+      "v": 1,
+      "t": "この値は、それによって乗算されることで汎用PIDのフェイクポイントを変更するために使用される",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetModeTo": {
+      "v": 1,
+      "t": "モードをセット",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetModeTo_Description": {
+      "v": 1,
+      "t": "[value]モードに設定する",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetModeTo_ToolTip": {
+      "v": 1,
+      "t": "GP PID制御機モードをセット",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetInput": {
+      "v": 1,
+      "t": "入力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetInput_Description": {
+      "v": 1,
+      "t": "[value]を入力として設定する",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetInput_ToolTip": {
+      "v": 1,
+      "t": "GP PID用の入力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetOutput": {
+      "v": 1,
+      "t": "出力モードをセット",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetOutput_Description": {
+      "v": 1,
+      "t": "[value]を出力として設定する",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetOutput_ToolTip": {
+      "v": 1,
+      "t": "GP PID用の出力をセット（他の出力を無効にする）",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_AddOutput": {
+      "v": 1,
+      "t": "出力を追加する",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_AddOutput_Description": {
+      "v": 1,
+      "t": "[value]を出力に追加する",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_AddOutput_ToolTip": {
+      "v": 1,
+      "t": "GP PID用の出力を追加（他の出力はそのまま有効になる）",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_RemoveOutput": {
+      "v": 1,
+      "t": "出力を削除",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_RemoveOutput_Description": {
+      "v": 1,
+      "t": "[value] 出力を削除",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_RemoveOutput_ToolTip": {
+      "v": 1,
+      "t": "GP PID用の出力を削除（他の出力はそのまま有効になる）",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTypeTo": {
+      "v": 1,
+      "t": "PIDタイプをセット（非推奨）",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTypeTo_Description": {
+      "v": 1,
+      "t": "GP PIDタイプを[value]に設定する（非推奨）",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTypeTo_ToolTip": {
+      "v": 1,
+      "t": "汎用PIDタイプをセット（非推奨）",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetTo": {
+      "v": 1,
+      "t": "最大RPMをセット",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetTo_Description": {
+      "v": 1,
+      "t": "燃料エンジンの最大RPMを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetTo_ToolTip": {
+      "v": 1,
+      "t": "燃料エンジンの最大RPMをセット",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetBatteryFractionTo": {
+      "v": 1,
+      "t": "バッテリーの充電をセット",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetBatteryFractionTo_Description": {
+      "v": 1,
+      "t": "燃料エンジンのバッテリー充電を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetBatteryFractionTo_ToolTip": {
+      "v": 1,
+      "t": "燃料エンジンのバッテリー充電比率をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetIntensityTo": {
+      "v": 1,
+      "t": "強度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetIntensityTo_Description": {
+      "v": 1,
+      "t": "ライトの強度を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetIntensityTo_ToolTip": {
+      "v": 1,
+      "t": "ライトの強度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetRangeTo": {
+      "v": 1,
+      "t": "範囲をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetRangeTo_Description": {
+      "v": 1,
+      "t": "ライトの範囲を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetRangeTo_ToolTip": {
+      "v": 1,
+      "t": "ライトの範囲をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetColorTo": {
+      "v": 1,
+      "t": "色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetColorTo_Description": {
+      "v": 1,
+      "t": "ライトの色を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "ライトの色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetConeAngleTo": {
+      "v": 1,
+      "t": "円錐角度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetConeAngleTo_Description": {
+      "v": 1,
+      "t": "スポットライトの円錐角度を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetConeAngleTo_ToolTip": {
+      "v": 1,
+      "t": "スポットライトの円錐角度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetAzimuthAngleTo": {
+      "v": 1,
+      "t": "方位角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetAzimuthAngleTo_Description": {
+      "v": 1,
+      "t": "スポットライトの方位角を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetAzimuthAngleTo_ToolTip": {
+      "v": 1,
+      "t": "スポットライトの方位角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetElevationAngleTo": {
+      "v": 1,
+      "t": "仰俯角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetElevationAngleTo_Description": {
+      "v": 1,
+      "t": "スポットライトの仰俯角を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetElevationAngleTo_ToolTip": {
+      "v": 1,
+      "t": "スポットライトの仰俯角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_Warp": {
+      "v": 2,
+      "t": "強制起動",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_Warp_Description": {
+      "v": 2,
+      "t": "距離に関わらず、ワープドライブを起動",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_Warp_ToolTip": {
+      "v": 2,
+      "t": "ワープドライブを強制的に起動",
+      "s": 0,
+      "d": ""
+    },
+    "ComplexController_ActivateControl_Description": {
+      "v": 1,
+      "t": "「[value]」のコンプレックスコントロールキーを有効にする",
+      "s": 0,
+      "d": ""
+    },
+    "ComplexController_ActivateControl_ToolTip": {
+      "v": 1,
+      "t": "コンプレックスコントロールを実行",
+      "s": 0,
+      "d": ""
+    },
+    "Sail_WinchInOut": {
+      "v": 1,
+      "t": "ウィンチを巻き上げる/巻き下げる",
+      "s": 0,
+      "d": ""
+    },
+    "Sail_WinchInOut_Description": {
+      "v": 1,
+      "t": "ウィンチで帆を[value]",
+      "s": 0,
+      "d": ""
+    },
+    "Sail_WinchInOut_ToolTip": {
+      "v": 1,
+      "t": "帆をウィンチで巻き上げ/巻き下げる",
+      "s": 0,
+      "d": ""
+    },
+    "Boiler_SetTo": {
+      "v": 1,
+      "t": "燃焼率をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Boiler_SetTo_Description": {
+      "v": 1,
+      "t": "ボイラーの燃焼率を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Boiler_SetTo_ToolTip": {
+      "v": 1,
+      "t": "蒸気ボイラーの燃焼率をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetType": {
+      "v": 1,
+      "t": "タイプをセット",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetType_Description": {
+      "v": 1,
+      "t": "煙生成器のタイプを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetType_ToolTip": {
+      "v": 1,
+      "t": "煙生成器の排出タイプをセット",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSpeed": {
+      "v": 1,
+      "t": "速度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSpeed_Description": {
+      "v": 1,
+      "t": "煙生成器の速度を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSpeed_ToolTip": {
+      "v": 1,
+      "t": "煙生成器の排出速度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSize": {
+      "v": 1,
+      "t": "大きさをセット",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSize_Description": {
+      "v": 1,
+      "t": "煙生成器の大きさを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSize_ToolTip": {
+      "v": 1,
+      "t": "煙生成器の排出量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSmokeColor": {
+      "v": 1,
+      "t": "煙幕の色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSmokeColor_Description": {
+      "v": 1,
+      "t": "煙生成器の色を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSmokeColor_ToolTip": {
+      "v": 1,
+      "t": "煙生成器の煙幕の色をセット（炎を生成するように設定されている場合、効果なし）",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetStandardSmoke": {
+      "v": 1,
+      "t": "標準の煙幕の色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetStandardSmoke_Description": {
+      "v": 1,
+      "t": "煙幕の色を煙生成器の標準にセット",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetStandardSmoke_ToolTip": {
+      "v": 1,
+      "t": "煙生成器の煙幕をデフォルトの色にセット（炎を生成するように設定されている場合、効果なし）",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispenser_Release": {
+      "v": 1,
+      "t": "煙幕を噴霧",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetColorTo": {
+      "v": 1,
+      "t": "色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetColorTo_Description": {
+      "v": 1,
+      "t": "LAMSの色を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "LAMSの色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetRangeTo": {
+      "v": 1,
+      "t": "範囲をセット",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetRangeTo_Description": {
+      "v": 1,
+      "t": "LAMSの範囲を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetRangeTo_ToolTip": {
+      "v": 1,
+      "t": "LAMS範囲をセット",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetAngleTo": {
+      "v": 1,
+      "t": "角度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetAngleTo_Description": {
+      "v": 1,
+      "t": "LAMSの角度を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetAngleTo_ToolTip": {
+      "v": 1,
+      "t": "LAMSのエンゲージメント角度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Video_On_Description": {
+      "v": 1,
+      "t": "ビデオスクリーンをつける",
+      "s": 0,
+      "d": ""
+    },
+    "Video_On_ToolTip": {
+      "v": 1,
+      "t": "ビデオスクリーンをつける（自動的に再生される）",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Off_Description": {
+      "v": 1,
+      "t": "ビデオスクリーンを消す",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Off_ToolTip": {
+      "v": 1,
+      "t": "ビデオスクリーンを停止（自動的に再生が停止する）",
+      "s": 0,
+      "d": ""
+    },
+    "Video_SetChannel_Description": {
+      "v": 1,
+      "t": "ビデオスクリーンのチャンネルを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Video_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "希望のチャンネルをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Video_PreviousChannel": {
+      "v": 1,
+      "t": "前のチャンネル",
+      "s": 0,
+      "d": ""
+    },
+    "Video_PreviousChannel_Description": {
+      "v": 1,
+      "t": "ビデオスクリーンのチャンネルを一つ前に戻す",
+      "s": 0,
+      "d": ""
+    },
+    "Video_PreviousChannel_ToolTip": {
+      "v": 1,
+      "t": "１つ前の有効なチャンネル（有効なチャンネルはURLが設定されているか、カメラが選択されている）に移動",
+      "s": 0,
+      "d": ""
+    },
+    "Video_NextChannel": {
+      "v": 1,
+      "t": "次のチャンネル",
+      "s": 0,
+      "d": ""
+    },
+    "Video_NextChannel_Description": {
+      "v": 1,
+      "t": "ビデオスクリーンのチャンネルを次のチャンネルに進む",
+      "s": 0,
+      "d": ""
+    },
+    "Video_NextChannel_ToolTip": {
+      "v": 1,
+      "t": "次の有効なチャンネル（有効なチャンネルはURLが設定されているか、カメラが選択されている）に進む",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Play_Description": {
+      "v": 1,
+      "t": "ビデオを再生",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Play_ToolTip": {
+      "v": 1,
+      "t": "ビデオを再生",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Pause_Description": {
+      "v": 1,
+      "t": "ビデオを一時停止する",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Pause_ToolTip": {
+      "v": 1,
+      "t": "ビデオを一時停止",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Stop_Description": {
+      "v": 1,
+      "t": "ビデオを停止する",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Stop_ToolTip": {
+      "v": 1,
+      "t": "ビデオを停止",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Rewind_Description": {
+      "v": 1,
+      "t": "ビデオを巻き戻す",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Rewind_ToolTip": {
+      "v": 1,
+      "t": "ビデオを30秒巻き戻す",
+      "s": 0,
+      "d": ""
+    },
+    "Video_FastForward": {
+      "v": 1,
+      "t": "早送り",
+      "s": 0,
+      "d": ""
+    },
+    "Video_FastForward_Description": {
+      "v": 1,
+      "t": "ビデオを早送りする",
+      "s": 0,
+      "d": ""
+    },
+    "Video_FastForward_ToolTip": {
+      "v": 1,
+      "t": "ビデオを30秒早送り",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Volume": {
+      "v": 1,
+      "t": "音量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Volume_Description": {
+      "v": 1,
+      "t": "ビデオの音量を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Volume_ToolTip": {
+      "v": 1,
+      "t": "ビデオの音量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Video_MaxVolumeDistance": {
+      "v": 1,
+      "t": "最大音量距離をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Video_MaxVolumeDistance_Description": {
+      "v": 1,
+      "t": "最大音量距離を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Video_MaxVolumeDistance_ToolTip": {
+      "v": 1,
+      "t": "ビデオの音量が最大になる距離をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_On_Description": {
+      "v": 1,
+      "t": "ホログラムプロジェクターをつける",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_On_ToolTip": {
+      "v": 1,
+      "t": "ホログラムプロジェクターをつける",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_Off_Description": {
+      "v": 1,
+      "t": "ホログラムプロジェクターを停止する",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_Off_ToolTip": {
+      "v": 1,
+      "t": "ホログラムプロジェクターを停止",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_ImageColor": {
+      "v": 1,
+      "t": "画像の色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_ImageColor_Description": {
+      "v": 1,
+      "t": "投影画像の色を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_ImageColor_ToolTip": {
+      "v": 1,
+      "t": "投影画像の色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_TextColor": {
+      "v": 1,
+      "t": "テキストの色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_TextColor_Description": {
+      "v": 1,
+      "t": "投影テキスの色を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_TextColor_ToolTip": {
+      "v": 1,
+      "t": "投影テキスの色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "MLE_SetTypeTo": {
+      "v": 1,
+      "t": "タイプをセット",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Play": {
+      "v": 1,
+      "t": "サウンドを再生",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Play_Description": {
+      "v": 1,
+      "t": "サウンドを再生",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Play_ToolTip": {
+      "v": 1,
+      "t": "サウンドを再生",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Stop": {
+      "v": 1,
+      "t": "サウンドを止める",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Stop_Description": {
+      "v": 1,
+      "t": "サウンドの再生を停止",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Stop_ToolTip": {
+      "v": 1,
+      "t": "サウンドの再生を停止",
+      "s": 0,
+      "d": ""
+    },
+    "Misc_ConditionCategory": {
+      "v": 1,
+      "t": "その他",
+      "s": 0,
+      "d": ""
+    },
+    "ConditionNone_Description": {
+      "v": 1,
+      "t": "自身で発動しない - 隣接するACBのスレーブ",
+      "s": 0,
+      "d": ""
+    },
+    "ConditionNone_ToolTip": {
+      "v": 1,
+      "t": "テストボタンをクリックして手動で指示されない限り、トリガーを決して起動しない。これにより、ACBは有効な条件を持ち、トリガーする任意の隣接ACBによって発射できる「スレーブアクション」ACBに変わる。これにより、一度に複数のアクションを発射することができる。",
+      "s": 0,
+      "d": ""
+    },
+    "OnStart_Description": {
+      "v": 1,
+      "t": "開始に",
+      "s": 0,
+      "d": ""
+    },
+    "OnStart_ToolTip": {
+      "v": 1,
+      "t": "ビークルがロードされたり、'プレイに入れられた'ときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "ACBTakingDamage": {
+      "v": 1,
+      "t": "ACBがダメージを受けている",
+      "s": 0,
+      "d": ""
+    },
+    "ACBTakingDamage_Description": {
+      "v": 1,
+      "t": "ACBがダメージを受けている",
+      "s": 0,
+      "d": ""
+    },
+    "ACBTakingDamage_ToolTip": {
+      "v": 1,
+      "t": "ACBがダメージを受けたときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "Timer_Description": {
+      "v": 1,
+      "t": "すべての[input]",
+      "s": 0,
+      "d": ""
+    },
+    "Timer_ToolTip": {
+      "v": 1,
+      "t": "X秒ごとに発動",
+      "s": 0,
+      "d": ""
+    },
+    "ObjectPresence": {
+      "v": 1,
+      "t": "オブジェクトの存在",
+      "s": 0,
+      "d": ""
+    },
+    "ObjectPresence_Description": {
+      "v": 1,
+      "t": "もしオブジェクトが[inverted?no:an][[min]..[max]]内にある場合",
+      "s": 0,
+      "d": ""
+    },
+    "ObjectPresence_ToolTip": {
+      "v": 1,
+      "t": "ACBの前方にある特定の距離内にオブジェクト（別のビークル、プレイヤー、ブロック等）があるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "TimeOfDay": {
+      "v": 1,
+      "t": "日時",
+      "s": 0,
+      "d": ""
+    },
+    "TimeOfDay_Description": {
+      "v": 1,
+      "t": "現在の時間が[inverted?not:][[min]..[max]]内であれば",
+      "s": 0,
+      "d": ""
+    },
+    "TimeOfDay_ToolTip": {
+      "v": 1,
+      "t": "時間（24時間表記）が特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "WithinResourceZone": {
+      "v": 1,
+      "t": "リソースゾーン内",
+      "s": 0,
+      "d": ""
+    },
+    "WithinResourceZone_Description": {
+      "v": 1,
+      "t": "リソースゾーン内で[inverted?not:]",
+      "s": 0,
+      "d": ""
+    },
+    "WithinResourceZone_ToolTip": {
+      "v": 1,
+      "t": "ACBがリソースゾーンの範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleStats_ConditionCategory": {
+      "v": 1,
+      "t": "ビークルの統計",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleHealth_Description": {
+      "v": 1,
+      "t": "もしビークルの耐久値が[inverted?not:][[min]..[max]]内であれば",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleHealth_ToolTip": {
+      "v": 1,
+      "t": "ビークルの耐久値（割合）が特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmo": {
+      "v": 2,
+      "t": "使用可能な弾薬",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmo_Description": {
+      "v": 2,
+      "t": "もしビークル弾薬のアクセスが[[min]..[max]]内に[inverted?not:]であれば",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmo_ToolTip": {
+      "v": 2,
+      "t": "ビークルのマテリアルの弾薬としての使用量（割合）が特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuel_Description": {
+      "v": 2,
+      "t": "もしビークルの燃料アクセスが反転[inverted?not:]であるなら、[[min]..[max]]内にあります。",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuel_ToolTip": {
+      "v": 2,
+      "t": "ビークルのマテリアルの燃料としての使用量（割合）が特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBattery_Description": {
+      "v": 1,
+      "t": "もしビークルのバッテリーが[inverted?not:] [[min]..[max]]内にある場合",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBattery_ToolTip": {
+      "v": 1,
+      "t": "ビークルのバッテリーの充電量（割合）が特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePower_Description": {
+      "v": 1,
+      "t": "もしビークルのエンジン出力が[inverted?not:][[min]..[max]]内にある場合",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePower_ToolTip": {
+      "v": 1,
+      "t": "ビークルの未使用のエンジン出力（割合）が特定のパーセンテージ内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleLaserAttack": {
+      "v": 1,
+      "t": "レーザー攻撃",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleLaserAttack_Description": {
+      "v": 2,
+      "t": "もし船体/砲塔/スピンブロックがレーザーによる攻撃を受けていない[inverted?not]場合、最後の[input]",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleLaserAttack_ToolTip": {
+      "v": 2,
+      "t": "ACBが付いている船体/タレット/スピンブロックがレーザーによって最近攻撃されたときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "SteamPressure": {
+      "v": 2,
+      "t": "ボイラーの圧力（最寄り）",
+      "s": 0,
+      "d": ""
+    },
+    "SteamPressure_Description": {
+      "v": 1,
+      "t": "もし最も近いボイラーコントローラーの圧力が[inverted?not:][[min]..[max]]内にある場合",
+      "s": 0,
+      "d": ""
+    },
+    "SteamPressure_ToolTip": {
+      "v": 1,
+      "t": "最も近いボイラーコントローラーの圧力が特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAttitude_ConditionCategory": {
+      "v": 1,
+      "t": "ビークルの高度",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleSpeed_Description": {
+      "v": 1,
+      "t": "もしビークルの速度が[inverted?not:][[min]..[max]]内にある場合",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleSpeed_ToolTip": {
+      "v": 1,
+      "t": "ビークルの速度が特定の範囲内の場合に発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleForwardVelocity": {
+      "v": 1,
+      "t": "前進速度",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleForwardVelocity_Description": {
+      "v": 1,
+      "t": "もしビークルの前進速度が[inverted?not:][[min]..[max]]内にある場合",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleForwardVelocity_ToolTip": {
+      "v": 1,
+      "t": "ビークルの速度（前進方向）が特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePitch_Description": {
+      "v": 1,
+      "t": "ビークルのピッチが[[min]..[max]]の範囲[inverted?外:内]にある場合",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePitch_ToolTip": {
+      "v": 1,
+      "t": "ビークルのピッチが特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleRoll_Description": {
+      "v": 1,
+      "t": "ビークルのロールが[[min]..[max]]の範囲[inverted?外:内]にある場合",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleRoll_ToolTip": {
+      "v": 1,
+      "t": "ビークルのロールが特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitude_Description": {
+      "v": 1,
+      "t": "もしビークルの高度が[[min]..[max]]内に[inverted?no:an]であれば",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitude_ToolTip": {
+      "v": 1,
+      "t": "ビークルの高度（0が平均海面）が特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverSeaOrTerrain": {
+      "v": 1,
+      "t": "海または地形上の高度",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverSeaOrTerrain_Description": {
+      "v": 1,
+      "t": "もしビークルの高度が海または地形上で[inverted?no:an] [[min]..[max]] 内にある場合",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverSeaOrTerrain_ToolTip": {
+      "v": 1,
+      "t": "平均海面上/地形上の高度が特定の範囲内にあるときに",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverTerrain": {
+      "v": 1,
+      "t": "地形上の高度",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverTerrain_Description": {
+      "v": 1,
+      "t": "もしビークルの地形上の高度が[inverted?not:][[min]..[max]]内にある場合",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverTerrain_ToolTip": {
+      "v": 1,
+      "t": "ビークルの地形上（海底を含む）の高度が一定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "ControlYaw": {
+      "v": 1,
+      "t": "ヨーコマンド",
+      "s": 0,
+      "d": ""
+    },
+    "ControlYaw_Description": {
+      "v": 1,
+      "t": "ヨーのコマンドが[inverted?not:] [input]ですか？",
+      "s": 0,
+      "d": ""
+    },
+    "ControlYaw_ToolTip": {
+      "v": 1,
+      "t": "ビークルがヨーの命令を受け取ったときに発動する。「なし」、「左」、または「右」を選択できる。必要に応じて条件を反転させることもできる（例：ヨー命令が「無しではない場合」）",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPitch": {
+      "v": 1,
+      "t": "ピッチコマンド",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPitch_Description": {
+      "v": 1,
+      "t": "もしピッチコマンドが[inverted?no:an] [input]であるなら",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPitch_ToolTip": {
+      "v": 1,
+      "t": "ビークルがピッチの命令を受け取ったときに発動する。「なし」、「左」、または「右」を選択できる。必要に応じて条件を反転させることもできる（例：ヨー命令が「無しではない場合」）",
+      "s": 0,
+      "d": ""
+    },
+    "ControlRoll": {
+      "v": 1,
+      "t": "ロールコマンド",
+      "s": 0,
+      "d": ""
+    },
+    "ControlRoll_Description": {
+      "v": 1,
+      "t": "ロールコマンドが[inverted?no:an] [input]である場合",
+      "s": 0,
+      "d": ""
+    },
+    "ControlRoll_ToolTip": {
+      "v": 1,
+      "t": "ビークルがロールの命令を受け取ったときに発動する。「なし」、「左」、または「右」を選択できる。必要に応じて条件を反転させることもできる（例：ヨー命令が「無しではない場合」）",
+      "s": 0,
+      "d": ""
+    },
+    "ControlStrafe": {
+      "v": 1,
+      "t": "横移動コマンド",
+      "s": 0,
+      "d": ""
+    },
+    "ControlStrafe_Description": {
+      "v": 1,
+      "t": "もし横移動のコマンドが[inverted?no:an] [input]ですか？",
+      "s": 0,
+      "d": ""
+    },
+    "ControlStrafe_ToolTip": {
+      "v": 1,
+      "t": "ビークルが横移動の命令を受け取ったときに発動する。「なし」、「左」、または「右」を選択できる。必要に応じて条件を反転させることもできる（例：ヨー命令が「無しではない場合」）",
+      "s": 0,
+      "d": ""
+    },
+    "ControlHover": {
+      "v": 1,
+      "t": "ホバーコマンド",
+      "s": 0,
+      "d": ""
+    },
+    "ControlHover_Description": {
+      "v": 1,
+      "t": "もしホバーコマンドが[inverted?no:an] [input]なら",
+      "s": 0,
+      "d": ""
+    },
+    "ControlHover_ToolTip": {
+      "v": 1,
+      "t": "ビークルがホバーの命令を受け取ったときに発動する。「なし」、「左」、または「右」を選択できる。必要に応じて条件を反転させることもできる（例：ヨー命令が「無しではない場合」）",
+      "s": 0,
+      "d": ""
+    },
+    "MiscHigh": {
+      "v": 1,
+      "t": "その他のコマンド入力でのハイレベルトリガー",
+      "s": 0,
+      "d": ""
+    },
+    "MiscHigh_Description": {
+      "v": 1,
+      "t": "もし雑多な入力[input]コマンドが[inverted?not:]ゼロより上である場合",
+      "s": 0,
+      "d": ""
+    },
+    "MiscHigh_ToolTip": {
+      "v": 1,
+      "t": "ビークルが正の値のその他のコマンド（A、B、C、D、またはEから選択）を受け取ったときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPropulsion": {
+      "v": 1,
+      "t": "推力コマンド",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPropulsion_Description": {
+      "v": 1,
+      "t": "推力コマンドが[inverted?no:an] [input]",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPropulsion_ToolTip": {
+      "v": 1,
+      "t": "ビークルがプライマリードライブを増減するコマンドを受け取ったとき、または前進/後退軸を使用したときにトリガーする",
+      "s": 0,
+      "d": ""
+    },
+    "MainDrive": {
+      "v": 1,
+      "t": "メインドライブコマンド",
+      "s": 0,
+      "d": ""
+    },
+    "MainDrive_Description": {
+      "v": 1,
+      "t": "もしビークルのメインドライブコマンドが[[min]..[max]]内に[inverted?no:an]である場合",
+      "s": 0,
+      "d": ""
+    },
+    "MainDrive_ToolTip": {
+      "v": 1,
+      "t": "ビークルのプライマリードライブの数値が特定の範囲内にある場合に発動",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryDrive": {
+      "v": 1,
+      "t": "セカンドドライブコマンド",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryDrive_Description": {
+      "v": 1,
+      "t": "もしビークルのセカンドドライブコマンドが[[min]..[max]]内に[inverted?no:an]である場合",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryDrive_ToolTip": {
+      "v": 1,
+      "t": "ビークルのセカンドドライブの数値が特定の範囲内にある場合に発動",
+      "s": 0,
+      "d": ""
+    },
+    "TertiaryDrive": {
+      "v": 1,
+      "t": "サードドライブコマンド",
+      "s": 0,
+      "d": ""
+    },
+    "TertiaryDrive_Description": {
+      "v": 1,
+      "t": "もしビークルのサードドライブコマンドが[[min]..[max]]内に[inverted?no:an]である場合",
+      "s": 0,
+      "d": ""
+    },
+    "TertiaryDrive_ToolTip": {
+      "v": 1,
+      "t": "ビークルのサードドライブの数値が特定の範囲内にある場合に発動する",
+      "s": 0,
+      "d": ""
+    },
+    "PrimaryPropCommand": {
+      "v": 2,
+      "t": "第1STIMドライブコマンド",
+      "s": 0,
+      "d": ""
+    },
+    "PrimaryPropCommand_Description": {
+      "v": 1,
+      "t": "もしビークルの主要な刺激コマンドが[inverted?not:] [[min]..[max]] 内にある場合",
+      "s": 0,
+      "d": ""
+    },
+    "PrimaryPropCommand_ToolTip": {
+      "v": 1,
+      "t": "ビークルが特定の範囲内にあるプライマリーSTIMドライブ（コンプレックスコントローラー、ドライブ維持装置など）を持つときに発動する",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryPropCommand": {
+      "v": 2,
+      "t": "第2STIMドライブコマンド",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryPropCommand_Description": {
+      "v": 1,
+      "t": "もしビークルの二次刺激コマンドが[[min]..[max]]内に[inverted?not:]である場合",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryPropCommand_ToolTip": {
+      "v": 1,
+      "t": "ビークルが特定の範囲内にあるセカンドSTIMドライブ（コンプレックスコントローラー、ドライブ維持装置など）を持つときに発動する",
+      "s": 0,
+      "d": ""
+    },
+    "TertiarPropCommand": {
+      "v": 2,
+      "t": "第3STIMドライブコマンド",
+      "s": 0,
+      "d": ""
+    },
+    "TertiarPropCommand_Description": {
+      "v": 1,
+      "t": "もしビークルの三次刺激コマンドが[[min]..[max]]内に[inverted?not:]である場合",
+      "s": 0,
+      "d": ""
+    },
+    "TertiarPropCommand_ToolTip": {
+      "v": 1,
+      "t": "ビークルが特定の範囲内にあるサードSTIMドライブ（コンプレックスコントローラー、ドライブ維持装置など）を持つときに発動する",
+      "s": 0,
+      "d": ""
+    },
+    "Enemy_ConditionCategory": {
+      "v": 1,
+      "t": "敵",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyRange_Description": {
+      "v": 1,
+      "t": "もし内部に[inverted?no:an]敵がいるなら [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyRange_ToolTip": {
+      "v": 1,
+      "t": "検知された敵のビークルが特定の範囲内にいるときに発動する",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyAltitude_Description": {
+      "v": 1,
+      "t": "もし敵がいて、その高度が[[min]..[max]]の範囲内にあるなら[inverted?no:an]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyAltitude_ToolTip": {
+      "v": 1,
+      "t": "検知された敵のビークルが特定の範囲内の高度にいるときに発動する",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyBearing": {
+      "v": 1,
+      "t": "方位",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyBearing_Description": {
+      "v": 1,
+      "t": "もし内部に[inverted?no:an]敵がいるなら [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyBearing_ToolTip": {
+      "v": 1,
+      "t": "敵が特定の方位角（ヨー）ブラケット内（つまり、敵の我々の先端からの角度が-20°から20°の間）に検知されたときにトリガーする",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySpeed_Description": {
+      "v": 1,
+      "t": "もし内部に[inverted?no:an]敵がいるなら [[min]..[max]]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySpeed_ToolTip": {
+      "v": 1,
+      "t": "検知された敵が特定の範囲内の速度を持つときに発動する",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyHealth_Description": {
+      "v": 1,
+      "t": "もし敵の体力が[[min]..[max]]の範囲内にあるなら[inverted?no:an]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyHealth_ToolTip": {
+      "v": 1,
+      "t": "敵の耐久値が特定の範囲内の割合になったときに発動される",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyPower_Description": {
+      "v": 1,
+      "t": "もし敵がいて、そのエンジン出力の生成が[[min]..[max]]の範囲内にあるなら[inverted?no:an]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyPower_ToolTip": {
+      "v": 1,
+      "t": "敵のエンジン出力が特定の範囲内にあるときに発動する",
+      "s": 0,
+      "d": ""
+    },
+    "HostileMissile": {
+      "v": 1,
+      "t": "ミサイル / 魚雷",
+      "s": 0,
+      "d": ""
+    },
+    "HostileMissile_Description": {
+      "v": 1,
+      "t": "もし[[min]..[max]]内に[inverted?not:] [input]がある場合",
+      "s": 0,
+      "d": ""
+    },
+    "HostileMissile_ToolTip": {
+      "v": 1,
+      "t": "私たちの特定の範囲内にミサイル/魚雷が検知されたときにトリガーする",
+      "s": 0,
+      "d": ""
+    },
+    "Target_ConditionCategory": {
+      "v": 1,
+      "t": "ターゲット",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyRange_Description": {
+      "v": 1,
+      "t": "もし敵の距離がチャンネル[input]でターゲットされ、それが[[min]..[max]]の間に[inverted?no:an]である場合",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyRange_ToolTip": {
+      "v": 1,
+      "t": "無線送信機と受信機の両方が通信していなければ、ACBはメインフレームの通信を傍受することができない",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyAltitude_Description": {
+      "v": 1,
+      "t": "敵の高度がチャンネル[input]でターゲットにされている場合、[[min]..[max]]の間に[inverted?no:an]あるかどうか。",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyAltitude_ToolTip": {
+      "v": 1,
+      "t": "無線送信機と受信機の両方が通信していなければ、ACBはメインフレームの通信を傍受することができない",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyBearing": {
+      "v": 1,
+      "t": "方位",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyBearing_Description": {
+      "v": 1,
+      "t": "もし敵がチャンネル[input]をターゲットにしていて、[[min]..[max]]内に[inverted?no:an]いる場合",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyBearing_ToolTip": {
+      "v": 1,
+      "t": "無線送信機と受信機の両方が通信していなければ、ACBはメインフレームの通信を傍受することができない",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemySpeed_Description": {
+      "v": 2,
+      "t": "もしチャンネル[input]でターゲットにしている敵の速度が[[min]..[max]]の範囲内[inverted?にない:にある]場合",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemySpeed_ToolTip": {
+      "v": 1,
+      "t": "無線送信機と受信機の両方が通信していなければ、ACBはメインフレームの通信を傍受することができない",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyHealth_Description": {
+      "v": 2,
+      "t": "もしチャンネル[input]でターゲットにしている敵の耐久値が[[min]..[max]]の範囲内[inverted?にない:にある]場合",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyHealth_ToolTip": {
+      "v": 1,
+      "t": "無線送信機と受信機の両方が通信していなければ、ACBはメインフレームの通信を傍受することができない",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyPower_Description": {
+      "v": 1,
+      "t": "敵のエンジン出力がチャンネル[input]にターゲットされている場合、[[min]..[max]]の間に[inverted?not:an]",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyPower_ToolTip": {
+      "v": 1,
+      "t": "無線送信機と受信機の両方が通信していなければ、ACBはメインフレームの通信を傍受することができない",
+      "s": 0,
+      "d": ""
+    },
+    "Units_RadsPerSecond": {
+      "v": 1,
+      "t": "ラジアン/秒",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScramblers": {
+      "v": 2,
+      "t": "ECM電波妨害装置",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScramblers_Tooltip": {
+      "v": 2,
+      "t": "電波妨害装置の動作",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScrambler_SetPower_Description": {
+      "v": 2,
+      "t": "電波妨害装置の出力を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScrambler_SetPower_ToolTip": {
+      "v": 2,
+      "t": "ECM電波妨害装置の消費量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Release": {
+      "v": 1,
+      "t": "ビークルを解放",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Release_Description": {
+      "v": 1,
+      "t": "現在保持しているビークルを解放",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Release_ToolTip": {
+      "v": 1,
+      "t": "現在保持しているビークルを解放",
+      "s": 0,
+      "d": ""
+    },
+    "Units_CubeMeters": {
+      "v": 1,
+      "t": "m³",
+      "s": 0,
+      "d": ""
+    },
+    "Doors": {
+      "v": 1,
+      "t": "ドア",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Tooltip": {
+      "v": 1,
+      "t": "ドアの動作",
+      "s": 0,
+      "d": ""
+    },
+    "RingShields_Tooltip": {
+      "v": 1,
+      "t": "リングシールドの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Open_Description": {
+      "v": 1,
+      "t": "ドアを開ける",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Open_ToolTip": {
+      "v": 1,
+      "t": "ドアを開ける",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Close_Description": {
+      "v": 1,
+      "t": "ドアを閉じる",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Close_ToolTip": {
+      "v": 1,
+      "t": "ドアを閉じる",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetDriveTo": {
+      "v": 1,
+      "t": "ドライブをセット",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetDriveTo_Description": {
+      "v": 1,
+      "t": "リングシールドドライブを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetDriveTo_ToolTip": {
+      "v": 1,
+      "t": "リングシールドドライブをセット",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetPowerScaleTo": {
+      "v": 1,
+      "t": "出力スケールをセット",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetPowerScaleTo_Description": {
+      "v": 1,
+      "t": "リングシールドの出力スケールを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetPowerScaleTo_ToolTip": {
+      "v": 1,
+      "t": "リングシールドの出力スケールをセット",
+      "s": 0,
+      "d": ""
+    },
+    "OnLoadedOrBuilt": {
+      "v": 1,
+      "t": "ロードされた、または製造された",
+      "s": 0,
+      "d": ""
+    },
+    "OnLoadedOrBuilt_Description": {
+      "v": 1,
+      "t": "ロードされたり、製造されたりしたとき",
+      "s": 0,
+      "d": ""
+    },
+    "OnLoadedOrBuilt_ToolTip": {
+      "v": 1,
+      "t": "ビークルがロードされたり、プレイに入れられたり、または製造されたときに発動する",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestSubconstructHealth_Description": {
+      "v": 1,
+      "t": "もし最も近いサブオブジェクトの耐久値が[[min]..[max]]内に[inverted?no:an]であれば",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmoQuantity": {
+      "v": 2,
+      "t": "最大使用可能な弾薬",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmoQuantity_Description": {
+      "v": 2,
+      "t": "もしビークル弾薬のアクセス最大値が[[min]..[max]]内に[inverted?not:]である場合",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmoQuantity_ToolTip": {
+      "v": 2,
+      "t": "ビークルのマテリアルの弾薬としての最大使用量（量として）が特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuelQuantity": {
+      "v": 2,
+      "t": "最大使用可能な燃料",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuelQuantity_Description": {
+      "v": 2,
+      "t": "もしビークルの燃料アクセスの最大値が[[min]..[max]]内に[inverted?no:an]であれば",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuelQuantity_ToolTip": {
+      "v": 2,
+      "t": "ビークルのマテリアルの燃料としての最大使用量が特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBatteryQuantity": {
+      "v": 1,
+      "t": "バッテリーの量",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBatteryQuantity_Description": {
+      "v": 1,
+      "t": "もしビークルのバッテリー量が[inverted?no:an] [[min]..[max]] 内にある場合",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBatteryQuantity_ToolTip": {
+      "v": 1,
+      "t": "ビークルのバッテリーの充電量（量）が特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePowerQuantity": {
+      "v": 1,
+      "t": "エンジン出力量",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePowerQuantity_Description": {
+      "v": 1,
+      "t": "もしビークルのエンジン出力量が[[min]..[max]]内に[inverted?no:an]であれば",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePowerQuantity_ToolTip": {
+      "v": 1,
+      "t": "ビークルのエンジン出力量（量）が特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterial_Description": {
+      "v": 2,
+      "t": "もしビークルのマテリアル供給量（%）が[[min]..[max]]の範囲内[inverted?にない:にある]場合",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterial_ToolTip": {
+      "v": 1,
+      "t": "ビークルの未使用マテリアルの量（割合）が特定のパーセンテージ内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterialQuantity": {
+      "v": 1,
+      "t": "マテリアルの数量",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterialQuantity_Description": {
+      "v": 1,
+      "t": "もしビークルマテリアルの量が[[min]..[max]]内に[inverted?no:an]であれば",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterialQuantity_ToolTip": {
+      "v": 1,
+      "t": "ビークルのマテリアルの量（量として）が特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestGearboxRPM": {
+      "v": 2,
+      "t": "蒸気RPM（最寄り）",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestGearboxRPM_Description": {
+      "v": 1,
+      "t": "もし最も近い蒸気エンジンのギアボックスのRPMが[[min]..[max]]内に[inverted?no:an]であれば",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestGearboxRPM_ToolTip": {
+      "v": 2,
+      "t": "最も近い蒸気エンジンのギアボックスのRPMが特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "HighestGearboxRPM": {
+      "v": 2,
+      "t": "蒸気RPM（最大）",
+      "s": 0,
+      "d": ""
+    },
+    "HighestGearboxRPM_Description": {
+      "v": 1,
+      "t": "もし蒸気エンジンのギアボックスの最高RPMが[[min]..[max]]内に[inverted?no:an]であれば",
+      "s": 0,
+      "d": ""
+    },
+    "HighestGearboxRPM_ToolTip": {
+      "v": 2,
+      "t": "蒸気エンジンのギアボックスの最高RPMが特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyVolume_Description": {
+      "v": 1,
+      "t": "もし敵の体積が[[min]..[max]]の範囲内にあるなら[inverted?no:an]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyVolume_ToolTip": {
+      "v": 1,
+      "t": "敵の体積が特定の範囲内にあるときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyVolume_Description": {
+      "v": 1,
+      "t": "敵のボリュームがチャンネル[input]にターゲットされている場合、[[min]..[max]]の間に[inverted?no:an]です。",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyVolume_ToolTip": {
+      "v": 1,
+      "t": "無線送信機と受信機の両方が通信していなければ、ACBはメインフレームの通信を傍受することができない",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_AmmoStorageRestriction": {
+      "v": 2,
+      "t": "マテリアル/電力ストレージの制限をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_AmmoStorageRestriction_Description": {
+      "v": 2,
+      "t": "マテリアル/電力ストレージの制限を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_AmmoStorageRestriction_ToolTip": {
+      "v": 2,
+      "t": "発射（またはリロード）するために必要なマテリアル/電力の最小パーセンテージをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetYaw": {
+      "v": 1,
+      "t": "ヨーをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetYaw_Description": {
+      "v": 1,
+      "t": "ヨーを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetYaw_ToolTip": {
+      "v": 1,
+      "t": "推力のヨー角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetPitch": {
+      "v": 1,
+      "t": "ピッチをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetPitch_Description": {
+      "v": 1,
+      "t": "ピッチを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetPitch_ToolTip": {
+      "v": 1,
+      "t": "推力のピッチ角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Control surfaces": {
+      "v": 1,
+      "t": "操舵面のコンポーネント",
+      "s": 0,
+      "d": ""
+    },
+    "ControlSurface_Tooltip": {
+      "v": 1,
+      "t": "操舵面ブロックの動作",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverLandTo": {
+      "v": 1,
+      "t": "陸上の最低高度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverLandTo_Description": {
+      "v": 1,
+      "t": "AIの陸上での最低高度を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverLandTo_ToolTip": {
+      "v": 1,
+      "t": "陸地上の最低高度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverWaterTo": {
+      "v": 1,
+      "t": "水上の最低高度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverWaterTo_Description": {
+      "v": 1,
+      "t": "AIの水上での最低高度を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverWaterTo_ToolTip": {
+      "v": 1,
+      "t": "水上の最低高度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMaxAltitudeTo": {
+      "v": 1,
+      "t": "最高高度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMaxAltitudeTo_Description": {
+      "v": 1,
+      "t": "AIの最高高度を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMaxAltitudeTo_ToolTip": {
+      "v": 1,
+      "t": "最高高度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetCombatAltitudeTo": {
+      "v": 1,
+      "t": "戦闘/ホバーの高度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetCombatAltitudeTo_Description": {
+      "v": 1,
+      "t": "空中AIの戦闘/ホバー高度を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetCombatAltitudeTo_ToolTip": {
+      "v": 1,
+      "t": "戦闘/ホバーの高度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "ControlSurface_SetPowerScale": {
+      "v": 1,
+      "t": "出力スケールをセット",
+      "s": 0,
+      "d": ""
+    },
+    "ControlSurface_SetPowerScale_Description": {
+      "v": 1,
+      "t": "出力スケールを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "ControlSurface_SetPowerScale_ToolTip": {
+      "v": 1,
+      "t": "操舵面ブロックの出力スケールをセット",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannons_Tooltip": {
+      "v": 1,
+      "t": "粒子砲の動作",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerators": {
+      "v": 1,
+      "t": "カスタムジェットジェネレーター",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerators_Tooltip": {
+      "v": 1,
+      "t": "カスタムジェットジェネレーターの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBearingAverage": {
+      "v": 1,
+      "t": "方位の平均",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBearingAverage_Description": {
+      "v": 1,
+      "t": "方位の平均間隔を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBearingAverage_ToolTip": {
+      "v": 1,
+      "t": "方位の平均期間をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetRangeAverage": {
+      "v": 1,
+      "t": "範囲の平均",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetRangeAverage_Description": {
+      "v": 1,
+      "t": "範囲の平均化間隔を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetRangeAverage_ToolTip": {
+      "v": 1,
+      "t": "範囲の平均期間をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetVelocityAverage": {
+      "v": 1,
+      "t": "速度の平均",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetVelocityAverage_Description": {
+      "v": 1,
+      "t": "速度の平均化間隔を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetVelocityAverage_ToolTip": {
+      "v": 1,
+      "t": "速度の平均化期間をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetMinimumDetections": {
+      "v": 1,
+      "t": "最小検知",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetMinimumDetections_Description": {
+      "v": 1,
+      "t": "検知の最小数の平均を[value]になるようにセット",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetMinimumDetections_ToolTip": {
+      "v": 1,
+      "t": "検知の最小数を平均にセット",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetTrackerMode": {
+      "v": 1,
+      "t": "トラッカーモードをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetTrackerMode_Description": {
+      "v": 1,
+      "t": "トラッカーの割り当てモードを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Aimpoint_SetType": {
+      "v": 1,
+      "t": "照準位置タイプをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Aimpoint_SetType_Description": {
+      "v": 1,
+      "t": "照準位置タイプを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Aimpoint_SetType_ToolTip": {
+      "v": 1,
+      "t": "照準位置タイプをセット",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetChargeTime": {
+      "v": 1,
+      "t": "チャージ時間をセット",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetChargeTime_Description": {
+      "v": 1,
+      "t": "PACのチャージ時間の出力を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetChargeTime_ToolTip": {
+      "v": 1,
+      "t": "粒子砲のチャージ時間をセット",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetDamageType": {
+      "v": 1,
+      "t": "ダメージ属性をセット",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetDamageType_Description": {
+      "v": 1,
+      "t": "PAC粒子のダメージ属性を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetDamageType_ToolTip": {
+      "v": 1,
+      "t": "ダメージ属性をセット",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetMaxThrustFraction": {
+      "v": 1,
+      "t": "使用される推進力の割合をセット",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetMaxThrustFraction_Description": {
+      "v": 1,
+      "t": "ジェットジェネレーターの推進力の割合を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetMaxThrustFraction_ToolTip": {
+      "v": 1,
+      "t": "使用されるジェットジェネレーターの推進力の割合をセット",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModePower": {
+      "v": 1,
+      "t": "出力モードをエンジン出力にセット",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModePower_Description": {
+      "v": 1,
+      "t": "出力モードをエンジン出力に変更する",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModePower_ToolTip": {
+      "v": 1,
+      "t": "出力モードをエンジン出力にセット",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModeEnergy": {
+      "v": 1,
+      "t": "出力モードを電力にセット",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModeEnergy_Description": {
+      "v": 1,
+      "t": "出力を電力に変更する",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModeEnergy_ToolTip": {
+      "v": 1,
+      "t": "出力モードを電力にセット",
+      "s": 0,
+      "d": ""
+    },
+    "OnPressQ": {
+      "v": 1,
+      "t": "インタラクト",
+      "s": 0,
+      "d": ""
+    },
+    "OnPressQ_Description": {
+      "v": 1,
+      "t": "ビルドモード以外の時にインタラクトした場合",
+      "s": 0,
+      "d": ""
+    },
+    "OnPressQ_ToolTip": {
+      "v": 1,
+      "t": "ビルドモード以外でインタラクトされた（デフォルトではブロックを見るときに<<Q>>キーを押す）ときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "HostileCram": {
+      "v": 1,
+      "t": "CRAM砲",
+      "s": 0,
+      "d": ""
+    },
+    "HostileCram_Description": {
+      "v": 1,
+      "t": "もし[[min]..[max]]内に[inverted?no:] CRAM砲弾があるなら",
+      "s": 0,
+      "d": ""
+    },
+    "HostileCram_ToolTip": {
+      "v": 1,
+      "t": "私たちの特定の範囲内にCRAM砲弾が検知されたときにトリガーする",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionError": {
+      "v": 1,
+      "t": "索敵エラー",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionError_Description": {
+      "v": 1,
+      "t": "敵がチャンネル[input]にターゲットを絞った場合の検知エラーが[[min]..[max]]の間にあるかどうか[inverted?no:an]を確認する。",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionError_ToolTip": {
+      "v": 1,
+      "t": "無線送信機と受信機の両方が通信していなければ、ACBはメインフレームの通信を傍受することができない",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionSignature": {
+      "v": 1,
+      "t": "検知シグネチャー",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionSignature_Description": {
+      "v": 1,
+      "t": "もし敵がチャンネル[input]でターゲットにした[extraInput]署名が[[min]..[max]]の間に[inverted?no:an]である場合",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionSignature_ToolTip": {
+      "v": 1,
+      "t": "無線送信機と受信機の両方が通信していなければ、ACBはメインフレームの通信を傍受することができない",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetShadowTo": {
+      "v": 1,
+      "t": "影をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetShadowTo_Description": {
+      "v": 1,
+      "t": "ライトの影を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetShadowTo_ToolTip": {
+      "v": 1,
+      "t": "ライトの影がどのように生成されるかをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpads": {
+      "v": 1,
+      "t": "ランチパッド",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpads_Tooltip": {
+      "v": 1,
+      "t": "ランチパッドの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpad_SetColorTo": {
+      "v": 1,
+      "t": "煙幕の色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpad_SetColorTo_Description": {
+      "v": 1,
+      "t": "ランチパッドの煙幕の色を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpad_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "ランチパッドの煙幕の色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetColorTo": {
+      "v": 1,
+      "t": "煙幕の色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetColorTo_Description": {
+      "v": 1,
+      "t": "ジェットの煙幕の色を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "ジェットの煙幕の色をセット",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceOpen": {
+      "v": 1,
+      "t": "バルブを開ける",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceOpen_Description": {
+      "v": 1,
+      "t": "圧力設定に関係なくバルブを開ける（違反検知はこれを上書きする）",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceOpen_ToolTip": {
+      "v": 1,
+      "t": "蒸気バルブを開ける",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceClosed": {
+      "v": 1,
+      "t": "バルブを閉める",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceClosed_Description": {
+      "v": 1,
+      "t": "圧力設定に関係なく、バルブを閉める",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceClosed_ToolTip": {
+      "v": 1,
+      "t": "蒸気バルブを閉める",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_WarpIfDistanceIsPossible": {
+      "v": 1,
+      "t": "起動",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_WarpIfDistanceIsPossible_Description": {
+      "v": 1,
+      "t": "行き先へのワープが可能な場合、ワープドライブを起動する",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_WarpIfDistanceIsPossible_ToolTip": {
+      "v": 1,
+      "t": "ワープドライブを起動",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetTargetDistance": {
+      "v": 1,
+      "t": "目標距離をセット",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetTargetDistance_Description": {
+      "v": 1,
+      "t": "目標距離を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetTargetDistance_ToolTip": {
+      "v": 1,
+      "t": "目標ワープ距離をセット",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetChargeRate": {
+      "v": 1,
+      "t": "チャージ速度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetChargeRate_Description": {
+      "v": 1,
+      "t": "ワープのチャージ速度を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetChargeRate_ToolTip": {
+      "v": 1,
+      "t": "ワープのチャージ速度をセット",
+      "s": 0,
+      "d": ""
+    },
+    "String_Will": {
+      "v": 1,
+      "t": ">ウィル </color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Will2": {
+      "v": 1,
+      "t": "意志",
+      "s": 0,
+      "d": ""
+    },
+    "String_And": {
+      "v": 1,
+      "t": ">\nそして </color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_And2": {
+      "v": 1,
+      "t": "\nそして",
+      "s": 0,
+      "d": ""
+    },
+    "String_TriggerThisAcb": {
+      "v": 1,
+      "t": "このACBを発動する（「テスト」ボタンと同じように）\n{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels": {
+      "v": 1,
+      "t": "車輪",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_Tooltip": {
+      "v": 1,
+      "t": "車輪の動作",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringForceTo": {
+      "v": 1,
+      "t": "バネ力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringForceTo_Description": {
+      "v": 1,
+      "t": "車輪のバネ力を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringForceTo_ToolTip": {
+      "v": 1,
+      "t": "車輪のバネ力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetExtensionLengthTo": {
+      "v": 1,
+      "t": "伸長をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetExtensionLengthTo_Description": {
+      "v": 1,
+      "t": "車輪の伸長を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetExtensionLengthTo_ToolTip": {
+      "v": 1,
+      "t": "車輪の伸長をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringLengthTo": {
+      "v": 1,
+      "t": "バネの長さをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringLengthTo_Description": {
+      "v": 1,
+      "t": "車輪のバネの長さを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringLengthTo_ToolTip": {
+      "v": 1,
+      "t": "車輪のバネの長さをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetForwardFrictionTo": {
+      "v": 1,
+      "t": "前方向摩擦力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetForwardFrictionTo_Description": {
+      "v": 1,
+      "t": "車輪の前方向摩擦力を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetForwardFrictionTo_ToolTip": {
+      "v": 1,
+      "t": "車輪の前方向摩擦力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSideFrictionTo": {
+      "v": 1,
+      "t": "横方向摩擦力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSideFrictionTo_Description": {
+      "v": 1,
+      "t": "車輪の横方向摩擦力を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSideFrictionTo_ToolTip": {
+      "v": 1,
+      "t": "車輪の横方向摩擦力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperBumpForceTo": {
+      "v": 1,
+      "t": "ダンパー縮み減衰力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperBumpForceTo_Description": {
+      "v": 1,
+      "t": "車輪のダンパー縮み減衰力を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperBumpForceTo_ToolTip": {
+      "v": 1,
+      "t": "車輪のダンパー縮み減衰力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperReboundForceTo": {
+      "v": 1,
+      "t": "ダンパー伸び減衰力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperReboundForceTo_Description": {
+      "v": 1,
+      "t": "車輪のダンパー伸び減衰力を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperReboundForceTo_ToolTip": {
+      "v": 1,
+      "t": "車輪のダンパー伸び減衰力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetAxleOffsetTo": {
+      "v": 1,
+      "t": "車軸ずらし量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetAxleOffsetTo_Description": {
+      "v": 1,
+      "t": "車輪の車軸ずらし量を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetAxleOffsetTo_ToolTip": {
+      "v": 1,
+      "t": "車輪の車軸ずらし量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "String_And_Nand": {
+      "v": 1,
+      "t": "\nそして{0}",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceivers_Tooltip": {
+      "v": 1,
+      "t": "無線受信機の動作",
+      "s": 0,
+      "d": ""
+    },
+    "MissileWirelessTransmitters_Tooltip": {
+      "v": 1,
+      "t": "ミサイル無線送信機の動作",
+      "s": 0,
+      "d": ""
+    },
+    "MissileWirelessReceivers_Tooltip": {
+      "v": 1,
+      "t": "ミサイル無線受信機の動作",
+      "s": 0,
+      "d": ""
+    },
+    "MissileTransmitter_SetChannel": {
+      "v": 1,
+      "t": "ミサイル無線送信機のチャンネルをセット",
+      "s": 0,
+      "d": ""
+    },
+    "MissileTransmitter_SetChannel_Description": {
+      "v": 1,
+      "t": "ミサイル無線送信機のチャンネルを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "MissileTransmitter_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "ミサイル無線送信機のチャンネルをセット",
+      "s": 0,
+      "d": ""
+    },
+    "MissileReceiver_SetChannel": {
+      "v": 1,
+      "t": "ミサイル無線受信機のチャンネルをセット",
+      "s": 0,
+      "d": ""
+    },
+    "MissileReceiver_SetChannel_Description": {
+      "v": 1,
+      "t": "ミサイル無線受信機のチャンネルを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "MissileReceiver_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "ミサイル無線受信機のチャンネルをセット",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBars": {
+      "v": 1,
+      "t": "アンチロールバー",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBars_Tooltip": {
+      "v": 1,
+      "t": "アンチロールバーの動作",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBar_SetStabilizationForceTo": {
+      "v": 1,
+      "t": "安定化力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBar_SetStabilizationForceTo_Description": {
+      "v": 1,
+      "t": "アンチロールバーの安定化力を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBar_SetStabilizationForceTo_ToolTip": {
+      "v": 1,
+      "t": "アンチロールバーの安定化力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet": {
+      "v": 1,
+      "t": "クランプフット",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Tooltip": {
+      "v": 1,
+      "t": "クランプフットの動作",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Clamp_Description": {
+      "v": 1,
+      "t": "クランプで足を固定",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Clamp_ToolTip": {
+      "v": 1,
+      "t": "足をクランプで固定する（一つだけクランプで固定できる。ACBがいくつかをクランプで固定する場合、どれがクランプで固定されるかは予測できない）",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Unclamp": {
+      "v": 1,
+      "t": "クランプ外す",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Unclamp_Description": {
+      "v": 1,
+      "t": "足のクランプを外す",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Unclamp_ToolTip": {
+      "v": 1,
+      "t": "足のクランプを外す",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_EnableDisableClamping": {
+      "v": 1,
+      "t": "クランプを有効/無効にする",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_EnableDisableClamping_Description": {
+      "v": 1,
+      "t": "クランプを[value]にする",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_EnableDisableClamping_ToolTip": {
+      "v": 1,
+      "t": "クランプフットのオン/オフを切り替える",
+      "s": 0,
+      "d": ""
+    },
+    "Separator_Tooltip": {
+      "v": 1,
+      "t": "セパレーターの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Seprator_Separate": {
+      "v": 1,
+      "t": "分離",
+      "s": 0,
+      "d": ""
+    },
+    "Seprator_Separate_Description": {
+      "v": 1,
+      "t": "ビークルを分離する",
+      "s": 0,
+      "d": ""
+    },
+    "Seprator_Separate_ToolTip": {
+      "v": 1,
+      "t": "セパレーターブロックに接続されたブロックを分離して新しいビークルを形成",
+      "s": 0,
+      "d": ""
+    },
+    "Separator_Attach": {
+      "v": 1,
+      "t": "接続",
+      "s": 0,
+      "d": ""
+    },
+    "Separator_Attach_Description": {
+      "v": 1,
+      "t": "ビークルを接続",
+      "s": 0,
+      "d": ""
+    },
+    "Separator_Attach_ToolTip": {
+      "v": 1,
+      "t": "十分近くに接続ポイントのあるビークルがある場合、そのビークルをセパレーターブロックに接続",
+      "s": 0,
+      "d": ""
+    },
+    "OnAttached": {
+      "v": 1,
+      "t": "接続されている",
+      "s": 0,
+      "d": ""
+    },
+    "OnAttached_Description": {
+      "v": 1,
+      "t": "ビークルが接続されている場合",
+      "s": 0,
+      "d": ""
+    },
+    "OnAttached_ToolTip": {
+      "v": 1,
+      "t": "ACBがセパレーターブロックで別のビークルに接続されているときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "OnSeparated": {
+      "v": 1,
+      "t": "分離された",
+      "s": 0,
+      "d": ""
+    },
+    "OnSeparated_Description": {
+      "v": 1,
+      "t": "ビークルが分離された場合",
+      "s": 0,
+      "d": ""
+    },
+    "OnSeparated_ToolTip": {
+      "v": 1,
+      "t": "セパレーターブロックによってメインビークルからACBが分離されたときに発動",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetCustom": {
+      "v": 1,
+      "t": "カスタム軸をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetCustom_Description": {
+      "v": 1,
+      "t": "カスタム軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetCustom_ToolTip": {
+      "v": 1,
+      "t": "カスタム軸をセット（「検索文字列」が軸名として使用される）",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustForward": {
+      "v": 1,
+      "t": "「前進」軸をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustForward_Description": {
+      "v": 1,
+      "t": "「前進」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustForward_ToolTip": {
+      "v": 1,
+      "t": "「前進」軸をセット",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustBackward": {
+      "v": 1,
+      "t": "「後進」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustBackward_Description": {
+      "v": 1,
+      "t": "「後進」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustBackward_ToolTip": {
+      "v": 1,
+      "t": "「後進」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeRight": {
+      "v": 1,
+      "t": "「右移動」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeRight_Description": {
+      "v": 1,
+      "t": "「右移動」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeRight_ToolTip": {
+      "v": 1,
+      "t": "「右移動」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeLeft": {
+      "v": 1,
+      "t": "「左移動」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeLeft_Description": {
+      "v": 1,
+      "t": "「左移動」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeLeft_ToolTip": {
+      "v": 1,
+      "t": "「左移動」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverUp": {
+      "v": 1,
+      "t": "「ホバー上昇」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverUp_Description": {
+      "v": 1,
+      "t": "「ホバー上昇」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverUp_ToolTip": {
+      "v": 1,
+      "t": "「ホバー上昇」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverDown": {
+      "v": 1,
+      "t": "「ホバー下降」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverDown_Description": {
+      "v": 1,
+      "t": "「ホバー下降」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverDown_ToolTip": {
+      "v": 1,
+      "t": "「ホバー下降」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawRight": {
+      "v": 1,
+      "t": "「右ヨー」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawRight_Description": {
+      "v": 1,
+      "t": "「右ヨー」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawRight_ToolTip": {
+      "v": 1,
+      "t": "「右ヨー」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawLeft": {
+      "v": 1,
+      "t": "「左ヨー」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawLeft_Description": {
+      "v": 1,
+      "t": "「左ヨー」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawLeft_ToolTip": {
+      "v": 1,
+      "t": "「左ヨー」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchUp": {
+      "v": 1,
+      "t": "「ピッチアップ」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchUp_Description": {
+      "v": 1,
+      "t": "「ピッチアップ」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchUp_ToolTip": {
+      "v": 1,
+      "t": "「ピッチアップ」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchDown": {
+      "v": 1,
+      "t": "「ピッチダウン」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchDown_Description": {
+      "v": 1,
+      "t": "「ピッチアップ」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchDown_ToolTip": {
+      "v": 1,
+      "t": "「ピッチダウン」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollRight": {
+      "v": 1,
+      "t": "「右ロール」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollRight_Description": {
+      "v": 1,
+      "t": "「右ロール」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollRight_ToolTip": {
+      "v": 1,
+      "t": "「右ロール」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollLeft": {
+      "v": 1,
+      "t": "「左ロール」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollLeft_Description": {
+      "v": 1,
+      "t": "「左ロール」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollLeft_ToolTip": {
+      "v": 1,
+      "t": "「左ロール」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryIncrease": {
+      "v": 1,
+      "t": "「PrimaryIncrease」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryIncrease_Description": {
+      "v": 1,
+      "t": "「PrimaryIncrease」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryIncrease_ToolTip": {
+      "v": 1,
+      "t": "「PrimaryIncrease」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryDecrease": {
+      "v": 1,
+      "t": "「PrimaryDecrease」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryDecrease_Description": {
+      "v": 1,
+      "t": "「PrimaryDecrease」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryDecrease_ToolTip": {
+      "v": 1,
+      "t": "「PrimaryDecrease」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryIncrease": {
+      "v": 1,
+      "t": "「SecondaryIncrease」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryIncrease_Description": {
+      "v": 1,
+      "t": "「SecondaryIncrease」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryIncrease_ToolTip": {
+      "v": 1,
+      "t": "「SecondaryIncrease」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryDecrease": {
+      "v": 1,
+      "t": "「SecondaryDecrease」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryDecrease_Description": {
+      "v": 1,
+      "t": "「SecondaryDecrease」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryDecrease_ToolTip": {
+      "v": 1,
+      "t": "「SecondaryDecrease」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryIncrease": {
+      "v": 1,
+      "t": "「TertiaryIncrease」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryIncrease_Description": {
+      "v": 1,
+      "t": "「TertiaryIncrease」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryIncrease_ToolTip": {
+      "v": 1,
+      "t": "「TertiaryIncrease」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryDecrease": {
+      "v": 1,
+      "t": "「TertiaryDecrease」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryDecrease_Description": {
+      "v": 1,
+      "t": "「TertiaryDecrease」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryDecrease_ToolTip": {
+      "v": 1,
+      "t": "「TertiaryDecrease」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryRun": {
+      "v": 1,
+      "t": "「PrimaryRun」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryRun_Description": {
+      "v": 1,
+      "t": "「PrimaryRun」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryRun_ToolTip": {
+      "v": 1,
+      "t": "「PrimaryRun」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryRun": {
+      "v": 1,
+      "t": "「SecondaryRun」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryRun_Description": {
+      "v": 1,
+      "t": "「SecondaryRun」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryRun_ToolTip": {
+      "v": 1,
+      "t": "「SecondaryRun」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryRun": {
+      "v": 1,
+      "t": "「TertiaryRun」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryRun_Description": {
+      "v": 1,
+      "t": "「TertiaryRun」軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryRun_ToolTip": {
+      "v": 1,
+      "t": "「TertiaryRun」軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetA": {
+      "v": 1,
+      "t": "A'軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetA_Description": {
+      "v": 1,
+      "t": "A'軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetA_ToolTip": {
+      "v": 1,
+      "t": "A'軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetB": {
+      "v": 1,
+      "t": "B'軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetB_Description": {
+      "v": 1,
+      "t": "B'軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetB_ToolTip": {
+      "v": 1,
+      "t": "B'軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetC": {
+      "v": 1,
+      "t": "C'軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetC_Description": {
+      "v": 1,
+      "t": "C'軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetC_ToolTip": {
+      "v": 1,
+      "t": "C'軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetD": {
+      "v": 1,
+      "t": "D'軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetD_Description": {
+      "v": 1,
+      "t": "D'軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetD_ToolTip": {
+      "v": 1,
+      "t": "D'軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetE": {
+      "v": 1,
+      "t": "E'軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetE_Description": {
+      "v": 1,
+      "t": "E'軸を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetE_ToolTip": {
+      "v": 1,
+      "t": "E'軸を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryTarget": {
+      "v": 1,
+      "t": "主ターゲット",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TwoPerTarget": {
+      "v": 1,
+      "t": "ターゲットごとに二つ",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Random": {
+      "v": 1,
+      "t": "ランダム",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockClusters": {
+      "v": 1,
+      "t": "ブロッククラスター",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HotBlocks": {
+      "v": 1,
+      "t": "ホットブロック",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Impact": {
+      "v": 1,
+      "t": "インパクト",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Piercing": {
+      "v": 1,
+      "t": "貫通",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Explosive": {
+      "v": 1,
+      "t": "爆発",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PropulsionRoll": {
+      "v": 1,
+      "t": "ロール推力",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PropulsionPitch": {
+      "v": 1,
+      "t": "ピッチ推力",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PropulsionVertical": {
+      "v": 1,
+      "t": "垂直方向の推力",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AirpumpFractionControl": {
+      "v": 1,
+      "t": "エアポンプの作動率操作",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HydrofoilAngleControl": {
+      "v": 1,
+      "t": "水中翼の角度操作",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FirstStimDrive": {
+      "v": 1,
+      "t": "ファースト・スティム・ドライブ",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SecondStimDrive": {
+      "v": 1,
+      "t": "第2STIMドライブ",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ThirdStimDrive": {
+      "v": 1,
+      "t": "第三のスティムドライブ",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryDrive": {
+      "v": 1,
+      "t": "プライマリードライブ",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SecondaryDrive": {
+      "v": 1,
+      "t": "セカンドドライブ",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TertiaryDrive": {
+      "v": 1,
+      "t": "サードドライブ",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StrafeLeft": {
+      "v": 1,
+      "t": "左の移動",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StrafeRight": {
+      "v": 1,
+      "t": "右の横移動",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoverUp": {
+      "v": 1,
+      "t": "ホバー上がる",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoverDown": {
+      "v": 1,
+      "t": "ホバーを下に移動させる",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Reverse": {
+      "v": 1,
+      "t": "反転",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MissilesOrTorpedoes": {
+      "v": 1,
+      "t": "ミサイルまたは魚雷",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Missiles": {
+      "v": 1,
+      "t": "ミサイル",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Torpedoes": {
+      "v": 1,
+      "t": "魚雷",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Channel": {
+      "v": 1,
+      "t": "チャンネル {0}",
+      "s": 0,
+      "d": ""
+    },
+    "AllPumps": {
+      "v": 1,
+      "t": "すべてのポンプ",
+      "s": 0,
+      "d": ""
+    },
+    "AllPumps_Tooltip": {
+      "v": 1,
+      "t": "すべてのポンプの動作（エアポンプとヘリウムポンプ）",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_ActivateAtFull": {
+      "v": 1,
+      "t": "100%で作動させる",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_ActivateAtFull_Description": {
+      "v": 1,
+      "t": "ポンプを100％で起動する。",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_ActivateAtFull_ToolTip": {
+      "v": 1,
+      "t": "ポンプの設定を100％に設定する。",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_Disable_Description": {
+      "v": 1,
+      "t": "ポンプを無効にする",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_Disable_ToolTip": {
+      "v": 1,
+      "t": "ポンプを無効にする。",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_SetValue": {
+      "v": 1,
+      "t": "浮力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_SetValue_Description": {
+      "v": 1,
+      "t": "ポンプを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_SetValue_ToolTip": {
+      "v": 1,
+      "t": "ポンプの比率を設定する。",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_EnableFlame": {
+      "v": 1,
+      "t": "スラスターの炎",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_EnableFlame_Description": {
+      "v": 1,
+      "t": "[value] ジェットの炎を回す",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_EnableFlame_ToolTip": {
+      "v": 1,
+      "t": "スラスター炎効果を有効/無効にする",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PropulsionYaw": {
+      "v": 1,
+      "t": "ヨー推力",
+      "s": 0,
+      "d": ""
+    },
+    "Complex": {
+      "v": 1,
+      "t": "コンプレックスコントロール",
+      "s": 0,
+      "d": ""
+    },
+    "Complex_Tooltip": {
+      "v": 1,
+      "t": "コンプレックスコントロールの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Drive controls": {
+      "v": 1,
+      "t": "ドライブ制御",
+      "s": 0,
+      "d": ""
+    },
+    "DriveControls_Tooltip": {
+      "v": 1,
+      "t": "ドライブ制御の動作",
+      "s": 0,
+      "d": ""
+    },
+    "Fortress": {
+      "v": 1,
+      "t": "フォートレス制御",
+      "s": 0,
+      "d": ""
+    },
+    "Fortress_Tooltip": {
+      "v": 1,
+      "t": "フォートレス制御の動作",
+      "s": 0,
+      "d": ""
+    },
+    "Speed": {
+      "v": 1,
+      "t": "目標速度",
+      "s": 0,
+      "d": ""
+    },
+    "Speed_Tooltip": {
+      "v": 1,
+      "t": "速度コマンドの動作",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Roll": {
+      "v": 1,
+      "t": "ロールをセット",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Roll_Description": {
+      "v": 1,
+      "t": "ボールジョイントのロールを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Roll_ToolTip": {
+      "v": 1,
+      "t": "ボールジョイントのロールをセット",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Swivel": {
+      "v": 1,
+      "t": "旋回をセット",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Swivel_Description": {
+      "v": 1,
+      "t": "ボールジョイントの旋回を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Swivel_ToolTip": {
+      "v": 1,
+      "t": "ボールジョイントの旋回をセット（スピンブロックの角度と同じ）",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Tilt": {
+      "v": 1,
+      "t": "傾斜をセット",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Tilt_Description": {
+      "v": 1,
+      "t": "ボールジョイントの傾斜を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Tilt_ToolTip": {
+      "v": 1,
+      "t": "ボールジョイントの傾斜をセット",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoints": {
+      "v": 1,
+      "t": "ボールジョイント",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoints_Tooltip": {
+      "v": 1,
+      "t": "ボールジョイントの動作",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm": {
+      "v": 1,
+      "t": "指向性ECM電波妨害装置",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_Fire": {
+      "v": 1,
+      "t": "発射",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_Fire_Description": {
+      "v": 1,
+      "t": "指向性ECM電波妨害装置のビームをオンにする",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_Fire_ToolTip": {
+      "v": 1,
+      "t": "ヘッドの向きにビームをオンにします。ACBが発射し続ける間はオンのままです",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleAzimuth": {
+      "v": 1,
+      "t": "待機方位角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleAzimuth_Description": {
+      "v": 1,
+      "t": "指向性ECM電波妨害装置の待機方位角を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleAzimuth_ToolTip": {
+      "v": 1,
+      "t": "何も照準していない時にヘッドが向く位置をセット",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleElevation": {
+      "v": 1,
+      "t": "待機仰俯角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleElevation_Description": {
+      "v": 1,
+      "t": "指向性ECM電波妨害装置の待機仰俯角を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleElevation_ToolTip": {
+      "v": 1,
+      "t": "何も照準していない時にヘッドが向く位置をセット",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetBeamHalfAngle": {
+      "v": 1,
+      "t": "ビーム半角をセット",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetBeamHalfAngle_Description": {
+      "v": 1,
+      "t": "指向性ECM電波妨害装置のビーム半角を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetBeamHalfAngle_ToolTip": {
+      "v": 1,
+      "t": "ビーム半角をセット。ビームが狭いほど強くなります",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetPower": {
+      "v": 1,
+      "t": "消費量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetPower_Description": {
+      "v": 1,
+      "t": "指向性ECM電波妨害装置の出力を[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetPower_ToolTip": {
+      "v": 1,
+      "t": "ビームがオンの間に電波妨害装置が消費する出力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_Tooltip": {
+      "v": 1,
+      "t": "指向性ECM電波妨害装置の動作",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetEnergy": {
+      "v": 1,
+      "t": "バッテリーの電力の消費量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetEnergy_Description": {
+      "v": 1,
+      "t": "パワーシンクのバッテリーの電力の消費量を毎秒[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetEnergy_ToolTip": {
+      "v": 1,
+      "t": "パワーシンクが毎秒消費するバッテリーの電力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetPower": {
+      "v": 1,
+      "t": "エンジン出力の消費量をセット",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetPower_Description": {
+      "v": 1,
+      "t": "パワーシンクのエンジン出力の消費量を毎秒[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetPower_ToolTip": {
+      "v": 1,
+      "t": "パワーシンクが毎秒消費するエンジン出力をセット",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSinks": {
+      "v": 1,
+      "t": "パワーシンク",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSinks_Tooltip": {
+      "v": 1,
+      "t": "パワーシンクの動作",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_Roll": {
+      "v": 1,
+      "t": "タレットのロールをセット",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_Roll_Description": {
+      "v": 1,
+      "t": "ボールタレットのロールを[value]に設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_Roll_ToolTip": {
+      "v": 1,
+      "t": "ボールタレットのロールをセット。他のタレットはロールできません",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

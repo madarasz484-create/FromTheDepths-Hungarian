@@ -1,0 +1,371 @@
+{
+  "Items": {
+    "Attribute_TrackIndex": {
+      "v": 1,
+      "t": "Ziel-Index {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PositionError": {
+      "v": 1,
+      "t": "Positionsfehler",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Speed": {
+      "v": 1,
+      "t": "Geschwindigkeit",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VelocityVectorError": {
+      "v": 1,
+      "t": "Geschwindigkeitsvektorfehler",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Range": {
+      "v": 1,
+      "t": "Entfernung",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BearingError": {
+      "v": 1,
+      "t": "Peilungsfehler",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoAdjustDetectorSettings_Tip": {
+      "v": 1,
+      "t": "Passt alle Erkennungssysteme basierend auf deren Genauigkeit und Aktualisierungsrate an\n(unabhängig vom Mainframe)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoAdjustDetectorSettings": {
+      "v": 1,
+      "t": "Erkennungseinstellungen automatisch anpassen",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mainframe_Tip": {
+      "v": 1,
+      "t": "Ändere den ausgewählten Mainframe mit dem Mainframe-Index-Schieberegler",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowDetections_tip": {
+      "v": 1,
+      "t": "Maximale Anzahl von Erfassungen, die gleichzeitig grafisch dargestellt werden",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowDetections": {
+      "v": 1,
+      "t": "Zeigt {0} Erfassungen an",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MainframeIndex_tip": {
+      "v": 1,
+      "t": "Daten für diesen Mainframe anzeigen und bearbeiten",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MainframeIndex": {
+      "v": 1,
+      "t": "Mainframe-Index {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrackIndex_tip": {
+      "v": 1,
+      "t": "Durchlaufe die Ziele, die dein Konstrukt erfasst",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BearingError_Tip": {
+      "v": 1,
+      "t": "Zeigt den Fehler in Grad zwischen der tatsächlichen und der gemessenen Peilung zum Ziel. Du kannst außerdem nachschauen, wie der Peilungsfilter des Mainframes die Genauigkeit verbessert.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Speed_Tip": {
+      "v": 1,
+      "t": "Zeigt die Geschwindigkeit des Zieles an, wie der Geschwindigkeitsfilter des Mainframes sie berechnet, und vergleicht diese mit der tatsächlichen Geschwindigkeit des Zieles.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VelocityVectorError_Tip": {
+      "v": 1,
+      "t": "Zeigt den Winkelfehler in Grad zwischen der vom Geschwindigkeitsfilter des Mainframes berechneten und der tatsächlichen Bewegungsrichtung des Zieles an",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Range_Tip": {
+      "v": 1,
+      "t": "Zeigt die von den Erfassungssystemen gemessene Entfernung an. Du kannst außerdem nachschauen, wie der Entfernungsfilter des Mainframes die Genauigkeit verbessert.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PositionError_Tip": {
+      "v": 1,
+      "t": "Zeigt den Fehler (in Metern) der Positionsschätzung an. Diese basiert auf den Peilungs- und Entfernungsschätzungen.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mainframe": {
+      "v": 1,
+      "t": "Mainframe <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoTarget": {
+      "v": 1,
+      "t": "Kein Ziel",
+      "s": 0,
+      "d": ""
+    },
+    "String_InstrumentsAttached": {
+      "v": 1,
+      "t": "{0}\n{1} der mit dem Mainframe verbundenen Systeme erzeugen Erfassungen dieses Zieles.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_VelocityVectorAngularError_Tip": {
+      "v": 1,
+      "t": "Die Linie zeigt den Winkelfehler in Grad zwischen dem gefilterten Geschwindigkeitsvektor des Ziels und dem tatsächlichen Geschwindigkeitsvektor des Ziels. Werte nahe 0 Grad sind offensichtlich ideal.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_VelocityVectorAngularError": {
+      "v": 1,
+      "t": "Winkelfehler des Geschwindigkeitsvektors [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError5S_Tip": {
+      "v": 1,
+      "t": "Die Linie zeigt den Fehler in Metern des Zielfindungssystems, sobald dessen Messungen in die geschätzte Position des Zieles 5 Sekunden in der Zukunft umgewandelt wurden. Werte nahe 0 lassen auf eine gute Genauigkeit beider Messwerte und eine passende Geschwindigkeitsschätzungszeit des Mainframes schließen.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ErrorIn5s": {
+      "v": 1,
+      "t": "Fehler der vorhergesagten Position in 5s",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError5S": {
+      "v": 1,
+      "t": "Positionsfehler 5 Sekunden in der Zukunft basierend auf der aktuellen Geschwindigkeit des Zieles [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError_Tip": {
+      "v": 1,
+      "t": "Die Kreuze sind der Fehler in Metern jeder einzelnen Erfassung, sobald diese in eine geschätzte Zielposition umgewandelt wurde. Die dicke cyane Linie ist der Fehler in der gefilterten Positionsschätzung. Werte nahe 0 lassen auf gute Peilungs- und Entfernungsgenauigkeit schließen.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ErrorOfFilteredPosition": {
+      "v": 1,
+      "t": "Fehler der gefilterten Position",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError": {
+      "v": 1,
+      "t": "Positionsfehler [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_BearingAngularError_Tip": {
+      "v": 1,
+      "t": "Die Kreuze sind der Winkelfehler in Grad zwischen der gemessenen Richtung zum Ziel und der tatsächlichen Richtung zum Ziel. Die cyane Linie ist der Winkelfehler in dem Ausgabewert des Zielfilters. Werte nahe 0 Grad sind offensichtlich ideal.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ErrorOfFilteredDirection": {
+      "v": 1,
+      "t": "Fehler der gefilterten Richtung",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_BearingAngularError": {
+      "v": 1,
+      "t": "Winkelfehler der Peilung [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "1_ThinWhiteLineIs": {
+      "v": 1,
+      "t": "Die dünne weiße Linie ist die tatsächliche Geschwindigkeit des Fahrzeuges und dient nur als Referenz. Die dickere cyane Linie ist die <b>gefilterte Geschwindigkeit</b> und ist die Geschwindigkeit, welche die KI für den Angriff auf das Ziel verwendet.",
+      "s": 0,
+      "d": ""
+    },
+    "String_FilteredSpeed": {
+      "v": 1,
+      "t": "Gefilterte Geschwindigkeit",
+      "s": 0,
+      "d": ""
+    },
+    "String_TrueSpeed": {
+      "v": 1,
+      "t": "Tatsächliche Geschwindigkeit",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_M/S": {
+      "v": 1,
+      "t": "m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetSpeed": {
+      "v": 1,
+      "t": "Geschwindigkeit des Zieles [m/s]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetRange_Tip": {
+      "v": 1,
+      "t": "Die Kreuze sind tatsächliche Momentmessungen der Entfernung zum Ziel (von deinem Schwerpunkt zu ihrem). Die dünne weiße Linie ist die tatsächliche Entfernung und wird nur zur Referenz gezeigt. Die dickere cyane Linie ist die <b>gefilterte Entfernung</b> und ist die Entfernung, welche die KI für den Angriff auf das Ziel verwendet.",
+      "s": 0,
+      "d": ""
+    },
+    "String_FilteredRange": {
+      "v": 1,
+      "t": "Gefilterte Entfernung",
+      "s": 0,
+      "d": ""
+    },
+    "String_TrueRange": {
+      "v": 1,
+      "t": "Tatsächliche Entfernung",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_M": {
+      "v": 1,
+      "t": "m",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_S": {
+      "v": 1,
+      "t": "s",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetRange": {
+      "v": 1,
+      "t": "Zielentfernung [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError5S_Tip": {
+      "v": 1,
+      "t": "Abstand zwischen der geschätzten Position in 5s und der realen Position in 5s unter der Annahme, dass sich die Geschwindigkeit des Zieles nicht ändert",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError5S": {
+      "v": 1,
+      "t": "Momentaner Positionsschätzungsfehler für 5s in der Zukunft: <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError_Tip": {
+      "v": 1,
+      "t": "Abstand zwischen geschätzter Position und tatsächlicher Position",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError": {
+      "v": 1,
+      "t": "Momentaner Positionsschätzungsfehler: <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MainframeInformation": {
+      "v": 1,
+      "t": "Ziel- und Mainframe-Informationen",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ViewMainframeInformation": {
+      "v": 1,
+      "t": "Kein Ziel. Du benötigst ein Ziel, bevor du Mainframe-Informationen ansehen kannst.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoTarget": {
+      "v": 1,
+      "t": "Kein Ziel. Mainframe {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoMainframe": {
+      "v": 1,
+      "t": "Kein Mainframe",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TrackingOf": {
+      "v": 1,
+      "t": "Verfolgung von {0} durch {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FuturePositionError_Tip": {
+      "v": 1,
+      "t": "Zeigt den Fehler (in Metern) der Positionsschätzung 5 Sekunden in der Zukunft an. Diese basiert auf den Peilungs- und Entfernungsschätzungen und darauf, wie genau diese im Laufe der Zeit sind.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FuturePositionError": {
+      "v": 1,
+      "t": "Zukünftiger Positionsfehler",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TwoPerTarget": {
+      "v": 1,
+      "t": "Zwei pro Ziel",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TrackerMode": {
+      "v": 1,
+      "t": "Zuweisungsmodus der Zielverfolger:",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TrackerMode_Tip": {
+      "v": 1,
+      "t": "Legt fest, wie der Mainframe Zielverfolger zuweist. Unabhängig von der Einstellung werden Zielverfolger nur Zielen zugewiesen, zu denen sie Sichtlinie und eine Erfassungschance über null haben.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TwoPerTarget_Tip": {
+      "v": 1,
+      "t": "Weist jedem Ziel in absteigender Priorität einen peilungs- und einen entfernungsorientierten Zielverfolger zu (Ziele, die kein Zielverfolger sieht, werden übersprungen), und wiederholt das, bis alle Zielverfolger zugewiesen sind.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryTarget": {
+      "v": 1,
+      "t": "Primärziel",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryTarget_Tip": {
+      "v": 1,
+      "t": "Weist alle Zielverfolger dem Ziel mit der höchsten Priorität zu, das sie sehen können.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

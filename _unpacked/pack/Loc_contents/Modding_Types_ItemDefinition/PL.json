@@ -1,0 +1,737 @@
+{
+  "Items": {
+    "Display_Identifier": {
+      "v": 1,
+      "t": "Identyfikator",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Identifier_Tip": {
+      "v": 1,
+      "t": "Unikalny identyfikator tego bloku",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Material": {
+      "v": 1,
+      "t": "Używany materiał",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Material_Tip": {
+      "v": 1,
+      "t": "Wklej ID materiału.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mesh": {
+      "v": 1,
+      "t": "Używana siatka",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mesh_Tip": {
+      "v": 1,
+      "t": "Wklej ID siatki.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaterialCost": {
+      "v": 1,
+      "t": "Koszt materiałów",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaterialCost_Tip": {
+      "v": 1,
+      "t": "Koszt materiałów tego przedmiotu",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingBlockPlacingSurfaces": {
+      "v": 1,
+      "t": "Zmiana powierzchni mocowania bloku",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingBlockPlacingSurfaces_Tip": {
+      "v": 1,
+      "t": "Powierzchnie, którymi ten blok może łączyć się z innymi blokami pojazdu, aby można go było umieścić",
+      "s": 0,
+      "d": ""
+    },
+    "GUI_AnotherBlockInIn": {
+      "v": 2,
+      "t": "Powierzchnie, które mogą łączyć się z innymi blokami: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Weight": {
+      "v": 1,
+      "t": "Masa",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Weight_Tip": {
+      "v": 1,
+      "t": "Masa bloku.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Health": {
+      "v": 1,
+      "t": "Wytrzymałość",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Health_Tip": {
+      "v": 1,
+      "t": "Wytrzymałość bloku.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ArmourClass": {
+      "v": 1,
+      "t": "Klasa pancerza",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ArmourClass_Tip": {
+      "v": 1,
+      "t": "Klasa pancerza bloku.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CalcRadar": {
+      "v": 1,
+      "t": "Oblicz odbicie radarowe z siatki",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CalcRadar_Tip": {
+      "v": 1,
+      "t": "Oblicza średnie odbicie radarowe na podstawie siatki",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ExtendedOptions": {
+      "v": 1,
+      "t": "Opcje rozszerzone",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ExtendedOptions_Tip": {
+      "v": 1,
+      "t": "Naciśnij przełącznik poniżej, aby móc edytować opcje rozszerzone",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewExtraSettings": {
+      "v": 1,
+      "t": "Pokaż dodatkowe ustawienia",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewExtraSettings_Tip": {
+      "v": 1,
+      "t": "Przełącza widoczność dodatkowych opcji",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WaterTight": {
+      "v": 1,
+      "t": "Wodoszczelny",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WaterTight_Tip": {
+      "v": 1,
+      "t": "Wodoszczelne bloki tworzą szczelne przestrzenie, w których mogą działać pompy powietrza.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockPathfinding": {
+      "v": 1,
+      "t": "Blokuje wyznaczanie trasy",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockPathfinding_Tip": {
+      "v": 1,
+      "t": "Obecnie wszystkie bloki oprócz drzwi blokują wyznaczanie trasy. NPC i roboty naprawcze mogą wyznaczać trasę i przechodzić przez drzwi.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewMesh": {
+      "v": 1,
+      "t": "Pokaż siatkę przy umieszczaniu",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewMesh_Tip": {
+      "v": 1,
+      "t": "Przy umieszczaniu bloku pokazuje jego siatkę zamiast sześcianu.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PointForward": {
+      "v": 1,
+      "t": "Zawsze skierowany do przodu",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PointForward_Tip": {
+      "v": 1,
+      "t": "Blok zawsze jest skierowany do przodu pojazdu.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnSkyFortress": {
+      "v": 1,
+      "t": "Można umieścić na fortecy powietrznej",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnSkyFortress_Tip": {
+      "v": 1,
+      "t": "Zezwala lub zabrania umieszczania na fortecy.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnStructure": {
+      "v": 1,
+      "t": "Można umieścić na budowli",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnStructure_Tip": {
+      "v": 1,
+      "t": "Zezwala lub zabrania umieszczania na budowli.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnVehicle": {
+      "v": 1,
+      "t": "Można umieścić na pojeździe",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnVehicle_Tip": {
+      "v": 1,
+      "t": "Zezwala lub zabrania umieszczania na pojeździe.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AutomaticallyGenerate": {
+      "v": 1,
+      "t": "Automatycznie twórz collider",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AutomaticallyGenerate_Tip": {
+      "v": 1,
+      "t": "Gra tworzy collidery obejmujące wszystkie bloki, w których to pole jest zaznaczone.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StructuralComponent": {
+      "v": 1,
+      "t": "Komponent konstrukcyjny?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StructuralComponent_Tip": {
+      "v": 1,
+      "t": "Komponenty konstrukcyjne zwiększają klasę pancerza, gdy są ułożone obok siebie.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ListInEntireBlockCatalogue": {
+      "v": 1,
+      "t": "Wymieniać w EntireBlockCatalogue?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ListInEntireBlockCatalogue_Tip": {
+      "v": 1,
+      "t": "Jeśli zaznaczysz to pole, MainConstruct.iBlockTypeStorage.EntireBlockCatalogue i GetConstructableOrSubConstructable().iBlockTypeStorageSpecific.EntireBlockCatalogue będą przechowywać listę wszystkich umieszczonych bloków tego typu",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_CustomizableName": {
+      "v": 2,
+      "t": "Nadać unikalne ID?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_CustomizableName_Tip": {
+      "v": 2,
+      "t": "Nakazuje blokowi pobrać unikalne ID (liczbę całkowitą) do właściwości IdSet.Id.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LowerLevelOfDetail": {
+      "v": 1,
+      "t": "Renderuj z niższym poziomem szczegółów, gdy to możliwe.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LowerLevelOfDetail_Tip": {
+      "v": 1,
+      "t": "Wyłącz to dla luf i innych elementów, które NIE są częścią zwykłego procesu renderowania",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ImportantComponentView": {
+      "v": 1,
+      "t": "Pokaż w „widoku ważnych komponentów”",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ImportantComponentView_Tip": {
+      "v": 1,
+      "t": "Tryb budowania ma ustawienie wyświetlające tylko „ważne komponenty”. Włącz to, aby blok był widoczny w tym trybie.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VisibleBandTransmission": {
+      "v": 1,
+      "t": "Przepuszcza pasmo widzialne",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VisibleBandTransmission_Tip": {
+      "v": 1,
+      "t": "Jeśli włączone, blok nie zasłania widoku czujnikom pasma widzialnego.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IrBandTransmission": {
+      "v": 1,
+      "t": "Przepuszcza pasmo IR",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IrBandTransmission_Tip": {
+      "v": 1,
+      "t": "Jeśli włączone, blok nie zasłania widoku czujnikom pasma IR.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RadarBandTransmission": {
+      "v": 1,
+      "t": "Przepuszcza pasmo radarowe",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RadarBandTransmission_Tip": {
+      "v": 1,
+      "t": "Jeśli włączone, blok nie zasłania widoku czujnikom radarowym.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SonarBandTransmission": {
+      "v": 1,
+      "t": "Przepuszcza pasmo sonarowe",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SonarBandTransmission_Tip": {
+      "v": 1,
+      "t": "Jeśli włączone, blok nie zasłania widoku czujnikom sonarowym.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpSusceptability": {
+      "v": 1,
+      "t": "Podatność na EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpSusceptability_Tip": {
+      "v": 1,
+      "t": "Podatność na EMP określa, jaka część uderzenia EMP może uszkodzić ten blok.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpDamageFactor": {
+      "v": 1,
+      "t": "Współczynnik obrażeń EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpDamageFactor_Tip": {
+      "v": 1,
+      "t": "Współczynnik obrażeń EMP pozwala stworzyć blok ochronny: ustaw wysoką podatność i niski współczynnik obrażeń. Blok będzie pochłaniał EMP, ale otrzyma niewielkie obrażenia..",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpResistivity": {
+      "v": 1,
+      "t": "Rezystywność EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpResistivity_Tip": {
+      "v": 1,
+      "t": "Rezystywność EMP zmniejsza potencjał EMP podczas jego przechodzenia przez blok. Blok nie otrzymuje z tego powodu obrażeń. Drewno ma wysoką rezystywność.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_HeatDamage": {
+      "v": 1,
+      "t": "Obrażenia HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Option_HeatDamage_Tip": {
+      "v": 1,
+      "t": "Obrażenia otrzymywane, gdy strumień kumulacyjny HEAT przechodzi przez blok.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DefaultDragModifiersHelperTool": {
+      "v": 1,
+      "t": "Narzędzie domyślnych modyfikatorów oporu",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DefaultDragModifiersHelperTool_Tip": {
+      "v": 1,
+      "t": "Zastosuj domyślny opór dla typowych kształtów za pomocą narzędzia poniżej",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DragOptions": {
+      "v": 1,
+      "t": "Opcje oporu",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DragOptions_Tip": {
+      "v": 1,
+      "t": "Naciśnij przełącznik poniżej, aby móc edytować opcje oporu",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewDragSettings": {
+      "v": 1,
+      "t": "Pokaż ustawienia oporu",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewDragSettings_Tip": {
+      "v": 1,
+      "t": "Przełącza widoczność opcji oporu",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HorizontalMirrorReplacement": {
+      "v": 1,
+      "t": "Zamiennik lustrzany w poziomie",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HorizontalMirrorReplacement_Tip": {
+      "v": 1,
+      "t": "Wklej tutaj GUID innego przedmiotu – przy odbiciu lustrzanym tego przedmiotu zostanie umieszczony tamten",
+      "s": 0,
+      "d": ""
+    },
+    "Display_VerticalMirrorReplacement": {
+      "v": 1,
+      "t": "Zamiennik lustrzany w pionie",
+      "s": 0,
+      "d": ""
+    },
+    "Display_VerticalMirrorReplacement_Tip": {
+      "v": 1,
+      "t": "Wklej tutaj GUID innego przedmiotu – przy odbiciu lustrzanym tego przedmiotu zostanie umieszczony tamten",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BlockGroupOptions": {
+      "v": 1,
+      "t": "Opcje kodu i grup bloków",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BlockGroupOptions_Tip": {
+      "v": 1,
+      "t": "Pokazuje regulowane zmienne i elementy związane z grupami bloków",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show": {
+      "v": 1,
+      "t": "Pokaż te wartości",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show_Tip": {
+      "v": 1,
+      "t": "Wyświetla opcje kodu i grup bloków",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ItemSizeInformation": {
+      "v": 1,
+      "t": "Informacje o rozmiarze przedmiotu",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ItemSizeInformation_Tip": {
+      "v": 1,
+      "t": "Pokazuje rozmiar przedmiotu",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show_Tip2": {
+      "v": 1,
+      "t": "Pokazuje opcje edycji rozmiaru przedmiotu",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PreviewThisItem": {
+      "v": 1,
+      "t": "Podejrzyj ten przedmiot",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PreviewThisItem_Tip": {
+      "v": 1,
+      "t": "Tworzy i renderuje ten przedmiot",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LowLevelOfDetailColor": {
+      "v": 1,
+      "t": "Kolor niskiego poziomu szczegółów (LOD)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LowLevelOfDetailColor_Tip": {
+      "v": 1,
+      "t": "Wybierz kolor bazowy do renderowania z niskim poziomem szczegółów",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_HighlightColor": {
+      "v": 1,
+      "t": "Kolor dla niskiego LOD",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GeometricPresetSelection": {
+      "v": 1,
+      "t": "Wybór ustawienia wstępnego kształtu",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GeometricPresetSelection_Tip": {
+      "v": 1,
+      "t": "Użyj poniższych opcji, aby ustawić wstępnie zdefiniowany kształt",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AssignPresets": {
+      "v": 1,
+      "t": "Przypisz ustawienia wstępne geometrii bloku: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AssignPresets_Tip": {
+      "v": 1,
+      "t": "Ustawia siatkę, rozmiar przedmiotu, współczynnik objętości i opór zgodnie z wybranym rozmiarem. Nie ustawia kosztów ani masy.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MaterialCost": {
+      "v": 1,
+      "t": "Koszt materiałów: <b>{0}</b>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Health": {
+      "v": 1,
+      "t": "<i>Wytrzymałość: </i><b>{0}</b><i> | Pancerz: </i><b>{1}</b> | <i>Masa: </i><b>{2}</b> | {3}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ThisComponentIsStructurallySound": {
+      "v": 3,
+      "t": "Element konstrukcyjny, zwiększa pancerz innych bloków konstrukcyjnych",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FullyLoaded": {
+      "v": 1,
+      "t": "Dostarczany w pełni załadowany, koszt zawartości (materiały): <b>{0}</b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_RelativeBuoyancyOf": {
+      "v": 2,
+      "t": "Wypór względny: {2}{0} (pusta przestrzeń ma +{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StructuralBonus": {
+      "v": 2,
+      "t": "Maks. premia do pancerza konstrukcyjnego:",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StructuralBonusValue": {
+      "v": 1,
+      "t": "+{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BeamHealthBonus": {
+      "v": 1,
+      "t": "Dodatkowa wytrzymałość z długości {0}m:",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Exhaust": {
+      "v": 1,
+      "t": "Przepuszcza wydech",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Exhaust_Tip": {
+      "v": 1,
+      "t": "Jeśli włączone, blok nie blokuje wydechu.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingSupportSurfaces": {
+      "v": 1,
+      "t": "Zmiana powierzchni podporowych",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingSupportSurfaces_Tip": {
+      "v": 1,
+      "t": "Powierzchnie podporowe pozwalają mocować bloki z pominięciem ograniczeń mocowanego bloku.",
+      "s": 0,
+      "d": ""
+    },
+    "GUI_SupportOtherBlocks": {
+      "v": 1,
+      "t": "Powierzchnie, które mogą podpierać inne bloki: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ActiveBlock": {
+      "v": 1,
+      "t": "Link do aktywnego bloku",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ActiveBlock_Tip": {
+      "v": 1,
+      "t": "Wklej identyfikator aktywnego bloku, aby podkonstrukcja wiedziała, jaki blok utworzyć.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableInPrefab": {
+      "v": 1,
+      "t": "Dostępny w prefabach?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableInPrefab_Tip": {
+      "v": 1,
+      "t": "Wyłącz, aby zabronić zapisywania tego bloku w prefabie oraz umieszczania go ze starych prefabów. Służy do wycofywania starych bloków.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Flammability": {
+      "v": 1,
+      "t": "Palność",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Flammability_Tip": {
+      "v": 1,
+      "t": "Gdy blok płonie, za każdy punkt otrzymanych obrażeń dodaje tyle paliwa do obejmującego go pożaru",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FireResistance": {
+      "v": 1,
+      "t": "Odporność na ogień",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FireResistance_Tip": {
+      "v": 1,
+      "t": "Bardzo odporne materiały otrzymują zmniejszone obrażenia (lub żadne) od pożarów o niskiej intensywności.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StoppingPower": {
+      "v": 1,
+      "t": "Siła zatrzymania",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StoppingPower_Tip": {
+      "v": 1,
+      "t": "Ilość obrażeń, jaką blok może przyjąć od jednego trafienia, zanim przepuści pocisk. (jeśli wartość jest ujemna, używana jest wytrzymałość)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LimitedStoppingPowerWarning": {
+      "v": 2,
+      "t": "Ataki przebijające przekraczające siłę zatrzymania tego bloku uszkodzą go i przejdą na wylot.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PoleAirgapWarning": {
+      "v": 1,
+      "t": "Ze względu na okrągły kształt belki okrągłe nie zapewniają wystarczającej szczeliny powietrznej do aktywacji HEAT/HESH w pobliżu miejsc połączenia z innymi blokami",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StoppingPower": {
+      "v": 1,
+      "t": "<i>Siła zatrzymania: </i><b>{0}</b><i>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ArmourForHeatAndHesh": {
+      "v": 1,
+      "t": "HEAT i HESH przechodzą przez ten blok tak jak przez pancerz.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ArmourForHeatAndHesh": {
+      "v": 1,
+      "t": "Pancerz dla HEAT i HESH?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ArmourForHeatAndHesh_Tip": {
+      "v": 1,
+      "t": "HEAT i HESH przechodzą przez ten blok tak jak przez pancerz, zamiast się na nim wyczerpywać. Używaj dla dużych bloków o dużej wytrzymałości. Komponenty konstrukcyjne i tak są pancerzem dla HEAT i HESH.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MirrorSymmetry": {
+      "v": 1,
+      "t": "Symetria lustrzana: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MirrorSymmetry_Tip": {
+      "v": 1,
+      "t": "Kierunek, w którym ten blok wygląda tak samo w odbiciu lustrzanym. Tryb symetrii obraca kopię tak, aby różnica nie była widoczna. Naciśnij, aby zmienić. Używane tylko wtedy, gdy nie ma lustrzanego zamiennika.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

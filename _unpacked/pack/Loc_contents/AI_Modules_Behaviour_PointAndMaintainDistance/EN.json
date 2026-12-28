@@ -1,0 +1,137 @@
+{
+  "Items": {
+    "Attribute_PointAt": {
+      "v": 1,
+      "t": "Point at",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_PointAt_desc": {
+      "v": 1,
+      "t": "Point at enemy and maintain distance",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_MaxPitch": {
+      "v": 2,
+      "t": "Max pitch to target: {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_MaxPitch_tip": {
+      "v": 1,
+      "t": "Minimum/maximum angle the craft will pitch at to point at the target.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_DisablePitchAboveAzimuth": {
+      "v": 2,
+      "t": "Disable pitch above azimuth to target: {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_DisablePitchAboveAzimuth_tip": {
+      "v": 1,
+      "t": "When the azimuth to the target is greater than this angle keep pitch at 0, so turns are faster and more stable.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_LeftEvasionTime": {
+      "v": 2,
+      "t": "Left evasion time: {0}s",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_LeftEvasionTime_tip": {
+      "v": 1,
+      "t": "Time spent moving to the left before switching",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_RightEvasionTime": {
+      "v": 2,
+      "t": "Right evasion time: {0}s",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_RightEvasionTime_tip": {
+      "v": 1,
+      "t": "Time spent moving to the right before switching",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_DisableEvasionAboveAzimuth": {
+      "v": 2,
+      "t": "Disable evasion above azimuth to target: {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_DisableEvasionAboveAzimuth_tip": {
+      "v": 1,
+      "t": "When the azimuth to the target is greater than this angle stop evasion, so turning is easier and weapons can track.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_NeverRetreat": {
+      "v": 1,
+      "t": "Don't retreat when too close",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_NeverRetreat_tip": {
+      "v": 1,
+      "t": "If we are too close then we will just maintain the current distance rather than trying to reverse or retreat to a further point. This is useful if our vehicle is not good at reversing or not good at aiming at the target whilst moving to a distant point.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "String_PointAtAndMaintain": {
+      "v": 1,
+      "t": "Point at and maintain distance",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Message_Happy": {
+      "v": 1,
+      "t": "Happy to reverse (if applicable)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Issue_ExposeOurRear": {
+      "v": 1,
+      "t": "{0} is inactive but we lack <<reverse>>. We will expose our rear to the enemy.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Issue_StrafingIsRequiredUse": {
+      "v": 1,
+      "t": "<<strafing>> is required use the evasion feature.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Issue_WhilstMaintainingDistance": {
+      "v": 1,
+      "t": "<<turn on the spot>> required to point at whilst maintaining distance. Our nose will drift.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Issue_HoldAConstantPosition": {
+      "v": 1,
+      "t": "<<stationary without crashing>> required to hold a constant position (and direction)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_AzimuthBeforeReverse": {
+      "v": 1,
+      "t": "view cone for reverse consideration {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    },
+    "Attribute_AzimuthBeforeReverse_tip": {
+      "v": 1,
+      "t": "If our target moves out of this view cone then we will turn to retreat.  Set it to 180 for reverse movement only.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourPointAndMaintainDistance.cs"
+    }
+  },
+  "Language": 1
+}

@@ -1,0 +1,149 @@
+{
+  "Items": {
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Marca o ritmo de um ciclo de caminhada que articulações e pés podem seguir",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Acionador de marcha",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Clock": {
+      "v": 1,
+      "t": "Marca o ritmo de um ciclo de caminhada e o transmite em um canal com nome",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Followers": {
+      "v": 2,
+      "t": "Articulações esféricas, blocos giratórios e pés de fixação seguem esse canal, cada um na sua própria fase. Sem precisar de protoboard",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_OnePerChannel": {
+      "v": 1,
+      "t": "Um acionador por canal; os extras com o mesmo nome são ignorados",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Aim": {
+      "v": 1,
+      "t": "Pernas apontando {0} graus fora da direção em frente",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AlwaysRun": {
+      "v": 1,
+      "t": "Sempre em funcionamento (ignorando o acelerador)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Channel": {
+      "v": 1,
+      "t": "Canal",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Drive": {
+      "v": 1,
+      "t": "Solicitado: {0} para frente, {1} de curva, {2} de deslocamento lateral",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HingedHips": {
+      "v": 1,
+      "t": "<!{0} de {1} quadris não conseguem dar passos laterais!> (a perna pende transversalmente ao eixo da articulação)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoChannel": {
+      "v": 1,
+      "t": "<!nenhum!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Position": {
+      "v": 1,
+      "t": "Posição no ciclo {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQ": {
+      "v": 1,
+      "t": "Pressione <<Q>> para definir o canal e a velocidade de caminhada",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Rate": {
+      "v": 1,
+      "t": "Rodando a {0} ciclos/s",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_LegsCannotKeepUp": {
+      "v": 1,
+      "t": "O ciclo roda a {0}/s com o acelerador no máximo, mas a perna mais lenta só consegue acompanhar {1}/s (a articulação em {2} chega no máximo a {3}°/s), então ela atrasa e se move menos. Desacelere o ciclo, encurte a passada ou deixe essa perna mais leve.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoChannel": {
+      "v": 1,
+      "t": "O acionador de marcha não tem nome de canal, então nada pode segui-lo. Defina um e use o mesmo nome nas articulações e pés dele.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoPowerForSpeed": {
+      "v": 1,
+      "t": "{0} articulações não têm energia para girar tão rápido quanto o pedido, então a máquina anda mais devagar que o definido. Apenas os primeiros {1}°/s são gratuitos. Adicione energia ou aumente a prioridade de energia das articulações.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SharedChannel": {
+      "v": 1,
+      "t": "Vários acionadores de marcha usam o canal '{0}'. Só o primeiro funciona; dê a cada um seu próprio nome.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TwoLegsNeedGyros": {
+      "v": 1,
+      "t": "<!Precisa de {0} de torque para se equilibrar em uma perna e tem {1}!> (adicione {2} giroscópios)",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_TwoLegsNeedGyros": {
+      "v": 1,
+      "t": "Um andador de duas pernas precisa de {0} de torque para se equilibrar em uma perna e tem {1}. Adicione {2} giroscópios ou aproxime os pés dele.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_LegsNeedPower": {
+      "v": 1,
+      "t": "O ciclo roda a {0}/s com o acelerador no máximo, mas a perna mais lenta só acompanha {1}/s de graça (articulação em {2}, {3}°/s). Acima disso, suas articulações consomem potência para acompanhar, e atrasam se não houver o suficiente.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SpinBlockHips": {
+      "v": 1,
+      "t": "<!{0} de {1} quadris não conseguem dar passos laterais!> (quadris de bloco giratório)",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_PauseNeedsPower": {
+      "v": 1,
+      "t": "A pausa a cada passo deixa as pernas {0} vezes mais rápidas entre os passos. A perna mais lenta só acompanha {1} ciclos/s de graça (articulação em {2}). Acima disso, suas articulações consomem potência para acompanhar, e atrasam se não houver o suficiente.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Off": {
+      "v": 2,
+      "t": "Desligado: parado de pé",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

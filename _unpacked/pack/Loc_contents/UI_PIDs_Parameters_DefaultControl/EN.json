@@ -1,0 +1,17 @@
+{
+  "Items": {
+    "Attribute_ResponseWidth": {
+      "v": 1,
+      "t": "Response width {0} [-]",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\DefaultControl.cs"
+    },
+    "Attribute_ResponseWidth_tip": {
+      "v": 1,
+      "t": "When set to 0 the controller returns 1 if the set point is above the process variable and -1 if it is below it. If you set the response width to 5 then the controller will return 1 when the process variable is 5 points below the set point and -1 when the process variable is 5 points above the set point and interp linearly so that the output is 0 when the process variable matches the set point. This will smooth the control system out a bit.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\DefaultControl.cs"
+    }
+  },
+  "Language": 1
+}

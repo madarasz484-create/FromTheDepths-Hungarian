@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Ballasttank",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy_Desc": {
+      "v": 1,
+      "t": "Endauftriebskraft des Torpedos, relativ zur Gravitation.  -0,5: Schwerkraft halbiert, 0: Schwerkraft neutral, 0,5: halbe Schwerkraft aufwärts. Ohne Ballasttanks haben Raketen einen Auftrieb von 0,1.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy": {
+      "v": 1,
+      "t": "Finale Auftriebskraft",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth_Desc": {
+      "v": 1,
+      "t": "Der Auftrieb des Ballasttanks wird automatisch eingestellt, um die Rakete auf dieser Wassertiefe zu halten (überschreibt die Auftriebseinstellung)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth": {
+      "v": 1,
+      "t": "Schwimmtiefe (0 um zu ignorieren)",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Ballasttanks haben zwei Einstellmöglichkeiten: Tiefe und Auftrieb. Die Tiefeneinstellung reicht von 0 bis 500 und bestimmt die Wassertiefe, in welcher die Rakete schwimmt. Die Auftriebseinstellung ändert die Auftriebskraft direkt, um permanent entweder aufzusteigen (positiv), abzusinken (negativ) oder auf gleicher Höhe zu treiben (null). Werden beide Einstellungen auf 0 belassen, ergibt das eine Rakete mit neutralem Auftrieb, was für Torpedos recht praktisch ist.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

@@ -1,0 +1,173 @@
+{
+  "Items": {
+    "Display_Intro": {
+      "v": 1,
+      "t": "For wheeled, tracked and hover vehicles on land. Pitch and roll are left to the suspension. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "Header_Arriving": {
+      "v": 1,
+      "t": "Arriving",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "Header_Arriving_Tip": {
+      "v": 1,
+      "t": "How the vehicle comes to rest on the last waypoint of its route.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "Header_Ground": {
+      "v": 1,
+      "t": "Ground and turning",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "Header_Ground_Tip": {
+      "v": 1,
+      "t": "How the vehicle deals with slopes and with corners.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "Pivot_Always": {
+      "v": 1,
+      "t": "Always stop to turn",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "Pivot_Always_Tip": {
+      "v": 1,
+      "t": "Always stop and pivot. For vehicles steered by thrusters, spin blocks or a breadboard. Don't use it with steered wheels, or the vehicle will stop and then be unable to turn.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "Pivot_Auto": {
+      "v": 1,
+      "t": "Stop to turn when the wheels allow",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "Pivot_Auto_Tip": {
+      "v": 1,
+      "t": "Works it out from the wheels. Skid steered vehicles stop to turn, vehicles with steered wheels don't.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "Pivot_Never": {
+      "v": 1,
+      "t": "Never stop to turn",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "Pivot_Never_Tip": {
+      "v": 1,
+      "t": "Keep moving through corners, like a car. Safe for any vehicle.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_HoverController": {
+      "v": 1,
+      "t": "It uses the hover controller to hold its cushion height. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_KeepsWayOn": {
+      "v": 1,
+      "t": "It keeps moving through corners instead of stopping to pivot. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_NoRunIn": {
+      "v": 1,
+      "t": "It drives at full throttle until it is within {0}m of its final waypoint, then stops. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_NoSlopes": {
+      "v": 1,
+      "t": "It drives at full throttle whatever the slope. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_Rollover": {
+      "v": 1,
+      "t": " It should tip over at about {0}m/s² sideways, so it keeps its cornering speed below the share of that you've set.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_RunIn": {
+      "v": 1,
+      "t": "It slows down over the last {0}m to its final waypoint and stops driving within {1}m of it. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_SingleTrack": {
+      "v": 1,
+      "t": " Its wheels are in a line, like a bike. Two wheelers aren't supported yet, so expect odd behaviour.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_Slopes": {
+      "v": 1,
+      "t": "It eases off the throttle on slopes steeper than {0}°. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_StopToTurn": {
+      "v": 1,
+      "t": "It slows right down and pivots towards waypoints that are well off to one side. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_TurningCircleSeen": {
+      "v": 1,
+      "t": "\n\nThis vehicle has turned in about {0}m. Its turning circle setting is {1}m.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_TurningCircleTooTight": {
+      "v": 1,
+      "t": "\n\nThe turning circle is set to {0}m, but this vehicle has only managed about {1}m. The pathfinder will plan corners it can't make, which usually causes <<AI out of control>> warnings. Raise the turning circle in the Adjustments tab towards {1}m.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_WheelsSkid": {
+      "v": 1,
+      "t": "\n\nThis vehicle is skid steered, so it can turn on the spot.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_WheelsSteered": {
+      "v": 1,
+      "t": "\n\nThis vehicle has steered wheels, so it can't turn on the spot. Its tightest turning circle is about {0}m across.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_WheelsSteeredNoCircle": {
+      "v": 1,
+      "t": "\n\nThis vehicle has steered wheels, so it can't turn on the spot.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "String_WheelsUnknown": {
+      "v": 1,
+      "t": "\n\nNo wheels were found, so it is treated as unable to turn on the spot. At worst it takes its corners a bit wide.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Land movement",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    },
+    "Display_ArrivingBrakes": {
+      "v": 1,
+      "t": "The vehicle slows down as it nears its last waypoint, or the spot a behaviour like 'point at' picks. Inside the stop distance it brakes to a stop and turns to face the way it was told.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvreUi.cs"
+    }
+  },
+  "Language": 1
+}

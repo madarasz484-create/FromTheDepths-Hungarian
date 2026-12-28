@@ -1,0 +1,287 @@
+{
+  "Items": {
+    "Info_Distance": {
+      "v": 1,
+      "t": "거리 [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Distance_Tip": {
+      "v": 1,
+      "t": "무장과 발사체 사이의 거리입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Altitude": {
+      "v": 1,
+      "t": "고도 [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Altitude_Tip": {
+      "v": 1,
+      "t": "발사체의 고도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Speed": {
+      "v": 1,
+      "t": "속도 [m/s]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Speed_Tip": {
+      "v": 1,
+      "t": "발사체의 속도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_AngleOfIncidence": {
+      "v": 1,
+      "t": "입사각 [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_AngleOfIncidence_Tip": {
+      "v": 1,
+      "t": "발사체의 속도 방향과 발사체에서 무장까지의 방향 사이의 각도입니다. 발사체가 무장을 향해 직접 이동하면 값은 0, 무장에서 멀어지면 180입니다. 이미 멀어지고 있는 발사체를 조준하지 않도록 하는 데 사용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TargetAzimuth": {
+      "v": 1,
+      "t": "표적 방위각 [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TargetAzimuth_Tip": {
+      "v": 1,
+      "t": "기체 전면을 기준으로 한, 무장에서 발사체 방향의 방위각입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TargetRearAzimuth": {
+      "v": 1,
+      "t": "표적 후방 방위각 [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TargetRearAzimuth_Tip": {
+      "v": 1,
+      "t": "기체 후면을 기준으로 한, 무장에서 발사체 방향의 방위각입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TargetElevation": {
+      "v": 1,
+      "t": "표적 고각 [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TargetElevation_Tip": {
+      "v": 1,
+      "t": "기체를 기준으로 무장에서 발사체를 향하는 방향의 고각입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OffsetToAim": {
+      "v": 1,
+      "t": "조준 오프셋 [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OffsetToAim_Tip": {
+      "v": 1,
+      "t": "무장의 현재 방향과 조준 방향 사이의 각도입니다.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_AzimuthOffsetToAim": {
+      "v": 1,
+      "t": "조준 방위각 오프셋 [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_AzimuthOffsetToAim_Tip": {
+      "v": 1,
+      "t": "무장의 현재 방위각과 조준 방위각 사이의 각도입니다.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ElevationOffsetToAim": {
+      "v": 1,
+      "t": "조준 고각 오프셋 [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ElevationOffsetToAim_Tip": {
+      "v": 1,
+      "t": "무장의 현재 고각과 조준할 고각 사이의 각도입니다.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_AzimuthToAim": {
+      "v": 1,
+      "t": "조준할 방위각 [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_AzimuthToAim_Tip": {
+      "v": 1,
+      "t": "기체 전면을 기준으로 조준할 방위각입니다.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_RearAzimuthToAim": {
+      "v": 1,
+      "t": "조준할 후방 방위각 [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_RearAzimuthToAim_Tip": {
+      "v": 1,
+      "t": "기체 후면을 기준으로 조준할 방위각입니다.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ElevationToAim": {
+      "v": 1,
+      "t": "조준 고각 [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ElevationToAim_Tip": {
+      "v": 1,
+      "t": "기체를 기준으로 한 조준 고각입니다.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_InterceptionDistance": {
+      "v": 1,
+      "t": "요격 거리 [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_InterceptionDistance_Tip": {
+      "v": 1,
+      "t": "예측된 요격 시점의 무장과 발사체 사이 거리입니다.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_InterceptionAngleOfIncidence": {
+      "v": 2,
+      "t": "요격 입사각 [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_InterceptionAngleOfIncidence_Tip": {
+      "v": 1,
+      "t": "예측된 요격 시점의 예상 입사각입니다.{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Acceleration": {
+      "v": 1,
+      "t": "가속도 [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Acceleration_Tip": {
+      "v": 1,
+      "t": "발사체의 가속도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ClusterSize": {
+      "v": 1,
+      "t": "클러스터 크기",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ClusterSize_Tip": {
+      "v": 1,
+      "t": "해당 발사체로부터 30m 이내에서 탐지된 발사체의 대략적인 수입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ShotsFired": {
+      "v": 1,
+      "t": "발사 횟수",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ShotsFired_Tip": {
+      "v": 1,
+      "t": "CIWS들이 해당 투사체를 향해 발사한 총횟수입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_NumberOfCiwsAiming": {
+      "v": 1,
+      "t": "조준 중인 CIWS 수",
+      "s": 0,
+      "d": ""
+    },
+    "Info_NumberOfCiwsAiming_Tip": {
+      "v": 1,
+      "t": "해당 발사체를 조준 중인 다른 CIWS의 수입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TypeOfProjectile": {
+      "v": 1,
+      "t": "발사체의 종류",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TypeOfProjectile_Tip": {
+      "v": 1,
+      "t": "미사일은 1, CRAM 포탄은 2입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ProjectileDiameterMm": {
+      "v": 1,
+      "t": "발사체 직경 [mm]",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ProjectileDiameterMm_Tip": {
+      "v": 1,
+      "t": "발사체의 직경입니다. 소형 미사일은 250mm, 중형은 500mm, 대형은 1000mm, 초대형은 2000mm입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Expensive": {
+      "v": 1,
+      "t": "(<color=orange>계산 부하 높음</color>)",
+      "s": 0,
+      "d": ""
+    },
+    "Info_RemoteGuided": {
+      "v": 1,
+      "t": "원격 유도",
+      "s": 0,
+      "d": ""
+    },
+    "Info_RemoteGuided_Tip": {
+      "v": 1,
+      "t": "발사체가 발사한 기체에서 유도되는 미사일(원격 유도 또는 Lua 수신기)이라서 지향성 ECM 재머가 방해할 수 있으면 1, 그렇지 않으면 0입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_RemoteGuided_Tip2": {
+      "v": 2,
+      "t": "발사체가 원격 유도, Lua 수신기 또는 브레드보드 수신기로 발사한 기체에서 유도되는 미사일이면 1, 그렇지 않으면 0입니다. 지향성 ECM 재머가 이런 미사일을 방해할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ProjectileDiameterMm_Tip2": {
+      "v": 1,
+      "t": "발사체의 굵기입니다. 소형 미사일은 250, 중형은 500, 대형은 1000, 초대형은 2000입니다. CRAM 포탄의 굵기는 구경과 같습니다. 대형과 초대형 미사일은 CRAM 포탄과 굵기가 같으므로, 둘 중 하나만 원한다면 '발사체의 종류'도 함께 추가하세요.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

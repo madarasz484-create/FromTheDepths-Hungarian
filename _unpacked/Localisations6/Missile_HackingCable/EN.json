@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "Held_TooClose": {
+      "v": 1,
+      "t": "Hacking held: the two ships are closer than {0}m. A cable only hacks from {0}m to {1}m. Progress so far is kept.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileHackingCable.cs"
+    },
+    "Held_TooClose_Short": {
+      "v": 1,
+      "t": "held: closer than {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileHackingCable.cs"
+    },
+    "Held_TooHealthy": {
+      "v": 2,
+      "t": "Hacking held: the target is above {0}% health. A cable only hacks a vehicle damaged to {0}% or below. Progress so far is kept.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileHackingCable.cs"
+    },
+    "Held_TooHealthy_Short": {
+      "v": 1,
+      "t": "held: above {0}% health",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileHackingCable.cs"
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Fits a medium missile only. Buries itself in an enemy vehicle and runs a data cable back to the launchpad that fired it. While the cable holds, processing power committed on the AI mainframe's hacking tab captures the target, and processing power the target commits to hacking defence resists it. The cable is a fixed {0}m and breaks if the two ships move further apart than that, or if the launchpad or missile controller that fired it is destroyed. The hack only advances while the target is at or below {1}% health and at least {2}m away. Otherwise it pauses without losing progress. The more damaged the target below {1}%, the shorter the fastest capture: {3}s at {1}% health, down to {4}s at {5}%. It does not winch, needs no winch block, and a cable drum will not lengthen it. A hack in progress is lost on saving and loading.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileHackingCable.cs"
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Hacking cable head",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileHackingCable.cs"
+    },
+    "Warning_DrumDoesNothing": {
+      "v": 2,
+      "t": "A cable drum does nothing for a hacking cable head. Its reach is fixed at {0}m.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileHackingCable.cs"
+    },
+    "Warning_MediumOnly": {
+      "v": 1,
+      "t": "A hacking cable head only fits a medium missile.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileHackingCable.cs"
+    }
+  },
+  "Language": 1
+}

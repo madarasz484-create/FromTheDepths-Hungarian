@@ -1,0 +1,137 @@
+{
+  "Items": {
+    "Attribute_HoverHeight": {
+      "v": 1,
+      "t": "Schwebehöhe",
+      "s": 0,
+      "d": ""
+    },
+    "String_AllowHoverToggleIsSelected": {
+      "v": 1,
+      "t": "Wenn der Schalter zum \"Schweben erlauben\" ausgewählt ist, wird der Schwebecontroller verwendet, um eine Höhe über Meer/Land zu erreichen (ändere den 'Einsteller', um sicherzustellen, dass die Wegpunkte über dem Boden/Meeresspiegel liegen). Wenn ein Fake Sollwert angegeben wird, wird dieser als dauerhafte Höhe über dem mittleren Meeresspiegel verwendet, um dies zu erreichen.",
+      "s": 0,
+      "d": ""
+    },
+    "String_IdealPitchValue": {
+      "v": 1,
+      "t": "Wenn der Schalter \"Neigungsregler verwenden\" aktiviert ist, wird der Neigungscontroller verwendet, um den idealen Neigungswert mithilfe der Neigungsreaktionsachse zu erreichen. Wenn es nicht umgeschaltet ist, wird es verwendet, um eine geeignete Geschwindigkeit zu bestimmen, um das Überschlagen des Bootes zu verhindern.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleDistance_tip": {
+      "v": 2,
+      "t": "Die Entfernung, unter der sich das Vehikel nicht mehr in Richtung des letzten Wegpunkts bewegt. Es hört erst auf, wenn der Abstand zum Wegpunkt wieder zunimmt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleDistance": {
+      "v": 1,
+      "t": "Leerlaufabstand {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePitchControls_tip": {
+      "v": 1,
+      "t": "Wenn umgeschaltet, versucht die KI, den idealen Neigungswinkel zu erreichen, indem sie Antriebe verwendet, die auf die \"Neigungsachse“ hören. Wenn nicht ausgewählt, wird nur Antrieb moduliert, um den Neigungswinkel in Grenzen zu halten.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePitchControls": {
+      "v": 1,
+      "t": "Verwende Neigungscontrols",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdealPitchAngle_tip": {
+      "v": 1,
+      "t": "Wähle einen anzupeilenden Neigungswinkel. Wenn 'Neigungs Controls verwenden' nicht ausgewählt ist, wird das Vehikel langsamer, wenn der Winkel zu groß wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdealPitchAngle": {
+      "v": 1,
+      "t": "Idealer Neigungswinkel {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "Wenn umgeschaltet, verwendet die KI Geräte, die auf die Schwebeachse hören, um über dem Gelände/Meer zu schweben. Ändere die Höheneinstellungen auf der Registerkarte Anpassungen der KI-Oberfläche, um eine konsistente Höhenanforderung zu erhalten.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "Schweben zulassen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoverHeight_tip": {
+      "v": 1,
+      "t": "Wenn das Schweben aktiviert ist, wähle eine Höhe aus, auf geschwebt werden soll, und weise dann die Antriebe zu, die auf den Befehl \"Schweben\" hören soll.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "Wenn wir <<stehen bleiben können, ohne abzustürzen>>, brauchen wir {0} nicht (es ist Kraftstoffverschwendung).",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SpotIsNeeded": {
+      "v": 1,
+      "t": "<<Drehen auf der Stelle>> ist erforderlich, damit {0} das Gieren steuern kann.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "<<Hover-Steuerung>> wird für {0} benötigt",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawRight": {
+      "v": 1,
+      "t": "Beim Rückwärtsfahren nach rechts gieren",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawLeft": {
+      "v": 1,
+      "t": "Beim Rückwärtsfahren nach links gieren",
+      "s": 0,
+      "d": ""
+    },
+    "Message_BringSpeed2": {
+      "v": 1,
+      "t": "Rückwärtsfahren, um die Geschwindigkeit auf 0 zu bringen",
+      "s": 0,
+      "d": ""
+    },
+    "Message_BringSpeed": {
+      "v": 1,
+      "t": "Beschleunigen, um die Geschwindigkeit auf 0 zu bringen",
+      "s": 0,
+      "d": ""
+    },
+    "Message_EndOf": {
+      "v": 1,
+      "t": "Leerlauf am Ende des Weges",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ThrustingBackwards": {
+      "v": 1,
+      "t": "Befohlen umzukehren... Rückwärtsschub.",
+      "s": 0,
+      "d": ""
+    },
+    "String_BringForwardsVelocity": {
+      "v": 1,
+      "t": "Wird im Leerlauf verwendet, um die Vorwärtsgeschwindigkeit auf Null zu bringen",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

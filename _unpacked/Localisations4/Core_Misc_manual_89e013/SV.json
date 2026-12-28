@@ -1,0 +1,233 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Beskrivning av PID-regulatorn",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "df8d7c90-48ea-4fd4-aec9-25bb0f74e30a_header": {
+      "v": 1,
+      "t": "Teori",
+      "s": 0,
+      "d": ""
+    },
+    "5910f37e-087a-48b0-808e-b90551ebf557_header": {
+      "v": 1,
+      "t": "Namn",
+      "s": 0,
+      "d": ""
+    },
+    "5910f37e-087a-48b0-808e-b90551ebf557_paragraph": {
+      "v": 1,
+      "t": "<<PID>> står för <<proportionell, integrerande, deriverande>> regulator. Det är förvirrande, så vi förkortar det till <<P>>, <<I>> och <<D>>. <<P (proportionell)>> betyder att ”vår korrigering är proportionell mot det aktuella felet”. <<I (integrerande)>> betyder helt enkelt att ”vår korrigering korrigerar alla tidigare fel”. <<D (deriverande)>> betyder att ”vår korrigering korrigerar ett förutsagt framtida fel”. <<PID>>-regulatorn behöver inte använda alla tre termerna (<<P, I, D>>). Vi kan skapa <<PI>>- eller <<PD>>-regulatorer genom att stänga av <<D>> respektive <<I>>.",
+      "s": 0,
+      "d": ""
+    },
+    "427c1f83-804a-46ad-bd16-9e2e6c54115b_header": {
+      "v": 1,
+      "t": "De absoluta grunderna",
+      "s": 0,
+      "d": ""
+    },
+    "427c1f83-804a-46ad-bd16-9e2e6c54115b_paragraph": {
+      "v": 1,
+      "t": "Ett reglersystem kan ses som ett sätt att styra ett tal genom att ställa in ett annat tal. Vi kan till exempel styra ett fartygs höjd genom att ställa in luftpumpens flytkraftsandel. Eller styra ett flygplans roll genom att ställa in begäran till skevrodren. Mer exakt är talet vi styr <<ärvärdet (PV)>>. Vi vill få det att nå <<börvärdet (SP)>>. Värdet vi ställer in är <<styrvariabeln>>. Med dessa begrepp kan vi ta <<ärvärdet höjd>> och styra det mot <<börvärdet 0m över havet>> med hjälp av <<styrvariabeln luftpumpens flytkraftsandel>>.",
+      "s": 0,
+      "d": ""
+    },
+    "2c9d3d4c-a00c-477f-8280-d83c8246a655_header": {
+      "v": 1,
+      "t": "PID-ekvationen",
+      "s": 0,
+      "d": ""
+    },
+    "2c9d3d4c-a00c-477f-8280-d83c8246a655_paragraph": {
+      "v": 1,
+      "t": "<<CV = kP ( (SP-PV) + I/Ti + d*Td)>>",
+      "s": 0,
+      "d": ""
+    },
+    "80418b16-0437-461d-b94e-dca834095292_header": {
+      "v": 1,
+      "t": "CV",
+      "s": 0,
+      "d": ""
+    },
+    "80418b16-0437-461d-b94e-dca834095292_paragraph": {
+      "v": 1,
+      "t": "<<Styrvariabel>>. Systemets utgång. För alla system i FtD ligger den mellan -1 och 1.",
+      "s": 0,
+      "d": ""
+    },
+    "6aab4668-9806-44de-9ef2-a3587ee14090_header": {
+      "v": 1,
+      "t": "SP",
+      "s": 0,
+      "d": ""
+    },
+    "6aab4668-9806-44de-9ef2-a3587ee14090_paragraph": {
+      "v": 1,
+      "t": "<<Börvärde>>. Det här är värdet vi vill att <<ärvärdet (PV)>> ska nå",
+      "s": 0,
+      "d": ""
+    },
+    "9f114838-10e2-402a-9693-fb70010469bf_header": {
+      "v": 1,
+      "t": "PV",
+      "s": 0,
+      "d": ""
+    },
+    "9f114838-10e2-402a-9693-fb70010469bf_paragraph": {
+      "v": 1,
+      "t": "<<Ärvärde>>. Det här är systemets aktuella värde. Vi vill att det ska nå <<börvärdet (SP)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "1c7ba324-6a29-46f5-aa93-893f41bfec8a_header": {
+      "v": 1,
+      "t": "e (visas inte)",
+      "s": 0,
+      "d": ""
+    },
+    "1c7ba324-6a29-46f5-aa93-893f41bfec8a_paragraph": {
+      "v": 1,
+      "t": "<<e>> är <<(SP-PV)>>, alltså det aktuella felet mellan där vi vill att systemet ska vara (<<SP>>) och där det är just nu (<<PV>>)",
+      "s": 0,
+      "d": ""
+    },
+    "908a18e3-6d45-40cf-8db5-ac8c4271a291_header": {
+      "v": 1,
+      "t": "I",
+      "s": 0,
+      "d": ""
+    },
+    "908a18e3-6d45-40cf-8db5-ac8c4271a291_paragraph": {
+      "v": 1,
+      "t": "<<I>> är integralen (summan) av alla tidigare <<fel (e)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "cd907409-8ac4-48af-ab8b-c6e8deab217f_header": {
+      "v": 1,
+      "t": "d",
+      "s": 0,
+      "d": ""
+    },
+    "cd907409-8ac4-48af-ab8b-c6e8deab217f_paragraph": {
+      "v": 1,
+      "t": "<<d>> är <<felets (e)>> förändringshastighet över tid. <<d*Td>> är det förutsagda extra felet vid en tidpunkt <<Td>> sekunder framåt i tiden.",
+      "s": 0,
+      "d": ""
+    },
+    "a862d543-795a-43d1-b530-d9d2e4cd0055_header": {
+      "v": 1,
+      "t": "Ti",
+      "s": 0,
+      "d": ""
+    },
+    "a862d543-795a-43d1-b530-d9d2e4cd0055_paragraph": {
+      "v": 1,
+      "t": "<<Ti>> är <<integrationstiden>>. Den fysiska betydelsen är att ”vårt system tar bort alla tidigare uppmätta fel under de kommande <<Ti>> sekunderna”",
+      "s": 0,
+      "d": ""
+    },
+    "b222ef77-d023-4390-b0f7-9bee96607c74_header": {
+      "v": 1,
+      "t": "Td",
+      "s": 0,
+      "d": ""
+    },
+    "b222ef77-d023-4390-b0f7-9bee96607c74_paragraph": {
+      "v": 1,
+      "t": "<<Td>> är <<derivatatiden>>. Den fysiska betydelsen är att ”vårt system tar bort det fel som vi förutser ska ackumuleras under de kommande <<Td>> sekunderna”",
+      "s": 0,
+      "d": ""
+    },
+    "dd538c26-a643-421f-ab82-cdf123abfb3a_header": {
+      "v": 1,
+      "t": "Integratoruppvridning",
+      "s": 0,
+      "d": ""
+    },
+    "dd538c26-a643-421f-ab82-cdf123abfb3a_paragraph": {
+      "v": 1,
+      "t": "I begränsas så att värdet av <<(I * kP / Ti)>> aldrig överstiger reglersystemets största ingångar (1 och -1 i samtliga fall)",
+      "s": 0,
+      "d": ""
+    },
+    "2d30878d-58be-4853-9442-8040552f326c_header": {
+      "v": 1,
+      "t": "Block",
+      "s": 0,
+      "d": ""
+    },
+    "20b6eb3c-6911-4fe6-899c-fdbbc418fca2_header": {
+      "v": 1,
+      "t": "AI-PID",
+      "s": 0,
+      "d": ""
+    },
+    "20b6eb3c-6911-4fe6-899c-fdbbc418fca2_paragraph": {
+      "v": 1,
+      "t": "Det finns en AI-PID som låter dig finjustera hur AI:n styr de system den behöver styra. Placera den med en anslutning till AI-centraldatorn för att den ska fungera.",
+      "s": 0,
+      "d": ""
+    },
+    "2cfdbde7-3b33-419b-b83e-1cb64ef862c5_header": {
+      "v": 1,
+      "t": "Allmän PID",
+      "s": 0,
+      "d": ""
+    },
+    "2cfdbde7-3b33-419b-b83e-1cb64ef862c5_paragraph": {
+      "v": 1,
+      "t": "Det finns en allmän PID (GP) som styr olika saker på fordonet automatiskt. Den kan placeras var som helst.",
+      "s": 0,
+      "d": ""
+    },
+    "8728cd57-71f2-4011-8277-80138dbbc4f1_header": {
+      "v": 1,
+      "t": "Finjustering",
+      "s": 0,
+      "d": ""
+    },
+    "d36f3ac0-1a74-42b8-a303-305abee91e3a_header": {
+      "v": 1,
+      "t": "Gränssnitt",
+      "s": 0,
+      "d": ""
+    },
+    "d36f3ac0-1a74-42b8-a303-305abee91e3a_paragraph": {
+      "v": 1,
+      "t": "Tryck Q på en PID för att öppna gränssnittet.",
+      "s": 0,
+      "d": ""
+    },
+    "b677c3fc-0198-4875-89c3-82ad894f6281_header": {
+      "v": 1,
+      "t": "Diagram",
+      "s": 0,
+      "d": ""
+    },
+    "b677c3fc-0198-4875-89c3-82ad894f6281_paragraph": {
+      "v": 1,
+      "t": "Justera parametrarna så att <<ärvärdet (PV)>> snabbt når <<börvärdet (SP)>> och svängningarna upphör. <<Styrvariabeln>> ska inte ofta överstiga sin övre gräns. Integralsumman ska inte heller ofta överstiga sin övre gräns.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "System",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

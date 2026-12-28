@@ -1,0 +1,83 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "Beltfed Autoloader",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\ClipSystem\\AdvCannonBeltFeedAutoloader.cs"
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Only has clips on the top face and once it has begun firing it will not reload until the clip is empty. Once reloading it cannot fire until the clip is full.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\ClipSystem\\AdvCannonBeltFeedAutoloader.cs"
+    },
+    "Tip_ShellsLoaded": {
+      "v": 1,
+      "t": "Shells loaded: <<{0}/{1}>> (<<{2}>> materials)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\ClipSystem\\AdvCannonBeltFeedAutoloader.cs"
+    },
+    "Tip_LoadingTime": {
+      "v": 1,
+      "t": "Loading time: <<{0}s>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\ClipSystem\\AdvCannonBeltFeedAutoloader.cs"
+    },
+    "Tip_LoadingTimeModifier": {
+      "v": 1,
+      "t": "Loading time modifier: <<{0}%>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\ClipSystem\\AdvCannonBeltFeedAutoloader.cs"
+    },
+    "Tip_FiringCycleLength": {
+      "v": 1,
+      "t": "Firing cycle length: <<{0}s>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\ClipSystem\\AdvCannonBeltFeedAutoloader.cs"
+    },
+    "Tip_LoadingCycleLength": {
+      "v": 1,
+      "t": "Loading cycle length: <<{0}s>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\ClipSystem\\AdvCannonBeltFeedAutoloader.cs"
+    },
+    "Tip_Uptime": {
+      "v": 1,
+      "t": "Uptime: <<{0}%>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\ClipSystem\\AdvCannonBeltFeedAutoloader.cs"
+    },
+    "Tip_ModifyTimeBeforeReload": {
+      "v": 1,
+      "t": "Press <<Q>> to modify the time before reload",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\ClipSystem\\AdvCannonBeltFeedAutoloader.cs"
+    },
+    "Return_Connect": {
+      "v": 2,
+      "t": "Connect to a gauge increaser, cooler or APS firing piece, and must have at least one clip to work.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\ClipSystem\\AdvCannonBeltFeedAutoloader.cs"
+    },
+    "Error_NoClipsAttached": {
+      "v": 1,
+      "t": "No clips attached",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\ClipSystem\\AdvCannonBeltFeedAutoloader.cs"
+    },
+    "Attribute_Time": {
+      "v": 1,
+      "t": "Time before reload {0}s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\ClipSystem\\AdvCannonBeltFeedAutoloader.cs"
+    },
+    "Attribute_Time_tip": {
+      "v": 1,
+      "t": "The time since a shell was fired that the belt feeder will wait before it begins the reload cycle. Be careful... if you set this too low you can end up constantly reloading the clip after only one shot.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\ClipSystem\\AdvCannonBeltFeedAutoloader.cs"
+    }
+  },
+  "Language": 1
+}

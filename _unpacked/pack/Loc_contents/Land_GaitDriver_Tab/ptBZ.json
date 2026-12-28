@@ -1,0 +1,581 @@
+{
+  "Items": {
+    "Button_Configure": {
+      "v": 1,
+      "t": "Configurar a máquina inteira para andar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Configure_Tip": {
+      "v": 1,
+      "t": "Encontra, mede e define a fase de cada perna para a marcha acima, e copia a aderência para todos os pés. Sobrescreve pernas ajustadas à mão, então pressione isto antes de ajustar, não depois. Os detalhes vão para o registro.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace": {
+      "v": 1,
+      "t": "Gravar a marcha por {0} segundos",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace_Tip": {
+      "v": 1,
+      "t": "Registra {0} segundos de cada perna, por eixo e por passo de física: posição no ciclo, fase, apoio e para onde o pé é mandado em comparação com onde ele está. Ao contrário da gravação do pé de fixação, isto inclui pés no ar. Ande, pare e deixe continuar rodando.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Attitude": {
+      "v": 1,
+      "t": "Inclinada {0}° de nariz para baixo e {1}° para a esquerda, a {2}m de altura",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Channel": {
+      "v": 1,
+      "t": "Acionando o canal '{0}'",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Clash": {
+      "v": 1,
+      "t": "<!{0} acionadores estão definidos como '{1}'!> Só o primeiro funciona. Dê a cada um seu próprio nome.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Grip": {
+      "v": 2,
+      "t": "A aderência limita a aceleração: aproximadamente esta quantidade de g com todos os pés apoiados. O botão de configuração a copia para todos os pés de fixação. Se o andador se move mais devagar do que suas pernas dão passos, os pés estão escorregando: aumente-a.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HeightError": {
+      "v": 1,
+      "t": ", que está {0}m fora da altura de rodagem",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HowTo": {
+      "v": 1,
+      "t": "Configurando à mão: escolha Manual e ative 'sempre rodar'. Na aba Marcha de cada articulação, dê fase 0 a um lado e 0.5 ao outro, e apoie cada pé de fixação durante a parte do ciclo que sua perna percorre. Desative 'sempre rodar' ao terminar.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Roda um ciclo de caminhada em um canal nomeado. Cada articulação esférica, bloco giratório e pé de fixação nesse canal o segue com sua própria fase.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Left": {
+      "v": 1,
+      "t": "esquerda",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoChannel": {
+      "v": 1,
+      "t": "Nenhum nome de canal definido, então nada pode seguir este acionador",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoSidestep": {
+      "v": 1,
+      "t": "Nenhum passo lateral solicitado.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Pattern": {
+      "v": 2,
+      "t": "Escolha uma marcha e pressione 'Configurar a máquina inteira para andar'. Isso encontra cada perna (uma articulação, uma articulação abaixo dela, um pé de fixação na ponta), mede e define sua fase conforme onde ela fica no andador.\n\nTrote serve para a maioria dos andadores. Onda mantém mais pés no chão, então use-a se o andador cair. Pressione de novo após mudar a marcha ou ganhar ou perder uma perna.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Position": {
+      "v": 1,
+      "t": "Posição no ciclo {0} de 1",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Power": {
+      "v": 1,
+      "t": "As articulações giram 45°/s de graça e pagam energia por qualquer coisa mais rápida, mais para pernas mais pesadas. Isto limita o que a caminhada pode consumir; quando falta, todas as pernas desaceleram juntas. Zero significa sem limite. Defina um para impedir que uma corrida deixe escudos ou motores sem energia.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerDraw": {
+      "v": 1,
+      "t": "Pernas consumindo {0} de {1} de energia/s permitida.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerDrawNoLimit": {
+      "v": 1,
+      "t": "Pernas consumindo {0} de energia/s, sem limite.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerNotStarved": {
+      "v": 1,
+      "t": " Todas as pernas têm energia para girar tão rápido quanto o pedido.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerSomeStarved": {
+      "v": 1,
+      "t": " <!Algumas pernas estão sem energia suficiente e girando mais devagar que o pedido.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Rate": {
+      "v": 1,
+      "t": "Rodando a {0} ciclos por segundo",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Right": {
+      "v": 1,
+      "t": "direita",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Sidestep": {
+      "v": 1,
+      "t": "Passo lateral de {0} para a {1}; pernas apontando {2}° fora da direção frontal.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepHinged": {
+      "v": 1,
+      "t": " {0} de {1} quadris não conseguem dar passos laterais: suas pernas pendem de uma dobradiça, que não consegue direcionar um passo para o lado. Pernas penduradas em uma articulação esférica conseguem.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepNotAiming": {
+      "v": 1,
+      "t": " As pernas não estão apontando, então a máquina não vai se mover para o lado.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed": {
+      "v": 1,
+      "t": "Velocidade é a taxa do ciclo vezes a passada, então aumente a taxa do ciclo para ir mais rápido. Um ciclo mais rápido custa energia: as articulações podem comprar até três vezes sua velocidade sem energia. Você é avisado se as pernas não conseguirem girar rápido o suficiente ou não puderem pagar por isso.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit": {
+      "v": 1,
+      "t": " Esse é o limite das pernas. Para mais, dê a elas mais energia, pernas mais leves ou pernas mais longas - só uma passada mais longa não vai ajudar.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedCould": {
+      "v": 2,
+      "t": " As pernas conseguiriam acompanhar {0} ciclos/s (cerca de {1}m/s). Aumente a taxa do ciclo.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedNow": {
+      "v": 1,
+      "t": "Acelerador no máximo: cerca de {0}m/s ({1}m por ciclo a {2} ciclos/s).",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StandHeight": {
+      "v": 2,
+      "t": "Altura em pé, como fração do alcance da perna. Alta demais e as pernas não têm espaço para dar passos, então o andador treme em cadência alta. Comece por volta de 0.75. Zero mantém a altura em que as pernas foram construídas.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Stride": {
+      "v": 1,
+      "t": "A passada de cada perna é medida a partir do seu alcance na configuração. Isto define quanto dela as pernas abrem mão com o acelerador baixo; zero mantém a passada completa em qualquer velocidade. Velocidade é passada vezes cadência, então aumentar isto deixa o acelerador baixo bem mais lento.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Legs": {
+      "v": 1,
+      "t": "Pernas que seguem este canal",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Legs_Tip": {
+      "v": 1,
+      "t": "Cada eixo que segue este canal e onde ele está no ciclo. Ative 'sempre rodar' para conferir o espaçamento",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Now": {
+      "v": 1,
+      "t": "Rodando agora",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Now_Tip": {
+      "v": 1,
+      "t": "O que o ciclo está fazendo neste momento",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Pattern": {
+      "v": 1,
+      "t": "Como esta máquina anda",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Pattern_Tip": {
+      "v": 1,
+      "t": "Escolha uma marcha e pressione o botão de configuração para ajustar cada perna a ela",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_None": {
+      "v": 1,
+      "t": "Nada segue este canal ainda. Coloque o nome deste canal na aba Marcha de uma articulação.",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Numbered": {
+      "v": 1,
+      "t": "Perna {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Planted": {
+      "v": 1,
+      "t": "apoiada",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Row": {
+      "v": 1,
+      "t": "{0} {1}: fase {2}, em {3} do seu ciclo, {4}",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Swinging": {
+      "v": 1,
+      "t": "em balanço",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Swivel": {
+      "v": 1,
+      "t": "giro",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Tilt": {
+      "v": 1,
+      "t": "inclinação",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Unnumbered": {
+      "v": 1,
+      "t": "Perna sem número",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Alternating": {
+      "v": 1,
+      "t": "Alternado (por número da perna)",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Alternating_Tip": {
+      "v": 2,
+      "t": "Padrão antigo: pernas de número ímpar dão o passo, depois as pares. Mantido para andadores antigos. Use Trote no lugar.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Amble": {
+      "v": 1,
+      "t": "Andadura quebrada",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Amble_Tip": {
+      "v": 2,
+      "t": "Uma andadura com as pernas de cada lado levemente fora de sincronia, então o andador nunca fica apoiado só em um lado. Bem mais estável que a andadura.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Bound": {
+      "v": 1,
+      "t": "Salto",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Bound_Tip": {
+      "v": 1,
+      "t": "Pernas dianteiras juntas, depois pernas traseiras juntas.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_FrontThenBack": {
+      "v": 1,
+      "t": "Frente, depois trás",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_FrontThenBack_Tip": {
+      "v": 2,
+      "t": "A metade dianteira dá o passo, depois a traseira, ignorando os lados. Para andadores sem dois lados iguais, como um tripé.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Gallop": {
+      "v": 1,
+      "t": "Galope",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Gallop_Tip": {
+      "v": 2,
+      "t": "Pernas traseiras, depois dianteiras, com um lado à frente. A mais rápida e menos estável, muitas vezes sobre dois pés ou menos.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Manual": {
+      "v": 1,
+      "t": "Manual",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Manual_Tip": {
+      "v": 1,
+      "t": "Mantém a fase de cada articulação como digitada.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Pace": {
+      "v": 1,
+      "t": "Andadura",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Pace_Tip": {
+      "v": 2,
+      "t": "As duas pernas de um lado juntas. O andador balança de um lado para o outro.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Ripple": {
+      "v": 1,
+      "t": "Ondulação ao redor da máquina",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Ripple_Tip": {
+      "v": 1,
+      "t": "Uma perna por vez ao redor da borda, cada uma passando a vez à vizinha. A marcha mais estável para um número ímpar de pernas.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot": {
+      "v": 1,
+      "t": "Trote",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot_Tip": {
+      "v": 1,
+      "t": "Pares diagonais juntos. Ideal para a maioria das máquinas. Com seis pernas é o tripé alternado; com duas, uma caminhada.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition": {
+      "v": 1,
+      "t": "Onda",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition_Tip": {
+      "v": 1,
+      "t": "Um pé por vez, de trás para frente. A mais lenta e estável - melhor para máquinas pesadas ou com muitas pernas.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "O relógio de um ciclo de caminhada",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Acionador de marcha",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Roll": {
+      "v": 1,
+      "t": "rolagem",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Power2": {
+      "v": 1,
+      "t": "As articulações giram até {0}°/s de graça. Mais rápido custa um valor constante, mais para pernas mais pesadas e um ciclo mais rápido. A aba 'Energia das pernas' mostra cada perna. Isto limita o que a caminhada pode consumir; quando falta, todas as pernas desaceleram juntas. Zero significa sem limite.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Stroke": {
+      "v": 1,
+      "t": "Movimento do quadril: como os quadris com os pés para os lados levam o pé para frente e para trás. Guinada e Ambos precisam de um quadril de articulação esférica com a haste para baixo. As outras pernas mantêm Rolagem.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Wave": {
+      "v": 1,
+      "t": "Tripé de inseto: 0.5 e 0.5. Marcha tetrápode: 0.33 e 0.33. Piolho-de-cobra: 0.1 e 0. Centopeia: 0.1 e 0.5, da frente para trás.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Metachronal": {
+      "v": 1,
+      "t": "Onda metacrônica",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Metachronal_Tip": {
+      "v": 1,
+      "t": "Uma onda de passos ao longo de cada lado, com o espaçamento que você definir abaixo. Serve para insetos, piolhos-de-cobra e centopeias.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Tetrapod": {
+      "v": 1,
+      "t": "Marcha tetrápode",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Tetrapod_Tip": {
+      "v": 1,
+      "t": "As pernas balançam em pares diagonais, três tempos por ciclo, então quatro pés ficam sempre no chão. É como os insetos andam devagar.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot_Tip2": {
+      "v": 1,
+      "t": "Pares diagonais juntos. Ideal para a maioria dos andadores. Com seis pernas é o tripé de um inseto; com oito, a caminhada de uma aranha ou escorpião; com duas, uma caminhada.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition_Tip2": {
+      "v": 1,
+      "t": "Um pé por vez, de trás para frente. A mais lenta e estável. Com quatro pernas é a caminhada de um lagarto; com seis, a de um inseto lento.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Both": {
+      "v": 1,
+      "t": "Ambos",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Both_Tip": {
+      "v": 1,
+      "t": "Guinada e rolagem juntas, como se move a coxa de um lagarto.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Roll": {
+      "v": 1,
+      "t": "Rolagem",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Roll_Tip": {
+      "v": 1,
+      "t": "A perna gira em torno do próprio eixo longitudinal, balançando o pé por baixo como um pêndulo.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Yaw": {
+      "v": 1,
+      "t": "Guinada",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Yaw_Tip": {
+      "v": 1,
+      "t": "A perna inteira varre para frente e para trás em torno do quadril, como insetos, aranhas e lagostins dão passos. Usa o eixo de rolagem da articulação esférica.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit2": {
+      "v": 1,
+      "t": " Esse é o limite das pernas. Para mais, construa pernas mais leves ou mais longas - só uma passada mais longa não vai ajudar.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed2": {
+      "v": 1,
+      "t": "Velocidade é a taxa do ciclo vezes a passada, então aumente a taxa do ciclo para ir mais rápido. Você é avisado se as pernas não conseguirem girar rápido o suficiente para acompanhar.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Cycle": {
+      "v": 1,
+      "t": "O ciclo de caminhada",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Cycle_Tip": {
+      "v": 1,
+      "t": "A velocidade do ciclo e a que ele responde",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed3": {
+      "v": 1,
+      "t": "Velocidade é a taxa do ciclo vezes a passada, então aumente a taxa do ciclo para ir mais rápido. Você é avisado quando as pernas precisam de potência para acompanhar.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit3": {
+      "v": 1,
+      "t": " Essa é a velocidade em que as pernas acompanham de graça. Mais rápido custa potência, mostrada em cada articulação.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WalkingCost": {
+      "v": 1,
+      "t": " Sustentar o veículo custa {0} de potência ao andar.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConfigureKeeping": {
+      "v": 1,
+      "t": "Configurar, mantendo meus ajustes",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConfigureKeeping_Tip": {
+      "v": 1,
+      "t": "O mesmo, mas os limites de ângulo que você alterou não são mexidos, e as pernas já configuradas mantêm altura em pé, altura do passo, sentido do joelho, abertura e deslocamento do pé. A passada é encurtada para caber dentro dos limites. Os detalhes vão para o registro.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepSpinBlocks": {
+      "v": 1,
+      "t": " {0} de {1} quadris não conseguem dar passos laterais: um quadril de bloco giratório só move a perna em um sentido. Quadris de articulação esférica conseguem.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip": {
+      "v": 1,
+      "t": "Aderência em todos os pés",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip_Applied": {
+      "v": 1,
+      "t": "Aplicada a todos os pés de fixação conforme você move.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

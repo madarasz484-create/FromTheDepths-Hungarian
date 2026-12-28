@@ -1,0 +1,737 @@
+{
+  "Items": {
+    "Display_Identifier": {
+      "v": 1,
+      "t": "Identifiant",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Identifier_Tip": {
+      "v": 1,
+      "t": "L'identifiant unique de ce bloc",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Material": {
+      "v": 1,
+      "t": "Matériau à utiliser",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Material_Tip": {
+      "v": 1,
+      "t": "Collez l'ID du matériau.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mesh": {
+      "v": 1,
+      "t": "Maillage à utiliser",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mesh_Tip": {
+      "v": 1,
+      "t": "Collez l'ID du maillage.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaterialCost": {
+      "v": 1,
+      "t": "Coût en matériaux",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaterialCost_Tip": {
+      "v": 1,
+      "t": "Le coût en matériaux de cet objet",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingBlockPlacingSurfaces": {
+      "v": 1,
+      "t": "Modifier les faces de pose du bloc",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingBlockPlacingSurfaces_Tip": {
+      "v": 1,
+      "t": "Les faces par lesquelles ce bloc peut se connecter aux autres blocs du véhicule pour être posé",
+      "s": 0,
+      "d": ""
+    },
+    "GUI_AnotherBlockInIn": {
+      "v": 2,
+      "t": "Faces pouvant se connecter à d'autres blocs : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Weight": {
+      "v": 1,
+      "t": "Poids",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Weight_Tip": {
+      "v": 1,
+      "t": "Le poids du bloc.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Health": {
+      "v": 1,
+      "t": "Points de vie",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Health_Tip": {
+      "v": 1,
+      "t": "Les points de vie du bloc.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ArmourClass": {
+      "v": 1,
+      "t": "Classe de blindage",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ArmourClass_Tip": {
+      "v": 1,
+      "t": "La classe de blindage du bloc.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CalcRadar": {
+      "v": 1,
+      "t": "Calculer le radar depuis le maillage",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CalcRadar_Tip": {
+      "v": 1,
+      "t": "Calcule l'écho radar moyen à partir du maillage",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ExtendedOptions": {
+      "v": 1,
+      "t": "Options avancées",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ExtendedOptions_Tip": {
+      "v": 1,
+      "t": "Appuyez sur le bouton ci-dessous pour pouvoir modifier les options avancées",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewExtraSettings": {
+      "v": 1,
+      "t": "Afficher les paramètres supplémentaires",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewExtraSettings_Tip": {
+      "v": 1,
+      "t": "Active/désactive l'affichage des options supplémentaires",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WaterTight": {
+      "v": 1,
+      "t": "Étanche",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WaterTight_Tip": {
+      "v": 1,
+      "t": "Les blocs étanches créent des espaces clos dans lesquels les pompes à air peuvent fonctionner.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockPathfinding": {
+      "v": 1,
+      "t": "Bloquer la recherche de chemin",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockPathfinding_Tip": {
+      "v": 1,
+      "t": "Tous les blocs, sauf les portes, bloquent actuellement la recherche de chemin. Les PNJ et les robots de réparation peuvent trouver leur chemin et passer par les portes.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewMesh": {
+      "v": 1,
+      "t": "Afficher le maillage lors de la pose",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewMesh_Tip": {
+      "v": 1,
+      "t": "Affiche le maillage du bloc, et non un cube, lors de la pose du bloc.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PointForward": {
+      "v": 1,
+      "t": "Toujours orienté vers l'avant",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PointForward_Tip": {
+      "v": 1,
+      "t": "Oriente toujours le bloc vers l'avant du véhicule.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnSkyFortress": {
+      "v": 1,
+      "t": "Posable sur une forteresse volante",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnSkyFortress_Tip": {
+      "v": 1,
+      "t": "Autorise ou interdit la pose sur une forteresse.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnStructure": {
+      "v": 1,
+      "t": "Posable sur une structure",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnStructure_Tip": {
+      "v": 1,
+      "t": "Autorise ou interdit la pose sur une structure.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnVehicle": {
+      "v": 1,
+      "t": "Posable sur un véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnVehicle_Tip": {
+      "v": 1,
+      "t": "Autorise ou interdit la pose sur un véhicule.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AutomaticallyGenerate": {
+      "v": 1,
+      "t": "Générer automatiquement un collider",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AutomaticallyGenerate_Tip": {
+      "v": 1,
+      "t": "Le jeu génère des colliders couvrant tous les blocs pour lesquels cette case est cochée.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StructuralComponent": {
+      "v": 1,
+      "t": "Composant structurel ?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StructuralComponent_Tip": {
+      "v": 1,
+      "t": "Les composants structurels augmentent la classe de blindage lorsqu'ils sont empilés.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ListInEntireBlockCatalogue": {
+      "v": 1,
+      "t": "Lister dans l'EntireBlockCatalogue ?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ListInEntireBlockCatalogue_Tip": {
+      "v": 1,
+      "t": "Si vous cochez cette case, MainConstruct.iBlockTypeStorage.EntireBlockCatalogue et GetConstructableOrSubConstructable().iBlockTypeStorageSpecific.EntireBlockCatalogue conservent la liste de tous les blocs de ce type posés",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_CustomizableName": {
+      "v": 2,
+      "t": "Obtenir un ID unique ?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_CustomizableName_Tip": {
+      "v": 2,
+      "t": "Indique au bloc d'obtenir un ID entier unique à placer dans sa propriété IdSet.Id.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LowerLevelOfDetail": {
+      "v": 1,
+      "t": "Rendu à un niveau de détail inférieur si disponible.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LowerLevelOfDetail_Tip": {
+      "v": 1,
+      "t": "Désactivez ceci pour les tubes et autres éléments qui ne font PAS partie du processus de rendu normal",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ImportantComponentView": {
+      "v": 1,
+      "t": "Afficher dans la « vue des composants importants »",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ImportantComponentView_Tip": {
+      "v": 1,
+      "t": "Le mode construction a une option pour n'afficher que les « composants importants ». Activez ceci pour que le bloc s'affiche dans ce mode.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VisibleBandTransmission": {
+      "v": 1,
+      "t": "Laisse passer la bande visible",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VisibleBandTransmission_Tip": {
+      "v": 1,
+      "t": "Si activé, le bloc n'obstrue pas la vue des capteurs en bande visible.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IrBandTransmission": {
+      "v": 1,
+      "t": "Laisse passer la bande IR",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IrBandTransmission_Tip": {
+      "v": 1,
+      "t": "Si activé, le bloc n'obstrue pas la vue des capteurs en bande IR.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RadarBandTransmission": {
+      "v": 1,
+      "t": "Laisse passer la bande radar",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RadarBandTransmission_Tip": {
+      "v": 1,
+      "t": "Si activé, le bloc n'obstrue pas la vue des capteurs en bande radar.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SonarBandTransmission": {
+      "v": 1,
+      "t": "Laisse passer la bande sonar",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SonarBandTransmission_Tip": {
+      "v": 1,
+      "t": "Si activé, le bloc n'obstrue pas la vue des capteurs en bande sonar.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpSusceptability": {
+      "v": 1,
+      "t": "Sensibilité à l'EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpSusceptability_Tip": {
+      "v": 1,
+      "t": "La sensibilité à l'EMP détermine quelle part de la frappe EMP peut endommager ce bloc.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpDamageFactor": {
+      "v": 1,
+      "t": "Facteur de dégâts EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpDamageFactor_Tip": {
+      "v": 1,
+      "t": "Le facteur de dégâts EMP permet de créer un bloc protecteur en réglant une sensibilité élevée et un facteur de dégâts faible. Le bloc absorbe l'EMP mais subit peu de dégâts..",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpResistivity": {
+      "v": 1,
+      "t": "Résistivité à l'EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpResistivity_Tip": {
+      "v": 1,
+      "t": "La résistivité à l'EMP réduit le potentiel de l'EMP à mesure qu'elle traverse le bloc. Le bloc ne subit aucun dégât de ce fait. Le bois a une résistivité élevée.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_HeatDamage": {
+      "v": 1,
+      "t": "Dégâts HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Option_HeatDamage_Tip": {
+      "v": 1,
+      "t": "Les dégâts subis lorsqu'un jet de charge creuse (HEAT) traverse le bloc.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DefaultDragModifiersHelperTool": {
+      "v": 1,
+      "t": "Outil d'aide aux modificateurs de traînée par défaut",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DefaultDragModifiersHelperTool_Tip": {
+      "v": 1,
+      "t": "Appliquez une traînée par défaut pour les géométries courantes avec l'outil ci-dessous",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DragOptions": {
+      "v": 1,
+      "t": "Options de traînée",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DragOptions_Tip": {
+      "v": 1,
+      "t": "Appuyez sur le bouton ci-dessous pour pouvoir modifier les options de traînée",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewDragSettings": {
+      "v": 1,
+      "t": "Afficher les paramètres de traînée",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewDragSettings_Tip": {
+      "v": 1,
+      "t": "Active/désactive l'affichage des options de traînée",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HorizontalMirrorReplacement": {
+      "v": 1,
+      "t": "Remplacement par miroir horizontal",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HorizontalMirrorReplacement_Tip": {
+      "v": 1,
+      "t": "Collez ici le GUID d'un autre objet : lorsque cet objet est posé en miroir, c'est cet autre objet qui est placé",
+      "s": 0,
+      "d": ""
+    },
+    "Display_VerticalMirrorReplacement": {
+      "v": 1,
+      "t": "Remplacement par miroir vertical",
+      "s": 0,
+      "d": ""
+    },
+    "Display_VerticalMirrorReplacement_Tip": {
+      "v": 1,
+      "t": "Collez ici le GUID d'un autre objet : lorsque cet objet est posé en miroir, c'est cet autre objet qui est placé",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BlockGroupOptions": {
+      "v": 1,
+      "t": "Options de code et de groupe de blocs",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BlockGroupOptions_Tip": {
+      "v": 1,
+      "t": "Affiche les variables réglables et les éléments liés aux groupes de blocs",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show": {
+      "v": 1,
+      "t": "Afficher ces valeurs",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show_Tip": {
+      "v": 1,
+      "t": "Affiche les options de code et de groupe de blocs",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ItemSizeInformation": {
+      "v": 1,
+      "t": "Informations sur la taille de l'objet",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ItemSizeInformation_Tip": {
+      "v": 1,
+      "t": "Affiche la taille de l'objet",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show_Tip2": {
+      "v": 1,
+      "t": "Affiche les options de modification de la taille de l'objet",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PreviewThisItem": {
+      "v": 1,
+      "t": "Aperçu de cet objet",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PreviewThisItem_Tip": {
+      "v": 1,
+      "t": "Crée cet objet et en fait le rendu",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LowLevelOfDetailColor": {
+      "v": 1,
+      "t": "Couleur en faible niveau de détail (LOD)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LowLevelOfDetailColor_Tip": {
+      "v": 1,
+      "t": "Choisissez la couleur de base pour le rendu en faible niveau de détail",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_HighlightColor": {
+      "v": 1,
+      "t": "Couleur de surbrillance",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GeometricPresetSelection": {
+      "v": 1,
+      "t": "Choix d'un préréglage géométrique",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GeometricPresetSelection_Tip": {
+      "v": 1,
+      "t": "Utilisez les options suivantes pour appliquer une forme prédéfinie",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AssignPresets": {
+      "v": 1,
+      "t": "Appliquer les préréglages de géométrie du bloc : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AssignPresets_Tip": {
+      "v": 1,
+      "t": "Règle le maillage, la taille de l'objet, le facteur de volume et la traînée selon une taille prédéfinie. Ne règle ni les coûts ni les masses.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MaterialCost": {
+      "v": 1,
+      "t": "Coût en matériaux : <b>{0}</b>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Health": {
+      "v": 1,
+      "t": "<i>Points de vie : </i><b>{0}</b><i> | Blindage : </i><b>{1}</b> | <i>Poids : </i><b>{2}</b> | {3}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ThisComponentIsStructurallySound": {
+      "v": 3,
+      "t": "Structurellement solide, renforce le blindage des autres blocs structurels",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FullyLoaded": {
+      "v": 1,
+      "t": "Livré entièrement chargé, coût du contenu : <b>{0}</b> matériaux",
+      "s": 0,
+      "d": ""
+    },
+    "String_RelativeBuoyancyOf": {
+      "v": 2,
+      "t": "Flottabilité relative : {2}{0} (un espace vide a +{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StructuralBonus": {
+      "v": 2,
+      "t": "Bonus de blindage structurel max. :",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StructuralBonusValue": {
+      "v": 1,
+      "t": "+{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BeamHealthBonus": {
+      "v": 1,
+      "t": "Points de vie supplémentaires pour une longueur de {0} m :",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Exhaust": {
+      "v": 1,
+      "t": "Laisse passer les échappements",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Exhaust_Tip": {
+      "v": 1,
+      "t": "Si activé, le bloc ne bloque pas les échappements.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingSupportSurfaces": {
+      "v": 1,
+      "t": "Modifier les faces de support",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingSupportSurfaces_Tip": {
+      "v": 1,
+      "t": "Les faces de support permettent la fixation en ignorant les restrictions du bloc fixé.",
+      "s": 0,
+      "d": ""
+    },
+    "GUI_SupportOtherBlocks": {
+      "v": 1,
+      "t": "Faces pouvant supporter d'autres blocs : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ActiveBlock": {
+      "v": 1,
+      "t": "Lien vers le bloc actif",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ActiveBlock_Tip": {
+      "v": 1,
+      "t": "Collez l'identifiant du bloc actif pour que la sous-construction sache quel bloc faire apparaître.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableInPrefab": {
+      "v": 1,
+      "t": "Utilisable dans les préfabriqués ?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableInPrefab_Tip": {
+      "v": 1,
+      "t": "Désactivez pour interdire la sauvegarde de ce bloc dans un préfabriqué ou sa pose depuis d'anciens préfabriqués. Sert à rendre obsolètes d'anciens blocs.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Flammability": {
+      "v": 1,
+      "t": "Inflammabilité",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Flammability_Tip": {
+      "v": 1,
+      "t": "Lorsqu'il brûle, le matériau ajoute cette quantité de combustible à l'incendie qui le touche pour chaque point de dégâts subi",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FireResistance": {
+      "v": 1,
+      "t": "Résistance au feu",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FireResistance_Tip": {
+      "v": 1,
+      "t": "Les matériaux très résistants subissent moins de dégâts (voire aucun) des incendies de faible intensité.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StoppingPower": {
+      "v": 1,
+      "t": "Pouvoir d'arrêt",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StoppingPower_Tip": {
+      "v": 1,
+      "t": "La quantité de dégâts qu'un bloc peut encaisser en un seul coup avant de laisser passer le projectile. (utilise les points de vie si la valeur est négative)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LimitedStoppingPowerWarning": {
+      "v": 2,
+      "t": "Les attaques perforantes qui dépassent le pouvoir d'arrêt de ce bloc l'endommagent et le traversent.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PoleAirgapWarning": {
+      "v": 1,
+      "t": "En raison de leur forme ronde, les barres rondes n'offrent pas un espace d'air suffisant pour déclencher les HEAT/HESH près des zones reliées à d'autres blocs",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StoppingPower": {
+      "v": 1,
+      "t": "<i>Pouvoir d'arrêt : </i><b>{0}</b><i>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ArmourForHeatAndHesh": {
+      "v": 1,
+      "t": "Les HEAT et HESH traversent ce bloc comme ils traversent le blindage.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ArmourForHeatAndHesh": {
+      "v": 1,
+      "t": "Blindage pour HEAT et HESH ?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ArmourForHeatAndHesh_Tip": {
+      "v": 1,
+      "t": "Les HEAT et HESH traversent ce bloc comme ils traversent le blindage, au lieu de s'épuiser dessus. À utiliser pour les grands blocs avec beaucoup de points de vie. Les composants structurels sont de toute façon un blindage pour les HEAT et HESH.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MirrorSymmetry": {
+      "v": 1,
+      "t": "Symétrie miroir : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MirrorSymmetry_Tip": {
+      "v": 1,
+      "t": "La direction dans laquelle ce bloc est identique dans un miroir. Le miroir de construction tourne la copie pour que la différence ne se voie pas. Appuyez pour changer. Utilisé uniquement s'il n'y a pas de remplacement miroir.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

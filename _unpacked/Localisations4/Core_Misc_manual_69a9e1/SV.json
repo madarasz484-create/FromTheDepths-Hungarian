@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Hur skada tillämpas på block och hur du minskar den skadan.",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Pansar och skada",
+      "s": 0,
+      "d": ""
+    },
+    "7ab358fa-de63-4773-b4bc-1cdbdf824c4f_header": {
+      "v": 1,
+      "t": "Huvudfunktioner",
+      "s": 0,
+      "d": ""
+    },
+    "7ab358fa-de63-4773-b4bc-1cdbdf824c4f_paragraph": {
+      "v": 1,
+      "t": "Alla <<block>> i spelet har sin egen tålighet, som påverkar olika typer av <<skada>> på olika sätt.",
+      "s": 0,
+      "d": ""
+    },
+    "aa02d1df-34a5-497f-bddd-ae0b928a30ef_header": {
+      "v": 1,
+      "t": "Blockens tålighet",
+      "s": 0,
+      "d": ""
+    },
+    "987eabfc-60cf-45db-8b2e-03a2ae36bcc6_header": {
+      "v": 1,
+      "t": "Träffpoäng",
+      "s": 0,
+      "d": ""
+    },
+    "987eabfc-60cf-45db-8b2e-03a2ae36bcc6_paragraph": {
+      "v": 1,
+      "t": "Varje block har ett antal <<träffpoäng>>, som i princip är blockets hälsa. När de når noll förstörs blocket.",
+      "s": 0,
+      "d": ""
+    },
+    "3d972fc7-f00e-4356-bba4-fab7337c657c_header": {
+      "v": 1,
+      "t": "Pansar",
+      "s": 0,
+      "d": ""
+    },
+    "3d972fc7-f00e-4356-bba4-fab7337c657c_paragraph": {
+      "v": 1,
+      "t": "Varje block har ett <<pansarvärde.>> Ju högre värde, desto större <<skadereduktion>> och chans att <<kinetiska projektiler studsar>>. Om något har 10 AC behöver du 10 AP för att slå igenom det.",
+      "s": 0,
+      "d": ""
+    },
+    "a81f1f86-30da-48d0-8c82-0237cf4165f8_header": {
+      "v": 1,
+      "t": "Chans att studsa (kinetisk)",
+      "s": 0,
+      "d": ""
+    },
+    "a81f1f86-30da-48d0-8c82-0237cf4165f8_paragraph": {
+      "v": 1,
+      "t": "Beroende på <<vinkeln>> som en kinetisk projektil träffar ett block med finns det en chans att den <<rikoschetterar>>. Ju högre pansarklassen är jämfört med pansarbrytningen och ju större vinkeln är från en rak träff, desto större är chansen att den rikoschetterar. Ju större vinkeln är, desto större är också chansen att den avlänkas. En rikoschett skadar ett block och kan sedan fortsätta och skada andra.",
+      "s": 0,
+      "d": ""
+    },
+    "2f4d6662-f016-4a1d-a2e6-122f53ae2646_header": {
+      "v": 1,
+      "t": "Strukturell bonus",
+      "s": 0,
+      "d": ""
+    },
+    "2f4d6662-f016-4a1d-a2e6-122f53ae2646_paragraph": {
+      "v": 1,
+      "t": "Du kan få en <<extra bonus>> till pansarklassen genom att förstärka ett lager med ett lager direkt bakom det, gjort av ett annat <<strukturellt block.>> Bara ett lager förstärker lagret intill. <<Strukturella block>> finns under fliken Block och omfattar trä, legering, metall osv.",
+      "s": 0,
+      "d": ""
+    },
+    "9cfa68af-7483-46e9-b92e-a2928a65f599_header": {
+      "v": 1,
+      "t": "Skadetyper",
+      "s": 0,
+      "d": ""
+    },
+    "a2a0f736-6ba6-47e3-8fe8-589357061b59_header": {
+      "v": 1,
+      "t": "Kinetisk",
+      "s": 0,
+      "d": ""
+    },
+    "a2a0f736-6ba6-47e3-8fe8-589357061b59_paragraph": {
+      "v": 1,
+      "t": "<<Kinetisk>> skada finns i två former: vanlig kinetisk skada och <<stöt- eller anslagsskada>>. <<Kinetisk>> skada görs längs projektilens <<färdriktning>> och är bra för att <<bryta igenom pansar>> och nå sårbara block längre in. <<Stötskada>> sprids i sidled från träffpunkten och är bra för att skala av pansarlager på svagare farkoster. Kinetisk skada gör dubbel skada på missiler och CRAM-skott som en del av ett CIWS-system.",
+      "s": 0,
+      "d": ""
+    },
+    "bad812c8-a63b-4281-9dc9-1edeb2fd7021_header": {
+      "v": 1,
+      "t": "Spräng",
+      "s": 0,
+      "d": ""
+    },
+    "bad812c8-a63b-4281-9dc9-1edeb2fd7021_paragraph": {
+      "v": 1,
+      "t": "<<Sprängskada>> gör skada inom ett <<verkansområde>>. Skadan på ett block bygger på den möjliga skadan delad med blockets pansarklass. Det gör att tungt pansrade block kan minska sprängskadan avsevärt (särskilt strukturella block i lager). Verkansradien är det största område som kan skadas av explosionen. Ju större en explosion är, desto större yta finns det för skadan att spridas över många block. Explosioner gör bonusskada i trånga utrymmen, upp till 200 % total skada. Sprängskada gör dubbel skada på missiler och CRAM-skott som en del av ett CIWS-system. Det finns många varianter av explosioner, så det är bäst att helt enkelt prova själv!",
+      "s": 0,
+      "d": ""
+    },
+    "54e7cd54-3a43-4c39-b614-7c09ca2d4883_header": {
+      "v": 1,
+      "t": "Splitter",
+      "s": 0,
+      "d": ""
+    },
+    "54e7cd54-3a43-4c39-b614-7c09ca2d4883_paragraph": {
+      "v": 1,
+      "t": "<<Splitterskada >>kommer från små kinetiska projektiler som skapas av en rad olika källor. De fungerar i praktiken som små kinetiska projektiler, men tack vare att de sprids som <<hagel>> är de mycket mångsidiga. De kan användas som luftvärn, över stora verkansområden eller till och med mot pansar om de samlas i en smal stråle. Ett splitters pansarbrytning är 4. HESH-splitter beror på skottypen.",
+      "s": 0,
+      "d": ""
+    },
+    "492ca322-d935-4e88-8448-7361ad107427_header": {
+      "v": 1,
+      "t": "EMP",
+      "s": 0,
+      "d": ""
+    },
+    "492ca322-d935-4e88-8448-7361ad107427_paragraph": {
+      "v": 1,
+      "t": "<<EMP-skada>> beter sig i praktiken som blixten när den träffar en farkost. Den söker minsta motståndets väg genom ett fordon och <<skadar eller förstör elektroniska komponenter>>. Den kan hejdas av icke-ledande block eller absorberas av överspänningsskydd.",
+      "s": 0,
+      "d": ""
+    },
+    "a012a883-0a51-4964-be13-8f425f41f86c_header": {
+      "v": 1,
+      "t": "Energi (laser)",
+      "s": 0,
+      "d": ""
+    },
+    "a012a883-0a51-4964-be13-8f425f41f86c_paragraph": {
+      "v": 1,
+      "t": "<<Laserskada>> fungerar i stort sett som kinetisk skada, men utan någon chans till rikoschett eller skadeförlust på grund av strukturell bonus. Rökskydd och lasersköldar minskar laserns skadeförmåga kraftigt.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Mekanik",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

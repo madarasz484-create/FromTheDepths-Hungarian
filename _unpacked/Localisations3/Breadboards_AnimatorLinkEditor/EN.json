@@ -1,0 +1,95 @@
+{
+  "Items": {
+    "Attribute": {
+      "v": 2,
+      "t": "Anim. LINK edit",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    },
+    "Attribute_tip": {
+      "v": 1,
+      "t": "Controls the limb equipment linkages of the animator blocks. This requires DLC ownership in order to function..",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    },
+    "LinkActivation": {
+      "v": 1,
+      "t": "Link Activation",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    },
+    "LinkActivation_tip": {
+      "v": 1,
+      "t": "Used when only the Trigger Pulse input is linked (and a trigger pulse above 0 is received).",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    },
+    "Return_TriggerPulse": {
+      "v": 1,
+      "t": "Trigger pulse. Anything other than 0 triggers the Link Activation toggle to be applied and the Link Name (if not empty). You do not need this input if using the Activation Signal input.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    },
+    "Return_ActivationSignal": {
+      "v": 1,
+      "t": "Activation signal. Anything above 0 sets the link active (and applies the Link Name). If you use the Trigger Pulse input as well as this input then nothing will happen until the Trigger Pulse is received.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    },
+    "Return_Description": {
+      "v": 2,
+      "t": "Turns animation block limb links on and off.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    },
+    "DropDown_NotChangeLink": {
+      "v": 1,
+      "t": "Do not change link when triggered",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    },
+    "DropDown_LinkName": {
+      "v": 1,
+      "t": "Link name: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    },
+    "Display_OwnACharacterPackDlc": {
+      "v": 1,
+      "t": "<color=orange>You need to own a character pack DLC to use this feature</color>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    },
+    "Return_DisplayStringBoth": {
+      "v": 2,
+      "t": "(De)activate\n{0} on trigger\n{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    },
+    "Return_DisplayStringSignal": {
+      "v": 2,
+      "t": "(De)activate\n{0}\n{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    },
+    "Return_DisplayStringTriggerOn": {
+      "v": 2,
+      "t": "ACTIVATE\n{0}\n{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    },
+    "Return_DisplayStringTriggerOff": {
+      "v": 2,
+      "t": "DEACTIVATE\n{0}\n{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    },
+    "Return_DisplayStringNone": {
+      "v": 2,
+      "t": "Link on/off\n{0}\n{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\AnimatorLinkEditor.cs"
+    }
+  },
+  "Language": 1
+}

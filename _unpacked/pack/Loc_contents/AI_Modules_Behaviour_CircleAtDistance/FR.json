@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Attribute_Circle": {
+      "v": 1,
+      "t": "Tourner autour",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll_tip": {
+      "v": 1,
+      "t": "N'utilise le roulis pour viser la cible que si l'angle de lacet est à moins de cet angle de la perpendiculaire. Dans cette plage, l'inclinaison dans les virages est désactivée si l'angle de roulis vers la cible est > 0°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll": {
+      "v": 2,
+      "t": "Roulis vers la cible dans l'azimut : {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll_tip": {
+      "v": 1,
+      "t": "Angle de roulis minimum/maximum du véhicule pour pointer le flanc vers la cible.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll": {
+      "v": 2,
+      "t": "Roulis max. vers la cible : {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Circle_desc": {
+      "v": 1,
+      "t": "Tourne autour de l'ennemi à une distance donnée",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion": {
+      "v": 2,
+      "t": "Évasion dans un azimut de : {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Décalage d'altitude pour l'évasion vers le bas : {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "Si la valeur n'est pas 0, le véhicule descendra à pleine puissance jusqu'à atteindre l'altitude de combat plus cette valeur, puis repartira vers le haut.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion_tip": {
+      "v": 1,
+      "t": "N'utiliser l'évasion que lorsque nous sommes dans cet angle par rapport à une position à 90° de la cible",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle": {
+      "v": 2,
+      "t": "Angle d'approche minimal : {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle_tip": {
+      "v": 2,
+      "t": "En approchant des ennemis, les maintient toujours au moins à cet angle de la proue. Aide à éviter les projectiles entrants. Toute valeur au-dessus de 90° compte comme 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferredSide": {
+      "v": 1,
+      "t": "Bord préféré",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Décalage d'altitude pour l'évasion vers le haut : {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "Si la valeur n'est pas 0, le véhicule montera à pleine puissance jusqu'à atteindre l'altitude de combat plus cette valeur, puis repartira vers le bas.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_IsNeeded": {
+      "v": 2,
+      "t": "Le <<contrôle d'altitude>> est nécessaire pour utiliser le système d'évasion",
+      "s": 0,
+      "d": ""
+    },
+    "String_CircleAtDistance": {
+      "v": 1,
+      "t": "Tourner à distance",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle": {
+      "v": 1,
+      "t": "Angle de retraite maximal : {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle_tip": {
+      "v": 2,
+      "t": "En reprenant de la distance, ne jamais s'écarter de la cible de plus que cet angle. 90° ne reprend pas du tout de distance et 180° fuit en ligne droite. 0 utilise l'angle d'approche minimal. Toute autre valeur inférieure à 90° compte comme 90°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift": {
+      "v": 1,
+      "t": "Changer de bord quand le centre de masse de la coque est à plus de {0} m d'un côté",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift_tip": {
+      "v": 1,
+      "t": "Un bord qui perd des blocs s'allège, donc le centre de masse s'en éloigne. Au-delà de cette distance, le véhicule présente son autre bord à l'ennemi pour répartir les dégâts. 0 désactive. Inutilisé quand un seul bord est autorisé. Les sous-objets ne sont pas comptés.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

@@ -1,0 +1,485 @@
+{
+  "Items": {
+    "Tab_ParticleCannon": {
+      "v": 1,
+      "t": "粒子砲",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_Melee_Length": {
+      "v": 1,
+      "t": "近接ビームの長さ",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_DamageAtRanges_Tip": {
+      "v": 1,
+      "t": "与えられた距離でこの値までダメージは減衰します。",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_ArmType_Tip": {
+      "v": 1,
+      "t": "粒子管属性",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_ArmEnergyPerShot_Tip": {
+      "v": 1,
+      "t": "1撃あたりの消費電力",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_ArmDamagePerShot_Tip": {
+      "v": 1,
+      "t": "1撃あたりのダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_ArmLength_Tip": {
+      "v": 1,
+      "t": "粒子管の長さ",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arms_DamageAtRanges": {
+      "v": 1,
+      "t": "0.5/1/2/4kmでの減衰後ダメージ割合",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arms_ArmType": {
+      "v": 1,
+      "t": "ダメージ属性",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arms_EnergyPerShot": {
+      "v": 1,
+      "t": "一撃あたりの消費電力",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arms_DamagePerShot": {
+      "v": 1,
+      "t": "一撃あたりのダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arms_ArmLength": {
+      "v": 1,
+      "t": "長さ",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arms": {
+      "v": 1,
+      "t": "粒子管",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_FieldOfFire": {
+      "v": 1,
+      "t": "射界",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_FieldOfFire_Tip": {
+      "v": 1,
+      "t": "最大射撃可能範囲。正面方向真っ直ぐを基準とした角度です。",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_VerticalFieldOfFire": {
+      "v": 1,
+      "t": "垂直射角",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_HorizontalFieldOfFire": {
+      "v": 1,
+      "t": "水平射角",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_VerticalFieldOfFire_Tip": {
+      "v": 1,
+      "t": "最大射撃可能範囲。正面方向まっすぐから垂直方向に向かっての角度です。",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_HorizontalFieldOfFire_Tip": {
+      "v": 1,
+      "t": "最大射撃可能範囲。正面方向まっすぐから水平方向に向かっての角度です。",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_VerticalFocus": {
+      "v": 1,
+      "t": "垂直フォーカス",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_HorizontalFocus": {
+      "v": 1,
+      "t": "水平フォーカス",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_VerticalFocus_Tip": {
+      "v": 1,
+      "t": "どれだけ粒子の軌道のブレを抑えられるか。値が高いほど上下のブレを抑えられる。",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_HorizontalFocus_Tip": {
+      "v": 1,
+      "t": "どれだけ粒子の軌道のブレを抑えられるか。値を高くするほど横にブレにくくなる。",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_EnergyPerShot": {
+      "v": 1,
+      "t": "一撃あたりの合計消費電力",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_DamagePerShot": {
+      "v": 2,
+      "t": "一撃あたりの衝撃換算ダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_EnergyPerShot_Tip": {
+      "v": 1,
+      "t": "全粒子管の消費電力合計",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_DamagePerShot_Tip": {
+      "v": 1,
+      "t": "衝撃属性を仮定しての全粒子管による合計ダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_BeamLength": {
+      "v": 1,
+      "t": "粒子ビームの長さ",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_BeamLengthDamageFactor_Tip": {
+      "v": 1,
+      "t": "長さに応じてこの値に近接PACのダメージは低下します。",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_DamagePerEnergy": {
+      "v": 2,
+      "t": "電力あたりの衝撃等価ダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_EnergyPerSecond": {
+      "v": 1,
+      "t": "秒間消費電力",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_EnergyPerSecond_Tip": {
+      "v": 1,
+      "t": "毎秒継続電力使用量",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_DamagePerEnergy_Tip": {
+      "v": 2,
+      "t": "使用したダメージ／電力（砲が衝撃ダメージタイプを使用しているときは、全粒子管で平均化された値です）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste_Tip": {
+      "v": 1,
+      "t": "クリップボードから全設定をペースト",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste": {
+      "v": 1,
+      "t": "クリップボードから貼り付け",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy_Tip": {
+      "v": 1,
+      "t": "全設定をクリップボードにコピー",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy": {
+      "v": 1,
+      "t": "クリップボードにコピー",
+      "s": 0,
+      "d": ""
+    },
+    "String_Charge": {
+      "v": 1,
+      "t": "\nCharge/s {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ArmDisabled_Tip": {
+      "v": 1,
+      "t": "粒子管{0} の詳細",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ArmDisabled": {
+      "v": 1,
+      "t": "粒子管 {0}: 無効",
+      "s": 0,
+      "d": ""
+    },
+    "Return_EnergyUsePerShot": {
+      "v": 1,
+      "t": "粒子管{0}：1撃あたりの消費電力{1}（{2}2）。射程 {3}m。発射時ダメージ{4}{5}。1kmあたりの減衰{6}。",
+      "s": 0,
+      "d": ""
+    },
+    "String_Radius": {
+      "v": 1,
+      "t": "(半径{0}m)",
+      "s": 0,
+      "d": ""
+    },
+    "String_MeleeArm": {
+      "v": 1,
+      "t": "粒子管 {0}: 近接ブレード (射撃なし)",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Statistics_Tip": {
+      "v": 1,
+      "t": "統計はこの下にあります",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Statistics": {
+      "v": 1,
+      "t": "統計情報",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ParticleCannonDamageType_Tip": {
+      "v": 2,
+      "t": "どの属性の粒子を打ち出すか選択してください",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ParticleCannonDamageType": {
+      "v": 2,
+      "t": "攻撃属性",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_ChargeTimeSeconds_Tip": {
+      "v": 3,
+      "t": "発射速度と1発あたりの消費電力を決めます。チャージ時間が短いほど電力あたりのダメージが高くなり、長いほどそれと引き換えに着弾粒子の装甲貫通力が上がり、ビームがより細く収束します。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_ChargeTimeSeconds": {
+      "v": 1,
+      "t": "チャージ時間{0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "Header_CustomiseParticleCannon_Tip": {
+      "v": 2,
+      "t": "下のスライダーにより粒子砲の動作を調整",
+      "s": 0,
+      "d": ""
+    },
+    "Header_CustomiseParticleCannon": {
+      "v": 2,
+      "t": "ダメージと精度の設定",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_ParticleCannon_Tip": {
+      "v": 1,
+      "t": "粒子砲の詳細がここにあります",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_Firepower": {
+      "v": 1,
+      "t": "火力",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Railgun": {
+      "v": 1,
+      "t": "レールガン",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ArmNumberMetres": {
+      "v": 1,
+      "t": "<<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Arm": {
+      "v": 1,
+      "t": "アーム{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_BeamLengthMetres": {
+      "v": 1,
+      "t": "<<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arms_Tip": {
+      "v": 1,
+      "t": "各パイプアームの内訳",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_BeamLengthDamageFactor": {
+      "v": 1,
+      "t": "ビーム長ダメージ倍数",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_Firepower_Tip": {
+      "v": 1,
+      "t": "粒子砲の火力",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_DescriptionOf": {
+      "v": 1,
+      "t": "レールガンの説明",
+      "s": 0,
+      "d": ""
+    },
+    "String_ChargingTime": {
+      "v": 1,
+      "t": "\nチャージ時間 {0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "String_RecoilAbsorption": {
+      "v": 1,
+      "t": "\n秒間反動吸収量 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_FirerateRpm": {
+      "v": 1,
+      "t": "\n発射速度 {0}RPM",
+      "s": 0,
+      "d": ""
+    },
+    "String_ShellInaccuracyIs": {
+      "v": 1,
+      "t": "\n砲弾の精度 {0}。",
+      "s": 0,
+      "d": ""
+    },
+    "String_RailgunSpeedIncrease": {
+      "v": 1,
+      "t": "\n弾速は{0}m/sで、レールガンにより{1}m/s増加しています",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaximumEnergyUsable": {
+      "v": 1,
+      "t": "\n装填された砲弾に使用可能な最大電力 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_EnergyReserved": {
+      "v": 1,
+      "t": "\n他のシステム用に確保されている電力 {0}。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TotalEnergyStorageOnVehicle": {
+      "v": 1,
+      "t": "ビークルの搭載可能な合計電力量 {0}。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RailgunSummary_Tip": {
+      "v": 1,
+      "t": "レールガンが使用する電力量とその効果の概要。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RailgunSummary": {
+      "v": 1,
+      "t": "レールガン概要",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RailgunSettings_Tip": {
+      "v": 1,
+      "t": "レールガンが使用できるエネルギー量とその使用方法を設定。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RailgunSettings": {
+      "v": 1,
+      "t": "レールガン設定",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Railgun_Tip": {
+      "v": 1,
+      "t": "レールガンの設定を編集（該当する場合）",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_APperEnergy": {
+      "v": 1,
+      "t": "装甲貫通力",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_APperEnergy_Tip": {
+      "v": 1,
+      "t": "着弾時の装甲貫通力の値",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_DeviationAtX": {
+      "v": 2,
+      "t": "500m / 1000m / 2000m / 4000mでの最大ずれ",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_EstimatedInnacurracy_Tip": {
+      "v": 1,
+      "t": "ビームの最大不正確さ",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_MaxDeviationAtX": {
+      "v": 1,
+      "t": "500m / 1000m / 2000m / 4000mでの最大偏差",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Statistics_MaxDeviation_Tip": {
+      "v": 1,
+      "t": "ビームが照準点からずれうる最大の距離です。レンズの焦点とアームから算出されます。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

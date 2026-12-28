@@ -1,0 +1,413 @@
+{
+  "Items": {
+    "Attribute_DesiredGauge": {
+      "v": 1,
+      "t": "Pożądany kaliber {0} mm",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DesiredGauge_tip": {
+      "v": 1,
+      "t": "Utrzymuje kaliber na tej wartości, nawet jeśli działo ma więcej powiększaczy kalibru",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinPackPercentage": {
+      "v": 3,
+      "t": "Minimalne zapakowanie: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinPackPercentage_tip": {
+      "v": 1,
+      "t": "Działo nie strzeli, dopóki pocisk nie zostanie wypełniony do tego procentu pojemności",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AimType": {
+      "v": 1,
+      "t": "Tryb celowania",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AimType_tip": {
+      "v": 1,
+      "t": "Zmień tryb celowania",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxMuzzleVel": {
+      "v": 1,
+      "t": "Maksymalna prędkość wylotowa: {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxMuzzleVel_tip": {
+      "v": 1,
+      "t": "Jeśli zwykła prędkość wylotowa tego działa jest większa, zostanie obniżona do tej wartości",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle": {
+      "v": 1,
+      "t": "Kąt rozrzutu odłamków: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle_tip": {
+      "v": 1,
+      "t": "Połowa kąta stożka rozrzutu odłamków. 180 rozrzuca odłamki w pełną sferę.",
+      "s": 0,
+      "d": ""
+    },
+    "RotateOnReload": {
+      "v": 1,
+      "t": "Obracaj przy przeładowaniu",
+      "s": 0,
+      "d": ""
+    },
+    "RotateOnReload_tip": {
+      "v": 1,
+      "t": "Czy lufa ma się obracać wokół własnej osi podczas przeładowania?",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "Spoczynkowy kąt podniesienia: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "Ustaw kąt podniesienia, do którego lufa wraca w spoczynku",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "Azymut spoczynkowy: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "Ustaw azymut, do którego lufa wraca w spoczynku",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryIntensity": {
+      "v": 1,
+      "t": "Intensywność zapalania: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryIntensity_tip": {
+      "v": 1,
+      "t": "Intensywność wzniecanych pożarów",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryOxidizer": {
+      "v": 1,
+      "t": "Udział utleniacza: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryOxidizer_tip": {
+      "v": 1,
+      "t": "Część paliwa zapalającego zastępowana utleniaczem",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseCustomTracerColor": {
+      "v": 1,
+      "t": "Własny kolor smugacza",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseCustomTracerColor_tip": {
+      "v": 1,
+      "t": "Włącza lub wyłącza własny kolor smugi za pociskiem",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TracerColor": {
+      "v": 1,
+      "t": "Kolor smugacza",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TracerColor_tip": {
+      "v": 1,
+      "t": "Kolor smugi za pociskiem",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterAlignment": {
+      "v": 1,
+      "t": "Kierunek wzoru",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterAlignment_tip": {
+      "v": 1,
+      "t": "Wzdłuż czego biegnie długość wzoru przed obrotem",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterBomblets": {
+      "v": 1,
+      "t": "Liczba subamunicji: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterBomblets_tip": {
+      "v": 2,
+      "t": "Na ile subamunicji zrzutnik bomb dzieli każdy pocisk. Każda niesie równą część ładunku. Pocisk ze zbyt małym ładunkiem na tyle części zostanie podzielony na mniej.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterLength": {
+      "v": 1,
+      "t": "Długość wzoru: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterLength_tip": {
+      "v": 1,
+      "t": "Długość obszaru pokrywanego przez subamunicję, wzdłuż linii strzału lub kursu celu. Rośnie sama, jeśli subamunicja spadałaby w promieniu wybuchu innej.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterRotation": {
+      "v": 1,
+      "t": "Obrót wzoru: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterRotation_tip": {
+      "v": 1,
+      "t": "Obraca wzór zgodnie z ruchem wskazówek zegara (widok z góry) względem wybranego kierunku. 90 układa linię w poprzek linii strzału.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterShape": {
+      "v": 1,
+      "t": "Kształt wzoru",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterShape_tip": {
+      "v": 1,
+      "t": "Kształt, w jakim spada subamunicja zrzutnika bomb, ze środkiem w punkcie celowania",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterWidth": {
+      "v": 1,
+      "t": "Szerokość wzoru: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterWidth_tip": {
+      "v": 1,
+      "t": "Szerokość obszaru pokrywanego przez subamunicję, w poprzek długości wzoru. Rośnie sama, jeśli subamunicja spadałaby w promieniu wybuchu innej.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth": {
+      "v": 1,
+      "t": "Głębokość uproszczenia powłoki: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth_tip": {
+      "v": 1,
+      "t": "0 = wył. 1 upraszcza wszystkie bloki wewnętrzne (szczegółowa zostaje tylko zewnętrzna powłoka). Wyższe wartości zachowują więcej szczegółowych warstw wewnętrznych. Zmniejsza liczbę wierzchołków dużych dział CRAM.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterSpeedVariation": {
+      "v": 1,
+      "t": "Rozrzut prędkości subamunicji: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterSpeedVariation_tip": {
+      "v": 1,
+      "t": "Niektóre subamunicje są wyrzucane w dół mocniej niż inne, więc spadają jedna po drugiej. Każda nadal trafia w swoje miejsce. Pierwsza spada wcześniej niż ostatnia o taką część czasu spadania. Przy 0 spadają wszystkie naraz.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers": {
+      "v": 1,
+      "t": "Ukryj wnętrze, zostaw zewnętrzne warstwy: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers_tip": {
+      "v": 1,
+      "t": "0 = wył. 1 ukrywa bloki wewnątrz działa CRAM i zostawia tylko jego zewnętrzną warstwę. 2 zostawia dwie warstwy i tak dalej. Ukryte bloki nadal działają. Przyspiesza rysowanie dużych dział CRAM.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterReleaseInterval": {
+      "v": 1,
+      "t": "Odstęp zrzutu subamunicji: {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterReleaseInterval_tip": {
+      "v": 1,
+      "t": "Zrzuca subamunicję pojedynczo, co tyle sekund, zaczynając od bliższego końca wzoru. Każda nadal celuje w swoje miejsce. Działo nie strzeli ponownie, dopóki nie spadnie ostatnia. Przy 0 zrzuca wszystkie naraz.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunHorizontalSpread": {
+      "v": 1,
+      "t": "Rozrzut poziomy: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunHorizontalSpread_tip": {
+      "v": 3,
+      "t": "Jak szeroko podpociski rozchodzą się na boki. Wzór rośnie wraz z odległością.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles": {
+      "v": 1,
+      "t": "Podpociski: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles_tip": {
+      "v": 1,
+      "t": "Na ile podpocisków lufa śrutowa dzieli każdy wystrzeliwany pocisk. Każdy niesie równą część pocisku; pocisk upakowany zbyt małym ładunkiem na tyle podpocisków zostaje wystrzelony jako mniej.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape": {
+      "v": 1,
+      "t": "Kształt rozrzutu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape_tip": {
+      "v": 1,
+      "t": "Kształt, w jakim rozchodzą się podpociski lufy śrutowej, wyśrodkowany na kierunku lufy",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunVerticalSpread": {
+      "v": 1,
+      "t": "Rozrzut pionowy: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunVerticalSpread_tip": {
+      "v": 3,
+      "t": "Jak daleko podpociski rozchodzą się w górę i w dół. Wzór rośnie wraz z odległością. Kształt „Linia” go nie używa.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunSpeedVariation": {
+      "v": 1,
+      "t": "Rozrzut prędkości podpocisków: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunSpeedVariation_tip": {
+      "v": 1,
+      "t": "Niektóre podpociski są wystrzeliwane szybciej niż inne, więc docierają jeden po drugim. Każdy nadal leci w swoje miejsce w rozrzucie. Pierwszy dociera wcześniej niż ostatni o taką część czasu lotu. Przy 0 wszystkie są wystrzeliwane z tą samą prędkością.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId": {
+      "v": 1,
+      "t": "ID dekoratora pocisków",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId_tip": {
+      "v": 1,
+      "t": "Ozdabia pociski tego działa dekoracjami bloku dekoratora pocisków",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellsSpin": {
+      "v": 1,
+      "t": "Obrót pocisków",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellsSpin_tip": {
+      "v": 1,
+      "t": "Wyłącz, aby pociski nie obracały się w locie, a ich dekoracje pozostały prosto",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail": {
+      "v": 1,
+      "t": "Smuga pocisków",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail_tip": {
+      "v": 1,
+      "t": "Wyłącz, aby strzelać pociskami bez smugi",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength": {
+      "v": 1,
+      "t": "Długość smugi {0}x",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength_tip": {
+      "v": 1,
+      "t": "Długość smugi za każdym pociskiem. 1 to normalna długość",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunOn": {
+      "v": 1,
+      "t": "Strzał śrutowy",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunOn_tip": {
+      "v": 1,
+      "t": "Wystrzeliwuje każdy pocisk jako snop mniejszych podpocisków, we wzorze ustawionym poniżej. Zrzutnik bomb zrzuca zamiast tego swoją subamunicję.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles_v2": {
+      "v": 1,
+      "t": "Podpociski: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles_v2_tip": {
+      "v": 2,
+      "t": "Na ile podpocisków strzał śrutowy dzieli każdy wystrzeliwany pocisk. Każdy niesie równą część pocisku. Pocisk ze zbyt małym wypełnieniem na tyle podpocisków dzieli się na mniej.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape_v2": {
+      "v": 1,
+      "t": "Kształt rozrzutu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape_v2_tip": {
+      "v": 1,
+      "t": "Kształt, w jakim rozchodzą się podpociski strzału śrutowego, wyśrodkowany na kierunku lufy",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

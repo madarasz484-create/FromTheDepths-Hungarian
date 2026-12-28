@@ -1,0 +1,299 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Smoke Generator",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGenerator.cs"
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Decorative block that can be set for various smoke and flame effects.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGenerator.cs"
+    },
+    "FunctionSmoke": {
+      "v": 1,
+      "t": "Currently generating smoke",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGenerator.cs"
+    },
+    "FunctionFlame": {
+      "v": 1,
+      "t": "Currently generating flame",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGenerator.cs"
+    },
+    "FunctionStopped": {
+      "v": 1,
+      "t": "Currently stopped",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGenerator.cs"
+    },
+    "Attribute_Size": {
+      "v": 1,
+      "t": "Size factor x{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeData.cs"
+    },
+    "Attribute_Size_Tip": {
+      "v": 1,
+      "t": "Size scaling factor of the particles",
+      "s": 0,
+      "d": ""
+    },
+    "Mode_Stopped": {
+      "v": 1,
+      "t": "Stopped",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Mode_Stopped_Tip": {
+      "v": 1,
+      "t": "Stop the particle system",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Attribute_Lifetime": {
+      "v": 1,
+      "t": "Lifetime {0} seconds",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeData.cs"
+    },
+    "Attribute_Lifetime_Tip": {
+      "v": 1,
+      "t": "The lifetime of the particles",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EmissionType": {
+      "v": 1,
+      "t": "Emission type",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeData.cs"
+    },
+    "Attribute_Speed": {
+      "v": 1,
+      "t": "Speed {0} m/s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeData.cs"
+    },
+    "Attribute_Speed_Tip": {
+      "v": 1,
+      "t": "Speed that the particles will be emitted",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Color": {
+      "v": 1,
+      "t": "Color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeData.cs"
+    },
+    "Attribute_Gravity": {
+      "v": 1,
+      "t": "Gravity x{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeData.cs"
+    },
+    "Attribute_Gravity_Tip": {
+      "v": 1,
+      "t": "The gravity that is applied to the particles. Set to zero to ignore",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Drag": {
+      "v": 1,
+      "t": "Drag {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeData.cs"
+    },
+    "Attribute_Drag_Tip": {
+      "v": 1,
+      "t": "The drag that is applied to the particles. Set to zero to ignore",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ParticleCountFactor": {
+      "v": 1,
+      "t": "Particle count factor x{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeData.cs"
+    },
+    "Attribute_ParticleCountFactor_Tip": {
+      "v": 1,
+      "t": "Scale the number of particles released per second",
+      "s": 0,
+      "d": ""
+    },
+    "Mode_Smoke": {
+      "v": 1,
+      "t": "Smoke",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Mode_Smoke_Tip": {
+      "v": 1,
+      "t": "Show smoke particles",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Mode_Flame": {
+      "v": 1,
+      "t": "Flame",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Mode_Flame_Tip": {
+      "v": 1,
+      "t": "Show flame particles",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Smoke generator UI",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Description_Mode": {
+      "v": 1,
+      "t": "<i>Pick your particle type:</i>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Description_Settings": {
+      "v": 1,
+      "t": "<i>Adjust the particle physics:</i>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Description_Colors": {
+      "v": 1,
+      "t": "<i>Adjust the colors:</i>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Section_ColorPreview": {
+      "v": 1,
+      "t": "Color preview",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Section_ColorPreview_Tip": {
+      "v": 2,
+      "t": "The color of the smoke",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Button_ResetColors": {
+      "v": 1,
+      "t": "Reset colors to defaults",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Button_ResetColors_Tip": {
+      "v": 1,
+      "t": "Reset to the default colors",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Attribute_Speed_tip": {
+      "v": 1,
+      "t": "Speed that the particles will be emitted",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeData.cs"
+    },
+    "Attribute_Size_tip": {
+      "v": 1,
+      "t": "Size scaling factor of the particles",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeData.cs"
+    },
+    "Attribute_Lifetime_tip": {
+      "v": 1,
+      "t": "The lifetime of the particles",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeData.cs"
+    },
+    "Attribute_Gravity_tip": {
+      "v": 1,
+      "t": "The gravity that is applied to the particles. Set to zero to ignore",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeData.cs"
+    },
+    "Attribute_Drag_tip": {
+      "v": 1,
+      "t": "The drag that is applied to the particles. Set to zero to ignore",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeData.cs"
+    },
+    "Attribute_ParticleCountFactor_tip": {
+      "v": 1,
+      "t": "Scale the number of particles released per second",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeData.cs"
+    },
+    "FunctionSteamSmoke": {
+      "v": 1,
+      "t": "Currently generating steam smoke",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGenerator.cs"
+    },
+    "Mode_Steam": {
+      "v": 1,
+      "t": "Steam",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Mode_Steam_Tip": {
+      "v": 1,
+      "t": "Show steam particles",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Description_offset": {
+      "v": 1,
+      "t": "<i>Adjust source location:</i>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Bar_LeftRightPositioning": {
+      "v": 1,
+      "t": "Left right positioning {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Bar_LeftRightPositioning_Tip": {
+      "v": 1,
+      "t": "Adjust the left right positioning of the source",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Bar_UpDownPositioning": {
+      "v": 1,
+      "t": "Up down positioning {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Bar_UpDownPositioning_Tip": {
+      "v": 1,
+      "t": "Adjust the up down positioning of the source",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Bar_ForwardBackwardPositioning": {
+      "v": 1,
+      "t": "Forward backwards positioning {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    },
+    "Bar_ForwardBackwardPositioning_Tip": {
+      "v": 1,
+      "t": "Adjust the forward backward positioning of the source",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Decorative\\SmokeGens\\SmokeGeneratorUi.cs"
+    }
+  },
+  "Language": 1
+}

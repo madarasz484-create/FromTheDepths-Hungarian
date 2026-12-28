@@ -1,0 +1,149 @@
+{
+  "Items": {
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Gibt den Takt für einen Gangzyklus vor, dem Gelenke und Füße folgen können",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Gangart-Taktgeber",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Clock": {
+      "v": 1,
+      "t": "Gibt den Takt für einen Gangzyklus vor und sendet ihn auf einem benannten Kanal",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Followers": {
+      "v": 2,
+      "t": "Kugelgelenke, Drehblöcke und Klemmfüße folgen diesem Kanal mit eigener Phase. Keine Steckplatine nötig",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_OnePerChannel": {
+      "v": 1,
+      "t": "Ein Taktgeber pro Kanal; weitere mit demselben Namen werden ignoriert",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Aim": {
+      "v": 1,
+      "t": "Schrittrichtung weicht {0} Grad von geradeaus ab",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AlwaysRun": {
+      "v": 1,
+      "t": "Läuft immer (ignoriert das Gas)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Channel": {
+      "v": 1,
+      "t": "Kanal",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Drive": {
+      "v": 1,
+      "t": "Angefordert: {0} vorwärts, {1} drehen, {2} seitwärts",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HingedHips": {
+      "v": 1,
+      "t": "<!{0} von {1} Hüften können nicht seitwärts treten!> (Bein hängt quer zur Gelenkachse)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoChannel": {
+      "v": 1,
+      "t": "<!keiner!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Position": {
+      "v": 1,
+      "t": "Zyklusposition {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQ": {
+      "v": 1,
+      "t": "Drücke <<Q>>, um Kanal und Laufgeschwindigkeit einzustellen",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Rate": {
+      "v": 1,
+      "t": "Läuft mit {0} Zyklen/s",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_LegsCannotKeepUp": {
+      "v": 1,
+      "t": "Der Zyklus läuft bei Vollgas mit {0}/s, aber das langsamste Bein kann nur {1}/s folgen (Gelenk bei {2} schafft höchstens {3}°/s). Es hinkt daher hinterher und bewegt sich weniger. Verlangsame den Zyklus, verkürze die Schrittlänge oder mache dieses Bein leichter.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoChannel": {
+      "v": 1,
+      "t": "Der Gangart-Taktgeber hat keinen Kanalnamen, daher kann ihm nichts folgen. Gib ihm einen und verwende denselben Namen an seinen Gelenken und Füßen.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoPowerForSpeed": {
+      "v": 1,
+      "t": "{0} Gelenken fehlt die Leistung, um sich so schnell wie verlangt zu drehen, daher läuft die Maschine langsamer als eingestellt. Nur die ersten {1}°/s sind kostenlos. Füge Leistung hinzu oder erhöhe die Leistungspriorität der Gelenke.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SharedChannel": {
+      "v": 1,
+      "t": "Mehrere Gangart-Taktgeber nutzen Kanal '{0}'. Nur der erste läuft; gib jedem einen eigenen Namen.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TwoLegsNeedGyros": {
+      "v": 1,
+      "t": "<!Braucht {0} Drehmoment, um auf einem Bein zu balancieren, und hat {1}!> ({2} Gyroskope hinzufügen)",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_TwoLegsNeedGyros": {
+      "v": 1,
+      "t": "Ein zweibeiniger Läufer braucht {0} Drehmoment, um auf einem Bein zu balancieren, und hat {1}. Füge {2} Gyroskope hinzu oder stelle seine Füße enger zusammen.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_LegsNeedPower": {
+      "v": 1,
+      "t": "Der Zyklus läuft bei Vollgas mit {0}/s, aber das langsamste Bein schafft ohne Leistungsaufnahme nur {1}/s (Gelenk bei {2}, {3}°/s). Darüber ziehen seine Gelenke Leistung, um mitzuhalten, und hinken hinterher, wenn sie nicht reicht.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SpinBlockHips": {
+      "v": 1,
+      "t": "<!{0} von {1} Hüften können keinen Seitschritt machen!> (Drehblock-Hüften)",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_PauseNeedsPower": {
+      "v": 1,
+      "t": "Die Pause bei jedem Schritt macht die Beine zwischen den Schritten {0}-mal schneller. Das langsamste Bein schafft ohne Leistungsaufnahme nur {1} Zyklen/s (Gelenk bei {2}). Darüber ziehen seine Gelenke Leistung, um mitzuhalten, und hinken hinterher, wenn sie nicht reicht.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Off": {
+      "v": 2,
+      "t": "Ausgeschaltet: steht still",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

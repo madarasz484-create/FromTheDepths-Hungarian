@@ -1,0 +1,95 @@
+{
+  "Items": {
+    "Attribute_AIBehaviourInput": {
+      "v": 1,
+      "t": "AI行为输入",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AIBehaviourInput_tip": {
+      "v": 1,
+      "t": "向面包板行为链接AI模块发送导航点信息",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Filter": {
+      "v": 1,
+      "t": "过滤字符串",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "向面包板行为链接AI行为发送导航点信息",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AimPointInput": {
+      "v": 1,
+      "t": "传递给用户界面的瞄准点（三维向量）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ImpliedDistanceInput": {
+      "v": 1,
+      "t": "行程总距离（漂浮）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookAtInputOffset": {
+      "v": 2,
+      "t": "【可选项】一个抵消飞行器的旋转相对于观察点的量，利于侧向滑行时使用。向量则被视为一组俯仰/偏航/滚转的欧拉角参数（四元数/三维向量）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PriorityInput": {
+      "v": 1,
+      "t": "【可选项】该模块的优先级，用于选择向AI供给的模块。越低代表优先级越高。",
+      "s": 0,
+      "d": ""
+    },
+    "String_Displayed": {
+      "v": 2,
+      "t": "过滤器：{0}\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Input_FilterString": {
+      "v": 1,
+      "t": "过滤字符串",
+      "s": 0,
+      "d": ""
+    },
+    "Input_FilterString_Tip": {
+      "v": 1,
+      "t": "输入AI可用于搜索此模块的关键字",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasNoOutputs": {
+      "v": 1,
+      "t": "无输出",
+      "s": 0,
+      "d": ""
+    },
+    "Return_FullRotation": {
+      "v": 1,
+      "t": "【可选项】使用四元数时，此为飞行器所需的末端旋转角度；如使用向量，则为四元数旋转的欧拉角。只需输入一个方向。（四元数/三维向量）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookDirection": {
+      "v": 1,
+      "t": "【可选项】要观察的方向。只需输入一个方向。（三维向量）",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookCoordinate": {
+      "v": 1,
+      "t": "【可选项】要观察的坐标。只需输入一个方向。（三维向量）",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

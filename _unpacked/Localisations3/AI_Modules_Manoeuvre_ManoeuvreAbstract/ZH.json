@@ -1,0 +1,167 @@
+{
+  "Items": {
+    "Attribute_UseVelocity_tip": {
+      "v": 2,
+      "t": "我们是否应该基于平台的速度而不是向前矢量进行操作？这通常可以帮助阻止飞机掉入水中。仅在速度高于10米/秒时启动。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRoll": {
+      "v": 2,
+      "t": "倾斜转弯的最大滚转：{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnGradualRollIncrease": {
+      "v": 2,
+      "t": "倾斜转弯滚转逐渐增加的范围：{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRoll_tip": {
+      "v": 1,
+      "t": "进行倾斜转弯时使用的最大滚转",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Left/RightMovement_tip": {
+      "v": 1,
+      "t": "用于辅助侧向移动的最大滚转幅度",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollControlModuleNotUsed": {
+      "v": 1,
+      "t": "滚转控制模块未使用",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Left/RightMovement": {
+      "v": 3,
+      "t": "向左/右移动的滚转: +/-{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnGradualRollIncrease_tip": {
+      "v": 1,
+      "t": "倾斜转弯角度从最小角度时的0°变为最小角度+此角度时的最大值",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseVelocity": {
+      "v": 1,
+      "t": "使用速度方向而不是前方",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WanderDistance_tip": {
+      "v": 2,
+      "t": "非战斗且在已完成的航路点周围闲转时，我们应该走开多远(或在飞机2.0中，围绕盘旋)才能调头再次瞄准它？为飞机将其设置高非常有用，这样它们就不会无休止地旋转。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WanderDistance": {
+      "v": 1,
+      "t": "走开距离{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrderCompleteDistance": {
+      "v": 1,
+      "t": "命令完成距离{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverControlModuleNotUsed": {
+      "v": 1,
+      "t": "悬停控制模块未使用",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeControlModuleNotUsed": {
+      "v": 1,
+      "t": "平移控制模块未使用",
+      "s": 0,
+      "d": ""
+    },
+    "String_Forward/BackControlModuleNotUsed": {
+      "v": 1,
+      "t": "前进/后退控制模块未使用",
+      "s": 0,
+      "d": ""
+    },
+    "String_YawControlModuleNotUsed": {
+      "v": 1,
+      "t": "偏航控制模块未使用",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchControlModuleNotUsed": {
+      "v": 1,
+      "t": "俯仰控制模块未使用",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchType": {
+      "v": 2,
+      "t": "俯仰类型{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Forward/BackwardsMovement_tip": {
+      "v": 2,
+      "t": "最大俯仰幅度，以帮助向前/向后移动。向后移动时，将使用相反的俯仰。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Forward/BackwardsMovement": {
+      "v": 3,
+      "t": "向前/后移动的最大俯仰角: +/-{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnsAboveAngle_tip": {
+      "v": 1,
+      "t": "当转弯大于该角度时，使用倾斜转弯",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BankingTurnsAboveAngle": {
+      "v": 2,
+      "t": "超过此角度倾斜转弯：{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch_tip": {
+      "v": 1,
+      "t": "可以使用多少俯仰来控制高度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch": {
+      "v": 2,
+      "t": "高度控制的最大俯仰：{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrderCompleteDistance_tip": {
+      "v": 1,
+      "t": "我们与航路点的距离小于此值时，视为已到达，并移向下一个",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnorePitchLock": {
+      "v": 1,
+      "t": "忽略来自行为的俯仰需求",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnorePitchLock_tip": {
+      "v": 1,
+      "t": "一些行为试图迫使我们以一定角度俯仰。切换以忽略这些命令。这对于需要俯仰才能移动的直升机很有用。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

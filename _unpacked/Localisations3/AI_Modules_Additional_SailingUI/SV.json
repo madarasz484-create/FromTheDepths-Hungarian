@@ -1,0 +1,41 @@
+{
+  "Items": {
+    "WindowTitle": {
+      "v": 2,
+      "t": "Segling",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ControlsSailWinches": {
+      "v": 1,
+      "t": "Styr segelvinschar och rotationsblock med segel på. Rotationsblocken ska placeras så att de är vända mot fordonets främre del. Trekantiga segel ska placeras längs axeln framåt/bakåt medan råsegel ska placeras längs axeln vänster/höger.",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle2": {
+      "v": 1,
+      "t": "Segling",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailingAiSends": {
+      "v": 2,
+      "t": "Seglings-AI:n skickar begäranden till fordonet via namngivna styrbegäranden. Utrustning som rotationsblock och segelvinschar kan lyssna på dessa namngivna begäranden. ",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailPosition": {
+      "v": 3,
+      "t": "Begäran som heter \"sailposition\" sätts till -1 när vi länsar med seglen på fartygets vänstra sida och 1 när vi länsar med seglen på fartygets högra sida. 0 betyder att vi kryssar, vilket betyder att seglen ska vara skotade hårt (i linje med fartyget). Lyssnaren ska ställas på ”Omedelbar” när den svarar på detta. ",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailRoll": {
+      "v": 1,
+      "t": "Begäran som heter \"sailroll\" sätts till 1 när fordonet ligger plant och går mot 0 när fordonets roll överstiger 45 grader. Segelvinschar kan lyssna på detta och ska ställas på ”Omedelbar”. Genom att minska segelytan när rollen blir för stor kan vi se till att fartyget inte kantrar.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

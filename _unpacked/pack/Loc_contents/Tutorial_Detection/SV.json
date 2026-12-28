@@ -1,0 +1,395 @@
+{
+  "Items": {
+    "Info_BetterAiming": {
+      "v": 1,
+      "t": "Du kanske märker att tornet nu siktar bättre på målen ovanför vattnet (om de fortfarande finns kvar).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CameraFiring": {
+      "v": 1,
+      "t": "Du ser att tornet har börjat skjuta på målet utan värmesignatur (eller börjat följa det, om det fortfarande skjuter på det förra målet).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Combinations": {
+      "v": 1,
+      "t": "Med tiden hittar du de kombinationer och placeringar av block som ger bäst upptäckt av många olika mål, samtidigt som du själv förblir så svår att upptäcka som möjligt.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Complete": {
+      "v": 1,
+      "t": "Bra jobbat, handledningen är klar!",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GimbalTrackers": {
+      "v": 1,
+      "t": "Observera att kardanupphängda målföljare ger bättre upptäckt av ett enskilt mål, men de kan inte upptäcka målet först. De behöver minst en annan sensor för att börja följa det.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Infrared": {
+      "v": 1,
+      "t": "Infraröda (IR) <<sensorkomponenter>> kan upptäcka och följa varma föremål. Vi börjar med en <<IR-kamera 360>>, eftersom den har större upptäcktsvinkel än IR-kamera 90 och kan upptäcka ett mål på egen hand, till skillnad från en kardanupphängd IR-målföljare.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Intro": {
+      "v": 1,
+      "t": "Den här handledningen visar hur du bygger ett fungerande upptäcktssystem så att AI:n kan sikta på fientliga fordon och förutsäga deras rörelser. Målet med systemet är att anpassa AI:ns <<upptäckt>> och <<målförutsägelse>> efter dina behov. Allt börjar med en AI-centraldator, som redan är placerad åt dig!",
+      "s": 0,
+      "d": ""
+    },
+    "Info_IrFiring": {
+      "v": 1,
+      "t": "Du ser att tornet har börjat skjuta på målet med värmeskenmål och stor motor.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_NeedsMainframe": {
+      "v": 1,
+      "t": "Alla sensorkomponenter måste vara anslutna till en centraldator. Vi börjar med att placera trådlösa mottagare på de AI-anslutare som vi ska använda för sensorerna. Jag har markerat platserna i grönt.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Optical": {
+      "v": 1,
+      "t": "Optiska <<sensorkomponenter>> (kameror) kan upptäcka och följa föremål med synen. Vi använder en <<Kamera 360>>, eftersom den har större upptäcktsvinkel än Kamera 90 och kan upptäcka ett mål på egen hand, till skillnad från en kardanmålföljare med kamera.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Rangefinder": {
+      "v": 1,
+      "t": "Avståndsmätare är <<sensorkomponenter>> som passar mycket bra på torn, där de förbättrar målförutsägelsen. Nu använder vi en Avståndsmätare (5m) och placerar den på den gula AI-anslutaren ovanpå APS-kanonens torn.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Sonar": {
+      "v": 1,
+      "t": "Sonarer är <<sensorkomponenter>> som kan upptäcka och följa föremål under vattnet genom att sända ut en sonarpuls. Vi använder en <<Sonar 360>>, eftersom den har större upptäcktsvinkel än Sonar 90.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SonarFiring": {
+      "v": 1,
+      "t": "Du ser att tornet har börjat skjuta på målet under vattnet (eller börjat följa det, om det fortfarande skjuter på det förra målet).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Tuning": {
+      "v": 1,
+      "t": "Du kan ställa in sensorkomponenter genom att trycka <<{0}>> medan du håller muspekaren över ett av sensorblocken.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Varieties": {
+      "v": 1,
+      "t": "<<Sensorkomponenter>> finns i flera olika typer, var och en med sina för- och nackdelar. Alla kräver fri sikt för att upptäcka ett mål och enheter av <<allmän beräkningskraft>> för att fungera med full effektivitet.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabCards": {
+      "v": 1,
+      "t": "Välj <<AI-fliken>> och sedan <<Allmänt processorkort>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabCards_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du öppnade <<AI>>-fliken. Välj nu <<Allmänt processorkort>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabIr": {
+      "v": 1,
+      "t": "Välj <<AI-fliken>>, välj <<Sensorkomponenter>> och sedan <<IR-kamera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabIr_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du öppnade <<AI>>-fliken. Välj nu <<Sensorkomponenter>> och sedan <<IR-kamera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabTransmitter": {
+      "v": 1,
+      "t": "Välj <<AI-fliken>> och sedan <<Trådlös sändare>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabTransmitter_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du öppnade <<AI>>-fliken. Välj nu <<Trådlös sändare>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_BuildMode": {
+      "v": 1,
+      "t": "Gå in i <<byggläget>> med <<{0}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_BuildMode_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du gick in i <<byggläget>> med <<{0}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LeaveFireMode": {
+      "v": 1,
+      "t": "För att AI:n ska kunna styra vapnet måste du lämna skjutläget genom att trycka <<{0}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LeaveFireMode_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! AI:n skjuter inte om det är du som siktar med vapnet.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryCamera": {
+      "v": 1,
+      "t": "Öppna <<inventariet>> med <<{0}>> och välj <<Kamera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryCamera_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du öppnade inventariet med {0}. Välj nu <<Kamera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryCards": {
+      "v": 1,
+      "t": "Nu placerar vi <<allmänna processorkort>> på AI-anslutarna. Öppna <<inventariet>> med <<{0}>>, välj <<AI-fliken>> och sedan <<Allmänt processorkort>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryCards_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du öppnade inventariet med {0}. Öppna nu AI-fliken och välj <<Allmänt processorkort>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryIr": {
+      "v": 1,
+      "t": "Öppna <<inventariet>> med <<{0}>>, välj <<AI-fliken>>, välj <<Sensorkomponenter>> och sedan <<IR-kamera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryIr_Completed": {
+      "v": 1,
+      "t": "Bra jobbat, du öppnade inventariet med {0}. Öppna nu AI-fliken och välj <<Sensorkomponenter>> och sedan <<IR-kamera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryRangefinder": {
+      "v": 1,
+      "t": "Öppna <<inventariet>> med <<{0}>>, välj <<Koincidensavståndsmätare>> och sedan <<Avståndsmätare (5m)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryRangefinder_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du öppnade inventariet med {0}. Välj nu <<Koincidensavståndsmätare>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryReceiver": {
+      "v": 1,
+      "t": "Öppna <<inventariet>> med <<{0}>>, välj <<AI-fliken>>, välj <<Trådlös sändare>> och sedan <<Trådlös mottagare>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryReceiver_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du öppnade inventariet med {0}. Öppna nu AI-fliken och välj Trådlös sändare och sedan Trådlös mottagare.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventorySonar": {
+      "v": 1,
+      "t": "Öppna <<inventariet>> med <<{0}>> och välj <<Sonar 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventorySonar_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du öppnade inventariet med {0}. Välj nu <<Sonar 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceCamera": {
+      "v": 1,
+      "t": "Nu placerar vi en <<Kamera 360>> på en av de gröna AI-anslutarna som vi kopplade till centraldatorn tidigare.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceCamera_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! <<Kamera 360>> är ansluten.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceCards": {
+      "v": 1,
+      "t": "Placera nu 8 <<allmänna processorkort>> på <<AI-anslutarna>>. Jag har markerat platserna i blått. <<Se till att kortens framsida är vänd mot anslutarna>>, annars fungerar de inte! För att rotera <<byggmarkören>> håller du in <<{0}>> och trycker <<{1}>> <<{2}>> <<{3}>> <<{4}>> <<{5}>> och <<{6}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceCards_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! 8 <<allmänna processorkort>> är anslutna.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceIr": {
+      "v": 1,
+      "t": "Nu placerar vi en <<IR-kamera 360>> på en av de gröna AI-anslutarna som vi kopplade till centraldatorn tidigare. Jag har markerat AI-anslutarna i grönt.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceIr_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! <<IR-kamera 360>> är ansluten.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceRangefinder": {
+      "v": 1,
+      "t": "Nu placerar vi en <<Avståndsmätare (5m)>> på den gula AI-anslutaren ovanpå tornet. Jag har markerat AI-anslutaren i gult. Se till att du är i byggläge på tornet och inte på skrovet!",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceRangefinder_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! <<Avståndsmätare (5m)>> är ansluten.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceReceivers": {
+      "v": 1,
+      "t": "Placera en <<Trådlös mottagare>> på var och en av AI-anslutarna runt båtens utsida. Jag har markerat AI-anslutarna i grönt.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceReceivers_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du placerade de trådlösa mottagarna.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceSonar": {
+      "v": 1,
+      "t": "Nu placerar vi en <<Sonar 360>> på den röda AI-anslutaren på båtens undersida. Jag har markerat AI-anslutaren i rött.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceSonar_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! <<Sonar 360>> är ansluten.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectCamera": {
+      "v": 1,
+      "t": "Välj <<Kamera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectCamera_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du valde <<Kamera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectCard": {
+      "v": 1,
+      "t": "Välj <<Allmänt processorkort>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectCard_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du valde <<Allmänt processorkort>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectDetectionIr": {
+      "v": 1,
+      "t": "Välj <<Sensorkomponenter>> och sedan <<IR-kamera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectDetectionIr_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du valde <<Sensorkomponenter>>. Välj nu <<IR-kamera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectIr": {
+      "v": 1,
+      "t": "Välj <<IR-kamera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectIr_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du valde <<IR-kamera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectRangefinder": {
+      "v": 1,
+      "t": "Välj <<Koincidensavståndsmätare>> och sedan <<Avståndsmätare (5m)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectRangefinder_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du valde <<Avståndsmätare (5m)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectReceiver": {
+      "v": 1,
+      "t": "Välj <<Trådlös mottagare>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectReceiver_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du valde <<Trådlös mottagare>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectSonar": {
+      "v": 1,
+      "t": "Välj <<Sonar 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectSonar_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du valde <<Sonar 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectTransmitter": {
+      "v": 1,
+      "t": "Välj <<Trådlös sändare>>",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectTransmitter_Completed": {
+      "v": 1,
+      "t": "Bra jobbat! Du valde <<Trådlös sändare>>.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

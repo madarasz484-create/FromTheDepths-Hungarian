@@ -1,0 +1,233 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Beschreibung des PID-Reglers",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "df8d7c90-48ea-4fd4-aec9-25bb0f74e30a_header": {
+      "v": 1,
+      "t": "Theorie",
+      "s": 0,
+      "d": ""
+    },
+    "5910f37e-087a-48b0-808e-b90551ebf557_header": {
+      "v": 1,
+      "t": "Name",
+      "s": 0,
+      "d": ""
+    },
+    "5910f37e-087a-48b0-808e-b90551ebf557_paragraph": {
+      "v": 1,
+      "t": "<<PID>> steht für <<Proportional-Integral-Differential>>-Regler. Das ist verwirrend, also kürzen wir es auf <<P>>, <<I>> und <<D>> ab. <<P (proportional)>> bedeutet: 'Unsere Korrektur ist proportional zum aktuellen Fehler'. <<I (integral)>> bedeutet einfach: 'Unsere Korrektur gleicht alle bisher aufgetretenen Fehler aus'. <<D (differential)>> bedeutet: 'Unsere Korrektur gleicht einen für die Zukunft vorhergesagten Fehler aus'. Der <<PID>>-Regler muss nicht alle drei Anteile (<<P, I, D>>) verwenden. Wir können <<PI>>- oder <<PD>>-Regler erstellen, indem wir <<D>> bzw. <<I>> weglassen.",
+      "s": 0,
+      "d": ""
+    },
+    "427c1f83-804a-46ad-bd16-9e2e6c54115b_header": {
+      "v": 1,
+      "t": "Die absoluten Grundlagen",
+      "s": 0,
+      "d": ""
+    },
+    "427c1f83-804a-46ad-bd16-9e2e6c54115b_paragraph": {
+      "v": 1,
+      "t": "Ein Regelsystem kann man sich als Möglichkeit vorstellen, eine Zahl zu steuern, indem man eine andere Zahl einstellt. So können wir zum Beispiel die Höhe eines Schiffs steuern, indem wir den Auftriebsanteil der Luftpumpe einstellen. Oder das Rollen eines Flugzeugs steuern, indem wir die Anforderung an die Querruder einstellen. Genauer gesagt ist die Zahl, die wir steuern, der <<Istwert (PV)>>. Wir wollen ihn auf den <<Sollwert (SP)>> bringen. Der Wert, über den wir steuern, ist die <<Stellgröße>>. In dieser Sprache können wir den <<Istwert Höhe>> so steuern, dass er den <<Sollwert 0m über dem Meeresspiegel>> erreicht, und zwar über die <<Stellgröße Auftriebsanteil der Luftpumpe>>.",
+      "s": 0,
+      "d": ""
+    },
+    "2c9d3d4c-a00c-477f-8280-d83c8246a655_header": {
+      "v": 1,
+      "t": "Die PID-Gleichung",
+      "s": 0,
+      "d": ""
+    },
+    "2c9d3d4c-a00c-477f-8280-d83c8246a655_paragraph": {
+      "v": 1,
+      "t": "<<CV = kP ( (SP-PV) + I/Ti + d*Td)>>",
+      "s": 0,
+      "d": ""
+    },
+    "80418b16-0437-461d-b94e-dca834095292_header": {
+      "v": 1,
+      "t": "CV",
+      "s": 0,
+      "d": ""
+    },
+    "80418b16-0437-461d-b94e-dca834095292_paragraph": {
+      "v": 1,
+      "t": "<<Stellgröße>>. Die Ausgabe des Systems. Bei allen FtD-Systemen liegt sie zwischen -1 und 1.",
+      "s": 0,
+      "d": ""
+    },
+    "6aab4668-9806-44de-9ef2-a3587ee14090_header": {
+      "v": 1,
+      "t": "SP",
+      "s": 0,
+      "d": ""
+    },
+    "6aab4668-9806-44de-9ef2-a3587ee14090_paragraph": {
+      "v": 1,
+      "t": "<<Sollwert>>. Das ist der Wert, den der <<Istwert (PV)>> erreichen soll",
+      "s": 0,
+      "d": ""
+    },
+    "9f114838-10e2-402a-9693-fb70010469bf_header": {
+      "v": 1,
+      "t": "PV",
+      "s": 0,
+      "d": ""
+    },
+    "9f114838-10e2-402a-9693-fb70010469bf_paragraph": {
+      "v": 1,
+      "t": "<<Istwert>>. Das ist der aktuelle Wert des Systems. Er soll den <<Sollwert (SP)>> erreichen.",
+      "s": 0,
+      "d": ""
+    },
+    "1c7ba324-6a29-46f5-aa93-893f41bfec8a_header": {
+      "v": 1,
+      "t": "e (nicht dargestellt)",
+      "s": 0,
+      "d": ""
+    },
+    "1c7ba324-6a29-46f5-aa93-893f41bfec8a_paragraph": {
+      "v": 1,
+      "t": "<<e>> ist <<(SP-PV)>>, also der aktuelle Fehler (die Regelabweichung) zwischen dem Zustand, in dem das System sein soll (<<SP>>), und dem, in dem es gerade ist (<<PV>>)",
+      "s": 0,
+      "d": ""
+    },
+    "908a18e3-6d45-40cf-8db5-ac8c4271a291_header": {
+      "v": 1,
+      "t": "I",
+      "s": 0,
+      "d": ""
+    },
+    "908a18e3-6d45-40cf-8db5-ac8c4271a291_paragraph": {
+      "v": 1,
+      "t": "<<I>> ist das Integral (die Summe) aller bisherigen <<Fehler (e)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "cd907409-8ac4-48af-ab8b-c6e8deab217f_header": {
+      "v": 1,
+      "t": "d",
+      "s": 0,
+      "d": ""
+    },
+    "cd907409-8ac4-48af-ab8b-c6e8deab217f_paragraph": {
+      "v": 1,
+      "t": "<<d>> ist die zeitliche Änderungsrate des <<Fehlers (e)>>. <<d*Td>> ist der vorhergesagte zusätzliche Fehler zu einem Zeitpunkt <<Td>> Sekunden in der Zukunft.",
+      "s": 0,
+      "d": ""
+    },
+    "a862d543-795a-43d1-b530-d9d2e4cd0055_header": {
+      "v": 1,
+      "t": "Ti",
+      "s": 0,
+      "d": ""
+    },
+    "a862d543-795a-43d1-b530-d9d2e4cd0055_paragraph": {
+      "v": 1,
+      "t": "<<Ti>> ist die <<Integrationszeit>> (Nachstellzeit). Physikalisch bedeutet das: 'Unser System gleicht alle bisher gemessenen Fehler im Lauf der nächsten <<Ti>> Sekunden aus'",
+      "s": 0,
+      "d": ""
+    },
+    "b222ef77-d023-4390-b0f7-9bee96607c74_header": {
+      "v": 1,
+      "t": "Td",
+      "s": 0,
+      "d": ""
+    },
+    "b222ef77-d023-4390-b0f7-9bee96607c74_paragraph": {
+      "v": 1,
+      "t": "<<Td>> ist die <<Ableitungszeit>> (Vorhaltzeit). Physikalisch bedeutet das: 'Unser System gleicht den Fehler aus, der sich unserer Vorhersage nach in den nächsten <<Td>> Sekunden ansammelt'",
+      "s": 0,
+      "d": ""
+    },
+    "dd538c26-a643-421f-ab82-cdf123abfb3a_header": {
+      "v": 1,
+      "t": "Integral-Windup",
+      "s": 0,
+      "d": ""
+    },
+    "dd538c26-a643-421f-ab82-cdf123abfb3a_paragraph": {
+      "v": 1,
+      "t": "I wird so begrenzt, dass der Wert von <<(I * kP / Ti)>> nie die maximalen Eingaben des Regelsystems überschreitet (in allen Fällen 1 und -1)",
+      "s": 0,
+      "d": ""
+    },
+    "2d30878d-58be-4853-9442-8040552f326c_header": {
+      "v": 1,
+      "t": "Blöcke",
+      "s": 0,
+      "d": ""
+    },
+    "20b6eb3c-6911-4fe6-899c-fdbbc418fca2_header": {
+      "v": 1,
+      "t": "KI-PID",
+      "s": 0,
+      "d": ""
+    },
+    "20b6eb3c-6911-4fe6-899c-fdbbc418fca2_paragraph": {
+      "v": 1,
+      "t": "Mit dem KI-PID kannst du einstellen, wie die KI die Systeme regelt, die sie steuern muss. Damit er funktioniert, platziere ihn mit einer Verbindung zum KI-Mainframe.",
+      "s": 0,
+      "d": ""
+    },
+    "2cfdbde7-3b33-419b-b83e-1cb64ef862c5_header": {
+      "v": 1,
+      "t": "Allzweck-PID",
+      "s": 0,
+      "d": ""
+    },
+    "2cfdbde7-3b33-419b-b83e-1cb64ef862c5_paragraph": {
+      "v": 1,
+      "t": "Der Allzweck-PID (GP) steuert verschiedene Dinge am Fahrzeug automatisch. Er kann überall platziert werden.",
+      "s": 0,
+      "d": ""
+    },
+    "8728cd57-71f2-4011-8277-80138dbbc4f1_header": {
+      "v": 1,
+      "t": "Einstellung",
+      "s": 0,
+      "d": ""
+    },
+    "d36f3ac0-1a74-42b8-a303-305abee91e3a_header": {
+      "v": 1,
+      "t": "Benutzeroberfläche",
+      "s": 0,
+      "d": ""
+    },
+    "d36f3ac0-1a74-42b8-a303-305abee91e3a_paragraph": {
+      "v": 1,
+      "t": "Drücke Q an einem PID, um seine Benutzeroberfläche aufzurufen.",
+      "s": 0,
+      "d": ""
+    },
+    "b677c3fc-0198-4875-89c3-82ad894f6281_header": {
+      "v": 1,
+      "t": "Diagramme",
+      "s": 0,
+      "d": ""
+    },
+    "b677c3fc-0198-4875-89c3-82ad894f6281_paragraph": {
+      "v": 1,
+      "t": "Passe die Parameter so an, dass der <<Istwert (PV)>> den <<Sollwert (SP)>> schnell erreicht und die Schwingungen aufhören. Die <<Stellgröße>> sollte ihre Obergrenze nicht häufig überschreiten. Auch die Integralsumme sollte ihre Obergrenze nicht häufig überschreiten.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systeme",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

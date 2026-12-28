@@ -1,0 +1,911 @@
+{
+  "Items": {
+    "Button_Weather": {
+      "v": 1,
+      "t": "Väder",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Weather_Tip": {
+      "v": 1,
+      "t": "Ändra planetens vädersystem. Gå till fliken Områden för att koppla planetens områden till de olika vädersystemen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Phases": {
+      "v": 1,
+      "t": "Faser",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Phases_Tip": {
+      "v": 1,
+      "t": "Ändra planetens dygnscykel.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PhaseSelect": {
+      "v": 1,
+      "t": "Välj fas",
+      "s": 0,
+      "d": ""
+    },
+    "Area_PhaseEditor": {
+      "v": 1,
+      "t": "Fasredigerare",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PhaseTimestamp": {
+      "v": 1,
+      "t": "Fasens tidpunkt",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PhaseTimestamp_Tip": {
+      "v": 1,
+      "t": "Detta är tidpunkten för den här fasen. 0 och 24 är midnatt, 12 är mitt på dagen.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensity": {
+      "v": 1,
+      "t": "Solstrålarnas intensitet",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensity_Tip": {
+      "v": 1,
+      "t": "Solstrålarnas intensitet.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensity": {
+      "v": 1,
+      "t": "Omgivningsljusets intensitet",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensity_Tip": {
+      "v": 1,
+      "t": "Solljusets intensitet. I praktiken styr detta ljusstyrkan.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudBrightnessFactor": {
+      "v": 1,
+      "t": "Faktor för molnens ljusstyrka",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudBrightnessFactor_Tip": {
+      "v": 1,
+      "t": "Molnens ljusstyrka. Vita moln på natten ser lite konstiga ut, så sätt detta lågt (eller till 0) på natten.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacity": {
+      "v": 1,
+      "t": "Vattnets opacitet",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacity_Tip": {
+      "v": 1,
+      "t": "Vattnets opacitet. 0 betyder genomskinligt och 1 betyder ogenomskinligt.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectivity": {
+      "v": 1,
+      "t": "Vattnets reflektionsförmåga",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectivity_Tip": {
+      "v": 1,
+      "t": "Styrkan på kubkartans reflektion i vattnet. 0 betyder ingen reflektion från kubkartan och 1 betyder full reflektion.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpeedOfTime": {
+      "v": 1,
+      "t": "Tidens hastighet",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpeedOfTime_Tip": {
+      "v": 1,
+      "t": "Om du ökar tidens hastighet i nattfaserna går natten fortare.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FogColor": {
+      "v": 1,
+      "t": "Horisont- och dimfärg",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FogColor_Tip": {
+      "v": 1,
+      "t": "Horisont- och dimfärg. Påverkas även av vädret.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_FogColor": {
+      "v": 1,
+      "t": "Horisont- och dimfärg för {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColor": {
+      "v": 1,
+      "t": "Solstrålarnas färg",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColor_Tip": {
+      "v": 1,
+      "t": "Solstrålarnas färg. Kanske orange i gryning och skymning?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SunshaftColor": {
+      "v": 1,
+      "t": "Solstrålarnas färg för {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor": {
+      "v": 1,
+      "t": "Vattenfärg",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor_Tip": {
+      "v": 1,
+      "t": "Vattnets färg. Svart på natten?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_WaterColor": {
+      "v": 1,
+      "t": "Vattenfärg för {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLightColor": {
+      "v": 1,
+      "t": "Omgivningsljusets färg",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLightColor_Tip": {
+      "v": 1,
+      "t": "Färgen på det omgivande solljuset. Bäst att låta det vara vitt, men kanske orange i gryning och skymning?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_AmbientLightColor": {
+      "v": 1,
+      "t": "Omgivningsljusets färg för {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisPhase": {
+      "v": 1,
+      "t": "Ta bort fasen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisPhase_Tip": {
+      "v": 2,
+      "t": "Ta bort den här fasen permanent",
+      "s": 0,
+      "d": ""
+    },
+    "Area_DayNightCycle": {
+      "v": 1,
+      "t": "Dygnscykel",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SelectDisplay": {
+      "v": 1,
+      "t": "Välj visning",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Water": {
+      "v": 1,
+      "t": "Vatten",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Water_Tip": {
+      "v": 1,
+      "t": "Visa vattnets färg, reflektionsförmåga och opacitet under dygnets gång.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShafts": {
+      "v": 1,
+      "t": "Solstrålar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShafts_Tip": {
+      "v": 1,
+      "t": "Visa solstrålarnas intensitet och färg under dygnets gång",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Sun": {
+      "v": 1,
+      "t": "Sol",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Sun_Tip": {
+      "v": 1,
+      "t": "Visa solens intensitet och färg under dygnets gång",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Fog": {
+      "v": 1,
+      "t": "Dimma",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Fog_Tip": {
+      "v": 1,
+      "t": "Visa horisontens färg och dimmans färg under dygnets gång",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpeedOfTime": {
+      "v": 1,
+      "t": "Tidens hastighet",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpeedOfTime_Tip": {
+      "v": 1,
+      "t": "Visa tidens hastighet",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Legend": {
+      "v": 1,
+      "t": "Teckenförklaring",
+      "s": 0,
+      "d": ""
+    },
+    "Label_FogColor": {
+      "v": 1,
+      "t": "Horisont- och dimfärg",
+      "s": 0,
+      "d": ""
+    },
+    "Label_AmbientLightIntensity": {
+      "v": 1,
+      "t": "Omgivningsljusets intensitet och färg",
+      "s": 0,
+      "d": ""
+    },
+    "Label_SunshaftIntensity": {
+      "v": 1,
+      "t": "Solstrålarnas intensitet och färg",
+      "s": 0,
+      "d": ""
+    },
+    "Label_WaterColor": {
+      "v": 1,
+      "t": "Vattnets färg och opacitet",
+      "s": 0,
+      "d": ""
+    },
+    "Label_WaterReflectivity": {
+      "v": 1,
+      "t": "<color=yellow>Vattnets reflektionsförmåga</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Label_SpeedOfTime": {
+      "v": 1,
+      "t": "Tidens hastighet",
+      "s": 0,
+      "d": ""
+    },
+    "Area_DayNightCycleViewer": {
+      "v": 1,
+      "t": "Visning av dygnscykel",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPhase": {
+      "v": 1,
+      "t": "Lägg till en ny fas vid denna tid",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPhase_Tip": {
+      "v": 1,
+      "t": "Lägg till ytterligare en fas vid denna tidpunkt",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor2": {
+      "v": 1,
+      "t": "Vattenfärg",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColor2_Tip": {
+      "v": 1,
+      "t": "Vattnets färg vid denna tid",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShaft": {
+      "v": 1,
+      "t": "Solstrålar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunShaft_Tip": {
+      "v": 1,
+      "t": "Solstrålarnas färg vid denna tid",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/Fog": {
+      "v": 1,
+      "t": "Horisont/dimma",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/Fog_Tip": {
+      "v": 1,
+      "t": "Horisontens och dimmans färg vid denna tid",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLight": {
+      "v": 1,
+      "t": "Omgivningsljus",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AmbientLight_Tip": {
+      "v": 1,
+      "t": "Omgivningsljusets färg vid denna tid",
+      "s": 0,
+      "d": ""
+    },
+    "Area_WeatherSelection": {
+      "v": 1,
+      "t": "Välj väder",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewWeatherSystem": {
+      "v": 1,
+      "t": "Lägg till ett nytt vädersystem",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewWeatherSystem_Tip": {
+      "v": 1,
+      "t": "Klicka här för att lägga till ett nytt vädersystem",
+      "s": 0,
+      "d": ""
+    },
+    "area_WeatherSystemEditor": {
+      "v": 1,
+      "t": "Redigerare för vädersystem (vädret tillämpas automatiskt i 60 sekunder)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WeatherQualityMetric": {
+      "v": 1,
+      "t": "Mått på vädrets kvalitet",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WeatherQualityMetric_Tip": {
+      "v": 1,
+      "t": "Måttet på hur dåligt vädret är används när vädrets kvalitet ställs in med vädersreglaget i alternativmenyn. Så kan du prova alla dina olika väder utan att resa till alla områden där de används.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensityFactor": {
+      "v": 1,
+      "t": "Faktor för omgivningsljusets intensitet",
+      "s": 0,
+      "d": ""
+    },
+    "Option_AmbientLightIntensityFactor_Tip": {
+      "v": 2,
+      "t": "Faktorn för omgivningsljusets intensitet kan varieras mellan 0 (totalt mörker) och +10 (en brännhet öken)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudCover": {
+      "v": 1,
+      "t": "Molntäcke",
+      "s": 0,
+      "d": ""
+    },
+    "Option_CloudCover_Tip": {
+      "v": 1,
+      "t": "Molntäcket kan varieras mellan -5 (lågt) och +5 (högt)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormCloudCover": {
+      "v": 1,
+      "t": "Stormmolntäcke",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormCloudCover_Tip": {
+      "v": 1,
+      "t": "Stormmolnens molntäcke. Kan varieras mellan -3,5(lågt) och -1 (högt)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInCloudLayer": {
+      "v": 1,
+      "t": "Nederbördsnivå i molnlagret",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInCloudLayer_Tip": {
+      "v": 1,
+      "t": "Ju lägre värdet är, desto mörkare blir det vanliga molnlagret. Kan varieras mellan 0(mörkt) och 2 (ljust)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInStormLayer": {
+      "v": 1,
+      "t": "Nederbördsnivå i stormlagret",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PrecipitationLevelInStormLayer_Tip": {
+      "v": 1,
+      "t": "Ju lägre värdet är, desto mörkare blir stormmolnlagret. Kan varieras mellan 0(mörkt) och 2 (ljust)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainParticleLevel": {
+      "v": 1,
+      "t": "Mängd regnpartiklar",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainParticleLevel_Tip": {
+      "v": 1,
+      "t": "Varierar antalet regnpartiklar från 0 till 2000.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainSoundFxLevel": {
+      "v": 1,
+      "t": "Nivå för regnljud",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RainSoundFxLevel_Tip": {
+      "v": 1,
+      "t": "Varierar regnljudets volym från 0 till 1.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainParticleLevel": {
+      "v": 1,
+      "t": "Mängd stormregnpartiklar",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainParticleLevel_Tip": {
+      "v": 1,
+      "t": "Varierar antalet stormregnpartiklar från 0 till 2000.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainSoundFxLevel": {
+      "v": 1,
+      "t": "Nivå för stormregnljud",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StormRainSoundFxLevel_Tip": {
+      "v": 1,
+      "t": "Varierar stormregnljudets volym från 0 till 1.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVariance": {
+      "v": 1,
+      "t": "Glödvariation",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVariance_Tip": {
+      "v": 1,
+      "t": "Ökad glödvariation får molnen att lysa starkt runt kanterna. Kan ställas mellan 0 och 10.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVarianceStormLayer": {
+      "v": 1,
+      "t": "Glödvariation i stormlagret",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GlowVarianceStormLayer_Tip": {
+      "v": 1,
+      "t": "Ökad glödvariation får molnen att lysa starkt runt kanterna. Kan ställas mellan 0 och 10.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ViewDistance": {
+      "v": 1,
+      "t": "Siktavstånd",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ViewDistance_Tip": {
+      "v": 1,
+      "t": "Ändrar avståndet där molnen smälter in i horisonten. Kan ställas mellan 0 och 10.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ScatteringRadius": {
+      "v": 1,
+      "t": "Spridningsradie",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ScatteringRadius_Tip": {
+      "v": 1,
+      "t": "Påverkar himlens färg. Ett värde på 45000 är rimligt.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensityModifier": {
+      "v": 1,
+      "t": "Faktor för solstrålarnas intensitet",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SunshaftIntensityModifier_Tip": {
+      "v": 1,
+      "t": "Ändra intensiteten på solstrålarna som utgår från solen. Du kan stänga av dem helt genom att ställa in 0, eller göra dem upp till tio gånger ljusare genom att ställa in 10. Solstrålarnas intensitet varierar också med tiden på dygnet.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LightningFrequency": {
+      "v": 1,
+      "t": "Blixtfrekvens",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LightningFrequency_Tip": {
+      "v": 1,
+      "t": "Ändra frekvensen för åska och blixtar mellan 0 (av) och 100 (ofta)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MistLevel": {
+      "v": 1,
+      "t": "Disnivå",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MistLevel_Tip": {
+      "v": 1,
+      "t": "Antalet dispartiklar.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SnowLevel": {
+      "v": 1,
+      "t": "Snönivå",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SnowLevel_Tip": {
+      "v": 1,
+      "t": "Antalet snöpartiklar.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectionModifier": {
+      "v": 1,
+      "t": "Faktor för vattenreflektion",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterReflectionModifier_Tip": {
+      "v": 1,
+      "t": "En faktor för reflektionens styrka i vattnet.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FogDensity": {
+      "v": 1,
+      "t": "Dimtäthet",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FogDensity_Tip": {
+      "v": 1,
+      "t": "Dimmans täthet.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveAmplitude": {
+      "v": 1,
+      "t": "Vågamplitud",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveAmplitude_Tip": {
+      "v": 1,
+      "t": "Ändra vågornas höjd (amplitud) mellan 0 och 40 meter.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveFrequency": {
+      "v": 1,
+      "t": "Vågfrekvens",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveFrequency_Tip": {
+      "v": 1,
+      "t": "Ändra vågornas frekvens mellan 0 och 4.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveWindChop": {
+      "v": 1,
+      "t": "Krabb sjö",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveWindChop_Tip": {
+      "v": 1,
+      "t": "Ändra hur vinden ser ut.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSmoothness": {
+      "v": 1,
+      "t": "Vågornas jämnhet",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSmoothness_Tip": {
+      "v": 1,
+      "t": "Högre värden ger mer detaljer på vågorna",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FoamThreshold": {
+      "v": 1,
+      "t": "Tröskelvärde för skum",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FoamThreshold_Tip": {
+      "v": 1,
+      "t": "Sänk tröskelvärdet under vilket skum syns på vågorna.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSpeed": {
+      "v": 1,
+      "t": "Våghastighet",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaveSpeed_Tip": {
+      "v": 1,
+      "t": "Ändra vågornas hastighet.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GpuOceanClarityFactor": {
+      "v": 1,
+      "t": "Klarhetsfaktor för GPU-havet",
+      "s": 0,
+      "d": ""
+    },
+    "Option_GpuOceanClarityFactor_Tip": {
+      "v": 1,
+      "t": "Ändra klarhetsfaktorn. Ju större den är, desto djupare ned i havet kan vi se.",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Cubemap": {
+      "v": 1,
+      "t": "Kubkartans namn",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Cubemap_Tip": {
+      "v": 1,
+      "t": "Ange en kubkarta. Giltiga namn är Eerie_CM, Universe_CM, Sunny[0->3]_CM.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/FogColorModifier": {
+      "v": 1,
+      "t": "Färgfaktor för horisont/dimma",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Horizon/FogColorModifier_Tip": {
+      "v": 1,
+      "t": "Denna färg multipliceras med dygnstidens horisont-/dimfärg för att ge den horisont-/dimfärg som renderas",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_FogColor2": {
+      "v": 1,
+      "t": "Horisont- och dimfärg för {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_WaterColorModifier": {
+      "v": 1,
+      "t": "Färgfaktor för vatten",
+      "s": 0,
+      "d": ""
+    },
+    "ThisColorIsMultipliedIn": {
+      "v": 1,
+      "t": "Denna färg multipliceras med dygnstidens vattenfärg för att ge den vattenfärg som renderas",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_WaterColorModifier": {
+      "v": 1,
+      "t": "Färgfaktor för vatten för {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeepOceanColor": {
+      "v": 1,
+      "t": "Färg på djuphavet",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeepOceanColor_Tip": {
+      "v": 1,
+      "t": "Denna färg används i havets djupa delar. Intensitetsreglaget styr effektens styrka.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_DeepOceanColor": {
+      "v": 1,
+      "t": "Färg på djuphavet för {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColorModifier": {
+      "v": 1,
+      "t": "Färgfaktor för solstrålar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SunshaftColorModifier_Tip": {
+      "v": 1,
+      "t": "Denna färg multipliceras med dygnstidens solstrålefärg för att ge den solstrålefärg som renderas",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SunShaftColorModifier": {
+      "v": 1,
+      "t": "Färgfaktor för solstrålar för {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Header_CpuOcean": {
+      "v": 1,
+      "t": "Endast CPU-hav",
+      "s": 0,
+      "d": ""
+    },
+    "Header_CpuOcean_Tip": {
+      "v": 1,
+      "t": "Element som bara påverkar CPU-havet",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CpuOceanColor": {
+      "v": 1,
+      "t": "CPU-havets färg",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CpuOceanColor_Tip": {
+      "v": 1,
+      "t": "Denna färg används för CPU-havet.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_CpuOceanColor": {
+      "v": 1,
+      "t": "CPU-havets färg för {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacityModifier": {
+      "v": 1,
+      "t": "Faktor för vattnets opacitet",
+      "s": 0,
+      "d": ""
+    },
+    "Option_WaterOpacityModifier_Tip": {
+      "v": 1,
+      "t": "En faktor för vattnets opacitet. 0 är helt genomskinligt och stora tal gör vattnet helt ogenomskinligt. Fasen (tiden på dygnet) påverkar också opaciteten.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Options": {
+      "v": 1,
+      "t": "Alternativ",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Options_Tip": {
+      "v": 1,
+      "t": "Alternativ nedanför denna punkt",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteWeather": {
+      "v": 1,
+      "t": "Ta bort väder",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteWeather_Tip": {
+      "v": 2,
+      "t": "Ta bort detta vädersystem permanent",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete": {
+      "v": 1,
+      "t": "Ta bort {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete_Desc": {
+      "v": 1,
+      "t": "Är du säker på att du vill ta bort {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Input_SongHashTag": {
+      "v": 1,
+      "t": "Hashtaggar för låtar",
+      "s": 0,
+      "d": ""
+    },
+    "Input_SongHashTag_Tip": {
+      "v": 1,
+      "t": "Ange hashtaggar för vädret.\n\n{0}\n\n{1}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

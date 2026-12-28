@@ -1,0 +1,1025 @@
+{
+  "Items": {
+    "WindowTitle": {
+      "v": 1,
+      "t": "Missilstatistik",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle_Tip": {
+      "v": 1,
+      "t": "Missilens grundläggande egenskaper",
+      "s": 0,
+      "d": ""
+    },
+    "Table_ClusterMunition": {
+      "v": 1,
+      "t": "Klustermunition",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLengthReq": {
+      "v": 1,
+      "t": "Behållarlängd som krävs",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLengthReq_Tip": {
+      "v": 1,
+      "t": "En klusterbehållare (med förlängningar) måste ha denna längd för att kunna avfyra denna ammunition",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolReq": {
+      "v": 1,
+      "t": "Behållarvolym som krävs",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolReq_Tip": {
+      "v": 1,
+      "t": "En klusterbehållare (med förlängningar) förbrukar denna volym när missilen kastas ut",
+      "s": 0,
+      "d": ""
+    },
+    "Table_ClusterLaunching": {
+      "v": 1,
+      "t": "Klusteravfyrning",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLength": {
+      "v": 1,
+      "t": "Behållarlängd",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLength_Tip": {
+      "v": 1,
+      "t": "Varje styrenhet och behållarförlängning ökar klustermunitionens maxlängd med så här mycket",
+      "s": 0,
+      "d": ""
+    },
+    "Return_MPerModule": {
+      "v": 1,
+      "t": "{0}m per modul ({1} moduler = {2}m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolume": {
+      "v": 1,
+      "t": "Behållarvolym",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolume_Tip": {
+      "v": 1,
+      "t": "Varje styrenhet och behållarförlängning ger så här mycket volym",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolume_Return": {
+      "v": 1,
+      "t": "{0}m³ per modul ({1} moduler = {2}m³)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Basics": {
+      "v": 1,
+      "t": "Grunder",
+      "s": 0,
+      "d": ""
+    },
+    "String_MissileCount": {
+      "v": 1,
+      "t": "x{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Health": {
+      "v": 1,
+      "t": "Hälsa",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Health_Tip": {
+      "v": 2,
+      "t": "Missilens hälsa. Missiler tar {0}X kinetisk skada och sprängskada från alla källor",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ReloadTime": {
+      "v": 1,
+      "t": "Omladdningstid",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ReloadTime_Tip": {
+      "v": 1,
+      "t": "Omladdningstid i sekunder",
+      "s": 0,
+      "d": ""
+    },
+    "Row_AmmoCost": {
+      "v": 2,
+      "t": "Materialkostnad",
+      "s": 0,
+      "d": ""
+    },
+    "Row_AmmoCost_Tip": {
+      "v": 2,
+      "t": "Materialkostnad per omladdning",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Ammo/Sec": {
+      "v": 2,
+      "t": "Avfyrarens material/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Ammo/Sec_Tip": {
+      "v": 2,
+      "t": "Kontinuerlig eld förbrukar så här mycket material per sekund",
+      "s": 0,
+      "d": ""
+    },
+    "Row_GPPUsed": {
+      "v": 1,
+      "t": "Använd allmän processorkraft",
+      "s": 0,
+      "d": ""
+    },
+    "Row_GPPUsed_Tip": {
+      "v": 1,
+      "t": "Otillräcklig GPP ökar spridningen",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInAir": {
+      "v": 2,
+      "t": "Passivt upptäcktsavstånd i luften",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInAir_Tip": {
+      "v": 2,
+      "t": "Missilen kan upptäckas av passiva sensorer på detta avstånd ovanför vattnet",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInWater": {
+      "v": 2,
+      "t": "Passivt upptäcktsavstånd i vattnet",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInWater_Tip": {
+      "v": 2,
+      "t": "Torpeden kan upptäckas av passiva sensorer på detta avstånd under vattnet",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Lifetime": {
+      "v": 1,
+      "t": "Livslängd",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Lifetime_Tip": {
+      "v": 1,
+      "t": "Missilen självförstörs när denna tid har gått",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FreeVolume": {
+      "v": 1,
+      "t": "Fri inre volym",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FreeVolume_Tip": {
+      "v": 1,
+      "t": "Missilen har fri inre volym motsvarande så här många komponenter",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableLength": {
+      "v": 1,
+      "t": "Harpunkabelns längd",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableLength_Tip": {
+      "v": 1,
+      "t": "Harpunen kan nå så här långt",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableStrength": {
+      "v": 1,
+      "t": "Harpunkabelns hållfasthet",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableStrength_Tip": {
+      "v": 3,
+      "t": "Harpunkabeln tål så här mycket kraft innan den brister.\n1 vinscheffekt = 2 kraft.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Firepower": {
+      "v": 1,
+      "t": "Eldkraft",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Firepower": {
+      "v": 1,
+      "t": "Eldkraft",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Firepower_Tip": {
+      "v": 2,
+      "t": "Avfyrningsplattans eldkraft",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEDamage": {
+      "v": 1,
+      "t": "Sprängskada",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEDamage_Tip": {
+      "v": 1,
+      "t": "Total sprängskada",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HERadius": {
+      "v": 1,
+      "t": "Verkansradie",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HERadius_Tip": {
+      "v": 1,
+      "t": "Explosionens radie",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragCount": {
+      "v": 1,
+      "t": "Antal splitter",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragCount_Tip": {
+      "v": 1,
+      "t": "Antal splitter som frigörs",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragDamage": {
+      "v": 1,
+      "t": "Splitterskada",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragDamage_Tip": {
+      "v": 1,
+      "t": "Skada från varje enskilt splitter",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragConeAngle": {
+      "v": 1,
+      "t": "Splitterkonens vinkel",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragConeAngle_Tip": {
+      "v": 1,
+      "t": "Konen som splittren sprids i",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragAP": {
+      "v": 1,
+      "t": "Splitter-AP",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragAP_Tip": {
+      "v": 1,
+      "t": "Splittrens AP-värde",
+      "s": 0,
+      "d": ""
+    },
+    "Row_EMPDamage": {
+      "v": 1,
+      "t": "EMP-skada",
+      "s": 0,
+      "d": ""
+    },
+    "Row_EMPDamage_Tip": {
+      "v": 1,
+      "t": "EMP-skada",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATPenMetric": {
+      "v": 1,
+      "t": "HEAT-genomslagsvärde",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragCount": {
+      "v": 1,
+      "t": "Antal HEAT-splitter",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragDamage": {
+      "v": 1,
+      "t": "HEAT-splitterskada",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragDamage_Tip": {
+      "v": 1,
+      "t": "Skada från varje HEAT-splitter",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragDamage_Format": {
+      "v": 1,
+      "t": "{0} ({1} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactDamPerM/S": {
+      "v": 1,
+      "t": "Anslagsskada per m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactDamPerM/S_Tip": {
+      "v": 1,
+      "t": "Missilen gör så här mycket stötskada för varje m/s i hastighet",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactAP": {
+      "v": 1,
+      "t": "Anslags-AP",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactAP_Tip": {
+      "v": 1,
+      "t": "AP för missilens stötskada",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptRange": {
+      "v": 1,
+      "t": "Avfångningsmissilens räckvidd",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptRange_Tip": {
+      "v": 1,
+      "t": "Hur långt varje avfångningsladdning når",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDam": {
+      "v": 3,
+      "t": "Skada mot S/M/L/H-missiler",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDam_Tip": {
+      "v": 3,
+      "t": "Avfångningsmissilens skada mot S/M/L/H-missiler",
+      "s": 0,
+      "d": ""
+    },
+    "Table_FlightCharacteristics": {
+      "v": 1,
+      "t": "Flygegenskaper",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed0": {
+      "v": 1,
+      "t": "Max hastighet (0m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed0_Tip": {
+      "v": 1,
+      "t": "Max hastighet vid marknivå",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed_Format": {
+      "v": 1,
+      "t": "{0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed300": {
+      "v": 1,
+      "t": "Max hastighet (300m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed300_Tip": {
+      "v": 1,
+      "t": "Max hastighet på 300m höjd",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed300_Format": {
+      "v": 1,
+      "t": "{0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate0": {
+      "v": 1,
+      "t": "Svänghastighet (0m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate0_Tip": {
+      "v": 1,
+      "t": "Max svänghastighet vid maxfart och marknivå",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate0_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate300": {
+      "v": 1,
+      "t": "Svänghastighet (300m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate300_Tip": {
+      "v": 1,
+      "t": "Max svänghastighet vid maxfart och 300m höjd",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate300_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters0": {
+      "v": 1,
+      "t": "Svänghastighet med styrraketmotorer (0m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters0_Tip": {
+      "v": 1,
+      "t": "Max svänghastighet med alla styrraketmotorer vid maxfart och marknivå",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters300": {
+      "v": 1,
+      "t": "Svänghastighet med styrraketmotorer (300m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters300_Tip": {
+      "v": 1,
+      "t": "Max svänghastighet med alla styrraketmotorer vid maxfart och 300m höjd",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters300_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeedWater": {
+      "v": 1,
+      "t": "Max hastighet (vatten)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeedWater_Tip": {
+      "v": 1,
+      "t": "Max hastighet i vatten",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeedWater_Format": {
+      "v": 1,
+      "t": "{0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWater": {
+      "v": 1,
+      "t": "Svänghastighet (vatten)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWater_Tip": {
+      "v": 1,
+      "t": "Max svänghastighet vid maxfart, i vatten",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWater_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_BaseTurnrate": {
+      "v": 1,
+      "t": "Grundsvänghastighet",
+      "s": 0,
+      "d": ""
+    },
+    "Row_BaseTurnrate_Tip": {
+      "v": 1,
+      "t": "Grundsvänghastighet",
+      "s": 0,
+      "d": ""
+    },
+    "Row_BaseTurnrate_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel": {
+      "v": 1,
+      "t": "Bränsle",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel_Tip": {
+      "v": 1,
+      "t": "Mängd bränsle som missilen bär",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel/s": {
+      "v": 1,
+      "t": "Bränsle/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel/s_Tip": {
+      "v": 1,
+      "t": "Mängd bränsle som raketmotorn förbrukar",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ThrustDur": {
+      "v": 1,
+      "t": "Brinntid",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ThrustDur_Tip": {
+      "v": 1,
+      "t": "Missilens bränsle räcker så här länge",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ThrustDur_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterFuel/s": {
+      "v": 1,
+      "t": "Bränsle/s i vatten",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterFuel/s_Tip": {
+      "v": 1,
+      "t": "Mängd bränsle som propellern förbrukar",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterThrustDur": {
+      "v": 1,
+      "t": "Drifttid i vatten",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterThrustDur_Tip": {
+      "v": 1,
+      "t": "Torpedens bränsle räcker så här länge i vatten",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterThrustDur_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel": {
+      "v": 1,
+      "t": "Styrraketmotorernas bränsle",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel_Tip": {
+      "v": 2,
+      "t": "Totalt bränsle tillgängligt för styrraketmotorerna",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel/s": {
+      "v": 1,
+      "t": "Styrraketmotorernas bränsle/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel/s_Tip": {
+      "v": 2,
+      "t": "Mängd bränsle som styrraketmotorerna förbrukar per sekund",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Detection": {
+      "v": 1,
+      "t": "Upptäckt",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetectedSignals": {
+      "v": 1,
+      "t": "Upptäckta signaler",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetectedSignals_Tip": {
+      "v": 2,
+      "t": "Vilken typ av signal målsökaren låser på.\nDu kan se din farkosts upptäcktssignatur i byggläge genom att bläddra mellan de olika upptäcktsvyerna (standardtangent är 'semikolon').",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinDetecAngle": {
+      "v": 1,
+      "t": "Minsta upptäcktsvinkel",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinDetecAngle_Tip": {
+      "v": 1,
+      "t": "Målsökaren ser inte objekt som ligger i en mindre vinkel än denna från dess framåtriktning",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxDetecAngle": {
+      "v": 1,
+      "t": "Största upptäcktsvinkel",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxDetecAngle_Tip": {
+      "v": 1,
+      "t": "Målsökaren ser inte objekt som ligger i en större vinkel än denna från dess framåtriktning",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq": {
+      "v": 1,
+      "t": "Tröskelvärde för minsta signalstyrka",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq_Tip": {
+      "v": 1,
+      "t": "Signaler måste vara minst så här starka för att målsökaren ska upptäcka dem.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq_Tip_2": {
+      "v": 2,
+      "t": "\nDin farkosts upptäcktssignatur kan ses i byggläge genom att bläddra mellan de olika upptäcktsvyerna (standardtangent är 'semikolon').",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq_Tip_3": {
+      "v": 2,
+      "t": "\nDu kan också använda avatarens färdighet 'Detection Viewer' under 'Avatar Items' i karaktärsbladet.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigReqStrength_Tip_4": {
+      "v": 2,
+      "t": "\n1m upptäcktsavstånd = 1 signalstyrka på kortast möjliga avstånd från den vinkeln.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_SigStrengthMod": {
+      "v": 1,
+      "t": "Signalstyrkefaktor på 500/1000/2000/5000m avstånd",
+      "s": 0,
+      "d": ""
+    },
+    "Row_SigStrengthMod_Tip": {
+      "v": 1,
+      "t": "Ett måls signalstyrka minskar ju längre bort från missilen det är",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod": {
+      "v": 1,
+      "t": "Målprioritetsfaktor vid 0/halv/max vinkel",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod_Tip": {
+      "v": 1,
+      "t": "Missilen låser på målet med högst prioritet som den hittar",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod_Tip_2": {
+      "v": 2,
+      "t": "\nMålprioritet = SIGNAL_STRENGTH_AT_CURRENT_RANGE * ANGLE_MODIFIER",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod_Tip_3": {
+      "v": 2,
+      "t": "\nVinkeln påverkar bara prioriteten. Om signalstyrkan på avståndet > tröskelvärdet upptäcks målet i alla vinklar inom målsökarens synvinklar",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxHeatDecoyStrength": {
+      "v": 1,
+      "t": "Max signalstyrka för värmeskenmål",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxHeatDecoyStrength_Tip": {
+      "v": 2,
+      "t": "Värmesignatur om alla facklor är aktiva.\n800 motsvarar en enorm jetmotor som når sina maximala 800 C° eller ett fordon som visar 800m värmeupptäcktsavstånd i byggvyn.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxRadarSimStrength": {
+      "v": 1,
+      "t": "Max signalstyrka för radarsimulatorer",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxRadarSimStrength_Tip": {
+      "v": 2,
+      "t": "Radarsignatur om alla radarmålsimulatorer/bojar är aktiva.\n250 motsvarar ett fordon som visar 250m radarupptäcktsavstånd i byggvyn.\nSom jämförelse är det en 10x10m metallvägg i 90° vinkel.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSonarSimStrength": {
+      "v": 1,
+      "t": "Max signalstyrka för sonarsimulatorer",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSonarSimStrength_Tip": {
+      "v": 2,
+      "t": "Sonarsignatur om alla sonarmålsimulatorer/bojar är aktiva.\n500 motsvarar ett fordon som visar 500m sonarupptäcktsavstånd i byggvyn.\nSom jämförelse är det en 10x10m metallvägg i 90° vinkel.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeActive": {
+      "v": 1,
+      "t": "Aktivt upptäcktsavstånd",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeActive_Tip": {
+      "v": 1,
+      "t": "Missilen kan upptäckas på detta avstånd av aktiva sensorer (t.ex. sonar och radar)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDamCram": {
+      "v": 1,
+      "t": "Skada mot 1-2m CRAM-skott",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDamCram_Tip": {
+      "v": 1,
+      "t": "Skada mot CRAM-skott. Skadan är direkt proportionell mot skottets diameter",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDamCram_Format": {
+      "v": 1,
+      "t": "{0}-{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HealthWithArmorValue": {
+      "v": 2,
+      "t": "{0} ({1} pansar)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptAp": {
+      "v": 2,
+      "t": "Avfångningsmissilens pansarbrytning",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptAp_Tip": {
+      "v": 1,
+      "t": "Pansarbrytning för avfångningsspetsen",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteBaseError": {
+      "v": 1,
+      "t": "Max fel för fjärrstyrning",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteBaseError_Tip": {
+      "v": 1,
+      "t": "Missilen kan missa målet med upp till denna marginal",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxError": {
+      "v": 1,
+      "t": "Max fel för fjärrstyrning vid 0 GPP",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxError_Tip": {
+      "v": 1,
+      "t": "En missil med 0 GPP kan missa målet med upp till denna marginal",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteInterferenceFactor": {
+      "v": 1,
+      "t": "Felfaktor för ECM-störning",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteInterferenceFactor_Tip": {
+      "v": 1,
+      "t": "Extra fel från sensorstörare multipliceras med detta tal",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLockDistance": {
+      "v": 1,
+      "t": "Max avstånd för laserlåsning",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLockDistance_Tip": {
+      "v": 1,
+      "t": "Största avståndet mellan laserns ändpunkt och missilen för att låsning ska vara möjlig",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamSeenDistanceNoLimit": {
+      "v": 1,
+      "t": "Ingen gräns",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLength": {
+      "v": 1,
+      "t": "Strållängd för lasersändare",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLength_Tip": {
+      "v": 1,
+      "t": "Laserstrålen från sändarblocket når så här långt",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxStabilityError": {
+      "v": 1,
+      "t": "Max fel för fjärrstyrning vid 0% stabilitet",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxStabilityError_Tip": {
+      "v": 1,
+      "t": "Om fordonets stabilitet är 0% kan missilen missa målet med upp till denna marginal",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireFuel": {
+      "v": 1,
+      "t": "Brandbränsle",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireFuel_Tip": {
+      "v": 1,
+      "t": "Bränsle tillgängligt för den antända branden",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireIntensity": {
+      "v": 1,
+      "t": "Brandintensitet",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireIntensity_Tip": {
+      "v": 1,
+      "t": "Den antända brandens intensitet",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireOxidizer": {
+      "v": 1,
+      "t": "Brandoxidationsmedel",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireOxidizer_Tip": {
+      "v": 1,
+      "t": "Oxidationsmedel tillgängligt för den antända branden",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection": {
+      "v": 1,
+      "t": "Skenmålsavvisning, slumpas en gång per missil",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection_Tip": {
+      "v": 2,
+      "t": "Varje missil slumpar vid avfyrning en gång hur stor del av ett skenmåls signal den tror på, någonstans inom detta intervall, och behåller värdet under hela flygningen. Varje skenmål den möter räknas ned lika mycket, så vissa missiler i en salva luras och andra inte. Fler skenmål förbättrar inte oddsen mot en enskild missil. ",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection_Tip_2": {
+      "v": 1,
+      "t": "En signalprocessor flyttar hela intervallet nedåt. ",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection_Tip_3": {
+      "v": 1,
+      "t": "Oberoende av detta delar skenmål som flyger inom {0}m från varandra på en enda signal, så skenmål fungerar bäst utspridda.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxRadarSimStrength_Tip_Fade": {
+      "v": 2,
+      "t": "\nEn radarmålsimulator strålar bara så här mycket under sina första {0}s som aktiv. Därefter halveras signalen var {1}s. Radarbojar avtar inte.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSonarSimStrength_Tip_Fade": {
+      "v": 2,
+      "t": "\nEn sonarmålsimulator strålar bara så här mycket under sina första {0}s som aktiv. Därefter halveras signalen var {1}s. Sonarbojar avtar inte.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

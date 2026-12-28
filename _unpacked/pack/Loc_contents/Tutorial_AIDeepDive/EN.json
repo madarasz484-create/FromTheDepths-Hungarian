@@ -1,0 +1,629 @@
+{
+  "Items": {
+    "Info_DurationOfThisTutorial": {
+      "v": 1,
+      "t": "I've taken control of the camera for the duration of this tutorial.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_UnderstandTheseFundamentalsYoull": {
+      "v": 1,
+      "t": "In this tutorial we will learn about setting up an AI for a fighter plane from scratch. If you understand these fundamentals you'll have no problem using these skills to automate any vehicle type you like",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_DeepwaterGuardDusterHas": {
+      "v": 1,
+      "t": "A version of the Deepwater Guard Duster has been spawned. I've stripped out it's AI behaviours, AI maneouvres and PID controls. We're going to add them back in.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_AiMainframeInterfaceIs": {
+      "v": 1,
+      "t": "One easy way to access the AI mainframe interface is via the  <<AI Control>> interface. We can open this by pressing C. Press C now.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_AiMainframeInterfaceIs_Completed": {
+      "v": 1,
+      "t": "AI Control interface opened using C",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_InThisInterface": {
+      "v": 1,
+      "t": "In this interface we have a quick way of toggling between AI behaviours, or toggling weapons on and off, that kind of thing. We want to transition into the AI mainframe interface and we do that by clicking  the <<on Duster for AI(Husk)>> button.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_InThisInterface_Completed": {
+      "v": 1,
+      "t": "Main AI interface brought up",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_OpensUpIsCalledBehaviours": {
+      "v": 1,
+      "t": "The first tab that opens up is called <<Behaviours>>. It's here we add behaviours to the AI. A behaviour can be very complex but fundamentally all it does is tell the manoeuvre where to go, and what direction to face when it gets there. A position, and a direction.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_OneFreeBehaviourSlot": {
+      "v": 1,
+      "t": "Each mainframe gives one free behaviour slot. We have the ability to add up to 3 behaviours as we have two <<Additional Routine Cards>> placed into card slots on the the mainframe.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_LetsAddABehaviour": {
+      "v": 1,
+      "t": "Let's add a behaviour now. Click the Add behaviour button",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_LetsAddABehaviour_Completed": {
+      "v": 1,
+      "t": "We're in the add behaviour menu now.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_AerialBombingBehaviourIn": {
+      "v": 2,
+      "t": "Let's add the <<Attack run 1.0 (with flyover)>> behaviour in",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_AerialBombingBehaviourIn_Completed": {
+      "v": 2,
+      "t": "Attack run 1.0 (with flyover) added",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_ALoadOfSettings": {
+      "v": 1,
+      "t": "You'll notice that the <<Aerial UI editor>> has opened up with a load of settings you can chose from.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_LetsSetFlyoverHeight": {
+      "v": 1,
+      "t": "The key to success with AI is taking the time to adjust at each step. Let's set <<Flyover height to 50m>>. This will mean we always pass over at least 50m above the target.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_LetsSetFlyoverHeight_Completed": {
+      "v": 1,
+      "t": "Flyover height set",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_FlyHalfAKilometer": {
+      "v": 1,
+      "t": "Now set the <<Begin attack run when beyond>> to <<500m>>. That means we will disengage and fly half a kilometer away before we return for another pass. That'll give us time to reload our missiles and bomb.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_FlyHalfAKilometer_Completed": {
+      "v": 1,
+      "t": "Attack run distance set",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_LetsMoveOn": {
+      "v": 1,
+      "t": "That'll do for now. Let's move on to the adjustments tab.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_LetsMoveOn_Completed": {
+      "v": 1,
+      "t": "Adjustments tab opened...",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_EnsureASubmarineStaysUnderwater": {
+      "v": 1,
+      "t": "The importance of the adjustments tab cannot be overstated. It's here that the waypoints from the behaviour are adjusted before they reach the manoeuvre phase. If you want to ensure a submarine stays underwater, or a plane stays away from land, water and space then this is where you must do that.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_UnderSelectVehicleType": {
+      "v": 1,
+      "t": "First let's ensure that under <<Select vehicle type>> we put it to <<In Air>>. This is extremely important that we do this for planes, or they will try and course correct to avoid land and shipping, rather than flying over it.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_UnderSelectVehicleType_Completed": {
+      "v": 1,
+      "t": "Air type selected",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_MetersAboveLand": {
+      "v": 1,
+      "t": "Now let's set the altitude preferences. One of the most important things we need to do. The AI takes the position that the behaviour gives it and adjusts it to be no higher than maximum altitude X. Then we adjust that position be at least Y meters above land, then further adjusts the position to ensure it is at least Z meters above water.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_PlaneBelow400M": {
+      "v": 1,
+      "t": "Let's keep the plane <<below 400m>>... set maximum altitude to 400.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_PlaneBelow400M_Completed": {
+      "v": 1,
+      "t": "...less than 400m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_LetsNotFly50AboveLand": {
+      "v": 1,
+      "t": "Let's not fly less than <<50m above land>>... Set Min. altitude above land to 50",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_LetsNotFly50AboveLand_Completed": {
+      "v": 1,
+      "t": "...50m above land",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_LetsNotFly30AboveWater": {
+      "v": 1,
+      "t": "Let's not fly less than <<30m above water>>... Set Min. altitude above water to 30",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_LetsNotFly30AboveWater_Completed": {
+      "v": 1,
+      "t": "...30m above water",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_LetsMoveOn2": {
+      "v": 1,
+      "t": "Now let's move on to the manoeuvre tab",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_LetsMoveOn2_Completed": {
+      "v": 1,
+      "t": "...manoeuvre tab",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_YawLeft/RightPropulsionAxesOf": {
+      "v": 1,
+      "t": "On the manoeuvre tab we select the manoeuvre routine we want the vehicle to use. Each type of vehicle has a manoeuvre routine which is most appropriate for it. The manoeuvre routine takes the adjusted waypoint coming from the behaviour via the adjuster and tries to manoeuvre the vehicle to that waypoint by making calls to the forward/backward, strafe left/right, hover up/down, roll left/right, pitch up/down and yaw left/right propulsion axes of the vehicle. The jets/control surfaces/propellers etc can be set up to respond when these axes are stimulated by the AI (or by the player).",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_NoBehaviourRoutine": {
+      "v": 1,
+      "t": "You can have as many maneouvres as you like. A vehicle without a manoeuvre routine will not move at all. A vehicle with a manovure routine but no behaviour routine can be manually ordered around, but will never fight autonomously.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_AddAManoeuvreRoutine": {
+      "v": 2,
+      "t": "We will add a manoeuvre routine. Click the <<Add manoeuvre>> button.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_AddAManoeuvreRoutine_Completed": {
+      "v": 2,
+      "t": "Add manoeuvre interface opened",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_AirplaneMovementRoutineWritten": {
+      "v": 2,
+      "t": "Add the <<Airplane 1.0>> manoeuvre routine. There is also an Airplane 2.0 routine written by another developer but we will use <<Airplane 1.0>> for this example.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_AirplaneMovementRoutineWritten_Completed": {
+      "v": 3,
+      "t": "Airplane 1.0 manoeuvre added",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_InAutoMode": {
+      "v": 1,
+      "t": "The plane now springs into action. It's in AUTO mode which means it's executing it's behaviour. But because there are no enemies the behaviour is bypassed and it will just circle it's last waypoint, which is it's spawn point.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_LotsOfSettings": {
+      "v": 1,
+      "t": "Now we see the customisation for the manoeuvre routine... like the behaviour there are lots of settings we want to get right.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_ContinueABankingTurn": {
+      "v": 1,
+      "t": "As we are an agile plane with ailerons and a rudder we want to be able to do banking turns, but only when we need to turn by a large angle. Set <<Roll to turn if angle deviation is over>> to 30° to ensure that if we are more than 30° away from our desired heading we start (or continue) a banking turn.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_ContinueABankingTurn_Completed": {
+      "v": 1,
+      "t": "Roll to turn above 30°...",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_ClimbABitWhilst": {
+      "v": 1,
+      "t": "We don't want to ditch when we do a banking turn, so limit the maximum roll angle to 85°, which will mean we climb a bit whilst doing a turn.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_ClimbABitWhilst_Completed": {
+      "v": 1,
+      "t": "Never rolling more than 85°...",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_KeepingAHeavyVehicle": {
+      "v": 1,
+      "t": "Our plane is nimble and we want to be sure we are pointing directly at our target, so untoggle the <<use velocity instead of forward>> option. This option can be useful for keeping a heavy vehicle without natural lift on track, but you should only use it if you are sure it is helping.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_KeepingAHeavyVehicle_Completed": {
+      "v": 1,
+      "t": "Using forward only",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_OurPlaneIsIdling": {
+      "v": 1,
+      "t": "When our plane is idling before or after combat it will typically try to reach the last position it was ordered to, or the position it was spawned in at. When doing this, or when following manual waypoints, we don't want the plane to perform endless really tight spirals around these waypoints. Increase <<wander distance>> to 250m to allow the plane to spread it's wings a bit.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_OurPlaneIsIdling_Completed": {
+      "v": 1,
+      "t": "Wander distance 250m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_OrderCompleteDistance": {
+      "v": 1,
+      "t": "The order complete distance can be adjusted to 50m to stop the plane needing to directly hit the waypoints it's moving to. This isn't essential, but it will help a bit when following a long chain of manual waypoints.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_OrderCompleteDistance_Completed": {
+      "v": 1,
+      "t": "Order complete distance set to 50m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_PidTab": {
+      "v": 1,
+      "t": "Now we head to the PID tab. I'm going to re-arrange the UI for you a bit now.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_PidTab_Completed": {
+      "v": 1,
+      "t": "... PID tab",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_PlaneGoingBerserk": {
+      "v": 1,
+      "t": "The plane is going pretty berserk. It's struggling to control itself, constantly overcompensating and oscillating. The PID tab is where we fix this.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_SolutionIs": {
+      "v": 2,
+      "t": "The solution is to enable the use of PID control for roll, pitch and yaw.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_ProportionalIntegralDerivative": {
+      "v": 1,
+      "t": "A PID system stands for <<proportional>>, <<integral>> and <<derivative>>. These systems allow the plane to compensate not just for the current error in, for example, roll, but also the future error (derivative) and the accumulated past error (integral). We will not be using the integral term in this tutorial. It's never strictly essential to stable flight and often makes things worse.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_PlaneIsJerkingUp": {
+      "v": 1,
+      "t": "Now we are going to go into these PIDs and edit them to increase the stability. We will start with the pitch controller as the plane is jerking up and down.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_PlaneIsJerkingUp_Completed": {
+      "v": 1,
+      "t": "Pitch controller open",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_ADerivativeTimeOf1": {
+      "v": 1,
+      "t": "PIDs default to a gain of 0.1, an integral time so high that the integral is effectively ignored, and a derivative time of 1.5 seconds.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_StartingWithDerivative": {
+      "v": 1,
+      "t": "Starting with the derivative.. that means we predict what the pitch will be in 1.5 seconds and correct for that. If set correctly this will avoid us overshooting. If we over-do it, it will stop us reaching our target in a timely manner.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_PitchUp/DownControlAxis": {
+      "v": 1,
+      "t": "We can see from the graph that the blue line, which is the output sent to the pitch up/down control axis, is spiking between maximum and minimum very quickly. This isn't good. it's making us quite unstable and if we were using jets then we'd be wasting a lot of materials running them on full power. So the blue line is showing us that we have an issue.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_PerformABankingTurn": {
+      "v": 1,
+      "t": "The green line is showing error in pitch between the pitch the vehicle is at, and the pitch it wants to be at. We want the green line to always be zero. When it jumps away from zero that means the aircraft is demanding a different pitch, to control altitude or perform a banking turn. We need to tune the system so that the green line returns to zero as quickly as possible with the minimum of fuss.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_OurPitchingMotionVeryQuickly": {
+      "v": 1,
+      "t": "This little plane is so nimble that we can start or stop our pitching motion very quickly. That means we only need to correct for the predicted pitch a very short time in the future to avoid overshooting the desired pitch and oscillating. Let's set the derivative time to 0.1 seconds.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_OurPitchingMotionVeryQuickly_Completed": {
+      "v": 1,
+      "t": "pitch derivative time to 0.1s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_OutputHugelyReducing": {
+      "v": 1,
+      "t": "We should now see the blue line (the output) hugely reducing and the green line should stay at zero far better.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_PreviousAccumulatedErrors": {
+      "v": 1,
+      "t": "The integral term can usually be ignored. It corrects for previous accumulated errors, and as such might be good for helping to stabilize a plane that is unbalanced and constantly pulling up or down, or correcting the hovering altitude of a vehicle falling due to gravity.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_GainTermIsAMultiplier": {
+      "v": 1,
+      "t": "The gain term is a multiplier for the output. It's fine on 0.1 for this vehicle but for some other vehicles you might want to reduce it even further",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_CloseThisPID": {
+      "v": 1,
+      "t": "Let's close this PID UI down for now...",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_CloseThisPID_Completed": {
+      "v": 1,
+      "t": "Pitch PID UI closed",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_YawPidEditor": {
+      "v": 1,
+      "t": "Now open up the yaw PID editor",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_YawPidEditor_Completed": {
+      "v": 1,
+      "t": "Yaw controller open",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_TakesAVeryLongTime": {
+      "v": 1,
+      "t": "Once again we find that the derivative time is too high. When the AI wants to perform a significant yawing motion a large derivative time will dampen the response and increase the time it takes to turn. A vehicle can be ruined by having a derivative time that is too high. We can see that the derivative time is too high because every time the plane turns around the green line, which is the yaw error, builds jumps up and takes a very long time to go back to zero. Whilst this is happening we can see the output, which is the blue line, spiking high and low.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_GoalOfAPid": {
+      "v": 1,
+      "t": "What we want to see is the green line jump as the AI requests a new yaw angle, and then the blue output should jump to correct that error. The green line should move quickly to zero, possibly overshooting slightly, and then return to zero and stay there. That's the goal of a PID.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_On0Seconds": {
+      "v": 1,
+      "t": "Let's try it on 0 seconds just to see what happens.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_On0Seconds_Completed": {
+      "v": 1,
+      "t": "yaw derivative time to 0",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_BasicallyDisabledAll": {
+      "v": 1,
+      "t": "On zero seconds the derivative term is ignored and we see oscillations in the green line (which is the yaw error). Those oscillations will never go away as we have basically disabled all the useful functions of the PID.. so let's try another value.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_LetsTry03": {
+      "v": 1,
+      "t": "Let's try it on 0.3 seconds",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_LetsTry03_Completed": {
+      "v": 1,
+      "t": "yaw derivative time to 0.3",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_QuicklyBroughtUnderControl": {
+      "v": 1,
+      "t": "On 0.3 seconds the oscillation is quite quickly brought under control. We're happy with that. Spend a while inspecting the graphs as the plane does turns to check you are happy with how to interpret the graphs...",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_CloseThisYawPID": {
+      "v": 1,
+      "t": "When you are ready let's close this yaw PID UI down...",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_CloseThisYawPID_Completed": {
+      "v": 1,
+      "t": "Yaw PID UI closed",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_RollPidEditor": {
+      "v": 1,
+      "t": "Now open up the roll PID editor",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_RollPidEditor_Completed": {
+      "v": 1,
+      "t": "Roll controller open",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_ActualRollOfOurAircraft": {
+      "v": 1,
+      "t": "The roll PID is being used in a different way. We now see a red line representing the roll angle the AI we want to go to. The green line is now the actual roll of our aircraft. The goal is for the green line to follow the red line. With a derivative time of 1 second we can see that the green line is not very good at following the red line, and the output, in blue, is all over the place.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_DerivativeTime": {
+      "v": 1,
+      "t": "Set the derivative time to 0.1 seconds",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_DerivativeTime_Completed": {
+      "v": 1,
+      "t": "roll derivative time to 0.1s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_LetsMoveOn3": {
+      "v": 1,
+      "t": "The green line more much more closely follows the red request, and the blue output is nicely under control. Let's move on.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_CloseDownAll": {
+      "v": 1,
+      "t": "Now close down down all the UIs ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_CloseDownAll_Completed": {
+      "v": 1,
+      "t": "UIs closed",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_ActivatePathView": {
+      "v": 1,
+      "t": "In order to better understand what our AI is doing we can activate path view.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_AllowActivationOfPathView": {
+      "v": 1,
+      "t": "To show the mouse cursor and allow activation of <<Path View>> you should press <<{0}>>. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_AllowActivationOfPathView_Completed": {
+      "v": 1,
+      "t": "Well done! Pressing <<{0}>> has shown your mouse cursor and extra options.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_ActivatePathView": {
+      "v": 1,
+      "t": "Now activate path view",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Step_ActivatePathView_Completed": {
+      "v": 1,
+      "t": "Path view activated",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_PathViewActive": {
+      "v": 1,
+      "t": "With path view active we see the waypoint the plane is moving to, in purple, and we also see in green the exact point that the behaviour and adjuster has told the manoeuvre to go to",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_WatchOurPlaneInAction": {
+      "v": 1,
+      "t": "Now we're going to spawn in an enemy and watch our plane in action. It's missiles are configured to fire when it is at close range. It has a focus on forwards detection to help it aim those missiles. It also has a bomb that it launches up and over when it is within range. It might take a few passed to score a direct hit on our target, but the plane should control itself well.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_APlanePerfectlyControls": {
+      "v": 1,
+      "t": "Note that when a plane perfectly controls itself it becomes a bit of an easy target... you'll be made invincible!",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Snippet_Kill": {
+      "v": 1,
+      "t": "Kill the <<Vanguard>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Snippet_Kill_Completed": {
+      "v": 1,
+      "t": "Vanguard killed",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_EndOfTutorial": {
+      "v": 2,
+      "t": "We've reached the end of the tutorial now. I hope you've learned how the behaviour, the adjuster and the manoeuvre parts of the AI interact and learned that the PID controllers can be used to stabilise your vehicles.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_ManoeuvreRoutine": {
+      "v": 1,
+      "t": "I recommend you learn to configure every manoeuvre routine so that you can pick the best one for your vehicle. Then learn what each of the behaviour routines do and how to configure them.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_ThisIsAllTooComplex": {
+      "v": 1,
+      "t": "If this is all too complex for you you can always fall back on the simple plug and play AI cards which will get any vehicle going pretty easily.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_TheseWorkInBuildMode": {
+      "v": 1,
+      "t": "Note also that you can copy the settings from AI mainframe in a vehicle that has good AI and paste it into your own vehicle. CTRL+C and CTRL+V are the copy and paste keys, and these work in build mode.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_ThisTutorialIsComplete": {
+      "v": 1,
+      "t": "Well done, this tutorial is complete",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    },
+    "Info_AntiSurfacePlaneAlwaysHoldsBearing": {
+      "v": 1,
+      "t": "We are an anti-surface plane, with missiles and a large bomb, so we want to point directly at our target. Until it needs to bank, this manoeuvre always yaws to hold its bearing to the target, so there is nothing to set for that.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\LearningMaterial\\Tutorials\\AiDeepDive\\AiDeepDive.cs"
+    }
+  },
+  "Language": 1
+}

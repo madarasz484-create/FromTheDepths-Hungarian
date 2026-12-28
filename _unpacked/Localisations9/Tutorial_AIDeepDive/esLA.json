@@ -1,0 +1,629 @@
+{
+  "Items": {
+    "Info_DurationOfThisTutorial": {
+      "v": 1,
+      "t": "He tomado el control de la cámara mientras dure este tutorial.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_UnderstandTheseFundamentalsYoull": {
+      "v": 1,
+      "t": "En este tutorial aprenderemos a configurar desde cero la IA de un avión de caza. Si entiendes estos fundamentos, no tendrás problemas para usar estas habilidades y automatizar cualquier tipo de vehículo que quieras",
+      "s": 0,
+      "d": ""
+    },
+    "Info_DeepwaterGuardDusterHas": {
+      "v": 1,
+      "t": "Se ha generado una versión del Duster de Deepwater Guard. Le he quitado los comportamientos de IA, las maniobras de IA y los controles PID. Vamos a volver a añadirlos.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiMainframeInterfaceIs_Completed": {
+      "v": 1,
+      "t": "Interfaz de control de IA abierta con C",
+      "s": 0,
+      "d": ""
+    },
+    "Step_InThisInterface": {
+      "v": 1,
+      "t": "En esta interfaz tenemos una forma rápida de alternar entre comportamientos de IA, activar o desactivar armas y cosas así. Queremos pasar a la interfaz del mainframe de IA, y para ello hacemos clic en  el botón <<on Duster for AI(Husk)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_InThisInterface_Completed": {
+      "v": 1,
+      "t": "Interfaz principal de IA abierta",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OneFreeBehaviourSlot": {
+      "v": 1,
+      "t": "Cada mainframe da una ranura de comportamiento gratuita. Podemos añadir hasta 3 comportamientos porque tenemos dos <<Tarjetas de rutina adicional>> colocadas en ranuras para tarjeta del mainframe.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsAddABehaviour": {
+      "v": 1,
+      "t": "Añadamos ahora un comportamiento. Haz clic en el botón Añadir comportamiento",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsAddABehaviour_Completed": {
+      "v": 1,
+      "t": "Ya estamos en el menú de añadir comportamiento.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AerialBombingBehaviourIn": {
+      "v": 2,
+      "t": "Añadamos el comportamiento <<Pasada de ataque 1.0 (con sobrevuelo)>>",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AerialBombingBehaviourIn_Completed": {
+      "v": 2,
+      "t": "Pasada de ataque 1.0 (con sobrevuelo) añadida",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ALoadOfSettings": {
+      "v": 1,
+      "t": "Verás que se ha abierto el <<Editor de interfaz aérea>> con un montón de opciones entre las que elegir.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsSetFlyoverHeight": {
+      "v": 1,
+      "t": "La clave del éxito con la IA es tomarse el tiempo de ajustar cada paso. Ajustemos la <<Altura de sobrevuelo a 50m>>. Así siempre pasaremos al menos 50m por encima del objetivo.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsSetFlyoverHeight_Completed": {
+      "v": 1,
+      "t": "Altura de sobrevuelo ajustada",
+      "s": 0,
+      "d": ""
+    },
+    "Step_FlyHalfAKilometer": {
+      "v": 1,
+      "t": "Ahora ajusta <<Iniciar pasada de ataque a más de>> a <<500m>>. Eso significa que nos retiraremos y volaremos medio kilómetro antes de volver para otra pasada. Eso nos dará tiempo para recargar los misiles y la bomba.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_FlyHalfAKilometer_Completed": {
+      "v": 1,
+      "t": "Distancia de pasada de ataque ajustada",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn": {
+      "v": 1,
+      "t": "Con eso basta por ahora. Pasemos a la pestaña de ajustes.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn_Completed": {
+      "v": 1,
+      "t": "Pestaña de ajustes abierta...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_UnderSelectVehicleType": {
+      "v": 1,
+      "t": "Primero asegurémonos de que en <<Seleccionar tipo de vehículo>> ponemos <<En el aire>>. Es muy importante hacerlo en los aviones; si no, intentarán corregir el rumbo para evitar la tierra y los barcos en lugar de sobrevolarlos.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_UnderSelectVehicleType_Completed": {
+      "v": 1,
+      "t": "Tipo aéreo seleccionado",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneBelow400M": {
+      "v": 1,
+      "t": "Mantengamos el avión <<por debajo de 400m>>... ajusta la altitud máxima a 400.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneBelow400M_Completed": {
+      "v": 1,
+      "t": "...menos de 400m",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly50AboveLand": {
+      "v": 1,
+      "t": "No volemos a menos de <<50m sobre la tierra>>... Ajusta la altitud mín. sobre la tierra a 50",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly50AboveLand_Completed": {
+      "v": 1,
+      "t": "...50m sobre la tierra",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly30AboveWater": {
+      "v": 1,
+      "t": "No volemos a menos de <<30m sobre el agua>>... Ajusta la altitud mín. sobre el agua a 30",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly30AboveWater_Completed": {
+      "v": 1,
+      "t": "...30m sobre el agua",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn2": {
+      "v": 1,
+      "t": "Ahora pasemos a la pestaña de maniobra",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn2_Completed": {
+      "v": 1,
+      "t": "...pestaña de maniobra",
+      "s": 0,
+      "d": ""
+    },
+    "Info_NoBehaviourRoutine": {
+      "v": 1,
+      "t": "Puedes tener tantas maniobras como quieras. Un vehículo sin rutina de maniobra no se moverá en absoluto. Un vehículo con rutina de maniobra pero sin rutina de comportamiento puede recibir órdenes manuales, pero nunca combatirá de forma autónoma.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AddAManoeuvreRoutine": {
+      "v": 2,
+      "t": "Vamos a añadir una rutina de maniobra. Haz clic en el botón <<Añadir maniobra>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AddAManoeuvreRoutine_Completed": {
+      "v": 2,
+      "t": "Interfaz de añadir maniobra abierta",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AirplaneMovementRoutineWritten": {
+      "v": 2,
+      "t": "Añade la rutina de maniobra <<Avión 1.0>>. También hay una rutina Avión 2.0 escrita por otro desarrollador, pero usaremos <<Avión 1.0>> en este ejemplo.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AirplaneMovementRoutineWritten_Completed": {
+      "v": 3,
+      "t": "Maniobra Avión 1.0 añadida",
+      "s": 0,
+      "d": ""
+    },
+    "Info_LotsOfSettings": {
+      "v": 1,
+      "t": "Ahora vemos la personalización de la rutina de maniobra... como en el comportamiento, hay muchas opciones que queremos ajustar bien.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ContinueABankingTurn_Completed": {
+      "v": 1,
+      "t": "Alabear para girar por encima de 30°...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ClimbABitWhilst": {
+      "v": 1,
+      "t": "No queremos caer al agua al hacer un viraje inclinado, así que limita el ángulo máximo de alabeo a 85°, lo que hará que subamos un poco mientras giramos.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ClimbABitWhilst_Completed": {
+      "v": 1,
+      "t": "Sin alabear nunca más de 85°...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_KeepingAHeavyVehicle_Completed": {
+      "v": 1,
+      "t": "Usando solo el frente",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPlaneIsIdling_Completed": {
+      "v": 1,
+      "t": "Distancia de deambulación 250m",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OrderCompleteDistance_Completed": {
+      "v": 1,
+      "t": "Distancia de orden completada ajustada a 50m",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PidTab": {
+      "v": 1,
+      "t": "Ahora vamos a la pestaña PID. Voy a reorganizarte un poco la interfaz.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PidTab_Completed": {
+      "v": 1,
+      "t": "... pestaña PID",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PlaneGoingBerserk": {
+      "v": 1,
+      "t": "El avión se está volviendo loco. Le cuesta controlarse, sobrecompensa y oscila constantemente. La pestaña PID es donde lo arreglamos.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SolutionIs": {
+      "v": 2,
+      "t": "La solución es habilitar el control PID para el alabeo, el cabeceo y la guiñada.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneIsJerkingUp": {
+      "v": 1,
+      "t": "Ahora vamos a entrar en estos PID y editarlos para aumentar la estabilidad. Empezaremos con el controlador de cabeceo, ya que el avión da tirones arriba y abajo.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneIsJerkingUp_Completed": {
+      "v": 1,
+      "t": "Controlador de cabeceo abierto",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ADerivativeTimeOf1": {
+      "v": 1,
+      "t": "Por defecto, los PID tienen una ganancia de 0.1, un tiempo integral tan alto que la integral se ignora en la práctica y un tiempo derivativo de 1.5 segundos.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_StartingWithDerivative": {
+      "v": 1,
+      "t": "Empezando por el derivativo... eso significa que predecimos cuál será el cabeceo dentro de 1.5 segundos y corregimos en consecuencia. Bien ajustado, evitará que nos pasemos. Si nos excedemos, nos impedirá alcanzar el objetivo a tiempo.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPitchingMotionVeryQuickly_Completed": {
+      "v": 1,
+      "t": "tiempo derivativo de cabeceo a 0.1s",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OutputHugelyReducing": {
+      "v": 1,
+      "t": "Ahora deberíamos ver que la línea azul (la salida) se reduce muchísimo y que la línea verde se mantiene en cero mucho mejor.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GainTermIsAMultiplier": {
+      "v": 1,
+      "t": "El término de ganancia es un multiplicador de la salida. Con 0.1 va bien para este vehículo, pero en otros vehículos quizá quieras reducirlo aún más",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisPID": {
+      "v": 1,
+      "t": "Cerremos de momento esta interfaz PID...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisPID_Completed": {
+      "v": 1,
+      "t": "Interfaz PID de cabeceo cerrada",
+      "s": 0,
+      "d": ""
+    },
+    "Step_YawPidEditor": {
+      "v": 1,
+      "t": "Ahora abre el editor PID de guiñada",
+      "s": 0,
+      "d": ""
+    },
+    "Step_YawPidEditor_Completed": {
+      "v": 1,
+      "t": "Controlador de guiñada abierto",
+      "s": 0,
+      "d": ""
+    },
+    "Step_On0Seconds": {
+      "v": 1,
+      "t": "Probemos con 0 segundos solo para ver qué pasa.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_On0Seconds_Completed": {
+      "v": 1,
+      "t": "tiempo derivativo de guiñada a 0",
+      "s": 0,
+      "d": ""
+    },
+    "Info_BasicallyDisabledAll": {
+      "v": 1,
+      "t": "Con cero segundos se ignora el término derivativo y vemos oscilaciones en la línea verde (el error de guiñada). Esas oscilaciones nunca desaparecerán, ya que básicamente hemos deshabilitado todas las funciones útiles del PID... así que probemos otro valor.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsTry03": {
+      "v": 1,
+      "t": "Probemos con 0.3 segundos",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsTry03_Completed": {
+      "v": 1,
+      "t": "tiempo derivativo de guiñada a 0.3",
+      "s": 0,
+      "d": ""
+    },
+    "Info_QuicklyBroughtUnderControl": {
+      "v": 1,
+      "t": "Con 0.3 segundos la oscilación se controla bastante rápido. Estamos satisfechos. Dedica un rato a observar las gráficas mientras el avión gira para comprobar que sabes interpretarlas...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisYawPID": {
+      "v": 1,
+      "t": "Cuando estés listo, cerremos esta interfaz PID de guiñada...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisYawPID_Completed": {
+      "v": 1,
+      "t": "Interfaz PID de guiñada cerrada",
+      "s": 0,
+      "d": ""
+    },
+    "Step_RollPidEditor": {
+      "v": 1,
+      "t": "Ahora abre el editor PID de alabeo",
+      "s": 0,
+      "d": ""
+    },
+    "Step_RollPidEditor_Completed": {
+      "v": 1,
+      "t": "Controlador de alabeo abierto",
+      "s": 0,
+      "d": ""
+    },
+    "Step_DerivativeTime": {
+      "v": 1,
+      "t": "Ajusta el tiempo derivativo a 0.1 segundos",
+      "s": 0,
+      "d": ""
+    },
+    "Step_DerivativeTime_Completed": {
+      "v": 1,
+      "t": "tiempo derivativo de alabeo a 0.1s",
+      "s": 0,
+      "d": ""
+    },
+    "Info_LetsMoveOn3": {
+      "v": 1,
+      "t": "La línea verde sigue ahora mucho más de cerca la petición roja, y la salida azul está bien controlada. Sigamos.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseDownAll": {
+      "v": 1,
+      "t": "Ahora cierra todas las interfaces ",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseDownAll_Completed": {
+      "v": 1,
+      "t": "Interfaces cerradas",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ActivatePathView": {
+      "v": 1,
+      "t": "Para entender mejor lo que hace nuestra IA, podemos activar la vista de ruta.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ActivatePathView": {
+      "v": 1,
+      "t": "Ahora activa la vista de ruta",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ActivatePathView_Completed": {
+      "v": 1,
+      "t": "Vista de ruta activada",
+      "s": 0,
+      "d": ""
+    },
+    "Info_APlanePerfectlyControls": {
+      "v": 1,
+      "t": "Ten en cuenta que, cuando un avión se controla perfectamente, se convierte en un blanco bastante fácil... ¡te haremos invencible!",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_Kill": {
+      "v": 1,
+      "t": "Destruye el <<Vanguard>>",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_Kill_Completed": {
+      "v": 1,
+      "t": "Vanguard destruido",
+      "s": 0,
+      "d": ""
+    },
+    "Info_EndOfTutorial": {
+      "v": 2,
+      "t": "Hemos llegado al final del tutorial. Espero que hayas aprendido cómo interactúan el comportamiento, el ajustador y la maniobra de la IA, y que los controladores PID pueden usarse para estabilizar tus vehículos.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ManoeuvreRoutine": {
+      "v": 1,
+      "t": "Te recomiendo aprender a configurar todas las rutinas de maniobra para poder elegir la mejor para tu vehículo. Después, aprende qué hace cada rutina de comportamiento y cómo configurarla.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ThisIsAllTooComplex": {
+      "v": 1,
+      "t": "Si todo esto te resulta demasiado complejo, siempre puedes recurrir a las sencillas tarjetas de IA listas para usar, que pondrán en marcha cualquier vehículo con bastante facilidad.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ThisTutorialIsComplete": {
+      "v": 1,
+      "t": "Bien hecho, has completado este tutorial",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiMainframeInterfaceIs": {
+      "v": 1,
+      "t": "Una forma fácil de acceder a la interfaz del mainframe de IA es mediante la interfaz de  <<Control de IA>>. Podemos abrirla presionando C. Presiona C ahora.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OpensUpIsCalledBehaviours": {
+      "v": 1,
+      "t": "La primera pestaña que se abre se llama <<Comportamientos>>. Aquí añadimos comportamientos a la IA. Un comportamiento puede ser muy complejo, pero en el fondo lo único que hace es decirle a la maniobra adónde ir y hacia dónde mirar cuando llegue. Una posición y una dirección.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_EnsureASubmarineStaysUnderwater": {
+      "v": 1,
+      "t": "La importancia de la pestaña de ajustes no puede exagerarse. Aquí es donde se ajustan los puntos de ruta del comportamiento antes de llegar a la fase de maniobra. Si quieres que un submarino se mantenga bajo el agua, o que un avión se mantenga alejado de la tierra, del agua y del espacio, aquí es donde debes hacerlo.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MetersAboveLand": {
+      "v": 1,
+      "t": "Ahora ajustemos las preferencias de altitud, una de las cosas más importantes que debemos hacer. La IA toma la posición que le da el comportamiento y la ajusta para que no supere la altitud máxima X. Después ajustamos esa posición para que esté al menos Y metros sobre la tierra, y luego la ajusta de nuevo para asegurarse de que esté al menos Z metros sobre el agua.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_YawLeft/RightPropulsionAxesOf": {
+      "v": 1,
+      "t": "En la pestaña de maniobra seleccionamos la rutina de maniobra que queremos que use el vehículo. Cada tipo de vehículo tiene una rutina de maniobra más adecuada para él. La rutina de maniobra toma el punto de ruta ajustado que llega del comportamiento a través del ajustador e intenta llevar el vehículo hasta ese punto de ruta actuando sobre los ejes de propulsión del vehículo: adelante/atrás, lateral izquierda/derecha, vertical arriba/abajo, alabeo izquierda/derecha, cabeceo arriba/abajo y guiñada izquierda/derecha. Los reactores, las superficies de control, las hélices, etc. pueden configurarse para responder cuando la IA (o el jugador) estimula estos ejes.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_InAutoMode": {
+      "v": 1,
+      "t": "El avión entra en acción. Está en modo AUTO, lo que significa que ejecuta su comportamiento. Pero como no hay enemigos, el comportamiento se omite y simplemente volará en círculos alrededor de su último punto de ruta, que es su punto de aparición.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ContinueABankingTurn": {
+      "v": 1,
+      "t": "Como somos un avión ágil con alerones y timón, queremos poder hacer virajes inclinados, pero solo cuando necesitemos girar un ángulo grande. Ajusta <<Alabear para girar si la desviación del ángulo supera>> a 30° para que, si nos desviamos más de 30° del rumbo deseado, empecemos (o continuemos) un viraje inclinado.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_KeepingAHeavyVehicle": {
+      "v": 1,
+      "t": "Nuestro avión es ágil y queremos asegurarnos de apuntar directamente al objetivo, así que desactiva la opción <<usar la velocidad en lugar del frente>>. Esta opción puede ser útil para mantener en su trayectoria un vehículo pesado sin sustentación natural, pero solo deberías usarla si estás seguro de que ayuda.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPlaneIsIdling": {
+      "v": 1,
+      "t": "Cuando nuestro avión está en reposo antes o después del combate, normalmente intentará llegar a la última posición que se le ordenó o a la posición en la que se generó. Al hacerlo, o al seguir puntos de ruta manuales, no queremos que el avión haga espirales muy cerradas e interminables alrededor de esos puntos de ruta. Aumenta la <<distancia de deambulación>> a 250m para que el avión pueda desplegar un poco las alas.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OrderCompleteDistance": {
+      "v": 1,
+      "t": "La distancia de orden completada puede ajustarse a 50m para que el avión no tenga que pasar exactamente por los puntos de ruta hacia los que se mueve. No es imprescindible, pero ayudará un poco al seguir una larga cadena de puntos de ruta manuales.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ProportionalIntegralDerivative": {
+      "v": 1,
+      "t": "PID significa <<proporcional>>, <<integral>> y <<derivativo>>. Estos sistemas permiten al avión compensar no solo el error actual, por ejemplo en el alabeo, sino también el error futuro (derivativo) y el error pasado acumulado (integral). En este tutorial no usaremos el término integral. Nunca es estrictamente necesario para un vuelo estable y a menudo empeora las cosas.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PitchUp/DownControlAxis": {
+      "v": 1,
+      "t": "En la gráfica vemos que la línea azul, que es la salida enviada al eje de control de cabeceo arriba/abajo, salta entre el máximo y el mínimo muy rápido. Esto no es bueno: nos vuelve bastante inestables, y si usáramos reactores estaríamos desperdiciando muchos materiales haciéndolos funcionar a plena potencia. Así que la línea azul nos muestra que hay un problema.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PerformABankingTurn": {
+      "v": 1,
+      "t": "La línea verde muestra el error de cabeceo entre el cabeceo que tiene el vehículo y el que quiere tener. Queremos que la línea verde esté siempre en cero. Cuando se aleja de cero, significa que la aeronave pide otro cabeceo, para controlar la altitud o hacer un viraje inclinado. Tenemos que ajustar el sistema para que la línea verde vuelva a cero lo antes posible y con el mínimo alboroto.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPitchingMotionVeryQuickly": {
+      "v": 1,
+      "t": "Este avioncito es tan ágil que podemos iniciar o detener el cabeceo muy rápido. Eso significa que solo necesitamos corregir el cabeceo previsto muy poco tiempo hacia el futuro para no pasarnos del cabeceo deseado ni oscilar. Ajustemos el tiempo derivativo a 0.1 segundos.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PreviousAccumulatedErrors": {
+      "v": 1,
+      "t": "Normalmente el término integral puede ignorarse. Corrige los errores acumulados anteriores, por lo que puede ser útil para estabilizar un avión desequilibrado que tiende constantemente a subir o bajar, o para corregir la altitud de vuelo estacionario de un vehículo que cae por la gravedad.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TakesAVeryLongTime": {
+      "v": 1,
+      "t": "De nuevo vemos que el tiempo derivativo es demasiado alto. Cuando la IA quiere hacer un movimiento de guiñada importante, un tiempo derivativo grande amortigua la respuesta y aumenta el tiempo que tarda en girar. Un tiempo derivativo demasiado alto puede arruinar un vehículo. Sabemos que es demasiado alto porque cada vez que el avión da la vuelta, la línea verde, que es el error de guiñada, se dispara y tarda muchísimo en volver a cero. Mientras tanto vemos la salida, la línea azul, saltando arriba y abajo.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GoalOfAPid": {
+      "v": 1,
+      "t": "Lo que queremos ver es que la línea verde salte cuando la IA pide un nuevo ángulo de guiñada y que la salida azul salte para corregir ese error. La línea verde debería ir rápidamente a cero, quizá pasándose un poco, y luego volver a cero y quedarse ahí. Ese es el objetivo de un PID.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ActualRollOfOurAircraft": {
+      "v": 1,
+      "t": "El PID de alabeo se usa de otra manera. Ahora vemos una línea roja que representa el ángulo de alabeo al que la IA quiere ir. La línea verde es ahora el alabeo real de nuestra aeronave. El objetivo es que la línea verde siga a la roja. Con un tiempo derivativo de 1 segundo vemos que la línea verde no sigue muy bien a la roja y que la salida, en azul, va por todas partes.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AllowActivationOfPathView": {
+      "v": 1,
+      "t": "Para mostrar el cursor del mouse y poder activar la <<vista de ruta>>, presiona <<{0}>>. ",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AllowActivationOfPathView_Completed": {
+      "v": 1,
+      "t": "¡Bien hecho! Al presionar <<{0}>> se han mostrado el cursor del mouse y opciones adicionales.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PathViewActive": {
+      "v": 1,
+      "t": "Con la vista de ruta activa vemos en morado el punto de ruta hacia el que se mueve el avión, y en verde el punto exacto al que el comportamiento y el ajustador han indicado a la maniobra que vaya",
+      "s": 0,
+      "d": ""
+    },
+    "Info_WatchOurPlaneInAction": {
+      "v": 1,
+      "t": "Ahora vamos a generar un enemigo y ver nuestro avión en acción. Sus misiles están configurados para dispararse a corta distancia. Prioriza la detección frontal para ayudarle a apuntar esos misiles. También tiene una bomba que lanza hacia arriba y por encima cuando está dentro del alcance. Puede que necesite varias pasadas para lograr un impacto directo en el objetivo, pero el avión debería controlarse bien.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TheseWorkInBuildMode": {
+      "v": 1,
+      "t": "Ten en cuenta también que puedes copiar la configuración del mainframe de IA de un vehículo con buena IA y pegarla en tu propio vehículo. CTRL+C y CTRL+V son las teclas de copiar y pegar, y funcionan en el modo construcción.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_AntiSurfacePlaneAlwaysHoldsBearing": {
+      "v": 1,
+      "t": "Somos un avión antisuperficie, con misiles y una bomba grande, así que queremos apuntar directamente al objetivo. Hasta que necesita inclinarse, esta maniobra siempre hace guiñada para mantener el rumbo hacia el objetivo, así que no hay nada que ajustar para eso.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

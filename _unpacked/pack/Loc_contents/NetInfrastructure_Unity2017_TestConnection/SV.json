@@ -1,0 +1,113 @@
+{
+  "Items": {
+    "Test_Generic_Status": {
+      "v": 1,
+      "t": "testar nätverksanslutningens förmåga.",
+      "s": 0,
+      "d": ""
+    },
+    "Test_Generic_Message": {
+      "v": 1,
+      "t": "test pågår",
+      "s": 0,
+      "d": ""
+    },
+    "Test_ProblemDeterminingNatCapabilities": {
+      "v": 1,
+      "t": "problem att avgöra NAT-förmåga",
+      "s": 0,
+      "d": ""
+    },
+    "Test_UndeterminedNatCapabilities": {
+      "v": 1,
+      "t": "NAT-förmågan är inte fastställd - vänta.",
+      "s": 0,
+      "d": ""
+    },
+    "Test_DirectlyConnectablePublicIpAddress": {
+      "v": 1,
+      "t": "direkt anslutningsbar offentlig IP-adress.",
+      "s": 0,
+      "d": ""
+    },
+    "Test_RunningAServerIsImpossible": {
+      "v": 1,
+      "t": "offentlig IP-adress som inte går att ansluta till (port {0} blockerad), det går inte att köra en server.",
+      "s": 0,
+      "d": ""
+    },
+    "Test_BlockedPublicIp": {
+      "v": 1,
+      "t": "testar om blockerad offentlig IP kan kringgås",
+      "s": 0,
+      "d": ""
+    },
+    "Test_PublicIpAddress": {
+      "v": 1,
+      "t": "offentlig IP-adress men servern är inte initierad, den måste startas för att kontrollera åtkomst. Starta om anslutningstestet när du är redo.",
+      "s": 0,
+      "d": ""
+    },
+    "Test_AllTypesOfNatServers": {
+      "v": 1,
+      "t": "begränsad förmåga till NAT punch-through. Kan inte ansluta till alla typer av NAT-servrar. Att köra en server avråds eftersom inte alla kan ansluta.",
+      "s": 0,
+      "d": ""
+    },
+    "Test_EnablingNatPunchthroughFunctionality": {
+      "v": 1,
+      "t": "klarar NAT punch-through. Kan ansluta till alla servrar och ta emot anslutningar från alla klienter. Aktiverar NAT punch-through.",
+      "s": 0,
+      "d": ""
+    },
+    "Test_ErrorInTestRoutine": {
+      "v": 1,
+      "t": "fel i testrutinen, fick {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Test_StartingAServerPunchthroughEnabled": {
+      "v": 1,
+      "t": "När en server startas bör (och kommer) NAT punch-through att aktiveras",
+      "s": 0,
+      "d": ""
+    },
+    "Test_StartingAServerPunchthroughDisabled": {
+      "v": 1,
+      "t": "När en server startas bör NAT punch-through aktiveras (men kommer inte att göras). Kontakta utvecklarna.",
+      "s": 0,
+      "d": ""
+    },
+    "Test_NatPunchthroughNotNeededApplied": {
+      "v": 1,
+      "t": "NAT punch-through behövs inte men kommer automatiskt och felaktigt att tillämpas. Kontakta utvecklarna.",
+      "s": 0,
+      "d": ""
+    },
+    "Test_NatPunchthroughNotNeeded": {
+      "v": 1,
+      "t": "NAT punch-through behövs inte och kommer inte att användas.",
+      "s": 0,
+      "d": ""
+    },
+    "Test_NatPunchthroughNeededUsed": {
+      "v": 1,
+      "t": "Kunde inte avgöra om NAT punch-through behövs - kommer att användas.",
+      "s": 0,
+      "d": ""
+    },
+    "Test_NatPunchthroughNeededNotUsed": {
+      "v": 1,
+      "t": "Kunde inte avgöra om NAT punch-through behövs - kommer inte att användas.",
+      "s": 0,
+      "d": ""
+    },
+    "Test_DoneTesting": {
+      "v": 1,
+      "t": "testningen klar",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

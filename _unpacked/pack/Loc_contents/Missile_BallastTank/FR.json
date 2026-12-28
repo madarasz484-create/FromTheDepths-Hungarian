@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "Param_FinalBuoyancy_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy_Desc": {
+      "v": 1,
+      "t": "La force finale de flottabilité de la torpille, relative à la gravité. -0.5 : moitié de la force gravitationnelle, 0 : neutre, 0.5 : moitié de la force gravitationnelle appliquée vers le haut. Un missile sans ballast est à 0.1",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth": {
+      "v": 1,
+      "t": "Profondeur de flottaison (0 pour ignorer)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FinalBuoyancy": {
+      "v": 1,
+      "t": "Flottabilité finale",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FloatDepth_Desc": {
+      "v": 1,
+      "t": "Le ballast ajustera la flottabilité pour garder le missile à cette profondeur (outrepasse les changements de flottabilité)",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Le ballast a deux paramètres : Profondeur et Flottabilité. La Profondeur va de 0 à 500 et modifie la profondeur à laquelle le missile flottera. La Flottabilité modifie la flottabilité du missile, afin de le faire flotter vers la surface (valeur positive), rester à la même profondeur (0) ou couler (valeur négative). Laisser les deux paramètres à 0 résultera en un missile à flottabilité neutre, utile pour faire des torpilles ",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 2,
+      "t": "Ballast",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

@@ -1,0 +1,257 @@
+{
+  "Items": {
+    "Attribute_Playback": {
+      "v": 1,
+      "t": "Reproducción",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Playback_tip": {
+      "v": 1,
+      "t": "Reproduce un clip de sonido cuando la primera entrada es mayor que 0. La segunda entrada sirve para ajustar el volumen y la tercera para ajustar el tono.",
+      "s": 0,
+      "d": ""
+    },
+    "Input": {
+      "v": 1,
+      "t": "Cualquier entrada mayor que cero reproduce un archivo de sonido.",
+      "s": 0,
+      "d": ""
+    },
+    "VolumeInput": {
+      "v": 1,
+      "t": "La distancia audible se multiplica por este valor",
+      "s": 0,
+      "d": ""
+    },
+    "PitchInput": {
+      "v": 1,
+      "t": "El tono se multiplica por este valor",
+      "s": 0,
+      "d": ""
+    },
+    "Output": {
+      "v": 1,
+      "t": "Se transmite la entrada 1",
+      "s": 0,
+      "d": ""
+    },
+    "OutputVolume": {
+      "v": 1,
+      "t": "Se transmite la entrada de volumen",
+      "s": 0,
+      "d": ""
+    },
+    "OutputPitch": {
+      "v": 1,
+      "t": "Se transmite la entrada de tono",
+      "s": 0,
+      "d": ""
+    },
+    "OutputLink": {
+      "v": 1,
+      "t": "La entrada, devuelta tal cual",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Delay": {
+      "v": 1,
+      "t": "Retardo {0}->{1}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Delay_tip": {
+      "v": 1,
+      "t": "Valores mín. y máx. del retardo de reproducción",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AudibleDistance": {
+      "v": 1,
+      "t": "Distancia audible {0}->{1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AudibleDistance_tip": {
+      "v": 1,
+      "t": "La distancia a la que se oye el sonido",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pitch": {
+      "v": 1,
+      "t": "Tono {0}->{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pitch_tip": {
+      "v": 1,
+      "t": "El multiplicador de tono del sonido",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoCharacter_Tip": {
+      "v": 1,
+      "t": "No hace referencia al archivo de sonido de un personaje, lo que permite usar cualquier clip de audio (si conoces su #hashtag)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoCharacter": {
+      "v": 1,
+      "t": "Sin personaje",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Locked_Tip": {
+      "v": 1,
+      "t": "{0} (desbloqueado con el DLC {1})",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Locked": {
+      "v": 2,
+      "t": "[BLOQUEADO, DLC {1}] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_MultipleSoundFiles": {
+      "v": 1,
+      "t": "Nombre del clip (puede tener varios archivos de sonido asociados)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Test": {
+      "v": 1,
+      "t": "Probar",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Test_Tip": {
+      "v": 1,
+      "t": "Probar el sonido",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Red": {
+      "v": 2,
+      "t": "Número. Booleano. Entero. Rojo para un color. x O el vector3 entero para un vector3. Cabeceo para un cuaternión. x O el vector3 entero (solo se usan x,y) para Vector2.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Green": {
+      "v": 2,
+      "t": "Verde para un color. Y para un vector3. Guiñada para un cuaternión. Y para vector2.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Blue": {
+      "v": 1,
+      "t": "Azul para un color. Z para un vector3. Alabeo para un cuaternión.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Alpha": {
+      "v": 1,
+      "t": "Alfa para un color.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_InputIsNonzero": {
+      "v": 1,
+      "t": "<color=orange>Pulso activador</color>. Déjalo sin conectar para ignorarlo. Si está conectado, no ocurrirá nada hasta que la entrada sea distinta de cero",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Output": {
+      "v": 1,
+      "t": "Las entradas se transmiten a la salida asociada",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Establece datos del bloque. Usa una entrada para booleanos, decimales y enteros. Usa hasta 3 entradas para vectores y cuaterniones y hasta 4 entradas para colores.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PickABlock": {
+      "v": 1,
+      "t": "[elige un bloque]",
+      "s": 0,
+      "d": ""
+    },
+    "String_PickAProperty": {
+      "v": 1,
+      "t": "[elige una propiedad]",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoEffect": {
+      "v": 1,
+      "t": "[sin efecto]",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoBlocks": {
+      "v": 1,
+      "t": "[sin bloques]",
+      "s": 0,
+      "d": ""
+    },
+    "Error_CannotWriteGUID": {
+      "v": 1,
+      "t": "No se puede escribir en GUID",
+      "s": 0,
+      "d": ""
+    },
+    "String_UnnamedVariable": {
+      "v": 1,
+      "t": "[variable sin nombre]",
+      "s": 0,
+      "d": ""
+    },
+    "String_Slider": {
+      "v": 1,
+      "t": " [{0} a {1}]",
+      "s": 0,
+      "d": ""
+    },
+    "String_Locked": {
+      "v": 1,
+      "t": "[BLOQUEADO] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Locked2": {
+      "v": 1,
+      "t": "[BLOQUEADO] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Input_BlockNameFilter": {
+      "v": 1,
+      "t": "Filtro de nombre de bloque",
+      "s": 0,
+      "d": ""
+    },
+    "Input_BlockNameFilter_Tip": {
+      "v": 1,
+      "t": "Si el texto del filtro aparece en el nombre de un bloque, el bloque se seleccionará",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Doppler": {
+      "v": 1,
+      "t": "Doppler {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Doppler_tip": {
+      "v": 1,
+      "t": "La intensidad del efecto Doppler del sonido",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

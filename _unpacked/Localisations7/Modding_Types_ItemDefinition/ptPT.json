@@ -1,0 +1,737 @@
+{
+  "Items": {
+    "Display_Identifier": {
+      "v": 1,
+      "t": "Identificador",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Identifier_Tip": {
+      "v": 1,
+      "t": "O identificador único deste bloco",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Material": {
+      "v": 1,
+      "t": "Material a usar",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Material_Tip": {
+      "v": 1,
+      "t": "Cole o ID do material.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mesh": {
+      "v": 1,
+      "t": "Malha a usar",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mesh_Tip": {
+      "v": 1,
+      "t": "Cole o ID da malha.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaterialCost": {
+      "v": 1,
+      "t": "Custo de materiais",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaterialCost_Tip": {
+      "v": 1,
+      "t": "O custo de materiais deste item",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingBlockPlacingSurfaces": {
+      "v": 1,
+      "t": "Alterar superfícies de posicionamento do bloco",
+      "s": 0,
+      "d": ""
+    },
+    "GUI_AnotherBlockInIn": {
+      "v": 2,
+      "t": "{0} superfícies podem se conectar a outros blocos",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Weight": {
+      "v": 1,
+      "t": "Peso",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Weight_Tip": {
+      "v": 1,
+      "t": "O peso do bloco.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Health": {
+      "v": 1,
+      "t": "Vida",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Health_Tip": {
+      "v": 1,
+      "t": "A vida do bloco.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ArmourClass": {
+      "v": 1,
+      "t": "Classe de blindagem",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ArmourClass_Tip": {
+      "v": 1,
+      "t": "A classe de blindagem do bloco.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CalcRadar": {
+      "v": 1,
+      "t": "Calcular radar pela malha",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ExtendedOptions": {
+      "v": 1,
+      "t": "Opções estendidas",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WaterTight": {
+      "v": 1,
+      "t": "Estanque",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockPathfinding": {
+      "v": 1,
+      "t": "Bloquear cálculo de rota",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewMesh": {
+      "v": 1,
+      "t": "Ver malha ao posicionar",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PointForward": {
+      "v": 1,
+      "t": "Sempre apontar para a frente",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnSkyFortress": {
+      "v": 1,
+      "t": "Posicionável em fortaleza aérea",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnSkyFortress_Tip": {
+      "v": 1,
+      "t": "Permitir ou proibir o posicionamento numa fortaleza.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnStructure": {
+      "v": 1,
+      "t": "Posicionável em estrutura",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnStructure_Tip": {
+      "v": 1,
+      "t": "Permitir ou proibir o posicionamento numa estrutura.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnVehicle": {
+      "v": 1,
+      "t": "Posicionável em veículo",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnVehicle_Tip": {
+      "v": 1,
+      "t": "Permitir ou proibir o posicionamento num veículo.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AutomaticallyGenerate": {
+      "v": 1,
+      "t": "Gerar um colisor automaticamente",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StructuralComponent": {
+      "v": 1,
+      "t": "Componente estrutural?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ListInEntireBlockCatalogue": {
+      "v": 1,
+      "t": "Listar estes no EntireBlockCatalogue?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_CustomizableName": {
+      "v": 2,
+      "t": "Obter um ID único?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LowerLevelOfDetail": {
+      "v": 1,
+      "t": "Renderizar com nível de detalhe menor quando disponível.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ImportantComponentView": {
+      "v": 1,
+      "t": "Mostrar na 'visão de componentes importantes'",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VisibleBandTransmission": {
+      "v": 1,
+      "t": "Permite transmissão na banda visível",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IrBandTransmission": {
+      "v": 1,
+      "t": "Permite transmissão na banda IV",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RadarBandTransmission": {
+      "v": 1,
+      "t": "Permite transmissão na banda de radar",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SonarBandTransmission": {
+      "v": 1,
+      "t": "Permite transmissão na banda de sonar",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpSusceptability": {
+      "v": 1,
+      "t": "Suscetibilidade a EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpDamageFactor": {
+      "v": 1,
+      "t": "Fator de dano EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpResistivity": {
+      "v": 1,
+      "t": "Resistividade a EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Option_HeatDamage": {
+      "v": 1,
+      "t": "Dano HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DragOptions": {
+      "v": 1,
+      "t": "Opções de resistência ao avanço",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HorizontalMirrorReplacement": {
+      "v": 1,
+      "t": "Substituto no espelho horizontal",
+      "s": 0,
+      "d": ""
+    },
+    "Display_VerticalMirrorReplacement": {
+      "v": 1,
+      "t": "Substituto no espelho vertical",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BlockGroupOptions": {
+      "v": 1,
+      "t": "Opções de código e de grupo de blocos",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show": {
+      "v": 1,
+      "t": "Mostrar estes valores",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ItemSizeInformation": {
+      "v": 1,
+      "t": "Informações de tamanho do item",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ItemSizeInformation_Tip": {
+      "v": 1,
+      "t": "Mostrar o tamanho do item",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PreviewThisItem": {
+      "v": 1,
+      "t": "Pré-visualizar este item",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PreviewThisItem_Tip": {
+      "v": 1,
+      "t": "Cria e renderiza este item",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LowLevelOfDetailColor": {
+      "v": 1,
+      "t": "Cor de baixo nível de detalhe (LOD)",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_HighlightColor": {
+      "v": 1,
+      "t": "Cor de destaque",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GeometricPresetSelection": {
+      "v": 1,
+      "t": "Seleção de predefinição geométrica",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AssignPresets": {
+      "v": 1,
+      "t": "Atribuir predefinições para a geometria do bloco: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MaterialCost": {
+      "v": 1,
+      "t": "Custo de materiais: <b>{0}</b>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Health": {
+      "v": 1,
+      "t": "<i>Vida: </i><b>{0}</b><i> | Blindagem: </i><b>{1}</b> | <i>Peso: </i><b>{2}</b> | {3}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ThisComponentIsStructurallySound": {
+      "v": 3,
+      "t": "Estruturalmente sólido, adiciona blindagem a outros blocos estruturais",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FullyLoaded": {
+      "v": 1,
+      "t": "Vem totalmente carregado, custo do conteúdo: <b>{0}</b> materiais",
+      "s": 0,
+      "d": ""
+    },
+    "String_RelativeBuoyancyOf": {
+      "v": 2,
+      "t": "Flutuabilidade relativa: {2}{0} (espaço vazio tem +{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StructuralBonus": {
+      "v": 2,
+      "t": "Aumento máx. de blindagem estrutural:",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StructuralBonusValue": {
+      "v": 1,
+      "t": "+{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BeamHealthBonus": {
+      "v": 1,
+      "t": "Vida extra por {0}m de comprimento:",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Exhaust": {
+      "v": 1,
+      "t": "Deixa passar os gases de escape",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingSupportSurfaces": {
+      "v": 1,
+      "t": "Alterar superfícies de suporte",
+      "s": 0,
+      "d": ""
+    },
+    "GUI_SupportOtherBlocks": {
+      "v": 1,
+      "t": "{0} superfícies podem suportar outros blocos",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ActiveBlock": {
+      "v": 1,
+      "t": "Vínculo do bloco ativo",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableInPrefab": {
+      "v": 1,
+      "t": "Utilizável em pré-fabricados?",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Flammability": {
+      "v": 1,
+      "t": "Inflamabilidade",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FireResistance": {
+      "v": 1,
+      "t": "Resistência ao fogo",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StoppingPower": {
+      "v": 1,
+      "t": "Poder de parada",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StoppingPower": {
+      "v": 1,
+      "t": "<i>Poder de parada: </i><b>{0}</b><i>",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ArmourForHeatAndHesh": {
+      "v": 1,
+      "t": "Blindagem para HEAT e HESH?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MirrorSymmetry": {
+      "v": 1,
+      "t": "Simetria de espelho: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingBlockPlacingSurfaces_Tip": {
+      "v": 1,
+      "t": "As superfícies pelas quais este bloco pode conectar-se aos outros blocos do veículo para ser posicionado",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CalcRadar_Tip": {
+      "v": 1,
+      "t": "Calcular o retorno médio de radar a partir da malha",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ExtendedOptions_Tip": {
+      "v": 1,
+      "t": "Prima o botão de alternar abaixo para permitir a edição das opções estendidas",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewExtraSettings": {
+      "v": 1,
+      "t": "Ver definições extras",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewExtraSettings_Tip": {
+      "v": 1,
+      "t": "Alternar a visualização das opções extras",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WaterTight_Tip": {
+      "v": 1,
+      "t": "Blocos estanques criam espaços vedados nos quais as bombas de ar podem funcionar.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockPathfinding_Tip": {
+      "v": 1,
+      "t": "Atualmente todos os blocos, exceto portas, bloqueiam o cálculo de rota. NPCs e robôs de reparação podem calcular rotas e passar por portas.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewMesh_Tip": {
+      "v": 1,
+      "t": "Ver a malha do bloco, e não um cubo, ao posicionar o bloco.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PointForward_Tip": {
+      "v": 1,
+      "t": "Sempre apontar o bloco para a frente do veículo.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AutomaticallyGenerate_Tip": {
+      "v": 1,
+      "t": "O jogo gera colisores que cobrem todos os blocos em que esta opção estiver marcada.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StructuralComponent_Tip": {
+      "v": 1,
+      "t": "Componentes estruturais aumentam a classe de blindagem quando empilhados.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ListInEntireBlockCatalogue_Tip": {
+      "v": 1,
+      "t": "Se marcar esta caixa, MainConstruct.iBlockTypeStorage.EntireBlockCatalogue e GetConstructableOrSubConstructable().iBlockTypeStorageSpecific.EntireBlockCatalogue manterão um registo de todos os blocos deste tipo que forem posicionados",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_CustomizableName_Tip": {
+      "v": 2,
+      "t": "Faz o bloco obter um ID inteiro único para colocar na sua propriedade IdSet.Id.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LowerLevelOfDetail_Tip": {
+      "v": 1,
+      "t": "Desative isto para canos e outras coisas que NÃO fazem parte do processo normal de renderização",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ImportantComponentView_Tip": {
+      "v": 1,
+      "t": "O modo de construção tem uma opção para mostrar apenas 'componentes importantes'. Ative isto para mostrar nesse modo.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VisibleBandTransmission_Tip": {
+      "v": 1,
+      "t": "Se verdadeiro, não obstruirá a visão dos sensores de banda visível.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IrBandTransmission_Tip": {
+      "v": 1,
+      "t": "Se verdadeiro, não obstruirá a visão dos sensores de banda infravermelha.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RadarBandTransmission_Tip": {
+      "v": 1,
+      "t": "Se verdadeiro, não obstruirá a visão dos sensores de banda de radar.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SonarBandTransmission_Tip": {
+      "v": 1,
+      "t": "Se verdadeiro, não obstruirá a visão dos sensores de banda de sonar.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpSusceptability_Tip": {
+      "v": 1,
+      "t": "A suscetibilidade a EMP determina quanto do ataque EMP pode danificar este bloco.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpDamageFactor_Tip": {
+      "v": 1,
+      "t": "O fator de dano EMP permite criar um bloco protetor definindo suscetibilidade alta e fator de dano baixo. O bloco absorverá o EMP, mas sofrerá pouco dano..",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpResistivity_Tip": {
+      "v": 1,
+      "t": "A resistividade a EMP drena o potencial do EMP à medida que ele atravessa o bloco. O bloco não sofre dano com isso. A madeira tem alta resistividade.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_HeatDamage_Tip": {
+      "v": 1,
+      "t": "O dano sofrido quando um jato HEAT atravessa o bloco.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DefaultDragModifiersHelperTool": {
+      "v": 1,
+      "t": "Ferramenta auxiliar de modificadores de resistência predefinidos",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DefaultDragModifiersHelperTool_Tip": {
+      "v": 1,
+      "t": "Aplique a resistência ao avanço predefinida para geometrias comuns usando a ferramenta abaixo",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DragOptions_Tip": {
+      "v": 1,
+      "t": "Prima o botão de alternar abaixo para permitir a edição das opções de resistência ao avanço",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewDragSettings": {
+      "v": 1,
+      "t": "Ver definições de resistência ao avanço",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewDragSettings_Tip": {
+      "v": 1,
+      "t": "Alternar a visualização das opções de resistência ao avanço",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HorizontalMirrorReplacement_Tip": {
+      "v": 1,
+      "t": "Cole aqui o GUID de outro item e, quando este item for espelhado, aquele item será posicionado",
+      "s": 0,
+      "d": ""
+    },
+    "Display_VerticalMirrorReplacement_Tip": {
+      "v": 1,
+      "t": "Cole aqui o GUID de outro item e, quando este item for espelhado, aquele item será posicionado",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BlockGroupOptions_Tip": {
+      "v": 1,
+      "t": "Mostrar variáveis ajustáveis e itens relacionados a grupos de blocos",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show_Tip": {
+      "v": 1,
+      "t": "Mostrar as opções de código e de grupo de blocos",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show_Tip2": {
+      "v": 1,
+      "t": "Mostrar as opções de edição do tamanho do item",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LowLevelOfDetailColor_Tip": {
+      "v": 1,
+      "t": "Escolha a cor base para a renderização em baixo nível de detalhe",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GeometricPresetSelection_Tip": {
+      "v": 1,
+      "t": "Use as opções a seguir para definir uma forma predefinida",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AssignPresets_Tip": {
+      "v": 1,
+      "t": "Define a malha, o tamanho do item, o fator de volume e a resistência ao avanço de acordo com um tamanho predefinido. Não define custos nem massas.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Exhaust_Tip": {
+      "v": 1,
+      "t": "Se verdadeiro, não bloqueará escapes.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingSupportSurfaces_Tip": {
+      "v": 1,
+      "t": "Superfícies de suporte permitem a fixação ignorando as restrições do bloco fixado.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ActiveBlock_Tip": {
+      "v": 1,
+      "t": "Cole o identificador do bloco ativo para que a subconstrução saiba qual bloco fazer surgir.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableInPrefab_Tip": {
+      "v": 1,
+      "t": "Desative para proibir guardar este bloco num pré-fabricado ou posicioná-lo a partir de pré-fabricados antigos. Usado para tornar blocos antigos obsoletos.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Flammability_Tip": {
+      "v": 1,
+      "t": "Ao queimar, o material adiciona esta quantidade de combustível ao fogo que o atinge para cada ponto de dano sofrido",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FireResistance_Tip": {
+      "v": 1,
+      "t": "Materiais muito resistentes sofrem dano reduzido (ou nenhum) de incêndios de baixa intensidade.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StoppingPower_Tip": {
+      "v": 1,
+      "t": "A quantidade de dano que um bloco pode sofrer de um único impacto antes de deixar o projétil passar. (usa o valor da vida se negativo)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LimitedStoppingPowerWarning": {
+      "v": 2,
+      "t": "Ataques perfurantes que excedem o poder de parada deste bloco danificam o bloco e atravessam-no.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PoleAirgapWarning": {
+      "v": 1,
+      "t": "Por causa do formato redondo, os postes não oferecem espaço de ar suficiente para acionar HEAT/HESH perto das áreas conectadas a outros blocos",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ArmourForHeatAndHesh": {
+      "v": 1,
+      "t": "HEAT e HESH atravessam este bloco como atravessam a blindagem.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ArmourForHeatAndHesh_Tip": {
+      "v": 1,
+      "t": "HEAT e HESH atravessam este bloco como atravessam a blindagem, em vez de se esgotarem nele. Use em blocos grandes com muita vida. Componentes estruturais já são blindagem para HEAT e HESH.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MirrorSymmetry_Tip": {
+      "v": 1,
+      "t": "A direção em que este bloco fica igual num espelho. O espelho de construção gira a cópia para que a diferença não apareça. Prima para mudar. Usado apenas quando não há substituição de espelho.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

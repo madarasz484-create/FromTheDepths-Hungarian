@@ -1,0 +1,191 @@
+{
+  "Items": {
+    "Error_SetOne": {
+      "v": 1,
+      "t": "A partial victory condition has no group condition set. You'll need to set one.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_VictoryConditionCaptureForce": {
+      "v": 1,
+      "t": "A victory condition is set to CAPTURE FORCE but there is no force. You'll need to select a force.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_VictoryConditionForceHealthBelow": {
+      "v": 1,
+      "t": "A victory condition is set to FORCE HEALTH BELOW but there is no force. You'll need to select a force.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_VictoryConditionForceHealthAbove": {
+      "v": 1,
+      "t": "A victory condition is set to FORCE HEALTH ABOVE but there is no force. You'll need to select a force.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_VictoryConditionNoHeartstone": {
+      "v": 1,
+      "t": "A victory condition is set to NO HEARTSTONE but there is no force. You'll need to select a force.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_EmptyResourceZone": {
+      "v": 1,
+      "t": "Resource zone {0} contains no resource of any kind. Press fix to randomise the resource content of the zone, or change it manually.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_EmptyResourceZone_Desc": {
+      "v": 1,
+      "t": "Randomise the resource content and growth rate",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_IsInPlay": {
+      "v": 1,
+      "t": "Force {0} (Fleet {1} (Faction {2})) is in play. Enemy forces should start as out of play in the campaign.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_IsInPlay_Desc": {
+      "v": 1,
+      "t": "Turn the force state to 'Out of play'",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_MissionIsNotAssigned": {
+      "v": 1,
+      "t": "Mission {0} is not assigned to a valid faction. Missions should be tied in to specific factions.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_MultipleMissionInstances": {
+      "v": 1,
+      "t": "There are multiple mission instances for faction {0} mission index {1}. You should only have one. The duplicates are: {2} ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_NoPlayerFactions": {
+      "v": 1,
+      "t": "There are no player controlled factions. This is a story mission so the most common choice is the faction whose story line the mission is on.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_NoPlayerFactions_Desc": {
+      "v": 1,
+      "t": "Make the playable faction the {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_NoPlayerFactionsAssigned": {
+      "v": 1,
+      "t": "There are no player controlled factions. This is a story mission so the most common choice is the faction whose story line the mission is on, but your mission is not yet assigned to a valid faction. Fix that first and then options will present themselves to fix this issue.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_TooManyPlayerFactions": {
+      "v": 1,
+      "t": "There is more than one player controlled faction. This is a story mission so the most common choice is the faction whose story line the mission is on.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_TooManyPlayerFactions_Desc": {
+      "v": 1,
+      "t": "Make the only playable faction the {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_TooManyPlayerFactionsUnassigned": {
+      "v": 1,
+      "t": "There are too many player controlled factions. This is a story mission so the most common choice is the faction whose story line the mission is on, but your mission is not yet assigned to a valid faction. Fix that first and then options will present themselves to fix this issue.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_NoPlayerFactions2": {
+      "v": 1,
+      "t": "There are no player controlled factions. There should be one.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_TooManyPlayerFactions2": {
+      "v": 1,
+      "t": "There are too many player controlled factions. There should be one and only one.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_ParTime": {
+      "v": 1,
+      "t": "The par time for the mission is 0 which means achieving a score will be impossible.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_ParTime_Desc": {
+      "v": 1,
+      "t": "Click to set the par time to 2 minutes. You can change the Par time in the mission panel on the Instance Select GUI of the Planet Editor.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_NoSpawnPoints": {
+      "v": 1,
+      "t": "Missions should have at least one spawn point on the play-able faction, you must fix this.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_ToomanySpawnPoints": {
+      "v": 1,
+      "t": "Campaigns should only have one spawn point. If you have more than one only the first will be usable.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_OneSpawnPoint_Desc": {
+      "v": 1,
+      "t": "Click to remove all but the first spawn point for the faction {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_NoSpawnPoints2": {
+      "v": 1,
+      "t": "Campaigns should have one spawn point. You have created none.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_SpawnOutOfPlay": {
+      "v": 1,
+      "t": "A force ({0})({1}) is set to spawn out of play in a Mission instance. In missions all forces spawn in play.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_SpawnOutOfPlay_Desc": {
+      "v": 1,
+      "t": "Swap the force to 'In Play'",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_IdOfInstanceIsShared2": {
+      "v": 1,
+      "t": "Instance {0} has the same ID as another instance (ID {1}).",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_ThrownWhilstCheckingGenericB": {
+      "v": 1,
+      "t": "The player faction check could not finish: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_ThrownWhilstCheckingMission2B": {
+      "v": 1,
+      "t": "The check that the mission's forces spawn in play could not finish: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    },
+    "Error_ThrownWhilstCheckingMissionB": {
+      "v": 1,
+      "t": "The mission's player faction check could not finish: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Planets\\Instances\\InstanceSpecificationChecker.cs"
+    }
+  },
+  "Language": 1
+}

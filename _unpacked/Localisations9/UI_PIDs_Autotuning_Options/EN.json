@@ -1,0 +1,89 @@
+{
+  "Items": {
+    "Attribute_TimePerSample": {
+      "v": 1,
+      "t": "Time per sample {0}s",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\Tuning\\Autotuning\\AutotuningOptions.cs"
+    },
+    "Attribute_TimePerSample_tip": {
+      "v": 1,
+      "t": "The time taken to measure the acceleration at each step. The higher this is the more accurate it will be, but if the whole process takes too long it can all go wrong...",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\Tuning\\Autotuning\\AutotuningOptions.cs"
+    },
+    "Attribute_Steps": {
+      "v": 1,
+      "t": "Steps {0}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\Tuning\\Autotuning\\AutotuningOptions.cs"
+    },
+    "Attribute_Steps_tip": {
+      "v": 1,
+      "t": "The number of steps measured at (between -1 and 1)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\Tuning\\Autotuning\\AutotuningOptions.cs"
+    },
+    "Attribute_RampingPoint": {
+      "v": 1,
+      "t": "Ramping point {0}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\Tuning\\Autotuning\\AutotuningOptions.cs"
+    },
+    "Attribute_RampingPoint_tip": {
+      "v": 1,
+      "t": "The tuning system will ramp up by this amount, and then ramp down to minus this amount. For roll, pitch and yaw values of 30 (degrees) would be suitable. For hover axis a value of 50 (metres) would be suitable.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\Tuning\\Autotuning\\AutotuningOptions.cs"
+    },
+    "Attribute_ErrorWeighting": {
+      "v": 1,
+      "t": "Error weighting {0}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\Tuning\\Autotuning\\AutotuningOptions.cs"
+    },
+    "Attribute_ErrorWeighting_tip": {
+      "v": 1,
+      "t": "The tool measures the error by adding the (ramping time in seconds) to the (integral of the absolute position error multiplied by this error term). If you want the ramping time to be more important then set this value low. If you want stability at rest to be more important then set this value high.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\Tuning\\Autotuning\\AutotuningOptions.cs"
+    },
+    "Attribute_Gain": {
+      "v": 1,
+      "t": "Gain {0}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\Tuning\\Autotuning\\AutotuningOptions.cs"
+    },
+    "Attribute_Gain_tip": {
+      "v": 1,
+      "t": "The kP (Gain)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\Tuning\\Autotuning\\AutotuningOptions.cs"
+    },
+    "Attribute_DerivativeTime": {
+      "v": 1,
+      "t": "Derivative time {0} [s]",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\Tuning\\Autotuning\\AutotuningOptions.cs"
+    },
+    "Attribute_DerivativeTime_tip": {
+      "v": 1,
+      "t": "The kD (derivative time) in seconds",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\Tuning\\Autotuning\\AutotuningOptions.cs"
+    },
+    "Attribute_IntegralTime": {
+      "v": 1,
+      "t": "Integral time {0} [s]",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\Tuning\\Autotuning\\AutotuningOptions.cs"
+    },
+    "Attribute_IntegralTime_tip": {
+      "v": 1,
+      "t": "The kI (integral time) in seconds",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\Tuning\\Autotuning\\AutotuningOptions.cs"
+    }
+  },
+  "Language": 1
+}

@@ -1,0 +1,161 @@
+{
+  "Items": {
+    "Attribute_HoverMovement": {
+      "v": 1,
+      "t": "Schwebebewegung",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance": {
+      "v": 2,
+      "t": "Wegpunktausrichtung bis auf {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoverMovement_desc": {
+      "v": 2,
+      "t": "Eine gute Wahl für Schwebefahrzeuge und Hubschrauber. Am nützlichsten, wenn das Fahrzeug schweben, sich seitwärts bewegen, nicken und rollen kann.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollUsage": {
+      "v": 2,
+      "t": "Der Sollwert ist der gewollte Rollwinkel und die Prozessvariable ist der aktuelle Rollwinkel des Fahrzeugs. Eine POSITIVE Steuervariable ist äquivalent zum \"Rolle nach rechts\"-Befehl, NEGATIVE zum \"Rolle nach links\"-Befehl. Bei der Seitwärtsbewegung kommt der Sollwert aus der \"Rollwinkel für Links-/Rechtsbewegung\"-Variable, multipliziert mit dem Seitwärtsbewegungsantrieb. Einige Verhalten spezifizieren den Rollwinkel als Sollwert und wenn das der Fall ist, folgt das Manöver diesem.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 2,
+      "t": "Der Sollwert ist der gewünschte Neigungswinkel und die Prozessvariable der aktuelle Neigungswinkel des Fahrzeugs. Eine POSITIVE Steuervariable zieht einen \"Neigung abwärts\"-Befehl nach sich, eine NEGATIVE den \"Neigung aufwärts\"-Befehl. Bei Vorwärts-/Rückwärtsbewegung von mehr als 20% kommt der Neigungswinkel-Sollwert aus der Einstellung \"Maximaler Neigewinkel für Vorwärts-/Rückwärtsbewegung\", multipliziert mit dem Vorwärtsschubwert. Einige Verhalten spezifizieren den Neigungswinkel als Sollwert und wenn das der Fall ist, folgt das Manöver diesem.",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeUsage": {
+      "v": 1,
+      "t": "Eine POSITIVE Steuervariable bedeutet Seitwärtsbewegung nach rechts. Der Sollwert ist immer 0. Weiter vom Wegpunkt entfernt als bei \"Wegpunktausrichtung bis auf\" eingestellt, wird die Quergeschwindigkeit aufgehoben (mit der Quergeschwindigkeit als Prozessvariable). Näher am Wegpunkt ist die Prozessvariable der Links-/Rechtsversatz zum Wegpunkt.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Der Abstand wird als Prozessvariable in das Control-Modul eingespeist und ein Sollwert von 0 wird immer angestrebt. Eine NEGATIVER Kontrollvariable ist ein Vorwärtsbefehl und eine POSITIVER Kontrollvariable ist ein Rückwärtsbefehl. Der Kontrollwert wird, in Abhängigkeit von der Einstellung des Schiebereglers \"Vorwärts reduzieren und Seitwärtsbewegung über dem Azimut deaktivieren\" und dem aktuellen Azimut zum Ziel, auf 30% reduziert.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisableForward/StrafeAboveAzimuth_tip": {
+      "v": 2,
+      "t": "Wenn der Azimut zum Ziel größer als dieser Winkel ist, wird nur mit 30% Kraft vorwärts bewegt und die Seitwärtsbewegung deaktiviert, damit schnellere Drehung möglich ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisableForward/StrafeAboveAzimuth": {
+      "v": 3,
+      "t": "Reduziert die Vorwärtsbewegung und entfernt die Seitwärtsbewegung über dem Azimut: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance_tip": {
+      "v": 1,
+      "t": "Stoppt die Verwendung von Gieren zum Lenken außerhalb des Kampfes innerhalb dieser Entfernung zum Wegpunkt. Verwendet nur Vorwärts-/Seitenbewegungen. Das Fahrzeug dreht sich dabei noch in die im Bewegungsbefehl angegebene Ausrichtung.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForwardsPropulsion": {
+      "v": 1,
+      "t": "<<Rückwärts fahren>> ist erforderlich, da der Vorwärtsantrieb umgekehrt wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStationary": {
+      "v": 1,
+      "t": "<<Stillstehen, ohne abzustürzen,>> ist erforderlich, da der Vorwärtsantrieb unterbrochen/umgekehrt wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverAxisIsRequired": {
+      "v": 1,
+      "t": "Die <<Schwebesteuerung>> mithilfe der Schwebeachse ist für jede Höhensteuerung erforderlich.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_StrafingIsRequired": {
+      "v": 1,
+      "t": "<<Seitwärtsbewegung>> ist erforderlich, um Wegpunkten zu folgen, während wir auf unser Ziel zeigen.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_TurnOn": {
+      "v": 1,
+      "t": "{0} profitiert davon, <<auf der Stelle drehen>> zu können, sonst wird das Fahrzeug womöglich zu langsam, um wirksam zu wenden.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReachAWaypointSuccessfully": {
+      "v": 1,
+      "t": "{0} erfordert <<Seitwärtsbewegung>>, um einen Wegpunkt erfolgreich zu erreichen.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StrafingLeft": {
+      "v": 1,
+      "t": "Seitwärts nach links {0}: {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StrafingRight": {
+      "v": 1,
+      "t": "Seitwärts nach rechts {0}: {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_CancelLateralSpeedYawLock": {
+      "v": 1,
+      "t": "zum Aufheben der Quergeschwindigkeit (Wegpunktausrichtung)",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Move": {
+      "v": 1,
+      "t": "zur Bewegung zum Wegpunkt",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AzimuthTooHigh": {
+      "v": 1,
+      "t": "Keine Seitwärtsbewegung. Azimut zu hoch.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_DesiredRotation": {
+      "v": 1,
+      "t": "Der Azimut wird gesteuert, um auf die gewünschte Ausrichtung zu drehen",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WaypointYawLock": {
+      "v": 1,
+      "t": "Azimut wird gesteuert, um auf den Wegpunkt zu zielen (Wegpunktausrichtung)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReduceForwardWhileStillTurning": {
+      "v": 1,
+      "t": "Vorwärts drosseln und Seitwärtsbewegung beenden bei Restdrehung über: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReduceForwardWhileStillTurning_tip": {
+      "v": 1,
+      "t": "Solange sich das Fahrzeug noch um mehr als diesen Winkel drehen muss, fährt es nur mit 30% Leistung vorwärts und bewegt sich nicht mehr seitwärts, damit es schneller drehen kann.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage2": {
+      "v": 1,
+      "t": "Die Entfernung wird dem Steuermodul als Istwert zugeführt, und der Sollwert ist immer 0. Eine NEGATIVE Stellgröße ist ein Vorwärtsbefehl, eine POSITIVE Stellgröße ein Rückwärtsbefehl. Die Stellgröße wird auf 30% reduziert, solange sich das Fahrzeug noch um mehr als den Winkel \"Vorwärts drosseln und Seitwärtsbewegung beenden bei Restdrehung über\" drehen muss.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

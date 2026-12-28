@@ -1,0 +1,455 @@
+{
+  "Items": {
+    "Area_Pages": {
+      "v": 1,
+      "t": "Pages d'aide",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetFundamentals": {
+      "v": 1,
+      "t": "Principes des planètes, sauvegarde et chargement",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetFundamentals_Tip": {
+      "v": 1,
+      "t": "Découvrez comment sauvegarder et charger des planètes. Certains concepts fondamentaux doivent être compris avant de commencer.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetCoreSettings": {
+      "v": 1,
+      "t": "Paramètres de base de la planète",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetCoreSettings_Tip": {
+      "v": 1,
+      "t": "Découvrez les paramètres qui définissent les bases d'une planète. Mieux vaut les régler correctement avant de créer beaucoup de contenu pour votre planète.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_InstanceFleets&Forces": {
+      "v": 1,
+      "t": "Flottes et forces d'instance",
+      "s": 0,
+      "d": ""
+    },
+    "Button_InstanceFleets&Forces_Tip": {
+      "v": 1,
+      "t": "Découvrez comment définir les flottes et les forces d'une instance.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Back": {
+      "v": 1,
+      "t": "Retour",
+      "s": 0,
+      "d": ""
+    },
+    "Area_LoadingPlanets": {
+      "v": 1,
+      "t": "Sauvegarde et chargement des planètes",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Identifiers": {
+      "v": 1,
+      "t": "Identifiants",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Filename": {
+      "v": 1,
+      "t": "Nom de fichier",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Filename_Tip": {
+      "v": 1,
+      "t": "Une même planète peut être sauvegardée sous plusieurs noms de fichier différents. Cela vous permet de créer vos propres sauvegardes de secours ou votre propre système de versions.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Planet": {
+      "v": 1,
+      "t": "Nom de la planète",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Planet_Tip": {
+      "v": 1,
+      "t": "Les planètes contiennent un attribut <<Nom>> dans leur <<Fichier d'en-tête>>. Il N'identifie PAS votre planète de façon unique et vous pouvez le modifier à votre guise. Il n'a pas besoin de correspondre au <<Nom de fichier>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier": {
+      "v": 1,
+      "t": "Identifiant unique - et son rôle.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2": {
+      "v": 1,
+      "t": "Identifiant unique",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2_Tip": {
+      "v": 1,
+      "t": "Le <<Fichier d'en-tête>> contient un <<GUID>> (un code unique) que <<FtD>> utilise pour reconnaître les <<Planètes>> qu'il voit.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Sharing": {
+      "v": 1,
+      "t": "Partager un identifiant",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Sharing_Tip": {
+      "v": 1,
+      "t": "Si Neter1.planet et Neter2.planet contiennent le même <<Identifiant unique>>, elles partageront le même objet <<InstancePersistentStorage>> ainsi que les mêmes sauvegardes de partie. Vous pouvez donc sauvegarder une partie commencée dans Neter1 et la charger dans Neter2. Cela signifie aussi que la progression des missions de Neter1 est partagée avec Neter2. Cela ne pose aucun problème si Neter1 est simplement une sauvegarde de secours ou un état antérieur de Neter2.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_ChangingIdentifier": {
+      "v": 1,
+      "t": "Changer d'identifiant",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_ChangingIdentifier_Tip": {
+      "v": 1,
+      "t": "Si Neter2.planet sert à créer HistoricalBattlesOfThe19thCentry.planet, vous ne voulez probablement PAS garder le même <<Identifiant unique>>. Un bouton dans Paramètres->Modifier permet de créer un nouvel identifiant unique. La planète créera alors un nouveau <<InstancePersistenceStoreage>> et sauvegardera et chargera les états de campagne depuis un autre dossier.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier": {
+      "v": 1,
+      "t": "Identifiant de version unique - et son rôle.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier2": {
+      "v": 1,
+      "t": "Identifiant de version unique",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier2_Tip": {
+      "v": 1,
+      "t": "Le <<Fichier d'en-tête>> contient un second <<GUID>> (un code unique) que <<FtD>> utilise pour reconnaître la version des <<Planètes>> qu'il voit.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_VersionIdentifier": {
+      "v": 1,
+      "t": "La sauvegarde et l'identifiant de version",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_VersionIdentifier_Tip": {
+      "v": 1,
+      "t": "Chaque fois que vous sauvegardez votre planète, même sans modification, le <<GUID>> de version change. En multijoueur, si vous utilisez des planètes personnalisées, tous les joueurs doivent lire des planètes ayant le même identifiant GUID et le même identifiant de version GUID.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FileStructureOf": {
+      "v": 1,
+      "t": "Structure des fichiers d'une planète sauvegardée",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_HeaderFile": {
+      "v": 1,
+      "t": "Fichier d'en-tête",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_HeaderFile_Tip": {
+      "v": 1,
+      "t": "Porte le nom <<Nom de fichier>>.planet. Le jeu recherche ces fichiers pour parcourir vos planètes installées. Contient des informations simples sur la planète, qui peuvent être chargées et affichées dans le navigateur de planètes.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldFile": {
+      "v": 1,
+      "t": "Fichier de monde",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldFile_Tip": {
+      "v": 1,
+      "t": "Porte le nom <<Nom de fichier>>.world. Contient le terrain, les phases, la météo, les zones et les paramètres physiques",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FactionFile": {
+      "v": 1,
+      "t": "Fichier de factions",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FactionFile_Tip": {
+      "v": 1,
+      "t": "Porte le nom <<Nom de fichier>>.faction. Contient les informations sur les factions de la planète : concepteurs, flottes spéciales, flottes génériques, illustrations, couleurs, descriptions, etc.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_CampaignFile": {
+      "v": 1,
+      "t": "Fichier de campagne",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_CampaignFile_Tip": {
+      "v": 1,
+      "t": "Porte le nom <<Nom de fichier>>.campaign. Contient la <<Spécification d'instance>> de la campagne",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_MissionFile": {
+      "v": 1,
+      "t": "Fichier de missions",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_MissionFile_Tip": {
+      "v": 1,
+      "t": "Porte le nom <<Nom de fichier>>.mission. Contient les <<Spécifications d'instance>> des missions",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DesignerFile": {
+      "v": 1,
+      "t": "Fichier du concepteur",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DesignerFile_Tip": {
+      "v": 1,
+      "t": "Porte le nom <<Nom de fichier>>.designer. Contient les <<Spécifications d'instance>> du concepteur",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification": {
+      "v": 1,
+      "t": "Planète, spécification d'instance et instance",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Planet": {
+      "v": 1,
+      "t": "Planète",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Planet_Tip": {
+      "v": 1,
+      "t": "Contient les informations qui restent identiques quel que soit le mode de jeu. La météo, les phases, les zones de la carte, les terrains, la physique, etc. sont stockés une seule et unique fois dans la planète.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification2": {
+      "v": 1,
+      "t": "Spécification d'instance",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification2_Tip": {
+      "v": 1,
+      "t": "Les campagnes, missions, mondes du concepteur et cartes multijoueur sont définis dans des spécifications d'instance, en grande partie identiques. Elles se modifient dans l'éditeur, mais jamais pendant la partie.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Instance": {
+      "v": 1,
+      "t": "Instance",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Instance_Tip": {
+      "v": 1,
+      "t": "Les campagnes, missions, mondes du concepteur et cartes multijoueur fonctionnent à partir d'une copie complète de la spécification d'instance sélectionnée. Une fois copiée pour être modifiée, elle s'appelle une instance. En campagne, vous pouvez sauvegarder votre instance sur le disque et la charger.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_CoreSettings": {
+      "v": 1,
+      "t": "Paramètres de base",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FtdWorldWorks": {
+      "v": 1,
+      "t": "Fonctionnement du monde de FtD",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSections": {
+      "v": 1,
+      "t": "Sections du plateau",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSections_Tip": {
+      "v": 1,
+      "t": "Les sections du plateau contiennent des grilles de n par n <<Sections de terrain>>. Ce sont les objets capturés par les factions et elles appartiennent à des <<Zones de la carte>> précises.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainSections": {
+      "v": 1,
+      "t": "Sections de terrain",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainSections_Tip": {
+      "v": 1,
+      "t": "Les sections de terrain définissent la carte des hauteurs et le biome du monde.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldDimensions": {
+      "v": 1,
+      "t": "Dimensions du monde",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSectionCount": {
+      "v": 1,
+      "t": "Nombre de sections du plateau",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSectionCount_Tip": {
+      "v": 1,
+      "t": "Le nombre de sections du plateau vers l'est et le nord définit non seulement la taille de la planète, mais aussi le nombre de sections distinctes à attribuer à différentes zones ou factions. La valeur par défaut est 15.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainsPerBoardSection": {
+      "v": 1,
+      "t": "Terrains par section du plateau",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainsPerBoardSection_Tip": {
+      "v": 1,
+      "t": "Il y a généralement 5 terrains de 1024 mètres le long de chaque côté d'une section du plateau (25 terrains au total). Une section du plateau mesure donc généralement environ 5 km.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary": {
+      "v": 1,
+      "t": "Nom, résumé, identifiant",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Name": {
+      "v": 1,
+      "t": "Nom",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Name_Tip": {
+      "v": 1,
+      "t": "Donnez un nom à votre planète. Il n'a pas besoin de l'identifier de façon unique et peu importe s'il change.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary2": {
+      "v": 1,
+      "t": "Résumé",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary2_Tip": {
+      "v": 1,
+      "t": "Donnez un résumé à votre planète. Il sera visible dans le navigateur de planètes, afin de savoir de quoi parle la planète avant de la charger.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2_Tip2": {
+      "v": 1,
+      "t": "Assurez-vous de bien comprendre ce que signifie cet identifiant. Consultez l'onglet <<Principes des planètes, sauvegarde et chargement>> de cette aide pour plus d'informations. .",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DefaultOrigin": {
+      "v": 1,
+      "t": "Origine par défaut",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseOne": {
+      "v": 1,
+      "t": "Usage 1",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseOne_Tip": {
+      "v": 1,
+      "t": "Quand vous lancez le concepteur en mode standard, un tutoriel ou le menu principal, ils apparaissent à ce point d'origine.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseTwo": {
+      "v": 1,
+      "t": "Usage 2",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseTwo_Tip": {
+      "v": 1,
+      "t": "Quand vous demandez à l'éditeur de carte de faire apparaître et de resauvegarder tous les véhicules, il les fait apparaître ici.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Requirements": {
+      "v": 1,
+      "t": "Exigences",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Requirements_Tip": {
+      "v": 1,
+      "t": "Il doit s'agir d'une grande étendue d'eau avec une météo clémente. L'apparition doit se faire au niveau de l'eau (altitude 0).",
+      "s": 0,
+      "d": ""
+    },
+    "Area_InstanceFleets&Forces": {
+      "v": 1,
+      "t": "Flottes et forces d'instance",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceFleets": {
+      "v": 1,
+      "t": "Que sont les flottes et forces d'instance",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets&Forces": {
+      "v": 1,
+      "t": "Flottes et forces",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets&Forces_Tip": {
+      "v": 1,
+      "t": "Elles définissent les unités de départ de chaque faction dans une instance (campagne, mission, concepteur, carte multijoueur). Leur apparition peut être différée. C'est le seul moyen de mettre en place les QG de faction pour les parties en campagne.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets": {
+      "v": 1,
+      "t": "Flottes",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

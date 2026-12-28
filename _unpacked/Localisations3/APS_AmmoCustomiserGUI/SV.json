@@ -1,0 +1,1385 @@
+{
+  "Items": {
+    "AreaTitle_ShellStatistics": {
+      "v": 2,
+      "t": "Skottstatistik",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FirePowerPerIntake_Tip": {
+      "v": 1,
+      "t": "Varje fullt använt ammunitionsintag ger så här mycket eldkraft(1 eldkraftsenhet = skadan av en liten missils stridsspets/sekund).",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity": {
+      "v": 1,
+      "t": "Förväntad utgångshastighet {0}[m/s]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailDraw_Tip": {
+      "v": 1,
+      "t": "Hur mycket energi som används av magnetkanonen per skott.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailDraw": {
+      "v": 1,
+      "t": "Magnetkanonsenergi [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ShellDiameter": {
+      "v": 1,
+      "t": "Skottets diameter [mm]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_Tip": {
+      "v": 1,
+      "t": "Pansarbrytningsförmågan, i direkt proportion till projektilens hastighet. Variabeln för skottet är {0}x.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP": {
+      "v": 1,
+      "t": "Förväntad pansarbrytningsförmåga {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_Tip": {
+      "v": 1,
+      "t": "Den kinetiska skada som orsakas av skottet, i direkt proportion med projektilens hastighet. Variabeln för skottet är {0}x",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic": {
+      "v": 1,
+      "t": "Förväntad kinetisk skada {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedRecoil_Tip": {
+      "v": 1,
+      "t": "Rekylkraften. Den kan minskas av vissa kanonkomponenter och ökas av drivmedel och magnetkanoner.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailDraw_Tip": {
+      "v": 1,
+      "t": "Den högsta mängd energi som en magnetkanon kan använda utan att förstöra skottet. Använd fler magnetkanonshylsor för att öka nivån.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CoolDown_Tip": {
+      "v": 1,
+      "t": "Nedkylningsperioden ökar om mängden drivmedel ökar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime_Tip": {
+      "v": 1,
+      "t": "Den tid det tar för skottet att gå från en automatladdare till bakstycket eller från ett intag till en automatladdare/magasin.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost_Tip": {
+      "v": 2,
+      "t": "Materialkostnaden för att tillverka det här skottet med den här kalibern",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimeAndRange_Tip": {
+      "v": 1,
+      "t": "Den tid det tar innan luftmotståndet börjar sakta ner projektilen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize_Tip": {
+      "v": 1,
+      "t": "Den längd på magasinet som krävs för att skottet ska få plats.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_lengthForFullBurn_Tip": {
+      "v": 1,
+      "t": "Den här längden på eldröret ser till att projektilen når sin maximala utgångshastighet. Ekvationen är 6 * drivmedlets längd^0,75.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellPower_Tip": {
+      "v": 1,
+      "t": "Varje skott gör ungefär lika mycket skada som så här många små missilstridsspetsar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_Tip": {
+      "v": 1,
+      "t": "Utgångshastigheten. Variabeln för hastigheten är {0}x",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHEDamage_Tip": {
+      "v": 1,
+      "t": "Skadan från sprängämnesmodulerna som orsakas när skottet detonerar.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_Color": {
+      "v": 1,
+      "t": "Färg",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Color_Tip": {
+      "v": 1,
+      "t": "Färgen på spårljuset.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Color": {
+      "v": 1,
+      "t": "Färg: [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FirstSurface_Tip": {
+      "v": 2,
+      "t": "Skottet detonerar så här många sekunder efter att det träffat sin första yta.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FirstSurface": {
+      "v": 2,
+      "t": "Tid efter första ytan {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Box_HealthModifier": {
+      "v": 1,
+      "t": "Stryktålighetsparameter: {0}.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_InaccuracyModifier": {
+      "v": 1,
+      "t": "Spridningsparameter: {0}.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_SpeedModifier": {
+      "v": 1,
+      "t": "Mynningshastighetsparameter: {0}.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_APModifier": {
+      "v": 1,
+      "t": "Pansarbrytningsparameter: {0}.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_KineticModifier": {
+      "v": 1,
+      "t": "Parameter för kinetisk skada: {0}.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_MaxLength": {
+      "v": 1,
+      "t": "Modulens maximala längd: {0}mm.",
+      "s": 0,
+      "d": ""
+    },
+    "AreaTitle_PartInfo": {
+      "v": 1,
+      "t": "Modulinfo",
+      "s": 0,
+      "d": ""
+    },
+    "Label_InvalidDesign": {
+      "v": 1,
+      "t": "Ogiltig design.",
+      "s": 0,
+      "d": ""
+    },
+    "DisplayAttribute_Health": {
+      "v": 4,
+      "t": "Skottets hälsa ({0} pansar)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange": {
+      "v": 1,
+      "t": "Detekteringsradie: {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakRadius_Tip": {
+      "v": 1,
+      "t": "Verkansradien från explosionen som orsakas av luftvärnsmodulerna.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakDamage_Tip": {
+      "v": 1,
+      "t": "Skadan från luftvärnsmodulerna som orsakas när skottet detonerar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHERadius_Tip": {
+      "v": 1,
+      "t": "Verkansradien från explosionen som orsakas av sprängämnesmodulerna.",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactor_Desc": {
+      "v": 1,
+      "t": "Ändra balansen mellan genomträngningsdjup och mängd fragment. Lägre nivåer ger fler fragment men sämre genomträngning.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PropellantAmount": {
+      "v": 2,
+      "t": "Mängd drivladdning {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_DepthDistance_Tip": {
+      "v": 1,
+      "t": "Skottet detonerar när det har slagit igenom ett bestämt antal block. Om det får slut på kinetisk energi detoneras det automatiskt.",
+      "s": 0,
+      "d": ""
+    },
+    "DisplayAttribute_Health_Desc": {
+      "v": 2,
+      "t": "Den skada skottet tål innan det förstörs. Den beror på skottets volym och de moduler som ingår i skottet.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeBelow_Tip": {
+      "v": 1,
+      "t": "Skottet detoneras automatiskt under den här höjden.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeBelow": {
+      "v": 2,
+      "t": "Detonera under {0} m höjd",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeAbove_Tip": {
+      "v": 1,
+      "t": "Skottet detoneras automatiskt över den här höjden.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeAbove": {
+      "v": 2,
+      "t": "Detonera över {0} m höjd",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_TimedFuse_Tip": {
+      "v": 1,
+      "t": "Skottet detoneras automatiskt så här många sekunder efter avfyrning.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_TimedFuse": {
+      "v": 2,
+      "t": "Tidrör {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "AreaTitle_CustomisePart": {
+      "v": 1,
+      "t": "Justera din <b>{0}</b>.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LengthCap": {
+      "v": 1,
+      "t": "Ett skott med en kaliber över {0}mm kommer ha dess {1} begränsad till en längd på {0}mm.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ShellHealth": {
+      "v": 1,
+      "t": "Skottets stryktålighet modifieras med en faktor på {0} (för skydd mot laserbaserade motmedelssystem).",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Detectability": {
+      "v": 1,
+      "t": "Detekteringsfaktor {0} (för fiendens varningssystem).",
+      "s": 0,
+      "d": ""
+    },
+    "Box_SelectOrMove": {
+      "v": 1,
+      "t": "Välj en modul eller peka på den med musen för att visa information om den.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Invalid": {
+      "v": 2,
+      "t": "Skottdesignen är ogiltig. Spetsar måste sitta längst fram, hylsor (drivladdning) längst bak, och skottet måste ha minst en skottkomponent",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength": {
+      "v": 3,
+      "t": "{0} (laserintensiteten minskas till {1}%)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellInaccuracy_Tip": {
+      "v": 3,
+      "t": "Skottdelarna ändrar grundträffsäkerheten till detta värde.\nIngår inte i eldrörslängden som visas för träffsäkerhet.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthFor0.3_Tip": {
+      "v": 3,
+      "t": "Innan några skottfaktorer tillämpas.\nSpridningen är 0,3 * (this_length / barrel_length)^0,4",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHSpall_Tip": {
+      "v": 5,
+      "t": "Den totala skadan från de splitter som bildas är detta värde delat med kvadratroten av summan av pansaret i de block som passerats.\nSplittrens AP är lika med ett tjockleksviktat medelvärde av pansaret i de block som HESH-stötvågen passerade, där lagret som avspjälkningen bildas från räknas tre gånger.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump_Tip": {
+      "v": 1,
+      "t": "Den kinetiska stötskadan som HESH-explosionen orsakar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragCount_Tip": {
+      "v": 1,
+      "t": "Antalet splitter som bildas vid explosionen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragDamage_Tip": {
+      "v": 1,
+      "t": "Splittrens skada. Ju större splitterkonens vinkel är, desto högre blir skadan.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle_Tip": {
+      "v": 1,
+      "t": "Vinkeln som splittren sprids inom. Det är medelvärdet för alla stridsdelar i skottet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATFragCount": {
+      "v": 2,
+      "t": "{0} ({1} skada/{2} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EMPStrength_Tip": {
+      "v": 1,
+      "t": "EMP-pulsens styrka.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction_Tip": {
+      "v": 1,
+      "t": "En multiplikativt staplande försvagning av den aktuella sköldstyrkan.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange_Tip": {
+      "v": 1,
+      "t": "Avståndet under vilket en ammunitionsvarnare upptäcker det här skottet.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle": {
+      "v": 2,
+      "t": "Splitterkonens vinkel {0} [grader]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_Tip": {
+      "v": 1,
+      "t": "Halva konvinkeln för splittrens spridning. 180 sprider splittren i en hel sfär.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset": {
+      "v": 2,
+      "t": "Splittrens elevationsförskjutning {0} [grader]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_Tip": {
+      "v": 1,
+      "t": "Konens elevationsförskjutning. Användbart för att spränga uppåt eller nedåt.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_DepthDistance": {
+      "v": 2,
+      "t": "Djupavstånd {0} [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_AngleTolerance": {
+      "v": 2,
+      "t": "Vinkeltolerans {0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_AngleTolerance_Tip": {
+      "v": 1,
+      "t": "Den vinkel skottet kan avlänkas innan tröghetsröret utlöses.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SpecialFactor": {
+      "v": 2,
+      "t": "Specialfaktor för spräng {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SpecialFactor_Tip": {
+      "v": 3,
+      "t": "När en sprängmodul sitter bakom en specialspets (hålladdning eller HESH-spets) leds dess sprängkraft in i den spetsen.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PropellantAmount_Tip": {
+      "v": 1,
+      "t": "Minska mängden drivladdning för att sakta ned skottet och göra det kortare.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SecPenFactor": {
+      "v": 2,
+      "t": "Sekundär HEAT-genomslagsfaktor {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength_Tip": {
+      "v": 2,
+      "t": "Styrkan hos rök och sköldar som påverkar en laser summeras innan intensitetsminskningen beräknas.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FirepowerPerIntake": {
+      "v": 2,
+      "t": "Eldkraft per intag",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellPower": {
+      "v": 2,
+      "t": "Skottets styrka",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellInaccuracy": {
+      "v": 2,
+      "t": "Skottets spridningsfaktor",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthFor0.3": {
+      "v": 2,
+      "t": "Eldrörslängd för 0,3° grundspridning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthForFullBurn": {
+      "v": 2,
+      "t": "Eldrörslängd för full förbränning av drivladdningen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost": {
+      "v": 3,
+      "t": "{0} ({1}/s per intag)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime": {
+      "v": 2,
+      "t": "{0}s ({1} skott/min per intag)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CoolDown": {
+      "v": 2,
+      "t": "Eldrörets nedkylning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailDraw": {
+      "v": 2,
+      "t": "Max rälsenergi",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedRecoil": {
+      "v": 2,
+      "t": "Förväntad rekylkraft",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHEDamage": {
+      "v": 3,
+      "t": "Förväntad sprängskada",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHERadius": {
+      "v": 3,
+      "t": "Förväntad verkansradie",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakDamage": {
+      "v": 4,
+      "t": "Skada mot ammunition",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakRadius": {
+      "v": 4,
+      "t": "Verkansradie mot ammunition",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHSpall": {
+      "v": 2,
+      "t": "Grundskada för HESH-avspjälkning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragCount": {
+      "v": 2,
+      "t": "Antal splitter",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragDamage": {
+      "v": 3,
+      "t": "Skada per splitter ({0} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle": {
+      "v": 2,
+      "t": "Splitterkonens vinkel",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EMPStrength": {
+      "v": 2,
+      "t": "EMP-styrka",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction": {
+      "v": 1,
+      "t": "Sköldstyrkan minskas till {0}% av aktuellt värde",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Width": {
+      "v": 3,
+      "t": "Spårljusets breddfaktor {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Width_Tip": {
+      "v": 2,
+      "t": "Ljusets bredd i förhållande till ett standardskott",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ShellEditor": {
+      "v": 2,
+      "t": "Skottredigerare",
+      "s": 0,
+      "d": ""
+    },
+    "Casing_Header": {
+      "v": 1,
+      "t": "Hylsa",
+      "s": 0,
+      "d": ""
+    },
+    "Shell_Header": {
+      "v": 1,
+      "t": "Skott",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PriPenFactor": {
+      "v": 1,
+      "t": "Primär HEAT-genomslagsfaktor {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Pick color button": {
+      "v": 1,
+      "t": "Välj spårljusfärg",
+      "s": 0,
+      "d": ""
+    },
+    "TracerColor": {
+      "v": 1,
+      "t": "Färgväljare för spårljus",
+      "s": 0,
+      "d": ""
+    },
+    "RightClick": {
+      "v": 1,
+      "t": "<color=magenta>Högerklicka för att snabbt tilldela <color=orange>”{0}”</color> här</color>",
+      "s": 0,
+      "d": ""
+    },
+    "SliderPurpose": {
+      "v": 3,
+      "t": "Välj kaliber och rälsladdning för statistiken. Påverkar inte kanonens beteende.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDownExplanation": {
+      "v": 1,
+      "t": "Rullgardinsmeny med kaliberförval",
+      "s": 0,
+      "d": ""
+    },
+    "DropDownExplanation_Tip": {
+      "v": 1,
+      "t": "Använd menyn för att välja en kaliber som något av dina vapen använder, eller hitta en kaliber som fyller ut ett magasins längd perfekt.",
+      "s": 0,
+      "d": ""
+    },
+    "APS Key": {
+      "v": 1,
+      "t": "Visa statistik för backstycke {0} ({1} mm)",
+      "s": 0,
+      "d": ""
+    },
+    "ApsStatView": {
+      "v": 1,
+      "t": "Visa skottens statistik med det här vapnets kaliber",
+      "s": 0,
+      "d": ""
+    },
+    "OneMShell": {
+      "v": 1,
+      "t": "{0}mm (för 1m-magasin)",
+      "s": 0,
+      "d": ""
+    },
+    "OneMShell_Tip": {
+      "v": 1,
+      "t": "Visa statistik för skottet som får plats i ett 1m-magasin",
+      "s": 0,
+      "d": ""
+    },
+    "TwoMShell": {
+      "v": 1,
+      "t": "{0}mm (för 2m-magasin)",
+      "s": 0,
+      "d": ""
+    },
+    "TwoMShell_Tip": {
+      "v": 1,
+      "t": "Visa statistik för skottet som får plats i ett 2m-magasin",
+      "s": 0,
+      "d": ""
+    },
+    "ThreeMShell": {
+      "v": 1,
+      "t": "{0}mm (för 3m-magasin)",
+      "s": 0,
+      "d": ""
+    },
+    "ThreeMShell_Tip": {
+      "v": 1,
+      "t": "Visa statistik för skottet som får plats i ett 3m-magasin",
+      "s": 0,
+      "d": ""
+    },
+    "FourMShell": {
+      "v": 1,
+      "t": "{0}mm (för 4m-magasin)",
+      "s": 0,
+      "d": ""
+    },
+    "FourMShell_Tip": {
+      "v": 1,
+      "t": "Visa statistik för skottet som får plats i ett 4m-magasin",
+      "s": 0,
+      "d": ""
+    },
+    "SizMShell": {
+      "v": 1,
+      "t": "{0}mm (för 6m-magasin)",
+      "s": 0,
+      "d": ""
+    },
+    "SixMShell_Tip": {
+      "v": 1,
+      "t": "Visa statistik för skottet som får plats i ett 6m-magasin",
+      "s": 0,
+      "d": ""
+    },
+    "EightMShell": {
+      "v": 1,
+      "t": "{0}mm (för 8m-magasin)",
+      "s": 0,
+      "d": ""
+    },
+    "EightMShell_Tip": {
+      "v": 1,
+      "t": "Visa statistik för skottet som får plats i ett 8m-magasin",
+      "s": 0,
+      "d": ""
+    },
+    "StatsError": {
+      "v": 1,
+      "t": "Skottstatistiken visas när ett giltigt skott har skapats.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Basics": {
+      "v": 1,
+      "t": "Grunder",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Speed_Modifier": {
+      "v": 1,
+      "t": "{0} [m/s] (faktor x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_LengthMeter": {
+      "v": 1,
+      "t": "{0} [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Time_Name": {
+      "v": 1,
+      "t": "Effektiv tid",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Time_Tip": {
+      "v": 1,
+      "t": "Tiden innan luftmotståndet börjar påverka projektilen och sakta ned den",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Seconds": {
+      "v": 1,
+      "t": "{0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Range_Name": {
+      "v": 1,
+      "t": "Effektiv räckvidd (uppskattning)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Range_Tip": {
+      "v": 1,
+      "t": "Räckvidden (baserad på mynningshastigheten) innan luftmotståndet börjar påverka projektilen och sakta ned den",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Percent": {
+      "v": 1,
+      "t": "{0} %",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Firepower": {
+      "v": 1,
+      "t": "Eldkraft",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Gun": {
+      "v": 1,
+      "t": "Krav på kanonen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize_Name": {
+      "v": 1,
+      "t": "Magasinlängd som krävs",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellAndCasingLength_Name": {
+      "v": 1,
+      "t": "Längd skott + hylsa",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellAndCasingLength_Tip": {
+      "v": 1,
+      "t": "Skottets längd plus hylsan",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_LengthMm": {
+      "v": 1,
+      "t": "{0} [mm]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellLength_Name": {
+      "v": 1,
+      "t": "Skottlängd",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellLength_Tip": {
+      "v": 1,
+      "t": "Längden på enbart skottet (utan hylsan)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Reload": {
+      "v": 1,
+      "t": "Omladdning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost_Name": {
+      "v": 1,
+      "t": "Materialkostnad",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime_Name": {
+      "v": 1,
+      "t": "Omladdningstid",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Kinetic": {
+      "v": 1,
+      "t": "Kinetisk",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Kinetic": {
+      "v": 1,
+      "t": "{0} (faktor x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP2": {
+      "v": 1,
+      "t": "{0} (faktor x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP2": {
+      "v": 1,
+      "t": "{0} (faktor x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Table_High_Explosive": {
+      "v": 1,
+      "t": "Spräng (HE)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Fragments": {
+      "v": 1,
+      "t": "Splitter",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Degrees": {
+      "v": 1,
+      "t": "{0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Table_HESH": {
+      "v": 1,
+      "t": "Sprängladdning med plattspets (HESH)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump_Name": {
+      "v": 1,
+      "t": "HESH-stötskada ({0} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_HEAT": {
+      "v": 1,
+      "t": "Pansarvärnshålladdning (HEAT)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATFragCount_Name": {
+      "v": 1,
+      "t": "Antal HEAT-splitter",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATFragCount_Name": {
+      "v": 1,
+      "t": "Antal sekundära HEAT-splitter",
+      "s": 0,
+      "d": ""
+    },
+    "Table_EMP": {
+      "v": 1,
+      "t": "Elektromagnetisk puls (EMP)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Shield": {
+      "v": 1,
+      "t": "Sköldstörning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction_Name": {
+      "v": 1,
+      "t": "Minskning av sköldstyrka",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Smoke": {
+      "v": 1,
+      "t": "Rök",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength_Name": {
+      "v": 1,
+      "t": "Rökstyrka",
+      "s": 0,
+      "d": ""
+    },
+    "String_Casing": {
+      "v": 1,
+      "t": "HYLSA",
+      "s": 0,
+      "d": ""
+    },
+    "String_Rear": {
+      "v": 1,
+      "t": "BAKDEL",
+      "s": 0,
+      "d": ""
+    },
+    "String_Body": {
+      "v": 1,
+      "t": "KROPP",
+      "s": 0,
+      "d": ""
+    },
+    "String_Nose": {
+      "v": 1,
+      "t": "NOS",
+      "s": 0,
+      "d": ""
+    },
+    "String_Propellant": {
+      "v": 1,
+      "t": "DRIVLADDNING",
+      "s": 0,
+      "d": ""
+    },
+    "String_Cap": {
+      "v": 1,
+      "t": "SPETS",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fuse": {
+      "v": 1,
+      "t": "TÄNDRÖR",
+      "s": 0,
+      "d": ""
+    },
+    "String_Utility": {
+      "v": 1,
+      "t": "HJÄLPMODUL",
+      "s": 0,
+      "d": ""
+    },
+    "String_Warhead": {
+      "v": 1,
+      "t": "STRIDSDEL",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyLastPart": {
+      "v": 1,
+      "t": "Lägg till {0} på position {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyLastPart_Tip": {
+      "v": 1,
+      "t": "Lägg till ytterligare en likadan del efter den senast placerade",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FillWithLastPart": {
+      "v": 1,
+      "t": "Fyll fram till spetsen med {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FillWithLastPart_Tip": {
+      "v": 1,
+      "t": "Kopierar den senast placerade modulen till varje plats fram till spetsens position",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FixInvalid": {
+      "v": 1,
+      "t": "Reparera skottet",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FixInvalid_Tip": {
+      "v": 1,
+      "t": "Flyttar hylsmoduler som sitter fram till skottets bakdel och ersätter spets- och hylsdelar i mitten med den vanligaste stridsdelen i skottet (spräng om inga stridsdelar finns)",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactorShaped_Desc": {
+      "v": 1,
+      "t": "Ändra balansen mellan kopparvolym (antal splitter) och genomslagsdjup. Ett högt värde ger mycket stora genomslagsavstånd men lite avspjälkning. Ett lågt värde ger mindre genomslagsdjup men mer avspjälkning.",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactorSec_Desc": {
+      "v": 1,
+      "t": "Ändra balansen mellan kopparvolym (antal splitter) och genomslagsdjup. Ett högt värde ger mycket stora genomslagsavstånd (som kan skada eller till och med förstöra vissa block) men lite avspjälkning. Ett lågt värde ger mindre genomslagsdjup men mer avspjälkning ut. Ett praktiskt exempel är att ställa det lågt för att få 100 % utsläpp av en stor mängd avspjälkning efter 1 meter pansar, jämfört med att ställa det högt för att få 100 % utsläpp av en liten mängd avspjälkning efter 4 meter metallpansar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP": {
+      "v": 1,
+      "t": "Förväntad KD * AP",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP_Tip": {
+      "v": 1,
+      "t": "Den kinetiska skadan multiplicerad med pansarbrytningsvärdet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP": {
+      "v": 1,
+      "t": "Förväntad TD * AP",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP_Tip": {
+      "v": 1,
+      "t": "Stötskadan multiplicerad med pansarbrytningsvärdet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Length": {
+      "v": 1,
+      "t": "Spårljusets längdfaktor {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Length_Tip": {
+      "v": 1,
+      "t": "Ljusets längd i förhållande till ett standardskott",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryIntensity": {
+      "v": 1,
+      "t": "Brandintensitet {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryIntensity_Tip": {
+      "v": 1,
+      "t": "Intensiteten hos branden som skottet antänder.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryOxidizer": {
+      "v": 1,
+      "t": "Oxidationsmedel {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryOxidizer_Tip": {
+      "v": 1,
+      "t": "Mängden oxidationsmedel som packats i skottet.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Fire": {
+      "v": 1,
+      "t": "Brand",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireFuel": {
+      "v": 1,
+      "t": "Brandbränsle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireFuel_Tip": {
+      "v": 1,
+      "t": "Mängden brandbränsle som skottet bär.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireIntensity": {
+      "v": 1,
+      "t": "Brandintensitet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireIntensity_Tip": {
+      "v": 1,
+      "t": "Bränder med högre intensitet förbrukar bränslet snabbare och gör mer skada på brandtåliga material.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireOxidizer": {
+      "v": 1,
+      "t": "Oxidationsmedel",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireOxidizer_Tip": {
+      "v": 1,
+      "t": "Varje enhet oxidationsmedel gör det möjligt att bränna 1 enhet bränsle under vatten.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange_v2": {
+      "v": 1,
+      "t": "Upptäcktsavstånd",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_Tip_v2": {
+      "v": 1,
+      "t": "Pansarbrytningsvärdet, direkt proportionellt mot skottets hastighet.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_v2": {
+      "v": 1,
+      "t": "Förväntad pansarbrytning (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_Tip_v2": {
+      "v": 1,
+      "t": "Den kinetiska skadan, direkt proportionell mot skottets hastighet.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_v2": {
+      "v": 1,
+      "t": "Förväntad kinetisk skada",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_Tip_v2": {
+      "v": 1,
+      "t": "Stötskadan, direkt proportionell mot skottets hastighet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_v2": {
+      "v": 1,
+      "t": "Förväntad stötskada",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_Tip_v2": {
+      "v": 1,
+      "t": "Mynningshastigheten",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_v2": {
+      "v": 1,
+      "t": "Förväntad mynningshastighet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATPenMetric_v2": {
+      "v": 1,
+      "t": "HEAT-genomslagsmått",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailCasingDraw": {
+      "v": 1,
+      "t": "Rälsenergi för magnetkanonshylsor",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailCasingDraw_Tip": {
+      "v": 1,
+      "t": "Mängden rälsenergi som har {0}% rekyl tack vare magnetkanonshylsorna",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed": {
+      "v": 1,
+      "t": "Genomslagsförlust per meter",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed2": {
+      "v": 1,
+      "t": "{0}% av det som återstår",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed_Tip": {
+      "v": 2,
+      "t": "När skottet slår igenom förbrukar det denna andel av sin återstående kinetiska skada per meter strukturellt block det passerar. Den delas ut åt sidorna som stötskada med skottets AP och dras från dess kinetiska budget. Hindrar skott med för hög AP från att slå rent igenom ett helt fordon.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATPenMetric_v2": {
+      "v": 1,
+      "t": "Sekundärt HEAT-genomslagsmått",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_Tip_v2": {
+      "v": 1,
+      "t": "Stötskada ignorerar bonusar från staplat pansar och träffvinkel.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_v2": {
+      "v": 1,
+      "t": "Stötskadans pansarbrytning (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Box_FinInaccuracy": {
+      "v": 1,
+      "t": "Spridningsfaktorn sjunker med andelen av skottkroppen som består av fenor, med avtagande effekt: en femtedel fenor ger {0}, hälften ger {1} och en kropp med bara fenor ger {2}. De första fenorna är de som lönar sig.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailChargeCapacity": {
+      "v": 1,
+      "t": "Rälsladdningskapacitet {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailChargeCapacity_Tip": {
+      "v": 1,
+      "t": "Justera rälsladdningskapaciteten. Minskar det maximala uttaget av rälsenergi och hylsans längd.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyShell": {
+      "v": 1,
+      "t": "Kopiera skott",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyShell_Tip": {
+      "v": 1,
+      "t": "Kopierar den här skottdesignen så att den kan klistras in i ett inbyggt skott på valfritt fordon",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell": {
+      "v": 1,
+      "t": "Klistra in skott",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell_Tip": {
+      "v": 1,
+      "t": "Ersätter den här skottdesignen med det kopierade skottet <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell_TipEmpty": {
+      "v": 1,
+      "t": "Kopiera ett skott först",
+      "s": 0,
+      "d": ""
+    },
+    "Box_PayloadModifier": {
+      "v": 1,
+      "t": "Parameter för stridsdelsskada: {0} (spräng, splitter, luftvärn, EMP, brand, HEAT och HESH).",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold": {
+      "v": 1,
+      "t": "Ett skott var {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold_Name": {
+      "v": 1,
+      "t": "Håller ett moln fullt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold_Tip": {
+      "v": 1,
+      "t": "Om ett av dessa skott landar i samma moln så här ofta fyller varje skott det till fullt igen. Ett moln rymmer högst {0} och tunnas ut mellan skotten.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_FinInaccuracy2": {
+      "v": 2,
+      "t": "Spridningsfaktorn sjunker med andelen av skottkroppen som består av fenor, med avtagande effekt: en femtedel fenor ger {0}, hälften ger {1} och en kropp med bara fenor ger {2}. Kroppen är alla moduler utom spetsen och hylsorna.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

@@ -1,0 +1,191 @@
+{
+  "Items": {
+    "Attribute_BombingRun": {
+      "v": 2,
+      "t": "Attack run 2.0 (with U-turn)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourBombingRun.cs"
+    },
+    "Attribute_BombingRun_desc": {
+      "v": 2,
+      "t": "Attack run on the target followed by U-turn and flee to safe distance. Repeat.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourBombingRun.cs"
+    },
+    "Attribute_BreakoffDistance": {
+      "v": 2,
+      "t": "Breakoff distance: {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_BreakoffDistance_tip": {
+      "v": 1,
+      "t": "Finish the run on reaching this distance(ignoring altitude) to the target.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_ReengageDistance": {
+      "v": 2,
+      "t": "Reengage distance: {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_ReengageDistance_tip": {
+      "v": 1,
+      "t": "Start another run on getting this far from the target.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_ReengageTime": {
+      "v": 2,
+      "t": "Reengage time: {0}s",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_ReengageTime_tip": {
+      "v": 1,
+      "t": "Start another run when this much time has passed since breaking off the last one.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_TargetDistance": {
+      "v": 2,
+      "t": "Pitch to target distance: {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_TargetDistance_tip": {
+      "v": 1,
+      "t": "Will pitch to the target below this distance.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_AbortTime": {
+      "v": 2,
+      "t": "Abort time: {0}s",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_AbortTime_tip": {
+      "v": 1,
+      "t": "Force stopping the current run this much time after first entering the abort time start distance.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_AbortTimerStartDistance": {
+      "v": 2,
+      "t": "Abort timer start distance: {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_AbortTimerStartDistance_tip": {
+      "v": 1,
+      "t": "Starts the abort time countdown within this distance.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "String_BombingRun": {
+      "v": 2,
+      "t": "Attack run 2.0",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourBombingRun.cs"
+    },
+    "Issue_NoHoverControl": {
+      "v": 1,
+      "t": "With {0} and no <<hover control>> the vehicle will not be able to control altitude and may ditch",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourBombingRun.cs"
+    },
+    "Attribute_BreakoffAltitude": {
+      "v": 1,
+      "t": "Breakoff altitude (above sea level): {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_BreakoffAltitude_tip": {
+      "v": 1,
+      "t": "Finish the run if our altitude above sea level falls below this value. This is an important safety feature when engaging sea vehicles.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_Aircraft": {
+      "v": 1,
+      "t": "Attack run 3.0 (combines 1.0 and 2.0)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_Aircraft_desc": {
+      "v": 1,
+      "t": "Attack run on the target and flee to safe distance. Repeat.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_EngagementAltitude": {
+      "v": 1,
+      "t": "Engagement altitude (above target): {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_EngagementAltitude_tip": {
+      "v": 1,
+      "t": "The altitude above or below the target that we will use during attack run",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_IgnoreAltitude": {
+      "v": 1,
+      "t": "Ignore altitude for distance measurement",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_IgnoreAltitude_tip": {
+      "v": 1,
+      "t": "Determine whether or not we use altitude difference from target in our distance calculation. Disabling this might help if your plane tends to disengage without firing",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_UsePrediction": {
+      "v": 1,
+      "t": "Use prediction",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_UsePrediction_tip": {
+      "v": 1,
+      "t": "Determine whether we will pathind directly towards the enemy or their predicted position",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_PointDirect": {
+      "v": 1,
+      "t": "Point at which we return to aiming directly at target: {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_PointDirect_tip": {
+      "v": 1,
+      "t": "The point we can ignore prediction and aim directly at the target.  Useful for aiming dumb fires at the end of a run.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_FlyOverOrUturn": {
+      "v": 1,
+      "t": "Fly over the enemy or u-turn?",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "Attribute_FlyOverOrUturn_tip": {
+      "v": 1,
+      "t": "Determine whether we fly over the enemy or turn around to disengage",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    },
+    "String_Aircraft": {
+      "v": 1,
+      "t": "Attack run (3.0)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourAircraft.cs"
+    }
+  },
+  "Language": 1
+}

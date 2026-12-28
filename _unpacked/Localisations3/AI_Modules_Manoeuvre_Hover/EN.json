@@ -1,0 +1,143 @@
+{
+  "Items": {
+    "Attribute_HoverMovement": {
+      "v": 1,
+      "t": "Hover movement",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Attribute_HoverMovement_desc": {
+      "v": 2,
+      "t": "A good choice for hovercraft and helicopters. Most useful when the vehicle can hover, strafe, pitch and roll.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Attribute_YawLockDistance": {
+      "v": 2,
+      "t": "Yaw lock distance: {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Attribute_YawLockDistance_tip": {
+      "v": 1,
+      "t": "Out of combat stop using yaw for steering within this distance to the waypoint, only use forward/side movement. Will finish turning to the rotation given in the move command.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "String_StrafeUsage": {
+      "v": 1,
+      "t": "A POSITIVE control variable is strafe right. The set point is always 0. When above \"Yaw lock distance\" we cancel our lateral speed (using lateral speed as the process variable). When below \"Yaw lock distance\" the process variable is the left/right offset to the waypoint.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "String_PitchUsage": {
+      "v": 2,
+      "t": "The set point is the pitch we want and the process variable is the vehicle's current pitch. A POSITIVE control variable means a pitch down command and a NEGATIVE control variable means pitch up. When moving forwards or backwards more than 20% the pitch set point will come from \"Pitch for forwards...\" variable multiplied by the forward drive. Some behaviours specify the pitch to use as a set point and if that is the case then this manoeuvre will comply.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "String_RollUsage": {
+      "v": 2,
+      "t": "The set point is the roll we want and the process variable is the vehicle's current roll. A POSITIVE control variable means a roll right command and a NEGATIVE control variable means roll left. When strafing the roll set point will come from \"Roll for left/right....\" variable multiplied by the strafe drive. Some behaviours specify the roll to use as a set point and if that is the case then this manoeuvre will comply.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Message_WaypointYawLock": {
+      "v": 1,
+      "t": "Azimuth being controlled to aim at waypoint (yaw lock)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Message_DesiredRotation": {
+      "v": 1,
+      "t": "Azimuth being controlled to rotate to desired rotation",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Message_AzimuthTooHigh": {
+      "v": 1,
+      "t": "Not strafing. Azimuth too high.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Message_Move": {
+      "v": 1,
+      "t": "to move to waypoint",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Message_CancelLateralSpeedYawLock": {
+      "v": 1,
+      "t": "to cancel lateral speed (yaw lock)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Message_StrafingRight": {
+      "v": 1,
+      "t": "Strafing right {0}: {1}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Message_StrafingLeft": {
+      "v": 1,
+      "t": "Strafing left {0}: {1}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Issue_ReachAWaypointSuccessfully": {
+      "v": 1,
+      "t": "{0} requires <<strafing>> to reach a waypoint successfully.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Issue_TurnOn": {
+      "v": 1,
+      "t": "{0} benefits from <<turn on the spot>> or vehicle may become too slow to turn effectively.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Issue_StrafingIsRequired": {
+      "v": 1,
+      "t": "<<strafing>> is required to follow waypoints whilst we are pointing at our target.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Issue_HoverAxisIsRequired": {
+      "v": 1,
+      "t": "<<hover control>> using the hover axis is required for any altitude control at all.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Issue_SitStationary": {
+      "v": 1,
+      "t": "<<sit stationary without crashing>> will be required as forwards propulsion will be cut/reversed.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Issue_ForwardsPropulsion": {
+      "v": 1,
+      "t": "<<reverse>> will be required as forwards propulsion will be reversed.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Attribute_ReduceForwardWhileStillTurning": {
+      "v": 1,
+      "t": "Reduce forward and remove strafe while turning more than: {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "Attribute_ReduceForwardWhileStillTurning_tip": {
+      "v": 1,
+      "t": "While the vehicle still has more than this angle left to turn, it moves forward at only 30% power and stops strafing, so it can turn faster.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    },
+    "String_ForwardUsage2": {
+      "v": 1,
+      "t": "The distance is fed into the control module as the process variable and a set point of 0 is always maintained. A NEGATIVE control value will be a forwards command and a POSITIVE control value will be a backwards command. The control value is reduced to 30% while the vehicle still has more than the \"Reduce forward and remove strafe while turning more than\" angle to turn.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\ManoeuvreHover.cs"
+    }
+  },
+  "Language": 1
+}

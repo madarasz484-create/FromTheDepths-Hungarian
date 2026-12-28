@@ -1,0 +1,1823 @@
+{
+  "Items": {
+    "CategoryName_Build": {
+      "v": 1,
+      "t": "Bauen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_MapUi": {
+      "v": 1,
+      "t": "Karte",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ProfilingUi": {
+      "v": 1,
+      "t": "Profiler",
+      "s": 0,
+      "d": ""
+    },
+    "Name_D": {
+      "v": 1,
+      "t": "Rechts",
+      "s": 0,
+      "d": ""
+    },
+    "Name_A": {
+      "v": 1,
+      "t": "Links",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Jump": {
+      "v": 1,
+      "t": "Hoch",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Down": {
+      "v": 1,
+      "t": "Runter",
+      "s": 0,
+      "d": ""
+    },
+    "Name_W": {
+      "v": 1,
+      "t": "Vorwärts",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CopyInBuildMode": {
+      "v": 1,
+      "t": "Kopieren",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PasteInBuildMode": {
+      "v": 1,
+      "t": "Einfügen",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_Misc": {
+      "v": 1,
+      "t": "Sonstiges",
+      "s": 0,
+      "d": ""
+    },
+    "Name_FireVehicleOne": {
+      "v": 1,
+      "t": "Feuern",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PauseGame": {
+      "v": 1,
+      "t": "Pausieren",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_W": {
+      "v": 1,
+      "t": "bewegt den Charakter oder die Kamera vorwärts.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_A": {
+      "v": 1,
+      "t": "bewegt den Charakter oder die Kamera seitwärts nach links.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_S": {
+      "v": 1,
+      "t": "bewegt den Charakter oder die Kamera rückwärts.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_D": {
+      "v": 1,
+      "t": "bewegt den Charakter oder die Kamera nach rechts.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BuildRollLeft": {
+      "v": 1,
+      "t": "dreht die Ausrichtung des Blocks um die blaue Achse nach links.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BuildRollRight": {
+      "v": 1,
+      "t": "dreht die Ausrichtung des Blocks um die blaue Achse nach rechts.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Interact": {
+      "v": 1,
+      "t": "öffnet das Einstellungsfenster des Blocks, auf den du schaust.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BuildRotate": {
+      "v": 1,
+      "t": "dreht den zu platzierenden Block, solange du die Taste hältst.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SwapBlock": {
+      "v": 1,
+      "t": "wählt den Block unter dem Cursor zum Bauen aus (Pipette).",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LockRotation": {
+      "v": 1,
+      "t": "richtet den ausgewählten Block an der Kamera aus.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShrinkBlocks": {
+      "v": 1,
+      "t": "zeigt alle Blöcke des aktuellen Konstrukts an ihrem Platz verkleinert an.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Mirror": {
+      "v": 3,
+      "t": "setzt am Baucursor eine senkrechte Spiegelebene auf das aktuelle Konstrukt. Die waagerechte Ebene hat eine eigene Taste.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MirrorCentral": {
+      "v": 1,
+      "t": "erstellt eine Spiegelebene durch die Mitte des aktuellen Konstrukts (spiegelt von links nach rechts).",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Fill": {
+      "v": 1,
+      "t": "füllt die geschlossene Fläche automatisch mit dem ausgewählten Block.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Freeze": {
+      "v": 1,
+      "t": "hebt das Fahrzeug aus dem Wasser und fixiert es im Raum.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Replace": {
+      "v": 1,
+      "t": "ersetzt Blöcke durch den ausgewählten Block, solange du die Taste hältst.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PreviousVehicle": {
+      "v": 1,
+      "t": "setzt die Auswahl auf das Hauptkonstrukt zurück.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NextVehicle": {
+      "v": 2,
+      "t": "wählt das nächste Subkonstrukt aus.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ForceDisplay": {
+      "v": 1,
+      "t": "schaltet die Anzeige der Physikvektoren um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RenameBlock": {
+      "v": 1,
+      "t": "öffnet das Umbenennen-Fenster für den anvisierten Block.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CopyInBuildMode": {
+      "v": 1,
+      "t": "kopiert die Einstellungen des anvisierten Blocks in die Zwischenablage.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PasteInBuildMode": {
+      "v": 1,
+      "t": "überträgt die Einstellungen aus der Zwischenablage auf den anvisierten Block.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CutAways": {
+      "v": 1,
+      "t": "öffnet die Schnittansicht für das aktuelle Fahrzeug.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_DetectionView": {
+      "v": 1,
+      "t": "schaltet die Erfassungsansicht um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToggleSpecialBuildingView": {
+      "v": 1,
+      "t": "wechselt durch die speziellen Bauansichten.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Undo": {
+      "v": 2,
+      "t": "macht die letzte Bauaktion rückgängig.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Redo": {
+      "v": 2,
+      "t": "führt eine rückgängig gemachte Bauaktion erneut aus.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_EraseBlockGroup": {
+      "v": 1,
+      "t": "entfernt den ausgewählten Block und alle anderen Blöcke derselben verbundenen Blockgruppe.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToggleRepair": {
+      "v": 1,
+      "t": "schaltet die Reparaturtentakel des Charakters um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PreviousWeapon": {
+      "v": 2,
+      "t": "bewegt die Waffenauswahl nach unten.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NextWeapon": {
+      "v": 2,
+      "t": "bewegt die Waffenauswahl nach oben.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Jump": {
+      "v": 1,
+      "t": "bewegt den Charakter oder die Kamera nach oben.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Down": {
+      "v": 1,
+      "t": "bewegt den Charakter oder die Kamera nach unten.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ProjectileFollowCamera": {
+      "v": 1,
+      "t": "schaltet die Kameraverfolgung abgefeuerter Projektile um.",
+      "s": 0,
+      "d": ""
+    },
+    "ToggleCharactersSurfaceLatching": {
+      "v": 1,
+      "t": "schaltet das Haften des Charakters an Oberflächen um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BuildMode": {
+      "v": 1,
+      "t": "schaltet den Baumodus am nächsten Fahrzeug um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CycleResourceGive": {
+      "v": 1,
+      "t": "schaltet die Ressourcenversorgung vom Spieler an Fahrzeuge um. Wenn du mit lokalen Materialien spielst, kannst du mit dieser Taste die Abgabe von Materialien aus deinem Teamlager an nahe Fahrzeuge umschalten. Das ist vor allem im Kreativmodus nützlich, wo dein Team unbegrenzt Materialien hat, deine Fahrzeuge aber leerlaufen können.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FireVehicleOne": {
+      "v": 1,
+      "t": "feuert die ausgewählte(n) Fahrzeugwaffe(n) ab.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ItemPrimary": {
+      "v": 1,
+      "t": "löst die Primäraktion des ausgewählten Gegenstands aus.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ItemSecondary": {
+      "v": 1,
+      "t": "löst die Sekundäraktion des ausgewählten Gegenstands aus.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FocusCamera": {
+      "v": 1,
+      "t": "Richtet die Kamera auf das aus, was du ansiehst, und behält den Fokusabstand der Kamera bei.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FocusCameraAndAdjustDistance": {
+      "v": 1,
+      "t": "Richtet die Kamera auf das aus, was du ansiehst, und setzt den Fokusabstand der Kamera auf die Entfernung zum Ziel",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToggleBuildStyle": {
+      "v": 1,
+      "t": "wechselt zwischen den Baustilen.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToggleResourceView": {
+      "v": 1,
+      "t": "schaltet die Oberfläche für Ressourcen und Versorgungsgruppen um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_EnemySpawnUi": {
+      "v": 1,
+      "t": "schaltet das Fenster zum Spawnen von Feinden um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ProfilingUi": {
+      "v": 1,
+      "t": "schaltet das Profiler-Fenster um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MapUi": {
+      "v": 1,
+      "t": "schaltet die Karte um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ForceFleetUi": {
+      "v": 1,
+      "t": "schaltet das Fenster für Streitkräfte und Flotten um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AiControlUi": {
+      "v": 1,
+      "t": "schaltet das KI-Steuerungsfenster um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CharacterSheetUi": {
+      "v": 1,
+      "t": "schaltet das Charakterblatt um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_VehicleInfoUi": {
+      "v": 2,
+      "t": "schaltet das Fahrzeuginformationsfenster um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_InventoryUi": {
+      "v": 1,
+      "t": "schaltet das Bauinventar um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Benchmarker": {
+      "v": 1,
+      "t": "schaltet den Benchmark um.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PauseGame": {
+      "v": 1,
+      "t": "pausiert das Spiel oder setzt es fort.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Screenshot": {
+      "v": 1,
+      "t": "erstellt einen Screenshot im Spiel.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SpeedUpCamera": {
+      "v": 1,
+      "t": "erhöht die Kamerageschwindigkeit, solange gedrückt.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NextSong": {
+      "v": 1,
+      "t": "spielt den nächsten Song.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SlowDownTime": {
+      "v": 1,
+      "t": "verringert die Spielgeschwindigkeit auf minimal x0.1.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SpeedUpTime": {
+      "v": 1,
+      "t": "erhöht die Spielgeschwindigkeit auf maximal x1.0.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AllowLookInUi": {
+      "v": 1,
+      "t": "Erlaubt vorübergehend die Steuerung der Kamera, während ein Fenster geöffnet ist",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShowMouseAndExtendedOptions": {
+      "v": 1,
+      "t": "Zeigt die Maus auch außerhalb von Fenstern an und blendet zusätzliche, bedienbare Infos im HUD ein",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PermaBuild": {
+      "v": 1,
+      "t": "Aktiviert einen Modus, in dem du entweder neue Blöcke in jede freie Position setzt oder vorhandene Blöcke aus jeder belegten Position entfernst. Nützlich, um Leerraum um empfindliche Komponenten zu füllen oder einen Abschnitt des Fahrzeugs zu räumen",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CaptureBuildGuideStage": {
+      "v": 1,
+      "t": "Zeichnet beim Bauen an einem Fahrzeug dessen Zustand als Schritt einer Bauanleitung auf und bittet dich um eine Beschreibung. So kannst du eigene Bauanleitungen erstellen. Wenn du fertig bist, gehe zur Modding-Oberfläche, erstelle eine Bauanleitung oder wähle eine vorhandene aus und drücke die Schaltfläche, um deine aufgezeichnete Anleitung einzufügen. Wenn du mit dem Ergebnis zufrieden bist, speichere die Mod, in der sie liegt. Diese Funktion ist hauptsächlich für Entwickler und Content-Ersteller gedacht.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ForceGarbageCollector": {
+      "v": 1,
+      "t": "Erzwingt einen Durchlauf des .NET-Garbage-Collectors.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ClearDevConsole": {
+      "v": 1,
+      "t": "Leert die Entwicklerkonsole und blendet sie bis zur nächsten Ausnahme aus. Nur für Entwickler.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToggleDevConsole": {
+      "v": 1,
+      "t": "Blendet die Entwicklerkonsole automatisch aus, bis diese Taste erneut gedrückt wird. Nur für Entwickler.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PrefabMode": {
+      "v": 1,
+      "t": "Öffnet das Fenster zum Erstellen von Vorlagen; dort kannst du auch eine vorhandene laden",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SubobjectMode": {
+      "v": 1,
+      "t": "Subobjekte speichern und laden",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_InGame": {
+      "v": 1,
+      "t": "Im Spiel",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Screenshot": {
+      "v": 1,
+      "t": "Screenshot",
+      "s": 0,
+      "d": ""
+    },
+    "Name_SlowDownTime": {
+      "v": 1,
+      "t": "Spiel verlangsamen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_SpeedUpTime": {
+      "v": 1,
+      "t": "Spiel beschleunigen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleResourceView": {
+      "v": 1,
+      "t": "Ressourcenansicht",
+      "s": 0,
+      "d": ""
+    },
+    "Name_EnemySpawnUi": {
+      "v": 1,
+      "t": "Feinde spawnen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ForceFleetUi": {
+      "v": 1,
+      "t": "Flottenanzeige",
+      "s": 0,
+      "d": ""
+    },
+    "Name_AiControlUi": {
+      "v": 1,
+      "t": "KI-Liste",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CharacterSheetUi": {
+      "v": 1,
+      "t": "Charakterblatt",
+      "s": 0,
+      "d": ""
+    },
+    "Name_VehicleInfoUi": {
+      "v": 1,
+      "t": "Fahrzeuginfo",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_Camera": {
+      "v": 1,
+      "t": "Kamera",
+      "s": 0,
+      "d": ""
+    },
+    "Name_S": {
+      "v": 1,
+      "t": "Rückwärts",
+      "s": 0,
+      "d": ""
+    },
+    "Name_SpeedUpCamera": {
+      "v": 1,
+      "t": "Schnelle Kamera",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ProjectileFollowCamera": {
+      "v": 1,
+      "t": "Projektil folgen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_FocusCamera": {
+      "v": 1,
+      "t": "Kamera fokussieren",
+      "s": 0,
+      "d": ""
+    },
+    "Name_FocusCameraAndAdjustDistance": {
+      "v": 1,
+      "t": "Kamera fokussieren und anpassen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_HeadTorch": {
+      "v": 1,
+      "t": "Stirnlampe",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HeadTorch": {
+      "v": 1,
+      "t": "Schaltet die Stirnlampe an/aus.",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_Actions": {
+      "v": 1,
+      "t": "Aktionen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Interact": {
+      "v": 1,
+      "t": "Hauptinteraktion",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ItemPrimary": {
+      "v": 1,
+      "t": "Primäraktion",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ItemSecondary": {
+      "v": 1,
+      "t": "Sekundäraktion",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PreviousWeapon": {
+      "v": 1,
+      "t": "Vorherige Waffe",
+      "s": 0,
+      "d": ""
+    },
+    "Name_NextWeapon": {
+      "v": 1,
+      "t": "Nächste Waffe",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BuildMode": {
+      "v": 1,
+      "t": "Baumodus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleBuildStyle": {
+      "v": 1,
+      "t": "Baustil",
+      "s": 0,
+      "d": ""
+    },
+    "Name_InventoryUi": {
+      "v": 1,
+      "t": "Bauinventar",
+      "s": 0,
+      "d": ""
+    },
+    "Name_DetectionView": {
+      "v": 1,
+      "t": "Erfassungsansicht",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PrefabMode": {
+      "v": 1,
+      "t": "Vorlagenmodus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_SubobjectMode": {
+      "v": 1,
+      "t": "Subobjektmodus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BuildRotate": {
+      "v": 1,
+      "t": "Block drehen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_LockRotation": {
+      "v": 1,
+      "t": "Block ausrichten",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BuildRollLeft": {
+      "v": 1,
+      "t": "Block nach links rollen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BuildRollRight": {
+      "v": 1,
+      "t": "Block nach rechts rollen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ShrinkBlocks": {
+      "v": 1,
+      "t": "Blöcke klein anzeigen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_RenameBlock": {
+      "v": 1,
+      "t": "Block umbenennen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleSpecialBuildingView": {
+      "v": 1,
+      "t": "Bauansichten",
+      "s": 0,
+      "d": ""
+    },
+    "Name_SwapBlock": {
+      "v": 1,
+      "t": "Blockpipette",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Mirror": {
+      "v": 1,
+      "t": "Spiegeln",
+      "s": 0,
+      "d": ""
+    },
+    "Name_MirrorCentral": {
+      "v": 1,
+      "t": "Zentrale Spiegelung",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Fill": {
+      "v": 1,
+      "t": "Füllen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Freeze": {
+      "v": 1,
+      "t": "Fahrzeug einfrieren",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Replace": {
+      "v": 1,
+      "t": "Ersetzen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Undo": {
+      "v": 1,
+      "t": "Rückgängig",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Redo": {
+      "v": 1,
+      "t": "Wiederherstellen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_EraseBlockGroup": {
+      "v": 1,
+      "t": "Gruppe entfernen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PermaBuild": {
+      "v": 1,
+      "t": "Dauerbau",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PreviousVehicle": {
+      "v": 1,
+      "t": "Zurück zum Hauptkonstrukt",
+      "s": 0,
+      "d": ""
+    },
+    "Name_NextVehicle": {
+      "v": 1,
+      "t": "Nächstes Subkonstrukt",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ForceDisplay": {
+      "v": 1,
+      "t": "Physik anzeigen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CutAways": {
+      "v": 1,
+      "t": "Schnittansicht",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_Avatar": {
+      "v": 1,
+      "t": "Charakter",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleCharactersSurfaceLatching": {
+      "v": 1,
+      "t": "Haftende Füße",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleRepair": {
+      "v": 1,
+      "t": "Reparatur umschalten",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CycleResourceGive": {
+      "v": 1,
+      "t": "Ressourcen abgeben",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_UI": {
+      "v": 1,
+      "t": "Benutzeroberfläche",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PreviousTab": {
+      "v": 1,
+      "t": "Vorheriger Reiter",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PreviousTab": {
+      "v": 2,
+      "t": "Wechselt zum vorherigen Reiter des Fensters.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_NextTab": {
+      "v": 1,
+      "t": "Nächster Reiter",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NextTab": {
+      "v": 2,
+      "t": "Wechselt zum nächsten Reiter des Fensters.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_AllowLookInUi": {
+      "v": 1,
+      "t": "Kamera im Fenster bewegen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ShowMouseAndExtendedOptions": {
+      "v": 1,
+      "t": "Erweiterte Optionen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CaptureBuildGuideStage": {
+      "v": 1,
+      "t": "Bauanleitung aufzeichnen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_NextSong": {
+      "v": 1,
+      "t": "Nächster Song",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Benchmarker": {
+      "v": 1,
+      "t": "Benchmark",
+      "s": 0,
+      "d": ""
+    },
+    "Name_FeedbackUi": {
+      "v": 2,
+      "t": "Protokoll öffnen",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FeedbackUi": {
+      "v": 2,
+      "t": "Öffnet das Protokoll",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ForceGarbageCollector": {
+      "v": 1,
+      "t": "Garbage Collection",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleDevConsole": {
+      "v": 1,
+      "t": "Entwicklerkonsole",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ClearDevConsole": {
+      "v": 1,
+      "t": "Entwicklerkonsole leeren",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ConnectionRuleMode": {
+      "v": 1,
+      "t": "Verbindungsregeln deaktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ConnectionRuleMode": {
+      "v": 1,
+      "t": "Erlaubt freies Bauen im Baumodus. Achte darauf, dass alles verbunden ist, wenn du den Baumodus verlässt, sonst fallen deine Teile ab!",
+      "s": 0,
+      "d": ""
+    },
+    "Name_DisableAnnotations": {
+      "v": 1,
+      "t": "Anmerkung deaktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_DisableAnnotations": {
+      "v": 1,
+      "t": "Deaktiviert die Anmerkung, die du gerade ansiehst (falls zutreffend)",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PlaceDecoration": {
+      "v": 1,
+      "t": "Dekoration am Block unter dem Mauszeiger platzieren",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PlaceDecoration": {
+      "v": 1,
+      "t": "Platziert eine Dekoration. Dekorationen sind wie Imitatoren, haben aber keinen physischen Block. Sie sind einfach mit normalen Blöcken verknüpft. Deshalb ist die Dekoration dem Imitator in den meisten Fällen überlegen.",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_Developer": {
+      "v": 1,
+      "t": "Entwickler und Übersetzer",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CampaignMissionView": {
+      "v": 1,
+      "t": "Missionsansicht der Kampagne",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CampaignMissionView": {
+      "v": 1,
+      "t": "Schaltet die Missionsansicht in der Kampagne um",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CampaignDiplomacyView": {
+      "v": 1,
+      "t": "Diplomatieansicht der Kampagne",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CampaignDiplomacyView": {
+      "v": 1,
+      "t": "Schaltet die Diplomatieansicht in der Kampagne um",
+      "s": 0,
+      "d": ""
+    },
+    "Name_MultiplayerConnectionInfo": {
+      "v": 1,
+      "t": "Mehrspieler-Verbindungsinfo",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MultiplayerConnectionInfo": {
+      "v": 1,
+      "t": "Zeigt Informationen zu den Mehrspieler-Verbindungen an",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ChangeMultiplayerChatMode": {
+      "v": 1,
+      "t": "Mehrspieler-Chatmodus wechseln",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ChangeMultiplayerChatMode": {
+      "v": 1,
+      "t": "Wechselt zwischen Chat an alle und Teamchat.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_HudOn": {
+      "v": 1,
+      "t": "HUD ein- und ausblenden",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HudOn": {
+      "v": 1,
+      "t": "Schaltet das HUD um, nützlich für Bilder",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraPitchUp": {
+      "v": 1,
+      "t": "Kamera nach oben neigen",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraPitchUp": {
+      "v": 1,
+      "t": "Dreht die Kamera nach oben",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraPitchDown": {
+      "v": 1,
+      "t": "Kamera nach unten neigen",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraPitchDown": {
+      "v": 1,
+      "t": "Dreht die Kamera nach unten",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraYawLeft": {
+      "v": 1,
+      "t": "Kamera nach links schwenken",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraYawLeft": {
+      "v": 1,
+      "t": "Dreht die Kamera nach links",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraYawRight": {
+      "v": 1,
+      "t": "Kamera nach rechts schwenken",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraYawRight": {
+      "v": 1,
+      "t": "Dreht die Kamera nach rechts",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ZoomIn": {
+      "v": 1,
+      "t": "Hineinzoomen",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ZoomIn": {
+      "v": 1,
+      "t": "Verringert bei jedem Tastendruck das Sichtfeld der Kamera oder bewegt sie näher an den Fokuspunkt.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ZoomOut": {
+      "v": 1,
+      "t": "Herauszoomen",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ZoomOut": {
+      "v": 1,
+      "t": "Vergrößert bei jedem Tastendruck das Sichtfeld der Kamera oder bewegt sie weiter vom Fokuspunkt weg.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ZoomIn2": {
+      "v": 1,
+      "t": "Hineinzoomen (gedrückt halten)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ZoomIn2": {
+      "v": 1,
+      "t": "Verringert das Sichtfeld der Kamera oder bewegt sie näher an den Fokuspunkt.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ZoomOut2": {
+      "v": 1,
+      "t": "Herauszoomen (gedrückt halten)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ZoomOut2": {
+      "v": 1,
+      "t": "Vergrößert das Sichtfeld der Kamera oder bewegt sie weiter vom Fokuspunkt weg.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleCameraSmoothing": {
+      "v": 1,
+      "t": "Kameraglättung umschalten",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToggleCameraSmoothing": {
+      "v": 1,
+      "t": "Schaltet die Kameraglättung für Kameramodi außerhalb des Baumodus um.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PrimaryAction": {
+      "v": 1,
+      "t": "Primäraktion",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PrimaryAction": {
+      "v": 1,
+      "t": "führt je nach Kontext die Primäraktion aus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Place": {
+      "v": 1,
+      "t": "Als Dekoration platzieren",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Place": {
+      "v": 1,
+      "t": "Erstellt am nächsten Block eine Dekoration mit Mesh, Position, Drehung und Farbe des im Inventar ausgewählten Blocks.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_IncrementSliderValue": {
+      "v": 1,
+      "t": "Schiebereglerwert erhöhen",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_IncrementSliderValue": {
+      "v": 1,
+      "t": "Erhöht den Wert eines Schiebereglers unter dem Cursor um einen festen Schritt.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_DecrementSliderValue": {
+      "v": 1,
+      "t": "Schiebereglerwert verringern",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_DecrementSliderValue": {
+      "v": 1,
+      "t": "Verringert den Wert eines Schiebereglers unter dem Cursor um einen festen Schritt.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Toolbar": {
+      "v": 1,
+      "t": "Werkzeugleiste {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Toolbar": {
+      "v": 1,
+      "t": "Wählt Position {0} der Werkzeugleiste aus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_SynchLocalisationTool": {
+      "v": 1,
+      "t": "Übersetzungswerkzeug synchronisieren",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SynchLocalisationTool": {
+      "v": 1,
+      "t": "Öffnet im Übersetzungswerkzeug einen Reiter mit dem gerade angezeigten Text",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Swap": {
+      "v": 1,
+      "t": "Zu Englisch wechseln (und zurück)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Swap": {
+      "v": 1,
+      "t": "Stellt das Spiel auf die englische Übersetzung um (und wieder zurück)",
+      "s": 0,
+      "d": ""
+    },
+    "Name_MiscToolsUI": {
+      "v": 1,
+      "t": "Bauwerkzeuge",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MiscToolsUI": {
+      "v": 1,
+      "t": "schaltet das Bauwerkzeug-Fenster um.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToggleRecording": {
+      "v": 1,
+      "t": "Videoaufnahme umschalten",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToggleRecording": {
+      "v": 1,
+      "t": "Startet oder stoppt die Videoaufnahme in deinen Videos-Ordner.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraFollowPrev": {
+      "v": 2,
+      "t": "Vorheriges Konstrukt steuern",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraFollowPrev": {
+      "v": 2,
+      "t": "Steuert das vorherige verbündete Konstrukt. Du kannst auch einfach das gewünschte Konstrukt anklicken.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraCycleMode": {
+      "v": 1,
+      "t": "Kameramodus wechseln",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraCycleMode": {
+      "v": 2,
+      "t": "Wechselt zwischen freier Kamera, Konstrukt- und Avatarkamera",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraFollowNext": {
+      "v": 2,
+      "t": "Nächstes Konstrukt steuern",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraFollowNext": {
+      "v": 2,
+      "t": "Steuert das nächste verbündete Konstrukt. Du kannst auch einfach das gewünschte Konstrukt anklicken.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraLookAtPrev": {
+      "v": 1,
+      "t": "Kamera auf vorheriges Fahrzeug",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraLookAtPrev": {
+      "v": 1,
+      "t": "Legt das vorherige Fahrzeug als Ziel fest, dem die Kamera mit ihrer Drehung folgt",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraClearTarget": {
+      "v": 2,
+      "t": "Kameraziel umschalten",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraClearTarget": {
+      "v": 2,
+      "t": "Visiert ein Konstrukt an (richtet die Kamera darauf) oder hebt das bestehende Ziel auf",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraLookAtNext": {
+      "v": 1,
+      "t": "Kamera auf nächstes Fahrzeug",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraLookAtNext": {
+      "v": 1,
+      "t": "Legt das nächste Fahrzeug als Ziel fest, dem die Kamera mit ihrer Drehung folgt",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraPositionPrev": {
+      "v": 1,
+      "t": "Kamera auf vorherige Position",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraPositionPrev": {
+      "v": 1,
+      "t": "Setzt die Kamera auf die vorherige gespeicherte Position im Fahrzeug",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraAddRemovePosition": {
+      "v": 2,
+      "t": "Kameraposition bearbeiten",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraAddRemovePosition": {
+      "v": 2,
+      "t": "Kamerapositionen konfigurieren/hinzufügen/entfernen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraPositionNext": {
+      "v": 1,
+      "t": "Kamera auf nächste Position",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraPositionNext": {
+      "v": 1,
+      "t": "Setzt die Kamera auf die nächste gespeicherte Position im Fahrzeug",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraToggleConstructControl": {
+      "v": 1,
+      "t": "Zwischen Konstrukt- und Kamerasteuerung wechseln",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraToggleConstructControl": {
+      "v": 2,
+      "t": "Schaltet um, ob WSAD die Kamera oder das Konstrukt steuert. Gilt nicht im \"Simultanmodus\"",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraFireMode": {
+      "v": 1,
+      "t": "Waffensteuerungsmodus umschalten",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraFireMode": {
+      "v": 2,
+      "t": "Schaltet die Waffensteuerung an/aus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraReset": {
+      "v": 1,
+      "t": "Kamera zurücksetzen",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraReset": {
+      "v": 2,
+      "t": "Kehrt in den freien Kameramodus zurück",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraToggleControls": {
+      "v": 1,
+      "t": "Kamerasteuerung ein-/ausblenden",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraToggleControls": {
+      "v": 1,
+      "t": "Schaltet die Anzeige der Kamerasteuerung im HUD um",
+      "s": 0,
+      "d": ""
+    },
+    "Name_AvatarSpawnDestroy": {
+      "v": 1,
+      "t": "Avatar spawnen/zerstören",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AvatarSpawnDestroy": {
+      "v": 1,
+      "t": "Spawnt den Avatar am nächsten Block oder zerstört ihn, falls er bereits existiert",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot1": {
+      "v": 1,
+      "t": "Waffengruppe 1",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot1": {
+      "v": 1,
+      "t": "Wählt Waffengruppe 1 aus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot2": {
+      "v": 1,
+      "t": "Waffengruppe 2",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot2": {
+      "v": 1,
+      "t": "Wählt Waffengruppe 2 aus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot3": {
+      "v": 1,
+      "t": "Waffengruppe 3",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot3": {
+      "v": 1,
+      "t": "Wählt Waffengruppe 3 aus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot4": {
+      "v": 1,
+      "t": "Waffengruppe 4",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot4": {
+      "v": 1,
+      "t": "Wählt Waffengruppe 4 aus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot5": {
+      "v": 1,
+      "t": "Waffengruppe 5",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot5": {
+      "v": 1,
+      "t": "Wählt Waffengruppe 5 aus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot6": {
+      "v": 1,
+      "t": "Waffengruppe 6",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot6": {
+      "v": 1,
+      "t": "Wählt Waffengruppe 6 aus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot7": {
+      "v": 1,
+      "t": "Waffengruppe 7",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot7": {
+      "v": 1,
+      "t": "Wählt Waffengruppe 7 aus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot8": {
+      "v": 1,
+      "t": "Waffengruppe 8",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot8": {
+      "v": 1,
+      "t": "Wählt Waffengruppe 8 aus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlot9": {
+      "v": 1,
+      "t": "Waffengruppe 9",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlot9": {
+      "v": 1,
+      "t": "Wählt Waffengruppe 9 aus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlotAll": {
+      "v": 1,
+      "t": "Alle Waffen auswählen",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlotAll": {
+      "v": 1,
+      "t": "Wählt alle Waffen aus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_WeaponSlotNone": {
+      "v": 1,
+      "t": "Waffenauswahl aufheben",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WeaponSlotNone": {
+      "v": 1,
+      "t": "Hebt die Auswahl aller Waffen auf",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraPositionWrite": {
+      "v": 1,
+      "t": "Gespeicherte Kameraposition aktualisieren",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Name_CameraPositionWrite": {
+      "v": 2,
+      "t": "Ersetzt die gespeicherte Kameraposition durch die aktuelle Position der Kamera",
+      "s": 0,
+      "d": ""
+    },
+    "Name_AllowLookOutOfUi": {
+      "v": 1,
+      "t": "Kamera außerhalb von Fenstern bewegen",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AllowLookOutOfUi": {
+      "v": 1,
+      "t": "Erlaubt vorübergehend die Steuerung der Kamera, wenn KEIN Fenster geöffnet ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ThirdPersonCamera": {
+      "v": 1,
+      "t": "Third-Person-Kamera",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ThirdPersonCamera": {
+      "v": 1,
+      "t": "Schaltet die Third-Person-Kamera an/aus.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CameraConstructMode": {
+      "v": 1,
+      "t": "Konstrukt-Kameramodus",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CameraConstructMode": {
+      "v": 1,
+      "t": "Wechselt direkt in den Konstrukt-Kameramodus",
+      "s": 0,
+      "d": ""
+    },
+    "Name_CycleActiveController": {
+      "v": 1,
+      "t": "Aktiven Controller wechseln",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CycleActiveController": {
+      "v": 1,
+      "t": "Wechselt der Reihe nach durch die aktiven Controller",
+      "s": 0,
+      "d": ""
+    },
+    "Name_ToolMode": {
+      "v": 1,
+      "t": "Werkzeugmodus",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ToolMode": {
+      "v": 1,
+      "t": "Schaltet die Verwendung von Werkzeugen um",
+      "s": 0,
+      "d": ""
+    },
+    "Name_AltScroll": {
+      "v": 1,
+      "t": "Waffengruppen scrollen",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AltScroll": {
+      "v": 1,
+      "t": "Lässt das Mausrad die Waffengruppen wechseln statt den Fernglas-Zoom zu ändern, solange diese Eingabe gehalten wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_PinInteractionTip": {
+      "v": 1,
+      "t": "Block-Tooltip anheften",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PinInteractionTip": {
+      "v": 1,
+      "t": "Heftet den Tooltip des gerade angezeigten Blocks an",
+      "s": 0,
+      "d": ""
+    },
+    "Name_MirrorCentralHorizontal": {
+      "v": 1,
+      "t": "Zentrale horizontale Spiegelung",
+      "s": 0,
+      "d": ""
+    },
+    "Name_MirrorHorizontal": {
+      "v": 1,
+      "t": "Horizontale Spiegelung",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MirrorCentralHorizontal": {
+      "v": 2,
+      "t": "legt eine horizontale Spiegelebene durch die Mitte des aktuellen Konstrukts, die von oben nach unten spiegelt.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MirrorHorizontal": {
+      "v": 2,
+      "t": "setzt am Baucursor eine horizontale Spiegelebene. Zusammen mit der senkrechten Spiegelebene baust du alle vier Viertel auf einmal.",
+      "s": 0,
+      "d": ""
+    },
+    "CategoryName_Breadboard": {
+      "v": 1,
+      "t": "Steckplatine",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardDelete": {
+      "v": 1,
+      "t": "Löschen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardNextAnchor": {
+      "v": 1,
+      "t": "Nächster Anker",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardUndo": {
+      "v": 1,
+      "t": "Rückgängig",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardRedo": {
+      "v": 1,
+      "t": "Wiederherstellen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardSelectAll": {
+      "v": 1,
+      "t": "Alles auswählen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardSelectInView": {
+      "v": 1,
+      "t": "In der Ansicht auswählen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardCopy": {
+      "v": 1,
+      "t": "Kopieren",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardPaste": {
+      "v": 1,
+      "t": "Einfügen",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardPlacePrinter": {
+      "v": 1,
+      "t": "Wertanzeige platzieren",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardPlaceAnchor": {
+      "v": 1,
+      "t": "Anker platzieren",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardPlaceComment": {
+      "v": 1,
+      "t": "Kommentar platzieren",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardPlaceMaths": {
+      "v": 1,
+      "t": "Mathematikauswerter platzieren",
+      "s": 0,
+      "d": ""
+    },
+    "Name_BreadboardHelpLabels": {
+      "v": 1,
+      "t": "Hilfetexte",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardDelete": {
+      "v": 1,
+      "t": "löscht die ausgewählten Komponenten oder die Verbindungen des ausgewählten Anschlusses.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardNextAnchor": {
+      "v": 1,
+      "t": "verschiebt die Ansicht zum nächsten Anker.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardUndo": {
+      "v": 1,
+      "t": "macht die letzte Änderung an der Steckplatine rückgängig.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardRedo": {
+      "v": 1,
+      "t": "stellt die zuletzt rückgängig gemachte Änderung wieder her.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardSelectAll": {
+      "v": 1,
+      "t": "wählt alle Komponenten auf der Steckplatine aus.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardSelectInView": {
+      "v": 1,
+      "t": "wählt die sichtbaren Komponenten aus.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardCopy": {
+      "v": 1,
+      "t": "kopiert die ausgewählten Komponenten.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardPaste": {
+      "v": 1,
+      "t": "fügt die kopierten Komponenten an der Mausposition ein.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardPlacePrinter": {
+      "v": 1,
+      "t": "platziert eine Wertanzeige an der Mausposition.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardPlaceAnchor": {
+      "v": 1,
+      "t": "platziert einen Anker an der Mausposition.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardPlaceComment": {
+      "v": 1,
+      "t": "platziert einen Kommentar an der Mausposition.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardPlaceMaths": {
+      "v": 1,
+      "t": "platziert einen Mathematikauswerter an der Mausposition.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BreadboardHelpLabels": {
+      "v": 1,
+      "t": "blendet die Liste der Steckplatinen-Steuerung ein oder aus.",
+      "s": 0,
+      "d": ""
+    },
+    "Name_StepFrameForward": {
+      "v": 1,
+      "t": "Schritt vorwärts",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StepFrameForward": {
+      "v": 1,
+      "t": "lässt das pausierte Spiel einen Frame weiterlaufen.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

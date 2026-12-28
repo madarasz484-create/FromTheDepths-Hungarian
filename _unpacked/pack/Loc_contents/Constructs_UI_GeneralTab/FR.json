@@ -1,0 +1,677 @@
+{
+  "Items": {
+    "Button_Reset": {
+      "v": 1,
+      "t": "Réinitialiser",
+      "s": 0,
+      "d": ""
+    },
+    "Button_EditThisColor_Tip": {
+      "v": 1,
+      "t": "Modifier cette couleur",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MeasureCruiseSpeed_Now": {
+      "v": 1,
+      "t": "Mesurer la vitesse de croisière maintenant",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MeasureCruiseSpeed_Tip": {
+      "v": 1,
+      "t": "Le véhicule mesurera sa vitesse de croisière dès que possible",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MeasureCruiseSpeed_Tip2": {
+      "v": 1,
+      "t": "Cliquez pour mesurer la vitesse de croisière du véhicule. Cette mesure vous permet d'activer le mode croisière pour le déplacement des unités hors jeu (sur la carte, par exemple). Une fois la mesure terminée, le jeu mesurera aussi la consommation de puissance, de carburant et de matériaux de toute la propulsion. En réduisant la vitesse et la consommation de ressources du véhicule pendant la mesure, vous lui permettrez de se déplacer plus efficacement sur la carte.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MeasureCruiseSpeed_Waiting": {
+      "v": 1,
+      "t": "<i>Mesure de la vitesse de croisière en attente</i>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ProtectionOfBlocks": {
+      "v": 1,
+      "t": "Annuler la protection des blocs issue de la logique de connexion de la v3.1.0",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ProtectionOfBlocks_Tip": {
+      "v": 1,
+      "t": "La v3.1.0 a introduit une nouvelle logique de connexion. Les blocs posés avant cette version conservent l'ancienne logique. Cliquez ici pour retirer cette protection, si vous le souhaitez. Les règles de connexion seront désactivées pour éviter que des blocs ne tombent aussitôt, mais il se peut que vous deviez en reconnecter certains avant de réactiver ces règles (retour arrière en mode construction).",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Reset_Tip": {
+      "v": 1,
+      "t": "Réinitialiser toutes les statistiques",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StlFileOfThisVehicle": {
+      "v": 1,
+      "t": "Créer un fichier STL de ce véhicule ({0} sommets)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StlFileOfThisVehicle_Tip": {
+      "v": 1,
+      "t": "Enregistre un fichier STL de ce véhicule à la racine de votre dossier From the Depths dans Mes documents. Le fichier STL est consultable dans un logiciel de modélisation 3D et, en théorie, imprimable en 3D. Rien ne garantit toutefois que l'impression réussisse.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AirDensity": {
+      "v": 1,
+      "t": "Densité de l'air à cette altitude {0} %",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AirDensity_Tip": {
+      "v": 1,
+      "t": "Ajuste la poussée et la portance de la propulsion : réacteurs, gouvernes, ailes et pales d'hélicoptère.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Altitude": {
+      "v": 1,
+      "t": "Altitude {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AmmoCost": {
+      "v": 2,
+      "t": "Coût en munitions : <b><color=green>{0}</color></b> matériaux",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AmmoCost_Tip": {
+      "v": 1,
+      "t": "Le coût total en matériaux des munitions stockées dans les chargeurs, râteliers et autres de canons et de missiles",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AmmoUsage": {
+      "v": 1,
+      "t": "Consommation de matériaux des armes <b><color=green>{0}</color></b> matériaux par minute. Les caisses de munitions permettent une consommation de {1} par minute.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AmmoUsage_Tip": {
+      "v": 1,
+      "t": "Une estimation de la consommation maximale de matériaux comme munitions, toutes armes en train de tirer",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AngularDrag": {
+      "v": 2,
+      "t": "{0}\nTraînée angulaire : {1} {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Blocks": {
+      "v": 5,
+      "t": "Blocs : <b><color=green>{0}</color></b> intacts sur un total de <b><color=green>{1}</color></b>. Volume {2} m³, cellules utilisées <b><color=green>{3}</color></b> (<b><color=green>{4}</color></b> sur les sous-constructions)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CostMaterials": {
+      "v": 1,
+      "t": "Coût <b><color=green>{0}</color></b> matériaux",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CostMaterials_Tip": {
+      "v": 2,
+      "t": "Le coût total en matériaux des blocs intacts (hors contenu) de la coque, de tous les sous-objets et de tous les drones.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CruiseSpeed": {
+      "v": 2,
+      "t": "Mode de vitesse « Vitesse de croisière » :{4}<<{0} m/s>> {5}{4}Consommation de puissance à la vitesse de croisière <<{1}>>{4}Consommation de matériaux des réacteurs personnalisés <<{2} par seconde>>{4}Consommation de matériaux des hélices et réacteurs à vapeur <<{3} par seconde>>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DisplayedInThisSection": {
+      "v": 1,
+      "t": "<i>Les valeurs de performance « hors jeu » sont affichées dans cette section.</i>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragBack": {
+      "v": 1,
+      "t": "Traînée (arrière)\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragDown": {
+      "v": 1,
+      "t": "Traînée (bas)\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragForward": {
+      "v": 1,
+      "t": "Traînée (avant)\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragLeft": {
+      "v": 1,
+      "t": "Traînée (gauche)\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragRight": {
+      "v": 1,
+      "t": "Traînée (droite)\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragUp": {
+      "v": 1,
+      "t": "Traînée (haut)\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ElectricPower": {
+      "v": 1,
+      "t": "Production de puissance des moteurs électriques {0}, issue de {1} moteurs électriques, la capacité des batteries connectées étant remplie à {2} %. Priorité hors jeu {3}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ElectricPower_Tip": {
+      "v": 1,
+      "t": "Aucune puissance électrique",
+      "s": 0,
+      "d": ""
+    },
+    "Display_EnergyCost": {
+      "v": 1,
+      "t": "Coût en énergie : <b><color=green>{0}</color></b> matériaux",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FuelUsage": {
+      "v": 1,
+      "t": "Consommation de matériaux moteur/CJE <b><color=green>{0}</color></b> matériaux par minute. Les réservoirs de carburant permettent une consommation de {1} par minute.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FuelUsage_Tip": {
+      "v": 1,
+      "t": "Une estimation de la consommation maximale de matériaux comme carburant par minute, tous moteurs et réacteurs personnalisés tournant au maximum",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Gravity": {
+      "v": 1,
+      "t": "Gravité à cette altitude {0} %",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Jet/IonThrustToCancel": {
+      "v": 1,
+      "t": "Un angle d'élévation de {0}{1} est nécessaire pour que la poussée des réacteurs ou des propulseurs ioniques de votre véhicule compense sa masse à une altitude juste au-dessus du niveau de la mer, si vous n'aviez aucune aile.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_LengthWidthHeight": {
+      "v": 3,
+      "t": "Longueur : <b><color=green>{0}</color></b>, largeur : <b><color=green>{1}</color></b>, hauteur : <b><color=green>{2}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaxAltitude": {
+      "v": 1,
+      "t": "Altitude maximale hors jeu {0} m.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaxPowerCreation": {
+      "v": 3,
+      "t": "Production de puissance des moteurs à carburant {0}, et puissance par matériau brûlé de {1}. Priorité hors jeu {2}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaxPowerCreation_Tip": {
+      "v": 1,
+      "t": "Aucune puissance de moteur à carburant",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaxSpeed": {
+      "v": 3,
+      "t": "Mode de vitesse « Vitesse maximale » :{4}<<{0} m/s>> {5}{4}Consommation de puissance à la vitesse maximale <<{1}>>{4}Consommation de matériaux des réacteurs personnalisés <<{2} par seconde>>{4}Consommation de matériaux des hélices et réacteurs à vapeur <<{3} par seconde>>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MeasureCruiseSpeedNow": {
+      "v": 1,
+      "t": "Vitesse de croisière pas encore mesurée : appuyez sur « Mesurer la vitesse de croisière maintenant »",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SteamPower": {
+      "v": 1,
+      "t": "Production de puissance des machines à vapeur {0}, et puissance par matériau brûlé de {1}. Priorité hors jeu {2}. {3} % (max) consacrés à la charge des batteries hors jeu.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SteamPower_Tip": {
+      "v": 1,
+      "t": "Aucune puissance de machine à vapeur",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SubConstructDragFactor": {
+      "v": 1,
+      "t": "Multiplicateur de traînée des sous-constructions\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Velocity": {
+      "v": 1,
+      "t": "Vitesse {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Weight": {
+      "v": 1,
+      "t": "Poids : <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WingsToCancel": {
+      "v": 1,
+      "t": "Une vitesse de {0} m/s est nécessaire pour que les ailes de votre véhicule compensent sa masse à une altitude juste au-dessus du niveau de la mer.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CameraPositionsCustom": {
+      "v": 1,
+      "t": "Utiliser des positions de caméra personnalisées",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CameraPositionsCustom_Tip": {
+      "v": 1,
+      "t": "Utiliser des positions de caméra propres au joueur",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CameraPositionsShared": {
+      "v": 1,
+      "t": "Utiliser des positions de caméra partagées",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CameraPositionsShared_Tip": {
+      "v": 1,
+      "t": "Utiliser les positions de caméra enregistrées par d'autres joueurs",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DefaultAutosaveRules": {
+      "v": 1,
+      "t": "Règles de sauvegarde automatique par défaut",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DefaultAutosaveRules_Tip": {
+      "v": 1,
+      "t": "Ce plan sera sauvegardé automatiquement si vous avez activé la sauvegarde automatique dans le menu des options",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Exact": {
+      "v": 1,
+      "t": "Centre de masse exact",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ExactTip": {
+      "v": 1,
+      "t": "Les calculs utiliseront le centre de masse précis.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OptingIn": {
+      "v": 1,
+      "t": "Adhésion à la sauvegarde automatique",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OptingIn_Tip": {
+      "v": 1,
+      "t": "Ce plan sera sauvegardé automatiquement même si vos préférences générales ne prévoient de sauvegarder que certains véhicules choisis un à un.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OptoutOfAutosaving": {
+      "v": 1,
+      "t": "Refus de la sauvegarde automatique",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OptoutOfAutosaving_Tip": {
+      "v": 1,
+      "t": "Ce plan ne sera plus jamais sauvegardé automatiquement",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RoundedToHalfUnits": {
+      "v": 1,
+      "t": "Centre de masse arrondi au demi-intervalle",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RoundedToHalfUnitsTip": {
+      "v": 1,
+      "t": "Par tradition, le centre de masse de tous les véhicules de FtD est arrondi par pas de 50 cm, afin de faciliter l'équilibrage de la poussée derrière le centre de masse.",
+      "s": 0,
+      "d": ""
+    },
+    "Input_ConstructName": {
+      "v": 1,
+      "t": "Nom de la construction",
+      "s": 0,
+      "d": ""
+    },
+    "Input_ConstructName_Tip": {
+      "v": 1,
+      "t": "Nommez votre construction",
+      "s": 0,
+      "d": ""
+    },
+    "Input_SongHashtags": {
+      "v": 1,
+      "t": "Mots-clés musicaux",
+      "s": 0,
+      "d": ""
+    },
+    "Input_SongHashtags_Tip": {
+      "v": 2,
+      "t": "Définissez la musique que vous voulez faire jouer à votre véhicule. #DWG[0.5] #SS[2] créera une préférence x0,5 pour la musique du Deepwater Guard et une préférence x2 pour celle des Steel Striders. Le jeu choisira la musique en fonction des préférences de tous les véhicules apparus et de nombreux autres éléments de contexte.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Cost": {
+      "v": 1,
+      "t": "Coût, taille et volume",
+      "s": 0,
+      "d": ""
+    },
+    "Section_HistoricCombatStatistics": {
+      "v": 1,
+      "t": "Statistiques de combat historiques",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Misc": {
+      "v": 1,
+      "t": "Options diverses",
+      "s": 0,
+      "d": ""
+    },
+    "Section_NameAndAuthor": {
+      "v": 1,
+      "t": "Nom et auteur",
+      "s": 0,
+      "d": ""
+    },
+    "Section_OutOfPlay": {
+      "v": 1,
+      "t": "Statistiques de performance hors jeu",
+      "s": 0,
+      "d": ""
+    },
+    "Section_PerformanceFigures": {
+      "v": 1,
+      "t": "Valeurs de performance",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Physics": {
+      "v": 1,
+      "t": "Physique",
+      "s": 0,
+      "d": ""
+    },
+    "Section_StlFileCreator": {
+      "v": 1,
+      "t": "Créateur de fichier STL",
+      "s": 0,
+      "d": ""
+    },
+    "String_Aps": {
+      "v": 1,
+      "t": ", APS : <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_ArmorCost": {
+      "v": 1,
+      "t": "Coût du blindage : <b><color=cyan>{0} %</color></b> ({1} matériaux)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Cram": {
+      "v": 1,
+      "t": ", CRAM : <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Flamethrower": {
+      "v": 1,
+      "t": ", Lance-flammes : <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Laser": {
+      "v": 1,
+      "t": ", Laser : <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Missile": {
+      "v": 1,
+      "t": ", Missile : <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_ParticleCannon": {
+      "v": 1,
+      "t": ", Canon à particules : <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlasmaCannon": {
+      "v": 1,
+      "t": ", Canon à plasma : <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SimpleCannon": {
+      "v": 1,
+      "t": ", Canon simple : <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SimpleLaser": {
+      "v": 1,
+      "t": ", Laser simple : <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_TotalFirepower": {
+      "v": 2,
+      "t": "Puissance de feu totale : <b><color=cyan>{0}</color></b>{1}{2}{3}{4}{5}{6}{7}{8}",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_BuildToolsPanel": {
+      "v": 1,
+      "t": "Outils de construction",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_BuildToolsPanel_Tip": {
+      "v": 1,
+      "t": "Outils facilitant la construction",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_GeneralInfo": {
+      "v": 1,
+      "t": "Infos générales",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_GeneralInfo_Tip": {
+      "v": 1,
+      "t": "Informations générales sur le véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "Table_PaintColorPalette": {
+      "v": 1,
+      "t": "Palette de couleurs de peinture",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_DisablePumpWaterRemovalEffect": {
+      "v": 1,
+      "t": "Désactiver l'effet visuel de retrait d'eau des pompes à air",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_DisablePumpWaterRemovalEffect_Tip": {
+      "v": 1,
+      "t": "Les pompes à air creusent des trous carrés à la surface de l'eau, ce qui permet de voir à l'intérieur de votre véhicule. Vous pouvez désactiver cet effet ici.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FreezeHeight": {
+      "v": 1,
+      "t": "Altitude de gel {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FreezeHeight_Result": {
+      "v": 1,
+      "t": "Changer l'altitude de gel de {0} m à {1} m",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FreezeHeight_Tip": {
+      "v": 1,
+      "t": "Altitude, au-dessus du niveau moyen de la mer, à laquelle le centre de masse est maintenu pendant que le véhicule est gelé. C'est la même altitude que celle affichée plus haut. Une valeur négative place le véhicule sous l'eau.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_UseCustomFreezeHeight": {
+      "v": 1,
+      "t": "Geler le véhicule à une altitude définie",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_UseCustomFreezeHeight_Tip": {
+      "v": 1,
+      "t": "Geler le véhicule le soulève normalement jusqu'à ce que son bloc le plus bas soit à 15 m au-dessus du terrain ou de l'eau. Activez cette option pour choisir vous-même l'altitude.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FreezeHeight_TipTerrain": {
+      "v": 1,
+      "t": "Altitude, au-dessus du niveau moyen de la mer, à laquelle le centre de masse est maintenu pendant que le véhicule est gelé. C'est la même altitude que celle affichée plus haut. Une valeur négative place le véhicule sous l'eau. Le véhicule n'est jamais maintenu à moins de {0} m au-dessus du terrain situé sous lui.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StlSolidInside": {
+      "v": 1,
+      "t": "Intérieur plein",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StlSolidInside_Tip": {
+      "v": 1,
+      "t": "Les blocs invisibles de l'extérieur et les espaces fermés sont enregistrés comme une seule masse pleine. Le fichier est plus petit et s'imprime plein.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StlDetailedBlocksAsBoxes": {
+      "v": 1,
+      "t": "Blocs détaillés en pavés",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StlDetailedBlocksAsBoxes_Tip": {
+      "v": 1,
+      "t": "Les blocs de plus de {0} triangles, comme les pompes laser, sont enregistrés comme de simples pavés. Le blindage et les décorations gardent leur forme.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StlFileOfThisVehicleWithOptions": {
+      "v": 1,
+      "t": "Créer un fichier STL de ce véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StlFileOfThisVehicle_TipProfileFolder": {
+      "v": 2,
+      "t": "Enregistre un fichier STL de ce véhicule dans {0} pour les logiciels de modélisation 3D ou l'impression 3D. Rien ne garantit que l'impression réussisse.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IgnoredByEnemies": {
+      "v": 1,
+      "t": "Les ennemis ignorent ce véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IgnoredByEnemies_Tip": {
+      "v": 1,
+      "t": "L'IA ennemie ne prend pas ce véhicule pour cible et les missiles ne se guident pas sur lui. Des tirs perdus peuvent quand même le toucher. Fonctionne uniquement dans le concepteur, et est sauvegardé avec le véhicule.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IgnoredByEnemies_Tip2": {
+      "v": 1,
+      "t": "L'IA ennemie ne prend pas ce véhicule pour cible et les missiles ne se guident pas sur lui. Des tirs perdus peuvent quand même le toucher. Fonctionne uniquement dans le concepteur et le concepteur multijoueur, et est sauvegardé avec le véhicule.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ResourcesNotUsedUp": {
+      "v": 1,
+      "t": "Ne consomme ni matériaux ni énergie",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ResourcesNotUsedUp_Tip": {
+      "v": 1,
+      "t": "Les matériaux et l'énergie des batteries que ce véhicule dépense ne sont pas consommés, il n'en manque donc jamais. Il lui en faut quand même assez en réserve pour payer chaque chose. Fonctionne uniquement dans le concepteur et le concepteur multijoueur, et est sauvegardé avec le véhicule.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FreezeHeight_TipPhysics": {
+      "v": 2,
+      "t": "Altitude, au-dessus du niveau moyen de la mer, à laquelle le centre de masse est maintenu pendant que le véhicule est gelé, mesurée comme « Altitude » dans la section Physique. Une valeur négative place le véhicule sous l'eau. Il n'est jamais maintenu à moins de {0} m au-dessus du terrain situé sous lui.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WingsCannotCancel": {
+      "v": 1,
+      "t": "Les ailes de votre véhicule ne peuvent pas compenser sa masse à une altitude juste au-dessus du niveau de la mer. Au-delà de {0} m/s, la portance des ailes cesse d'augmenter.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

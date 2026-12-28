@@ -1,0 +1,257 @@
+{
+  "Items": {
+    "Attribute_Playback": {
+      "v": 1,
+      "t": "Uppspelning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Playback_tip": {
+      "v": 1,
+      "t": "Spelar upp ett ljudklipp när första ingången är över 0. Den andra ingången kan justera volymen och den tredje kan justera tonhöjden.",
+      "s": 0,
+      "d": ""
+    },
+    "Input": {
+      "v": 1,
+      "t": "Alla ingångsvärden över noll spelar upp en ljudfil.",
+      "s": 0,
+      "d": ""
+    },
+    "VolumeInput": {
+      "v": 1,
+      "t": "Hörbart avstånd multipliceras med detta värde",
+      "s": 0,
+      "d": ""
+    },
+    "PitchInput": {
+      "v": 1,
+      "t": "Tonhöjden multipliceras med detta värde",
+      "s": 0,
+      "d": ""
+    },
+    "Output": {
+      "v": 1,
+      "t": "Ingång 1 släpps igenom",
+      "s": 0,
+      "d": ""
+    },
+    "OutputVolume": {
+      "v": 1,
+      "t": "Volymingången släpps igenom",
+      "s": 0,
+      "d": ""
+    },
+    "OutputPitch": {
+      "v": 1,
+      "t": "Tonhöjdsingången släpps igenom",
+      "s": 0,
+      "d": ""
+    },
+    "OutputLink": {
+      "v": 1,
+      "t": "Ingången skickas ut igen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Delay": {
+      "v": 1,
+      "t": "Fördröjning {0}->{1}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Delay_tip": {
+      "v": 1,
+      "t": "Min- och maxvärden för fördröjningen före uppspelning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AudibleDistance": {
+      "v": 1,
+      "t": "Hörbart avstånd {0}->{1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AudibleDistance_tip": {
+      "v": 1,
+      "t": "Avståndet som ljudet hörs på",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pitch": {
+      "v": 1,
+      "t": "Tonhöjd {0}->{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pitch_tip": {
+      "v": 1,
+      "t": "Tonhöjdsfaktorn för ljudet",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoCharacter_Tip": {
+      "v": 1,
+      "t": "Hänvisa inte till en karaktärs ljudfil, så att vilket ljudklipp som helst kan användas (förutsatt att du känner till dess #hashtag)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoCharacter": {
+      "v": 1,
+      "t": "Ingen karaktär",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Locked_Tip": {
+      "v": 1,
+      "t": "{0} (upplåst av DLC:n {1})",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Locked": {
+      "v": 2,
+      "t": "[LÅST {1}-DLC] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_MultipleSoundFiles": {
+      "v": 1,
+      "t": "Klippnamn (flera ljudfiler kan höra till detta)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Test": {
+      "v": 1,
+      "t": "Testa",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Test_Tip": {
+      "v": 1,
+      "t": "Testa ljudet",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Red": {
+      "v": 2,
+      "t": "Tal. Booleskt värde. Heltal. Rött för en färg. x ELLER hela vector3 för en vector3. Tippning för en kvaternion. x ELLER hela vector3 (bara x,y används) för Vector2.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Green": {
+      "v": 2,
+      "t": "Grönt för en färg. Y för en vector3. Girning för en kvaternion. Y för vector2.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Blue": {
+      "v": 1,
+      "t": "Blått för en färg. Z för en vector3. Roll för en kvaternion.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Alpha": {
+      "v": 1,
+      "t": "Alfa för en färg.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_InputIsNonzero": {
+      "v": 1,
+      "t": "<color=orange>Utlösarpuls</color>. Lämna den oansluten för att ignorera den. När den är ansluten händer ingenting förrän ingången är skild från noll",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Output": {
+      "v": 1,
+      "t": "Ingångarna skickas till tillhörande utgång",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Ställer in blockdata. Använder en ingång för booleska värden, flyttal och heltal. Använder upp till 3 ingångar för vektorer och kvaternioner och upp till 4 ingångar för färger.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PickABlock": {
+      "v": 1,
+      "t": "[välj ett block]",
+      "s": 0,
+      "d": ""
+    },
+    "String_PickAProperty": {
+      "v": 1,
+      "t": "[välj en egenskap]",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoEffect": {
+      "v": 1,
+      "t": "[ingen effekt]",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoBlocks": {
+      "v": 1,
+      "t": "[inga block]",
+      "s": 0,
+      "d": ""
+    },
+    "Error_CannotWriteGUID": {
+      "v": 1,
+      "t": "Kan inte skriva till GUID:er",
+      "s": 0,
+      "d": ""
+    },
+    "String_UnnamedVariable": {
+      "v": 1,
+      "t": "[namnlös variabel]",
+      "s": 0,
+      "d": ""
+    },
+    "String_Slider": {
+      "v": 1,
+      "t": " [{0} till {1}]",
+      "s": 0,
+      "d": ""
+    },
+    "String_Locked": {
+      "v": 1,
+      "t": "[LÅST] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Locked2": {
+      "v": 1,
+      "t": "[LÅST] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Input_BlockNameFilter": {
+      "v": 1,
+      "t": "Blocknamnsfilter",
+      "s": 0,
+      "d": ""
+    },
+    "Input_BlockNameFilter_Tip": {
+      "v": 1,
+      "t": "Om filtertexten finns i ett blocks namn väljs blocket",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Doppler": {
+      "v": 1,
+      "t": "Doppler {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Doppler_tip": {
+      "v": 1,
+      "t": "Dopplereffektens styrka för ljudet",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

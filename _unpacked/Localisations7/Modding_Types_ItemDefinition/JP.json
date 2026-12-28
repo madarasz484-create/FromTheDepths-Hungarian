@@ -1,0 +1,743 @@
+{
+  "Items": {
+    "Tip_Health": {
+      "v": 1,
+      "t": "<i>耐久値：</i><b>{0}</b><i> | 装甲：</i><b>{1}</b> | <i>重量：</i><b>{2}</b> | {3}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BeamHealthBonus": {
+      "v": 1,
+      "t": "{0}m 長からの追加体力:",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StructuralBonusValue": {
+      "v": 1,
+      "t": "+{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StructuralBonus": {
+      "v": 2,
+      "t": "最大AC上昇効果：",
+      "s": 0,
+      "d": ""
+    },
+    "String_RelativeBuoyancyOf": {
+      "v": 2,
+      "t": "相対的浮力：{2}{0} (中空の場合+{1}の浮力加算)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ThisComponentIsStructurallySound": {
+      "v": 3,
+      "t": "構造体であり、他の構造体のAC（アーマー）をあげる",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MaterialCost": {
+      "v": 1,
+      "t": "マテリアルコスト：<b>{0}</b>",
+      "s": 0,
+      "d": ""
+    },
+    "Option_HeatDamage_Tip": {
+      "v": 1,
+      "t": "HEATジェットがブロックを通過する際に受けるダメージ。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_HeatDamage": {
+      "v": 1,
+      "t": "HEATダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpResistivity_Tip": {
+      "v": 1,
+      "t": "EMP抵抗は、EMPがブロックを通過する際にEMPのポテンシャルを消耗するこのブロックはこれによるダメージを受けません。木は高い抵抗性を持っています。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpResistivity": {
+      "v": 1,
+      "t": "EMP抵抗",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpDamageFactor_Tip": {
+      "v": 1,
+      "t": "EMPダメージ係数を使用すると、感受性を高く、ダメージ係数を低く設定することで保護ブロックを作成できます。このブロックはEMPを消耗するが、ダメージは少ないです。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpDamageFactor": {
+      "v": 1,
+      "t": "EMPダメージ係数",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpSusceptability_Tip": {
+      "v": 1,
+      "t": "このブロックがEMP攻撃にどれだけダメージを受けるかは、EMP感度によって決まります。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EmpSusceptability": {
+      "v": 1,
+      "t": "EMP感度",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Health": {
+      "v": 1,
+      "t": "耐久値",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Weight": {
+      "v": 1,
+      "t": "重量",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_CustomizableName_Tip": {
+      "v": 2,
+      "t": "ブロックにユニークなID整数を取得して、そのIdSet.Idプロパティに入れるように指示する",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Identifier": {
+      "v": 1,
+      "t": "識別子",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Identifier_Tip": {
+      "v": 1,
+      "t": "このブロックのユニークな識別子",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Material": {
+      "v": 1,
+      "t": "使用するマテリアル",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Material_Tip": {
+      "v": 1,
+      "t": "マテリアルIDを貼り付ける。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mesh": {
+      "v": 1,
+      "t": "使用するメッシュ",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mesh_Tip": {
+      "v": 1,
+      "t": "メッシュIDを貼り付ける。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaterialCost": {
+      "v": 1,
+      "t": "マテリアルコスト",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaterialCost_Tip": {
+      "v": 1,
+      "t": "このアイテムのマテリアルコスト",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingBlockPlacingSurfaces": {
+      "v": 1,
+      "t": "ブロックの配置面を変更する",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingBlockPlacingSurfaces_Tip": {
+      "v": 1,
+      "t": "このブロックがビークル内の他のブロックに接続して配置できる面",
+      "s": 0,
+      "d": ""
+    },
+    "GUI_AnotherBlockInIn": {
+      "v": 2,
+      "t": "{0}の表面は他のブロックに接続できます。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Weight_Tip": {
+      "v": 1,
+      "t": "ブロックの重量。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Health_Tip": {
+      "v": 1,
+      "t": "ブロックの体力。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ArmourClass": {
+      "v": 1,
+      "t": "AC値",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ArmourClass_Tip": {
+      "v": 1,
+      "t": "ブロックのAC値。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CalcRadar": {
+      "v": 1,
+      "t": "メッシュからレーダーを計算する",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CalcRadar_Tip": {
+      "v": 1,
+      "t": "メッシュからの平均レーダー返信を計算する。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Radar&SonarWeighting": {
+      "v": 1,
+      "t": "レーダー＆ソナーの重量付け",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ExtendedOptions": {
+      "v": 1,
+      "t": "拡張オプション",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ExtendedOptions_Tip": {
+      "v": 1,
+      "t": "以下のトグルボタンを押して、拡張オプションの編集を許可する。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewExtraSettings": {
+      "v": 1,
+      "t": "追加の設定を表示する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewExtraSettings_Tip": {
+      "v": 1,
+      "t": "追加のオプションの表示を切り替える。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WaterTight": {
+      "v": 1,
+      "t": "防水性のある",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WaterTight_Tip": {
+      "v": 1,
+      "t": "防水ブロックは、エアポンプが作動できる密閉された宇宙艦を作り出する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockPathfinding": {
+      "v": 1,
+      "t": "経路探索をブロックする",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockPathfinding_Tip": {
+      "v": 1,
+      "t": "ドアを除くすべてのブロックは現在、経路探索をブロックしています。NPCとリペアボットはドアを通じて経路探索し、移動することができます。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewMesh": {
+      "v": 1,
+      "t": "配置時にメッシュを表示する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewMesh_Tip": {
+      "v": 1,
+      "t": "ブロックを配置するときは、キューブではなく、ブロックのメッシュを見る。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PointForward": {
+      "v": 1,
+      "t": "常に前進を指し示す",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PointForward_Tip": {
+      "v": 1,
+      "t": "常にビークル上のブロックを前進に向ける。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnSkyFortress": {
+      "v": 1,
+      "t": "スカイフォートレスに配置可能",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnSkyFortress_Tip": {
+      "v": 1,
+      "t": "フォートレス上の配置を許可または不許可にする",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnStructure": {
+      "v": 1,
+      "t": "構造物に配置可能",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnStructure_Tip": {
+      "v": 1,
+      "t": "構造物への配置を許可または不許可にする",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnVehicle": {
+      "v": 1,
+      "t": "ビークルに設置可能",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableOnVehicle_Tip": {
+      "v": 1,
+      "t": "ビークル上への配置を許可するか、許可しないか。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AutomaticallyGenerate": {
+      "v": 1,
+      "t": "自動的にコライダーを生成する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AutomaticallyGenerate_Tip": {
+      "v": 1,
+      "t": "このゲームは、チェックが入っているすべてのブロックをカバーするためにコライダーをジェネレーターする",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StructuralComponent": {
+      "v": 1,
+      "t": "構造コンポーネント？",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StructuralComponent_Tip": {
+      "v": 1,
+      "t": "構造コンポーネントは積み重ねると装甲クラスを増加させます。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ListInEntireBlockCatalogue": {
+      "v": 1,
+      "t": "これらをEntireBlockCatalogueにリストアップするか？",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ListInEntireBlockCatalogue_Tip": {
+      "v": 1,
+      "t": "MainConstruct.iBlockTypeStorage.EntireBlockCatalogueとGetConstructableOrSubConstructable().iBlockTypeStorageSpecific.EntireBlockCatalogueは、このボックスにチェックを入れると、このタイプのすべてのブロックが配置された記録を保持する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_CustomizableName": {
+      "v": 2,
+      "t": "ユニークなIDを取得するか？",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LowerLevelOfDetail": {
+      "v": 1,
+      "t": "利用可能な場合は、詳細度を下げてレンダリングする。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LowerLevelOfDetail_Tip": {
+      "v": 1,
+      "t": "通常のレンダリングプロセスの一部ではない砲身やその他のものに対してこれを無効にする。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ImportantComponentView": {
+      "v": 1,
+      "t": "重要なコンポーネントビュー'で表示する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ImportantComponentView_Tip": {
+      "v": 1,
+      "t": "ビルドモードには、「重要なコンポーネント」のみを表示する設定があります。そのモードで表示するには、これを真に切り替える。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VisibleBandTransmission": {
+      "v": 1,
+      "t": "可視帯域のトランスミッションを許可する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VisibleBandTransmission_Tip": {
+      "v": 1,
+      "t": "これが本当であれば、可視帯域センサーの視界を遮ることはありません。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IrBandTransmission": {
+      "v": 1,
+      "t": "IRバンドのトランスミッションを許可する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IrBandTransmission_Tip": {
+      "v": 1,
+      "t": "これが本当なら、IRバンドセンサーの視界を遮ることはありません。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RadarBandTransmission": {
+      "v": 1,
+      "t": "レーダーバンドのトランスミッションを許可する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RadarBandTransmission_Tip": {
+      "v": 1,
+      "t": "これが本当であれば、レーダーバンドセンサーの視界を遮ることはありません。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SonarBandTransmission": {
+      "v": 1,
+      "t": "ソナーバンドのトランスミッションを許可する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SonarBandTransmission_Tip": {
+      "v": 1,
+      "t": "これが本当なら、ソナーバンドセンサーの視界を遮ることはありません。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DefaultDragModifiersHelperTool": {
+      "v": 1,
+      "t": "デフォルトの抵抗修正ヘルパーツール",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DefaultDragModifiersHelperTool_Tip": {
+      "v": 1,
+      "t": "以下のツールを使用して、一般的な形状にデフォルトの空気抵抗 / 水抵抗を適用する。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DragOptions": {
+      "v": 1,
+      "t": "抵抗オプション",
+      "s": 0,
+      "d": ""
+    },
+    "Header_DragOptions_Tip": {
+      "v": 1,
+      "t": "以下のトグルボタンを押して、空気抵抗 / 水抵抗のオプションの編集を許可する。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewDragSettings": {
+      "v": 1,
+      "t": "抵抗設定を表示する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ViewDragSettings_Tip": {
+      "v": 1,
+      "t": "空気抵抗 / 水抵抗のオプションの表示を切り替える。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HorizontalMirrorReplacement": {
+      "v": 1,
+      "t": "水平ミラーの交換",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HorizontalMirrorReplacement_Tip": {
+      "v": 1,
+      "t": "ここに別のアイテムのGUIDを貼り付ける。このアイテムがミラーされると、そのアイテムが配置されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_VerticalMirrorReplacement": {
+      "v": 1,
+      "t": "垂直ミラーの交換",
+      "s": 0,
+      "d": ""
+    },
+    "Display_VerticalMirrorReplacement_Tip": {
+      "v": 1,
+      "t": "ここに別のアイテムのGUIDを貼り付ける。このアイテムがミラーされると、そのアイテムが配置されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BlockGroupOptions": {
+      "v": 1,
+      "t": "コーディングとブロックグループのオプション",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BlockGroupOptions_Tip": {
+      "v": 1,
+      "t": "調整可能な変数とブロックグループに関連するものを表示する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show": {
+      "v": 1,
+      "t": "これらの値を表示する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show_Tip": {
+      "v": 1,
+      "t": "コードとブロックグループのオプションを表示する",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ItemSizeInformation": {
+      "v": 1,
+      "t": "アイテムサイズの情報",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ItemSizeInformation_Tip": {
+      "v": 1,
+      "t": "アイテムのサイズを表示する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Show_Tip2": {
+      "v": 1,
+      "t": "アイテムサイズの編集オプションを表示する",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PreviewThisItem": {
+      "v": 1,
+      "t": "このアイテムをプレビューする",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PreviewThisItem_Tip": {
+      "v": 1,
+      "t": "このアイテムを作成し、レンダリングする",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LowLevelOfDetailColor": {
+      "v": 1,
+      "t": "低レベルの詳細（LOD）カラー",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LowLevelOfDetailColor_Tip": {
+      "v": 1,
+      "t": "詳細度が低いレンダリングのための基本色を選択する。",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_HighlightColor": {
+      "v": 1,
+      "t": "ハイライトカラー",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GeometricPresetSelection": {
+      "v": 1,
+      "t": "幾何学的プリセット選択",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GeometricPresetSelection_Tip": {
+      "v": 1,
+      "t": "次のオプションを使用して、プリセット形状を設定する",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AssignPresets": {
+      "v": 1,
+      "t": "ブロックの幾何学に対するプリセットを割り当てる：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AssignPresets_Tip": {
+      "v": 1,
+      "t": "プリセットサイズに従って、メッシュ、アイテムのサイズ、体積係数、空気抵抗 / 水抵抗を設定するコストや質量は設定しません。",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FullyLoaded": {
+      "v": 1,
+      "t": "全装備で提供され、コンテンツのコストは：<b>{0}</b> マテリアル",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Exhaust": {
+      "v": 1,
+      "t": "排出口を通過させます",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Exhaust_Tip": {
+      "v": 1,
+      "t": "これが本当なら、排出口をブロックすることはありません。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingSupportSurfaces": {
+      "v": 1,
+      "t": "支援面を変更する",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ChangingSupportSurfaces_Tip": {
+      "v": 1,
+      "t": "支援面は、添付されたブロックの制限を無視して取り付けを可能にする",
+      "s": 0,
+      "d": ""
+    },
+    "GUI_SupportOtherBlocks": {
+      "v": 1,
+      "t": "{0} 表面は他のブロックを支えることができる",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ActiveBlock": {
+      "v": 1,
+      "t": "アクティブなブロックリンク",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ActiveBlock_Tip": {
+      "v": 1,
+      "t": "アクティブなブロック識別子を貼り付けて、サブオブジェクトがどのブロックを生成するかを知らせます。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableInPrefab": {
+      "v": 1,
+      "t": "プレハブで使用可能ですか？",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PlaceableInPrefab_Tip": {
+      "v": 1,
+      "t": "このブロックをプレハブに保存したり、歴史的なプレハブからこのブロックを配置したりするのを無効にする古いブロックを廃止するために使用されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Flammability": {
+      "v": 1,
+      "t": "可燃性",
+      "s": 0,
+      "d": ""
+    },
+    "Option_Flammability_Tip": {
+      "v": 1,
+      "t": "マテリアルを燃やすとき、ダメージポイントごとにこの量の燃料が火に影響を与え、追加されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FireResistance": {
+      "v": 1,
+      "t": "火炎耐性",
+      "s": 0,
+      "d": ""
+    },
+    "Option_FireResistance_Tip": {
+      "v": 1,
+      "t": "高耐性のマテリアルは、低火災強度の火災からのダメージを減らす（または全く受けない）。",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StoppingPower": {
+      "v": 1,
+      "t": "阻止力",
+      "s": 0,
+      "d": ""
+    },
+    "Option_StoppingPower_Tip": {
+      "v": 1,
+      "t": "ブロックが発射体を貫通させるまでに、1回の被弾で受け止められるダメージ量。（負の値の場合は耐久値を使用）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LimitedStoppingPowerWarning": {
+      "v": 2,
+      "t": "このブロックの阻止力を超える貫通攻撃は、ブロックにダメージを与えたうえで貫通します。",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PoleAirgapWarning": {
+      "v": 1,
+      "t": "ポールは丸い形状のため、他のブロックと接続している部分の付近では、HEAT/HESHを起爆させるのに十分なエアギャップができません",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StoppingPower": {
+      "v": 1,
+      "t": "<i>阻止力：</i><b>{0}</b><i>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ArmourForHeatAndHesh": {
+      "v": 1,
+      "t": "HEATとHESHは装甲と同じようにこのブロックを通り抜けます。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ArmourForHeatAndHesh": {
+      "v": 1,
+      "t": "HEATとHESHに対して装甲扱い？",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ArmourForHeatAndHesh_Tip": {
+      "v": 1,
+      "t": "HEATとHESHはこのブロックで消費されず、装甲と同じようにこのブロックを通り抜けます。耐久値の高い大型ブロックに使用してください。構造コンポーネントはもともとHEATとHESHに対して装甲として扱われます。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MirrorSymmetry": {
+      "v": 1,
+      "t": "ミラー対称: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MirrorSymmetry_Tip": {
+      "v": 1,
+      "t": "このブロックが鏡に映しても同じに見える方向です。建造ミラーは違いが見えないようにコピーを回転させます。押すと切り替わります。ミラー置換がない場合のみ使用されます。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

@@ -1,0 +1,359 @@
+{
+  "Items": {
+    "Attribute_TrackIndex": {
+      "v": 1,
+      "t": "Track index {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Attribute_TrackIndex_tip": {
+      "v": 1,
+      "t": "Cycle through the targets your construct is detecting",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Attribute_MainframeIndex": {
+      "v": 1,
+      "t": "Mainframe index {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Attribute_MainframeIndex_tip": {
+      "v": 1,
+      "t": "View and edit data for this mainframe",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Attribute_ShowDetections": {
+      "v": 1,
+      "t": "Show {0} detections",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Attribute_ShowDetections_tip": {
+      "v": 1,
+      "t": "Maximum number of detections to graph simultaneously",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Display_Mainframe_Tip": {
+      "v": 1,
+      "t": "Change selected mainframe with the Mainframe index slider",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_BearingError": {
+      "v": 1,
+      "t": "Bearing error",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_BearingError_Tip": {
+      "v": 1,
+      "t": "View the error in degrees between the actual bearing of the target and what has been detected. You can also check how your mainframe's bearing filter is improving the accuracy.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_Range": {
+      "v": 1,
+      "t": "Range",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_Range_Tip": {
+      "v": 1,
+      "t": "View the range output from the detection components. You can also check how your mainframe's range filter is improving the accuracy.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_VelocityVectorError": {
+      "v": 1,
+      "t": "Velocity vector error",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_VelocityVectorError_Tip": {
+      "v": 1,
+      "t": "View the angular error in degrees between the mainframe's velocity filter direction of target movement and the actual direction of target movement",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_Speed": {
+      "v": 1,
+      "t": "Speed",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_Speed_Tip": {
+      "v": 1,
+      "t": "View target speed as calculated by your mainframe's velocity filter and compare it to the target's true speed.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_PositionError": {
+      "v": 1,
+      "t": "Position error",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_PositionError_Tip": {
+      "v": 1,
+      "t": "See the error (in meters) of your position estimate. This is based on your bearing and range estimate.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_FuturePositionError": {
+      "v": 1,
+      "t": "Future position error",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_FuturePositionError_Tip": {
+      "v": 1,
+      "t": "See the error (in meters) of your position estimate 5 seconds in the future. This is based on your bearing and range estimate and how accurate they are over time.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Return_TrackingOf": {
+      "v": 1,
+      "t": "Tracking of {0} by {1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Return_NoMainframe": {
+      "v": 1,
+      "t": "No mainframe",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Return_NoTarget": {
+      "v": 1,
+      "t": "No target. Mainframe {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Return_ViewMainframeInformation": {
+      "v": 1,
+      "t": "No target. You need a target before you can view mainframe information.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Tip_MainframeInformation": {
+      "v": 1,
+      "t": "Target and mainframe information",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Return_PositionEstimateError": {
+      "v": 1,
+      "t": "Instantaneous position estimate error : <<{0}m>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Return_PositionEstimateError_Tip": {
+      "v": 1,
+      "t": "Distance between estimated position and real position",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Return_PositionEstimateError5S": {
+      "v": 1,
+      "t": "Instantaneous position estimate error for 5s in the future : <<{0}m>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Return_PositionEstimateError5S_Tip": {
+      "v": 1,
+      "t": "Distance between estimated position in 5s and real position in 5s assuming that the target velocity doesn't change",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Graph_TargetRange": {
+      "v": 1,
+      "t": "Target Range [m]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Unit_S": {
+      "v": 1,
+      "t": "s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Unit_M": {
+      "v": 1,
+      "t": "m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "String_TrueRange": {
+      "v": 1,
+      "t": "True range",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "String_FilteredRange": {
+      "v": 1,
+      "t": "Filtered range",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Graph_TargetRange_Tip": {
+      "v": 1,
+      "t": "The crosses are actual instantaneous measurements of the range to the target (from your centre of mass to theirs). The thin white line is the true range and is shown purely for reference. The thicker cyan line is the <b>filtered range</b> and is the range that the AI uses for engaging the target.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Graph_TargetSpeed": {
+      "v": 1,
+      "t": "Target Speed [m/s]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Unit_M/S": {
+      "v": 1,
+      "t": "m/s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "String_TrueSpeed": {
+      "v": 1,
+      "t": "True speed",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "String_FilteredSpeed": {
+      "v": 1,
+      "t": "Filtered speed",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "1_ThinWhiteLineIs": {
+      "v": 1,
+      "t": "The thin white line is the true speed of the vehicle and is shown purely for reference. The thicker cyan line is the <b>filtered speed</b> and is the speed that the AI uses for engaging the target.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Graph_BearingAngularError": {
+      "v": 1,
+      "t": "Bearing angular error [{0}]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "String_ErrorOfFilteredDirection": {
+      "v": 1,
+      "t": "Error of filtered direction",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Graph_BearingAngularError_Tip": {
+      "v": 1,
+      "t": "The crosses are the angular error in degrees between the measured direction to the target and the actual direction to the target. The cyan line is the angular error of the output of the tracking filter. Values approaching 0 degrees are obviously ideal.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Graph_PositionError": {
+      "v": 1,
+      "t": "Position error [m]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "String_ErrorOfFilteredPosition": {
+      "v": 1,
+      "t": "Error of filtered position",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Graph_PositionError_Tip": {
+      "v": 1,
+      "t": "The crosses are the error in meters of each individual detection once converted into an estimated target position. The thick cyan line is the filtered position estimation error. Values approaching 0 suggest good accuracy of bearing and range.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Graph_PositionError5S": {
+      "v": 1,
+      "t": "Position error 5 seconds in the future based on current target velocity [m]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "String_ErrorIn5s": {
+      "v": 1,
+      "t": "Error of predicted position in 5s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Graph_PositionError5S_Tip": {
+      "v": 1,
+      "t": "The line shows the error in meters of the tracker once converted into an estimate of target position 5 seconds in the future. Values approach 0 suggest good accuracy of both measurements and an appropriate velocity estimation time in the mainframe.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Graph_VelocityVectorAngularError": {
+      "v": 1,
+      "t": "Velocity vector angular error [{0}]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Graph_VelocityVectorAngularError_Tip": {
+      "v": 1,
+      "t": "The line shows the angular error in degrees between the filtered velocity vector of the target and the actual velocity vector of the target. Values approaching 0 degrees are obviously ideal.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "String_InstrumentsAttached": {
+      "v": 1,
+      "t": "{0}\n{1} instruments attached to this mainframe are providing detections for this target.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "String_NoTarget": {
+      "v": 1,
+      "t": "No target",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Display_Mainframe": {
+      "v": 1,
+      "t": "Mainframe <<{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Display_TrackerMode": {
+      "v": 1,
+      "t": "Tracker assignment mode:",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Display_TrackerMode_Tip": {
+      "v": 1,
+      "t": "Determines how the mainframe allocates trackers. Regardless of setting, trackers will only be assigned to targets to which they have line-of-sight and a nonzero detection chance.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_TwoPerTarget": {
+      "v": 1,
+      "t": "Two per target",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_TwoPerTarget_Tip": {
+      "v": 1,
+      "t": "Assigns one bearing and one range-focused tracker to each target in descending order of priority (skipping targets no tracker can see), and repeats until all trackers have been assigned.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_PrimaryTarget": {
+      "v": 1,
+      "t": "Primary Target",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    },
+    "Toggle_PrimaryTarget_Tip": {
+      "v": 1,
+      "t": "Assigns all trackers to the highest-priority target they can see.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Detection\\TrackingPanel.cs"
+    }
+  },
+  "Language": 1
+}

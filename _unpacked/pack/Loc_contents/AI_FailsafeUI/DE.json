@@ -1,0 +1,149 @@
+{
+  "Items": {
+    "DropDown_HoldFire": {
+      "v": 1,
+      "t": "Feuer einstellen",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Margin_Tip": {
+      "v": 2,
+      "t": "Stelle ein, wie nahe an verbündeten Fahrzeugen geschossen werden darf. Dies auf größere Werte zu setzen gibt der Selbstbeschusssicherung etwas Platz für Fehler und Waffenungenauigkeit.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Margin": {
+      "v": 1,
+      "t": "Toleranz [m] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_OwnedConstructs_Tip": {
+      "v": 1,
+      "t": "Schaltet um, ob die Selbstbeschusssicherung nach anderen Fahrzeugen in diesem Team suchen soll. Diese Überprüfung berücksichtigt nur die Hauptkonstrukte anderer Fahrzeuge, nicht mögliche Subkonstrukte (Geschütztürme, Drehblöcke, usw.).",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_OwnedConstructs": {
+      "v": 1,
+      "t": "Überprüft andere eigene Konstrukte",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ConstructsSettings_Tip": {
+      "v": 1,
+      "t": "Konfiguriere, wie die Selbstbeschusssicherung verhindern soll, dass die Waffe andere Konstrukte seines eigenen Teams trifft.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ConstructsSettings": {
+      "v": 1,
+      "t": "Einstellungen für andere Konstrukte",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FailSafeChecks": {
+      "v": 1,
+      "t": "Eine Erklärung, wie die Selbstbeschusssicherung überprüft, ob die Waffe blockiert ist.",
+      "s": 0,
+      "d": ""
+    },
+    "String_OwnVehicle": {
+      "v": 1,
+      "t": "Überprüft einen Strahl mit einer Länge von {0} Metern, um sicherzustellen, dass sie beim Schießen nicht das eigene Fahrzeug beschädigt. Adäquat für Laser, aber Kanonen sollten einen Radius verwenden, der nicht null ist.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HorizontalLine": {
+      "v": 2,
+      "t": "Überprüft 3 Strahlen mit einer Länge von {0} Metern, die {1} Meter voneinander entfernt sind, in einer horizontalen Linie (links, Mitte, rechts), um sicherzustellen, dass das eigene Fahrzeug beim Feuern nicht beschädigt wird. Setze den Radius auf 0, damit nur ein Strahl überprüft wird (schnellere Berechnung).",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Radius_Tip": {
+      "v": 1,
+      "t": "Auf 0 setzen, damit die Berechnung 66% weniger Rechenleistung benötigt. Laser benötigen keinen Radius über 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Radius": {
+      "v": 1,
+      "t": "Radius [m] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Range_Tip": {
+      "v": 1,
+      "t": "Stelle ein, wie weit vor der Waffe nach Hindernissen gesucht wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Range": {
+      "v": 1,
+      "t": "Reichweite [m] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_CheckThisConstruct_Tip": {
+      "v": 1,
+      "t": "Schalte um, ob die Selbstbeschusssicherung an diesem Fahrzeug nach Blöcken suchen soll, die die Waffe blockieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_CheckThisConstruct": {
+      "v": 1,
+      "t": "Überprüft dieses Konstrukt",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ThisConstructSettings_Tip": {
+      "v": 1,
+      "t": "Konfiguriere, wie die Selbstbeschusssicherung die Waffe davon abhält, dieses Konstrukt zu treffen.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ThisConstructSettings": {
+      "v": 1,
+      "t": "Einstellungen für dieses Konstrukt",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Selbstbeschusssicherung-Editor",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SwitchTargets_Tip": {
+      "v": 1,
+      "t": "Zielt auf ein anderes Ziel, wenn wir ein verbündetes Fahrzeug treffen würden, wenn wir auf unser bevorzugtes Ziel feuern.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SwitchTargets": {
+      "v": 1,
+      "t": "Ziel wechseln",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_HoldFire_Tip": {
+      "v": 1,
+      "t": "Feuer einstellen, wenn wir denken, dass wir ein verbündetes Fahrzeug treffen werden.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Failsafe": {
+      "v": 1,
+      "t": "Selbstbeschusssicherung",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Failsafe_Tip": {
+      "v": 1,
+      "t": "Selbstbeschusssicherung einstellen",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

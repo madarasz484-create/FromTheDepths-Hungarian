@@ -1,0 +1,233 @@
+{
+  "Items": {
+    "Attribute_AvoidReversing": {
+      "v": 1,
+      "t": "Avoid reversing",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_AvoidReversing_tip": {
+      "v": 1,
+      "t": "Turn round and walk forwards instead of walking backwards. Changing direction costs a walker a few steps of going nowhere. Short trips still reverse, see 'Only turn round for a trip over'.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_LeastWorthwhileDemand": {
+      "v": 1,
+      "t": "Commit to a move at {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_LeastWorthwhileDemand_tip": {
+      "v": 1,
+      "t": "The least power the walker will move at. Small demands keep a walker taking short, slow steps, so it shuffles. This makes it either stand still or walk properly.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_MostOfTheTurn": {
+      "v": 1,
+      "t": "Turn with at most {0} of the demand",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_MostOfTheTurn_tip": {
+      "v": 2,
+      "t": "Limits how hard the walker turns. Hard turns use up the grip it needs to walk with, so this keeps some back. Only applies to walkers that can side step. The rest turn as hard as they can.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Set off again {0}m beyond that",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "How far past the stand still distance the walker can drift before it starts walking again. The gap stops its legs pumping up and down as it tries to settle.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_SidestepWithin": {
+      "v": 1,
+      "t": "Walk at a goal within {0}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_SidestepWithin_tip": {
+      "v": 1,
+      "t": "Within this angle of the nose, the walker walks straight at its goal. Further round, it walks less and side steps more, until a goal at 90° is reached by side stepping alone. Has no effect on walkers that can't side step.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_Sidestepping": {
+      "v": 1,
+      "t": "Side stepping {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_Sidestepping_tip": {
+      "v": 1,
+      "t": "Whether the walker steps sideways towards its target instead of turning to face it first.\n\n'When the hips allow' works it out from the legs: legs hung from a ball joint can side step, legs hung from a hinge can't.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Stand still within {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "How close to its waypoint the walker has to be before it stops and stands still.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_TurnOnTheSpot": {
+      "v": 1,
+      "t": "Turn on the spot",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_TurnOnTheSpot_tip": {
+      "v": 1,
+      "t": "Whether the walker can turn on the spot. When off it never turns, and has to side step round instead, so side stepping must be available.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_TurnsRoundBeyond": {
+      "v": 1,
+      "t": "Only turn round for a trip over {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_TurnsRoundBeyond_tip": {
+      "v": 1,
+      "t": "With 'avoid reversing' on, trips shorter than this are still walked backwards (or side stepped), because turning round and back again would take longer. Set to 0 to always turn round.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_WalkerMovement": {
+      "v": 1,
+      "t": "Walker movement",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_WalkerMovement_desc": {
+      "v": 1,
+      "t": "For walkers. Prefers side stepping to turning, and either walks properly or stands still instead of shuffling.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_YawLockDistance": {
+      "v": 1,
+      "t": "Yaw lock distance: {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Attribute_YawLockDistance_tip": {
+      "v": 1,
+      "t": "Out of combat and further than this from its waypoint, the walker turns to face the waypoint and walks to it, instead of crabbing sideways the whole way.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Issue_FinerThanAStep": {
+      "v": 1,
+      "t": "One walk cycle moves this walker {0}m, so it can't stop any closer than about {1}m. The stand still distance is lower than that, so {1}m is used instead.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Issue_ForcedSidestep": {
+      "v": 1,
+      "t": "Side stepping is set to 'always', but this vehicle can't <<strafe>>. Legs hung from a hinge can't step sideways. Set side stepping to 'when the hips allow'.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Issue_NeitherTurnNorStep": {
+      "v": 1,
+      "t": "<<turn on the spot>> and side stepping are both off, so this walker has no way to turn towards its target. Allow one of them.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Issue_Reverse": {
+      "v": 1,
+      "t": "This manoeuvre may ask for <<reverse>>: either 'avoid reversing' is off, or the walker still reverses on short trips.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Issue_SitStationary": {
+      "v": 1,
+      "t": "<<sit stationary without crashing>> is required, as this manoeuvre stops the walker dead when it arrives.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Issue_TurnOnTheSpot": {
+      "v": 1,
+      "t": "This manoeuvre turns the walker with its legs, which needs <<turn on the spot>>. Without it the walker will be slow to turn.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Issue_TurnRateMismatch": {
+      "v": 1,
+      "t": "This walker's legs can only turn it at about {0}° a second, but its feet are set to ask for up to {1}. The AI won't ask for more than the legs can do, but it will struggle to keep facing anything close and fast. Longer strides, a faster cycle, more <<steering authority>> on the gait driver or a narrower stance will help.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Message_DesiredRotation": {
+      "v": 1,
+      "t": "Turning to the rotation we were asked for",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Message_NotSidestepping": {
+      "v": 1,
+      "t": "Not side stepping.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Message_NotTurning": {
+      "v": 1,
+      "t": "Not turning on the spot. Stepping round instead.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Message_SteppingLeft": {
+      "v": 1,
+      "t": "Stepping left {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Message_SteppingRight": {
+      "v": 1,
+      "t": "Stepping right {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "Message_WaypointYawLock": {
+      "v": 1,
+      "t": "Pointing at the waypoint (yaw lock)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "The forward distance to the waypoint is the process variable, with a set point of 0. A NEGATIVE control value is a forwards command. Forward drive is reduced for goals off to the side (down to 30% at 90°) and refused when 'avoid reversing' applies. It is then raised to the 'commit to a move' minimum, or dropped to nothing within the stand still distance.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "String_StrafeUsage": {
+      "v": 1,
+      "t": "The left/right distance to the waypoint is the process variable, with a set point of 0. A POSITIVE control value steps right. Out of combat beyond the yaw lock distance, it only cancels sideways drift. Not used if the hips can't side step.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    },
+    "String_YawUsage": {
+      "v": 1,
+      "t": "The azimuth to the target is the process variable, with a set point of 0. A NEGATIVE control value turns right. The result is capped by 'turn with at most' (unless the walker can't side step) and by the fastest turn its legs can manage.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\WalkerManoeuvre.cs"
+    }
+  },
+  "Language": 1
+}

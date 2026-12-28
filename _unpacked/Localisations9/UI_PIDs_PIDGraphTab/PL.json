@@ -1,0 +1,353 @@
+{
+  "Items": {
+    "Tab_Pid": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Pid_Tip": {
+      "v": 1,
+      "t": "Dostosuj ustawienia regulatora PID i wyświetl wykresy",
+      "s": 0,
+      "d": ""
+    },
+    "Header_PidWorks": {
+      "v": 1,
+      "t": "Jak działa regulator PID",
+      "s": 0,
+      "d": ""
+    },
+    "Header_PidWorks_Tip": {
+      "v": 1,
+      "t": "Poniższy tekst wyjaśnia, jak działa regulator PID",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StandardForm": {
+      "v": 1,
+      "t": "Ten regulator PID ma „postać standardową”. Wyjście to kP (e  +  I/Ti  +  Td d), gdzie kP to wzmocnienie, Ti to czas całkowania, Td to czas różniczkowania, I to całka błędu po całym dotychczasowym czasie, a d to szybkość zmiany błędu w czasie. e to bieżący błąd.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_IntegralTime": {
+      "v": 1,
+      "t": "Ti to czas całkowania – jeśli ustawisz go na 2 sekundy, układ spróbuje skorygować wszystkie wcześniej scałkowane błędy w ciągu następnych 2 sekund.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DerivativeTime": {
+      "v": 1,
+      "t": "Td to czas różniczkowania – jeśli ustawisz go na 2 sekundy, układ przewidzi błąd 2 sekundy naprzód i spróbuje usunąć go już teraz. Przewidywanie błędu 2 sekundy naprzód jest zwykle bardzo, bardzo niedokładne, więc utrzymuj ten człon niski (np. setne części sekundy)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SystemGain": {
+      "v": 1,
+      "t": "kP to wzmocnienie układu. Zacznij od bardzo małych liczb, aby wyjście się nie nasycało. Gdy wyjście się nasyci, otrzymasz ostrzeżenie.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SettingTiToMaximumValue": {
+      "v": 1,
+      "t": "Regulator PI utworzysz, ustawiając Td na 0. Regulator PD utworzysz (nie rób tego!), ustawiając Ti na wartość maksymalną. Regulator P utworzysz, ustawiając Td na 0, a Ti na wartość maksymalną.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Saturated": {
+      "v": 1,
+      "t": "Wyjście nasycone ({0}). Wartość zadana {1}. Bieżąca wartość {2}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Normal": {
+      "v": 1,
+      "t": "Wyjście: {0}. Wartość zadana {1}. Bieżąca wartość {2}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Tip": {
+      "v": 1,
+      "t": "Wyświetla wyjście (wartość sterującą) i ostrzega, gdy wyjście jest nasycone (-100% lub +100%). Jeśli wyjście jest nasycone, rozważ zmniejszenie wzmocnienia.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_NoneMode": {
+      "v": 1,
+      "t": "Ustawienia trybu „Brak”",
+      "s": 0,
+      "d": ""
+    },
+    "Table_PidModeSettings": {
+      "v": 1,
+      "t": "Ustawienia trybu PID",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain": {
+      "v": 1,
+      "t": "<<Wzmocnienie>>: ",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Desc": {
+      "v": 1,
+      "t": "Ustaw wzmocnienie regulatora PID na {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Tip": {
+      "v": 1,
+      "t": "Dostosuj wzmocnienie regulatora PID. Zacznij od niskiej wartości i zwiększaj tylko w razie potrzeby.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime_Desc": {
+      "v": 1,
+      "t": "Ustaw czas całkowania regulatora PID na {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime_Tip": {
+      "v": 1,
+      "t": "Dostosuj czas całkowania regulatora PID. Aby wyłączyć człon całkujący, ustaw wysoką wartość. Przy niskiej wartości całka staje się bardzo istotna.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime": {
+      "v": 1,
+      "t": "Czas <<różniczkowania>> {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime_Desc": {
+      "v": 1,
+      "t": "Ustaw czas różniczkowania regulatora PID na {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime_Tip": {
+      "v": 1,
+      "t": "Dostosuj czas predykcji różniczkowej regulatora PID. Ustaw bardzo niską wartość, aby pominąć ten człon.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_FakeSetPointAdjustment": {
+      "v": 1,
+      "t": "Korekta sztucznej wartości zadanej",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint": {
+      "v": 1,
+      "t": "Włącz sztuczną wartość zadaną",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Tip": {
+      "v": 1,
+      "t": "Utwórz sztuczną wartość zadaną, aby na przykład pojazd jechał z pochyleniem 5 stopni zamiast 0 stopni.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Enable": {
+      "v": 1,
+      "t": "Włącz sztuczną wartość zadaną",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Disable": {
+      "v": 1,
+      "t": "Wyłącz sztuczną wartość zadaną",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint": {
+      "v": 1,
+      "t": "<<Sztuczna>> wartość zadana: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint_Desc": {
+      "v": 2,
+      "t": "Zmień sztuczną wartość zadaną z {0} na {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint_Tip": {
+      "v": 1,
+      "t": "Zmień sztuczną wartość zadaną",
+      "s": 0,
+      "d": ""
+    },
+    "Section_SetPointAdjustment": {
+      "v": 1,
+      "t": "Korekta wartości zadanej",
+      "s": 0,
+      "d": ""
+    },
+    "String_Pid": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "String_None": {
+      "v": 1,
+      "t": "Brak",
+      "s": 0,
+      "d": ""
+    },
+    "Section_TypeSelection": {
+      "v": 1,
+      "t": "Wybór typu",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type": {
+      "v": 1,
+      "t": "Typ:",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type_Tip": {
+      "v": 1,
+      "t": "Wybierz typ regulatora. Jeśli wybierzesz „Brak”, zwracany sygnał sterujący będzie zawsze równy zero. Pozwala to skutecznie włączyć do projektu regulatory PID ogólnego przeznaczenia, tak aby nie kolidowały z regulatorami PID AI.",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type_Desc": {
+      "v": 2,
+      "t": "Użyj regulatora: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Desired": {
+      "v": 2,
+      "t": "Żądana (wartość zadana)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Actual": {
+      "v": 2,
+      "t": "Rzeczywista (wartość mierzona)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Drive": {
+      "v": 2,
+      "t": "Wyjście (wartość sterująca)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Simple": {
+      "v": 1,
+      "t": "Podstawowy",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoneConstant": {
+      "v": 1,
+      "t": "Brak (stała)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Integral": {
+      "v": 1,
+      "t": "Całka",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Saturated_NoSetPoint": {
+      "v": 1,
+      "t": "Wyjście nasycone ({0}). Błąd {1}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Error": {
+      "v": 1,
+      "t": "Wyjście: {0}. Błąd {1}.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Error": {
+      "v": 1,
+      "t": "Błąd (wartość mierzona - wartość zadana)",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_HelpPid": {
+      "v": 1,
+      "t": "Pomoc i objaśnienie regulatorów PID",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_HelpPid_Tip": {
+      "v": 1,
+      "t": "Przeczytaj, jak działają regulatory PID.",
+      "s": 0,
+      "d": ""
+    },
+    "String_SystemSetPointsp": {
+      "v": 2,
+      "t": "<color=red> Czerwona linia to wartość zadana układu (SP). To wartość docelowa.</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcessVariablePv": {
+      "v": 1,
+      "t": "<color=lime>Zielona linia to wartość mierzona (PV). To jest bieżąca wartość.</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcessVariablePv2": {
+      "v": 1,
+      "t": "<color=lime>Regulator ma wartość zadaną (SP) równą 0, więc dla uproszczenia zieloną linię, czyli wartość mierzoną (PV), można traktować jako błąd. Powinna być jak najbliżej 0 (cienka czarna linia).</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableCv": {
+      "v": 3,
+      "t": "<color=cyan>Niebieska linia to wartość sterująca (CV). To wyjście regulatora PID i zarazem wejście układów napędowych. Jej wartości maksymalna i minimalna znajdują się odpowiednio na górze i na dole wykresu.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_NwhiteIs": {
+      "v": 3,
+      "t": "\nBiała linia to wartość członu całkującego (I * kP / Ti). Jej wartości maksymalna i minimalna znajdują się odpowiednio na górze i na dole wykresu.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime": {
+      "v": 1,
+      "t": "Czas <<całkowania>> {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Off": {
+      "v": 1,
+      "t": "wył.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_BasicMode": {
+      "v": 1,
+      "t": "Ustawienia trybu „Podstawowy”",
+      "s": 0,
+      "d": ""
+    },
+    "String_Basic": {
+      "v": 1,
+      "t": "Podstawowy",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Tip2": {
+      "v": 2,
+      "t": "Dostosuj wzmocnienie regulatora PID. Zacznij od niskiej wartości i zwiększaj tylko w razie potrzeby. Mały, lekki pojazd potrzebuje znacznie mniejszego wzmocnienia niż duży. Wpisz je w polu, aby zejść nawet do 0.00001.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

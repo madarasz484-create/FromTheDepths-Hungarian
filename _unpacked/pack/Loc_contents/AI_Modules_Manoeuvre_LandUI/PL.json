@@ -1,0 +1,179 @@
+{
+  "Items": {
+    "Display_Arriving": {
+      "v": 1,
+      "t": "Pojazd zwalnia przy zbliżaniu się do ostatniego punktu trasy, a po wjechaniu w odległość zatrzymania przestaje jechać.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Dla pojazdów kołowych, gąsienicowych i zawisających na lądzie. Pochylenie i przechylenie pozostawia zawieszeniu. ",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arriving": {
+      "v": 1,
+      "t": "Dojazd",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arriving_Tip": {
+      "v": 1,
+      "t": "Jak pojazd zatrzymuje się w ostatnim punkcie swojej trasy.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ground": {
+      "v": 1,
+      "t": "Teren i skręcanie",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ground_Tip": {
+      "v": 1,
+      "t": "Jak pojazd radzi sobie ze zboczami i zakrętami.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Always": {
+      "v": 1,
+      "t": "Zawsze zatrzymuj się do skrętu",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Always_Tip": {
+      "v": 1,
+      "t": "Zawsze zatrzymuj się i obracaj w miejscu. Dla pojazdów sterowanych pędnikami, blokami obrotowymi lub płytką stykową. Nie używaj ze skrętnymi kołami, bo pojazd zatrzyma się i nie będzie mógł skręcić.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Auto": {
+      "v": 1,
+      "t": "Zatrzymuj się do skrętu, gdy koła pozwalają",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Auto_Tip": {
+      "v": 1,
+      "t": "Ustala to na podstawie kół. Pojazdy ze skrętem burtowym zatrzymują się do skrętu, pojazdy ze skrętnymi kołami nie.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Never": {
+      "v": 1,
+      "t": "Nigdy nie zatrzymuj się do skrętu",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Never_Tip": {
+      "v": 1,
+      "t": "Jedź dalej przez zakręty jak samochód. Bezpieczne dla każdego pojazdu.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverController": {
+      "v": 1,
+      "t": "Używa regulatora ruchu pionowego, aby utrzymać wysokość zawisu. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_KeepsWayOn": {
+      "v": 1,
+      "t": "Pokonuje zakręty w ruchu, zamiast zatrzymywać się i obracać w miejscu. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoRunIn": {
+      "v": 1,
+      "t": "Jedzie z pełną przepustnicą, aż znajdzie się w promieniu {0}m od ostatniego punktu trasy, a potem się zatrzymuje. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoSlopes": {
+      "v": 1,
+      "t": "Jedzie z pełną przepustnicą niezależnie od nachylenia. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_Rollover": {
+      "v": 1,
+      "t": " Przewróci się przy przyspieszeniu bocznym około {0}m/s², więc utrzymuje prędkość w zakrętach poniżej ustawionej części tej wartości.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RunIn": {
+      "v": 1,
+      "t": "Zwalnia na ostatnich {0}m do ostatniego punktu trasy i przestaje jechać w promieniu {1}m od niego. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_StopToTurn": {
+      "v": 1,
+      "t": " Mocno zwalnia i obraca się w miejscu w stronę punktów trasy leżących daleko z boku. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_TurningCircleSeen": {
+      "v": 1,
+      "t": "\n\nTen pojazd wykonał skręt o średnicy około {0}m. Jego ustawiona średnica skrętu to {1}m.",
+      "s": 0,
+      "d": ""
+    },
+    "String_TurningCircleTooTight": {
+      "v": 1,
+      "t": "\n\nŚrednicę skrętu ustawiono na {0}m, ale ten pojazd osiągnął tylko około {1}m. Wyznaczanie trasy zaplanuje zakręty, których nie da rady pokonać, co zwykle powoduje ostrzeżenia <<AI poza kontrolą>>. Zwiększ średnicę skrętu w zakładce Korekty w kierunku {1}m.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSkid": {
+      "v": 1,
+      "t": "\n\nTen pojazd ma skręt burtowy, więc może obracać się w miejscu.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSteered": {
+      "v": 1,
+      "t": "\n\nTen pojazd ma skrętne koła, więc nie może obracać się w miejscu. Jego najciaśniejszy krąg zawracania ma około {0}m średnicy.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSteeredNoCircle": {
+      "v": 1,
+      "t": "\n\nTen pojazd ma skrętne koła, więc nie może obracać się w miejscu.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsUnknown": {
+      "v": 1,
+      "t": "\n\nNie znaleziono kół, więc pojazd jest traktowany jako niezdolny do obrotu w miejscu. W najgorszym razie pokona zakręty nieco szerzej.",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Ruch lądowy",
+      "s": 0,
+      "d": ""
+    },
+    "String_SingleTrack": {
+      "v": 1,
+      "t": " Jego koła stoją w jednej linii, jak w rowerze. Pojazdy dwukołowe nie są jeszcze obsługiwane, więc spodziewaj się dziwnego zachowania.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Slopes": {
+      "v": 1,
+      "t": "Zmniejsza przepustnicę na zboczach o nachyleniu większym niż {0}°. ",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ArrivingBrakes": {
+      "v": 1,
+      "t": "Pojazd zwalnia przy zbliżaniu się do ostatniego punktu trasy lub miejsca wybranego przez zachowanie takie jak „Przodem do celu”. W odległości zatrzymania hamuje do zatrzymania i obraca się tak, jak mu kazano.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

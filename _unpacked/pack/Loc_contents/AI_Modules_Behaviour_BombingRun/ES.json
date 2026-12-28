@@ -1,0 +1,191 @@
+{
+  "Items": {
+    "Attribute_BombingRun": {
+      "v": 2,
+      "t": "Pasada de ataque 2.0 (con media vuelta)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BombingRun_desc": {
+      "v": 2,
+      "t": "Pasada de ataque sobre el objetivo seguida de media vuelta y huida a una distancia segura. Se repite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BreakoffDistance": {
+      "v": 2,
+      "t": "Distancia de ruptura: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BreakoffDistance_tip": {
+      "v": 1,
+      "t": "Termina la pasada al llegar a esta distancia del objetivo (sin tener en cuenta la altitud).",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReengageDistance": {
+      "v": 2,
+      "t": "Distancia de reataque: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReengageDistance_tip": {
+      "v": 1,
+      "t": "Inicia otra pasada al alejarse esta distancia del objetivo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReengageTime": {
+      "v": 2,
+      "t": "Tiempo de reataque: {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReengageTime_tip": {
+      "v": 1,
+      "t": "Inicia otra pasada cuando ha pasado este tiempo desde que se interrumpió la anterior.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TargetDistance": {
+      "v": 2,
+      "t": "Distancia de cabeceo hacia el objetivo: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TargetDistance_tip": {
+      "v": 1,
+      "t": "Cabeceará hacia el objetivo por debajo de esta distancia.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AbortTime": {
+      "v": 2,
+      "t": "Tiempo para abortar: {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AbortTime_tip": {
+      "v": 1,
+      "t": "Fuerza el fin de la pasada actual este tiempo después de entrar por primera vez en la distancia de inicio del tiempo para abortar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AbortTimerStartDistance": {
+      "v": 2,
+      "t": "Distancia de inicio del temporizador para abortar: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AbortTimerStartDistance_tip": {
+      "v": 1,
+      "t": "Inicia la cuenta atrás para abortar dentro de esta distancia.",
+      "s": 0,
+      "d": ""
+    },
+    "String_BombingRun": {
+      "v": 2,
+      "t": "Pasada de ataque 2.0",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NoHoverControl": {
+      "v": 1,
+      "t": "Con {0} y sin <<control vertical>>, el vehículo no podrá controlar la altitud y puede acabar en el agua",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BreakoffAltitude": {
+      "v": 1,
+      "t": "Altitud de ruptura (sobre el nivel del mar): {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BreakoffAltitude_tip": {
+      "v": 1,
+      "t": "Termina la pasada si nuestra altitud sobre el nivel del mar baja de este valor. Es una medida de seguridad importante al atacar vehículos marinos.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Aircraft": {
+      "v": 1,
+      "t": "Pasada de ataque 3.0 (combina 1.0 y 2.0)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Aircraft_desc": {
+      "v": 1,
+      "t": "Pasada de ataque sobre el objetivo y huida a una distancia segura. Se repite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngagementAltitude": {
+      "v": 1,
+      "t": "Altitud de ataque (sobre el objetivo): {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngagementAltitude_tip": {
+      "v": 1,
+      "t": "La altitud por encima o por debajo del objetivo que usaremos durante la pasada de ataque",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreAltitude": {
+      "v": 1,
+      "t": "Ignorar altitud al medir la distancia",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreAltitude_tip": {
+      "v": 1,
+      "t": "Determina si usamos la diferencia de altitud con el objetivo al calcular la distancia. Desactivarlo puede ayudar si tu avión tiende a retirarse sin disparar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePrediction": {
+      "v": 1,
+      "t": "Usar predicción",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePrediction_tip": {
+      "v": 1,
+      "t": "Determina si trazamos la ruta directamente hacia el enemigo o hacia su posición prevista",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PointDirect": {
+      "v": 1,
+      "t": "Punto en el que volvemos a apuntar directamente al objetivo: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PointDirect_tip": {
+      "v": 1,
+      "t": "El punto en el que podemos ignorar la predicción y apuntar directamente al objetivo.  Útil para apuntar armas no guiadas al final de una pasada.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FlyOverOrUturn": {
+      "v": 1,
+      "t": "¿Sobrevolar al enemigo o dar media vuelta?",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FlyOverOrUturn_tip": {
+      "v": 1,
+      "t": "Determina si sobrevolamos al enemigo o damos la vuelta para retirarnos",
+      "s": 0,
+      "d": ""
+    },
+    "String_Aircraft": {
+      "v": 1,
+      "t": "Pasada de ataque (3.0)",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

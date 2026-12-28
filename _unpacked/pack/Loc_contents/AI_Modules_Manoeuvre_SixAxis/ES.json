@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Attribute_SixAxis": {
+      "v": 1,
+      "t": "Seis ejes",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SixAxis_desc": {
+      "v": 1,
+      "t": "Un controlador de seis ejes para controlar los ejes de alabeo, cabeceo, guiñada, vertical, lateral y avance.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LookAhead": {
+      "v": 1,
+      "t": "Mirar adelante {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LookAhead_tip": {
+      "v": 1,
+      "t": "La guiñada y el cabeceo pueden controlarse mirando en la dirección en la que se nos ha dicho que miremos o en la dirección en la que se nos ha dicho que nos movamos. Cuanto mayor sea este valor, más miraremos en la dirección indicada para mirar.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Forward/BackwardControllerIsUsed": {
+      "v": 1,
+      "t": "El controlador adelante/atrás se usa para movernos hasta estar sobre nuestro punto de ruta. Una consigna ficticia de 10 nos haría apuntar 10 metros más allá del punto de ruta. Una salida constante del controlador 'ninguno' daría un valor constante al eje de respuesta adelante/atrás",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProvideAConstantValue": {
+      "v": 1,
+      "t": "El controlador lateral se usa para movernos hasta estar sobre nuestro punto de ruta. Una consigna ficticia de 10 nos haría apuntar 10 metros a la derecha del punto de ruta. Una salida constante del controlador 'ninguno' daría un valor constante al eje de respuesta lateral",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ALookAheadDistanceOf": {
+      "v": 1,
+      "t": "Usando una distancia de anticipación de {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReachOurWaypoint": {
+      "v": 1,
+      "t": "{0} sin <<movimiento lateral>> dificulta llegar a nuestro punto de ruta, ya que no apuntaremos hacia él",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReverseOrders": {
+      "v": 1,
+      "t": "El vehículo debería poder ir <<marcha atrás>>, ya que se darán órdenes de marcha atrás",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NegativePropulsionOrders": {
+      "v": 1,
+      "t": "El vehículo debería poder <<quedarse inmóvil sin estrellarse>>, ya que se darán órdenes de propulsión nula o negativa.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

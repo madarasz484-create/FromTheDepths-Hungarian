@@ -1,0 +1,83 @@
+{
+  "Items": {
+    "WindowTitle2": {
+      "v": 1,
+      "t": "Segeln",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle": {
+      "v": 2,
+      "t": "Segel-UI",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ControlsSailWinches": {
+      "v": 1,
+      "t": "Steuert Segelwinschen und Drehblöcke mit Segeln. Die Drehblöcke sollten so platziert werden, dass sie zur Vorderseite des Fahrzeugs zeigen. Dreieckige Segel sollten entlang der Vorwärts-/Rückwärtsachse platziert werden, Rahsegel dagegen entlang der Links-/Rechtsachse.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailPosition": {
+      "v": 3,
+      "t": "Die Anfrage \"sailposition\" wird auf -1 gesetzt, wenn wir mit den Segeln auf der linken Seite des Schiffes vor dem Wind fahren, und auf 1, wenn wir mit den Segeln auf der rechten Seite des Schiffes vor dem Wind fahren. 0 bedeutet, dass wir kreuzen und die Segel hart am Wind gesetzt werden (in gleicher Richtung wie das Schiff). Der Empfänger sollte auf \"Augenblicklich\" eingestellt sein, wenn er darauf reagiert. ",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailingAiSends_Tip": {
+      "v": 1,
+      "t": "Lies dies, um mehr über benutzerdefinierte Anfragen zu erfahren",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailingAiSends": {
+      "v": 2,
+      "t": "Die Segel-KI sendet Anfragen an das Fahrzeug durch benannte Steueranfragen. Ausrüstung wie Drehblöcke und Segelwinschen kann diese benannten Anfragen befolgen. ",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_AvoidRollsAbove_Tip": {
+      "v": 1,
+      "t": "Wenn das Boot so stark rollt, werden die Segel vollständig eingewickelt.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_AvoidRollsAbove": {
+      "v": 1,
+      "t": "Vermeide Rollen über {0} °",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IgnoreRollsBelow_Tip": {
+      "v": 1,
+      "t": "Die Segel werden vollständig ausgezogen, bis das Boot so stark rollt.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IgnoreRollsBelow": {
+      "v": 1,
+      "t": "Rollen unter {0} ° ignorieren",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailPosition_Tip": {
+      "v": 1,
+      "t": "Lies hier um zu lernen wie die Segelposition eingestellt wird",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailRoll_Tip": {
+      "v": 1,
+      "t": "Lies hier, um zu erfahren, wie Sie Winsches so eingestellt werden, dass sie das Rollen des Fahrzeugs berücksichtigen",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailRoll": {
+      "v": 1,
+      "t": "Die Anfrage \"sailroll\" wird auf 1 gesetzt, wenn das Fahrzeug waagerecht steht, und auf 0, wenn die Rollneigung des Fahrzeugs 45° überschreitet. Segelwinschen können diese Anfrage erhalten und sollten auf \"Augenblicklich\" eingestellt werden. Wenn die Rollneigung zu groß wird, kann durch Reduzierung der Segelgröße sichergestellt werden, dass das Schiff nicht kentert.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

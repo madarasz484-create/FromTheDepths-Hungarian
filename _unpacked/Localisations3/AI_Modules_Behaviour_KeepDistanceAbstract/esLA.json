@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Attribute_KeepDistance": {
+      "v": 1,
+      "t": "Mantener distancia",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KeepDistance_desc": {
+      "v": 1,
+      "t": "Comportamiento base para lo que mantiene las distancias",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CombatDistance": {
+      "v": 2,
+      "t": "Distancia de combate: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CombatDistance_tip": {
+      "v": 1,
+      "t": "Intentará mantener esta distancia respecto al objetivo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BlockedSecondsBeforeMoving": {
+      "v": 1,
+      "t": "Moverse tras {0}s bloqueado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BlockedSecondsBeforeMoving_tip": {
+      "v": 1,
+      "t": "Cuánto tiempo deben estar las armas bloqueadas por el terreno sin interrupción antes de que el vehículo se mueva. Si es demasiado corto, dará bandazos cada vez que el terreno irregular bloquee un disparo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FiringPositionSearchRadius": {
+      "v": 1,
+      "t": "Buscar una posición de tiro a hasta {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FiringPositionSearchRadius_tip": {
+      "v": 1,
+      "t": "La distancia máxima que recorrerá el vehículo para tener un tiro libre. Siempre elige la posición válida más cercana.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HillCoverSearchRadius": {
+      "v": 1,
+      "t": "Buscar cobertura a hasta {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HillCoverSearchRadius_tip": {
+      "v": 1,
+      "t": "La distancia máxima que recorrerá el vehículo para ponerse a cubierto. Una búsqueda más amplia examina lugares más separados.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekFiringPosition": {
+      "v": 1,
+      "t": "Moverse para disparar sorteando el terreno",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekHillCover": {
+      "v": 1,
+      "t": "Cubrirse tras las colinas",
+      "s": 0,
+      "d": ""
+    },
+    "Message_HoldingFiringPosition": {
+      "v": 1,
+      "t": "Manteniendo una posición de tiro con línea libre",
+      "s": 0,
+      "d": ""
+    },
+    "Message_HoldingHillCover": {
+      "v": 1,
+      "t": "A cubierto tras una colina",
+      "s": 0,
+      "d": ""
+    },
+    "Message_LookingForHillCover": {
+      "v": 1,
+      "t": "Buscando una colina tras la que cubrirnos",
+      "s": 0,
+      "d": ""
+    },
+    "Message_MovingToFiringPosition": {
+      "v": 1,
+      "t": "El terreno bloquea nuestros disparos. Moviéndonos {0}m a una posición de tiro",
+      "s": 0,
+      "d": ""
+    },
+    "Message_MovingToHillCover": {
+      "v": 1,
+      "t": "Moviéndonos {0}m para cubrirnos tras una colina",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NoFiringPosition": {
+      "v": 1,
+      "t": "El terreno bloquea nuestros disparos y no hay ningún lugar a menos de {0}m con línea libre",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NoHillCover": {
+      "v": 1,
+      "t": "No hay ninguna colina a menos de {0}m tras la que cubrirnos y disparar por encima",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekFiringPosition_tip": {
+      "v": 1,
+      "t": "Cuando el terreno, como una colina, bloquea la mayoría de los disparos de las armas, va al lugar más cercano con línea de tiro libre en vez de esperar a la distancia de combate. Si allí los disparos siguen bloqueados, prueba en otro sitio.\n\nPara vehículos que combaten en tierra o en el agua. Desactivado por defecto.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeekHillCover_tip": {
+      "v": 1,
+      "t": "Se detiene tras una colina cercana que bloquea el fuego directo del objetivo y dispara por encima de ella.\n\nNecesita un arma que pueda disparar por encima de una colina: un misil guiado o un cañón capaz de lanzar su proyectil lo bastante alto. Sin un arma así, o sin una colina a su alcance, combate con normalidad. Desactivado por defecto.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

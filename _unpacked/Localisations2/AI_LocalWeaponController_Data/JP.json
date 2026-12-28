@@ -1,0 +1,173 @@
+{
+  "Items": {
+    "Attribute_AltitudeBracket": {
+      "v": 1,
+      "t": "高度の範囲：{0}m～{1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureBracket_tip": {
+      "v": 1,
+      "t": "交戦する最小・最大検知シグネチャー",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureBracket": {
+      "v": 1,
+      "t": "検知シグネチャー範囲{0}m～{1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureType_tip": {
+      "v": 1,
+      "t": "シグネチャーフィルターで使用する検出タイプ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SignatureType": {
+      "v": 1,
+      "t": "フィルターするシグネチャータイプ：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumDetectionError_tip": {
+      "v": 1,
+      "t": "この索敵誤差を超えるターゲットとは交戦しません",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumDetectionError": {
+      "v": 1,
+      "t": "索敵誤差{0}m以下のビークルと交戦",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesAboveBlocks_tip": {
+      "v": 1,
+      "t": "このサイズ未満のターゲットとは交戦しません",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesAboveBlocks": {
+      "v": 1,
+      "t": "{0}ブロックを超えるビークルと交戦",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumSpeed_tip": {
+      "v": 1,
+      "t": "この速度を超えるターゲットには攻撃しません",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumSpeed": {
+      "v": 1,
+      "t": "最大交戦速度{0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeBracket_tip": {
+      "v": 1,
+      "t": "ターゲットがこの範囲内にいる時に交戦します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesRangeBlocks_tip": {
+      "v": 1,
+      "t": "ターゲットがこの範囲内のブロック数の時に交戦します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngageVehiclesRangeBlocks": {
+      "v": 1,
+      "t": "交戦するビークルのブロック数の範囲：{0}ブロック～{1}ブロック",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedToEngageBracket_tip": {
+      "v": 1,
+      "t": "ターゲットがこの範囲内の速度の時に交戦します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedToEngageBracket": {
+      "v": 2,
+      "t": "交戦する速度の範囲：{0}m/s～{1}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferUnique": {
+      "v": 1,
+      "t": "他と重複しないターゲットを優先。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferUnique_tip": {
+      "v": 1,
+      "t": "このビークル上の他の武器制御機が狙っていないターゲットを優先して照準します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTargetAcceleration": {
+      "v": 1,
+      "t": "照準時にターゲットの加速度を使用",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTargetAcceleration_tip": {
+      "v": 1,
+      "t": "旋回中や速度変化中のターゲットに偏差をかけます。高速なターゲットや蛇行するターゲットの後方に着弾してしまう場合に役立つことがあります。デフォルトではオフです。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction": {
+      "v": 1,
+      "t": "旋回中のターゲットの旋回軌道を予測",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseTurnPrediction_tip": {
+      "v": 3,
+      "t": "「照準時にターゲットの加速度を使用」が必要です。加速度に沿ってまっすぐ照準するのではなく、旋回中のターゲットが飛んでいる弧に沿って照準します。砲弾の飛翔時間が5秒を超えると、ターゲットの加速度のみを使う場合より、さらには両方オフの場合より照準が悪くなることがあります。9秒を超えると効果がありません。デフォルトではオフです。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadUnguidedMissiles": {
+      "v": 1,
+      "t": "無誘導ミサイルに偏差をかける",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadUnguidedMissiles_tip": {
+      "v": 1,
+      "t": "シーカーのないミサイルと魚雷を、推力、推力の立ち上がり、抵抗、落下を考慮して、ターゲットの未来位置に向けて照準します。ランチパッドはその経路を向いているときだけ発射するため、固定式のランチパッドはビークルが向きを合わせるまで待ちます。デフォルトではオフです。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreTargetAltitude": {
+      "v": 1,
+      "t": "距離の制限で高度差を無視",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreTargetAltitude_tip": {
+      "v": 1,
+      "t": "距離の制限を水平方向だけで測り、ターゲットがどれだけ上や下にいるかは数えません。高度の制限は引き続き適用されます。デフォルトではオフです。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadGuidedMissiles": {
+      "v": 1,
+      "t": "誘導ミサイルに偏差をかける",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeadGuidedMissiles_tip": {
+      "v": 2,
+      "t": "誘導ミサイルと魚雷を、誘導がないものとして、ターゲットの未来位置に向けて照準します。タレット上のランチパッドはその経路を向いているときだけ発射します。固定式のランチパッドはこれまでどおり発射します。デフォルトではオフです。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

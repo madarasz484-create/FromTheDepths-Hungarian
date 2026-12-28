@@ -1,0 +1,59 @@
+{
+  "Items": {
+    "Display_State": {
+      "v": 1,
+      "t": "Perturbando {0} misiles, consumiendo {1} de {2} de potencia",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Strength": {
+      "v": 1,
+      "t": "Intensidad x{0} respecto a un haz de {1}° de semiángulo. Un perturbador añade como máximo {2}m de error a un misil. Alcance {3}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Jammer": {
+      "v": 1,
+      "t": "Perturbador",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Sight": {
+      "v": 2,
+      "t": "El haz necesita una línea despejada hasta cada misil. El terreno y los bloques de vehículos, incluidos los de este, lo detienen, así que monta el perturbador donde pueda ver el cielo.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Breadboard": {
+      "v": 1,
+      "t": "Cuando nada lo apunta, el cabezal descansa en los ángulos de reposo. Una protoboard puede girar el cabezal ajustándolos, y encender el haz con 'Orden de disparar ahora'.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Jammer_Tip2": {
+      "v": 1,
+      "t": "Ajusta la potencia, la anchura del haz y los ángulos de reposo del perturbador",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Cone": {
+      "v": 1,
+      "t": "La anchura del haz cambia cobertura por intensidad: cuatro veces el área aplica una cuarta parte del error de puntería a cada misil que contiene. Los haces estrechos son muy eficaces, pero el cabezal debe mantener el misil dentro de ellos. Un perturbador puede añadir como máximo {0}m de error a un misil.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Controller2": {
+      "v": 2,
+      "t": "El controlador gira el cabezal hacia el mejor misil de su lista que el perturbador pueda perturbar: uno con guiado remoto, receptor Lua o receptor de protoboard, a su alcance. Se aplican las condiciones habituales de las armas: conectado a un mainframe, con el disparo activado y con el misil dentro del campo de tiro del perturbador. Puede compartir controlador con cañones.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_PowerWhileAimed3": {
+      "v": 2,
+      "t": "Solo consume potencia mientras el haz está encendido, cuando un controlador lo apunta a un misil que puede perturbar o una protoboard lo dispara. El haz interfiere entonces con todos los misiles detectados dentro de su cono que tengan guiado remoto, receptor Lua o receptor de protoboard.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

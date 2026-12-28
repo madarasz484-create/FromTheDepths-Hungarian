@@ -1,0 +1,6635 @@
+{
+  "Items": {
+    "!!!NOTE_TO_TRANSLATORS!!!": {
+      "v": 1,
+      "t": "'word: [word2] text' 또는 '[word] text' 형식의 Field 문자열에서는 word와 word2는 번역하지 말고 text만 번역하세요",
+      "s": 0,
+      "d": ""
+    },
+    "Area_LUAEditor": {
+      "v": 1,
+      "t": "LUA 편집기 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Area_LuaEditor_Desc": {
+      "v": 1,
+      "t": "(다른 플레이어가 한 변경 사항을 보려면 이전 불러오기 버튼을 눌러야 합니다)",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Options": {
+      "v": 1,
+      "t": "옵션",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Ai": {
+      "v": 1,
+      "t": "AI",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Ai_Tip": {
+      "v": 1,
+      "t": "AI 조작",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Awareness": {
+      "v": 1,
+      "t": "자기 인식",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Awareness_Tip": {
+      "v": 1,
+      "t": "자신의 기체에 대한 정보를 알아내는 함수를 봅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Basics": {
+      "v": 1,
+      "t": "기초",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Basics_Tip": {
+      "v": 1,
+      "t": "작동하는 LUA 코드를 작성하는 기초를 배웁니다",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ClearLog": {
+      "v": 1,
+      "t": "로그 지우기",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Components": {
+      "v": 1,
+      "t": "구성 요소",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Components_Tip": {
+      "v": 1,
+      "t": "기체의 구성 요소를 다루는 함수를 봅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Exit": {
+      "v": 1,
+      "t": "나가기 (변경 사항 저장 안 함)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FleetAwareness": {
+      "v": 1,
+      "t": "함대 인식",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FleetAwareness_Tip": {
+      "v": 1,
+      "t": "함대 정보를 탐지하는 방법을 알아봅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Friendlies": {
+      "v": 1,
+      "t": "아군",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Friendlies_Tip": {
+      "v": 1,
+      "t": "아군 기체의 위치를 조회하는 함수를 봅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Button_GenericBlockTargeter": {
+      "v": 1,
+      "t": "GenericBlockTargeter",
+      "s": 0,
+      "d": ""
+    },
+    "Button_GenericBlockTargeter_Tip": {
+      "v": 1,
+      "t": "GenericBlockGetter 및 GenericBlockSetter용 함수를 봅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Libraries": {
+      "v": 1,
+      "t": "라이브러리",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Libraries_Tip": {
+      "v": 1,
+      "t": "사용할 수 있는 수학 라이브러리에 대한 정보를 봅니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_LoadPrevious": {
+      "v": 1,
+      "t": "변경 사항 취소 (이전 불러오기)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Misc": {
+      "v": 1,
+      "t": "기타",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Misc_Tip": {
+      "v": 1,
+      "t": "기타 함수를 봅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ProjectileWarning": {
+      "v": 1,
+      "t": "발사체 경보",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ProjectileWarning_Tip": {
+      "v": 1,
+      "t": "메인프레임의 발사체 경보 데이터베이스에 접근하는 함수를 봅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Propulsion": {
+      "v": 1,
+      "t": "추진",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Propulsion_Tip": {
+      "v": 1,
+      "t": "추진 요청 인터페이스 함수를 봅니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Resources": {
+      "v": 1,
+      "t": "자원",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Resources_Tip": {
+      "v": 1,
+      "t": "자원 정보를 탐지하는 방법을 알아봅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RestartRunning": {
+      "v": 1,
+      "t": "실행 재시작",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SaveF8": {
+      "v": 1,
+      "t": "변경 사항 적용 (저장) (F8)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SelectAllCtrla": {
+      "v": 1,
+      "t": "모두 선택 (CTRL+A)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpinBlocks": {
+      "v": 1,
+      "t": "스핀 블록 및 피스톤",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpinBlocks_Tip": {
+      "v": 1,
+      "t": "스핀 블록과 피스톤을 제어하는 함수를 봅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StopRunning": {
+      "v": 1,
+      "t": "실행 중지",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Subconstructs": {
+      "v": 1,
+      "t": "서브오브젝트",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Subconstructs_Tip": {
+      "v": 1,
+      "t": "서브오브젝트(터렛, 피스톤, 스핀 블록)를 제어하는 함수를 봅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Syntax": {
+      "v": 1,
+      "t": "문법",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Syntax_Tip": {
+      "v": 1,
+      "t": "기본 LUA 문법을 배웁니다",
+      "s": 0,
+      "d": ""
+    },
+    "Button_TargetInfo": {
+      "v": 1,
+      "t": "표적 정보",
+      "s": 0,
+      "d": ""
+    },
+    "Button_TargetInfo_Tip": {
+      "v": 1,
+      "t": "표적 정보 요청 인터페이스 함수를 봅니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Weapons": {
+      "v": 1,
+      "t": "무장",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Weapons_Tip": {
+      "v": 1,
+      "t": "무장을 조준하고 발사하는 함수를 봅니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AIMode_Functionality": {
+      "v": 1,
+      "t": "AI 메인프레임의 모드를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AIMode_Outputs": {
+      "v": 1,
+      "t": "[string] AI의 모드를 반환합니다.  가능한 모드: off, on",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AddPropulsionRequest_Functionality": {
+      "v": 1,
+      "t": "지정한 축에 추진 요청을 추가합니다. 같은 프레임에 해당 축으로 들어온 다른 요청에 더해지며, -1과 1 사이로 제한됩니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AddPropulsionRequest_Inputs": {
+      "v": 1,
+      "t": "type: 주 구동 = 0, 보조 구동 = 1, 3차 구동 = 2 , 롤 = 3, 피치 = 4, 요 = 5, 전방 = 6, 위 = 7, 우측 = 8, A = 9, B = 10, C = 11, D = 12, E = 13]\ndrive: [float] 축에 더할 값",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWEaponInDirectionOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "터렛 자체는 조준하지 않고 터렛에 있는 특정 무장만 조준합니다. x,y,z 성분 대신 단일 Vector3로 오버로드할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "AimWeaponInDirection 항목과 같음",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnTurretOrSpinner_Functionality": {
+      "v": 1,
+      "t": "터렛 자체는 조준하지 않고 터렛에 있는 특정 무장만 조준합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnTurretOrSpinner_Inputs": {
+      "v": 1,
+      "t": "첫 번째 인수가 이제 터렛 또는 스피너의 인덱스이며, 그 외에는 'AimWeaponInDirection' 항목을 참조하세요",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnTurretOrSpinner_Outputs": {
+      "v": 1,
+      "t": "AimWeaponInDirection 항목과 같음",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirection_Functionality": {
+      "v": 1,
+      "t": "무장을 특정 방향으로 조준합니다. 터렛의 경우 터렛 자체와 함께 터렛에 있는 모든 무장을 조준합니다. x,y,z 성분 대신 단일 Vector3로 오버로드할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirection_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 0이 첫 번째 무장입니다.\nx,y,z: [floats] 조준할 방향의 월드 좌표계 성분입니다. 정규화할 필요는 없습니다.\nweaponSlot: [int] 0은 모든 슬롯, 그 외에는 1에서 5까지.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirection_Outputs": {
+      "v": 1,
+      "t": "[int] 이 방향으로 발사할 수 있는 무장의 수. 없으면 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_CustomName": {
+      "v": 1,
+      "t": "CustomName:[string] 블록에 지정된 사용자 지정 이름",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_Forwards": {
+      "v": 1,
+      "t": "Forwards:[Vector3] 월드 기준 전방 방향(동,위,북)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_LocalForwards": {
+      "v": 1,
+      "t": "LocalForwards:[Vector3] 기체 기준 전방 방향 (우측,위,전방)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_LocalPosition": {
+      "v": 1,
+      "t": "LocalPosition:[Vector3] 기체 기준 위치 (우측,위,전방)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_LocalPositionRelativeToCom": {
+      "v": 1,
+      "t": "LocalPositionRelativeToCom:[Vector3] 질량 중심에 대한 상대 로컬 위치",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_LocalRotation": {
+      "v": 1,
+      "t": "LocalRotation:[Quaternion] 기체(또는 터렛) 좌표계에서의 블록 회전.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_Position": {
+      "v": 1,
+      "t": "Position:[Vector3] 월드 기준 위치 (동,위,북)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_Rotation": {
+      "v": 1,
+      "t": "Rotation:[Quaternion] 월드 좌표에서의 블록 회전",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_Valid": {
+      "v": 1,
+      "t": "Valid:[bool] false이면 이 BlockInfo 패킷은 쓸모가 없습니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ClearLogs_Functionality": {
+      "v": 1,
+      "t": "로그를 지웁니다. 딱히 해로울 건 없습니다!",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponenGetFloatLogic_Outputs": {
+      "v": 1,
+      "t": "[float] 이 구성 요소의 첫 번째 부동소수점 로직. 부동소수점 로직이 없는 구성 요소이거나 존재하지 않는 블록 인덱스이면 0을 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBlockInfo_Functionality": {
+      "v": 1,
+      "t": "구성 요소에 대한 상세한 BlockInfo 객체를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBlockInfo_Inputs": {
+      "v": 1,
+      "t": "type: [int] 정보를 가져올 구성 요소의 유형.\nindex: [int] 블록 정보를 가져올 구성 요소의 인덱스..\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBlockInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] 구성 요소에 관한 BlockInfo 구조체.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic1_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 불리언 값(true/false)을 반환합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다). 기본 반환값은 false입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 불리언 로직을 가져올 구성 요소의 유형.\nblockIndex: [int] 불리언 로직을 가져올 구성 요소의 인덱스.\npropertyIndex: [int] 원하는 불리언 로직의 인덱스.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic1_Outputs": {
+      "v": 1,
+      "t": "[bool] 이 구성 요소의 지정한 불리언 로직. 불리언 로직이 없는 구성 요소이거나 존재하지 않는 인덱스이면 false를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 불리언 값(true/false)을 반환합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다). 기본 반환값은 false입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 불리언 로직을 가져올 구성 요소의 유형.\nblockIndex: [int] 불리언 로직을 가져올 구성 요소의 인덱스.\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetBoolLogic_Outputs": {
+      "v": 1,
+      "t": "[bool] 이 구성 요소의 첫 번째 불리언 로직. 불리언 로직이 없는 구성 요소이거나 존재하지 않는 블록 인덱스이면 false를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetCount_Functionality": {
+      "v": 1,
+      "t": "이 유형의 구성 요소 개수를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetCount_Outputs": {
+      "v": 1,
+      "t": "[int] 이 유형의 구성 요소 개수.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetCount_Type": {
+      "v": 1,
+      "t": "type: [int] 개수를 셀 구성 요소의 유형.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetFloatLogic1_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 부동소수점 값을 반환합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다). 기본 반환값은 0입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetFloatLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 부동소수점 로직을 가져올 구성 요소의 유형.\nblockIndex: [int] 부동소수점 로직을 가져올 구성 요소의 인덱스.\npropertyIndex: [int] 원하는 부동소수점 로직의 인덱스.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetFloatLogic1_Outputs": {
+      "v": 1,
+      "t": "[float] 이 구성 요소의 지정한 부동소수점 로직. 부동소수점 로직이 없는 구성 요소이거나 존재하지 않는 인덱스이면 0을 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetFloatLogic_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 부동소수점 값을 반환합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다). 기본 반환값은 0입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic1_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 정수 값을 반환합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다). 기본 반환값은 0입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 정수 로직을 가져올 구성 요소의 유형.\nblockIndex: [int] 정수 로직을 가져올 구성 요소의 인덱스.\npropertyIndex: [int] 원하는 정수 로직의 인덱스.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic1_Outputs": {
+      "v": 1,
+      "t": "[int] 이 구성 요소의 지정한 정수 로직. 정수 로직이 없는 구성 요소이거나 존재하지 않는 인덱스이면 0을 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 정수 값을 반환합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다). 기본 반환값은 0입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 정수 로직을 가져올 구성 요소의 유형.\nblockIndex: [int] 정수 로직을 가져올 구성 요소의 인덱스.\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetIntLogic_Outputs": {
+      "v": 1,
+      "t": "[int] 이 구성 요소의 첫 번째 정수 로직. 정수 로직이 없는 구성 요소이거나 존재하지 않는 블록 인덱스이면 0을 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetLocalPosition_Functionality": {
+      "v": 1,
+      "t": "이 구성 요소의 기체 내 로컬 위치를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetLocalPosition_inputs": {
+      "v": 1,
+      "t": "type: [int] 로컬 위치를 가져올 구성 요소의 유형.\nindex: [int] 위치를 가져올 구성 요소의 인덱스.\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic1_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 지정한 불리언 로직을 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 불리언 로직을 설정할 구성 요소의 유형.\nblockIndex: [int] 불리언 로직을 설정할 구성 요소의 인덱스.\npropertyIndex1: [int] 설정할 불리언 로직의 인덱스.\nbool1: [bool] 설정할 true/false 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic2_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 지정한 불리언 로직 두 개를 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 불리언 로직을 설정할 구성 요소의 유형.\nblockIndex: [int] 불리언 로직을 설정할 구성 요소의 인덱스.\npropertyIndex1: [int] 설정할 첫 번째 불리언 로직의 인덱스.\nbool1: [bool] 첫 번째 로직에 설정할 true/false 값.\npropertyIndex2: [int] 설정할 두 번째 불리언 로직의 인덱스.\nbool2: [bool] 두 번째 로직에 설정할 true/false 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic3_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 지정한 불리언 로직 세 개를 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 불리언 로직을 설정할 구성 요소의 유형.\nblockIndex: [int] 불리언 로직을 설정할 구성 요소의 인덱스.\npropertyIndex1: [int] 설정할 첫 번째 불리언 로직의 인덱스.\nbool1: [bool] 첫 번째 로직에 설정할 true/false 값.\npropertyIndex2: [int] 설정할 두 번째 불리언 로직의 인덱스.\nbool2: [bool] 두 번째 로직에 설정할 true/false 값.\npropertyIndex3: [int] 설정할 세 번째 불리언 로직의 인덱스.\nbool3: [bool] 세 번째 로직에 설정할 true/false 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll1_Functionality": {
+      "v": 1,
+      "t": "특정 유형의 모든 구성 요소에 지정한 불리언 로직을 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 불리언 로직을 설정할 구성 요소의 유형.\nblockIndex: [int] 불리언 로직을 설정할 구성 요소의 인덱스.\npropertyIndex1: [int] 설정할 불리언 로직의 인덱스.\nbool1: [bool] 설정할 true/false 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll2_Functionality": {
+      "v": 1,
+      "t": "특정 유형의 모든 구성 요소에 지정한 불리언 로직 두 개를 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 불리언 로직을 설정할 구성 요소의 유형.\npropertyIndex1: [int] 설정할 첫 번째 불리언 로직의 인덱스.\nbool1: [bool] 첫 번째 로직에 설정할 true/false 값.\npropertyIndex2: [int] 설정할 두 번째 불리언 로직의 인덱스.\nbool2: [bool] 두 번째 로직에 설정할 true/false 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll3_Functionality": {
+      "v": 1,
+      "t": "특정 유형의 모든 구성 요소에 지정한 불리언 로직 세 개를 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 불리언 로직을 설정할 구성 요소의 유형.\npropertyIndex1: [int] 설정할 첫 번째 불리언 로직의 인덱스.\nbool1: [bool] 첫 번째 로직에 설정할 true/false 값.\npropertyIndex2: [int] 설정할 두 번째 불리언 로직의 인덱스.\nbool2: [bool] 두 번째 로직에 설정할 true/false 값.\npropertyIndex3: [int] 설정할 세 번째 불리언 로직의 인덱스.\nbool3: [bool] 세 번째 로직에 설정할 true/false 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll_Functionality": {
+      "v": 1,
+      "t": "특정 유형의 모든 구성 요소에 첫 번째 불리언 로직을 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogicAll_Inputs": {
+      "v": 1,
+      "t": "type: [int] 불리언 로직을 설정할 구성 요소의 유형.\bool [bool] 설정할 불리언 값(true/false).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 첫 번째 불리언 로직을 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetBoolLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 불리언 로직을 설정할 구성 요소의 유형.\nindex: [int] 불리언 로직을 설정할 구성 요소의 인덱스.\nbool: [bool] 설정할 true/false 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic1_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 지정한 부동소수점 로직을 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 부동소수점 로직을 설정할 구성 요소의 유형.\nblockIndex: [int] 부동소수점 로직을 설정할 구성 요소의 인덱스.\npropertyIndex1: [int] 설정할 부동소수점 로직의 인덱스.\nfloat1: [float] 설정할 부동소수점 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic2_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 지정한 부동소수점 로직 두 개를 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 부동소수점 로직을 설정할 구성 요소의 유형.\nblockIndex: [int] 부동소수점 로직을 설정할 구성 요소의 인덱스.\npropertyIndex1: [int] 설정할 첫 번째 부동소수점 로직의 인덱스.\nfloat1: [float] 첫 번째 로직에 설정할 부동소수점 값.\npropertyIndex2: [int] 설정할 두 번째 부동소수점 로직의 인덱스.\nfloat2: [float] 두 번째 로직에 설정할 부동소수점 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic3_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 지정한 부동소수점 로직 세 개를 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 부동소수점 로직을 설정할 구성 요소의 유형.\nblockIndex: [int] 부동소수점 로직을 설정할 구성 요소의 인덱스.\npropertyIndex1: [int] 설정할 첫 번째 부동소수점 로직의 인덱스.\nfloat1: [float] 첫 번째 로직에 설정할 부동소수점 값.\npropertyIndex2: [int] 설정할 두 번째 부동소수점 로직의 인덱스.\nfloat2: [float] 두 번째 로직에 설정할 부동소수점 값.\npropertyIndex3: [int] 설정할 세 번째 부동소수점 로직의 인덱스.\nfloat3: [float] 세 번째 로직에 설정할 부동소수점 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll1_Functionality": {
+      "v": 1,
+      "t": "특정 유형의 모든 구성 요소에 지정한 부동소수점 로직을 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll2_Functionality": {
+      "v": 1,
+      "t": "특정 유형의 모든 구성 요소에 지정한 부동소수점 로직 두 개를 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 부동소수점 로직을 설정할 구성 요소의 유형.\npropertyIndex1: [int] 설정할 첫 번째 부동소수점 로직의 인덱스.\nfloat1: [float] 첫 번째 로직에 설정할 부동소수점 값.\npropertyIndex2: [int] 설정할 두 번째 부동소수점 로직의 인덱스.\nfloat2: [float] 두 번째 로직에 설정할 부동소수점 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll3_Functionality": {
+      "v": 1,
+      "t": "특정 유형의 모든 구성 요소에 지정한 부동소수점 로직 세 개를 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 부동소수점 로직을 설정할 구성 요소의 유형.\npropertyIndex1: [int] 설정할 첫 번째 부동소수점 로직의 인덱스.\nfloat1: [float] 첫 번째 로직에 설정할 부동소수점 값.\npropertyIndex2: [int] 설정할 두 번째 부동소수점 로직의 인덱스.\nfloat2: [float] 두 번째 로직에 설정할 부동소수점 값.\npropertyIndex3: [int] 설정할 세 번째 부동소수점 로직의 인덱스.\nfloat3: [float] 세 번째 로직에 설정할 부동소수점 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll_Functionality": {
+      "v": 1,
+      "t": "특정 유형의 모든 구성 요소에 첫 번째 부동소수점 로직을 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogicAll_Inputs": {
+      "v": 1,
+      "t": "type: [int] 부동소수점 로직을 설정할 구성 요소의 유형.\nfloat [float] 설정할 부동소수점 수.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 첫 번째 부동소수점 로직을 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetFloatLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 부동소수점 로직을 설정할 구성 요소의 유형.\nindex: [int] 부동소수점 로직을 설정할 구성 요소의 인덱스.\nfloat: [float] 설정할 부동소수점 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic1_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 지정한 정수 로직을 설정합니다. 구성 요소의 유형에 따라 의미가 다릅니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 정수 로직을 설정할 구성 요소의 유형.\nblockIndex: [int] 정수 로직을 설정할 구성 요소의 인덱스.\npropertyIndex1: [int] 설정할 정수 로직의 인덱스.\nint1: [int] 설정할 정수.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic2_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 지정된 정수 로직 두 개를 설정합니다. 구성 요소의 유형에 따라 의미가 달라집니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 정수 로직을 설정할 구성 요소의 유형.\nblockIndex: [int] 정수 로직을 설정할 구성 요소의 인덱스.\npropertyIndex1: [int] 설정할 첫 번째 정수 로직의 인덱스.\nint1: [int] 첫 번째 로직에 설정할 정수.\npropertyIndex2: [int] 설정할 두 번째 정수 로직의 인덱스.\nint2: [int] 두 번째 로직에 설정할 정수.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic3_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 지정된 정수 로직 세 개를 설정합니다. 구성 요소의 유형에 따라 의미가 달라집니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 정수 로직을 설정할 구성 요소의 유형.\nblockIndex: [int] 정수 로직을 설정할 구성 요소의 인덱스.\npropertyIndex1: [int] 설정할 첫 번째 정수 로직의 인덱스.\nint1: [int] 첫 번째 로직에 설정할 정수.\npropertyIndex2: [int] 설정할 두 번째 정수 로직의 인덱스.\nint2: [int] 두 번째 로직에 설정할 정수.\npropertyIndex3: [int] 설정할 세 번째 정수 로직의 인덱스.\nint3: [int] 세 번째 로직에 설정할 정수.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll1_Functionality": {
+      "v": 1,
+      "t": "특정 유형의 모든 구성 요소에 지정된 정수 로직을 설정합니다. 구성 요소의 유형에 따라 의미가 달라집니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll1_Inputs": {
+      "v": 1,
+      "t": "type: [int] 정수 로직을 설정할 구성 요소의 유형.\npropertyIndex1: [int] 설정할 정수 로직의 인덱스.\nint1: [int] 설정할 정수.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll2_Functionality": {
+      "v": 1,
+      "t": "특정 유형의 모든 구성 요소에 지정된 정수 로직 두 개를 설정합니다. 구성 요소의 유형에 따라 의미가 달라집니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll2_Inputs": {
+      "v": 1,
+      "t": "type: [int] 정수 로직을 설정할 구성 요소의 유형.\npropertyIndex1: [int] 설정할 첫 번째 정수 로직의 인덱스.\nint1: [int] 첫 번째 로직에 설정할 정수.\npropertyIndex2: [int] 설정할 두 번째 정수 로직의 인덱스.\nint2: [int] 두 번째 로직에 설정할 정수.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll3_Functionality": {
+      "v": 1,
+      "t": "특정 유형의 모든 구성 요소에 지정된 정수 로직 세 개를 설정합니다. 구성 요소의 유형에 따라 의미가 달라집니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll3_Inputs": {
+      "v": 1,
+      "t": "type: [int] 정수 로직을 설정할 구성 요소의 유형.\npropertyIndex1: [int] 설정할 첫 번째 정수 로직의 인덱스.\nint1: [int] 첫 번째 로직에 설정할 정수.\npropertyIndex2: [int] 설정할 두 번째 정수 로직의 인덱스.\nint2: [int] 두 번째 로직에 설정할 정수.\npropertyIndex3: [int] 설정할 세 번째 정수 로직의 인덱스.\nint3: [int] 세 번째 로직에 설정할 정수.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll_Functionality": {
+      "v": 1,
+      "t": "특정 유형의 모든 구성 요소에 첫 번째 정수 로직을 설정합니다. 구성 요소의 유형에 따라 의미가 달라집니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogicAll_Inputs": {
+      "v": 1,
+      "t": "type: [int] 정수 로직을 설정할 구성 요소의 유형.\nfloat [int] 설정할 정수.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic_Functionality": {
+      "v": 1,
+      "t": "구성 요소의 첫 번째 정수 로직을 설정합니다. 구성 요소의 유형에 따라 의미가 달라집니다(아무 의미가 없을 수도 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentSetIntLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 정수 로직을 설정할 구성 요소의 유형.\nindex: [int] 정수 로직을 설정할 구성 요소의 인덱스.\nint: [int] 설정할 정수.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponmentGetFloatLogic_Inputs": {
+      "v": 1,
+      "t": "type: [int] 실수 로직을 가져올 구성 요소의 유형.\nblockIndex: [int] 실수 로직을 가져올 구성 요소의 인덱스.\n",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ConstructType_Functionality": {
+      "v": 1,
+      "t": "AI가 판단하는 이 선박의 기체 유형입니다. 가능한 유형: none",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ConstructType_Outputs": {
+      "v": 1,
+      "t": "[string] 기체의 유형.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DetonateLuaControlledMissile_Functionality": {
+      "v": 1,
+      "t": "미사일을 기폭합니다. 미사일 자체에 Lua 수신기가 있어야 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DetonateLuaControlledMissile_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] 위와 같음.\nmissileIndex:[int] 위와 같음.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DrawToHud_Functionality": {
+      "v": 1,
+      "t": "지정한 위치에 지정한 반경과 RGB 색상으로 원을 그립니다. 색상 값은 0에서 1 사이를 사용합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DrawToHud_Inputs": {
+      "v": 1,
+      "t": "position: [Vector3] 원을 그릴 좌표. x,y,z로 나누어 전달하거나 Vector3 하나로 전달할 수 있습니다\nradius: [float] 그릴 원의 반경\nRed: [float] 빨강 색상 값\nGreen: [float] 초록 색상 값\nBlue: [float] 파랑 색상 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilterSpecifiedGenericBlockGetter_Functionality": {
+      "v": 1,
+      "t": "블록의 지정된 속성에 대한 [GenericBlockInfo] 구조체를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilterSpecifiedGenericBlockGetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 블록의 기본 이름.\nNameFilter:[string] 필터링에 사용할 블록의 사용자 지정 이름.\nReadableId:[int] 속성의 readableId.\nPropertyId:[int] 속성의 propertyId.\nSetId:[int] 속성의 세트 ID.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilterSpecifiedGenericBlockGetter_Outputs": {
+      "v": 1,
+      "t": "[GenericBlockInfo]",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockGetter_Functionality": {
+      "v": 1,
+      "t": "사용자 지정 이름에 NameFilter가 포함된 블록의 각 속성에 대한 [GenericBlockInfo] 구조체를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockGetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 블록의 기본 이름.\nNameFilter:[string] 필터링에 사용할 블록의 사용자 지정 이름",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockGetter_Outputs": {
+      "v": 1,
+      "t": "[table] 조건에 맞는 블록의 각 속성에 대한 GenericBlockInfo",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Functionality": {
+      "v": 1,
+      "t": "블록에 지정된 속성 값을 설정합니다. 색상처럼 GBG에는 나타나지 않지만 쓸 수 있는 속성도 있습니다. 이러한 속성은 보통 PropertyID 0, SetID 0입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 블록의 기본 이름.\nNameFilter:[string] 필터링에 사용할 블록의 사용자 지정 이름.\nPropertyId:[int] 속성의 propertyId.\nSetId:[int] 속성의 세트 ID.\nValue: 새로 지정할 속성 값. 값이 여러 개인 속성에는 쉼표로 구분한 값을 최대 4개까지 넣을 수 있습니다. Vector3는 그대로 전달하거나 쉼표로 나누어 전달할 수 있으며, bool은 0/1로 처리됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Outputs": {
+      "v": 1,
+      "t": "[bool] 하나 이상의 블록에 값이 적용되면 true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "특정 무장을 발사합니다. 대부분의 무장은 조준된 방향으로 발사할 수 없으면 발사하지 않으므로, 먼저 조준하는 것이 중요합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[bool] 발사된 무장이 있습니까? 있다면 true입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnTurretOrSpinner_Functionality": {
+      "v": 1,
+      "t": "특정 무장을 발사합니다. 대부분의 무장은 조준된 방향으로 발사할 수 없으면 발사하지 않으므로, 먼저 조준하는 것이 중요합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnTurretOrSpinner_Inputs": {
+      "v": 1,
+      "t": "이제 첫 번째 인수는 터렛/스피너 인덱스입니다. 그 외에는 'FireWeapon'을 참고하세요",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnTurretOrSpinner_Outputs": {
+      "v": 1,
+      "t": "[bool] 발사된 무장이 있습니까? 있다면 true입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeapon_Functionality": {
+      "v": 1,
+      "t": "특정 무장을 발사합니다. 대부분의 무장은 조준된 방향으로 발사할 수 없으면 발사하지 않으므로, 먼저 조준하는 것이 중요합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeapon_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 0이 첫 번째 무장입니다.\nweaponSlot: [int] 0이면 모든 무장을 제어합니다.\nmainframeIndex: [int] GPP 사용을 위해 연결할 AI 메인프레임의 인덱스.\nInteractWithProjectiles: [bool] true이면 무장이 발사체(미사일과 CRAM 포탄)를 맞힐 수 있습니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeapon_Outputs": {
+      "v": 1,
+      "t": "[bool] 발사된 무장이 있습니까? 있다면 true입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetIndex_Functionality": {
+      "v": 1,
+      "t": "함대 내 선박의 인덱스를 반환합니다. 0부터 시작합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetIndex_Outputs": {
+      "v": 1,
+      "t": "[int] 함대 내 선박의 위치(0부터 시작).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetInfo_Flagship": {
+      "v": 1,
+      "t": "Flagship: [FriendlyInfo] 함대 기함에 대한 정보.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetInfo_ID": {
+      "v": 1,
+      "t": "ID:[int] 함대의 고유 ID.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetInfo_Members": {
+      "v": 1,
+      "t": "Members: [FriendlyInfo[]] 함대 소속 기체의 정보가 담긴 테이블. nil이 포함될 수 있습니다!",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FleetInfo_Name": {
+      "v": 1,
+      "t": "Name:[string] 함대 이름.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Fleet_Functionality": {
+      "v": 1,
+      "t": "함대의 현재 상태를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Fleet_Outputs": {
+      "v": 1,
+      "t": "[FleetInfo] 함대 정보",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_AmmoFraction": {
+      "v": 1,
+      "t": "AmmoFraction: [float] 탄약 잔량 비율. 탄약 저장 장치가 없으면 1을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_AxisAlignedBoundingBoxMaximum": {
+      "v": 1,
+      "t": "AxisAlignedBoundingBoxMaximum: [Vector3] 월드 좌표계(동, 위, 북) 기준 기체의 최대 경계",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_AxisAlignedBoundingBoxMinimum": {
+      "v": 1,
+      "t": "AxisAlignedBoundingBoxMinimum: [Vector3] 월드 좌표계(동, 위, 북) 기준 기체의 최소 경계",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_BlueprintName": {
+      "v": 1,
+      "t": "BlueprintName: [string] 블루프린트 이름",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_CenterOfMass": {
+      "v": 1,
+      "t": "CenterOfMass: [Vector3] 월드 좌표계(동, 위, 북) 기준 기체의 질량 중심",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_EnergyFraction": {
+      "v": 1,
+      "t": "EnergyFraction: [float] 에너지 잔량 비율. 배터리가 없으면 1을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_ForwardVector": {
+      "v": 1,
+      "t": "ForwardVector: [Vector3] 월드 좌표계(동, 위, 북) 기준 전방 벡터",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_FuelFraction": {
+      "v": 1,
+      "t": "FuelFraction: [float] 연료 잔량 비율. 연료 저장 장치가 없으면 1을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_HealthFraction": {
+      "v": 1,
+      "t": "HealthFraction: [float] 내구도 비율(터렛 등 포함)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_ID": {
+      "v": 1,
+      "t": "Id: [int] 기체의 고유 ID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_NegativeSize": {
+      "v": 1,
+      "t": "NegativeSize: [Vector3] ReferencePosition 기준 좌측, 아래, 후방 방향으로의 기체 크기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_PositiveSize": {
+      "v": 1,
+      "t": "PositiveSize: [Vector3] ReferencePosition 기준 우측, 위, 전방 방향으로의 기체 크기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_PowerFraction": {
+      "v": 1,
+      "t": "PowerFraction: [float] 동력 잔량 비율. 연료 저장 장치가 없으면 1을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_PowerQuantity": {
+      "v": 1,
+      "t": "PowerQuantity: [float] 현재 동력량을 출력합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_ReferencePosition": {
+      "v": 1,
+      "t": "ReferencePosition: [Vector3] PositiveSize와 NegativeSize의 기준이 되는 기체의 위치(월드 좌표계: 동, 위, 북)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_RightVector": {
+      "v": 1,
+      "t": "RightVector: [Vector3] 월드 좌표계(동, 위, 북) 기준 우측 벡터",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_Rotation": {
+      "v": 1,
+      "t": "Rotation:[Quaternion] 아군 기체의 회전",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_UpVector": {
+      "v": 1,
+      "t": "UpVector: [Vector3] 월드 좌표계(동, 위, 북) 기준 위쪽 벡터",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_Valid": {
+      "v": 1,
+      "t": "Valid:[bool] 아군 정보(FriendlyInfo)를 가져오지 못하면 false",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] 월드 좌표계(동, 위, 북) 기준 기체의 속도",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockGetter_Functionality": {
+      "v": 1,
+      "t": "GenericBlockInfo에는 대상 블록과 관련된 여러 변수가 들어 있습니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockGetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 블록의 기본 이름",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockGetter_Outputs": {
+      "v": 1,
+      "t": "[table] 블록의 각 속성에 대한 GenericBlockInfo",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Functionality": {
+      "v": 1,
+      "t": "블록에 지정된 속성 값을 설정합니다. 색상처럼 GBG에는 나타나지 않지만 쓸 수 있는 속성도 있습니다. 이러한 속성은 보통 PropertyID 0, SetID 0입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 블록의 기본 이름.\nPropertyId:[int] 속성의 propertyId.\nSetId:[int] 속성의 세트 ID.\nValue: 새로 지정할 속성 값. 값이 여러 개인 속성에는 쉼표로 구분한 값을 최대 4개까지 넣을 수 있습니다. Vector3는 그대로 전달하거나 쉼표로 나누어 전달할 수 있으며, bool은 0/1로 처리됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Outputs": {
+      "v": 1,
+      "t": "[bool] 하나 이상의 블록에 값이 적용되면 true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIBehaviourMode_Functionality": {
+      "v": 1,
+      "t": "해당 AI 메인프레임에서 현재 활성화된 행동을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIBehaviourMode_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] AI 메인프레임의 인덱스",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIBehaviourMode_Outputs": {
+      "v": 1,
+      "t": "[string] 현재 선택된 행동 모드의 이름과 그에 연결된 ID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIFiringMode_Functionality": {
+      "v": 1,
+      "t": "인덱스로 지정한 AI 메인프레임의 발사 모드를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIFiringMode_Inputs": {
+      "v": 1,
+      "t": "index: [int] AI 메인프레임의 인덱스",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIFiringMode_Outputs": {
+      "v": 1,
+      "t": "[string] AI 메인프레임의 발사 모드. 가능한 모드: Off, On",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIManeouvreMode_Functionality": {
+      "v": 1,
+      "t": "해당 AI 메인프레임에서 현재 활성화된 기동을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIManeouvreMode_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] AI 메인프레임의 인덱스",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIManeouvreMode_Outputs": {
+      "v": 1,
+      "t": "[string] 현재 선택된 기동 모드의 이름과 그에 연결된 ID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIMovementMode_Functionality": {
+      "v": 1,
+      "t": "인덱스로 지정한 AI 메인프레임의 이동 모드를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIMovementMode_Inputs": {
+      "v": 1,
+      "t": "index: [int] AI 메인프레임의 인덱스",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIMovementMode_Outputs": {
+      "v": 1,
+      "t": "[string] AI 메인프레임의 이동 모드. 가능한 모드: Off, Manual, Automatic, Fleet",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIPosition_Functionality": {
+      "v": 1,
+      "t": "월드에서 메인프레임의 위치를 반환합니다. 해당 메인프레임이 없으면 Vector3(0,0,0)을 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIPosition_Inputs": {
+      "v": 1,
+      "t": "mainframeindex: [int] 0이 첫 번째 메인프레임입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAIPosition_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 위치(Vector3에는 x, y, z 멤버가 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAirDensityForAltitude_Functionality": {
+      "v": 1,
+      "t": "이 고도의 공기 밀도를 0에서 100%까지를 나타내는 0과 1 사이의 float 값으로 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAirDensityForAltitude_Inputs": {
+      "v": 1,
+      "t": "alt: [float] 고도(0이 해수면)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAirDensityForAltitude_Outputs": {
+      "v": 1,
+      "t": "[float] 공기 밀도 백분율",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAllSubConstructsCount_Functionality": {
+      "v": 1,
+      "t": "기체의 서브오브젝트 수를 반환합니다. 서브오브젝트에 달린 서브오브젝트도 포함합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAllSubConstructsCount_Outputs": {
+      "v": 1,
+      "t": "[int] 기체의 전체 서브오브젝트 수",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAmmoFraction_Functionality": {
+      "v": 1,
+      "t": "기체에 남은 탄약의 비율을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAmmoFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 비율. 0에서 1. 탄약 저장 장치가 없으면 1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAngularVelocity_Functionality": {
+      "v": 1,
+      "t": "기체의 각속도를 반환합니다. x는 동->서 축을 중심으로 한 회전 속도, y는 수직 축, z는 남북 축을 중심으로 한 회전 속도입니다. 아마 이 함수보다는 다음 함수가 더 필요할 것입니다...",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetAngularVelocity_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 월드 공간 기준 기체의 각속도",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetBlueprintName_Functionality": {
+      "v": 1,
+      "t": "이 블루프린트의 이름을 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetBlueprintName_Outputs": {
+      "v": 1,
+      "t": "[string] 블루프린트 이름.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructCenterOfMass_Functionality": {
+      "v": 1,
+      "t": "월드에서 기체 질량 중심의 위치를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructCenterOfMass_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 위치(Vector3에는 x, y, z 멤버가 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructForwardVector_Functionality": {
+      "v": 1,
+      "t": "기체의 전방을 가리키는 벡터를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructForwardVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 기체의 전방을 가리키는 벡터(길이 1)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructLocalCenterOfMass_Functionality": {
+      "v": 1,
+      "t": "기체 내에서 질량 중심의 위치를 반환합니다. 균형을 맞추기 쉽도록 보통 50cm 단위로 반올림되지만, 'V' 메뉴에서 변경할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructLocalCenterOfMass_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 로컬 위치(Vector3에는 x, y, z 멤버가 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructMaxDimensions_Functionality": {
+      "v": 1,
+      "t": "원점(GetConstructPosition()) 기준 기체의 '양의 방향' 크기(우측, 위, 전방)를 반환합니다. 좌표는 로컬 공간 기준입니다. 이 값에서 GetConstructMinDimensions()를 빼면 기체의 전체 크기가 됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructMaxDimensions_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 원점 기준 우측, 위, 전방 방향의 기체 크기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructMinDimensions_Functionality": {
+      "v": 1,
+      "t": "원점(GetConstructPosition()) 기준 기체의 '음의 방향' 크기(좌측, 아래, 후방)를 반환합니다. 좌표는 로컬 공간 기준입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructMinDimensions_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 원점 기준 좌측, 아래, 후방 방향의 기체 크기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructPitch_Functionality": {
+      "v": 1,
+      "t": "피치 각도를 도 단위로 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructPitch_Outputs": {
+      "v": 1,
+      "t": "[float] 피치 각도(도 단위)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructPosition_Functionality": {
+      "v": 1,
+      "t": "기체의 위치를 반환합니다. 기체의 위치는 사실상 맨 처음 배치한 블록의 위치이거나, 기체를 만들기 시작한 시작 뗏목의 중심입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructPosition_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 위치(Vector3에는 x, y, z 멤버가 있습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructRightVector_Functionality": {
+      "v": 1,
+      "t": "기체의 우측을 가리키는 벡터를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructRightVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 기체의 우측을 가리키는 벡터(길이 1)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructRoll_Functionality": {
+      "v": 1,
+      "t": "롤 각도를 도 단위로 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructRoll_Outputs": {
+      "v": 1,
+      "t": "[float] 롤 각도(도 단위)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructUpVector_Functionality": {
+      "v": 1,
+      "t": "기체의 위쪽을 가리키는 벡터를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructUpVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 기체의 위쪽을 가리키는 벡터(길이 1)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructYaw_Functionality": {
+      "v": 1,
+      "t": "요 각도를 도 단위로 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructYaw_Outputs": {
+      "v": 1,
+      "t": "[float] 요 각도(도 단위)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetCustomAxis_Inputs": {
+      "v": 1,
+      "t": "axisName [string]: 값을 가져올 축의 이름.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetCustomAxis_Outputs": {
+      "v": 1,
+      "t": "축의 값(float). 축이 아직 생성되지 않았으면 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeCount_Functionality": {
+      "v": 1,
+      "t": "데디블레이드(전용 헬리콥터 스피너)의 수를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeCount_Outputs": {
+      "v": 1,
+      "t": "[int] 데디블레이드(전용 헬리콥터 스피너)의 수",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeInfo_Functionality": {
+      "v": 1,
+      "t": "데디블레이드(전용 헬리콥터 스피너)의 블록 정보를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeInfo_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0이 첫 번째 데디블레이드",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetDedibladeInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] 데디블레이드의 블록 정보 객체.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEnergyFraction_Functionality": {
+      "v": 1,
+      "t": "기체에 남은 에너지의 비율을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEnergyFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 비율. 0에서 1. 배터리가 없으면 1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetForwardsVelocityMagnitude_Functionality": {
+      "v": 1,
+      "t": "전방 방향 속도의 크기를 초당 미터 단위로 반환합니다. 음수 값은 주로 후방으로 이동하고 있다는 뜻입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetForwardsVelocityMagnitude_Outputs": {
+      "v": 1,
+      "t": "[float] 전방 속도의 크기(초당 미터).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyCount_Functionality": {
+      "v": 1,
+      "t": "아군 기체의 수를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyCount_Outputs": {
+      "v": 1,
+      "t": "[int] 월드에 스폰된 아군 기체의 수",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfoByID_Functionality": {
+      "v": 1,
+      "t": "Id에 해당하는 아군 정보 객체를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfoByID_Inputs": {
+      "v": 1,
+      "t": "Id: [int] 원하는 ID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfoByID_Outputs": {
+      "v": 1,
+      "t": "[FriendlyInfo] FriendlyInfo 객체",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfo_Functionality": {
+      "v": 1,
+      "t": "아군 기체의 아군 정보 객체를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfo_Inputs": {
+      "v": 1,
+      "t": "index: [int] 0이 첫 번째 기체",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFriendlyInfo_Outputs": {
+      "v": 1,
+      "t": "[FriendlyInfo] FriendlyInfo 객체",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFuelFraction_Functionality": {
+      "v": 1,
+      "t": "기체에 남은 연료의 비율을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetFuelFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 비율. 0에서 1. 연료 저장 장치가 없으면 1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGameTime_Functionality": {
+      "v": 1,
+      "t": "인스턴스가 시작된 이후의 시간을 초 단위로 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGameTime_Outputs": {
+      "v": 1,
+      "t": "[float] 인스턴스가 시작된 이후의 시간(초).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGravityForAltitude_Functionality": {
+      "v": 1,
+      "t": "해당 고도의 중력 벡터를 반환합니다. 주로 필요한 성분은 gravity.y입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGravityForAltitude_Inputs": {
+      "v": 1,
+      "t": "alt: [float] 고도(0이 해수면)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetGravityForAltitude_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 중력 벡터",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFractionDifference_Functionality": {
+      "v": 1,
+      "t": "지정한 측정 시간 동안의 내구도 변화량을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFractionDifference_Inputs": {
+      "v": 1,
+      "t": "time[float]: 변화량을 측정할 시간. 시간은 1에서 30 사이로 제한됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFractionDifference_Outputs": {
+      "v": 1,
+      "t": "[float] 비율로 나타낸 내구도 변화량(0에서 1)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFraction_Functionality": {
+      "v": 1,
+      "t": "기체의 내구도 비율을 반환합니다(터렛 등 포함)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetHealthFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 비율입니다. 0에서 1 사이이며, 내구도가 최대이면 1입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLocalAngularVelocity_Functionality": {
+      "v": 1,
+      "t": "기체의 각속도를 반환합니다. x는 피치, y는 요, z는 롤입니다. ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLocalAngularVelocity_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 로컬 공간 기준 기체의 각속도",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileCount_Functionality": {
+      "v": 1,
+      "t": "해당 Lua 트랜시버와 통신 링크로 연결된 미사일의 수를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileCount_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] Lua 트랜시버의 인덱스이며, 0이 첫 번째입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileCount_Outputs": {
+      "v": 1,
+      "t": "[int] 해당 Lua 트랜시버에 연결된 미사일의 수",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileInfo_Functionality": {
+      "v": 1,
+      "t": "자신의 미사일에 대한 MissileWarningInfo 구조체를 반환합니다. 이를 통해 미사일의 위치와 속도를 알 수 있습니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] 0이 첫 번째입니다.\nmissileIndex: [int] 0이 첫 번째 미사일입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissileInfo_Outputs": {
+      "v": 1,
+      "t": "[MissileWarningInfo] 자신의 미사일에 대한 MissileWarningInfo 객체를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTransceiverInfo_Functionality": {
+      "v": 1,
+      "t": "Lua 트랜시버의 발사대에 대한 BlockInfo 객체를 반환합니다. 발사대가 없으면 Lua 트랜시버 자체의 BlockInfo를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTransceiverInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] Lua 트랜시버의 인덱스이며, 0이 첫 번째입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTransceiverInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] Lua 트랜시버의 발사대에 대한 BlockInfo 객체",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTranscieverCount_Functionality": {
+      "v": 1,
+      "t": "Lua 트랜시버의 수를 반환합니다. 각 트랜시버는 제어 가능한 미사일을 여러 개 가질 수 있습니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaTranscieverCount_Outputs": {
+      "v": 1,
+      "t": "[int] Lua 트랜시버의 수",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileInfo_Functionality": {
+      "v": 1,
+      "t": "MissileInfo 객체를 반환합니다. ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0이 첫 번째입니다\r\nmissileIndex:[int] 0이 첫 번째입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileInfo_Outputs": {
+      "v": 1,
+      "t": "[MissileInfo]",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileWarning_Functionality": {
+      "v": 1,
+      "t": "특정 미사일 경보에 대한 정보를 요청합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileWarning_Inputs": {
+      "v": 1,
+      "t": "missileIndex: [int] 미사일의 인덱스",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetMissileWarning_Outputs": {
+      "v": 1,
+      "t": "[MissileWarningInfo] 미사일에 대한 정보입니다. 존재하는 미사일 인덱스를 요청하지 않았다면 MissileWarningInfo.Valid = false입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfMainframes_Functionality": {
+      "v": 1,
+      "t": "기체의 메인프레임 수는 표적을 요청할 때 유용합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfMainframes_Outputs": {
+      "v": 1,
+      "t": "기체에 있는 메인프레임의 수입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfTargets_Functionality": {
+      "v": 1,
+      "t": "GetTarget(mainframeIndex, targetIndex)를 호출할 때는 표적 수가 중요합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfTargets_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: 0이 첫 번째 메인프레임입니다. 메인프레임 개수는 GetNumberOfMainframes()로 확인할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfTargets_Outputs": {
+      "v": 1,
+      "t": "이 메인프레임에 있는 표적의 수입니다. 해당 메인프레임이 없으면 0을 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfWarnings_Functionality": {
+      "v": 1,
+      "t": "기체가 경보를 받고 있는 발사체의 수를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetNumberOfWarnings_Outputs": {
+      "v": 1,
+      "t": "[int] 경보 대상인 발사체의 수",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetParent_Functionality": {
+      "v": 1,
+      "t": "주어진 서브오브젝트의 부모 서브오브젝트의 영구 인덱스를 반환합니다. 부모가 메인 오브젝트이면 '0', 찾을 수 없으면 '-1'을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetParent_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetParent_Outputs": {
+      "v": 1,
+      "t": "[int] 주어진 서브오브젝트의 부모 서브오브젝트의 영구 인덱스입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonExtension_Functionality": {
+      "v": 1,
+      "t": "피스톤의 확장량을 가져오며, 피스톤을 찾을 수 없으면 -1입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonExtension_Outputs": {
+      "v": 1,
+      "t": "[float] 피스톤의 확장 거리(미터)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonVelocity_Functionality": {
+      "v": 1,
+      "t": "피스톤의 속도(항상 양수)를 가져오며, 피스톤을 찾을 수 없으면 -1입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonVelocity_Outputs": {
+      "v": 1,
+      "t": "[float] 피스톤의 속도(초당 미터)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPowerFraction_Functionality": {
+      "v": 1,
+      "t": "기체에 남은 동력의 비율을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPowerFraction_Outputs": {
+      "v": 1,
+      "t": "[float] 비율. 0에서 1 사이",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPowerQuantity_Functionality": {
+      "v": 1,
+      "t": "기체가 사용할 수 있는 동력의 양을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPowerQuantity_Outputs": {
+      "v": 1,
+      "t": "[float] 현재 동력량을 출력합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetProjectileWarning_Functionality": {
+      "v": 1,
+      "t": "특정 발사체 경보에 대한 정보를 요청합니다. 미사일과 CRAM 포탄을 포함합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetProjectileWarning_Inputs": {
+      "v": 1,
+      "t": "projectileIndex: [int] 발사체의 인덱스",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetProjectileWarning_Outputs": {
+      "v": 1,
+      "t": "[ProjectileWarningInfo] 발사체에 대한 정보입니다. 존재하는 발사체 인덱스를 요청하지 않았다면 ProjectileWarningInfo.Valid = false입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPropulsionRequest_Functionality": {
+      "v": 1,
+      "t": "지정한 축에 이전 프레임 동안 들어온 모든 요청의 합을 가져옵니다. 유형이 주 구동, 보조 구동 또는 3차 구동이면 해당 구동에 설정된 값을 읽습니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPropulsionRequest_Inputs": {
+      "v": 1,
+      "t": "type: 주 구동 = 0, 보조 구동 = 1, 3차 구동 = 2 , 롤 = 3, 피치 = 4, 요 = 5, 전방 = 6, 위 = 7, 우측 = 8, A = 9, B = 10, C = 11, D = 12, E = 13]",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerCount_Functionality": {
+      "v": 1,
+      "t": "스핀 블록과 전용 헬리스피너의 수를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerCount_Outputs": {
+      "v": 1,
+      "t": "[int] 스피너의 수입니다. 일반 스핀 블록 위에 장착될 수 있는 '전용 헬리스피너'도 포함됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerInfo_Functionality": {
+      "v": 1,
+      "t": "스피너의 블록 정보를 반환합니다. 스핀 블록의 경우, 로컬 위치와 회전값이 블록 자체가 아니라 실제로 회전하는 조립체의 것인 블록 정보를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerInfo_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0이 첫 번째 스핀 블록입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSpinnerInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] 스핀 블록에 대한 블록 정보 객체입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructIdleRotation_Functionality": {
+      "v": 1,
+      "t": "블록이 배치되었을 당시, 부모 서브오브젝트 안에서의 블록 방향을 나타내는 Quaternion을 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructIdleRotation_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructIdleRotation_Outputs": {
+      "v": 1,
+      "t": "[Quaternion] 처음 배치되었을 당시 부모를 기준으로 한 서브오브젝트의 회전값입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructInfo_Functionality": {
+      "v": 1,
+      "t": "서브오브젝트의 활성 블록에 대한 BlockInfo 객체를 반환하며, 서브오브젝트를 찾지 못하면 유효하지 않은 BlockInfo를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructInfo_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubConstructInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] 서브오브젝트 활성 블록(스핀 블록, 피스톤 또는 터렛 블록)에 대한 BlockInfo 객체",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructChildIdentifier_Functionality": {
+      "v": 1,
+      "t": "부모 서브오브젝트에 배치된 자식 서브오브젝트의 식별자를 반환합니다. 인덱스는 0부터 시작하며 특정한 순서는 없습니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructChildIdentifier_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 부모 서브오브젝트의 영구 식별자\nindex:[int] 0이 첫 번째 자식 서브오브젝트입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructChildIdentifier_Outputs": {
+      "v": 1,
+      "t": "[int] 서브오브젝트의 영구 식별자",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructIdentifier_Functionality": {
+      "v": 1,
+      "t": "서브오브젝트의 식별자를 반환합니다. 인덱스는 0부터 시작하며 특정한 순서는 없습니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructIdentifier_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0이 첫 번째 서브오브젝트입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructIdentifier_Outputs": {
+      "v": 1,
+      "t": "[int] 서브오브젝트의 영구 식별자",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructsChildrenCount_Functionality": {
+      "v": 1,
+      "t": "주어진 서브오브젝트 위에 있는 서브오브젝트의 수를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructsChildrenCount_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetSubconstructsChildrenCount_Outputs": {
+      "v": 1,
+      "t": "[int] 주어진 서브오브젝트 위에 직접 배치된 모든 서브오브젝트의 수입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetInfo_Functionality": {
+      "v": 1,
+      "t": "TargetInfo 객체에는 표적과 관련된 유용한 변수가 많이 들어 있습니다. 표적이 파괴되었지만 AI가 아직 지우지 않은 경우 Valid는 false입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetInfo_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: 0이 첫 번째 메인프레임입니다. 메인프레임 개수는 GetNumberOfMainframes()로 확인할 수 있습니다.\ntargetIndex: 0이 첫 번째 표적입니다. 표적 우선순위 지정 카드를 사용 중이면 0이 우선순위가 가장 높은 표적입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetInfo_Outputs": {
+      "v": 1,
+      "t": "TargetInfo 객체",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfoForPosition_Functionality": {
+      "v": 1,
+      "t": "TargetPositionInfo 객체에는 표적과 관련된 유용한 변수가 많이 들어 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfoForPosition_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] 0이 첫 번째 메인프레임입니다. 메인프레임 개수는 GetNumberOfMainframes()로 확인할 수 있습니다.\nx: [float] 동서 위치(미터).\ny: [float] 상하 위치(미터, 0은 해수면).\nz: 남북 위치(미터).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfoForPosition_Outputs": {
+      "v": 1,
+      "t": "공간상의 이 지점에 대한 TargetPositionInfo 객체입니다. 속도는 0입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfo_Functionality": {
+      "v": 1,
+      "t": "TargetPositionInfo 객체에는 표적과 관련된 유용한 변수가 많이 들어 있습니다. 표적이 파괴되었지만 AI가 아직 지우지 않은 경우 Valid는 false입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfo_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: 0이 첫 번째 메인프레임입니다. 메인프레임 개수는 GetNumberOfMainframes()로 확인할 수 있습니다.\ntargetIndex: 0이 첫 번째 표적입니다. 표적 우선순위 지정 카드를 사용 중이면 0이 우선순위가 가장 높은 표적입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTargetPositionInfo_Outputs": {
+      "v": 1,
+      "t": "TargetPositionInfo 객체",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForLocalPosition_Functionality": {
+      "v": 1,
+      "t": "기체를 기준으로 한 상대 위치에서의 지형 고도를 반환합니다. x,y,z 성분 대신 Vector3 하나를 받는 오버로드도 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForLocalPosition_Inputs": {
+      "v": 1,
+      "t": "x: [float] 기체 위치에서 우측 방향 오프셋(미터).\ny: [float] 기체 위치에서 위쪽 방향 오프셋(미터)\nz: 기체 위치에서 전방 오프셋(미터).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForLocalPosition_Outputs": {
+      "v": 1,
+      "t": "[float] 지형 고도(미터)이며, 0은 해수면입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForPosition_Functionality": {
+      "v": 1,
+      "t": "게임 월드의 한 위치에서의 지형 고도를 반환합니다. x,y,z 성분 대신 Vector3 하나를 받는 오버로드도 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForPosition_Inputs": {
+      "v": 1,
+      "t": "x: [float] 게임 월드의 동서 위치(미터).\ny: [float] 게임 월드의 수직 위치(중요하지 않음)\nz: 게임 월드의 남북 위치(미터).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTerrainAltitudeForPosition_Outputs": {
+      "v": 1,
+      "t": "[float] 지형 고도(미터)이며, 0은 해수면입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTimeSinceSpawn_Functionality": {
+      "v": 1,
+      "t": "기체가 스폰된 이후 경과한 시간을 초 단위로 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTimeSinceSpawn_Outputs": {
+      "v": 1,
+      "t": "[float] 기체가 스폰된 이후 경과한 시간(초).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTime_Functionality": {
+      "v": 1,
+      "t": "임의의 오프셋이 더해진 시간을 반환합니다(즉, 시간이 0인 경우는 거의 없습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTime_Outputs": {
+      "v": 1,
+      "t": "[float] 시간(초).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTurretSpinnerCount_Functionality": {
+      "v": 1,
+      "t": "기체에 있는 터렛과 스피너의 수를 반환합니다. 터렛이나 스핀 블록에 장착된 무장을 개별적으로 제어하려면 이 함수가 필요합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetTurretSpinnerCount_Outputs": {
+      "v": 1,
+      "t": "[int] 기체에 있는 터렛과 스피너의 수",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetUniqueID_Functionality": {
+      "v": 1,
+      "t": "이 기체의 고유 ID를 반환합니다. 다른 어떤 기체도 같은 ID를 갖지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetUniqueID_Outputs": {
+      "v": 1,
+      "t": "[int] 고유 ID.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityMagnitude_Functionality": {
+      "v": 1,
+      "t": "기체 속도의 크기를 초당 미터 단위로 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityMagnitude_Outputs": {
+      "v": 1,
+      "t": "[float] 기체 속도의 크기(초당 미터).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityVectorNormalized_Functionality": {
+      "v": 1,
+      "t": "월드 공간 기준 기체의 속도 벡터를 초당 미터 단위로 반환합니다. x는 동서, y는 상하, z는 남북 방향입니다. 길이가 1이 되도록 정규화되어 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityVectorNormalized_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 초당 미터 단위의 기체 속도 벡터 - 길이가 1이 되도록 정규화되어 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityVector_Functionality": {
+      "v": 1,
+      "t": "월드 공간 기준 기체의 속도 벡터를 초당 미터 단위로 반환합니다. x는 동서, y는 상하, z는 남북 방향입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetVelocityVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 초당 미터 단위의 기체 속도 벡터",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfoOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "특정 무장의 블록 정보를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfoOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier: [int] 이 식별자는 블루프린트 안에서 절대 바뀌지 않습니다. SubConstruct 관련 함수로 가져오세요.\nweaponIndex: [int] 무장의 인덱스입니다. 0이 첫 번째입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfoOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] 무장의 주 구성 요소에 대한 블록 정보입니다. BlockInfo에 대한 정보는 '구성 요소'를 참조하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfo_Functionality": {
+      "v": 1,
+      "t": "특정 무장의 블록 정보를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfo_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 정보를 얻으려는 무장의 인덱스입니다. 0이 첫 번째 무장입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponBlockInfo_Outputs": {
+      "v": 1,
+      "t": "[BlockInfo] 무장의 주 구성 요소에 대한 블록 정보입니다. BlockInfo에 대한 정보는 '구성 요소'를 참조하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraintsOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "특정 무장의 사격각 제한 정보를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraintsOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier: [int] 이 식별자는 블루프린트 안에서 절대 바뀌지 않습니다. SubConstruct 관련 함수로 가져오세요.\nweaponIndex: [int] 무장의 인덱스입니다. 0이 첫 번째입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraintsOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[WeaponConsraints] 무장의 사격각 제한에 대한 정보입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraints_Functionality": {
+      "v": 1,
+      "t": "특정 무장의 사격각 제한 정보를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraints_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 제한 정보를 얻으려는 무장의 인덱스입니다. 0이 첫 번째 무장입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponConstraints_Outputs": {
+      "v": 1,
+      "t": "[WeaponConsraints] 무장의 사격각 제한에 대한 정보입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "터렛 또는 스피너에 있는 무장의 수를 반환합니다. 터렛 자체를 제어하려는 경우, 터렛은 선체에 장착된 무장으로 취급된다는 점에 유의하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier: [int] 이 식별자는 블루프린트 안에서 절대 바뀌지 않습니다. SubConstruct 관련 함수로 가져오세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[int] 이 터렛 또는 스피너에 있는 무장의 수(터렛 자체는 제외)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnTurretOrSpinner_Functionality": {
+      "v": 1,
+      "t": "터렛 또는 스피너에 있는 무장의 수를 반환합니다. 터렛 자체를 제어하려는 경우, 터렛은 선체에 장착된 무장으로 취급된다는 점에 유의하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnTurretOrSpinner_Inputs": {
+      "v": 1,
+      "t": "turretSpinnerIndex: [int] 0이 첫 번째 터렛 또는 스피너입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCountOnTurretOrSpinner_Outputs": {
+      "v": 1,
+      "t": "[int] 이 터렛 또는 스피너에 있는 무장의 수(터렛 자체는 제외)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCount_Functionality": {
+      "v": 1,
+      "t": "선체에 있는 무장의 수를 가져옵니다. 이 수를 알면 GetWeaponInfo(i)를 호출해 무장 정보를 알아낼 때 유용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponCount_Outputs": {
+      "v": 1,
+      "t": "[int] 선체에 있는 무장의 수 - 터렛 위의 무장은 포함하지 않지만 터렛 자체는 포함합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnSubConstruct_Functionality": {
+      "v": 1,
+      "t": "터렛 또는 스피너에 있는 무장의 무장 정보를 가져옵니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier: [int] 이 식별자는 블루프린트 안에서 절대 바뀌지 않습니다. SubConstruct 관련 함수로 가져오세요.\nweaponIndex: [int] 무장의 인덱스입니다. 0이 첫 번째입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnSubConstruct_Outputs": {
+      "v": 1,
+      "t": "[WeaponInfo] WeaponInfo 객체입니다. 이 구조체의 정의는 위를 참조하세요. LUA에서 이 구조체를 변경해도 무장 자체에는 영향을 주지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnTurretOrSpinner_Functionality": {
+      "v": 1,
+      "t": "터렛 또는 스피너에 있는 무장의 무장 정보를 가져옵니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnTurretOrSpinner_Inputs": {
+      "v": 1,
+      "t": "turretSpinnerIndex: [int] 터렛 또는 스피너의 인덱스입니다. 0이 첫 번째입니다.\nweaponIndex: [int] 무장의 인덱스입니다. 0이 첫 번째입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfoOnTurretOrSpinner_Outputs": {
+      "v": 1,
+      "t": "[WeaponInfo] WeaponInfo 객체입니다. 이 구조체의 정의는 위를 참조하세요. LUA에서 이 구조체를 변경해도 무장 자체에는 영향을 주지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfo_Functionality": {
+      "v": 1,
+      "t": "특정 무장의 무장 정보를 가져옵니다. 어떤 종류의 무장이 있는지 알아낼 때 유용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfo_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 정보를 얻으려는 무장의 인덱스입니다. 0이 첫 번째 무장입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWeaponInfo_Outputs": {
+      "v": 1,
+      "t": "[WeaponInfo] 무장에 대한 정보입니다. 유효하지 않은 weaponIndex를 요청하면 weaponInfo.Valid는 false입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWindDirectionAndMagnitude_Functionality": {
+      "v": 1,
+      "t": "현재 바람의 방향과 세기를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetWindDirectionAndMagnitude_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 바람의 방향과 세기를 나타내는 벡터입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsAlive_Functionality": {
+      "v": 1,
+      "t": "서브오브젝트가 파괴되었는지 여부를 나타냅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsAlive_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsAlive_Outputs": {
+      "v": 1,
+      "t": "[bool] 서브오브젝트가 완전히 파괴되지 않았으면 'true'.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDedibladeOnHull_Functionality": {
+      "v": 1,
+      "t": "전용 헬리콥터 스피너가 선체에 있는지, 서브오브젝트에 있는지를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDedibladeOnHull_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0이 첫 번째 전용 헬리콥터 스피너입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDedibladeOnHull_Outputs": {
+      "v": 1,
+      "t": "[bool] 선체에 있으면 true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDocked_Functionality": {
+      "v": 1,
+      "t": "기체가 도킹되어 있으면 true를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsDocked_Outputs": {
+      "v": 1,
+      "t": "[bool] 도킹 여부. 도킹되어 있으면 true.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsFlagship_Functionality": {
+      "v": 1,
+      "t": "선박이 함대의 기함인지 판단할 때 사용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsFlagship_Outputs": {
+      "v": 1,
+      "t": "[bool] 기체가 함대의 기함입니까?",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsLuaControlledMissileAnInterceptor_Functionality": {
+      "v": 1,
+      "t": "미사일에 요격 기능이 있는지 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsLuaControlledMissileAnInterceptor_Inputs": {
+      "v": 1,
+      "t": "luaTranceiverIndex:[int] 0이 첫 번째입니다\r\nmissileIndex:[int] 0이 첫 번째입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsLuaControlledMissileAnInterceptor_Outputs": {
+      "v": 1,
+      "t": "[bool]: true는 미사일에 요격 모듈이 있다는 뜻이며, 그렇지 않으면 false를 반환합니다. 미사일에 Lua 수신기가 없으면 false를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsPiston_Functionality": {
+      "v": 1,
+      "t": "서브오브젝트가 피스톤인지 여부를 나타냅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsPiston_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsPiston_Outputs": {
+      "v": 1,
+      "t": "[bool] 서브오브젝트가 피스톤이면 'true', 아니면 'false'.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinBlock_Functionality": {
+      "v": 1,
+      "t": "서브오브젝트가 스핀 블록인지 여부를 나타냅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinBlock_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinBlock_Outputs": {
+      "v": 1,
+      "t": "[bool] 서브오브젝트가 스핀 블록이면 'true', 아니면 'false'.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerDedicatedHelispinner_Functionality": {
+      "v": 1,
+      "t": "해당 스피너가 전용 헬리스피너인지 여부를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerDedicatedHelispinner_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0이 첫 번째 스피너입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerDedicatedHelispinner_Outputs": {
+      "v": 1,
+      "t": "[bool] 스피너가 전용 스피너이면 true.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerOnHull_Functionality": {
+      "v": 1,
+      "t": "스피너가 선체에 있는지, 다른 스핀 블록 위에 있는지를 반환합니다. 이는 전용 헬리스피너에서만 true가 될 수 있습니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSpinnerOnHull_Outputs": {
+      "v": 1,
+      "t": "[bool] 선체에 있으면 true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSubConstructOnHull_Functionality": {
+      "v": 1,
+      "t": "서브오브젝트가 선체에 있는지 여부를 나타냅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSubConstructOnHull_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsSubConstructOnHull_Outputs": {
+      "v": 1,
+      "t": "[bool] 서브오브젝트가 선체에 있으면 'true'.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsTurret_Functionality": {
+      "v": 1,
+      "t": "서브오브젝트가 터렛인지 여부를 나타냅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsTurret_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IsTurret_Outputs": {
+      "v": 1,
+      "t": "[bool] 서브오브젝트가 터렛이면 'true', 아니면 'false'.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_LogToHud_Functionality": {
+      "v": 1,
+      "t": "HUD에 메시지를 출력합니다. HUD 메시지는 일반 플레이 중과 지도 화면에서 표시됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_LogToHud_Inputs": {
+      "v": 1,
+      "t": "message: [string] HUD에 출력할 메시지.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Log_Inputs": {
+      "v": 1,
+      "t": "message: [string] 로그에 기록할 메시지.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsAngleBetweenVectors_Functionality": {
+      "v": 1,
+      "t": "두 벡터 v1과 v2 사이의 각도를 반환합니다. Vector3 구조체 두 개를 받는 오버로드도 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsAngleBetweenVectors_Inputs": {
+      "v": 1,
+      "t": "[floats] 정규화는 신경 쓰지 않아도 됩니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsAngleBetweenVectors_Outputs": {
+      "v": 1,
+      "t": "[float] v1과 v2 사이의 각도(도 단위)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateQuaternion_Functionality": {
+      "v": 1,
+      "t": "벡터 회전에 사용할 수 있는 쿼터니언을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateQuaternion_Inputs": {
+      "v": 1,
+      "t": "forwards: [Vector3] 이 회전의 전방 벡터\nup:[Vector3] 이 회전의 위쪽 벡터",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateQuaternion_Outputs": {
+      "v": 1,
+      "t": "[Quaternion] 회전에 사용할 수 있는 쿼터니언 구조체",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateVector_Functionality": {
+      "v": 1,
+      "t": "일부 함수의 입력으로 필요할 수 있는 '정식' Vector3를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateVector_Inputs": {
+      "v": 1,
+      "t": "x,y,z: [floats] Vector3 객체의 x, y, z 값",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsCreateVector_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 생성된 Vector3를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsRotateVector3_Functionality": {
+      "v": 1,
+      "t": "주어진 회전만큼 벡터를 회전시킵니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsRotateVector3_Inputs": {
+      "v": 1,
+      "t": "vector:[Vector3] 회전시킬 벡터.\nquaternion:[Quaternion] 회전 쿼터니언",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MathsRotateVector3_Outputs": {
+      "v": 1,
+      "t": "[Vecotr3] 회전된 벡터",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileInfo_Parts": {
+      "v": 1,
+      "t": "Parts: [array] 미사일 부품과 그 속성을 담은 배열. ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Azimuth": {
+      "v": 1,
+      "t": "Azimuth :[float] 기체의 전방 방향과 미사일 사이의 방위각 (도 단위)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Diameter": {
+      "v": 1,
+      "t": "Diameter : [float] 발사체의 크기 (m 단위)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Elevation": {
+      "v": 1,
+      "t": "Elevation: [float] 기체의 전방 방향과 미사일 사이의 고각 (도 단위)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Health": {
+      "v": 1,
+      "t": "Health : [float] 발사체의 현재 내구도",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_ID": {
+      "v": 1,
+      "t": "Id: [int] 미사일의 고유 ID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Position": {
+      "v": 1,
+      "t": "Position: [Vector3] 미사일의 위치",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Range": {
+      "v": 1,
+      "t": "Range : [float] 기체의 질량 중심에서 미사일까지의 거리",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_TimeSinceLaunch": {
+      "v": 1,
+      "t": "TimeSinceLaunch: [float] 미사일 발사 후 경과 시간.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Valid": {
+      "v": 1,
+      "t": "Valid: [bool] 인덱스가 잘못되어 경고가 무의미한 값이면 false. ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MissileWarningInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] 미사일의 속도 (초당 미터)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MoveFortress_Functionality": {
+      "v": 1,
+      "t": "요새를 원하는 방향으로 이동합니다. 최대 1미터로 제한됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_MoveFortress_Inputs": {
+      "v": 1,
+      "t": "direction [Vector3]:  요새를 이동시킬 방향. 최대 1미터로 제한됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Azimuth": {
+      "v": 1,
+      "t": "Azimuth :[float] 기체의 전방 방향과 발사체 사이의 방위각 (도 단위)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Diameter": {
+      "v": 1,
+      "t": "Diameter : [float] 발사체의 크기 (m 단위)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Elevation": {
+      "v": 1,
+      "t": "Elevation: [float] 기체의 전방 방향과 발사체 사이의 고각 (도 단위)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Health": {
+      "v": 1,
+      "t": "Health : [float] 발사체의 현재 내구도",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_ID": {
+      "v": 1,
+      "t": "Id: [int] 발사체의 고유 ID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Position": {
+      "v": 1,
+      "t": "Position: [Vector3] 발사체의 위치",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Range": {
+      "v": 1,
+      "t": "Range : [float] 기체의 질량 중심에서 발사체까지의 거리",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_TimeSinceLaunch": {
+      "v": 1,
+      "t": "TimeSinceLaunch: [float] 발사체 발사 후 경과 시간.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Type": {
+      "v": 1,
+      "t": "Type : [int] 발견된 발사체의 유형. 1은 미사일, 2는 CRAM 포탄",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Valid": {
+      "v": 1,
+      "t": "Valid: [bool] 인덱스가 잘못되어 경고가 무의미한 값이면 false. ",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ProjectileWarningInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] 발사체의 속도 (초당 미터)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_QuaternionToEulerAngles_Functionality": {
+      "v": 1,
+      "t": "쿼터니언의 오일러 각도를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_QuaternionToEulerAngles_Inputs": {
+      "v": 1,
+      "t": "quaternion:[Quaternion] 오일러 각도를 구할 쿼터니언",
+      "s": 0,
+      "d": ""
+    },
+    "Field_QuaternionToEulerAngles_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 오일러 각도 (피치,요,롤)(x,y,z)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_RequestComplexControllerStimulus_Functionality": {
+      "v": 1,
+      "t": "콤플렉스 제어기 블록과 같은 방식으로 자극을 요청합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_RequestComplexControllerStimulus_Inputs": {
+      "v": 1,
+      "t": "stim: 없음 = 0,T =1,G =2 ,Y =3,H =4,U =5,J =6,I =7,K =8,O= 9,L =10,위=11,아래=12,좌측=13,우측=14",
+      "s": 0,
+      "d": ""
+    },
+    "Field_RequestCustomAxis_Functionality": {
+      "v": 1,
+      "t": "지정한 이름의 축이 이전 프레임에 가졌던 값을 반환합니다. 축이 아직 생성되지 않았으면 0을 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceInfo_NaturalMax": {
+      "v": 1,
+      "t": "NaturalMax [float]: 기체의 최대 자재 용량.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceInfo_NaturalTotal": {
+      "v": 1,
+      "t": "NaturalTotal [float]: 기체의 현재 자재 용량.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_ID": {
+      "v": 1,
+      "t": "Id [int]: 자원 구역의 고유 ID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_Name": {
+      "v": 1,
+      "t": "Name [string]: 자원 구역의 이름",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_Position": {
+      "v": 1,
+      "t": "Position [Vector3]: 자원 구역의 위치",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_Radius": {
+      "v": 1,
+      "t": "Radius [float]: 자원 구역의 반경",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZoneInfo_Resources": {
+      "v": 1,
+      "t": "Resources [ResourceInfo]: 자원 구역에서 이용 가능한 자원",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZones_Functionality": {
+      "v": 1,
+      "t": "알려진 자원 구역 목록이 담긴 Lua 테이블을 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ResourceZones_Outputs": {
+      "v": 1,
+      "t": "[ResourceZoneInfo[]] 자원 구역 목록",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Resources_Functionality": {
+      "v": 1,
+      "t": "선박의 이용 가능한 자원에 대한 정보를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Resources_Outputs": {
+      "v": 1,
+      "t": "[ResourceInfo] 선박 자원 데이터",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetAIBehaviourMode_Functionality": {
+      "v": 1,
+      "t": "해당 AI 메인프레임의 활성 행동 모드를 설정합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetAIBehaviourMode_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] AI 메인프레임의 인덱스\nbehaviourId: [int] 해당 메인프레임에서 사용 가능한 행동 모드의 ID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetAIManeouvreMode_Functionality": {
+      "v": 1,
+      "t": "해당 AI 메인프레임의 활성 기동 모드를 설정합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetAIManeouvreMode_Inputs": {
+      "v": 1,
+      "t": "mainframeIndex: [int] AI 메인프레임의 인덱스\nmanoeuvreId: [int] 해당 메인프레임에서 사용 가능한 기동 모드의 ID",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeContinuousSpeed_Functionality": {
+      "v": 1,
+      "t": "회전 속도를 설정합니다. 데디블레이드 스피너를 연속 모드로 전환합니다. 'ContinuouseReverse' 모드는 이 인터페이스로 사용할 수 없으므로, 역회전하려면 속도를 음수로 설정하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeContinuousSpeed_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0이 첫 번째 데디블레이드 스피너입니다.\nspeed:[float] 회전 속도. 최대값이 30이므로 -30에서 30 사이의 값이 유효합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeInstaSpin_Functionality": {
+      "v": 1,
+      "t": "magnitudeAndDirection으로 정해진 방향과 속도로 블레이드를 회전시킵니다. 데디블레이드 스피너를 정방향 즉시 회전 모드로 전환하며, 스피너의 속도 계수 변수에 영향을 줍니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeInstaSpin_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0이 첫 번째 데디블레이드 스피너입니다.\r\nmagnitudeAndDirection:[float] -1은 최대 속도로 역방향 회전, 1은 최대 속도로 정방향 회전",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladePowerDrive_Functionality": {
+      "v": 1,
+      "t": "동력 구동을 설정합니다. 헬리블레이드가 더 큰 힘을 낼 수 있게 합니다. 엔진 동력이 필요합니다. 0이면 엔진을 사용하지 않습니다. 10은 최대 동력 사용량입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladePowerDrive_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0이 첫 번째 데디블레이드 스피너입니다.\r\ndrive:[float] 데디블레이드 스피너의 상대 동력 사용량 (0에서 10 사이).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeSpeedFactor_Functionality": {
+      "v": 1,
+      "t": "속도 계수를 설정합니다. 연속 모드 스피너에서는 일부 블레이드를 다른 블레이드보다 느리게 회전시킬 수 있고, 즉시 회전 블레이드에서는 회전 속도와 관련되며(1은 최대 속도, 0은 정지), 회전 모드 스피너에서는 아무 효과가 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeSpeedFactor_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0이 첫 번째 데디블레이드 스피너입니다.\r\nspeedFactor:[float] 0에서 1 사이, 출력 비율",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeUpFraction_Functionality": {
+      "v": 1,
+      "t": "블레이드 방향과 관계없이 바로 위쪽으로 가해질 힘의 비율을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedibladeUpFraction_Inputs": {
+      "v": 1,
+      "t": "DedibladeIndex:[int] 0이 첫 번째 데디블레이드 스피너입니다.\nupFraction:[float] 0에서 1 사이.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedicatedHelispinnerUpFraction_Functionality": {
+      "v": 1,
+      "t": "데디블레이드 스피너에서만 작동합니다. 블레이드 방향과 관계없이 바로 위쪽으로 가해질 힘의 비율을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetDedicatedHelispinnerUpFraction_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0이 첫 번째 스피너입니다.\nupFraction:[float] 0에서 1 사이.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetFloatLogicAll1_Inputs": {
+      "v": 1,
+      "t": "type: [int] float 로직을 설정할 구성 요소의 유형.\npropertyIndex1: [int] 설정할 float 로직의 인덱스.\nfloat1: [float] 설정할 부동소수점 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetHologramProjectorURL_Functionality": {
+      "v": 1,
+      "t": "지정한 홀로그램 프로젝터의 URL을 설정합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetHologramProjectorURL_Inputs": {
+      "v": 1,
+      "t": "type: [int] 홀로그램 프로젝터의 인덱스.\nurl: [string] 홀로그램 프로젝터에 설정할 URL (문자열).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileAimPoint_Functionality": {
+      "v": 1,
+      "t": "조준점을 설정합니다. 어떤 유도 모듈도 이 조준점 도달을 돕지 않으므로 예측 유도를 직접 구현하세요. 작동하려면 미사일 자체에 Lua 수신기 부품이 있어야 합니다. x,y,z 성분 대신 Vector3 하나를 받는 오버로드도 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileAimPoint_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex: [int] 위와 같음.\nmissileIndex:[int] 위와 같음.\n x,y,z: [floats] 조준점의 전역 좌표",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorStandardGuidanceOnOff_Functionality": {
+      "v": 1,
+      "t": "미사일의 표준 유도를 켜거나 끕니다. 미사일을 직접 유도하려면 끄세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorStandardGuidanceOnOff_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0이 첫 번째입니다\r\nmissileIndex:[int] 0이 첫 번째입니다\r\nonOff:[bool] true이면 표준 미사일 유도로 요격기의 표적을 조준하고, false이면 조준 좌표를 SetLuaControlledMissileAimPoint에 의존합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorTarget_Functionality": {
+      "v": 1,
+      "t": "요격 미사일의 표적을 경고가 존재하는 특정 발사체로 설정합니다. 이것만으로도 요격 미사일이 정상적으로 동작하지만, 직접 유도하려면 SetLuaControlledMissileInterceptorStandardGuidanceOnOff로 유도를 끄세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorTarget_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0이 첫 번째입니다\r\nmissileIndex:[int] 0이 첫 번째입니다,\r\ntargetIndex:[int] 0은 해당 메인프레임에 경고가 있는 첫 번째 발사체이며, 번호는 GetProjectileWarning의 순서를 따릅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPistonExtension_Functionality": {
+      "v": 1,
+      "t": "피스톤의 연장 길이를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPistonVelocity_Functionality": {
+      "v": 1,
+      "t": "피스톤의 속도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPistonVelocity_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자.\r\nExtensionVelocity:[float] 피스톤의 속도(초당 미터, 0.1~6)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPosterHolderURL_Functionality": {
+      "v": 1,
+      "t": "지정한 포스터 홀더의 URL을 설정합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPosterHolderURL_Inputs": {
+      "v": 1,
+      "t": "type: [int] 포스터 홀더의 인덱스.\nurl: [string] 포스터 홀더에 설정할 URL (문자열).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPropulsionRequest_Functionality": {
+      "v": 1,
+      "t": "지정한 축에 추진 요청을 설정합니다. 같은 프레임에 해당 축으로 보낸 다른 모든 요청을 덮어쓰며, 값은 -1에서 1 사이로 제한됩니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPropulsionRequest_Inputs": {
+      "v": 1,
+      "t": "type: 주 구동 = 0, 보조 구동 = 1, 3차 구동 = 2 , 롤 = 3, 피치 = 4, 요 = 5, 전진 = 6, 상승 = 7, 우측 = 8, A = 9, B = 10, C = 11, D = 12, E = 13]\ndrive: [float] 축에 설정할 값",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockContinuousSpeed_Functionality": {
+      "v": 1,
+      "t": "회전 속도를 설정합니다. 스피너를 연속 모드로 전환합니다. 'ContinuouseReverse' 모드는 이 인터페이스로 사용할 수 없으므로, 역회전하려면 속도를 음수로 설정하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockContinuousSpeed_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자.\nspeed:[float] 회전 속도. 최대값이 30이므로 -30에서 30 사이의 값이 유효합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockInstaSpin_Functionality": {
+      "v": 1,
+      "t": "magnitudeAndDirection으로 정해진 방향과 속도로 블레이드를 회전시킵니다. 스피너를 정방향 즉시 회전 모드로 전환하며, 스피너의 속도 계수 변수에 영향을 줍니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockInstaSpin_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자.\r\nmagnitudeAndDirection:[float] -1은 최대 속도로 역방향 회전, 1은 최대 속도로 정방향 회전",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockPowerDrive_Functionality": {
+      "v": 1,
+      "t": "동력 구동을 설정합니다. 헬리블레이드가 더 큰 힘을 낼 수 있게 합니다. 엔진 동력이 필요합니다. 0이면 엔진을 사용하지 않습니다. 10은 최대 동력 사용량입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockPowerDrive_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자.\r\n\t\t\t\t\t\tdrive:[float] 스피너의 상대 동력 사용량 (0에서 10 사이).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockRotationAngle_Functionality": {
+      "v": 1,
+      "t": "회전 각도를 설정합니다. 스피너를 회전 모드로 전환합니다. 'Rotatebackwards'는 이 인터페이스로 사용할 수 없지만 필요하지 않을 것입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockRotationAngle_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자.\nangle:[float] 회전할 목표 각도(도 단위).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockSpeedFactor_Functionality": {
+      "v": 1,
+      "t": "속도 계수를 설정합니다. 연속 모드 스피너에서는 일부 블레이드를 다른 블레이드보다 느리게 회전시킬 수 있고, 즉시 회전 블레이드에서는 회전 속도와 관련되며(1은 최대 속도, 0은 정지), 회전 모드 스피너에서는 아무 효과가 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinBlockSpeedFactor_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자.\r\nspeedFactor:[float] 0에서 1 사이, 출력 비율",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerContinuousSpeed_Functionality": {
+      "v": 1,
+      "t": "회전 속도를 설정합니다. 스피너를 연속 모드로 전환합니다. 'ContinuouseReverse' 모드는 이 인터페이스로 사용할 수 없으므로, 역회전하려면 속도를 음수로 설정하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerContinuousSpeed_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0이 첫 번째 스피너입니다.\nspeed:[float] 회전 속도. 최대값이 30이므로 -30에서 30 사이의 값이 유효합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerInstaSpin_Functionality": {
+      "v": 1,
+      "t": "magnitudeAndDirection으로 정해진 방향과 속도로 블레이드를 회전시킵니다. 스피너를 정방향 즉시 회전 모드로 전환하며, 스피너의 속도 계수 변수에 영향을 줍니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerInstaSpin_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0이 첫 번째 스피너입니다.\r\nmagnitudeAndDirection:[float] -1은 최대 속도로 역방향 회전, 1은 최대 속도로 정방향 회전",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerPowerDrive_Functionality": {
+      "v": 1,
+      "t": "동력 구동을 설정합니다. 헬리블레이드가 더 큰 힘을 낼 수 있게 합니다. 엔진 동력이 필요합니다. 0이면 엔진을 사용하지 않습니다. 10은 최대 동력 사용량입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerPowerDrive_Inputs": {
+      "v": 1,
+      "t": "index[int] 스피너의 인덱스. 0이 첫 번째입니다.\r\n\t\t\t\t\t\tdrive:[float] 스피너의 상대 동력 사용량 (0에서 10 사이).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerRotationAngle_Functionality": {
+      "v": 1,
+      "t": "회전 각도를 설정합니다. 스피너를 회전 모드로 전환합니다. 'Rotatebackwards'는 이 인터페이스로 사용할 수 없지만 필요하지 않을 것입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerRotationAngle_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0이 첫 번째 스피너입니다.\nangle:[float] 회전할 목표 각도(도 단위).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerSpeedFactor_Functionality": {
+      "v": 1,
+      "t": "속도 계수를 설정합니다. 연속 모드 스피너에서는 일부 블레이드를 다른 블레이드보다 느리게 회전시킬 수 있고, 즉시 회전 블레이드에서는 회전 속도와 관련되며(1은 최대 속도, 0은 정지), 회전 모드 스피너에서는 아무 효과가 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetSpinnerSpeedFactor_Inputs": {
+      "v": 1,
+      "t": "index:[int] 스피너의 인덱스.\r\n\t\t\t\t\t\tspeedFactor:[float] 0에서 1 사이, 출력 비율",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SpecifiedGenericBlockGetter_Functionality": {
+      "v": 1,
+      "t": "블록의 지정한 속성에 대한 [GenericBlockInfo] 구조체를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SpecifiedGenericBlockGetter_Inputs": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 블록의 기본 이름.\nReadableId:[int] 속성의 readableId.\nPropertyId:[int] 속성의 propertyId.\nSetId:[int] 속성의 세트 ID.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SpecifiedGenericBlockGetter_Outputs": {
+      "v": 1,
+      "t": "[GenericBlockInfo]",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_AimPointPosition": {
+      "v": 1,
+      "t": "AimPointPosition: [Vector3] 게임 월드에서 조준점의 위치 (현재 조준 중인 블록의 현재 위치)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_ID": {
+      "v": 1,
+      "t": "Id: [int] 표적의 고유 정수 ID.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Position": {
+      "v": 1,
+      "t": "Position: [Vector3] 게임 월드에서 표적 오브젝트의 질량 중심 위치.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Protected": {
+      "v": 1,
+      "t": "Protected: [bool] 잔해인지 여부. 잔해이면 false.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Score": {
+      "v": 1,
+      "t": "Score: [float] 높을수록 좋은 점수 - 표적 우선순위 지정 카드에서 가져옴",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Team": {
+      "v": 1,
+      "t": "Team: [int] 표적의 팀",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Valid": {
+      "v": 1,
+      "t": "Valid: [bool] 표적이 올바르게 반환되었으면 true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] 게임 월드에서의 속도 (초당 미터)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_Volume": {
+      "v": 1,
+      "t": "Volume: [float] 표적의 현재 부피",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetInfo_playerTargetChoice": {
+      "v": 1,
+      "t": "PlayerTargetChoice: [bool] 플레이어가 이것을 표적으로 지정했는지 여부",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_AltitudeAboveSeaLevel": {
+      "v": 1,
+      "t": "AltitudeAboveSeaLevel: [float] 미터 단위.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Azimuth": {
+      "v": 1,
+      "t": "Azimuth: [float] 자신의 기체 기수 기준 각도(도), 양수는 시계 방향",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Direction": {
+      "v": 1,
+      "t": "Direction: [Vector3] 표적까지의 방향 (절대값, 정규화되지 않음)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Elevation": {
+      "v": 1,
+      "t": "Elevation: [float] 자신의 기체 기수 기준 각도(도), 양수는 아래쪽. 값이 부정확한 경우가 많습니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_ElevationForAltitudeComponentOnly": {
+      "v": 1,
+      "t": "ElevationForAltitudeComponentOnly: [float] 표적 고도에 대한 기수 기준 고각. 안정적으로 계산됨",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_GroundDistance": {
+      "v": 1,
+      "t": "GroundDistance: [float] 표적까지의 지면 거리 (수직 성분 무시)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Position": {
+      "v": 1,
+      "t": "Position: [Vector3] 표적의 위치",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Range": {
+      "v": 1,
+      "t": "Range: [float] 표적까지의 거리",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Valid": {
+      "v": 1,
+      "t": "Valid: [bool] 표적 위치 정보가 올바르게 반환되었으면 true.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TargetPositionInfo_Velocity": {
+      "v": 1,
+      "t": "Velocity: [Vector3] 초당 미터",
+      "s": 0,
+      "d": ""
+    },
+    "Field_TellAIThatWeAreTakingControl_Functionality": {
+      "v": 1,
+      "t": "다음 1초 동안 AI가 추진 명령을 내리지 못하게 하며, 그 후 AI가 다시 제어권을 가져갑니다. AI가 제어하는 기체에서 플레이어가 조작 키를 누를 때와 정확히 같은 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types": {
+      "v": 1,
+      "t": "구성 요소 유형과 해당 로직.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIAimpointSelectionCard": {
+      "v": 1,
+      "t": "24 = AI 조준점 선택 카드",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIAimpointSelectionCard_1": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t조준점 선택 유형 가져오기/설정 (0 = 무작위, 1 = 블록 밀집 구역, 2 = 열원 블록).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIAimpointSelectionCard_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t표적 재지정 시간 가져오기/설정.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe": {
+      "v": 1,
+      "t": "26 = AI 메인프레임",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_1": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \tAI 이동 모드 (0 = 꺼짐, 1 = 수동, 2 = 자동, 3 = 함대).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_2": {
+      "v": 1,
+      "t": "\tint 1   \tget/set \tAI 발사 모드 (0 = 꺼짐, 1 = 켜짐).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIWirelessReceiver": {
+      "v": 1,
+      "t": "23 = AI 무선 수신기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIWirelessReceiver_1": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t채널 가져오기/설정.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIWirelessTransmitter": {
+      "v": 1,
+      "t": "22 = AI 무선 송신기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmOIntake": {
+      "v": 1,
+      "t": "20 = 고급 포 탄약 급탄기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoController": {
+      "v": 1,
+      "t": "21 = 고급 포 탄약 제어기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoController_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t고유 ID 가져오기.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t연결된 탄약 제어기의 고유 ID 가져오기. 없으면 -1.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_2": {
+      "v": 1,
+      "t": "           \t \tset     \t고유 ID로 탄약 제어기 선택.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_3": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t연결된 탄약 제어기의 구성 요소 인덱스 가져오기. 없으면 -1.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_4": {
+      "v": 1,
+      "t": "           \t \tset     \t구성 요소 인덱스로 탄약 제어기를 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_5": {
+      "v": 1,
+      "t": "\tint 2   \tget     \t연결된 발사장치의 무장 인덱스를 가져옵니다. 연결되지 않았으면 -1입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter": {
+      "v": 1,
+      "t": "13 = 고급 포 레이저 조준기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t연결된 발사장치의 무장 인덱스를 가져옵니다. 연결되지 않았으면 -1입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t시한 신관 시간을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t고도 신관의 '낮은' 고도를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_4": {
+      "v": 1,
+      "t": "           \t \tset     \t고도 신관의 고도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t고도 신관의 '높은' 고도를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AiBreadboardStore": {
+      "v": 1,
+      "t": " 39 = AI 브레드보드",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AiBreadboardStore_1": {
+      "v": 1,
+      "t": "\t편집 가능한 속성 없음",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AiWirelessTransmitter_1": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t채널을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump": {
+      "v": 1,
+      "t": " 37 = 에어 펌프",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t에어 펌프가 켜져 있는지(부력 비율 > 0) 여부를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump_2": {
+      "v": 1,
+      "t": "           \t \tset     \tFalse는 부력 비율을 0으로 설정합니다. True는 부력 비율을 1로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t부력 비율을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AirPump_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t부피 중 침수된 비율을 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump": {
+      "v": 1,
+      "t": " 2 = 모든 펌프 (헬륨 및 에어)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t펌프가 켜져 있는지(부력 비율 > 0) 여부를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump_2": {
+      "v": 1,
+      "t": "           \t \tset     \tFalse는 부력 비율을 0으로 설정합니다. True는 부력 비율을 1로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t부력 비율을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AllPump_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t부피 중 침수된 비율을 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer": {
+      "v": 1,
+      "t": " 0 = 풍선 전개기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t풍선이 전개되었는지 여부를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_2": {
+      "v": 1,
+      "t": "           \t \tset     \tTrue이면 풍선을 전개합니다. False이면 풍선을 분리합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_3": {
+      "v": 1,
+      "t": " 1 = 드라이브 유지장치",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_4": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t드라이브 유지장치의 채널을 가져오거나 설정합니다(0 = 주 구동, 1 = 보조 구동, 2 = 3차 구동).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BalloonDeployer_5": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t드라이브 유지장치에 설정된 구동 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BreadboardStore": {
+      "v": 1,
+      "t": " 40 = 브레드보드",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_BreadboardStore_1": {
+      "v": 1,
+      "t": "\t편집 가능한 속성 없음",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter": {
+      "v": 1,
+      "t": "14 = CRAM 포 레이저 조준기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t연결된 발사장치의 무장 인덱스를 가져옵니다. 연결되지 않았으면 -1입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t시한 신관 시간을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t고도 신관의 '낮은' 고도를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_4": {
+      "v": 1,
+      "t": "           \t \tset     \t고도 신관의 고도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t고도 신관의 '높은' 고도를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_DetectionComponent": {
+      "v": 1,
+      "t": "25 = 탐지 장치",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_DetectionComponent_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t켜짐/꺼짐.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ElectricEngine": {
+      "v": 1,
+      "t": "35 = 전기 엔진",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ElectricEngine_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t출력 비율을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator": {
+      "v": 1,
+      "t": "18 = 연료 엔진 발전기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t최대 상대 rpm을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t배터리 충전 구동 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t현재 상대 rpm입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_4": {
+      "v": 1,
+      "t": "\tfloat 3 \tget     \t최대 출력 추정치입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_5": {
+      "v": 1,
+      "t": "\tfloat 4 \tget     \t초당 연료 사용량입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery": {
+      "v": 1,
+      "t": " 6 = 연료 정제소.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t켜짐/꺼짐.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget     \t위험 가스 수치를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t정제 효율을 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelRefinery_4": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t배치당 처리 시간을 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump": {
+      "v": 1,
+      "t": "11 = 헬륨 펌프",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t펌프가 켜져 있는지(부력 비율 > 0) 여부를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump_2": {
+      "v": 1,
+      "t": "           \t \tset     \tFalse는 부력 비율을 0으로 설정합니다. True는 부력 비율을 1로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t부력 비율을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HeliumPump_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t부피 중 침수된 비율을 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector": {
+      "v": 1,
+      "t": "33 = 홀로그램 프로젝터",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t켜짐/꺼짐.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_10": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t회전을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t이미지의 좌우 반전 여부를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t너비를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t높이를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t거리를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t우측 이동량을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t위쪽 이동량을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t방위각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_HologramProjector_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t고각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Hydrofoils": {
+      "v": 1,
+      "t": " 8 = 하이드로포일",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Hydrofoils_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t각도를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserColorer": {
+      "v": 1,
+      "t": "27 = 레이저 색상변경기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserColorer_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t빨간색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserColorer_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t초록색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserColorer_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t파란색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence": {
+      "v": 1,
+      "t": "28 = 레이저 미사일 방어",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t빨간색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t초록색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t파란색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting": {
+      "v": 1,
+      "t": "30 = 조명기구",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t강도를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t범위를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t빨간색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_4": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t초록색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LightFitting_5": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t파란색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon": {
+      "v": 1,
+      "t": "29 = 파티클 캐논",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t빨간색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t초록색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t파란색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore": {
+      "v": 1,
+      "t": " 38 = 플라즈마 맨틀릿",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_1": {
+      "v": 1,
+      "t": "\t편집 가능한 속성 없음",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PosterHolder": {
+      "v": 1,
+      "t": "34 = 포스터 홀더",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PosterHolder_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t너비를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PosterHolder_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t높이를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion": {
+      "v": 1,
+      "t": " 9 = 추진 장치",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t구동 비율을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t이번 프레임에서 지금까지 이 구성 요소에 들어온 추진 요청을 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_3": {
+      "v": 1,
+      "t": "           \t \tset     \t이 구성 요소에 추진 요청을 추가합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_4": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t지난 프레임에 이 구성 요소에 들어온 추진 요청의 합계를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Propulsion_5": {
+      "v": 1,
+      "t": "\tfloat 3 \tget     \t이 구성 요소의 최대 힘입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ResourceGatehrer_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t켜짐/꺼짐.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ResourceGatherer": {
+      "v": 1,
+      "t": " 3 = 자원 수집기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailAttachmentNewStore": {
+      "v": 1,
+      "t": " 41 = 돛 부착점",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailAttachmentNewStore_1": {
+      "v": 1,
+      "t": "\t편집 가능한 속성 없음",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock": {
+      "v": 1,
+      "t": "19 = 돛 메인 블록",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t돛 유형을 가져옵니다(0 = 삼각 돛, 1 = 사각 돛).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget     \t돛대 윈치 설정값입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_3": {
+      "v": 1,
+      "t": "           \t \tset     \t이 설정값을 향해 돛대를 윈치로 조정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t붐 윈치 설정값입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainBlock_5": {
+      "v": 1,
+      "t": "           \t \tset     \t이 설정값을 향해 붐을 윈치로 조정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainTypes_6": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t돛대 높이입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SailMainTypes_7": {
+      "v": 1,
+      "t": "\tfloat 3 \tget     \t붐 길이입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector": {
+      "v": 1,
+      "t": "10 = 실드 프로젝터",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_10": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t빨간색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_11": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t초록색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_12": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t파란색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t실드 유형을 가져오거나 설정합니다(0 = 꺼짐, 1 = 반사, 2 = 교란, 3 = 레이저 흡수).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t강도를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t방위각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t고각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t거리를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t너비를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t높이를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShieldProjector_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t알파 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ShielfProjector_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t실드가 작동 중인지 여부를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SimpleLaser": {
+      "v": 1,
+      "t": "31 = 간단한 레이저",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SimpleLaser_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t빨간색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SimpleLaser_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t초록색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SimpleLaser_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t파란색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator": {
+      "v": 1,
+      "t": "32 = 연기 생성기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t입자 속도를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t입자 크기를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t빨간색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_4": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t초록색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_5": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t파란색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight": {
+      "v": 1,
+      "t": "12 = 스포트라이트",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t원뿔 각도를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t방위각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t고각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_4": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t강도를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_5": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t범위를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_6": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t빨간색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_7": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t초록색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_Spotlight_8": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t파란색 값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController": {
+      "v": 1,
+      "t": "17 = 증기 보일러 제어기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t연소율을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t연결된 보일러의 부피입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t연결된 보일러의 압력입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_4": {
+      "v": 1,
+      "t": "36 = 증기 보일러 제어기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_5": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t연소율을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_6": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t저장 모듈의 압력을 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams": {
+      "v": 1,
+      "t": " 7 = 트랙터 빔",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t켜짐/꺼짐.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_2": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t선택된 기체의 고유 ID를 가져옵니다. 선택된 것이 없으면 -1입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_3": {
+      "v": 1,
+      "t": "           \t \tset     \t지정한 고유 ID의 기체를 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_4": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t홀드 거리를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_5": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t홀드 방위각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_TractorBeams_6": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t홀드 고각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive": {
+      "v": 1,
+      "t": "15 = 워프 드라이브",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t충전 중인지 여부입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_10": {
+      "v": 1,
+      "t": "\tfloat 7 \tget     \t충전 시간입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_2": {
+      "v": 1,
+      "t": "\tint 0   \tset     \t0 = 충전 시작, 1 = 워프.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget     \t우측 점프 거리입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t위쪽 점프 거리입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget     \t전방 점프 거리입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget     \t기체 크기와 워프 로드 크기에 따른 우측 점프 계수입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget     \t위쪽 점프 계수입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget     \t전방 점프 계수입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget     \t연결된 충전기의 총 길이입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_FlipAzimuth": {
+      "v": 1,
+      "t": "FlipAzimuth [bool]: '방위각 제한 뒤집기' 토글이 선택되어 있으면 true입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_InParentConstructSpace": {
+      "v": 1,
+      "t": "InParentConstructSpace [bool]: '상위 기체 좌표계 기준으로 제한 설정' 토글이 선택되어 있으면 true입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_MaxAzimuth": {
+      "v": 1,
+      "t": "MaxAzimuth [float]: 최대 방위각(도 단위).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_MaxElevation": {
+      "v": 1,
+      "t": "MaxElevation [float]: 최대 고각(도 단위).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_MinAzimuth": {
+      "v": 1,
+      "t": "MinAzimuth [float]: 최소 방위각(도 단위).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_MinElevation": {
+      "v": 1,
+      "t": "MinElevation [float]: 최소 고각(도 단위).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponConstraints_Valid": {
+      "v": 1,
+      "t": "Valid [bool]: false이면 이 WeaponConstraints 패킷은 쓸모가 없습니다. 다음 유효한 패킷으로 넘어가세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_CurrentDirection": {
+      "v": 1,
+      "t": "CurrentDirection [Vector3]: 전역 좌표계 기준으로 무장이 향하고 있는 방향",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_Firepower": {
+      "v": 1,
+      "t": "Firepower [float]: 무장이 보고하는 화력. 터렛은 화력을 0으로 보고합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_GlobalFirePoint": {
+      "v": 1,
+      "t": "GlobalFirePoint [Vector3]: 발사체나 레이저가 생성될 월드 내 전역 위치.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_GlobalPosition": {
+      "v": 1,
+      "t": "GlobalPosition [Vector3]: 무장의 전역 위치. x는 동쪽, y는 위쪽, Z는 북쪽입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_LocalFirePoint": {
+      "v": 1,
+      "t": "LocalFirePoint [Vector3]: 발사체나 레이저가 생성될 기체 내 로컬 위치.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_LocalPosition": {
+      "v": 1,
+      "t": "LocalPosition [Vector3]: 기체 내 무장의 로컬 위치. x는 우측, y는 위쪽, z는 전방입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_PlayerCurrentlyControllingIt": {
+      "v": 1,
+      "t": "PlayerCurrentlyControllingIt [bool]: 현재 플레이어가 이 무장을 조종하고 있으면 true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_Speed": {
+      "v": 1,
+      "t": "Speed [float]: 무장의 속도(초당 미터)- 대부분의 무장 유형에서 대략 정확합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_Valid": {
+      "v": 1,
+      "t": "Valid [bool]: false이면 이 WeaponInfo 패킷은 쓸모가 없습니다. 다음 유효한 패킷으로 넘어가세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_WeaponSlot": {
+      "v": 1,
+      "t": "WeaponSlot [int]: 무장 자체의 무장 슬롯. 0 -> 5. - 더 이상 사용되지 않음, WeaponSlotMask를 사용하세요",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_WeaponSlotMask": {
+      "v": 1,
+      "t": "WeaponSlotMask [int]: 무장 슬롯 비트 마스크. 가장 오른쪽 비트는 '모두'를 나타내며 항상 켜져 있고, 두 번째 비트는 슬롯 1을 나타내는 식입니다(예를 들어 100111은 모두, 1, 2, 5번 슬롯에 반응합니다)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponInfo_WeaponType": {
+      "v": 1,
+      "t": "WeaponType [int]: 무장의 유형. 포 = 0, 미사일 = 1, 레이저 = 2, 폭탄 = 3, 어뢰 = 4, 레이저 포인터 = 5, 터렛 = 6, 미사일 제어기 = 7, 플라즈마 = 8, 파티클 캐논 = 9, 화염방사기 = 10",
+      "s": 0,
+      "d": ""
+    },
+    "Field_isSpinnerOnHull_Inputs": {
+      "v": 1,
+      "t": "index:[int] 0이 첫 번째 스피너입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Header_CallingFunctions": {
+      "v": 1,
+      "t": "함수 호출",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Comments": {
+      "v": 1,
+      "t": "주석",
+      "s": 0,
+      "d": ""
+    },
+    "Header_GlobalVariables": {
+      "v": 1,
+      "t": "전역 변수",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Loops": {
+      "v": 1,
+      "t": "For 반복문",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Statements": {
+      "v": 1,
+      "t": "If 문",
+      "s": 0,
+      "d": ""
+    },
+    "Header_StringConcatenation": {
+      "v": 1,
+      "t": "문자열 연결",
+      "s": 0,
+      "d": ""
+    },
+    "NA": {
+      "v": 1,
+      "t": "N/A",
+      "s": 0,
+      "d": ""
+    },
+    "RequestCustomAxis": {
+      "v": 1,
+      "t": "axisName [string]: 생성하거나 사용할 축의 이름. 최대 32자입니다.\ndrive [float]: 이번 프레임에 축에 더할 값.",
+      "s": 0,
+      "d": ""
+    },
+    "RequestCustomAxis_Functionality": {
+      "v": 1,
+      "t": "사용자 지정 이름의 축을 생성하거나 사용합니다. 축에 값을 더합니다. 축 값은 -1에서 1 사이로 제한됩니다. 축 이름은 최대 32자입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_AFunctionCalledUpdate": {
+      "v": 1,
+      "t": "기본 코드 파일에는 I라는 입력을 받는 Update라는 함수가 있어야 합니다. 다음과 같은 형태여야 합니다-",
+      "s": 0,
+      "d": ""
+    },
+    "String_AIsGreater": {
+      "v": 1,
+      "t": "코드를 조건에 따라 실행하려면 if 문을 사용할 수 있습니다. 이 예시에서는 'a'가 0보다 클 때만 해당 줄을 실행합니다:",
+      "s": 0,
+      "d": ""
+    },
+    "String_AUniquePersistentIndex": {
+      "v": 1,
+      "t": "서브오브젝트(터렛과 스핀 블록)에는 중첩된 서브오브젝트를 다루기 위한 전용 인터페이스가 있습니다. 모든 서브오브젝트에는 블루프린트에서 절대 바뀌지 않는 고유한 영구 인덱스가 있습니다(이 인덱스는 1부터 시작합니다)",
+      "s": 0,
+      "d": ""
+    },
+    "String_CodeInUpdate": {
+      "v": 1,
+      "t": "Update 안의 코드는 물리 스텝마다 실행됩니다(게임은 게임 내 시간 1초당 40번의 물리 스텝으로 실행됩니다)",
+      "s": 0,
+      "d": ""
+    },
+    "String_ComponentsTab": {
+      "v": 1,
+      "t": "BlockInfo 구조체는 구성 요소 탭을 참조하세요",
+      "s": 0,
+      "d": ""
+    },
+    "String_CreatesAComment": {
+      "v": 1,
+      "t": "--는 주석을 만듭니다. 따라서 이 줄은 LUA에서 주석이 됩니다",
+      "s": 0,
+      "d": ""
+    },
+    "String_CreatesACommentLine": {
+      "v": 1,
+      "t": "--는 주석 줄을 만들므로 '-- put your code here' 줄은 게임에서 절대 실행되지 않습니다. 주석은 코드가 어떻게 작동하는지 설명하는 데 씁니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_DedicatedHelicopterSpinners": {
+      "v": 1,
+      "t": "전용 헬리콥터 스피너는 자체 인덱스 체계를 사용하므로 별도의 인터페이스가 있습니다",
+      "s": 0,
+      "d": ""
+    },
+    "String_FindOutMore": {
+      "v": 1,
+      "t": "Unity의 Quaternion 라이브러리도 모두 사용할 수 있습니다. 자세한 내용은 구글에서 검색해 보세요",
+      "s": 0,
+      "d": ""
+    },
+    "String_FunctionCalls": {
+      "v": 1,
+      "t": "'I'는 게임과의 인터페이스이며, 이 도움말 페이지에 나오는 모든 함수 호출을 담고 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_FunctionIsStaticallyCalled": {
+      "v": 1,
+      "t": "Mathf 라이브러리에는 구글에서 찾아볼 수 있는 함수가 가득합니다. 각 함수는 정적으로 호출되므로 Mathf:Min(1,2)가 아니라 Mathf.Min(1,2)를 사용하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter": {
+      "v": 1,
+      "t": "GenericBlockTargeter를 사용하면 GenericBlockGetter 및 GenericBlockSetter 함수를 통해 여러 블록의 속성을 읽고 수정할 수 있습니다\nBlockInternalName을 찾으려면 브레드보드의 일반 블록 게터 모듈을 사용하세요. 모듈에서 이름 뒤에 (#번호)가 붙어 표시됩니다\n외부에서 변경하도록 만들어지지 않은 속성은 잠겨 있습니다. 잠겨 있지 않은 속성이라도 PropertyId/SetId가 999999이면 외부에서 편집할 수 없습니다",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_BlockCount": {
+      "v": 1,
+      "t": "BlockCount: [int] 파괴되지 않은 일치 블록의 수",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_First": {
+      "v": 1,
+      "t": "First: [float] 첫 번째 일치 블록의 값을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Locked": {
+      "v": 1,
+      "t": "Locked: [bool] 속성이 잠겨 있어 GenericBlockSetter로 변경할 수 없음",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Max": {
+      "v": 1,
+      "t": "Max: [float] 일치 블록 값 중 최댓값을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Mean": {
+      "v": 1,
+      "t": "Mean: [float] 일치 블록 값의 산술 평균을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Min": {
+      "v": 1,
+      "t": "Min: [float] 일치 블록 값 중 최솟값을 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_PropertyId": {
+      "v": 1,
+      "t": "PropertyId: [int] 속성의 속성 ID. PropertyId가 999999인 속성은 GenericBlockSetter로 변경할 수 없습니다",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_PropertyName": {
+      "v": 1,
+      "t": "PropertyName: [string] 속성에 붙은 이름",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_ReadableId": {
+      "v": 1,
+      "t": "ReadableId: [int] 속성의 읽기 쉬운 ID",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_SetId": {
+      "v": 1,
+      "t": "SetId: [int] 속성의 설정 ID. SetId가 999999인 속성은 GenericBlockSetter로 변경할 수 없습니다",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_StringValue": {
+      "v": 1,
+      "t": "StringValue: [string] 현재 속성의 값을 문자열로 나타낸 것",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Sum": {
+      "v": 1,
+      "t": "Sum: [float] 모든 일치 블록 값의 합계를 반환합니다",
+      "s": 0,
+      "d": ""
+    },
+    "String_GenericBlockTargeter_Value": {
+      "v": 1,
+      "t": "Value: [string] 현재 속성의 값",
+      "s": 0,
+      "d": ""
+    },
+    "String_IsASimple": {
+      "v": 1,
+      "t": "다음은 인터페이스 함수 중 하나를 사용해 HUD에 'Hello'를 출력하는 함수의 간단한 예시입니다",
+      "s": 0,
+      "d": ""
+    },
+    "String_IsUsed": {
+      "v": 1,
+      "t": "콜론(:)은 함수를 호출할 때 사용합니다. 그래서 인터페이스에 대한 모든 호출은 I:로 시작합니다 (예: I:RequestWaterForwards(5))",
+      "s": 0,
+      "d": ""
+    },
+    "String_LoopsInThis": {
+      "v": 1,
+      "t": "For 반복문은 다음과 같이 사용합니다(이 예시에서는 0부터 10까지 1씩 증가하며 반복합니다):",
+      "s": 0,
+      "d": ""
+    },
+    "String_MoreInformationOnThisLibrary": {
+      "v": 1,
+      "t": "Unity의 Vector3 라이브러리를 모두 사용할 수 있습니다. v =  Vector3(x,y,z)로 새 Vector3를 만들 수 있고, Vector3.Angle(v1,v2) 같은 함수를 호출할 수 있습니다. 이 라이브러리에 대한 자세한 정보는 구글에서 Unity Vector3를 검색해 보세요",
+      "s": 0,
+      "d": ""
+    },
+    "String_PositionsOfFriendlyVehiclesIn": {
+      "v": 1,
+      "t": "다음 API는 아군 기체의 위치를 같은 방식으로 제공합니다 ",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProjectileWarningTab": {
+      "v": 1,
+      "t": "MissileWarningInfo 구조체는 발사체 경보 탭을 참조하세요",
+      "s": 0,
+      "d": ""
+    },
+    "String_RequireADetector": {
+      "v": 1,
+      "t": "스크립트는 다음 필드를 사용해 알려진 자원 구역에 대한 정보를 얻을 수 있습니다. 앞으로 탐지 장치가 필요하도록 바뀔 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ScriptsBasicInformation": {
+      "v": 1,
+      "t": "함대 인식 API는 기체가 속한 함대에 대한 기본 정보를 스크립트에 제공합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_SpinBlocksSpinners": {
+      "v": 1,
+      "t": "스핀 블록 스피너는 'SubConstruct' 식별자를 사용하므로 별도의 인터페이스가 있습니다",
+      "s": 0,
+      "d": ""
+    },
+    "String_StringConcatenationIsDone": {
+      "v": 1,
+      "t": "문자열 연결은 ..로 합니다   예: 'Hello' .. ' Player'는 'Hello Player'를 만듭니다. 숫자는 자동으로 문자열로 변환됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_SubconstructsSetOfFunctions": {
+      "v": 1,
+      "t": "이제부터 이 함수들은 더 이상 사용되지 않습니다. '서브오브젝트' 함수 세트를 사용하세요",
+      "s": 0,
+      "d": ""
+    },
+    "String_UseSubconstructIdentifiers": {
+      "v": 1,
+      "t": "피스톤은 'SubConstruct' 식별자를 사용하므로 별도의 인터페이스가 있습니다",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_AccessingTargetInfo": {
+      "v": 1,
+      "t": "표적 정보 접근",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Ai": {
+      "v": 1,
+      "t": "AI",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Awareness": {
+      "v": 1,
+      "t": "자기 인식",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Basics": {
+      "v": 1,
+      "t": "기초",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Components": {
+      "v": 1,
+      "t": "구성 요소",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Editor": {
+      "v": 1,
+      "t": "편집기",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Editor_Tip": {
+      "v": 1,
+      "t": "LUA 코드를 편집합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Fleet": {
+      "v": 1,
+      "t": "함대",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Friendlies": {
+      "v": 1,
+      "t": "아군",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_GenericBlockTargeter": {
+      "v": 1,
+      "t": "GenericBlockTargeter",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Help": {
+      "v": 1,
+      "t": "도움말",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Help_Tip": {
+      "v": 1,
+      "t": "도움말 문서를 봅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Libraries": {
+      "v": 1,
+      "t": "라이브러리",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_LuaSyntax": {
+      "v": 1,
+      "t": "LUA 문법",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Maths": {
+      "v": 1,
+      "t": "수학",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_MiscFunctions": {
+      "v": 1,
+      "t": "기타 함수",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_ProjectileWarning": {
+      "v": 1,
+      "t": "발사체 경보",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Propulsion": {
+      "v": 1,
+      "t": "추진 사용",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Resources": {
+      "v": 1,
+      "t": "자원",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Spinners": {
+      "v": 1,
+      "t": "스피너",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Subconstructs": {
+      "v": 1,
+      "t": "서브오브젝트",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Weapons": {
+      "v": 1,
+      "t": "무장",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ClickToCopyFunction": {
+      "v": 1,
+      "t": "클릭하면 함수 호출을 클립보드에 복사합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ClickToCopyReference": {
+      "v": 1,
+      "t": "클릭하면 필드 참조를 클립보드에 복사합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorTargetID_Functionality": {
+      "v": 1,
+      "t": "요격 미사일의 표적을, 경고가 존재하는 발사체 중 이 Id를 가진 발사체로 설정합니다. SetLuaControlledMissileInterceptorTarget과 달리, 다른 경고가 시작되거나 끝나도 Id는 계속 같은 발사체를 가리킵니다. 미사일을 직접 유도하려면 SetLuaControlledMissileInterceptorStandardGuidanceOnOff로 유도를 끄세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissileInterceptorTargetID_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0이 첫 번째입니다\r\nmissileIndex:[int] 0이 첫 번째입니다,\r\ntargetId:[int] ProjectileWarningInfo.Id로 주어지는 발사체의 Id",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIAimpointSelectionCard_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t조준점 유지 시간을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_3": {
+      "v": 1,
+      "t": "\tint 2   \tget/set \t추적기 할당(0 = 모두 주 표적, 1 = 표적당 두 개).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_4": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t속도 평균화를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_5": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t방위각 평균화를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_6": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t거리 평균화를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AIMainframe_7": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t필요한 최소 탐지 포인트를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_6": {
+      "v": 1,
+      "t": "\tint 3   \tget     \t연결 단계를 가져옵니다(-1 = 없음, 0 = 자체 기체의 탄약 제어기, 1 = 주 기체의 탄약 제어기, 2 이상 = 내장 포탄 인덱스 + 2).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonAmmoIntake_7": {
+      "v": 1,
+      "t": "           \t \tset     \t-1로 설정하면 연결 해제, 2 이상이면 해당 내장 포탄을 사용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t신관 시간 오프셋을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t신관 고도 오프셋을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_AdvancedCannonLaserTargetter_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t신관 안전 거리를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore": {
+      "v": 1,
+      "t": " 44 = 고급 포 발사장치",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t목표 구경 강제.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_10": {
+      "v": 2,
+      "t": "\tint 2   \tget     \t발사 효과를 가져옵니다(0 = 표준, 1 = 화약, 2 = 레일건, 3 = 둘 다, 4 = 없음).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_11": {
+      "v": 1,
+      "t": "\tint 3   \tget     \t무장 인덱스를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_12": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t발사에 필요한 자재 %를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_13": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t대기 고각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_14": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t대기 방위각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_15": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t목표 포탄 구경(m)을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_16": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t분당 최대 연사력을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_17": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t포신 간격을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_18": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t레일건이 건드리지 않는 에너지 비율을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_19": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t레일건 발당 최대 에너지를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t포신 회전 허용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_20": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t정확도에 사용되는 레일건 에너지 비율을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_3": {
+      "v": 1,
+      "t": "\tbool 2  \tget/set \t레일건 자석 회전 허용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_4": {
+      "v": 1,
+      "t": "\tbool 3  \tget/set \t포신 왕복 운동 비활성화.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_5": {
+      "v": 1,
+      "t": "\tbool 4  \tget/set \t회전 방향 반전.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_6": {
+      "v": 1,
+      "t": "\tbool 5  \tget/set \t레일건 부분 충전 발사 허용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_7": {
+      "v": 1,
+      "t": "\tbool 6  \tset     \ttrue면 클립을 비웁니다. 항상 false로 읽힙니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_8": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t포신 개수를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_9": {
+      "v": 1,
+      "t": "\tint 1   \tget/set \t조준 유형을 가져오거나 설정합니다(0 = 저각만, 1 = 저각 우선, 2 = 고각 우선, 3 = 고각만, 4 = 직선).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore": {
+      "v": 1,
+      "t": " 50 = 레이저 발진기 및 단거리 레이저 발진기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t발진기 유형을 가져옵니다(0 = 레이저 발진기, 1 = 단거리 레이저 발진기).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_10": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t빔 파랑을 가져오거나 설정합니다. 발진기에 레이저 색상 조절기가 있으면 float 4~7을 덮어씁니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_2": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t무장 인덱스를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_3": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t발사에 필요한 자재 %를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_4": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t사격 보류 에너지 %를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_5": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t초가열 변조기 비율을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t초점 거리를 가져오거나 설정합니다. 단거리 발진기 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t빔 너비 계수를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t빔 빨강을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ConventionalLaserStore_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t빔 초록을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t신관 시간 오프셋을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t신관 고도 오프셋을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramCannonLaserTargetter_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t신관 안전 거리를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore": {
+      "v": 1,
+      "t": " 45 = CRAM 포 발사장치",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t재장전 중 회전.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_10": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t대기 방위각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_11": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t소이 강도를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_12": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t소이 산화제를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_13": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t예광탄 빨강을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_14": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t예광탄 초록을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_15": {
+      "v": 1,
+      "t": "\tfloat 10\tget/set \t예광탄 파랑을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t사용자 지정 예광탄 색상 사용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_3": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t조준 유형을 가져오거나 설정합니다(0 = 저각만, 1 = 저각 우선, 2 = 고각 우선, 3 = 고각만, 4 = 직선).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_4": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t무장 인덱스를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_5": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t발사에 필요한 자재 %를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_6": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t최소 패킹 %를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_7": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t최대 포구 초속을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_8": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t목표 구경을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_9": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t대기 고각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore": {
+      "v": 1,
+      "t": " 47 = CRAM 포 신관 상자",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t할로우 포인트.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_10": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t고고도(이 위에서 폭발)를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_11": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t폭발까지의 시간을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_12": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t폭발 각도를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_13": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t폭발 관통 깊이를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_14": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t첫 표면 이후 폭발까지의 시간을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t저고도 신관.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_3": {
+      "v": 1,
+      "t": "\tbool 2  \tget/set \t고고도 신관.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_4": {
+      "v": 1,
+      "t": "\tbool 3  \tget/set \t발사 후 경과 시간 신관.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_5": {
+      "v": 1,
+      "t": "\tbool 4  \tget/set \t관성 신관.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_6": {
+      "v": 1,
+      "t": "\tbool 5  \tget/set \t관통 깊이 신관.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_7": {
+      "v": 1,
+      "t": "\tbool 6  \tget/set \t첫 표면 이후 경과 시간 신관.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_8": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t부착된 발사장치의 무장 인덱스를 가져옵니다. 없으면 -1.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFusingBoxStore_9": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t저고도(이 아래에서 폭발)를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_DetectionComponent_2": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t탐지 유형을 가져옵니다(0 = 기타, 1 = 시각, 2 = 적외선, 3 = 레이더, 4 = 소나).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ElectricEngine_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t동력 우선순위를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore": {
+      "v": 1,
+      "t": " 52 = 화염방사기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_1": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t무장 인덱스를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_2": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t사격을 보류할 연료 % 기준(이 값 미만)을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_3": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t동력 사용량 %를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_4": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t대기 고각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_5": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t대기 방위각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_6": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t화염 빨강을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_7": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t화염 초록을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FlamerStore_8": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t화염 파랑을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_FuelEngineGenerator_6": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t동력 우선순위(-1 ~ 1)를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_10": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t교전할 거리 기준(이 거리 미만)을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_11": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t교전할 각도 기준(이 각도 미만)을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_4": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t연막 너머로 발사.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_5": {
+      "v": 1,
+      "t": "\tint 0   \tget     \t고도 규칙(0 = 모두, 1 = 수면 위만, -1 = 수면 아래만).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_6": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t표적 규칙(0 = 모두, 1 = 미사일만, 2 = 포탄만).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_7": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t교전할 최소 직경(mm)을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_8": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t교전할 최대 직경(mm)을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserMissileDefence_9": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t직경 우선순위 배율을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserOutputRegulatorStore": {
+      "v": 1,
+      "t": " 51 = 레이저 출력 조절기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserOutputRegulatorStore_1": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t공진기 방전율 %를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserOutputRegulatorStore_2": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t연사 시작 전 최소 충전 %를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LaserOutputRegulatorStore_3": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t최소 발당 피해를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore": {
+      "v": 1,
+      "t": " 53 = 무장 제어기(로컬 무장 제어기 및 CIWS 제어기)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t표적 가속도 사용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_10": {
+      "v": 1,
+      "t": "\tint 3   \tget/set \t대기 조준을 가져오거나 설정합니다(0 = 없음, 1 = 적 방향, 2 = 마지막 방향). CIWS 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_11": {
+      "v": 1,
+      "t": "\tint 4   \tget     \t제어기 유형을 가져옵니다(0 = LWC, 1 = AIO LWC, 2 = CIWS, 3 = AIO CIWS).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_12": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t거리 구간 최소값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_13": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t거리 구간 최대값을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_14": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t고도 구간 최소값을 가져오거나 설정합니다. LWC 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_15": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t고도 구간 최대값을 가져오거나 설정합니다. LWC 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_16": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t속도 구간 최소값을 가져오거나 설정합니다. LWC 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_17": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t속도 구간 최대값을 가져오거나 설정합니다. LWC 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_18": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t블록 수 구간 최소값을 가져오거나 설정합니다. LWC 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_19": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t블록 수 구간 최대값을 가져오거나 설정합니다. LWC 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_2": {
+      "v": 1,
+      "t": "\tbool 1  \tget/set \t선회 예측 사용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_20": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t교전할 최대 탐지 오차를 가져오거나 설정합니다. LWC 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_21": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t탐지 신호 구간 최소값을 가져오거나 설정합니다. LWC 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_22": {
+      "v": 1,
+      "t": "\tfloat 10\tget/set \t탐지 신호 구간 최대값을 가져오거나 설정합니다. LWC 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_23": {
+      "v": 1,
+      "t": "\tfloat 11\tget/set \t신호 필터를 가져오거나 설정합니다(-1 = 없음, 0 = 열, 1 = 가시광, 2 = 레이더, 3 = 수동 레이더, 4 = 소나, 5 = 수동 소나, 6 = 무선 감청기). LWC 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_24": {
+      "v": 1,
+      "t": "\tfloat 12\tget/set \t과잉 사격 여유치를 가져오거나 설정합니다. CIWS 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_25": {
+      "v": 1,
+      "t": "\tfloat 13\tget/set \t최대 연사력을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_26": {
+      "v": 1,
+      "t": "\t제어기에 없는 값은 false, -1 또는 NaN으로 읽히며, 설정해도 아무 효과가 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_3": {
+      "v": 1,
+      "t": "\tbool 2  \tget/set \t고유 표적 우선. LWC 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_4": {
+      "v": 1,
+      "t": "\tbool 3  \tget/set \t록온된 표적은 주 규칙 세트 건너뛰기. CIWS 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_5": {
+      "v": 1,
+      "t": "\tbool 4  \tget/set \t과잉 사격 방지. CIWS 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_6": {
+      "v": 1,
+      "t": "\tbool 5  \tget     \t표적 보유 여부. LWC 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_7": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t우선순위를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_8": {
+      "v": 1,
+      "t": "\tint 1   \tget/set \t무장 방향 탐색을 가져오거나 설정합니다(0 = 표준, 1 = 좌측과 우측).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_9": {
+      "v": 1,
+      "t": "\tint 2   \tget/set \t무선 채널을 가져오거나 설정합니다. AIO 제어기 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore": {
+      "v": 1,
+      "t": " 48 = 미사일 제어기",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget/set \t요구 정확도 사용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t발사 모드를 가져오거나 설정합니다(0 = 연속, 1 = 일제 사격, 2 = 전탄 일제 사격).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_3": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t연결된 발사대 수를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_4": {
+      "v": 1,
+      "t": "\tint 2   \tget     \t제어기의 고유 id를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_5": {
+      "v": 1,
+      "t": "\tint 3   \tget     \t무장 인덱스를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileControlStore_6": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t발사에 필요한 자재 %를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore": {
+      "v": 1,
+      "t": " 49 = 미사일 발사대",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_1": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t발사대가 장전되었는지 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_10": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t연기 초록을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_11": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t연기 파랑을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_12": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t연기 알파를 가져오거나 설정합니다. 0.01 이하이면 기본 연기 색상이 사용됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_13": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t화염 빨강을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_14": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t화염 초록을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_15": {
+      "v": 1,
+      "t": "\tfloat 10\tget/set \t화염 파랑을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_16": {
+      "v": 1,
+      "t": "\tfloat 11\tget/set \t화염 알파를 가져오거나 설정합니다. 0.01 이하이면 기본 화염 색상이 사용됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_17": {
+      "v": 1,
+      "t": "\tfloat 12\tget     \t재장전까지 남은 초를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_18": {
+      "v": 1,
+      "t": "\tfloat 13\tget     \t미사일 직경(m)을 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_19": {
+      "v": 1,
+      "t": "\tfloat 14\tget     \t미사일 길이(m)를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t탄약 데코레이터 id를 가져오거나 설정합니다(-1 = 없음).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_3": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t연결된 미사일 제어기의 고유 id를 가져옵니다. 없으면 -1.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_4": {
+      "v": 1,
+      "t": "\tint 2   \tget     \t연결된 미사일 제어기의 무장 인덱스를 가져옵니다. 없으면 -1.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_5": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t탄두 안전장치 해제 지연을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_6": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t유도 활성화 지연을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_7": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t사출 고각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_8": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t사출 방위각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_MissileLaunchPadStore_9": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t연기 빨강을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_4": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t피해 유형을 가져오거나 설정합니다(0 = 관통, 1 = 충격, 2 = EMP, 3 = 폭발).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_5": {
+      "v": 1,
+      "t": "\tint 1   \tget     \t무장 인덱스를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_6": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \t발사에 필요한 자재 %를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_7": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t충전 시간을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_8": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t오버클럭을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ParticleCannon_9": {
+      "v": 1,
+      "t": "\tfloat 6 \tget     \t초점을 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_10": {
+      "v": 1,
+      "t": "\tfloat 3 \tget/set \trpm 제한을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_11": {
+      "v": 1,
+      "t": "\tfloat 4 \tget/set \t온도 제한을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_12": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t대기 고각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_13": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t대기 방위각을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_14": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t빨강을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_15": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t초록을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_16": {
+      "v": 1,
+      "t": "\tfloat 9 \tget/set \t파랑을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_2": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t발사체당 사용하는 전하 수를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_3": {
+      "v": 1,
+      "t": "\tint 1   \tget/set \t정확도 향상 에너지를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_4": {
+      "v": 1,
+      "t": "\tint 2   \tget/set \t냉각에 사용하는 에너지를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_5": {
+      "v": 1,
+      "t": "\tint 3   \tget/set \t연사 크기를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_6": {
+      "v": 1,
+      "t": "\tint 4   \tget     \t무장 인덱스를 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_7": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t발사에 필요한 자재 %를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_8": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t분할기 부정확도를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_PlasmaMantletStore_9": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t전하당 가속기 에너지를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_10": {
+      "v": 1,
+      "t": "\tfloat 8 \tget/set \t입자 수 계수를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_6": {
+      "v": 1,
+      "t": "\tint 0   \tget/set \t방출 유형을 가져오거나 설정합니다(0 = 연기, 1 = 화염, 2 = 정지, 3 = 증기).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_7": {
+      "v": 1,
+      "t": "\tfloat 5 \tget/set \t지속 시간을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_8": {
+      "v": 1,
+      "t": "\tfloat 6 \tget/set \t중력을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SmokeGenerator_9": {
+      "v": 1,
+      "t": "\tfloat 7 \tget/set \t항력을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_SteamBoilerController_7": {
+      "v": 1,
+      "t": "\tfloat 1 \tget     \t부착된 보일러의 압력.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_11": {
+      "v": 1,
+      "t": "\tbool 0  \tget     \t워프 드라이브가 워프할 준비가 되었는지 가져옵니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_12": {
+      "v": 1,
+      "t": "           \t \tset     \ttrue면 즉시 목표 워프 거리로 워프합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_13": {
+      "v": 1,
+      "t": "\tfloat 0 \tget/set \t로드 에너지 사용량을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_14": {
+      "v": 1,
+      "t": "\tfloat 1 \tget/set \t목표 워프 거리를 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_WarpDrive_15": {
+      "v": 1,
+      "t": "\tfloat 2 \tget/set \t다른 워프 후 최소 지연을 가져오거나 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Inputs2": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 블록의 기본 이름.\nPropertyId:[int] 속성의 propertyId.\nSetId:[int] 속성의 세트 ID.\nValue: 새로 지정할 속성 값. 값이 여러 개인 속성에는 쉼표로 구분한 값을 최대 4개까지 넣을 수 있습니다. Vector3는 그대로 전달하거나 쉼표로 나누어 전달할 수 있으며, bool은 0/1로 처리됩니다. 텍스트 속성에는 문자열을 넣을 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Inputs2": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 블록의 기본 이름.\nNameFilter:[string] 필터링에 사용할 블록의 사용자 지정 이름.\nPropertyId:[int] 속성의 propertyId.\nSetId:[int] 속성의 세트 ID.\nValue: 새로 지정할 속성 값. 값이 여러 개인 속성에는 쉼표로 구분한 값을 최대 4개까지 넣을 수 있습니다. Vector3는 그대로 전달하거나 쉼표로 나누어 전달할 수 있으며, bool은 0/1로 처리됩니다. 텍스트 속성에는 문자열을 넣을 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_CramFiringPieceStore_16": {
+      "v": 1,
+      "t": "\tint 2   \tget/set \t포탄에 적용할 탄약 데코레이터 id를 가져오거나 설정합니다(-1 = 없음).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_ApsFiringPieceStore_21": {
+      "v": 1,
+      "t": "\tint 4   \tget/set \t포탄에 적용할 탄약 데코레이터 id를 가져오거나 설정합니다(-1 = 없음).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructStability_Outputs": {
+      "v": 1,
+      "t": "[float] 기체의 안정성(0~100).",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetConstructStability_Functionality": {
+      "v": 1,
+      "t": "기체의 안정성을 소수점 이하 한 자리로 반올림한 백분율로 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheck_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 0이 첫 번째 무장입니다.\nrange: [float] 무장 앞쪽으로 장애물을 검사할 거리입니다.\nradius: [float] 각 광선 사이의 간격입니다. 레이저는 0보다 큰 반경이 필요하지 않습니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheck_Outputs": {
+      "v": 1,
+      "t": "[bool] 장애물이 없으면 true, 있으면 false",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheck_Functionality": {
+      "v": 1,
+      "t": "무장이 조준한 방향이 현재 가로막혀 자신의 기체에 피해를 줄 수 있는지 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckOnSubobject_Outputs": {
+      "v": 1,
+      "t": "WeaponFailsafeCheck 항목과 같음",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckOnSubobject_Functionality": {
+      "v": 1,
+      "t": "무장이 조준한 방향이 현재 가로막혀 자신의 기체에 피해를 줄 수 있는지 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendlies_Inputs": {
+      "v": 1,
+      "t": "weaponIndex: [int] 0이 첫 번째 무장입니다.\nmargin: [float] 아군 기체와 얼마나 떨어져야 안전하다고 판단할지 정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendlies_Outputs": {
+      "v": 1,
+      "t": "[bool] 장애물이 없으면 true, 있으면 false",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendlies_Functionality": {
+      "v": 1,
+      "t": "무장이 조준한 방향으로 쏘면 아군 오사가 일어나는지 확인합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendliesOnSubobject_Outputs": {
+      "v": 1,
+      "t": "WeaponFailsafeCheckForFriendlies 항목과 같음",
+      "s": 0,
+      "d": ""
+    },
+    "Field_AimWeaponInDirectionOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "'SubConstructIdentifier'는 서브오브젝트의 식별자입니다. 다른 매개변수는 'AimWeaponInDirection' 항목을 참고하세요",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FireWeaponOnSubConstruct_Inputs": {
+      "v": 1,
+      "t": "'SubConstructIdentifier'는 서브오브젝트의 식별자입니다. 다른 매개변수는 'FireWeapon' 항목을 참고하세요",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckOnSubobject_Inputs": {
+      "v": 1,
+      "t": "'SubConstructIdentifier'는 서브오브젝트의 식별자입니다. 다른 매개변수는 'WeaponFailsafeCheck' 항목을 참고하세요",
+      "s": 0,
+      "d": ""
+    },
+    "Field_WeaponFailsafeCheckForFriendliesOnSubobject_Inputs": {
+      "v": 1,
+      "t": "'SubConstructIdentifier'는 서브오브젝트의 식별자입니다. 다른 매개변수는 'WeaponFailsafeCheckForFriendlies' 항목을 참고하세요",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonExtension_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetPistonVelocity_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetPistonExtension_Inputs": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 서브오브젝트의 영구 식별자.\r\nExtensionDistance:[float]피스톤의 연장 길이(미터, 필요하면 범위 내로 제한됩니다)",
+      "s": 0,
+      "d": ""
+    },
+    "String_ConnectLuaTransceivers": {
+      "v": 2,
+      "t": "미사일 블록에 LUA 송수신기를 연결하면 해당 블록의 미사일에 LUA 유도점을 보낼 수 있습니다",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Types": {
+      "v": 1,
+      "t": "유형",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlockInfo_SubConstructIdentifier": {
+      "v": 1,
+      "t": "SubConstructIdentifier:[int] 블록이 속한 서브오브젝트의 식별자.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_InterfaceFunctions": {
+      "v": 1,
+      "t": "인터페이스 함수 / 메서드",
+      "s": 0,
+      "d": ""
+    },
+    "Field_ComponentGetLocalPosition_Outputs": {
+      "v": 1,
+      "t": "[Vector3i] Vector3i는 .x .y .z가 정수인 Vector3입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Log_Functionality": {
+      "v": 2,
+      "t": "로그에 메시지를 기록합니다. 로그는 LUA 박스를 편집할 때 '오류 / 로그' 패널에 표시됩니다. 최근 100개의 메시지가 유지됩니다. 벡터를 출력하려면 문자열로 변환하거나 단독으로 전달해야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_DeclareAVariableOutside": {
+      "v": 1,
+      "t": "Update 함수 밖에서 변수를 선언하면 호출이 반복되어도 값이 유지됩니다. 아래 예시는 카운터를 로그에 계속 기록합니다(1,2,3,4,5 등).",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Logging_Tip": {
+      "v": 1,
+      "t": "로그와 메시지 기록용 인터페이스 함수를 봅니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Logging": {
+      "v": 1,
+      "t": "로그와 메시지",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MissileGuidance_Tip": {
+      "v": 1,
+      "t": "미사일을 유도하는 함수를 봅니다",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_MissileGuidance": {
+      "v": 1,
+      "t": "미사일 유도",
+      "s": 0,
+      "d": ""
+    },
+    "Label_Inputs": {
+      "v": 1,
+      "t": "입력:",
+      "s": 0,
+      "d": ""
+    },
+    "Label_Outputs": {
+      "v": 1,
+      "t": "출력:",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Logging": {
+      "v": 1,
+      "t": "로그 / 디버깅",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MissileGuidance": {
+      "v": 1,
+      "t": "미사일 유도",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Errors": {
+      "v": 1,
+      "t": "오류 / 로그",
+      "s": 0,
+      "d": ""
+    },
+    "Reference_ReadOnly": {
+      "v": 1,
+      "t": "(읽기 전용)",
+      "s": 0,
+      "d": ""
+    },
+    "Note_Obsolete": {
+      "v": 1,
+      "t": "더 이상 사용되지 않음",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteSeeSubConstructs": {
+      "v": 1,
+      "t": "더 이상 사용되지 않음, '서브오브젝트' 함수 세트를 참고하세요",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteSeeEither": {
+      "v": 1,
+      "t": "더 이상 사용되지 않음, '{0}' 또는 '{1}' 함수를 참고하세요",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteUseFunction": {
+      "v": 1,
+      "t": "더 이상 사용되지 않음, '{0}' 함수를 사용하세요",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteUseInstead": {
+      "v": 1,
+      "t": "더 이상 사용되지 않음, 대신 '{0}' 함수를 사용하세요",
+      "s": 0,
+      "d": ""
+    },
+    "Note_ObsoleteReplacedBy": {
+      "v": 1,
+      "t": "더 이상 사용되지 않음. {0} 함수로 대체됨",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Inputs3": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 블록의 기본 이름.\nPropertyId:[int] 속성의 propertyId.\nSetId:[int] 속성의 세트 ID.\nValue: 새로 지정할 속성 값. 값이 여러 개인 속성에는 쉼표로 구분한 값을 최대 4개까지 넣을 수 있습니다. Vector3는 그대로 전달하거나 쉼표로 나누어 전달할 수 있으며, bool은 0/1로 처리됩니다. 텍스트 속성에는 문자열을 넣을 수 있습니다. Vector2 속성에는 Vector2를 넣거나, x와 y만 쓰이는 Vector3를 넣을 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Inputs3": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 블록의 기본 이름.\nNameFilter:[string] 필터링에 사용할 블록의 사용자 지정 이름.\nPropertyId:[int] 속성의 propertyId.\nSetId:[int] 속성의 세트 ID.\nValue: 새로 지정할 속성 값. 값이 여러 개인 속성에는 쉼표로 구분한 값을 최대 4개까지 넣을 수 있습니다. Vector3는 그대로 전달하거나 쉼표로 나누어 전달할 수 있으며, bool은 0/1로 처리됩니다. 텍스트 속성에는 문자열을 넣을 수 있습니다. Vector2 속성에는 Vector2를 넣거나, x와 y만 쓰이는 Vector3를 넣을 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartName_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0이 첫 번째입니다\nmissileIndex:[int] 0이 첫 번째입니다\npartIndex:[int] 0이 미사일의 첫 번째 부품입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0이 첫 번째입니다\nmissileIndex:[int] 0이 첫 번째입니다\npartIndex:[int] 0이 미사일의 첫 번째 부품입니다\npropertyIndex:[int] 0이 그 부품의 첫 번째 설정입니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissilePartInfo_Inputs": {
+      "v": 1,
+      "t": "luaTransceiverIndex:[int] 0이 첫 번째입니다\nmissileIndex:[int] 0이 첫 번째입니다\npartIndex:[int] 0이 미사일의 첫 번째 부품입니다\npropertyIndex:[int] 0이 그 부품의 첫 번째 설정입니다\nvalue:[float] 새 값",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartName_Outputs": {
+      "v": 1,
+      "t": "[string] 게임 언어로 된 부품 이름. 그런 부품이 없으면 \"NA\".",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartName_Functionality": {
+      "v": 1,
+      "t": "미사일의 부품 하나의 이름을 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartInfo_Outputs": {
+      "v": 1,
+      "t": "[float] 설정 값. 그런 부품이나 설정이 없으면 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetLuaControlledMissilePartInfo_Functionality": {
+      "v": 1,
+      "t": "미사일의 부품 하나의 설정 하나를 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SetLuaControlledMissilePartInfo_Functionality": {
+      "v": 1,
+      "t": "비행 중인 미사일의 부품 하나의 설정 하나를 바꿉니다. 값은 설정 범위 안으로 유지됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInputNames_Outputs": {
+      "v": 1,
+      "t": "[table] 기체의 이벤트 이름.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInputNames_Functionality": {
+      "v": 1,
+      "t": "GetEventInput에 넣을 수 있는 이름을 반환합니다. 브레드보드의 '이벤트 입력'에 있는 이벤트입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInput_Inputs": {
+      "v": 1,
+      "t": "eventName:[string] GetEventInputNames의 이름.\ndestructive:[bool] true면 읽은 뒤 누적값을 0으로 되돌립니다. 생략하면 false입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInput_Outputs": {
+      "v": 1,
+      "t": "[float] 마지막으로 초기화하며 읽은 뒤, 또는 처음 읽은 뒤로 쌓인 값.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetEventInput_Functionality": {
+      "v": 1,
+      "t": "CramFire나 BlockLost 같은 기체 이벤트를 읽습니다. 이벤트를 처음 읽으면 누적이 시작되고 0을 반환합니다. HealthFraction은 누적값이 아니며 항상 현재 값을 반환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Types_LocalWeaponControllerStore_IgnoreTargetAltitude": {
+      "v": 1,
+      "t": "\tbool 6  \tget/set \t거리 구간에서 고도 차이를 무시합니다. LWC 전용.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FilteredGenericBlockSetter_Inputs4": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 블록의 기본 이름.\nNameFilter:[string] 필터링에 사용할 블록의 사용자 지정 이름.\nPropertyId:[int] 속성의 propertyId.\nSetId:[int] 속성의 세트 ID.\nValue: 새로 지정할 속성 값. 값이 여러 개인 속성에는 쉼표로 구분한 값을 최대 4개까지 넣을 수 있습니다. Vector3는 그대로 전달하거나 쉼표로 나누어 전달할 수 있으며, bool은 0/1로 처리됩니다. 텍스트 속성에는 문자열을 넣을 수 있습니다. Vector2 속성에는 Vector2를 넣거나, x와 y만 쓰이는 Vector3를 넣을 수 있습니다. 회전에는 도 단위 각도로 값 3개를, 또는 쿼터니언으로 값 4개를 넣을 수 있습니다. 값 3개로 지정한 색상은 알파가 0이 됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_FriendlyInfo_ForceId": {
+      "v": 1,
+      "t": "ForceId: [int] 기체가 속한 기체 유닛의 ID. 없으면 -1",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GenericBlockSetter_Inputs4": {
+      "v": 1,
+      "t": "BlockInternalName:[string] 블록의 기본 이름.\nPropertyId:[int] 속성의 propertyId.\nSetId:[int] 속성의 세트 ID.\nValue: 새로 지정할 속성 값. 값이 여러 개인 속성에는 쉼표로 구분한 값을 최대 4개까지 넣을 수 있습니다. Vector3는 그대로 전달하거나 쉼표로 나누어 전달할 수 있으며, bool은 0/1로 처리됩니다. 텍스트 속성에는 문자열을 넣을 수 있습니다. Vector2 속성에는 Vector2를 넣거나, x와 y만 쓰이는 Vector3를 넣을 수 있습니다. 회전에는 도 단위 각도로 값 3개를, 또는 쿼터니언으로 값 4개를 넣을 수 있습니다. 값 3개로 지정한 색상은 알파가 0이 됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetForceId_Functionality": {
+      "v": 1,
+      "t": "이 기체가 속한 기체 유닛의 ID를 반환합니다. 아군 기체에 대해서는 FriendlyInfo.ForceId가 같은 값을 줍니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_GetForceId_Outputs": {
+      "v": 1,
+      "t": "[int] 기체가 속한 기체 유닛의 ID. 없으면 -1.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Maths": {
+      "v": 1,
+      "t": "수학",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Maths_Tip": {
+      "v": 1,
+      "t": "간단한 수학 함수를 봅니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_HoldTime": {
+      "v": 1,
+      "t": "HoldTime: [float] 스포너의 최소 고정 시간(초)",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_IsSpawning": {
+      "v": 1,
+      "t": "IsSpawning: [bool] 스포너가 스폰한 기체를 고정하고 있는 동안 true",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_MaxAllowedActive": {
+      "v": 1,
+      "t": "MaxAllowedActive: [int] 이 스포너의 기체를 동시에 유지하는 최대 수",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_MaxAllowedLifetime": {
+      "v": 1,
+      "t": "MaxAllowedLifetime: [int] 이 스포너가 누적으로 스폰할 수 있는 기체의 최대 수",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_Spawn": {
+      "v": 1,
+      "t": "Spawn(): 스포너의 블루프린트를 스폰합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawnerInfo_SpawnName": {
+      "v": 1,
+      "t": "SpawnName: [string] 스포너가 스폰하는 블루프린트. 'ACB 스폰 블루프린트 이름' 설정에서 가져옴",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawners_Functionality": {
+      "v": 1,
+      "t": "기체의 블루프린트 스포너를 반환합니다. 항목에서 Spawn()을 호출하면 해당 블루프린트를 스폰합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_BlueprintSpawners_Outputs": {
+      "v": 1,
+      "t": "[BlueprintSpawnerInfo[]] 기체의 블루프린트 스포너마다 항목 하나",
+      "s": 0,
+      "d": ""
+    },
+    "Field_DeployAllBalloons_Functionality": {
+      "v": 1,
+      "t": "기체의 모든 풍선을 전개합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IdealFleetPosition_Functionality": {
+      "v": 1,
+      "t": "선박이 기함을 기준으로 자리를 지키는 위치를 가져오거나 설정합니다. 기함에서는 0이 읽히며, 설정해도 아무 일도 일어나지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IdealFleetPosition_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 기함을 기준으로 한 편대 내 선박의 위치",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IdealFleetRotation_Functionality": {
+      "v": 1,
+      "t": "기함을 기준으로 한 편대 내 선박의 회전을 가져오거나 설정합니다. 기함에서는 항등 회전이 읽히며, 설정해도 아무 일도 일어나지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_IdealFleetRotation_Outputs": {
+      "v": 1,
+      "t": "[Quaternion] 기함을 기준으로 한 편대 내 선박의 회전",
+      "s": 0,
+      "d": ""
+    },
+    "Field_SeverAllBalloons_Functionality": {
+      "v": 1,
+      "t": "기체의 모든 풍선을 분리합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Waypoint_Functionality": {
+      "v": 1,
+      "t": "선박이 향하는 곳을 월드 좌표계(동, 위, 북) 기준으로 반환합니다. 기함은 함대의 다음 경유지를 받습니다. 다른 선박은 편대 내 자기 위치를 받습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Field_Waypoint_Outputs": {
+      "v": 1,
+      "t": "[Vector3] 선박이 이동 중인 위치",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

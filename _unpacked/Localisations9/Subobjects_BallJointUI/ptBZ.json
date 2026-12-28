@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "Header_RateController": {
+      "v": 1,
+      "t": "Controlador da velocidade de giro",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RateController_Tip": {
+      "v": 1,
+      "t": "Ajusta a velocidade com que a articulação gira em torno do próprio eixo quando está em um dos modos contínuos",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SwivelController": {
+      "v": 1,
+      "t": "Controlador do ângulo de giro",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SwivelController_Tip": {
+      "v": 1,
+      "t": "O ângulo para o qual a articulação gira em torno do próprio eixo, exatamente como um bloco giratório. Usado apenas nos dois modos 'girar até o ângulo'.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_TiltController": {
+      "v": 1,
+      "t": "Controlador do ângulo de inclinação",
+      "s": 0,
+      "d": ""
+    },
+    "Header_TiltController_Tip": {
+      "v": 1,
+      "t": "O ângulo em que a articulação se inclina em relação ao próprio eixo. Este eixo funciona em todos os modos, então uma articulação girando continuamente ainda pode ser mantida inclinada.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRate": {
+      "v": 1,
+      "t": "<<Velocidade>> em repouso {0}rad/sec, <<velocidade>> atual {1}rad/sec",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRate_Tip": {
+      "v": 1,
+      "t": "Define a velocidade de rotação em radianos por segundo. A velocidade em repouso muda ao mover este controle deslizante e com entradas 'não instantâneas'. A velocidade atual pode ser substituída por entradas 'instantâneas'.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingSwivel": {
+      "v": 1,
+      "t": "<<Giro>> em repouso {0}°, <<giro>> atual {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingSwivel_Tip": {
+      "v": 1,
+      "t": "Define o ângulo de giro em graus. O valor pedido é limitado à faixa de giro definida na primeira aba.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingTilt": {
+      "v": 1,
+      "t": "<<Inclinação>> em repouso {0}°, <<inclinação>> atual {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingTilt_Tip": {
+      "v": 1,
+      "t": "Define o ângulo de inclinação em graus. Uma inclinação positiva pende para a frente da própria articulação. O valor pedido é limitado à faixa de inclinação definida na primeira aba.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_AdvControllerOptions": {
+      "v": 1,
+      "t": "Opções do controlador avançado",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_SpinRateControl": {
+      "v": 1,
+      "t": "Controle da velocidade de giro",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_SwivelControl": {
+      "v": 1,
+      "t": "Controle de giro",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_TiltControl": {
+      "v": 1,
+      "t": "Controle de inclinação",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Interface da articulação esférica",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RollController": {
+      "v": 1,
+      "t": "Controlador do ângulo de rolagem",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RollController_Tip": {
+      "v": 1,
+      "t": "O ângulo até o qual a articulação rola depois de girar e se inclinar. Funciona em todos os modos. As configurações de perna nunca o movem.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRoll": {
+      "v": 1,
+      "t": "<<Rolagem>> em repouso {0}°, <<rolagem>> atual {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRoll_Tip": {
+      "v": 1,
+      "t": "Define o ângulo de rolagem em graus. O valor pedido é limitado à faixa de rolagem definida na primeira aba.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_RollControl": {
+      "v": 1,
+      "t": "Controle de rolagem",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RateController_Tip2": {
+      "v": 1,
+      "t": "A velocidade com que a articulação gira em torno do próprio eixo nos modos contínuos. Com '\"Girar\" na velocidade definida pelo controlador de velocidade' ligado, também é a velocidade com que a articulação gira, inclina e rola até seus ângulos nos modos 'Girar até o ângulo'.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AxisIsTheWalkCycles": {
+      "v": 1,
+      "t": "<!O ciclo de caminhada move este eixo, então este ângulo não é usado.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SwivelIsTheHips": {
+      "v": 1,
+      "t": "<!O ciclo de caminhada move este eixo, então este ângulo não é usado.!> Para afastar mais os pés, use 'Postura aberta' na aba Marcha desta articulação, ou 'Abertura dos pés' na aba Ciclo de caminhada do acionador de marcha.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

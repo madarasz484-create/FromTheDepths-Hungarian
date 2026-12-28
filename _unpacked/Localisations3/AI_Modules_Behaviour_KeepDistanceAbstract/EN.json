@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Attribute_KeepDistance": {
+      "v": 1,
+      "t": "Keep distance",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Attribute_KeepDistance_desc": {
+      "v": 1,
+      "t": "Base behavior for things playing keepaway",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Attribute_CombatDistance": {
+      "v": 2,
+      "t": "Combat distance: {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Attribute_CombatDistance_tip": {
+      "v": 1,
+      "t": "Will try to keep this distance from the target",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Attribute_BlockedSecondsBeforeMoving": {
+      "v": 1,
+      "t": "Move once blocked for {0}s",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Attribute_BlockedSecondsBeforeMoving_tip": {
+      "v": 1,
+      "t": "How long the weapons must be blocked by terrain without a break before the vehicle moves. Too short and it will lurch about every time rough ground blocks a shot.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Attribute_FiringPositionSearchRadius": {
+      "v": 1,
+      "t": "Look for a firing position up to {0}m away",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Attribute_FiringPositionSearchRadius_tip": {
+      "v": 1,
+      "t": "The furthest the vehicle will drive to get a clear shot. It always picks the nearest position that works.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Attribute_HillCoverSearchRadius": {
+      "v": 1,
+      "t": "Look for cover up to {0}m away",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Attribute_HillCoverSearchRadius_tip": {
+      "v": 1,
+      "t": "The furthest the vehicle will drive to take cover. A wider search looks at places further apart.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Attribute_SeekFiringPosition": {
+      "v": 1,
+      "t": "Move to get a shot past terrain",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Attribute_SeekFiringPosition_tip": {
+      "v": 1,
+      "t": "When terrain such as a hill is blocking most of the weapons' shots, drive to the nearest place with a clear line of fire instead of waiting at the combat distance. If the shots are still blocked there, it tries somewhere else.\n\nFor vehicles that fight on land or water. Off by default.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Attribute_SeekHillCover": {
+      "v": 1,
+      "t": "Take cover behind hills",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Attribute_SeekHillCover_tip": {
+      "v": 1,
+      "t": "Parks behind a nearby hill that blocks direct fire from the target, and shoots over it.\n\nNeeds a weapon that can fire over a hill: a guided missile, or a cannon that can lob its shell high enough. With no such weapon, or no hill in reach, it fights as normal. Off by default.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Message_HoldingFiringPosition": {
+      "v": 1,
+      "t": "Holding a firing position with a clear line",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Message_HoldingHillCover": {
+      "v": 1,
+      "t": "In cover behind a hill",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Message_LookingForHillCover": {
+      "v": 1,
+      "t": "Looking for a hill to take cover behind",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Message_MovingToFiringPosition": {
+      "v": 1,
+      "t": "Terrain is blocking our shots. Moving {0}m to a firing position",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Message_MovingToHillCover": {
+      "v": 1,
+      "t": "Moving {0}m to take cover behind a hill",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Message_NoFiringPosition": {
+      "v": 1,
+      "t": "Terrain is blocking our shots and there is nowhere within {0}m with a clear line",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    },
+    "Message_NoHillCover": {
+      "v": 1,
+      "t": "No hill within {0}m that we can take cover behind and fire over",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Behaviour\\BehaviourKeepDistanceAbstract.cs"
+    }
+  },
+  "Language": 1
+}

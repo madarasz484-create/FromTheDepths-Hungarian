@@ -1,0 +1,203 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Submarines, their components, ways to build them and tips.",
+      "s": 300,
+      "d": "Submarines"
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Submarines",
+      "s": 300,
+      "d": "Submarines"
+    },
+    "58c0cff6-7828-457e-8d1c-72a49999ad48_header": {
+      "v": 1,
+      "t": "Basics",
+      "s": 300,
+      "d": "Info 0 (header)"
+    },
+    "58c0cff6-7828-457e-8d1c-72a49999ad48_paragraph": {
+      "v": 1,
+      "t": "Create a hull that is negatively buoyant. (Not made of something like alloy that will float.)",
+      "s": 300,
+      "d": "Info 0 (para)"
+    },
+    "8240b2c4-b9da-42a8-b0e8-eded8978035c_header": {
+      "v": 1,
+      "t": "IMG[manuals/airpumpresponsesub]",
+      "s": 300,
+      "d": "Info 1 (header)"
+    },
+    "8240b2c4-b9da-42a8-b0e8-eded8978035c_paragraph": {
+      "v": 1,
+      "t": "Add an <<air pump>>.  Press Q on the <<air pump>>.  We need it to listen on the <<Hover>> axis.  So tick <<strafe and hover>> in the <<Air Pump Response>> tab and set <<Hover>> to <<Up>> at a value of <<1>>.  We set it to 1 also so that if the AI is off it will float upwards.  (Assuming you are positively buoyant.) To control pitch we will place a hydrofoil facing forwards on the outside of the hull in front of the << centre of mass >> at either side of the vehicle.  This should automatically pick up its pitch listener. For yaw we will place a propeller on its side at a 90 degree angle at the rear at the same level as the <<centre of mass.>>  This should automatically pick up its yaw listener.",
+      "s": 300,
+      "d": "Info 1 (para)"
+    },
+    "ae41ae58-69f6-4fca-af1f-d59c92727791_header": {
+      "v": 1,
+      "t": "AI Behaviours, Adjustments and Manouevres",
+      "s": 300,
+      "d": "Info 2 (header)"
+    },
+    "ae41ae58-69f6-4fca-af1f-d59c92727791_paragraph": {
+      "v": 1,
+      "t": "Behaviours-  Various behaviours can be made to work for a submarine.  For now use <<Naval>> and adjust distances to be longer if you wish.  The broadside in this case is the angle the craft will go to when it is within the broadside range.",
+      "s": 300,
+      "d": "Info 2 (para)"
+    },
+    "ec5f8c96-b350-4306-be92-ab707035a2ad_header": {
+      "v": 1,
+      "t": "IMG[manuals/AIadjustmentssub]",
+      "s": 300,
+      "d": "Info 3 (header)"
+    },
+    "ec5f8c96-b350-4306-be92-ab707035a2ad_paragraph": {
+      "v": 1,
+      "t": "Adjustments-  The AI adjustments tab should be used properly to ensure the submarine wants to stay underwater.  This is important with a submarine, here is an example.  Please note that the altitude above terrain in this case would be above the terrain on the sea floor, so don't set it to 0!  Also remember if the sub goes in to shallow water it will most likely surface because of this value.",
+      "s": 300,
+      "d": "Info 3 (para)"
+    },
+    "0e1a9908-0c0a-412c-903f-978665f2aaed_header": {
+      "v": 1,
+      "t": "IMG[manuals/AImanoeuvresub]",
+      "s": 300,
+      "d": "Info 4 (header)"
+    },
+    "0e1a9908-0c0a-412c-903f-978665f2aaed_paragraph": {
+      "v": 1,
+      "t": "Manoeuvres-  The AI manoeuvre tab.  Again many AIs can be used here but to keep things simple I will show some settings for the <<Ship or tank>> manoeuvre.  There are important extra settings that can help you better control pitch and hover with this AI.  See the tick boxes under <<specific settings>>.",
+      "s": 300,
+      "d": "Info 4 (para)"
+    },
+    "4d7673ee-2a69-4c79-afef-c868f1eef028_header": {
+      "v": 1,
+      "t": "Campaign battle placement",
+      "s": 300,
+      "d": "Info 5 (header)"
+    },
+    "4d7673ee-2a69-4c79-afef-c868f1eef028_paragraph": {
+      "v": 1,
+      "t": "Submarines cannot start below 0 during the battle setup phase when in the campaign. ",
+      "s": 300,
+      "d": "Info 5 (para)"
+    },
+    "575f8677-8e12-4428-a02a-124df5a6474a_header": {
+      "v": 1,
+      "t": "Air pumps",
+      "s": 300,
+      "d": "Info 6 (header)"
+    },
+    "575f8677-8e12-4428-a02a-124df5a6474a_paragraph": {
+      "v": 1,
+      "t": "<<Air pumps>> can be controlled to allow diving and surfacing by use of <<ACBs>> or <<PID>>.  They can also be set to control pitch by accessing the properties (Press Q when looking at the block.)  This would also require a pump at the front of the craft set to pitch up and one at the rear set to pitch down.",
+      "s": 300,
+      "d": "Info 6 (para)"
+    },
+    "668ae02f-3c18-4119-9e6e-4a564f7fca9a_header": {
+      "v": 1,
+      "t": "Automated control blocks",
+      "s": 300,
+      "d": "Info 7 (header)"
+    },
+    "668ae02f-3c18-4119-9e6e-4a564f7fca9a_paragraph": {
+      "v": 1,
+      "t": "<<Automated control blocks>> can control <<air pumps>>, <<hydrofoil>> angle, and any other form of control or propulsion by setting triggers and commands.  A common one for submarines is setting air pump fraction when a depth is not between x and y.  Seabed collision emergency control is also achieved by setting an upwards facing propeller or air pumps to change when the altitude above terrain is lower than a certain value.",
+      "s": 300,
+      "d": "Info 7 (para)"
+    },
+    "8aa75d65-da9f-49fc-9115-da747528b341_header": {
+      "v": 1,
+      "t": "PID",
+      "s": 300,
+      "d": "Info 8 (header)"
+    },
+    "8aa75d65-da9f-49fc-9115-da747528b341_paragraph": {
+      "v": 1,
+      "t": "A <<PID>> can be set to control yaw, pitch, hover, roll, strafe and forwards backwards directions.  By using <<ACB>>, a <<breadboard>> or specific settings within your AI behaviour.  You can manipulate <<propellers>>, <<hydrofoils>>, <<ion engines>>, <<control surfaces>>, <<air and helium pumps>> and <<dediblades>> to manipulate the submarine. PIDs need finely tuned to balance out a vehicle.  Please see the PIDs own page for detailed explanation of their function.",
+      "s": 300,
+      "d": "Info 8 (para)"
+    },
+    "c67dcc04-f8b7-4321-b611-c47d4b7c93a4_header": {
+      "v": 1,
+      "t": "Propellers",
+      "s": 300,
+      "d": "Info 9 (header)"
+    },
+    "c67dcc04-f8b7-4321-b611-c47d4b7c93a4_paragraph": {
+      "v": 1,
+      "t": "<<Propellers>> can manipulate the propulsion direction, altitude, roll and pitch of a submarine by use of manual keys next to a <<vehicle controller>> or via <<ACBs>>, <<breadboard>> or <<AI>>.",
+      "s": 300,
+      "d": "Info 9 (para)"
+    },
+    "5e4cf801-f593-4d19-b9d4-c215ad260d55_header": {
+      "v": 1,
+      "t": "Ion engines",
+      "s": 300,
+      "d": "Info 10 (header)"
+    },
+    "5e4cf801-f593-4d19-b9d4-c215ad260d55_paragraph": {
+      "v": 1,
+      "t": "<<Ion engines>> can manipulate the propulsion direction, altitude, roll and pitch of a submarine by use of manual keys next to a <<vehicle controller>> or via <<ACBs>>, <<breadboard>> or <<AI>>.  <<Ion engines>> provide a low power thrust underwater, in the air and in space but aren't as effective as <<propellers>> underwater.",
+      "s": 300,
+      "d": "Info 10 (para)"
+    },
+    "c2e9eb89-da2a-4703-a8ed-69a2d3530e92_header": {
+      "v": 1,
+      "t": "Hydrofoils",
+      "s": 300,
+      "d": "Info 11 (header)"
+    },
+    "c2e9eb89-da2a-4703-a8ed-69a2d3530e92_paragraph": {
+      "v": 1,
+      "t": "Hydrofoils can manipulate the roll and pitch of a submarine either by use of manual keys next to a <<vehicle controller>> or with use of <<ACBs>> or a <<PID>>.  A positive angle when the hydrofoil is facing forwards will provide pitch up, negative will provide pitch down.",
+      "s": 300,
+      "d": "Info 11 (para)"
+    },
+    "93d8c17a-9472-43d0-84f0-8da0a5befb5b_header": {
+      "v": 1,
+      "t": "Dediblades",
+      "s": 300,
+      "d": "Info 12 (header)"
+    },
+    "93d8c17a-9472-43d0-84f0-8da0a5befb5b_paragraph": {
+      "v": 1,
+      "t": "<<Dediblade spinners>> can manipulate the propulsion, altitude, roll and pitch of a submarine with use of <<ACBs>> or a <<PID>>.",
+      "s": 300,
+      "d": "Info 12 (para)"
+    },
+    "742dda74-95cc-4067-9b9e-e4fe79d4292d_header": {
+      "v": 1,
+      "t": "Detection",
+      "s": 300,
+      "d": "Info 13 (header)"
+    },
+    "742dda74-95cc-4067-9b9e-e4fe79d4292d_paragraph": {
+      "v": 1,
+      "t": "Submarines that are completely underwater can not use radar or other above water detection.  Therefore <<sonar>> is the most common detector used.  You could also have a part that remains above water with which to mount a surface detector or you can launch radar and sonar buoys using missile components.",
+      "s": 300,
+      "d": "Info 13 (para)"
+    },
+    "63872003-d6a3-4e6e-9dcf-68993972c18d_header": {
+      "v": 1,
+      "t": "Stealth",
+      "s": 300,
+      "d": "Info 14 (header)"
+    },
+    "63872003-d6a3-4e6e-9dcf-68993972c18d_paragraph": {
+      "v": 1,
+      "t": "Submarines can be made stealthier by reducing their size, using low heat power generation, using low heat propulsion and armouring with rubber or alloy.  Hard wiring the AI can also avoid wireless snoopers.  Please note without editing the world settings you cannot have a 100% undetectable craft.",
+      "s": 300,
+      "d": "Info 14 (para)"
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Unit types",
+      "s": 300,
+      "d": "Submarines"
+    }
+  },
+  "Language": 1
+}

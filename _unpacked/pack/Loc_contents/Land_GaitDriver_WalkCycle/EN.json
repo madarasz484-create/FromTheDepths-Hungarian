@@ -1,0 +1,377 @@
+{
+  "Items": {
+    "Bar_Position": {
+      "v": 1,
+      "t": "Cycle position {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Bar_Position_Tip": {
+      "v": 1,
+      "t": "Where in the walk cycle the picture is. Moving this stops it playing.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Bar_Speed": {
+      "v": 1,
+      "t": "Playing speed {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Bar_Speed_Tip": {
+      "v": 1,
+      "t": "Cycles a second the picture plays at. This is not the walker's speed.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Bar_Spread": {
+      "v": 1,
+      "t": "Feet apart {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Bar_Spread_Tip": {
+      "v": 1,
+      "t": "How far out from its hip each foot stands, so the legs splay outward. Negative stands the feet in under the walker. Ball joint hips only. Look from behind to see it.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Bar_Stand": {
+      "v": 1,
+      "t": "Stand height {0} of leg length",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Bar_Stand_Tip": {
+      "v": 1,
+      "t": "How tall the legs stand. Lower bends the knees more and leaves more room to step.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Bar_Step": {
+      "v": 1,
+      "t": "Step height {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Bar_Step_Tip": {
+      "v": 1,
+      "t": "How high each foot is lifted as it swings forward.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Bar_Stride": {
+      "v": 1,
+      "t": "Stride {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Bar_Stride_Tip": {
+      "v": 1,
+      "t": "How far each foot travels in one step. Too long and the picture turns red at the ends of the step.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Button_Refit_Tip": {
+      "v": 1,
+      "t": "Shorten the stride until every leg stays inside its joints' angle limits, and reset when the feet grip to suit the step height. Stand height and step height are kept.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "The walk at full stride, as the legs are set up now, for whichever way you choose to drive it. The same legs are drawn on the walker. Red means a joint's angle limit or the leg's reach stops it there.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Display_NoLegs": {
+      "v": 1,
+      "t": "No legs set up on this driver yet. Press 'Set the whole machine up to walk' on the first tab.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Display_NotFollowed": {
+      "v": 1,
+      "t": "{0} legs could not be drawn: no knee or foot was found below the hip.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Display_Rows": {
+      "v": 1,
+      "t": "Rows, top to bottom: {0}. A bar is a foot on the ground.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Display_Trouble": {
+      "v": 1,
+      "t": "<!{0}: {1}.!>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Header_Tune": {
+      "v": 1,
+      "t": "Every leg at once",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Header_Tune_Tip": {
+      "v": 1,
+      "t": "Change a setting on every hip and watch what it does",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Key_Planted": {
+      "v": 1,
+      "t": "Foot down",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Key_Swinging": {
+      "v": 1,
+      "t": "Foot in the air",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Key_Trouble": {
+      "v": 1,
+      "t": "Stopped by a limit",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Tab_WalkCycle": {
+      "v": 1,
+      "t": "Walk cycle",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Tab_WalkCycle_Tip": {
+      "v": 1,
+      "t": "Watch every leg go round its walk cycle",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Toggle_Play": {
+      "v": 1,
+      "t": "Play",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Toggle_Play_Tip": {
+      "v": 1,
+      "t": "Off to stop the picture and move through the cycle by hand.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "View_Front": {
+      "v": 1,
+      "t": "From behind",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "View_Front_Tip": {
+      "v": 1,
+      "t": "The walker's right is to the right. Best for legs out to the sides.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "View_Side": {
+      "v": 1,
+      "t": "From the side",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "View_Side_Tip": {
+      "v": 1,
+      "t": "Forwards is to the right. Best for legs under the body.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "View_Top": {
+      "v": 1,
+      "t": "From above",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "View_Top_Tip": {
+      "v": 1,
+      "t": "Forwards is up. Shows where each foot travels on the ground.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_DiagonalLeft": {
+      "v": 1,
+      "t": "Forward and left",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_DiagonalLeft_Tip": {
+      "v": 1,
+      "t": "Forward and sidestepping left together. Look from above.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_DiagonalRight": {
+      "v": 1,
+      "t": "Forward and right",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_DiagonalRight_Tip": {
+      "v": 1,
+      "t": "Forward and sidestepping right together. Look from above.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_Forward": {
+      "v": 1,
+      "t": "Walking forward",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_Forward_Tip": {
+      "v": 1,
+      "t": "Driven straight ahead at full throttle.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_Reverse": {
+      "v": 1,
+      "t": "Reversing",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_Reverse_Tip": {
+      "v": 1,
+      "t": "Driven straight back. The legs walk the same cycle the other way round.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_StrafeLeft": {
+      "v": 1,
+      "t": "Sidestepping left",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_StrafeLeft_Tip": {
+      "v": 1,
+      "t": "Stepping straight to the left. Look from behind or above.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_StrafeRight": {
+      "v": 1,
+      "t": "Sidestepping right",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_StrafeRight_Tip": {
+      "v": 1,
+      "t": "Stepping straight to the right. Look from behind or above.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_TurnLeft": {
+      "v": 1,
+      "t": "Turning left",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_TurnLeft_Tip": {
+      "v": 1,
+      "t": "Turning left on the spot: one side steps forward and the other back.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_TurnRight": {
+      "v": 1,
+      "t": "Turning right",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Direction_TurnRight_Tip": {
+      "v": 1,
+      "t": "Turning right on the spot: one side steps forward and the other back.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitWalkCycleTab.cs"
+    },
+    "Trouble_Hip": {
+      "v": 1,
+      "t": "the hip is asked for {0}° and allowed {1}° to {2}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\WalkCyclePreview.cs"
+    },
+    "Trouble_HipRoll": {
+      "v": 1,
+      "t": "the hip's roll is asked for {0}° and allowed {1}° to {2}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\WalkCyclePreview.cs"
+    },
+    "Trouble_HipTilt": {
+      "v": 1,
+      "t": "the hip's tilt is asked for {0}° and allowed {1}° to {2}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\WalkCyclePreview.cs"
+    },
+    "Trouble_Knee": {
+      "v": 1,
+      "t": "the knee is asked for {0}° and allowed {1}° to {2}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\WalkCyclePreview.cs"
+    },
+    "Trouble_Missed": {
+      "v": 1,
+      "t": "the foot is left {0}m from where it is sent",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\WalkCyclePreview.cs"
+    },
+    "Trouble_TooFar": {
+      "v": 1,
+      "t": "the foot is sent {0}m from the hip and the leg is {1}m long",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\WalkCyclePreview.cs"
+    },
+    "Trouble_SecondKnee": {
+      "v": 1,
+      "t": "the second knee is asked for {0}° and allowed {1}° to {2}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\WalkCyclePreview.cs"
+    },
+    "Display_PauseLandings": {
+      "v": 1,
+      "t": "Pauses {0} times a cycle, as each foot lands.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\WalkCyclePreview.cs"
+    },
+    "Display_PauseNeedsMoreGrip": {
+      "v": 1,
+      "t": "<!At full throttle this pause needs {0} grip ({1}) and the feet have {2} ({3}), so they will slide. Raise 'Grip on every foot' on the first tab, or slow the cycle.!>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\WalkCyclePreview.cs"
+    },
+    "Display_PauseNeedsMoreThanThereIs": {
+      "v": 1,
+      "t": "<!At full throttle this pause needs a grip of {0}, more than feet can have ({1}), so they will slide. Slow the cycle or lower the pause.!>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\WalkCyclePreview.cs"
+    },
+    "Display_PauseNoLandings": {
+      "v": 1,
+      "t": "<!No pause: no legs are set up on this driver. Press 'Set the whole machine up to walk' on the first tab.!>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\WalkCyclePreview.cs"
+    },
+    "Display_PauseNow": {
+      "v": 1,
+      "t": "Pause in use now: {0}.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\WalkCyclePreview.cs"
+    },
+    "Display_PauseTooClose": {
+      "v": 1,
+      "t": "<!No pause: {0} feet land each cycle, too close together to pause between.!>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\WalkCyclePreview.cs"
+    }
+  },
+  "Language": 1
+}

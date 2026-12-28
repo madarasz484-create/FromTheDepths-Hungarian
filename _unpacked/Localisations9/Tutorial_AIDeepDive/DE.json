@@ -1,0 +1,629 @@
+{
+  "Items": {
+    "Step_AllowActivationOfPathView_Completed": {
+      "v": 1,
+      "t": "Gut gemacht! Durch Drücken von <<{0}>> werden der Mauszeiger und zusätzliche Optionen angezeigt.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_DurationOfThisTutorial": {
+      "v": 1,
+      "t": "Ich habe für die Dauer dieses Tutorials die Kontrolle über die Kamera übernommen.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_UnderstandTheseFundamentalsYoull": {
+      "v": 1,
+      "t": "In diesem Tutorial lernen wir, die KI für ein Jagdflugzeug von Grund auf einzurichten. Wenn du diese Grundlagen verstehst, kannst du damit problemlos jeden beliebigen Fahrzeugtyp automatisieren",
+      "s": 0,
+      "d": ""
+    },
+    "Info_DeepwaterGuardDusterHas": {
+      "v": 1,
+      "t": "Eine Version der \"Duster\" der Deepwater Guard wurde gespawnt. Ich habe ihre KI-Verhalten, KI-Manöver und PID-Steuerung entfernt. Wir werden sie wieder hinzufügen.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiMainframeInterfaceIs": {
+      "v": 1,
+      "t": "Ein einfacher Weg zur Oberfläche des KI-Mainframes führt über die Oberfläche <<KI-Steuerung>>. Wir öffnen sie mit C. Drücke jetzt C.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiMainframeInterfaceIs_Completed": {
+      "v": 1,
+      "t": "KI-Steuerung mit C geöffnet",
+      "s": 0,
+      "d": ""
+    },
+    "Step_InThisInterface": {
+      "v": 1,
+      "t": "In dieser Oberfläche können wir schnell zwischen KI-Verhalten wechseln oder Waffen ein- und ausschalten und Ähnliches. Wir wollen zur Oberfläche des KI-Mainframes wechseln, und dazu klicken wir auf die Schaltfläche <<on Duster for AI(Husk)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_InThisInterface_Completed": {
+      "v": 1,
+      "t": "KI-Hauptoberfläche geöffnet",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OpensUpIsCalledBehaviours": {
+      "v": 1,
+      "t": "Der erste Reiter, der sich öffnet, heißt <<Verhalten>>. Hier fügen wir der KI Verhalten hinzu. Ein Verhalten kann sehr komplex sein, aber im Grunde sagt es dem Manöver nur, wohin es fahren und in welche Richtung es dort zeigen soll. Eine Position und eine Richtung.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OneFreeBehaviourSlot": {
+      "v": 1,
+      "t": "Jeder Mainframe bietet einen freien Verhaltensplatz. Wir können bis zu 3 Verhalten hinzufügen, da zwei Karten <<Verhalten & Zusatzroutinen>> in Kartensteckplätzen am Mainframe stecken.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsAddABehaviour": {
+      "v": 1,
+      "t": "Fügen wir jetzt ein Verhalten hinzu. Klicke auf die Schaltfläche \"Verhalten hinzufügen\"",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsAddABehaviour_Completed": {
+      "v": 1,
+      "t": "Wir sind jetzt im Menü zum Hinzufügen von Verhalten.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AerialBombingBehaviourIn": {
+      "v": 2,
+      "t": "Fügen wir das Verhalten <<Angriffslauf 1.0 (mit Überflug)>> hinzu",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AerialBombingBehaviourIn_Completed": {
+      "v": 2,
+      "t": "Angriffslauf 1.0 (mit Überflug) hinzugefügt",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ALoadOfSettings": {
+      "v": 1,
+      "t": "Du siehst, dass sich der <<Flug-KI-Editor>> mit vielen Einstellungen geöffnet hat, aus denen du wählen kannst.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsSetFlyoverHeight": {
+      "v": 1,
+      "t": "Der Schlüssel zum Erfolg mit der KI ist, sich bei jedem Schritt Zeit für die Einstellungen zu nehmen. Setzen wir die <<Angriffslauf-Flughöhe auf 50m>>. Damit fliegen wir immer mindestens 50m über das Ziel hinweg.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsSetFlyoverHeight_Completed": {
+      "v": 1,
+      "t": "Angriffslauf-Flughöhe eingestellt",
+      "s": 0,
+      "d": ""
+    },
+    "Step_FlyHalfAKilometer": {
+      "v": 1,
+      "t": "Stelle nun <<Startet einen Angriffslauf, wenn ... Entfernung überschritten sind>> auf <<500m>>. Das bedeutet, dass wir abdrehen und einen halben Kilometer wegfliegen, bevor wir für einen weiteren Anflug zurückkehren. So haben wir Zeit, Raketen und Bombe nachzuladen.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_FlyHalfAKilometer_Completed": {
+      "v": 1,
+      "t": "Entfernung für Angriffslauf eingestellt",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn": {
+      "v": 1,
+      "t": "Das reicht fürs Erste. Gehen wir weiter zum Reiter Anpassungen.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn_Completed": {
+      "v": 1,
+      "t": "Reiter Anpassungen geöffnet...",
+      "s": 0,
+      "d": ""
+    },
+    "Info_EnsureASubmarineStaysUnderwater": {
+      "v": 1,
+      "t": "Die Bedeutung des Reiters Anpassungen kann man nicht überschätzen. Hier werden die Wegpunkte aus dem Verhalten angepasst, bevor sie die Manöverphase erreichen. Wenn ein U-Boot unter Wasser bleiben oder ein Flugzeug Land, Wasser und Weltraum meiden soll, musst du das hier einstellen.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_UnderSelectVehicleType": {
+      "v": 1,
+      "t": "Stellen wir zuerst sicher, dass unter <<Fahrzeugtyp auswählen>> <<In der Luft>> eingestellt ist. Bei Flugzeugen ist das extrem wichtig, sonst korrigieren sie ihren Kurs, um Land und Schiffen auszuweichen, statt darüber hinwegzufliegen.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_UnderSelectVehicleType_Completed": {
+      "v": 1,
+      "t": "Lufttyp ausgewählt",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MetersAboveLand": {
+      "v": 1,
+      "t": "Stellen wir nun die Höheneinstellungen ein. Das ist eines der wichtigsten Dinge, die wir tun müssen. Die KI nimmt die Position, die ihr das Verhalten gibt, und passt sie so an, dass sie nicht höher als die maximale Höhe X liegt. Dann passen wir die Position so an, dass sie mindestens Y Meter über Land liegt, und danach so, dass sie mindestens Z Meter über Wasser liegt.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneBelow400M": {
+      "v": 1,
+      "t": "Halten wir das Flugzeug <<unter 400m>>... setze die maximale Höhe auf 400.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneBelow400M_Completed": {
+      "v": 1,
+      "t": "...unter 400m",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly50AboveLand": {
+      "v": 1,
+      "t": "Fliegen wir nicht tiefer als <<50m über Land>>... Setze die Mindesthöhe über Land auf 50",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly50AboveLand_Completed": {
+      "v": 1,
+      "t": "...50m über Land",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly30AboveWater": {
+      "v": 1,
+      "t": "Fliegen wir nicht tiefer als <<30m über Wasser>>... Setze die Mindesthöhe über Wasser auf 30",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsNotFly30AboveWater_Completed": {
+      "v": 1,
+      "t": "...30m über Wasser",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn2": {
+      "v": 1,
+      "t": "Gehen wir jetzt weiter zum Reiter Manöver",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsMoveOn2_Completed": {
+      "v": 1,
+      "t": "...Reiter Manöver",
+      "s": 0,
+      "d": ""
+    },
+    "Info_YawLeft/RightPropulsionAxesOf": {
+      "v": 1,
+      "t": "Im Reiter Manöver wählen wir die Manöverroutine, die das Fahrzeug nutzen soll. Für jeden Fahrzeugtyp gibt es eine Manöverroutine, die am besten passt. Die Manöverroutine nimmt den angepassten Wegpunkt, der vom Verhalten über den Anpasser kommt, und versucht, das Fahrzeug dorthin zu steuern, indem sie die Antriebsachsen vorwärts/rückwärts, seitwärts links/rechts, Schweben hoch/runter, Rollen links/rechts, Nicken hoch/runter und Gieren links/rechts des Fahrzeugs ansteuert. Strahltriebwerke, Steuerflächen, Propeller usw. lassen sich so einstellen, dass sie reagieren, wenn die KI (oder der Spieler) diese Achsen anspricht.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_NoBehaviourRoutine": {
+      "v": 1,
+      "t": "Du kannst beliebig viele Manöver haben. Ein Fahrzeug ohne Manöverroutine bewegt sich überhaupt nicht. Ein Fahrzeug mit Manöverroutine, aber ohne Verhaltensroutine kann manuell herumkommandiert werden, kämpft aber nie selbstständig.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AddAManoeuvreRoutine": {
+      "v": 2,
+      "t": "Wir fügen eine Manöverroutine hinzu. Klicke auf die Schaltfläche <<Manöver hinzufügen>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AddAManoeuvreRoutine_Completed": {
+      "v": 2,
+      "t": "Oberfläche zum Hinzufügen von Manövern geöffnet",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AirplaneMovementRoutineWritten": {
+      "v": 2,
+      "t": "Füge die Manöverroutine <<Flugzeug 1.0>> hinzu. Es gibt auch eine Routine Flugzeug 2.0 von einem anderen Entwickler, aber für dieses Beispiel nutzen wir <<Flugzeug 1.0>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AirplaneMovementRoutineWritten_Completed": {
+      "v": 3,
+      "t": "Manöver Flugzeug 1.0 hinzugefügt",
+      "s": 0,
+      "d": ""
+    },
+    "Info_InAutoMode": {
+      "v": 1,
+      "t": "Das Flugzeug legt jetzt los. Es ist im AUTO-Modus, führt also sein Verhalten aus. Da es aber keine Feinde gibt, wird das Verhalten übergangen und es kreist einfach um seinen letzten Wegpunkt, also seinen Spawnpunkt.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_LotsOfSettings": {
+      "v": 1,
+      "t": "Jetzt sehen wir die Einstellungen der Manöverroutine... wie beim Verhalten gibt es viele Einstellungen, die wir richtig setzen wollen.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ContinueABankingTurn": {
+      "v": 1,
+      "t": "Als wendiges Flugzeug mit Querrudern und Seitenruder wollen wir Rolldrehungen fliegen können, aber nur, wenn wir um einen großen Winkel drehen müssen. Setze <<Rolldrehung über>> auf 30°, damit wir eine Rolldrehung beginnen (oder fortsetzen), sobald wir mehr als 30° vom gewünschten Kurs abweichen.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ContinueABankingTurn_Completed": {
+      "v": 1,
+      "t": "Rolldrehung über 30°...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ClimbABitWhilst": {
+      "v": 1,
+      "t": "Wir wollen bei einer Rolldrehung nicht abstürzen, also begrenze den maximalen Rollwinkel auf 85°. So steigen wir während der Kurve etwas.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ClimbABitWhilst_Completed": {
+      "v": 1,
+      "t": "Nie mehr als 85° rollen...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_KeepingAHeavyVehicle": {
+      "v": 1,
+      "t": "Unser Flugzeug ist wendig und wir wollen sichergehen, dass wir direkt auf unser Ziel zeigen, also deaktiviere die Option <<Bewegungsrichtung statt Bugrichtung nutzen>>. Diese Option kann helfen, ein schweres Fahrzeug ohne natürlichen Auftrieb auf Kurs zu halten, aber nutze sie nur, wenn du sicher bist, dass sie hilft.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_KeepingAHeavyVehicle_Completed": {
+      "v": 1,
+      "t": "Nur die Bugrichtung wird genutzt",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPlaneIsIdling": {
+      "v": 1,
+      "t": "Wenn unser Flugzeug vor oder nach dem Kampf untätig ist, versucht es meist, die zuletzt befohlene Position oder seine Spawnposition zu erreichen. Dabei oder beim Folgen manueller Wegpunkte soll das Flugzeug keine endlosen, sehr engen Spiralen um diese Wegpunkte fliegen. Erhöhe die <<Wanderentfernung>> auf 250m, damit das Flugzeug etwas die Flügel ausbreiten kann.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPlaneIsIdling_Completed": {
+      "v": 1,
+      "t": "Wanderentfernung 250m",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OrderCompleteDistance": {
+      "v": 1,
+      "t": "Die Entfernung für \"Befehl erfüllt\" kann auf 50m gesetzt werden, damit das Flugzeug die angesteuerten Wegpunkte nicht direkt treffen muss. Das ist nicht unbedingt nötig, hilft aber etwas beim Folgen einer langen Kette manueller Wegpunkte.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OrderCompleteDistance_Completed": {
+      "v": 1,
+      "t": "Entfernung für \"Befehl erfüllt\" auf 50m gesetzt",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PidTab": {
+      "v": 1,
+      "t": "Jetzt gehen wir zum Reiter PID. Ich ordne die Oberfläche jetzt ein wenig für dich um.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PidTab_Completed": {
+      "v": 1,
+      "t": "... Reiter PID",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PlaneGoingBerserk": {
+      "v": 1,
+      "t": "Das Flugzeug spielt ziemlich verrückt. Es hat Mühe, sich zu kontrollieren, überkompensiert ständig und schwingt hin und her. Im Reiter PID beheben wir das.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SolutionIs": {
+      "v": 2,
+      "t": "Die Lösung ist, die PID-Steuerung für Rollen, Nicken und Gieren zu aktivieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ProportionalIntegralDerivative": {
+      "v": 1,
+      "t": "PID steht für <<proportional>>, <<integral>> und <<differential>>. Damit kann das Flugzeug nicht nur den aktuellen Fehler, zum Beispiel beim Rollen, ausgleichen, sondern auch den künftigen Fehler (Differentialanteil) und den angesammelten vergangenen Fehler (Integralanteil). Den Integralanteil nutzen wir in diesem Tutorial nicht. Er ist für einen stabilen Flug nie zwingend nötig und macht die Sache oft schlimmer.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneIsJerkingUp": {
+      "v": 1,
+      "t": "Jetzt öffnen wir diese PIDs und bearbeiten sie, um die Stabilität zu erhöhen. Wir beginnen mit dem Nickregler, da das Flugzeug ruckartig auf und ab nickt.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaneIsJerkingUp_Completed": {
+      "v": 1,
+      "t": "Nickregler geöffnet",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ADerivativeTimeOf1": {
+      "v": 1,
+      "t": "PIDs haben standardmäßig eine Verstärkung von 0.1, eine so hohe Integralzeit, dass der Integralanteil praktisch ignoriert wird, und eine Ableitungszeit von 1.5 Sekunden.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_StartingWithDerivative": {
+      "v": 1,
+      "t": "Beginnen wir mit dem Differentialanteil... Er bedeutet, dass wir vorhersagen, wie der Nickwinkel in 1.5 Sekunden sein wird, und dafür korrigieren. Richtig eingestellt verhindert das ein Überschießen. Übertreiben wir es, erreichen wir unser Ziel nicht rechtzeitig.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PitchUp/DownControlAxis": {
+      "v": 1,
+      "t": "Im Diagramm sehen wir, dass die blaue Linie, also die Stellgröße für die Steuerachse Nicken hoch/runter, sehr schnell zwischen Maximum und Minimum springt. Das ist nicht gut. Es macht uns ziemlich instabil, und mit Strahltriebwerken würden wir viel Material verschwenden, weil sie auf voller Leistung laufen. Die blaue Linie zeigt uns also, dass wir ein Problem haben.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PerformABankingTurn": {
+      "v": 1,
+      "t": "Die grüne Linie zeigt den Fehler zwischen dem Nickwinkel, den das Fahrzeug hat, und dem, den es haben will. Die grüne Linie soll immer bei null sein. Springt sie von null weg, verlangt das Flugzeug einen anderen Nickwinkel, um die Höhe zu halten oder eine Rolldrehung zu fliegen. Wir müssen das System so einstellen, dass die grüne Linie so schnell und ruhig wie möglich auf null zurückkehrt.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPitchingMotionVeryQuickly": {
+      "v": 1,
+      "t": "Dieses kleine Flugzeug ist so wendig, dass wir die Nickbewegung sehr schnell beginnen oder stoppen können. Wir müssen also nur für den vorhergesagten Nickwinkel sehr kurz in der Zukunft korrigieren, um ein Überschießen und Schwingen zu vermeiden. Setzen wir die Ableitungszeit auf 0.1 Sekunden.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OurPitchingMotionVeryQuickly_Completed": {
+      "v": 1,
+      "t": "Nick-Ableitungszeit auf 0.1s",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OutputHugelyReducing": {
+      "v": 1,
+      "t": "Jetzt sollte die blaue Linie (die Stellgröße) stark zurückgehen und die grüne Linie viel besser bei null bleiben.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PreviousAccumulatedErrors": {
+      "v": 1,
+      "t": "Den Integralanteil kann man meist ignorieren. Er korrigiert angesammelte frühere Fehler und kann daher helfen, ein unausgewogenes Flugzeug zu stabilisieren, das ständig hoch- oder runterzieht, oder die Schwebehöhe eines Fahrzeugs zu korrigieren, das durch die Schwerkraft absinkt.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GainTermIsAMultiplier": {
+      "v": 1,
+      "t": "Die Verstärkung ist ein Multiplikator für die Stellgröße. Für dieses Fahrzeug passt 0.1, aber bei anderen Fahrzeugen willst du sie vielleicht noch weiter senken",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisPID": {
+      "v": 1,
+      "t": "Schließen wir diese PID-Oberfläche vorerst...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisPID_Completed": {
+      "v": 1,
+      "t": "Nick-PID-Oberfläche geschlossen",
+      "s": 0,
+      "d": ""
+    },
+    "Step_YawPidEditor": {
+      "v": 1,
+      "t": "Öffne jetzt den Gierregler-Editor",
+      "s": 0,
+      "d": ""
+    },
+    "Step_YawPidEditor_Completed": {
+      "v": 1,
+      "t": "Gierregler geöffnet",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TakesAVeryLongTime": {
+      "v": 1,
+      "t": "Auch hier ist die Ableitungszeit zu hoch. Will die KI eine deutliche Gierbewegung ausführen, dämpft eine große Ableitungszeit die Reaktion und verlängert die Wendezeit. Eine zu hohe Ableitungszeit kann ein Fahrzeug ruinieren. Wir erkennen das daran, dass bei jeder Wende des Flugzeugs die grüne Linie, also der Gierfehler, hochspringt und sehr lange braucht, um auf null zurückzukehren. Währenddessen sehen wir die Stellgröße, die blaue Linie, stark nach oben und unten ausschlagen.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GoalOfAPid": {
+      "v": 1,
+      "t": "Wir wollen sehen, dass die grüne Linie springt, wenn die KI einen neuen Gierwinkel anfordert, und dann die Stellgröße (blau) springt, um diesen Fehler zu korrigieren. Die grüne Linie soll schnell auf null gehen, vielleicht leicht überschießen, dann auf null zurückkehren und dort bleiben. Das ist das Ziel eines PID.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_On0Seconds": {
+      "v": 1,
+      "t": "Probieren wir 0 Sekunden, nur um zu sehen, was passiert.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_On0Seconds_Completed": {
+      "v": 1,
+      "t": "Gier-Ableitungszeit auf 0",
+      "s": 0,
+      "d": ""
+    },
+    "Info_BasicallyDisabledAll": {
+      "v": 1,
+      "t": "Bei null Sekunden wird der Differentialanteil ignoriert und wir sehen Schwingungen in der grünen Linie (dem Gierfehler). Diese Schwingungen verschwinden nie, da wir im Grunde alle nützlichen Funktionen des PID deaktiviert haben... also probieren wir einen anderen Wert.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsTry03": {
+      "v": 1,
+      "t": "Probieren wir 0.3 Sekunden",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LetsTry03_Completed": {
+      "v": 1,
+      "t": "Gier-Ableitungszeit auf 0.3",
+      "s": 0,
+      "d": ""
+    },
+    "Info_QuicklyBroughtUnderControl": {
+      "v": 1,
+      "t": "Bei 0.3 Sekunden ist die Schwingung recht schnell unter Kontrolle. Damit sind wir zufrieden. Beobachte eine Weile die Diagramme, während das Flugzeug wendet, um sicher zu sein, dass du sie zu deuten weißt...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisYawPID": {
+      "v": 1,
+      "t": "Wenn du bereit bist, schließen wir diese Gier-PID-Oberfläche...",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseThisYawPID_Completed": {
+      "v": 1,
+      "t": "Gier-PID-Oberfläche geschlossen",
+      "s": 0,
+      "d": ""
+    },
+    "Step_RollPidEditor": {
+      "v": 1,
+      "t": "Öffne jetzt den Rollregler-Editor",
+      "s": 0,
+      "d": ""
+    },
+    "Step_RollPidEditor_Completed": {
+      "v": 1,
+      "t": "Rollregler geöffnet",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ActualRollOfOurAircraft": {
+      "v": 1,
+      "t": "Der Roll-PID wird anders genutzt. Wir sehen jetzt eine rote Linie für den Rollwinkel, den die KI erreichen will. Die grüne Linie ist jetzt der tatsächliche Rollwinkel unseres Flugzeugs. Ziel ist, dass die grüne Linie der roten folgt. Mit einer Ableitungszeit von 1 Sekunde sehen wir, dass die grüne Linie der roten nicht gut folgt und die Stellgröße (blau) völlig durcheinander ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_DerivativeTime": {
+      "v": 1,
+      "t": "Setze die Ableitungszeit auf 0.1 Sekunden",
+      "s": 0,
+      "d": ""
+    },
+    "Step_DerivativeTime_Completed": {
+      "v": 1,
+      "t": "Roll-Ableitungszeit auf 0.1s",
+      "s": 0,
+      "d": ""
+    },
+    "Info_LetsMoveOn3": {
+      "v": 1,
+      "t": "Die grüne Linie folgt der roten Vorgabe viel genauer, und die Stellgröße (blau) ist gut unter Kontrolle. Machen wir weiter.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseDownAll": {
+      "v": 1,
+      "t": "Schließe jetzt alle Oberflächen ",
+      "s": 0,
+      "d": ""
+    },
+    "Step_CloseDownAll_Completed": {
+      "v": 1,
+      "t": "Oberflächen geschlossen",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ActivatePathView": {
+      "v": 1,
+      "t": "Um besser zu verstehen, was unsere KI tut, können wir die Pfadansicht aktivieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AllowActivationOfPathView": {
+      "v": 1,
+      "t": "Um den Mauszeiger anzuzeigen und die <<Pfadansicht>> aktivieren zu können, drücke <<{0}>>. ",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ActivatePathView": {
+      "v": 1,
+      "t": "Aktiviere jetzt die Pfadansicht",
+      "s": 0,
+      "d": ""
+    },
+    "Step_ActivatePathView_Completed": {
+      "v": 1,
+      "t": "Pfadansicht aktiviert",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PathViewActive": {
+      "v": 1,
+      "t": "Mit aktiver Pfadansicht sehen wir in Lila den Wegpunkt, den das Flugzeug ansteuert, und in Grün den genauen Punkt, den Verhalten und Anpasser dem Manöver als Ziel vorgegeben haben",
+      "s": 0,
+      "d": ""
+    },
+    "Info_WatchOurPlaneInAction": {
+      "v": 1,
+      "t": "Jetzt spawnen wir einen Feind und sehen unserem Flugzeug in Aktion zu. Seine Raketen feuern auf kurze Entfernung. Seine Erfassung ist nach vorne ausgerichtet, damit es seine Raketen besser ins Ziel bringt. Außerdem hat es eine Bombe, die es in Reichweite hoch und über das Ziel wirft. Es kann ein paar Anflüge dauern, bis es einen Volltreffer landet, aber das Flugzeug sollte stabil fliegen.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_APlanePerfectlyControls": {
+      "v": 1,
+      "t": "Beachte, dass ein Flugzeug, das sich perfekt im Griff hat, ein recht leichtes Ziel ist... deshalb machen wir dich unverwundbar!",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_Kill": {
+      "v": 1,
+      "t": "Zerstöre die <<Vanguard>>",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_Kill_Completed": {
+      "v": 1,
+      "t": "Vanguard zerstört",
+      "s": 0,
+      "d": ""
+    },
+    "Info_EndOfTutorial": {
+      "v": 2,
+      "t": "Wir sind jetzt am Ende des Tutorials angekommen. Ich hoffe, du hast gelernt, wie Verhalten, Anpasser und Manöver der KI zusammenwirken, und dass PID-Regler deine Fahrzeuge stabilisieren können.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ManoeuvreRoutine": {
+      "v": 1,
+      "t": "Ich empfehle dir, jede Manöverroutine einstellen zu lernen, damit du die beste für dein Fahrzeug wählen kannst. Lerne dann, was jede Verhaltensroutine tut und wie man sie einstellt.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ThisIsAllTooComplex": {
+      "v": 1,
+      "t": "Wenn dir das alles zu kompliziert ist, kannst du jederzeit auf die einfachen Plug-and-Play-KI-Karten zurückgreifen, die jedes Fahrzeug recht leicht in Gang bringen.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_TheseWorkInBuildMode": {
+      "v": 1,
+      "t": "Beachte auch, dass du die Einstellungen des KI-Mainframes eines Fahrzeugs mit guter KI kopieren und in dein eigenes Fahrzeug einfügen kannst. STRG+C und STRG+V sind die Tasten zum Kopieren und Einfügen, und sie funktionieren im Baumodus.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ThisTutorialIsComplete": {
+      "v": 1,
+      "t": "Gut gemacht, dieses Tutorial ist abgeschlossen",
+      "s": 0,
+      "d": ""
+    },
+    "Info_AntiSurfacePlaneAlwaysHoldsBearing": {
+      "v": 1,
+      "t": "Wir sind ein Flugzeug gegen Überwasserziele mit Raketen und einer großen Bombe, also wollen wir direkt auf unser Ziel zeigen. Bis es in Schräglage gehen muss, giert dieses Manöver immer so, dass es die Peilung zum Ziel hält, daher gibt es dafür nichts einzustellen.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

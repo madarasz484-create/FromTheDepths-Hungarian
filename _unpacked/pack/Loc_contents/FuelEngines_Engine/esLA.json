@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Warning_CylinderHasProblem": {
+      "v": 1,
+      "t": "Un cilindro tiene un problema",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Priority": {
+      "v": 2,
+      "t": "Prioridad de potencia {0}",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Motor de combustible y generador",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 3,
+      "t": "El bloque maestro de los motores de combustible. También genera energía que se almacena en baterías.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RpmLimit": {
+      "v": 1,
+      "t": "Límite de RPM: <<{0}%>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Fuel/Second": {
+      "v": 2,
+      "t": "Materiales/segundo: {0}/{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AverageCylinderTemp": {
+      "v": 1,
+      "t": "Temp. media de cilindros: {0}{1}C",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CurrentPower": {
+      "v": 1,
+      "t": "Potencia actual: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Power/Fuel": {
+      "v": 2,
+      "t": "Potencia/material: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StablePower": {
+      "v": 1,
+      "t": "Potencia estable: <<{0}>> (<<{1}{2}C>> temp. media)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_StablePower2": {
+      "v": 1,
+      "t": "Potencia estable: <#{0}#> (<#{1}{2}C#> temp. media)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Radiators": {
+      "v": 1,
+      "t": "Radiadores: <<{0}m²>> (<<-{1}{2}C/s>> por cilindro)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Overheated": {
+      "v": 1,
+      "t": " (<!¡{0} sobrecalentados!>)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Cylinders": {
+      "v": 1,
+      "t": "Cilindros: <<{0}>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Injectors": {
+      "v": 1,
+      "t": "Inyectores: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Supercharger": {
+      "v": 2,
+      "t": "<<{0}>> compresores volumétricos",
+      "s": 0,
+      "d": ""
+    },
+    "String_Turbo": {
+      "v": 2,
+      "t": "<<{0}>> turbos",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Carbs": {
+      "v": 1,
+      "t": "Carburadores: <<{0}>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Priority2": {
+      "v": 2,
+      "t": "Prioridad de consumo de potencia {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Priority2_tip": {
+      "v": 1,
+      "t": "Las solicitudes de los consumidores con mayor prioridad se satisfacen antes que las de menor prioridad. Las solicitudes con la misma prioridad se reparten la potencia proporcionalmente.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Priority_tip": {
+      "v": 3,
+      "t": "Los generadores de potencia con mayor prioridad se usan primero. Los motores de combustible toman una prioridad de -1 a 1, y los motores de combustible con la misma prioridad comparten unas RPM, cada uno limitado a sus propias RPM máximas. Los demás generadores de potencia (-50 a 50) con la misma prioridad se reparten la carga en proporción a su potencia máxima.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

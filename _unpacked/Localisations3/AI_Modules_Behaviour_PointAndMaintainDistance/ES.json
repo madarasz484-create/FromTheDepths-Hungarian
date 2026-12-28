@@ -1,0 +1,137 @@
+{
+  "Items": {
+    "Attribute_PointAt": {
+      "v": 1,
+      "t": "Apuntar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PointAt_desc": {
+      "v": 1,
+      "t": "Apunta al enemigo y mantiene la distancia",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch": {
+      "v": 2,
+      "t": "Cabeceo máx. hacia el objetivo: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxPitch_tip": {
+      "v": 1,
+      "t": "Ángulo mínimo/máximo de cabeceo del vehículo para apuntar al objetivo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisablePitchAboveAzimuth": {
+      "v": 2,
+      "t": "Deshabilitar cabeceo con acimut al objetivo mayor de: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisablePitchAboveAzimuth_tip": {
+      "v": 1,
+      "t": "Cuando el acimut al objetivo supera este ángulo, mantiene el cabeceo en 0 para que los giros sean más rápidos y estables.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeftEvasionTime": {
+      "v": 2,
+      "t": "Tiempo de evasión a la izquierda: {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeftEvasionTime_tip": {
+      "v": 1,
+      "t": "Tiempo moviéndose a la izquierda antes de cambiar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RightEvasionTime": {
+      "v": 2,
+      "t": "Tiempo de evasión a la derecha: {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RightEvasionTime_tip": {
+      "v": 1,
+      "t": "Tiempo moviéndose a la derecha antes de cambiar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisableEvasionAboveAzimuth": {
+      "v": 2,
+      "t": "Deshabilitar evasión con acimut al objetivo mayor de: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisableEvasionAboveAzimuth_tip": {
+      "v": 1,
+      "t": "Cuando el acimut al objetivo supera este ángulo, detiene la evasión para que girar sea más fácil y las armas puedan seguir al objetivo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NeverRetreat": {
+      "v": 1,
+      "t": "No retirarse si está demasiado cerca",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NeverRetreat_tip": {
+      "v": 1,
+      "t": "Si estamos demasiado cerca, simplemente mantendremos la distancia actual en lugar de intentar dar marcha atrás o retirarnos a un punto más lejano. Es útil si el vehículo no maniobra bien marcha atrás o no apunta bien al objetivo mientras se mueve hacia un punto lejano.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PointAtAndMaintain": {
+      "v": 1,
+      "t": "Apuntar y mantener distancia",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Happy": {
+      "v": 1,
+      "t": "Dispuesto a dar marcha atrás (si procede)",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ExposeOurRear": {
+      "v": 1,
+      "t": "{0} está inactivo pero no tenemos <<marcha atrás>>. Expondremos la popa al enemigo.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_StrafingIsRequiredUse": {
+      "v": 1,
+      "t": "Se necesita <<movimiento lateral>> para usar la función de evasión.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_WhilstMaintainingDistance": {
+      "v": 1,
+      "t": "Se necesita <<girar sobre sí mismo>> para apuntar mientras se mantiene la distancia. La proa se desviará.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoldAConstantPosition": {
+      "v": 1,
+      "t": "Se necesita <<inmóvil sin estrellarse>> para mantener una posición (y dirección) constante",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AzimuthBeforeReverse": {
+      "v": 1,
+      "t": "cono de visión para considerar la marcha atrás {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AzimuthBeforeReverse_tip": {
+      "v": 1,
+      "t": "Si el objetivo sale de este cono de visión, giraremos para retirarnos.  Ajústalo a 180 para moverse solo marcha atrás.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

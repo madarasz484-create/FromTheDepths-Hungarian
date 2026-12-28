@@ -1,0 +1,185 @@
+{
+  "Items": {
+    "Attribute_ClosingSpeed": {
+      "v": 1,
+      "t": "Backa undan från allt som närmar sig med {0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClosingSpeed_tip": {
+      "v": 1,
+      "t": "Hur fort fienden måste röra sig mot gångfordonet innan det backar undan. Bara fiendens egen hastighet räknas, inte gångfordonets.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GiveGround": {
+      "v": 1,
+      "t": "Ge vika {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GiveGround_tip": {
+      "v": 1,
+      "t": "När gångfordonet ska gå bakåt för att hålla avståndet. Det backar utan att vända, så att pansar och kanoner förblir riktade mot fienden.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitReach": {
+      "v": 1,
+      "t": "Gå runt fienden med {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitReach_tip": {
+      "v": 1,
+      "t": "Hur långt åt sidan gångfordonet siktar medan det strider, så att det fortsätter cirkla runt fienden med fronten mot den. Större värden cirklar snabbare och är svårare att träffa. 0 håller positionen i stället.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitSide": {
+      "v": 1,
+      "t": "Gå runt åt {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OrbitSide_tip": {
+      "v": 1,
+      "t": "Åt vilket håll fienden ska cirklas. ’Båda’ byter riktning efter en timer, vilket gör gångfordonet svårare att ta framförhållning på.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantMargin": {
+      "v": 1,
+      "t": "Lämna positionen vid {0} utöver det",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantMargin_tip": {
+      "v": 1,
+      "t": "När gångfordonet har stannat: hur mycket mer ur position det får komma (i meter avstånd och grader riktning) innan det rör sig igen. Marginalen hindrar det från att växla fram och tillbaka mellan att stå och gå.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantToShoot": {
+      "v": 1,
+      "t": "Stanna för att skjuta",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantToShoot_tip": {
+      "v": 2,
+      "t": "Stå still när gångfordonet är inom räckvidd och vänt mot fienden, så att det skjuter stadigare. Det rör sig igen när det har kommit klart ur position.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinAzimuth": {
+      "v": 1,
+      "t": "Stanna inom {0}° från riktningen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinAzimuth_tip": {
+      "v": 1,
+      "t": "Hur nära att vara vänt mot fienden gångfordonet måste vara innan det stannar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinRange": {
+      "v": 1,
+      "t": "Stanna inom {0}m från avståndet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PlantWithinRange_tip": {
+      "v": 1,
+      "t": "Hur nära stridsavståndet gångfordonet måste vara innan det stannar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Skirmish": {
+      "v": 1,
+      "t": "Skärmytsling",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Skirmish_desc": {
+      "v": 1,
+      "t": "För gångfordon. Håller fronten mot fienden, rör sig i sidled runt den och står still för att skjuta.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopsBackingOffAt": {
+      "v": 1,
+      "t": "Sluta backa undan under {0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopsBackingOffAt_tip": {
+      "v": 1,
+      "t": "Närmandehastigheten vid vilken gångfordonet slutar backa undan. Håll den under hastigheten för att backa undan, så att gångfordonet inte hela tiden startar och stannar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SwitchSidesEvery": {
+      "v": 1,
+      "t": "Byt sida var {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SwitchSidesEvery_tip": {
+      "v": 1,
+      "t": "Hur länge det cirklar åt ett håll innan det byter, när inställningen är ’båda’. Korta tider är mindre förutsägbara men slösar mer tid på riktningsbyten.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsReverse": {
+      "v": 1,
+      "t": "Att ge vika innebär att gå bakåt, vilket kräver <<backning>>. Gångfordonsrörelsens inställning ’undvik backning’ hindrar inte detta.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsStrafe": {
+      "v": 1,
+      "t": "Detta beteende cirklar runt fienden utan att vända, så det kräver <<förflyttning i sidled>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeedsToSitStill": {
+      "v": 1,
+      "t": "’Stanna för att skjuta’ stoppar gångfordonet helt, så det måste kunna <<stå still utan att störta>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Left": {
+      "v": 1,
+      "t": "vänster",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Planted": {
+      "v": 1,
+      "t": "Står still och skjuter",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Right": {
+      "v": 1,
+      "t": "höger",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WorkingRound": {
+      "v": 1,
+      "t": "Går runt åt {0} på {1}m",
+      "s": 0,
+      "d": ""
+    },
+    "String_Skirmish": {
+      "v": 1,
+      "t": "Skärmytsling",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

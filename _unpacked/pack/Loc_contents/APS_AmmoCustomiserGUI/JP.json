@@ -1,0 +1,1511 @@
+{
+  "Items": {
+    "AreaTitle_ShellStatistics": {
+      "v": 2,
+      "t": "砲弾情報",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FirePowerPerIntake_Tip": {
+      "v": 1,
+      "t": "フル稼働の弾薬供給機1つごとに、これだけの火力が追加されます。(1火力=毎秒小型ミサイル弾頭1発分のダメージ)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_Tip": {
+      "v": 2,
+      "t": "砲弾の飛翔速度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity": {
+      "v": 2,
+      "t": "想定弾速",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailDraw_Tip": {
+      "v": 1,
+      "t": "使用電磁力は、レールガンを用いた際に充電されて使用される電力です。（チャージ量や弾頭などの様々な要因により使用される電磁力が変化する場合があります）",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailDraw": {
+      "v": 1,
+      "t": "使用電磁力 [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ShellDiameter_Tip": {
+      "v": 1,
+      "t": "砲弾の直径は統計情報に影響します。 このスライダーを使用して、考えられるすべての口径の砲弾情報を表示します。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ShellDiameter": {
+      "v": 1,
+      "t": "砲弾口径 [mm]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellPower_Tip": {
+      "v": 1,
+      "t": "砲弾は、ほぼこの数の小型ミサイル弾頭のダメージに相当します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellInaccuracy_Tip": {
+      "v": 3,
+      "t": "砲弾の基本精度をこの値で変更します。\n正確な表示のために砲身の長さは含まれていません。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost_Tip": {
+      "v": 2,
+      "t": "この口径で消費するマテリアル",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_lengthForFullBurn_Tip": {
+      "v": 1,
+      "t": "砲身をこの長さにすることですべての装薬が燃焼し、弾頭が最大の発射初速に到達するようになります。 方程式は6 * 装薬の長さ ^ 0.75です。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthFor0.3_Tip": {
+      "v": 3,
+      "t": "砲弾の精度補正値が適用される前の値です。\n誤差は0.3×(弾頭の長さ／砲身の長さ)^0.4です。",
+      "s": 0,
+      "d": ""
+    },
+    "Box_SelectOrMove": {
+      "v": 1,
+      "t": "情報を表示するには、部品を選択するか、部品の上にマウスを移動します。",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Invalid": {
+      "v": 2,
+      "t": "砲弾の設計が無効です。 弾頭パーツは前面(下)に、装薬パーツを背面(上)に配置する必要があり、装薬パーツ以外のコンポーネントが少なくとも1つある必要があります。",
+      "s": 0,
+      "d": ""
+    },
+    "Label_InvalidDesign": {
+      "v": 1,
+      "t": "無効なデザイン",
+      "s": 0,
+      "d": ""
+    },
+    "DisplayAttribute_Health_Desc": {
+      "v": 2,
+      "t": "弾頭の耐久値、これは弾頭の体積とモジュールによって変化します。",
+      "s": 0,
+      "d": ""
+    },
+    "DisplayAttribute_Health": {
+      "v": 4,
+      "t": "砲弾耐久値（{0}AC）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange_Tip": {
+      "v": 1,
+      "t": "敵弾警戒装置がこの弾頭を検出する距離。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange": {
+      "v": 2,
+      "t": "被検知距離",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength": {
+      "v": 3,
+      "t": "{0}（レーザーの強度は{1}％に減少）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction_Tip": {
+      "v": 1,
+      "t": "シールド強度に対して乗法的に積み重なるEMPデバフ。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EMPStrength_Tip": {
+      "v": 1,
+      "t": "EMP（電流ダメージ）の強さ。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATFragCount": {
+      "v": 1,
+      "t": "複合HEATの破片数 {0}（{1} ダメージ / {2} AP）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATPenMetric": {
+      "v": 2,
+      "t": "2次HEATの侵徹力",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATFragCount": {
+      "v": 2,
+      "t": "{0}（{1} ダメージ / {2} AP）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATPenMetric": {
+      "v": 2,
+      "t": "HEATの侵徹力",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle_Tip": {
+      "v": 1,
+      "t": "破片が広がる角度。 弾頭内のすべてのパーツの平均です。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragDamage_Tip": {
+      "v": 1,
+      "t": "破片のダメージ。 破片の飛散角度が大きいほどダメージが大きくなります。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragCount_Tip": {
+      "v": 1,
+      "t": "起爆した際に生成される破片の数",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump_Tip": {
+      "v": 1,
+      "t": "HESH爆発によって発生する衝撃ダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHSpall_Tip": {
+      "v": 5,
+      "t": "生成された破片の合計ダメージは、この値を、通過した装甲ブロックの合計を平方根で割ったものです。\n生成される破片のAPは、HESH衝撃波が通過したブロックのAC値の厚さ加重平均に等しく、剥落が発生した層は3m分として計算されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakRadius_Tip": {
+      "v": 1,
+      "t": "弾頭が起爆したときに発生するFlakの爆発半径",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakDamage_Tip": {
+      "v": 1,
+      "t": "弾頭が起爆したときに生成されるFlakの爆発ダメージ。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHERadius_Tip": {
+      "v": 1,
+      "t": "弾頭が起爆したときに発生するHEの爆発半径",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHEDamage_Tip": {
+      "v": 1,
+      "t": "弾頭が起爆したときに発生するHEの爆発ダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_Tip": {
+      "v": 2,
+      "t": "衝撃ダメージは、複合装甲ボーナスと着弾角度を無視します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP": {
+      "v": 2,
+      "t": "衝撃の貫通力（AP）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_Tip": {
+      "v": 2,
+      "t": "与える衝撃ダメージ。弾頭の速度に正比例します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump": {
+      "v": 2,
+      "t": "想定衝撃ダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_Tip": {
+      "v": 2,
+      "t": "装甲貫通値。砲弾の速度に正比例します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP": {
+      "v": 2,
+      "t": "想定貫通力 (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_Tip": {
+      "v": 2,
+      "t": "与えるキネティックダメージ。砲弾の速度に正比例します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic": {
+      "v": 2,
+      "t": "想定キネティックダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedRecoil_Tip": {
+      "v": 1,
+      "t": "反動は、特定の砲身タイプによって変更され、レールガンによって増加します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CoolDown_Tip": {
+      "v": 1,
+      "t": "装薬の量が増えると冷却時間が長くなります。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime_Tip": {
+      "v": 1,
+      "t": "砲弾がオートローダーから発砲装置に、弾薬供給機からオートローダー／クリップに移動するのにかかる時間",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimeAndRange_Tip": {
+      "v": 1,
+      "t": "地上において弾速が保証される時間。これ以降は急激に減速します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize_Tip": {
+      "v": 1,
+      "t": "この砲弾口径でこの砲弾を格納するのに必要な弾薬クリップの長さ。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction": {
+      "v": 1,
+      "t": "シールド強度が{0}％に低下",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Detectability": {
+      "v": 1,
+      "t": "検出率 {0}（敵の警告システム用）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EMPStrength": {
+      "v": 2,
+      "t": "EMP強度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle": {
+      "v": 2,
+      "t": "破片散布角",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragDamage": {
+      "v": 3,
+      "t": "破片ダメージ({0} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragCount": {
+      "v": 2,
+      "t": "破片数",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump": {
+      "v": 1,
+      "t": "HESH衝撃ダメージ {0} ({1} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHSpall": {
+      "v": 2,
+      "t": "HESH破片の基本ダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakRadius": {
+      "v": 4,
+      "t": "対弾爆発半径",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakDamage": {
+      "v": 4,
+      "t": "対弾ダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHERadius": {
+      "v": 3,
+      "t": "想定爆発半径",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHEDamage": {
+      "v": 3,
+      "t": "想定HEダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedRecoil": {
+      "v": 2,
+      "t": "想定反動",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailDraw": {
+      "v": 2,
+      "t": "最大使用電磁力",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CoolDown": {
+      "v": 2,
+      "t": "砲身冷却時間",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime": {
+      "v": 2,
+      "t": "{0}秒(供給機当り{1}RPM)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost": {
+      "v": 3,
+      "t": "{0}（供給機当り{1}/秒）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimeAndRange": {
+      "v": 1,
+      "t": "有効時間 {0}s 有効射程 {1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize": {
+      "v": 1,
+      "t": "砲弾長 {1} mm （装薬なし {2} mm）格納できる弾薬クリップ {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthForFullBurn": {
+      "v": 2,
+      "t": "装薬の完全燃焼に必要な砲身長",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthFor0.3": {
+      "v": 2,
+      "t": "基本誤差が0.3°になる砲身長",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellInaccuracy": {
+      "v": 2,
+      "t": "砲弾の誤差補正",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellPower": {
+      "v": 2,
+      "t": "砲弾火力",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FirepowerPerIntake": {
+      "v": 2,
+      "t": "供給機あたりの火力",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength_Tip": {
+      "v": 2,
+      "t": "レーザーに影響を与えるスモークとシールドの強度は、強度の減少が計算される前に合計されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SecPenFactor": {
+      "v": 2,
+      "t": "2次HEATの侵徹設定 : {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PenFactor": {
+      "v": 1,
+      "t": "侵徹設定 [-]",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactor_Desc": {
+      "v": 1,
+      "t": "破片の数と浸透深度のバランスを変更します。 この値を高く設定すると、貫通力が大きくなりが、破片の生成量は少なくなります。 低く設定すると、貫通深度は低くなりますが、破片の生成量は多くなります。 実際の例は、低く設定し1メートル装甲を貫通後、大量の破片を放出するか、高く設定し4メートルの金属装甲貫通後に少量の破片を放出するようにできます",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PropellantAmount_Tip": {
+      "v": 1,
+      "t": "装薬の量を減らすことが出来ます。減らした場合弾速が遅くなる代わりに砲弾の長さが短くなります",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PropellantAmount": {
+      "v": 2,
+      "t": "装薬の量 : {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SpecialFactor_Tip": {
+      "v": 3,
+      "t": "HE弾頭が特殊なパーツ（HEAT系列、またはHESH弾頭）の後ろにある場合、その爆発力はそのパーツの効果に使用されます。 その割合をこれで減らすことができます",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SpecialFactor": {
+      "v": 2,
+      "t": "HE特殊効果使用割合 : {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Label_Color": {
+      "v": 1,
+      "t": "色",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Color_Tip": {
+      "v": 1,
+      "t": "曳光弾の色。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Color": {
+      "v": 1,
+      "t": "色の設定 [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_AngleTolerance_Tip": {
+      "v": 1,
+      "t": "砲弾の慣性信管が作動せずに跳弾することができる角度。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_AngleTolerance": {
+      "v": 2,
+      "t": "許容角度設定 : {0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FirstSurface_Tip": {
+      "v": 2,
+      "t": "砲弾は最初の表面に衝突した後、この秒数で起爆します。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FirstSurface": {
+      "v": 2,
+      "t": "起爆遅延設定 : {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_DepthDistance_Tip": {
+      "v": 1,
+      "t": "砲弾が貫通した際に起爆する深さ。もし砲弾が到達する前に運動エネルギーを使い果たすと、砲弾は自動的に爆発します。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_DepthDistance": {
+      "v": 2,
+      "t": "深度信管設定 : {0} [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ProxFuseDistance_Tip": {
+      "v": 1,
+      "t": "近接ヒューズは正面で直接検知するため、かなり信頼性が低くなります。 数値を高く設定すると、外れる可能性がはるかに高くなります。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ProxFuseDistance": {
+      "v": 1,
+      "t": "近接信管設定 [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_2_Tip": {
+      "v": 1,
+      "t": "破片円錐を上下に放出する角度の設定です。 上下に破裂させるのに便利です。マイナス方向は下向きです。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_2": {
+      "v": 1,
+      "t": "上下放出角度設定 [deg]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_2_Tip": {
+      "v": 1,
+      "t": "破片分散の半円錐角。 180は破片を完全な球体状に飛散させます。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_2": {
+      "v": 1,
+      "t": "破片分散設定 [deg]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_Tip": {
+      "v": 1,
+      "t": "破片円錐を上下に放出する角度の設定です。 上下に破裂させるのに便利です。マイナス方向は下向きです。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset": {
+      "v": 2,
+      "t": "上下放出角度設定 : {0} [deg]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_Tip": {
+      "v": 1,
+      "t": "破片分散の半円錐角。 180は破片を完全な球体状に飛散させます。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle": {
+      "v": 2,
+      "t": "破片分散設定 : {0} [deg]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeBelow_Tip": {
+      "v": 1,
+      "t": "砲弾はこの高度以下で自動的に爆発します。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeBelow": {
+      "v": 2,
+      "t": "起爆高度下限設定 : {0} [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeAbove_Tip": {
+      "v": 1,
+      "t": "砲弾はこの高度を超えると自動的に爆発します。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeAbove": {
+      "v": 2,
+      "t": "起爆高度上限設定 : {0}  [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_TimedFuse_Tip": {
+      "v": 1,
+      "t": "砲弾は発砲後、この秒数で自動的に起爆します。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_TimedFuse": {
+      "v": 2,
+      "t": "起爆時間設定 : {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "AreaTitle_CustomisePart": {
+      "v": 1,
+      "t": "あなたのカスタマイズ <b>{0}</b>",
+      "s": 0,
+      "d": ""
+    },
+    "Box_HealthModifier": {
+      "v": 1,
+      "t": "耐久値補正{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_InaccuracyModifier": {
+      "v": 1,
+      "t": "誤差補正{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_KineticModifier": {
+      "v": 1,
+      "t": "キネティックダメージ補正{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_APModifier": {
+      "v": 1,
+      "t": "貫通力補正 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_SpeedModifier": {
+      "v": 1,
+      "t": "弾速補正{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LengthCap": {
+      "v": 1,
+      "t": "{0} mmを超える口径の砲弾の {1} の長さは {0} mmに制限されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Box_MaxLength": {
+      "v": 1,
+      "t": "部品の最大長 {0} mm",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ShellHealth": {
+      "v": 1,
+      "t": "弾頭の耐久値が{0}倍に変更されました（LMDシステムからの保護のため）",
+      "s": 0,
+      "d": ""
+    },
+    "AreaTitle_PartInfo": {
+      "v": 1,
+      "t": "部品情報",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorB": {
+      "v": 1,
+      "t": "青[-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorG": {
+      "v": 1,
+      "t": "緑[-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorR": {
+      "v": 1,
+      "t": "赤[-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Width_Tip": {
+      "v": 2,
+      "t": "曳光弾の太さ（標準の砲弾に対する比率）",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Width": {
+      "v": 3,
+      "t": "エフェクトの太さ倍率 : {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "String_Warhead": {
+      "v": 1,
+      "t": "弾頭",
+      "s": 0,
+      "d": ""
+    },
+    "String_Utility": {
+      "v": 1,
+      "t": "その他",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fuse": {
+      "v": 1,
+      "t": "信管",
+      "s": 0,
+      "d": ""
+    },
+    "String_Cap": {
+      "v": 1,
+      "t": "被帽",
+      "s": 0,
+      "d": ""
+    },
+    "String_Propellant": {
+      "v": 1,
+      "t": "推進剤",
+      "s": 0,
+      "d": ""
+    },
+    "String_Nose": {
+      "v": 1,
+      "t": "先端",
+      "s": 0,
+      "d": ""
+    },
+    "String_Body": {
+      "v": 1,
+      "t": "弾体",
+      "s": 0,
+      "d": ""
+    },
+    "String_Rear": {
+      "v": 1,
+      "t": "後端",
+      "s": 0,
+      "d": ""
+    },
+    "String_Casing": {
+      "v": 1,
+      "t": "装薬",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength_Name": {
+      "v": 1,
+      "t": "スモーク強度",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Smoke": {
+      "v": 1,
+      "t": "スモーク",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction_Name": {
+      "v": 1,
+      "t": "シールド強度低下率",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Shield": {
+      "v": 1,
+      "t": "シールドの破壊",
+      "s": 0,
+      "d": ""
+    },
+    "Table_EMP": {
+      "v": 1,
+      "t": "電磁パルス（EMP）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATFragCount_Name": {
+      "v": 1,
+      "t": "2次HEATの破片数",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATFragCount_Name": {
+      "v": 1,
+      "t": "HEATの破片数",
+      "s": 0,
+      "d": ""
+    },
+    "Table_HEAT": {
+      "v": 1,
+      "t": "対戦車榴弾（HEAT）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump_Name": {
+      "v": 1,
+      "t": "HESH衝撃ダメージ（{0}AP）",
+      "s": 0,
+      "d": ""
+    },
+    "Table_HESH": {
+      "v": 1,
+      "t": "粘着榴弾（HESH）",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Degrees": {
+      "v": 1,
+      "t": "{0}［°］",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Fragments": {
+      "v": 1,
+      "t": "破片効果",
+      "s": 0,
+      "d": ""
+    },
+    "Table_High_Explosive": {
+      "v": 1,
+      "t": "爆発ダメージ（HE）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP2": {
+      "v": 1,
+      "t": "{0}（補正率×{1}）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellLength_Tip": {
+      "v": 1,
+      "t": "砲弾のみの長さ（装薬を含まない）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellAndCasingLength_Tip": {
+      "v": 1,
+      "t": "砲弾と装薬を合わせた長さ",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Kinetic": {
+      "v": 1,
+      "t": "キネティックダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime_Name": {
+      "v": 1,
+      "t": "リロード時間",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost_Name": {
+      "v": 1,
+      "t": "マテリアルコスト",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Reload": {
+      "v": 1,
+      "t": "リロード",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Range_Tip": {
+      "v": 1,
+      "t": "抵抗の影響を受けて弾速が低下し始めるまでの射程（砲口初速に基づく）。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellLength_Name": {
+      "v": 1,
+      "t": "砲弾長",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_LengthMm": {
+      "v": 1,
+      "t": "{0}［mm］",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Time_Tip": {
+      "v": 1,
+      "t": "抵抗の影響を受けて弾速が低下し始めるまでの時間。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellAndCasingLength_Name": {
+      "v": 1,
+      "t": "砲弾+装薬長",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize_Name": {
+      "v": 1,
+      "t": "必要なクリップの長さ",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Gun": {
+      "v": 1,
+      "t": "砲の要件",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Firepower": {
+      "v": 1,
+      "t": "火力",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Percent": {
+      "v": 1,
+      "t": "{0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Speed_Modifier": {
+      "v": 1,
+      "t": "{0}［m/s］（補正率×{1}）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Range_Name": {
+      "v": 1,
+      "t": "有効射程（推定）",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Seconds": {
+      "v": 1,
+      "t": "{0}［s］",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP2": {
+      "v": 1,
+      "t": "{0}（補正率×{1}）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Time_Name": {
+      "v": 1,
+      "t": "有効時間",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_LengthMeter": {
+      "v": 1,
+      "t": "{0}［m］",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Kinetic": {
+      "v": 1,
+      "t": "{0}（補正率×{1}）",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Basics": {
+      "v": 1,
+      "t": "基本情報",
+      "s": 0,
+      "d": ""
+    },
+    "StatsError": {
+      "v": 1,
+      "t": "有効な砲弾が作成されると、砲弾情報が表示されます。",
+      "s": 0,
+      "d": ""
+    },
+    "EightMShell_Tip": {
+      "v": 1,
+      "t": "8mのクリップに収まる砲弾の情報を表示する",
+      "s": 0,
+      "d": ""
+    },
+    "EightMShell": {
+      "v": 1,
+      "t": "{0}mm（8mクリップ用）",
+      "s": 0,
+      "d": ""
+    },
+    "SixMShell_Tip": {
+      "v": 1,
+      "t": "6mのクリップに収まる砲弾の情報を表示する",
+      "s": 0,
+      "d": ""
+    },
+    "SizMShell": {
+      "v": 1,
+      "t": "{0}mm（6mクリップ用）",
+      "s": 0,
+      "d": ""
+    },
+    "FourMShell_Tip": {
+      "v": 1,
+      "t": "4mのクリップに収まる砲弾の情報を表示する",
+      "s": 0,
+      "d": ""
+    },
+    "FourMShell": {
+      "v": 1,
+      "t": "{0}mm（4mクリップ用）",
+      "s": 0,
+      "d": ""
+    },
+    "ThreeMShell_Tip": {
+      "v": 1,
+      "t": "3mのクリップに収まる砲弾の情報を表示する",
+      "s": 0,
+      "d": ""
+    },
+    "ThreeMShell": {
+      "v": 1,
+      "t": "{0}mm（3mクリップ用）",
+      "s": 0,
+      "d": ""
+    },
+    "TwoMShell_Tip": {
+      "v": 1,
+      "t": "2mのクリップに収まる砲弾の情報を表示する",
+      "s": 0,
+      "d": ""
+    },
+    "TwoMShell": {
+      "v": 1,
+      "t": "{0}mm（2mクリップ用）",
+      "s": 0,
+      "d": ""
+    },
+    "OneMShell_Tip": {
+      "v": 1,
+      "t": "1mのクリップに収まる砲弾の情報を表示する",
+      "s": 0,
+      "d": ""
+    },
+    "OneMShell": {
+      "v": 1,
+      "t": "{0}mm（1mクリップ用）",
+      "s": 0,
+      "d": ""
+    },
+    "ApsStatView": {
+      "v": 1,
+      "t": "このAPS発射装置の口径を使用して砲弾の情報を表示する。",
+      "s": 0,
+      "d": ""
+    },
+    "APS Key": {
+      "v": 1,
+      "t": "APS発砲装置{0}の統計を表示（{1}mm）",
+      "s": 0,
+      "d": ""
+    },
+    "DropDownExplanation_Tip": {
+      "v": 1,
+      "t": "このドロップダウンを使用して、武装の1つが使用する口径を選択するか、クリップの長さを完全に満たす口径を選択できます。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDownExplanation": {
+      "v": 1,
+      "t": "口径プリセット",
+      "s": 0,
+      "d": ""
+    },
+    "SliderPurpose": {
+      "v": 3,
+      "t": "統計で使用する口径と電力使用量を選びます。砲の動作には影響しません。",
+      "s": 0,
+      "d": ""
+    },
+    "RightClick": {
+      "v": 1,
+      "t": "<color=magenta>右クリックで<color=orange>「{0}」</color>を割り当てます</color>",
+      "s": 0,
+      "d": ""
+    },
+    "TracerColor": {
+      "v": 1,
+      "t": "曳光弾色編集",
+      "s": 0,
+      "d": ""
+    },
+    "Pick color button": {
+      "v": 1,
+      "t": "曳光弾の色を編集",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PriPenFactor": {
+      "v": 1,
+      "t": "HEAT侵徹設定 : {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Shell_Header": {
+      "v": 1,
+      "t": "砲弾",
+      "s": 0,
+      "d": ""
+    },
+    "Casing_Header": {
+      "v": 1,
+      "t": "装薬",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ShellEditor": {
+      "v": 2,
+      "t": "砲弾エディター",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailDraw_Tip": {
+      "v": 1,
+      "t": "弾頭に使用できる最大電磁力。 電磁装薬を追加して増やします。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FixInvalid": {
+      "v": 1,
+      "t": "砲弾を修正",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP": {
+      "v": 1,
+      "t": "想定TD×AP",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP": {
+      "v": 1,
+      "t": "想定KD×AP",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP_Tip": {
+      "v": 1,
+      "t": "貫通力値を掛けた衝撃ダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP_Tip": {
+      "v": 1,
+      "t": "貫通力を乗じたキネティックダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactorSec_Desc": {
+      "v": 1,
+      "t": "銅の体積（破片数）と侵徹深さのバランスを変更します。 これを高く設定すると、侵徹距離が非常に大きくなりますが（特定のブロックに損傷を与えたり、破壊したりする可能性があります）、破片の量は少なくなります。 低く設定すると、侵徹深さは浅くなりますが、放出される破片は多くなります。 たとえば、低く設定すると1メートルの装甲を貫いた後に大量の破片を100％放出し、高く設定すると4メートルの金属装甲を貫いた後に少量の破片を100％放出します。",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactorShaped_Desc": {
+      "v": 1,
+      "t": "ライナーの体積（破片数）と侵徹深さのバランスを変更します。 これを高く設定すると、侵徹距離は長くなりますが、スポーリングの発生率は低くなります。 低く設定すると、侵徹深さは浅くなりますが、スポーリングは大きくなります。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FixInvalid_Tip": {
+      "v": 1,
+      "t": "砲弾の前方にある装薬モジュールを後ろに移動し、中央にあるヘッド/装薬部品を、この砲弾で最も多く使われている弾頭に置き換えます（弾頭が見つからない場合はHE）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FillWithLastPart_Tip": {
+      "v": 1,
+      "t": "ヘッド位置に到達するまで、すべてのスロットに最後に配置されたモジュールをコピーします",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FillWithLastPart": {
+      "v": 1,
+      "t": "先頭まで{0}で埋める",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyLastPart_Tip": {
+      "v": 1,
+      "t": "最後に配置したパーツの後に、同じパーツをもう1つ追加します",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyLastPart": {
+      "v": 1,
+      "t": "{1}に{0}を追加",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Length_Tip": {
+      "v": 1,
+      "t": "通常の砲弾に対するフレアの長さ",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Length": {
+      "v": 1,
+      "t": "曳光長倍率 {0}［-］",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireOxidizer_Tip": {
+      "v": 1,
+      "t": "酸化剤の各単位で、燃料1を水中で燃焼させることができます。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireOxidizer": {
+      "v": 1,
+      "t": "焼夷酸化剤",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireIntensity_Tip": {
+      "v": 1,
+      "t": "強度の高い火災は燃料の燃焼が速く、耐火材へのダメージも大きくなります。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireIntensity": {
+      "v": 1,
+      "t": "焼夷強度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireFuel_Tip": {
+      "v": 1,
+      "t": "砲弾に詰められた焼夷性燃料の量。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireFuel": {
+      "v": 1,
+      "t": "焼夷性燃料",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Fire": {
+      "v": 1,
+      "t": "焼夷弾",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryOxidizer_Tip": {
+      "v": 1,
+      "t": "砲弾に詰められた酸化剤の量。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryOxidizer": {
+      "v": 1,
+      "t": "焼夷酸化剤 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryIntensity_Tip": {
+      "v": 1,
+      "t": "砲弾から引火する火の強さ。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryIntensity": {
+      "v": 1,
+      "t": "焼夷強度 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange_v2": {
+      "v": 1,
+      "t": "検知距離",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_Tip_v2": {
+      "v": 1,
+      "t": "装甲貫通値。砲弾の速度に正比例します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_v2": {
+      "v": 1,
+      "t": "想定装甲貫通力（AP）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_Tip_v2": {
+      "v": 1,
+      "t": "与えるキネティックダメージ。砲弾の速度に正比例します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_v2": {
+      "v": 1,
+      "t": "想定キネティックダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_Tip_v2": {
+      "v": 1,
+      "t": "与える衝撃ダメージ。砲弾の速度に正比例します",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_v2": {
+      "v": 1,
+      "t": "想定衝撃ダメージ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_Tip_v2": {
+      "v": 1,
+      "t": "初速",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_v2": {
+      "v": 1,
+      "t": "想定初速",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATPenMetric_v2": {
+      "v": 1,
+      "t": "HEATの侵徹力",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailCasingDraw": {
+      "v": 1,
+      "t": "レールガン装薬の電力使用量",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailCasingDraw_Tip": {
+      "v": 1,
+      "t": "レールガン装薬によって反動が{0}%になる電磁エネルギーの量",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed": {
+      "v": 1,
+      "t": "1メートルあたりの貫通放出",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed2": {
+      "v": 1,
+      "t": "残りの{0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed_Tip": {
+      "v": 2,
+      "t": "砲弾は貫通する際、通過した構造ブロック1メートルごとに、残りのキネティックダメージのこの割合を消費します。このダメージは砲弾のAPで衝撃ダメージとして側方に与えられ、キネティックダメージの総量から差し引かれます。これにより、APが過剰な砲弾がビークル全体をきれいに貫通してしまうのを防ぎます。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATPenMetric_v2": {
+      "v": 1,
+      "t": "2次HEATの侵徹力",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_Tip_v2": {
+      "v": 1,
+      "t": "衝撃ダメージは装甲の積層ボーナスと着弾角を無視します。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_v2": {
+      "v": 1,
+      "t": "衝撃の装甲貫通力（AP）",
+      "s": 0,
+      "d": ""
+    },
+    "Box_FinInaccuracy": {
+      "v": 1,
+      "t": "不正確さ補正は弾体に占めるフィンの割合とともに低下しますが、その効果は逓減します：弾体の5分の1がフィンなら{0}、半分なら{1}、すべてフィンなら{2}です。効果が大きいのは最初に付けたフィンです。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailChargeCapacity": {
+      "v": 1,
+      "t": "レールチャージ容量 {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailChargeCapacity_Tip": {
+      "v": 1,
+      "t": "レールチャージ容量を調整します。最大電力使用量と装薬の長さを減らします。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyShell": {
+      "v": 1,
+      "t": "砲弾をコピー",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyShell_Tip": {
+      "v": 1,
+      "t": "この砲弾設計をコピーし、任意のビークルの組み込みの砲弾に貼り付けられるようにします",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell": {
+      "v": 1,
+      "t": "砲弾を貼り付け",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell_Tip": {
+      "v": 1,
+      "t": "この砲弾設計をコピーした砲弾<<{0}>>で置き換えます",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell_TipEmpty": {
+      "v": 1,
+      "t": "先に砲弾をコピーしてください",
+      "s": 0,
+      "d": ""
+    },
+    "Box_PayloadModifier": {
+      "v": 1,
+      "t": "ペイロードダメージ補正{0}（HE、破片、フラック、EMP、焼夷、HEAT、HESH）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold": {
+      "v": 1,
+      "t": "{0}秒ごとに砲弾1発",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold_Name": {
+      "v": 1,
+      "t": "煙雲を最大に保つ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold_Tip": {
+      "v": 1,
+      "t": "この砲弾が同じ煙雲にこの間隔で着弾すれば、毎回煙雲が最大まで戻ります。煙雲の上限は{0}で、着弾の合間に薄れていきます。",
+      "s": 0,
+      "d": ""
+    },
+    "Box_FinInaccuracy2": {
+      "v": 2,
+      "t": "不正確さ補正は弾体に占めるフィンの割合とともに低下しますが、その効果は逓減します：弾体の5分の1がフィンなら{0}、半分なら{1}、すべてフィンなら{2}です。弾体とは、ヘッドと装薬を除くすべてのモジュールのことです。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

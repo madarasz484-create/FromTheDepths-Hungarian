@@ -1,0 +1,767 @@
+{
+  "Items": {
+    "String_MaterialGatherer": {
+      "v": 1,
+      "t": "<<材料收集器>>",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveSupplyFleet_Completed": {
+      "v": 1,
+      "t": "做得好-已下令！",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SupplyFleets": {
+      "v": 1,
+      "t": "对于更复杂的补给工作，我们设置了<<补给车队>>",
+      "s": 0,
+      "d": ""
+    },
+    "Info_DistantFleets": {
+      "v": 1,
+      "t": "<<补给组>>有助于使一支舰队中的所有部队都储备充足。。。但是，向远处的舰队补给又如何呢？",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GreenBubble": {
+      "v": 2,
+      "t": "你还将看到绿色的气泡轮廓，显示分享{0}的部队。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_FlowOfStuff": {
+      "v": 2,
+      "t": "现在，你将在屏幕上看到数字在移动，代表这两个部队之间的{0}流动",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutBothIn1": {
+      "v": 1,
+      "t": "通过依次选择每个单位（或同时选择两个单位）并左键单击{0}按钮，将这两个单位置于补给组1中",
+      "s": 0,
+      "d": ""
+    },
+    "Info_PutBothIn1": {
+      "v": 3,
+      "t": "现在让我们为部队分配类型...",
+      "s": 0,
+      "d": ""
+    },
+    "Info_FiveSupplyGroups": {
+      "v": 3,
+      "t": "有3种<<供应类型>>：<<创造者>>、<<货运载具>>和<<用户>>。这些设置决定了如何在载具之间共享<<能量>>和<<材料>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_NeedToAssign": {
+      "v": 3,
+      "t": "现在已设置了所需的等级...但是什么也没有发生...这是因为我们需要指派这两个部队的<<供应类型>>...",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RefineryKeepsSmallAmountOfFuel": {
+      "v": 1,
+      "t": "将{0}设置为仅保留少量的{1}（以便使{2}保持满油）（寻找{3}按钮）。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RefineryKeepsLotsOfMats": {
+      "v": 2,
+      "t": "设置{0}以保留大量{1}（寻找{2}按钮）。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectRefinery": {
+      "v": 1,
+      "t": "现在选择{0}部队",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GathererLovesFuel": {
+      "v": 1,
+      "t": "请注意，{0}爱燃油，但是我们没有将<<采购等级>>设置为最大值，因为我方中还将有其他单位也需要燃油！（我们希望保持灵活性！）",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_KeepLotsOfFuel": {
+      "v": 1,
+      "t": "将{0}设置为保留大量{1}（以便使{2}保持油满）（查找{3}按钮）。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_KeepSmallAmountOfMats": {
+      "v": 1,
+      "t": "将{0}设置为仅保留少量{1}（这样它可以为{2}提供很多）（寻找{3}按钮）。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ProcurementLevels": {
+      "v": 1,
+      "t": "现在，我们将设置<<采购等级>>。这些是我们将保留的不同资源的<<最小>>数量。高于这些等级的资源可以分给其他部队，但我们决不会给出太多，以至于低于这些<<采购等级>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectForce": {
+      "v": 1,
+      "t": "现在选择{0}部队",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_ActivateResView": {
+      "v": 1,
+      "t": "通过按{0}按钮或按<< {1} >>来激活<<资源视图>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ActivateResView": {
+      "v": 1,
+      "t": "首先，我们激活<<资源视图>>（其中显示了许多额外的物流选项）",
+      "s": 0,
+      "d": ""
+    },
+    "Info_UsingSupplyGroups": {
+      "v": 2,
+      "t": "我们将使用<<供应类型>>来执行此操作...",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GiveRefineryMats": {
+      "v": 2,
+      "t": "我们想要实现的是{0}将{1}给予{2}。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutFacilitiesIntoSameFleet": {
+      "v": 2,
+      "t": "让我们将这两个载具都放到同一个舰队中(<<战略控制教程>>中向你展示了如何做到这一点)",
+      "s": 0,
+      "d": ""
+    },
+    "String_RefineryFleetSuffix": {
+      "v": 1,
+      "t": " 舰队",
+      "s": 0,
+      "d": ""
+    },
+    "Info_RefineryCreated": {
+      "v": 1,
+      "t": "好吧-已为您创建了一家炼油厂",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Refinery": {
+      "v": 1,
+      "t": "我们需要<<炼油>>才能继续收集。我们可以在{0}上构建一个炼油厂，但是我们正在学习物流，我将为您创建一个<<炼油厂>>载具。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_FuelToMaterials": {
+      "v": 2,
+      "t": "有{0}在区内，它将开始<<燃烧一些材料>>以<<收集更多材料>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveIntoZone": {
+      "v": 1,
+      "t": "将{0}移动到资源区中(选择载具，然后在绿色资源区环中单击右键)。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MoveIntoZone": {
+      "v": 1,
+      "t": "现在让我们将{0}移到资源区。我已经为你创建了一个资源区，就在{1}的东边（左侧）",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MouseOver": {
+      "v": 2,
+      "t": "如果将鼠标移到{0}载具上，你会看到它生成时带有<<100个材料>>。在它进入<<资源区>>并开始收获之前，这些数字不会改变。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CreatedFortress": {
+      "v": 2,
+      "t": "我为你创建了一个资源采集要塞。它上面有<<资源收集器>>，由<<燃油引擎>>提供动力（会燃烧一些材料）。它在<<资源区>>时会产生<<材料>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_OpenFleetInterface": {
+      "v": 1,
+      "t": "按<< {0} >>打开<< 舰队界面>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_OpenFleetInterface": {
+      "v": 1,
+      "t": "我们将通过<< 舰队界面>>来完成一切操作...现在就打开它",
+      "s": 0,
+      "d": ""
+    },
+    "Info_AllOutOfPlay": {
+      "v": 1,
+      "t": "我们将用<<局外>>部队（在<<战略控制>>教程中首次介绍）来完成整个教程。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Goal": {
+      "v": 2,
+      "t": "我们将学习有关移动材料并重新供给我们的载具的知识。本教程将为准备征战提供最大帮助。",
+      "s": 0,
+      "d": ""
+    },
+    "String_Flashing": {
+      "v": 1,
+      "t": "<color=red>闪烁红色</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Material": {
+      "v": 1,
+      "t": "材料",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fuel": {
+      "v": 1,
+      "t": "燃油",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcFleet_NoBrackets": {
+      "v": 1,
+      "t": "processing fleet",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatFleet_NoBrackets": {
+      "v": 1,
+      "t": "作战舰队",
+      "s": 0,
+      "d": ""
+    },
+    "String_SuppFleet_NoBrackets": {
+      "v": 1,
+      "t": "补给舰队",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatFleet": {
+      "v": 1,
+      "t": "<<作战舰队>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SuppFleet": {
+      "v": 1,
+      "t": "<<补给舰队>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcFleet": {
+      "v": 1,
+      "t": "<<processing fleet>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatBoat_NoBrackets": {
+      "v": 1,
+      "t": "战斗船",
+      "s": 0,
+      "d": ""
+    },
+    "String_CombatBoat": {
+      "v": 1,
+      "t": "<<战斗船>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SupplyBoat_NoBrackets": {
+      "v": 1,
+      "t": "补给船",
+      "s": 0,
+      "d": ""
+    },
+    "String_SupplyBoat": {
+      "v": 1,
+      "t": "<<补给船>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Refinery_NoBrackets": {
+      "v": 1,
+      "t": "炼油厂",
+      "s": 0,
+      "d": ""
+    },
+    "String_Refinery": {
+      "v": 1,
+      "t": "<<炼油厂>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaterialGatherer_NoBrackets": {
+      "v": 1,
+      "t": "材料收集器",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SpawnedBoat": {
+      "v": 2,
+      "t": "我在远处生成了一艘没有{1}的船({0})，以及一艘拥有大量{3}存储空间的补给船({2})。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SetProcLevelsToMin": {
+      "v": 2,
+      "t": "在等待的同时，我们将配置{0}<<采购等级>>。我们希望将<<采购等级>>设置为最低限度，以便将大部分补给都分配给我们正在补给的{1}。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_RefineryWantsLotsOfStuff": {
+      "v": 2,
+      "t": "因为我们将{0}设置为要求大量的{1}，所以这将花费一些时间。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_WillGiveOnExcess": {
+      "v": 3,
+      "t": "{0}一旦有盈余，就会将{1}给予{2}。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_x10": {
+      "v": 1,
+      "t": "按下屏幕右下角的<< x10 >>按钮可以加快时间！",
+      "s": 0,
+      "d": ""
+    },
+    "Info_WaitUntilFull": {
+      "v": 2,
+      "t": "现在，我们将在此等待，直到{0}<<装满>>{1}...",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_StopWand2": {
+      "v": 1,
+      "t": "现在右键单击以停止魔棒操作！",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_GiveWand": {
+      "v": 1,
+      "t": "按下使用<<给出魔棒>>按钮（{0}），并用魔棒选择{1}。这将使{2} <<给>> {3}所有种类的补给。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MoveCamera": {
+      "v": 1,
+      "t": "我现在要稍微移动一下相机，以便您看到所有内容。。。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_WhyForceTake": {
+      "v": 1,
+      "t": "我们选择<<强取>>而不是<<取>>，因为我们希望<<补给舰队>>被尽可能多的补给填满-而不仅仅是达到<<采购等级>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_StopWand": {
+      "v": 1,
+      "t": "现在右键单击以停止魔棒操作！",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_ForceTakeWand": {
+      "v": 1,
+      "t": "按下<<强取魔棒>>按钮（{0}），然后使用<<鼠标左键>>选择{1}舰队。这将使 {2}舰队把（所有种类的）补给<<给>> {3}。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Wands": {
+      "v": 1,
+      "t": "我们将使用所谓的<<魔棒>>来设置补给路线。<<魔棒>>用<<单击左键>>触发，<<单击右键>>取消<<魔棒>>的使用。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_OpenSFI": {
+      "v": 1,
+      "t": "点击{0}按钮，打开<<补给舰队界面>>",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ForceGive": {
+      "v": 2,
+      "t": "我们将从将{0}设置为<<货运载具>>类型开始。这将意味着{1}尝试用{2}填充它",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_CombatKeepsMaxFuel_Completed": {
+      "v": 1,
+      "t": "做得好-{0}现在将填满{1}，准备进行长时间的征战。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_CombatKeepsMaxMats_Completed": {
+      "v": 2,
+      "t": "做得好- {0}现在将填满{1}，准备进行战斗修理，为武器提供弹药，并为引擎提供动力。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectCombat_Completed": {
+      "v": 1,
+      "t": "做得好，选择了{0}。在本教程余下部分请保持选中它。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_WaitUntilFull_Completed": {
+      "v": 1,
+      "t": "{0}现在已满...做得很好。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SupplyKeepsSmallAmountOfFuel_Completed": {
+      "v": 1,
+      "t": "做得好-{0}现在将放弃很多{1}。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SupplyKeepsSmallAmountOfMats_Completed": {
+      "v": 1,
+      "t": "做得好-{0}现在可以自由分发它的很多{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_x10_Completed": {
+      "v": 1,
+      "t": "做得好，速度现在是10倍",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_StopWand2_Completed": {
+      "v": 1,
+      "t": "做得好-您通过单击鼠标右键停止使用魔棒",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_GiveWand_Completed": {
+      "v": 1,
+      "t": "做得好-{0}将给{1}补给",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_StopWand_Completed": {
+      "v": 1,
+      "t": "做得好-您通过单击鼠标右键停止使用魔棒",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_ForceTakeWand_Completed": {
+      "v": 1,
+      "t": "做得好-{0}正在给{1}资源。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_OpenSFI_Completed": {
+      "v": 1,
+      "t": "做得好，<<补给舰队界面>>已打开。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectSupplyForce_Completed": {
+      "v": 1,
+      "t": "做得好-选择了{0}部队",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutBothIn1_Completed": {
+      "v": 1,
+      "t": "做得好-都在补给组1中",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RefineryKeepsSmallAmountOfFuel_Completed": {
+      "v": 1,
+      "t": "做得好-{0}现在将拿去{2}中的许多{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RefineryKeepsLotsOfMats_Completed": {
+      "v": 2,
+      "t": "做得好- {0}将接受很多{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectRefinery_Completed": {
+      "v": 1,
+      "t": "做得好-保持选中{0}直到另行通知",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_KeepLotsOfFuel_Completed": {
+      "v": 1,
+      "t": "做得好-{0}现在将拿很多{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_KeepSmallAmountOfMats_Completed": {
+      "v": 1,
+      "t": "做得好-{0}现在可以自由分发很多它的{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectForce_Completed": {
+      "v": 1,
+      "t": "做得好-保持选中{0}直到另行通知",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_ActivateResView_Completed": {
+      "v": 1,
+      "t": "做得好，<<资源视图>>已激活",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RenameFleet_Completed": {
+      "v": 2,
+      "t": "做得好-舰队被命名为“ {0}”",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_RenameFleet": {
+      "v": 2,
+      "t": "现在，按{1}按钮并输入新名称，将舰队重命名为“{0}”...",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutFacilitiesIntoSameFleet_Completed": {
+      "v": 1,
+      "t": "做得好，<<材料收集器>>和<<精炼厂>>在同一个舰队中",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveIntoZone_Completed": {
+      "v": 1,
+      "t": "做得好，{0}现在在资源区中",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaterialFleetSuffix": {
+      "v": 1,
+      "t": " 舰队",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_OpenFleetInterface_Completed": {
+      "v": 1,
+      "t": "做得好，你通过按{0}打开了舰队界面",
+      "s": 0,
+      "d": ""
+    },
+    "Error_GathererLeftZone": {
+      "v": 1,
+      "t": "<color=red>你的{0}离开了资源区-我已令它移回</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DidntHaveProcGive": {
+      "v": 1,
+      "t": "<color=red>您没有强制给补给舰队的处理舰队-我已为您解决了这一问题。.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DidntHaveSupplyGive": {
+      "v": 1,
+      "t": "<color=red>您没有给作战舰队一支补给舰队-我已为您解决了这一问题。.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedCombat": {
+      "v": 1,
+      "t": "<color=red>你取消选择了{0}。我帮你重选了它。</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedSupply": {
+      "v": 1,
+      "t": "<color=red>你取消选择了{0}。我帮你重选了它。</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedRefinery": {
+      "v": 1,
+      "t": "<color=red>你取消选择了{0}。我帮你重选了它。</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DeselectedGatherer": {
+      "v": 1,
+      "t": "<color=red>你取消选择了{0}。我帮你重选了它。</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Completed": {
+      "v": 1,
+      "t": "本教程现已完成！",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CheckFleets": {
+      "v": 1,
+      "t": "如果将{0}在{1}和{2}之间来回移动，你会看到{3}重新装填和清空它的补给（直到装满{4}）。",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Review": {
+      "v": 3,
+      "t": "在本教程中，我们学习了如何使用<<供应类型>>来共享和交付补给。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_CombatKeepsMaxFuel": {
+      "v": 1,
+      "t": "设置{0}以保持最多 {1}（因此它始终处于待战状态）（寻找{2}按钮）。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_CombatKeepsMaxMats": {
+      "v": 1,
+      "t": "设置{0}以保持最多 {1}（因此它始终处于待战状态）（寻找{2}按钮）。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectCombat": {
+      "v": 1,
+      "t": "选择{0}...",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SetCombatProcLevels": {
+      "v": 2,
+      "t": "现在，我们将设置{0}的<<采购等级>>，以便{1}能为它充分补给。让我们将{2}的采购设置为最高等级。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_MoveSupplyFleet": {
+      "v": 1,
+      "t": "命令{0}移至{1}附近",
+      "s": 0,
+      "d": ""
+    },
+    "Info_MoveSupplyFleet": {
+      "v": 1,
+      "t": "现在，我们将{0}移动到{1}附近以允许重新补给。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_WaitUntilFull": {
+      "v": 1,
+      "t": "等到{0}已满...",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SupplyKeepsSmallAmountOfFuel": {
+      "v": 1,
+      "t": "将{0}设置为仅保留少量{1}（这样可以为{2}提供很多）（寻找{3}按钮）。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SupplyKeepsSmallAmountOfMats": {
+      "v": 1,
+      "t": "将{0}设置为仅保留少量{1}（这样可以为{2}提供很多）（寻找{3}按钮）。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutCombatInUser": {
+      "v": 2,
+      "t": "按下{1}按钮将{0}放入<<用户>>类型",
+      "s": 0,
+      "d": ""
+    },
+    "String_Guard_NoBrackets": {
+      "v": 1,
+      "t": "警卫船",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CombatExplanation": {
+      "v": 2,
+      "t": "现在，我们将{0}部队设为<<用户>>，以便{1}向其提供大量{2}",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutSupplyInCargo_Completed": {
+      "v": 1,
+      "t": "做得好- {0}被标记为<<货运载具>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutSupplyInCargo": {
+      "v": 2,
+      "t": "按{1}按钮，将{0}放入<<货运载具>>类型",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutGuardInUser": {
+      "v": 2,
+      "t": "通过选择{0}将其放入<<用户>>类型，然后单击{1}按钮",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutGuardInUser_Completed": {
+      "v": 1,
+      "t": "做得好- {0}被标记为<<用户>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutCombatInUser_Completed": {
+      "v": 1,
+      "t": "做得好- {0}被标记为<<用户>>。",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutHarvesterInCreator_Completed": {
+      "v": 1,
+      "t": "做得好- {0}被标记为<<创造者>>",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_PutHarvesterInCreator": {
+      "v": 2,
+      "t": "通过选择{0}将其放入<<创造者>>类型，然后单击{1}按钮",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GuardCreated": {
+      "v": 1,
+      "t": "好啦- 已经为你创建了一艘警卫船",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Guard": {
+      "v": 1,
+      "t": "为了生存，我们将需要<<捍卫>> {0}。我会为你制造一辆警卫载具。",
+      "s": 0,
+      "d": ""
+    },
+    "String_Guard": {
+      "v": 1,
+      "t": "<<警卫船>>",
+      "s": 0,
+      "d": ""
+    },
+    "Snippet_SelectSupplyForce": {
+      "v": 1,
+      "t": "选择{0}部队",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GiveRefineryMats_v2": {
+      "v": 1,
+      "t": "我们要实现的是让{0}把{1}交给{2}。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

@@ -1,0 +1,179 @@
+{
+  "Items": {
+    "Display_Arriving": {
+      "v": 1,
+      "t": "Fordonet saktar in när det närmar sig sin sista vägpunkt och slutar sedan köra när det är innanför stoppavståndet.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "För hjul-, band- och svävarfordon på land. Tippning och roll lämnas åt fjädringen. ",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arriving": {
+      "v": 1,
+      "t": "Ankomst",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Arriving_Tip": {
+      "v": 1,
+      "t": "Hur fordonet stannar vid den sista vägpunkten på rutten.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ground": {
+      "v": 1,
+      "t": "Terräng och svängar",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ground_Tip": {
+      "v": 1,
+      "t": "Hur fordonet hanterar lutningar och kurvor.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Always": {
+      "v": 1,
+      "t": "Stanna alltid för att svänga",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Always_Tip": {
+      "v": 1,
+      "t": "Stanna och vrid alltid på stället. För fordon som styrs med dysor, rotationsblock eller ett kopplingsdäck. Använd det inte med styrda hjul, annars stannar fordonet och kan sedan inte svänga.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Auto": {
+      "v": 1,
+      "t": "Stanna för att svänga när hjulen tillåter",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Auto_Tip": {
+      "v": 1,
+      "t": "Avgör det utifrån hjulen. Fordon med bandstyrning stannar för att svänga, fordon med styrda hjul gör det inte.",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Never": {
+      "v": 1,
+      "t": "Stanna aldrig för att svänga",
+      "s": 0,
+      "d": ""
+    },
+    "Pivot_Never_Tip": {
+      "v": 1,
+      "t": "Fortsätt röra dig genom kurvor, som en bil. Säkert för alla fordon.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverController": {
+      "v": 1,
+      "t": "Den använder svävningsregulatorn för att hålla sin svävhöjd. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_KeepsWayOn": {
+      "v": 1,
+      "t": "Den fortsätter röra sig genom kurvor i stället för att stanna och vrida sig. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoRunIn": {
+      "v": 1,
+      "t": "Den kör med fullt gaspådrag tills den är inom {0}m från sin sista vägpunkt och stannar sedan. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoSlopes": {
+      "v": 1,
+      "t": "Den kör med fullt gaspådrag oavsett lutning. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_Rollover": {
+      "v": 1,
+      "t": " Den borde välta vid ungefär {0}m/s² i sidled, så den håller kurvhastigheten under den andel av det som du har ställt in.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RunIn": {
+      "v": 1,
+      "t": "Den saktar in under de sista {0}m till sin sista vägpunkt och slutar köra inom {1}m från den. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_SingleTrack": {
+      "v": 1,
+      "t": " Hjulen sitter på rad, som på en cykel. Tvåhjulingar stöds inte ännu, så räkna med konstigt beteende.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Slopes": {
+      "v": 1,
+      "t": "Den släpper på gasen i lutningar brantare än {0}°. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_StopToTurn": {
+      "v": 1,
+      "t": "Den saktar in helt och vrider sig mot vägpunkter som ligger långt åt sidan. ",
+      "s": 0,
+      "d": ""
+    },
+    "String_TurningCircleSeen": {
+      "v": 1,
+      "t": "\n\nDet här fordonet har svängt på ungefär {0}m. Inställd svängradie är {1}m.",
+      "s": 0,
+      "d": ""
+    },
+    "String_TurningCircleTooTight": {
+      "v": 1,
+      "t": "\n\nSvängradien är inställd på {0}m, men fordonet har bara klarat ungefär {1}m. Vägplaneringen kommer att planera kurvor som fordonet inte klarar, vilket oftast ger varningar om <<AI utom kontroll>>. Höj svängradien på fliken Justeringar mot {1}m.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSkid": {
+      "v": 1,
+      "t": "\n\nDet här fordonet har bandstyrning, så det kan svänga på stället.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSteered": {
+      "v": 1,
+      "t": "\n\nDet här fordonet har styrda hjul, så det kan inte svänga på stället. Dess snävaste svängcirkel är ungefär {0}m i diameter.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsSteeredNoCircle": {
+      "v": 1,
+      "t": "\n\nDet här fordonet har styrda hjul, så det kan inte svänga på stället.",
+      "s": 0,
+      "d": ""
+    },
+    "String_WheelsUnknown": {
+      "v": 1,
+      "t": "\n\nInga hjul hittades, så fordonet behandlas som om det inte kan svänga på stället. I värsta fall tar det kurvorna lite brett.",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Markrörelse",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ArrivingBrakes": {
+      "v": 1,
+      "t": "Fordonet saktar in när det närmar sig sin sista vägpunkt, eller platsen som ett beteende som 'Peka mot' väljer. Innanför stoppavståndet bromsar det tills det står still och vänder sig dit det blev tillsagt.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

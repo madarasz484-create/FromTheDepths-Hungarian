@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Ballast tank",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileBallastTank.cs"
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "The ballast tanks has 2 modifiers: Depth and Buoyancy. The Depth modifier ranges from 0 to 500 and modifies the depth at which the missile will float. The Buoyancy modifier modifies the buoyancy of the missile to either float (positive value), neutral (0) or sink (negative value). Leaving both modifier values at 0 will result in a neutral buoyancy missile which is useful for making torpedoes.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileBallastTank.cs"
+    },
+    "Param_FloatDepth": {
+      "v": 1,
+      "t": "Float depth (0 to ignore)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileBallastTank.cs"
+    },
+    "Param_FloatDepth_Desc": {
+      "v": 1,
+      "t": "Ballast will adjust buoyancy to keep the missile at this depth(overrides buoyancy change)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileBallastTank.cs"
+    },
+    "Param_FloatDepth_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileBallastTank.cs"
+    },
+    "Param_FinalBuoyancy": {
+      "v": 1,
+      "t": "Final buoyancy",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileBallastTank.cs"
+    },
+    "Param_FinalBuoyancy_Desc": {
+      "v": 1,
+      "t": "Final torpedo buoyancy force, relative to gravity. -0.5: half gravity, 0: neutral, 0.5: half gravity applied upwards. Missile without ballast is 0.1",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileBallastTank.cs"
+    },
+    "Param_FinalBuoyancy_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Missiles\\Components\\MissileBallastTank.cs"
+    }
+  },
+  "Language": 1
+}

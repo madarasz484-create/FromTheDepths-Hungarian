@@ -1,0 +1,413 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Controlador de reactor <color=white>{0}</color>",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Componente principal del reactor personalizado.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TotalCombusters": {
+      "v": 1,
+      "t": "Cámaras de combustión totales: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TotalCompressors": {
+      "v": 1,
+      "t": "Compresores totales: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Thrust/Fuel": {
+      "v": 2,
+      "t": "Empuje/material: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Efficiency": {
+      "v": 1,
+      "t": "Eficiencia: <<{0}%>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CompressionEfficiencyBonus": {
+      "v": 1,
+      "t": "Bonificación de eficiencia por compresión: <<x{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_IntakeAddonEfficiencyBonus": {
+      "v": 1,
+      "t": "Bonificación de eficiencia por complementos de toma de aire: <<x{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ExhaustEfficiencyBonus": {
+      "v": 1,
+      "t": "Bonificación de eficiencia por escape: <<x{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoIntakeEfficiencyPenalty": {
+      "v": 1,
+      "t": "Penalización de eficiencia por falta de toma de aire: <<x{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BlockedIntakeEfficiency": {
+      "v": 1,
+      "t": "Eficiencia con toma de aire bloqueada: <<x{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Combusters": {
+      "v": 1,
+      "t": "Cámaras de combustión: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Compressors": {
+      "v": 1,
+      "t": "Compresores: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Temperature": {
+      "v": 1,
+      "t": "Temperatura: <<{0}{1}C>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Thrust": {
+      "v": 1,
+      "t": "Empuje: {0}/{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FuelUse": {
+      "v": 2,
+      "t": "Materiales/segundo: {0}/{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_WaterWarning": {
+      "v": 1,
+      "t": "Inundado y desactivado",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PartialWaterWarning": {
+      "v": 1,
+      "t": "Inundado, potencia reducida al {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Power": {
+      "v": 1,
+      "t": "{0}: {1}/{2}",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats": {
+      "v": 1,
+      "t": "Estadísticas",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_Tip": {
+      "v": 1,
+      "t": "Coste, volumen y otras estadísticas",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_Header": {
+      "v": 1,
+      "t": "Estadísticas de coste y volumen",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_Header_Tip": {
+      "v": 1,
+      "t": "Estadísticas básicas de coste de material y volumen",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_Materials": {
+      "v": 1,
+      "t": "Coste de material",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_Volume": {
+      "v": 1,
+      "t": "Volumen total",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_Weight": {
+      "v": 1,
+      "t": "Peso total",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_MaterialPerSec": {
+      "v": 1,
+      "t": "Material/s máx.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_MaxThrust": {
+      "v": 1,
+      "t": "Empuje máximo",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_ThrustPerMat": {
+      "v": 1,
+      "t": "Empuje/material",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_ThrustPerVol": {
+      "v": 1,
+      "t": "Empuje/volumen",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_MaxPower": {
+      "v": 1,
+      "t": "Potencia máxima",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_PowerPerMat": {
+      "v": 1,
+      "t": "Potencia/material",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_PowerPerVol": {
+      "v": 1,
+      "t": "Potencia/volumen",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_MaxEnergy": {
+      "v": 1,
+      "t": "Energía/s máxima",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_EnergyPerMat": {
+      "v": 1,
+      "t": "Energía/material",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_EnergyPerVol": {
+      "v": 1,
+      "t": "Energía/volumen",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Stats_PowerFraction": {
+      "v": 1,
+      "t": "Salida del generador",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics": {
+      "v": 1,
+      "t": "Coste y volumen, incluidos los materiales quemados en X minutos",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_ThrustPerMaterial_Tip": {
+      "v": 1,
+      "t": "Empuje dividido por el coste total de las piezas del reactor y los materiales quemados en X minutos",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_ThrustPerMaterial": {
+      "v": 1,
+      "t": "Empuje/material",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_ThrustPerVolume_Tip": {
+      "v": 1,
+      "t": "Empuje dividido por el volumen total de las piezas del reactor y los materiales quemados en X minutos",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_ThrustPerVolume": {
+      "v": 1,
+      "t": "Empuje/volumen",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_PowerPerMaterial": {
+      "v": 1,
+      "t": "Potencia/material",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_PowerPerVolume": {
+      "v": 1,
+      "t": "Potencia/volumen",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_PowerPerMaterial_Tip": {
+      "v": 1,
+      "t": "Potencia de salida dividida por el coste total de las piezas del reactor y los materiales quemados en X minutos",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_PowerPerVolume_Tip": {
+      "v": 1,
+      "t": "Potencia de salida dividida por el volumen total de las piezas del reactor y los materiales quemados en X minutos",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_EnergyPerMaterial": {
+      "v": 1,
+      "t": "Energía/material",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_EnergyPerVolume": {
+      "v": 1,
+      "t": "Energía/volumen",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_EnergyPerMaterial_Tip": {
+      "v": 1,
+      "t": "Energía/s dividida por el coste total de las piezas del reactor y los materiales quemados en X minutos",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_EnergyPerVolume_Tip": {
+      "v": 1,
+      "t": "Energía/s dividida por el volumen total de las piezas del reactor y los materiales quemados en X minutos",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_Materials_Tip": {
+      "v": 1,
+      "t": "Coste total de las piezas del reactor y los materiales quemados en X minutos",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_Materials": {
+      "v": 1,
+      "t": "Coste de material",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_Volume_Tip": {
+      "v": 1,
+      "t": "Volumen total ocupado por las piezas del reactor y los materiales quemados en X minutos",
+      "s": 0,
+      "d": ""
+    },
+    "Header_OverTimeStatistics_Volume": {
+      "v": 1,
+      "t": "Volumen",
+      "s": 0,
+      "d": ""
+    },
+    "CustomSmokeColor": {
+      "v": 1,
+      "t": "Color de humo personalizado del propulsor",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ColorPreview": {
+      "v": 1,
+      "t": "Vista previa del color",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SmokeColorPreview_Tip": {
+      "v": 1,
+      "t": "El color del humo del propulsor",
+      "s": 0,
+      "d": ""
+    },
+    "CustomSmokeColor_Tip": {
+      "v": 1,
+      "t": "Habilitar/deshabilitar el color de humo personalizado del propulsor (ajústalo a (0 ; 0 ; 0) para desactivar la emisión de humo)",
+      "s": 0,
+      "d": ""
+    },
+    "CustomJetColor": {
+      "v": 1,
+      "t": "Color personalizado del propulsor (alfa controla la intensidad)",
+      "s": 0,
+      "d": ""
+    },
+    "CustomJetColor_Tip": {
+      "v": 1,
+      "t": "Habilitar/deshabilitar el color personalizado del propulsor (ajústalo a (0 ; 0 ; 0) para desactivarlo)",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_JetColorPreview": {
+      "v": 1,
+      "t": "Vista previa del color",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_JetColorPreview_Tip": {
+      "v": 1,
+      "t": "El color del propulsor",
+      "s": 0,
+      "d": ""
+    },
+    "CustomLightColor": {
+      "v": 1,
+      "t": "Color personalizado de la luz del motor",
+      "s": 0,
+      "d": ""
+    },
+    "CustomLightColor_Tip": {
+      "v": 1,
+      "t": "Habilitar/deshabilitar el color personalizado de la luz del motor",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_LightColorPreview": {
+      "v": 1,
+      "t": "Vista previa del color de la luz del motor",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_LightColorPreview_Tip": {
+      "v": 1,
+      "t": "El color de la luz del motor",
+      "s": 0,
+      "d": ""
+    },
+    "Header_FaceCulling": {
+      "v": 1,
+      "t": "Ocultación de caras",
+      "s": 0,
+      "d": ""
+    },
+    "Header_FaceCulling_Tip": {
+      "v": 1,
+      "t": "No renderiza los componentes interiores para mejorar el rendimiento",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

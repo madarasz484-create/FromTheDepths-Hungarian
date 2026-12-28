@@ -1,0 +1,149 @@
+{
+  "Items": {
+    "DropDown_Continuous": {
+      "v": 1,
+      "t": "Kontinuerligt",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Continuous_Tip": {
+      "v": 1,
+      "t": "Rotera kontinuerligt medurs (om hastigheten är positiv) med konstant hastighet",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ContinuousReverse": {
+      "v": 1,
+      "t": "Kontinuerligt (omvänt)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ContinuousReverse_Tip": {
+      "v": 1,
+      "t": "Rotera kontinuerligt MOTURS (om hastigheten är positiv) med konstant hastighet",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Rotate": {
+      "v": 1,
+      "t": "Rotera till vinkel",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Rotate_Tip": {
+      "v": 1,
+      "t": "Det här läget ger fin kontroll över rotationsblockets vinkel. Rotationsblocket vrider sig långsamt tills det når vinkeln.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RotateReverse": {
+      "v": 1,
+      "t": "Rotera till vinkel (omvänt)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RotateReverse_Tip": {
+      "v": 1,
+      "t": "Det här läget ger fin kontroll över rotationsblockets vinkel. Rotationsblocket vrider sig långsamt tills det når vinkeln. Kontrollerna för att ändra vinkeln är omvända.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Rotationsblockdata",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Data för rotationsblocken",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ModeOfOperation": {
+      "v": 2,
+      "t": "Välj driftläge. Rotationsblocket kan antingen peka i en viss vinkel, rotera med en fast hastighet eller rotera mycket snabbt när ingången utlöses",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LockInputs": {
+      "v": 1,
+      "t": "Lås ingångar",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_LockInputs_Tip": {
+      "v": 1,
+      "t": "Tillåt inte ändringar av vinkel och rotationshastighet. Du kan fortfarande ändra dem manuellt på de andra flikarna i det här gränssnittet.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse": {
+      "v": 1,
+      "t": "Effektförbrukning (nu / högst)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip": {
+      "v": 1,
+      "t": "Vad rotationsblocket drar från kraftverket nu, och det mesta det kan dra. I rotationsläget är de första {0}° per sekund gratis och allt snabbare kostar effekt, även leder som följer en gångcykel. I kontinuerligt läge kommer kostnaden från motordrivningen.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TurningAt": {
+      "v": 1,
+      "t": "Vrider med / högst med effekt",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TurningAt_Tip": {
+      "v": 1,
+      "t": "Hur snabbt blocket vrider sig nu, och det snabbaste det kan med effekt. En led som inte har råd med sin hastighet bromsas till gratishastigheten, den stannar inte. Om värdena skiljer sig mycket och effektförbrukningen är på max har fordonet inte råd med hastigheten det begär.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AngleRange": {
+      "v": 1,
+      "t": "Hindrar rotationsblocket från att vrida sig förbi dessa vinklar. Används i lägena \"Rotera till vinkel\".",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip2": {
+      "v": 1,
+      "t": "Vad rotationsblocket drar från kraftverket nu, och det mesta det kan dra. I rotationsläget är vridning upp till {0}° per sekund gratis. Snabbare kostar en jämn mängd, som beror på vikten det bär och hastigheten det är inställt på, inte på hur långt det vrider sig. I kontinuerligt läge kommer kostnaden från motordrivningen.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip3": {
+      "v": 1,
+      "t": "Vad motordrivningen drar från kraftverket nu, och det mesta den kan dra. Bara kontinuerligt läge använder effekt. Att vrida till en vinkel är gratis.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FastTurnCost": {
+      "v": 1,
+      "t": "Vikten är {0}. Att vrida till en vinkel snabbare än {1} rad/s kostar {2} effekt.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FastTurnCost_Tip": {
+      "v": 1,
+      "t": "Ju tyngre last, desto lägre hastighet vrider det sig med gratis. Effekten är en fast mängd som bestäms av vikten och dras bara medan det vrider sig snabbare än så. Vid effektbrist saktar det in mot den fria hastigheten.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerUse_Tip5": {
+      "v": 3,
+      "t": "Vad motordrivningen drar från kraftverket nu, och det mesta den kan dra. Bara kontinuerligt läge har motordrivning. Kostnaden för snabb vridning på raden ovanför räknas inte här.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SupportCost": {
+      "v": 1,
+      "t": "Att bära fordonet kostar {0} effekt när det går, delat mellan benen med en fot i marken.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

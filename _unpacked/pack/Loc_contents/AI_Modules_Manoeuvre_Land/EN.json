@@ -1,0 +1,209 @@
+{
+  "Items": {
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "Allow hover",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "For hovercraft. Uses equipment listening to the 'hover axis' to hold a height over the ground, which you set in the Adjustments tab. Leave it off for wheels and tracks.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_CorneringMargin": {
+      "v": 1,
+      "t": "Corner at {0} of what would tip it",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_CorneringMargin_tip": {
+      "v": 1,
+      "t": "How much of its rollover limit the vehicle will use in a corner. The limit comes from how wide the wheels are set and how high the centre of mass is. This only stops it tipping over, not sliding. Set to 0 to corner as fast as the throttle allows.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_Land": {
+      "v": 1,
+      "t": "Land movement",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_Land_desc": {
+      "v": 1,
+      "t": "For wheeled, tracked and hover vehicles on land. Slows down as it nears its last waypoint, and leaves pitch and roll to the suspension.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Set off again {0}m beyond that",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "How far past the stop distance the vehicle can be pushed or roll before it drives again. The gap stops it starting and stopping over and over at the edge.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_Shunt": {
+      "v": 1,
+      "t": "Back up for a corner it cannot make",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_Shunt_tip": {
+      "v": 1,
+      "t": "Lets a vehicle with steered wheels back up when the waypoint is too close to one side to turn into, like a three point turn. Without it, it can end up circling the waypoint forever. Does nothing on vehicles that can turn on the spot.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_SlowOnSlopes": {
+      "v": 1,
+      "t": "Ease off past {0}° of slope",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_SlowOnSlopes_tip": {
+      "v": 1,
+      "t": "Eases off the throttle when the vehicle is pitched up or down more than this, so it doesn't flip on steep hills or run away down them. It doesn't use the pitch axis. Set to 0 to ignore slopes.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_SlowsOverTheLast": {
+      "v": 1,
+      "t": "Slow down over the last {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_SlowsOverTheLast_tip": {
+      "v": 1,
+      "t": "How far out from the last waypoint the vehicle starts slowing down. Its target speed drops as it gets closer and reaches zero at the stop distance. Land vehicles brake well so this can be short, but fast ones still need some. Set to 0 to drive at full throttle all the way in.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_StopToTurn": {
+      "v": 1,
+      "t": "Stop to turn {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_StopToTurn_tip": {
+      "v": 1,
+      "t": "Whether to slow right down and pivot towards a waypoint that is well off to one side. Tanks turn tightest standing still, but cars can't turn at all unless they're moving.\n\n'When the wheels allow' works it out from the wheels: skid steered vehicles pivot, vehicles with steered wheels don't.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "If we can <<sit stationary without crashing>> we don't need {0} (it's a waste of fuel).",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Issue_ForcedPivot": {
+      "v": 1,
+      "t": "Stop to turn is set to 'always', but this vehicle has steered wheels. Once it stops it can't turn, so it will just sit there. Set it to 'when the wheels allow'.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "<<hover control>> is needed for {0}. Leave it off for anything on wheels or tracks.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Issue_SitStill": {
+      "v": 1,
+      "t": "Because of {0}, the vehicle stops driving when it arrives, so it needs to <<sit stationary without crashing>>.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Message_EasingForTheCorner": {
+      "v": 1,
+      "t": "Easing off: this corner will take {0}m/s and I am doing {1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Message_Reversing": {
+      "v": 1,
+      "t": "Told to reverse - backing up",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Message_RunningIn": {
+      "v": 1,
+      "t": "Slowing down: aiming for {0}m/s at {1}m out",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Message_Shunting": {
+      "v": 1,
+      "t": "Backing up: the waypoint is inside my turning circle",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Message_Stopped": {
+      "v": 1,
+      "t": "Stopped at the waypoint",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Used while slowing down for the last waypoint. Set point is a speed in m/s that drops to zero at the stop distance, control variable is our forward speed. Further out the throttle is set directly, and once stopped nothing is requested.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "String_HoverUsage": {
+      "v": 1,
+      "t": "Only used with 'allow hover' checked. Holds the waypoint's altitude, which is set in the Adjustments tab.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "String_PitchUsage": {
+      "v": 1,
+      "t": "Not used. Land vehicles leave pitch to their suspension. Easing off on slopes reads the angle directly instead.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "String_RollUsage": {
+      "v": 1,
+      "t": "Not used. Land vehicles leave roll to their suspension.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_StopWithinAndBrake": {
+      "v": 1,
+      "t": "Stop within {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Attribute_StopWithinAndBrake_tip": {
+      "v": 1,
+      "t": "How close to the last waypoint, or to the spot a behaviour like 'point at' picks, counts as arrived. Once inside, the vehicle brakes to a stop and then stops driving, so it doesn't creep back and forth.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Message_Braking": {
+      "v": 1,
+      "t": "Arrived: braking from {0}m/s",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Message_SettingOff": {
+      "v": 1,
+      "t": "Setting off: {0}m to go from a standstill",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    },
+    "Message_StoppedFacing": {
+      "v": 1,
+      "t": "Stopped at my spot, facing the way the behaviour asks",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ai\\Modules\\Manoeuvres\\LandManoeuvre.cs"
+    }
+  },
+  "Language": 1
+}

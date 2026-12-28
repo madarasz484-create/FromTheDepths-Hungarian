@@ -1,0 +1,143 @@
+{
+  "Items": {
+    "Attribute_HoverMovement": {
+      "v": 1,
+      "t": "Svävningsrörelse",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoverMovement_desc": {
+      "v": 2,
+      "t": "Ett bra val för svävare och helikoptrar. Mest användbar när fordonet kan sväva, förflytta sig i sidled, tippa och rolla.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance": {
+      "v": 2,
+      "t": "Avstånd för girlås: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance_tip": {
+      "v": 1,
+      "t": "Utanför strid slutar fordonet använda girning för att styra inom det här avståndet till vägpunkten och använder bara rörelse framåt och i sidled. Det svänger till sist färdigt till den riktning som anges i förflyttningsordern.",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeUsage": {
+      "v": 1,
+      "t": "En POSITIV styrvariabel betyder förflyttning åt höger. Börvärdet är alltid 0. Över ”Avstånd för girlås” tar vi bort vår sidohastighet (med sidohastigheten som ärvärde). Under ”Avstånd för girlås” är ärvärdet förskjutningen åt vänster/höger till vägpunkten.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 2,
+      "t": "Börvärdet är den tippning vi vill ha och ärvärdet är fordonets aktuella tippning. En POSITIV styrvariabel betyder en order att tippa ned och en NEGATIV styrvariabel betyder tippa upp. Vid rörelse framåt eller bakåt med mer än 20 % tas tippningsbörvärdet från variabeln ”Tippning för framåt...” multiplicerad med drivningen framåt. Vissa beteenden anger vilken tippning som ska användas som börvärde, och då följer den här manövern det.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollUsage": {
+      "v": 2,
+      "t": "Börvärdet är den roll vi vill ha och ärvärdet är fordonets aktuella roll. En POSITIV styrvariabel betyder en order att rolla höger och en NEGATIV styrvariabel betyder rolla vänster. Vid förflyttning i sidled tas rollbörvärdet från variabeln ”Roll för vänster/höger....” multiplicerad med drivningen i sidled. Vissa beteenden anger vilken roll som ska användas som börvärde, och då följer den här manövern det.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WaypointYawLock": {
+      "v": 1,
+      "t": "Azimut styrs för att sikta på vägpunkten (girlås)",
+      "s": 0,
+      "d": ""
+    },
+    "Message_DesiredRotation": {
+      "v": 1,
+      "t": "Azimut styrs för att vrida till önskad riktning",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AzimuthTooHigh": {
+      "v": 1,
+      "t": "Ingen förflyttning i sidled. För stor azimut.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Move": {
+      "v": 1,
+      "t": "för att förflytta till vägpunkten",
+      "s": 0,
+      "d": ""
+    },
+    "Message_CancelLateralSpeedYawLock": {
+      "v": 1,
+      "t": "för att ta bort sidohastigheten (girlås)",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StrafingRight": {
+      "v": 1,
+      "t": "Sidled höger {0}: {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StrafingLeft": {
+      "v": 1,
+      "t": "Sidled vänster {0}: {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReachAWaypointSuccessfully": {
+      "v": 1,
+      "t": "{0} kräver <<förflyttning i sidled>> för att nå en vägpunkt.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_TurnOn": {
+      "v": 1,
+      "t": "{0} har nytta av <<svänga på stället>>, annars kan fordonet bli för långsamt för att svänga effektivt.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_StrafingIsRequired": {
+      "v": 1,
+      "t": "<<förflyttning i sidled>> krävs för att följa vägpunkter medan vi pekar mot målet.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverAxisIsRequired": {
+      "v": 1,
+      "t": "<<svävningskontroll>> med svävningsaxeln krävs för att kunna styra höjden över huvud taget.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStationary": {
+      "v": 1,
+      "t": "<<stå still utan att krascha>> krävs, eftersom framdrivningen framåt kommer att stängas av eller vändas.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForwardsPropulsion": {
+      "v": 1,
+      "t": "<<backa>> krävs, eftersom framdrivningen framåt kommer att vändas.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReduceForwardWhileStillTurning": {
+      "v": 1,
+      "t": "Minska framåt och sluta med sidled vid sväng över: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReduceForwardWhileStillTurning_tip": {
+      "v": 1,
+      "t": "Så länge fordonet har mer än den här vinkeln kvar att svänga kör det framåt med bara 30 % effekt och slutar förflytta sig i sidled, så att det kan svänga snabbare.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage2": {
+      "v": 1,
+      "t": "Avståndet matas in i regulatormodulen som ärvärde och börvärdet hålls alltid på 0. Ett NEGATIVT styrvärde är en order framåt och ett POSITIVT styrvärde är en order bakåt. Styrvärdet minskas till 30 % så länge fordonet har mer än vinkeln i ”Minska framåt och sluta med sidled vid sväng över” kvar att svänga.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

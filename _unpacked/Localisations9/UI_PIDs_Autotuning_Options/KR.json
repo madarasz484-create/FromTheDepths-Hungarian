@@ -1,0 +1,89 @@
+{
+  "Items": {
+    "Attribute_TimePerSample": {
+      "v": 1,
+      "t": "샘플당 측정 시간 {0}초",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimePerSample_tip": {
+      "v": 1,
+      "t": "각 단계에서 가속도를 측정하는 데 걸리는 시간입니다. 이 값이 길수록 정확도가 높아지지만, 전체 과정이 너무 오래 걸리면 모든 것이 잘못될 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Steps": {
+      "v": 1,
+      "t": "단계 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Steps_tip": {
+      "v": 1,
+      "t": "-1~1 사이에서 측정할 단계 수입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RampingPoint": {
+      "v": 1,
+      "t": "램핑 지점 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RampingPoint_tip": {
+      "v": 1,
+      "t": "튜닝 시스템은 이 값까지 증가한 뒤 이 값의 음수까지 감소합니다. 롤, 피치, 요에는 30(도)이 적합합니다. 호버 축에는 50(미터)이 적합합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ErrorWeighting": {
+      "v": 1,
+      "t": "오차 가중치 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ErrorWeighting_tip": {
+      "v": 1,
+      "t": "이 도구는 램핑 시간(초)에 절대 위치 오차의 적분값과 이 오차 가중치를 곱한 값을 더해 오차를 측정합니다. 램핑 시간이 더 중요하면 이 값을 낮게 설정하세요. 정지 상태의 안정성이 더 중요하면 이 값을 높게 설정하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Gain": {
+      "v": 1,
+      "t": "이득 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Gain_tip": {
+      "v": 1,
+      "t": "kP(이득) 값입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DerivativeTime": {
+      "v": 1,
+      "t": "미분 시간 {0} [초]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DerivativeTime_tip": {
+      "v": 1,
+      "t": "kD(미분 시간)의 단위는 초입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IntegralTime": {
+      "v": 1,
+      "t": "적분 시간 {0} [초]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IntegralTime_tip": {
+      "v": 1,
+      "t": "kI(적분 시간)의 단위는 초입니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

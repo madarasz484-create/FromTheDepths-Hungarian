@@ -1,0 +1,425 @@
+{
+  "Items": {
+    "Type_AltFuse": {
+      "v": 1,
+      "t": "Altitude Fuse",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_AltFuse_Desc": {
+      "v": 1,
+      "t": "Ability to set an Altitude or Target Altitude for shell detonation.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_SquashHead": {
+      "v": 2,
+      "t": "Squash Head (HESH)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_SquashHead_Desc": {
+      "v": 1,
+      "t": "Concentrates explosives placed directly behind it into a shockwave that can create interior spalling and destroy chunks of vehicle walls.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_TimedFuse": {
+      "v": 1,
+      "t": "Timed fuse",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_TimedFuse_Desc": {
+      "v": 1,
+      "t": "Ability to set a timer for shell detonation",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_PenDepthFuse": {
+      "v": 1,
+      "t": "Penetration depth fuse",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_PenDepthFuse_Desc": {
+      "v": 1,
+      "t": "Ability to detonate after passing X meters of armour or Y seconds after hitting the first surface.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_GravRam": {
+      "v": 1,
+      "t": "Graviton Ram",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_GravRam_Desc": {
+      "v": 1,
+      "t": "The shell will exert a force equal to its unmitigated recoil on the vehicle it hits. Slightly reduces kinetic damage.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_HeavyHead": {
+      "v": 1,
+      "t": "Heavy head",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_HeavyHead_Desc": {
+      "v": 3,
+      "t": "Shell with high kinetic damage, but low armour piercing. Ideal against softer targets. Increases damage shed per metre to {0}%",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_APHead": {
+      "v": 1,
+      "t": "Armor piercing head",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_APHead_Desc": {
+      "v": 3,
+      "t": "High velocity and armour piercing, medium kinetic damage. Ideal against medium-strong armour and for most shells with a penetration depth fuse. Presence of this head sets HE/EMP/frag/flak/incendiary damage to {0}%.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_SkimmerTip": {
+      "v": 1,
+      "t": "Skimmer Tip",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_SkimmerTip_Desc": {
+      "v": 2,
+      "t": "The shell will have a 100% chance to skim back off the water surface and up into the air. Increases the angle of incidence for skimming from 15% to 30%.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_SabotHead": {
+      "v": 1,
+      "t": "Sabot head",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_SabotHead_Desc": {
+      "v": 5,
+      "t": "High velocity and even higher armour penetration/lower kinetic damage than the AP head, for use against extremely hard targets. Presence of this head sets HE/EMP/frag/flak/incendiary damage to {0}%. Reduces effective impact angle to {1}%.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_ShapedChargeHead": {
+      "v": 2,
+      "t": "Shaped charge head (HEAT)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_ShapedChargeHead_Desc": {
+      "v": 2,
+      "t": "Uses immediately connected explosive warheads to blast a stream of armour piercing copper into the target.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_HEHEad": {
+      "v": 1,
+      "t": "HE head",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_HEHEad_Desc": {
+      "v": 1,
+      "t": "Slow head that creates an explosion on detonation.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_FlakHead": {
+      "v": 3,
+      "t": "Munition defence head",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_FlakHead_Desc": {
+      "v": 4,
+      "t": "Slow head that creates an explosion that should only be used on incoming munitions and not vehicles. Higher radius, lower damage and is weaker against armour than a standard HE warhead",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_EMPHead": {
+      "v": 1,
+      "t": "EMP head",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_EMPHead_Desc": {
+      "v": 1,
+      "t": "Slow head with an EMP charge.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_FragHead": {
+      "v": 1,
+      "t": "Frag head",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_FragHead_Desc": {
+      "v": 1,
+      "t": "Slow head that creates a cloud of shrapnel on detonation.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_ShapedChargeSecondary": {
+      "v": 2,
+      "t": "Shaped charge secondary (HEAT)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_ShapedChargeSecondary_Desc": {
+      "v": 2,
+      "t": "Uses explosive charges connected behind it to blast a stream of armour piercing copper into the target. Allows dual warhead HEAT shells for penetration of ERA armour. A secondary warhead is 80% as powerful as a primary one with the same number of HE modules.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_StabFinBody": {
+      "v": 1,
+      "t": "Stabiliser fin body",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_StabFinBody_Desc": {
+      "v": 3,
+      "t": "Increases accuracy at the expense of speed. Fins have diminishing returns, so the first ones fitted are worth the most.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_FragWarheadBody": {
+      "v": 1,
+      "t": "Frag warhead body",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_FragWarheadBody_Desc": {
+      "v": 1,
+      "t": "Creates a cloud of shrapnel on detonation.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_HEWarheadBody": {
+      "v": 1,
+      "t": "HE warhead body",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_HEWarheadBody_Desc": {
+      "v": 1,
+      "t": "Creates an explosion on detonation",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_SolidWarheadBody": {
+      "v": 1,
+      "t": "Solid warhead body",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_SolidWarheadBody_Desc": {
+      "v": 1,
+      "t": "Adds a large amount of mass for kinetic damage, and allows for faster flight.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_SabotWarheadBody": {
+      "v": 1,
+      "t": "Sabot warhead body",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_SabotWarheadBody_Desc": {
+      "v": 3,
+      "t": "Increases AP but reduces kinetic damage. Presence of this warhead sets HE/EMP/frag/flak/incendiary damage to {0}%.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_GunCasing": {
+      "v": 1,
+      "t": "Gunpowder casing",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_GunCasing_Desc": {
+      "v": 3,
+      "t": "Standard propellant.\nCasings only count as 1/4 a normal part for ammo cost and reload calculations.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_RailgunCasing": {
+      "v": 1,
+      "t": "Railgun casing",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_RailgunCasing_Desc": {
+      "v": 4,
+      "t": "Increases the maximum rail energy that can be used to fire the shell.\nCasings only count as {0} a normal part for ammo cost and reload calculations.\nReduces recoil for rail energy used on capacity provided by railgun casings",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_EMPWarhead": {
+      "v": 2,
+      "t": "EMP warhead body",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_EMPWarhead_Desc": {
+      "v": 1,
+      "t": "Contains an EMP charge.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_HollowHead": {
+      "v": 1,
+      "t": "Hollow point head",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_HollowHead_Desc": {
+      "v": 3,
+      "t": "The hollow point head converts kinetic to impact damage. Impact damage ignores armour stacking and is not reduced by angled armour. If the block hit by it is destroyed the remaining damage is passed on to neighbouring blocks.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_BaseBleeder": {
+      "v": 1,
+      "t": "Base Bleeder",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_BaseBleeder_Desc": {
+      "v": 1,
+      "t": "Increases the shell's speed modifier by 0.15, but also destabilizes it so inaccuracy is multiplied by 1.35.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_InertialFuse": {
+      "v": 1,
+      "t": "Inertial Fuse",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_InertialFuse_Desc": {
+      "v": 1,
+      "t": "This fuse detonates when a course change is measured. Ricochets, shield reflections and water skims can set this off.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_FlakWarhead": {
+      "v": 4,
+      "t": "Munition defence body",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_FlakWarhead_Desc": {
+      "v": 5,
+      "t": "The munition defence warhead creates an explosion that is larger in radius that is for use against incoming enemy munitions. It is less damaging and is weaker against armour than a standard HE warhead.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_CavBase": {
+      "v": 1,
+      "t": "Supercavitation base",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_GravComp": {
+      "v": 1,
+      "t": "Grav. compensator",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_GravComp_Desc": {
+      "v": 1,
+      "t": "The grav. compensator adds a down force where possible to simulate the gravity strength of the aiming/firing altitude at all higher altitudes. This helps maintain accuracy when firing on high trajectories.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_Tracer": {
+      "v": 1,
+      "t": "Visible Tracer",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_Tracer_Desc": {
+      "v": 1,
+      "t": "The visible tracer increases the accuracy of shots fired after it as long as the subsequent shots are fairly quickly fired and have the same or similar muzzle velocity. Tracers make the shell more detectable for enemy counter-measures.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_Disruptor": {
+      "v": 1,
+      "t": "Disruptor Conduit",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_Disruptor_Desc": {
+      "v": 1,
+      "t": "The disruptor conduit scrambles shields it passes through, reducing their effective strength. This effect scales with the EMP charge of the shell. Delicate electronics take up a lot of space, reducing strength of all payloads to 50%.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_Defuser": {
+      "v": 1,
+      "t": "Emergency ejection defuse",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_Defuser_Desc": {
+      "v": 1,
+      "t": "This component is linked to the ejecting system attached to the autoloader and will automatically defuse the shell prior to its ejection, making it totally harmless. WARNING: works only when the shells are ejected.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_FireWarheadBody": {
+      "v": 1,
+      "t": "Incendiary body",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_FireWarheadBody_Desc": {
+      "v": 1,
+      "t": "Ignites a fire on detonation",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_FireHead": {
+      "v": 1,
+      "t": "Incendiary head",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_FireHead_Desc": {
+      "v": 1,
+      "t": "Ignites a fire on detonation",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_SmokeWarhead": {
+      "v": 1,
+      "t": "Smoke Warhead body",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_SmokeWarhead_v2_Desc": {
+      "v": 1,
+      "t": "Bursts into a smoke cloud. Only shells of 200mm or more make smoke. More of your shells bursting in the same cloud make it thicker.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    },
+    "Type_CavBase_v2_Desc": {
+      "v": 1,
+      "t": "The supercavitation base removes the slow down incurred by water at the cost of overall speed. It also removes entirely the chance of a projectile 'skimming' off the water.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\AdvCannonComponents\\Shell Modules\\ShellModuleDictionary.cs"
+    }
+  },
+  "Language": 1
+}

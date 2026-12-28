@@ -1,0 +1,353 @@
+{
+  "Items": {
+    "Tab_Pid": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Pid_Tip": {
+      "v": 1,
+      "t": "Justera PID-regulatorns inställningar och visa graferna",
+      "s": 0,
+      "d": ""
+    },
+    "Header_PidWorks": {
+      "v": 1,
+      "t": "Hur en PID fungerar",
+      "s": 0,
+      "d": ""
+    },
+    "Header_PidWorks_Tip": {
+      "v": 1,
+      "t": "Texten nedan förklarar hur en PID-regulator fungerar",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StandardForm": {
+      "v": 1,
+      "t": "Denna PID är på ”standardform”. Utgången är kP (e  +  I/Ti  +  Td d), där kP är förstärkningen, Ti integraltiden, Td derivatatiden, I integralen av felet över all tid och d felets förändringshastighet över tid. e är det aktuella felet.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_IntegralTime": {
+      "v": 1,
+      "t": "Ti är integraltiden. Om du ställer den på 2 sekunder försöker systemet korrigera alla tidigare integrerade fel under de kommande 2 sekunderna.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DerivativeTime": {
+      "v": 1,
+      "t": "Td är derivatatiden. Om du ställer den på 2 sekunder förutsäger systemet felet 2 sekunder framåt och försöker ta bort det nu. Att förutsäga felet 2 sekunder framåt är i regel mycket mycket osäkert, så håll denna term låg (till exempel hundradelar av en sekund)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SystemGain": {
+      "v": 1,
+      "t": "kP är systemets förstärkning. Börja med mycket små tal så att utgången inte mättas. Du får en varning när utgången mättas.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SettingTiToMaximumValue": {
+      "v": 1,
+      "t": "Du kan skapa en PI-regulator genom att ställa Td på 0. Du kan skapa en PD-regulator (gör inte det!) genom att ställa Ti på maxvärdet. Du kan skapa en P-regulator genom att ställa Td på 0 och Ti på maxvärdet.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Saturated": {
+      "v": 1,
+      "t": "Utgången mättad ({0}). Börvärde {1}. Aktuellt värde {2}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Normal": {
+      "v": 1,
+      "t": "Utgången är {0}. Börvärde {1}. Aktuellt värde {2}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Tip": {
+      "v": 1,
+      "t": "Visar utgången (styrvärdet) och varnar när utgången är mättad (-100% eller +100%). Om utgången är mättad, överväg att minska förstärkningen.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_NoneMode": {
+      "v": 1,
+      "t": "Inställningar för ’Inget-läge’",
+      "s": 0,
+      "d": ""
+    },
+    "Table_PidModeSettings": {
+      "v": 1,
+      "t": "Inställningar för PID-läge",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain": {
+      "v": 1,
+      "t": "<<Förstärkning>>: ",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Desc": {
+      "v": 1,
+      "t": "Ställ PID:ens förstärkning på {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Tip": {
+      "v": 1,
+      "t": "Justera PID:ens förstärkning. Börja lågt och öka bara om det behövs.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime_Desc": {
+      "v": 1,
+      "t": "Ställ PID:ens integraltid på {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime_Tip": {
+      "v": 1,
+      "t": "Justera PID:ens integraltid. Sätt ett högt värde för att stänga av integraltermen. Om värdet är lågt blir integralen mycket viktig.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime": {
+      "v": 1,
+      "t": "<<Derivata>>tid {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime_Desc": {
+      "v": 1,
+      "t": "Ställ PID:ens derivatatid på {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime_Tip": {
+      "v": 1,
+      "t": "Justera PID:ens derivatatid (förutsägelsetid). Sätt denna term mycket lågt för att bortse från den.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_FakeSetPointAdjustment": {
+      "v": 1,
+      "t": "Justering av falskt börvärde",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint": {
+      "v": 1,
+      "t": "Aktivera falskt börvärde",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Tip": {
+      "v": 1,
+      "t": "Skapa ett falskt börvärde så att ditt fordon till exempel kan köra med en elevation på 5 grader i stället för 0 grader.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Enable": {
+      "v": 1,
+      "t": "Aktivera det falska börvärdet",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Disable": {
+      "v": 1,
+      "t": "Inaktivera det falska börvärdet",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint": {
+      "v": 1,
+      "t": "<<Falskt>> börvärde: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint_Desc": {
+      "v": 2,
+      "t": "Ändra falskt börvärde från {0} till {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint_Tip": {
+      "v": 1,
+      "t": "Ändra det falska börvärdet",
+      "s": 0,
+      "d": ""
+    },
+    "Section_SetPointAdjustment": {
+      "v": 1,
+      "t": "Justering av börvärde",
+      "s": 0,
+      "d": ""
+    },
+    "String_Pid": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "String_None": {
+      "v": 1,
+      "t": "Ingen",
+      "s": 0,
+      "d": ""
+    },
+    "Section_TypeSelection": {
+      "v": 1,
+      "t": "Val av typ",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type": {
+      "v": 1,
+      "t": "Typ:",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type_Tip": {
+      "v": 1,
+      "t": "Välj vilken typ av regulator du vill använda. Om du väljer ’Ingen’ blir den returnerade styrsignalen alltid noll. Då kan du bygga in allmänna PID-regulatorer i din design utan att de krockar med AI:ns PID-regulatorer.",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type_Desc": {
+      "v": 2,
+      "t": "Använd regulatorn {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Desired": {
+      "v": 2,
+      "t": "Börvärde (set point)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Actual": {
+      "v": 2,
+      "t": "Ärvärde (process variable)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Drive": {
+      "v": 2,
+      "t": "Styrning (styrvariabel)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Simple": {
+      "v": 1,
+      "t": "Enkel",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoneConstant": {
+      "v": 1,
+      "t": "Ingen (konstant)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Integral": {
+      "v": 1,
+      "t": "Integral",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Saturated_NoSetPoint": {
+      "v": 1,
+      "t": "Utgången mättad ({0}). Fel {1}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Error": {
+      "v": 1,
+      "t": "Utgången är {0}. Fel {1}.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Error": {
+      "v": 1,
+      "t": "Fel (ärvärde - börvärde)",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_HelpPid": {
+      "v": 1,
+      "t": "Hjälp och förklaring av PID",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_HelpPid_Tip": {
+      "v": 1,
+      "t": "Läs om hur PID-regulatorer fungerar.",
+      "s": 0,
+      "d": ""
+    },
+    "String_SystemSetPointsp": {
+      "v": 2,
+      "t": "<color=red> Rött är systemets börvärde (SP). Detta är det önskade värdet.</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcessVariablePv": {
+      "v": 1,
+      "t": "<color=lime>Grönt är ärvärdet (PV). Detta är det aktuella värdet.</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcessVariablePv2": {
+      "v": 1,
+      "t": "<color=lime>Regulatorn har ett börvärde (SP) på 0, så för enkelhetens skull kan vi tolka den gröna linjen, som är ärvärdet (PV), som felet. Den ska föras så nära 0 (tunn svart linje) som möjligt.</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableCv": {
+      "v": 3,
+      "t": "<color=cyan>Blått är styrvariabeln (CV). Detta är utgången från PID:en och ingången till framdrivningssystemen. Dess max- och minvärden ligger överst respektive nederst i grafen.</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_NwhiteIs": {
+      "v": 3,
+      "t": "\nVitt är värdet på integraltermen (I * kP / Ti). Dess max- och minvärden ligger överst respektive nederst i grafen.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime": {
+      "v": 1,
+      "t": "<<Integral>>tid {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Off": {
+      "v": 1,
+      "t": "av",
+      "s": 0,
+      "d": ""
+    },
+    "Table_BasicMode": {
+      "v": 1,
+      "t": "Inställningar för ’Grundläge’",
+      "s": 0,
+      "d": ""
+    },
+    "String_Basic": {
+      "v": 1,
+      "t": "Grundläge",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Tip2": {
+      "v": 2,
+      "t": "Justera PID:ens förstärkning. Börja lågt och öka bara om det behövs. Ett litet, lätt fordon behöver mycket lägre förstärkning än ett stort. Skriv in den i rutan för att gå ned till 0.00001.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

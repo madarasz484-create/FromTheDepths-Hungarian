@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "Attribute_BearingAveragingTime": {
+      "v": 1,
+      "t": "Durée de moyenne du relèvement {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingAveragingTime_tip": {
+      "v": 2,
+      "t": "La durée sur laquelle les estimations de relèvement sont moyennées. Par exemple, avec une valeur de cinq, toutes les mesures de relèvement des cinq dernières secondes servent à calculer le relèvement filtré actuel. Une valeur faible réduit la latence mais augmente l'imprécision. Une valeur élevée donne des mesures plus précises contre les cibles lentes mais une latence plus grande contre les cibles rapides. Les anciennes mesures de relèvement sont corrigées avec votre position actuelle et la vitesse de l'ennemi avant d'être utilisées : vous pouvez donc régler une valeur assez élevée. 1 s convient à la plupart des situations.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RangeAveragingTime": {
+      "v": 1,
+      "t": "Durée de moyenne de la distance {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RangeAveragingTime_tip": {
+      "v": 2,
+      "t": "La durée sur laquelle les estimations de distance sont moyennées. Par exemple, avec une valeur de cinq, toutes les mesures de distance des cinq dernières secondes servent à calculer la distance filtrée actuelle. Une valeur faible réduit la latence mais augmente l'imprécision. Une valeur élevée donne des mesures plus précises contre les cibles lentes mais une latence plus grande contre les cibles rapides. Les anciennes mesures de relèvement sont corrigées avec votre position actuelle et la vitesse de l'ennemi avant d'être utilisées : vous pouvez donc régler une valeur assez élevée. 1 s convient à la plupart des situations.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedAveragingTime": {
+      "v": 1,
+      "t": "Durée de moyenne de la vitesse {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedAveragingTime_tip": {
+      "v": 2,
+      "t": "La vitesse est calculée en mesurant la variation de la position filtrée de l'ennemi pendant les dernières secondes du « temps de calcul de la vitesse ». Une valeur élevée ignore les oscillations rapides du mouvement de la cible mais se rétablit mal après un virage de l'ennemi. 2 s convient à la plupart des situations.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumDetectionPoints": {
+      "v": 1,
+      "t": "Points de détection minimum {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumDetectionPoints_tip": {
+      "v": 1,
+      "t": "Nombre minimal de points de détection à utiliser, prioritaire sur les durées de moyennage du relèvement et de la distance. Cela permet d'utiliser des durées de moyennage plus courtes sans perdre une cible ni revenir à la détection automatique quand les taux de détection sont faibles. Par exemple, si vous recevez 5 détections par seconde, réglez les durées de moyennage sur 1 s et ce paramètre sur 10 : 2 s de détections seront moyennées.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

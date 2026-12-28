@@ -1,0 +1,197 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Jak zbudować AI sterującą twoimi konstrukcjami.",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "AI",
+      "s": 0,
+      "d": ""
+    },
+    "1cbb051e-3466-4ad1-8b90-3e8bfb80e285_header": {
+      "v": 1,
+      "t": "Co to jest?",
+      "s": 0,
+      "d": ""
+    },
+    "1cbb051e-3466-4ad1-8b90-3e8bfb80e285_paragraph": {
+      "v": 1,
+      "t": "<<AI>> to konfigurowalna <<sztuczna inteligencja>>, dzięki której twoje pojazdy sterują się same (i przyjmują od gracza rozkazy ruchu i wyboru celu).",
+      "s": 0,
+      "d": ""
+    },
+    "994884f1-aaf8-4ccf-9e22-eb77452619b0_header": {
+      "v": 1,
+      "t": "Najważniejsze funkcje",
+      "s": 0,
+      "d": ""
+    },
+    "994884f1-aaf8-4ccf-9e22-eb77452619b0_paragraph": {
+      "v": 1,
+      "t": "<<Zaprojektuj>> swoją <<AI>> z użyciem <<kart AI>>, <<lokalnych kontrolerów uzbrojenia>> i <<sprzętu do wykrywania>>, aby twoja <<AI>> miała mózg, kontrolę nad uzbrojeniem i oczy.",
+      "s": 0,
+      "d": ""
+    },
+    "d68042f5-e16c-4852-a028-df14ebf7e83c_header": {
+      "v": 1,
+      "t": "Główne komponenty i mechanika AI",
+      "s": 0,
+      "d": ""
+    },
+    "a336eab5-fb56-4ef3-a8d4-749e73d383f4_header": {
+      "v": 1,
+      "t": "Komputer główny AI (mainframe)",
+      "s": 0,
+      "d": ""
+    },
+    "a336eab5-fb56-4ef3-a8d4-749e73d383f4_paragraph": {
+      "v": 1,
+      "t": "<<Komputer główny AI>> to rdzeń AI w pojeździe.",
+      "s": 0,
+      "d": ""
+    },
+    "d0cf71fe-03c9-4c69-be0a-b0bbe222b817_header": {
+      "v": 1,
+      "t": "Łącze bezprzewodowe",
+      "s": 0,
+      "d": ""
+    },
+    "d0cf71fe-03c9-4c69-be0a-b0bbe222b817_paragraph": {
+      "v": 1,
+      "t": "Podłącz <<nadajnik bezprzewodowy>> do komputera głównego. <<Odbiorniki bezprzewodowe>> w dowolnym miejscu okrętu zostaną połączone z tym komputerem głównym.",
+      "s": 0,
+      "d": ""
+    },
+    "734b2cf8-7427-47f0-b270-63e616fa32c8_header": {
+      "v": 1,
+      "t": "Lokalny kontroler uzbrojenia AI",
+      "s": 0,
+      "d": ""
+    },
+    "734b2cf8-7427-47f0-b270-63e616fa32c8_paragraph": {
+      "v": 1,
+      "t": "<<Lokalny kontroler uzbrojenia>> może używać broni umieszczonej w odległości do 2 bloków od niego  (nie po przekątnej). Jeśli jest połączony z komputerem głównym, atakuje cele komputera głównego.",
+      "s": 0,
+      "d": ""
+    },
+    "fab1b7e4-680c-4f01-8d92-1c99d26c059f_header": {
+      "v": 1,
+      "t": "Gniazda kart AI",
+      "s": 0,
+      "d": ""
+    },
+    "fab1b7e4-680c-4f01-8d92-1c99d26c059f_paragraph": {
+      "v": 1,
+      "t": "<<Gniazda kart AI>> pozwalają dodawać zaawansowane zachowania AI w postaci <<kart AI>>.",
+      "s": 0,
+      "d": ""
+    },
+    "0d02bf5d-d7e0-4676-9ed3-ccaba63b269d_header": {
+      "v": 1,
+      "t": "Karty AI",
+      "s": 0,
+      "d": ""
+    },
+    "0d02bf5d-d7e0-4676-9ed3-ccaba63b269d_paragraph": {
+      "v": 1,
+      "t": "Niektóre <<karty AI>> zawierają zaawansowane zachowania AI (np. priorytetyzację celów). Inne karty pozwalają używać większej liczby <<procedur zachowań>> i <<procedur dodatkowych>>. Wszystkie karty umieszcza się w <<gniazdach kart AI>>. ",
+      "s": 0,
+      "d": ""
+    },
+    "c722d738-9ce1-4809-b6cf-cb11556c072f_header": {
+      "v": 1,
+      "t": "Zachowania",
+      "s": 0,
+      "d": ""
+    },
+    "c722d738-9ce1-4809-b6cf-cb11556c072f_paragraph": {
+      "v": 1,
+      "t": "Zachowania to procedury, których dodanie wymaga wolnej karty. Ostatecznie to one określają, CO pojazd będzie próbował robić (zawis, ostrzał burtowy, taranowanie, nalot bombowy itp.). Przekazują polecenia aktywnej procedurze <<manewru>> przez moduł <<korektora>>. Naraz może być aktywne tylko jedno zachowanie, ale możesz mieć kilka skonfigurowanych i gotowych. Przełączasz je, naciskając <<C>> lub używając np. płytki stykowej.",
+      "s": 0,
+      "d": ""
+    },
+    "67b93f67-7ec7-4793-9271-4bfa6d91c775_header": {
+      "v": 1,
+      "t": "Korektor",
+      "s": 0,
+      "d": ""
+    },
+    "67b93f67-7ec7-4793-9271-4bfa6d91c775_paragraph": {
+      "v": 1,
+      "t": "Korektor dodano w kwietniu 2019. Odpowiada za wyznaczanie trasy (na lądzie i w wodzie), ograniczenia wysokości i unikanie kolizji (z innymi pojazdami). Prawidłowa konfiguracja korektora jest kluczowa, jeśli pojazd ma działać poprawnie.",
+      "s": 0,
+      "d": ""
+    },
+    "e0eefcc0-8411-4be1-92c5-9d98a3ab27c5_header": {
+      "v": 1,
+      "t": "Manewr",
+      "s": 0,
+      "d": ""
+    },
+    "e0eefcc0-8411-4be1-92c5-9d98a3ab27c5_paragraph": {
+      "v": 1,
+      "t": "Procedura manewru przyjmuje od zachowania polecenie <<skorygowane>> i określa, JAK pojazd wykona ten rozkaz. Niektóre procedury są przeznaczone głównie dla samolotów, a inne dla okrętów lub pojazdów lądowych. Każda w inny sposób korzysta z komponentów PID w AI.",
+      "s": 0,
+      "d": ""
+    },
+    "731c2532-9e1a-406e-b24d-fae133ecf9dc_header": {
+      "v": 1,
+      "t": "Dodatkowe",
+      "s": 0,
+      "d": ""
+    },
+    "731c2532-9e1a-406e-b24d-fae133ecf9dc_paragraph": {
+      "v": 1,
+      "t": "Procedury dodatkowe działają poza pętlą zachowanie -> korektor -> manewr i wykonują niezależny kod. Należą do nich np. sterowanie żaglami lub unikanie pocisków.",
+      "s": 0,
+      "d": ""
+    },
+    "63ac6eda-40d0-4128-bdbb-e5ae2aa6de13_header": {
+      "v": 1,
+      "t": "Obiekty celów AI",
+      "s": 0,
+      "d": ""
+    },
+    "63ac6eda-40d0-4128-bdbb-e5ae2aa6de13_paragraph": {
+      "v": 1,
+      "t": "<<Komputer główny AI>> przechowuje listę wszystkich wykrytych obiektów celów. Karta priorytetyzacji celów porządkuje tę listę według tego, do których celów należy strzelać najpierw.",
+      "s": 0,
+      "d": ""
+    },
+    "168f4bb5-ab54-4ada-aa62-3b6015eccd2d_header": {
+      "v": 1,
+      "t": "Sprzęt do wykrywania",
+      "s": 0,
+      "d": ""
+    },
+    "168f4bb5-ab54-4ada-aa62-3b6015eccd2d_paragraph": {
+      "v": 1,
+      "t": "Sprzętowi do wykrywania, dzięki któremu AI wykrywa cele, poświęcono osobną stronę pomocy.",
+      "s": 0,
+      "d": ""
+    },
+    "7820093d-8a23-4625-a6da-3bfb084589e1_header": {
+      "v": 1,
+      "t": "Konfiguracja",
+      "s": 0,
+      "d": ""
+    },
+    "7820093d-8a23-4625-a6da-3bfb084589e1_paragraph": {
+      "v": 1,
+      "t": "Niektóre komponenty AI można skonfigurować, patrząc na nie i naciskając klawisz <<Q>>. Całą AI (<<zachowania, manewry i procedury dodatkowe>>) dostosowuje się w głównym interfejsie, który można otworzyć na różne sposoby (m.in. patrząc na system AI i naciskając <<Q>> albo naciskając <<C>>).",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systemy",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

@@ -1,0 +1,413 @@
+{
+  "Items": {
+    "Attribute_DesiredGauge": {
+      "v": 1,
+      "t": "Calibre desejado {0} mm",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DesiredGauge_tip": {
+      "v": 1,
+      "t": "Mantém o calibre neste valor, mesmo que haja mais aumentos de calibre disponíveis",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinPackPercentage": {
+      "v": 3,
+      "t": "Compactação mínima: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinPackPercentage_tip": {
+      "v": 1,
+      "t": "O canhão não dispara até atingir esta porcentagem da capacidade máxima",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AimType": {
+      "v": 1,
+      "t": "Tipo de mira",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AimType_tip": {
+      "v": 1,
+      "t": "Alterar o tipo de mira",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxMuzzleVel": {
+      "v": 1,
+      "t": "A velocidade de boca máxima é {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxMuzzleVel_tip": {
+      "v": 1,
+      "t": "Se a velocidade de boca normal deste canhão for maior que isso, ela será reduzida a este valor",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle": {
+      "v": 1,
+      "t": "Ângulo de fragmentação: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle_tip": {
+      "v": 1,
+      "t": "O meio ângulo do cone de dispersão dos fragmentos. 180 faz os fragmentos explodirem em uma esfera completa.",
+      "s": 0,
+      "d": ""
+    },
+    "RotateOnReload": {
+      "v": 1,
+      "t": "Girar ao recarregar",
+      "s": 0,
+      "d": ""
+    },
+    "RotateOnReload_tip": {
+      "v": 1,
+      "t": "O cano deve girar enquanto recarrega?",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "Elevação em repouso: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "Define a elevação para a qual o cano volta quando está em repouso",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "Azimute em repouso: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "Define o azimute para o qual o cano volta quando está em repouso",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryIntensity": {
+      "v": 1,
+      "t": "Intensidade incendiária: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryIntensity_tip": {
+      "v": 1,
+      "t": "Intensidade dos incêndios provocados",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryOxidizer": {
+      "v": 1,
+      "t": "Oxidante incendiário: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryOxidizer_tip": {
+      "v": 1,
+      "t": "Fração do combustível incendiário a ser substituída por oxidante",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseCustomTracerColor": {
+      "v": 1,
+      "t": "Usar cor de traçante personalizada",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseCustomTracerColor_tip": {
+      "v": 1,
+      "t": "Ativa ou desativa a cor de traçante personalizada para o rastro do projétil",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TracerColor": {
+      "v": 1,
+      "t": "Cor do traçante",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TracerColor_tip": {
+      "v": 1,
+      "t": "A cor do rastro traçante atrás do projétil",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterAlignment": {
+      "v": 1,
+      "t": "Padrão alinhado a",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterAlignment_tip": {
+      "v": 1,
+      "t": "Ao longo do que o comprimento do padrão se estende antes de ser girado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterBomblets": {
+      "v": 1,
+      "t": "Submunições: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterBomblets_tip": {
+      "v": 2,
+      "t": "Em quantas submunições a calha de bombas divide cada projétil. Cada uma leva uma parte igual da carga útil. Um projétil com pouca carga útil para tantas é dividido em menos.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterLength": {
+      "v": 1,
+      "t": "Comprimento do padrão: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterLength_tip": {
+      "v": 1,
+      "t": "O comprimento da área coberta pelas submunições, ao longo da linha de tiro ou do curso do alvo. Aumenta sozinho se as submunições, de outra forma, cairiam dentro do raio de explosão umas das outras.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterRotation": {
+      "v": 1,
+      "t": "Rotação do padrão: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterRotation_tip": {
+      "v": 1,
+      "t": "Gira o padrão no sentido horário, visto de cima, a partir do que ele está alinhado. 90 coloca uma linha atravessando a linha de tiro.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterShape": {
+      "v": 1,
+      "t": "Forma do padrão",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterShape_tip": {
+      "v": 1,
+      "t": "A forma em que as submunições da calha de bombas caem, centrada no ponto de mira",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterWidth": {
+      "v": 1,
+      "t": "Largura do padrão: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterWidth_tip": {
+      "v": 1,
+      "t": "A largura da área coberta pelas submunições, transversal ao comprimento do padrão. Aumenta sozinha se as submunições, de outra forma, cairiam dentro do raio de explosão umas das outras.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth": {
+      "v": 1,
+      "t": "Profundidade da camada de simplificação: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth_tip": {
+      "v": 1,
+      "t": "0 = desligado. 1 simplifica todos os blocos internos (só a camada mais externa fica detalhada). Valores maiores mantêm mais camadas internas detalhadas. Reduz o número de vértices em CRAMs grandes.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterSpeedVariation": {
+      "v": 1,
+      "t": "Variação de velocidade das submunições: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterSpeedVariation_tip": {
+      "v": 1,
+      "t": "Lança algumas submunições para baixo com mais força que outras, para que caiam uma após a outra. Cada uma ainda cai no seu próprio ponto. A primeira cai antes da última, com esta parte do tempo de queda de antecedência. Com 0, todas caem juntas.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers": {
+      "v": 1,
+      "t": "Ocultar interior, manter camadas externas: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers_tip": {
+      "v": 1,
+      "t": "0 = desligado. 1 oculta os blocos dentro do canhão CRAM e mantém só a camada externa. 2 mantém duas camadas, e assim por diante. Blocos ocultos continuam funcionando. CRAMs grandes são desenhados mais rápido.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterReleaseInterval": {
+      "v": 1,
+      "t": "Intervalo de lançamento das submunições: {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterReleaseInterval_tip": {
+      "v": 1,
+      "t": "Solta as submunições uma de cada vez, com estes segundos entre elas, começando pela ponta mais próxima do padrão. Cada uma ainda mira no seu próprio ponto. O canhão não dispara de novo até a última sair. Com 0, todas são soltas juntas.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunHorizontalSpread": {
+      "v": 1,
+      "t": "Dispersão horizontal: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunHorizontalSpread_tip": {
+      "v": 3,
+      "t": "O quanto os subprojéteis se espalham de um lado ao outro. O padrão cresce com a distância.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles": {
+      "v": 1,
+      "t": "Subprojéteis: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles_tip": {
+      "v": 1,
+      "t": "Em quantos subprojéteis um cano de espingarda dispara cada projétil. Cada um leva uma parte igual do projétil; um projétil compactado com pouco demais para tantos é disparado em menos.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape": {
+      "v": 1,
+      "t": "Forma da dispersão",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape_tip": {
+      "v": 1,
+      "t": "A forma em que os subprojéteis de um cano de espingarda se espalham, centrada para onde o cano aponta",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunVerticalSpread": {
+      "v": 1,
+      "t": "Dispersão vertical: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunVerticalSpread_tip": {
+      "v": 3,
+      "t": "O quanto os subprojéteis se espalham para cima e para baixo. O padrão cresce com a distância. Uma linha não a usa.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunSpeedVariation": {
+      "v": 1,
+      "t": "Variação de velocidade dos subprojéteis: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunSpeedVariation_tip": {
+      "v": 1,
+      "t": "Dispara alguns subprojéteis mais rápido que outros, para que cheguem um após o outro. Cada um ainda vai para o seu próprio lugar na dispersão. O primeiro chega antes do último, com esta parte do tempo de voo de antecedência. Com 0, todos são disparados na mesma velocidade.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId": {
+      "v": 1,
+      "t": "ID do decorador de munição",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId_tip": {
+      "v": 1,
+      "t": "Veste os projéteis deste canhão com as decorações de um bloco decorador de munição",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellsSpin": {
+      "v": 1,
+      "t": "Giro dos projéteis",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellsSpin_tip": {
+      "v": 1,
+      "t": "Desligue para os projéteis não girarem em voo, mantendo suas decorações na posição certa",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail": {
+      "v": 1,
+      "t": "Rastro dos projéteis",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail_tip": {
+      "v": 1,
+      "t": "Desligue para disparar os projéteis sem rastro",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength": {
+      "v": 1,
+      "t": "Comprimento do rastro {0}x",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength_tip": {
+      "v": 1,
+      "t": "O comprimento do rastro atrás de cada projétil. 1 é o comprimento normal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunOn": {
+      "v": 1,
+      "t": "Espingarda",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunOn_tip": {
+      "v": 1,
+      "t": "Dispara cada projétil como uma rajada de subprojéteis menores, no padrão definido abaixo. Uma calha de bombas lança suas submunições em vez disso.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles_v2": {
+      "v": 1,
+      "t": "Subprojéteis: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles_v2_tip": {
+      "v": 2,
+      "t": "Em quantos subprojéteis a espingarda dispara cada projétil. Cada um leva uma parte igual do projétil. Um projétil com pouco conteúdo para tantos é disparado em menos.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape_v2": {
+      "v": 1,
+      "t": "Forma da dispersão",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape_v2_tip": {
+      "v": 1,
+      "t": "A forma em que os subprojéteis da espingarda se espalham, centrada para onde o cano aponta",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

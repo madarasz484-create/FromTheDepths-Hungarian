@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Return_Description": {
+      "v": 1,
+      "t": "Change l'élément contrôlé ({0}).",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TriggerPulse": {
+      "v": 1,
+      "t": "<color=orange>Impulsion de déclenchement</color>. Toute valeur différente de 0 déclenche la sélection de l'élément ({0}) indiqué dans le menu déroulant. Cette entrée est inutile si vous utilisez le <<Signal de cycle>> ou le <<Signal de sélection>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_CyclingSignal": {
+      "v": 1,
+      "t": "<color=orange>Signal de cycle</color>. Arrondi à un entier et utilisé pour passer à un autre élément ({0}). Par ex. une valeur de 1 choisit l'élément suivant ({0}) de la liste et -1 l'élément précédent ({0}). Si l'<<Impulsion de déclenchement>> est connectée, cela ne se produit que lorsque l'impulsion est > 0. Cette entrée est ignorée si le <<Signal de sélection>> est connecté.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_SelectionSignal": {
+      "v": 1,
+      "t": "<color=orange>Signal de sélection</color>. Arrondi à un entier et utilisé pour choisir un nouvel élément ({0}). Par ex. une valeur de 1 choisit le premier élément ({0}) de la liste. Une valeur inférieure à 1 ne fait rien. Si la valeur est 3 mais qu'il n'y a que 2 éléments ({0}), la sélection reboucle sur le premier élément ({0}). Si l'<<Impulsion de déclenchement>> est connectée, cela ne se produit que lorsque l'impulsion est > 0. Cette entrée remplace le <<Signal de cycle>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IndexSelect": {
+      "v": 1,
+      "t": "{0} : sélection d'index\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IndexCycle": {
+      "v": 1,
+      "t": "{0} : cycle d'index\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IDSelect": {
+      "v": 1,
+      "t": "{0} : sélection d'ID\n{1}\nID : {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Changer": {
+      "v": 1,
+      "t": "{0} : changeur\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_WhatClickingDoes": {
+      "v": 1,
+      "t": "Sélectionner cet élément ({0}) à la réception d'une <<Impulsion de déclenchement>> > 0 (si aucune autre entrée n'est reliée)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_OwnACharacterPackDlc": {
+      "v": 1,
+      "t": "<color=orange>Vous devez posséder un DLC de pack de personnages pour utiliser cette fonction</color>",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

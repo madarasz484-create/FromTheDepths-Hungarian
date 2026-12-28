@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "Attribute_BearingAveragingTime": {
+      "v": 1,
+      "t": "Mittelungszeit Peilung {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingAveragingTime_tip": {
+      "v": 2,
+      "t": "Der Zeitraum, über den Peilungsschätzungen gemittelt werden. Setzt du dies z. B. auf fünf, werden alle Peilungsmessungen der letzten fünf Sekunden zur Berechnung der aktuellen gefilterten Peilung verwendet. Niedrige Werte führen zu geringerer Verzögerung, aber höherer Ungenauigkeit. Hohe Werte führen zu genaueren Messungen gegen langsame Ziele, aber zu größeren Verzögerungen gegen schnellere Ziele. Alte Peilungsmessungen werden vor der Verwendung mit deiner aktuellen Position und der Feindgeschwindigkeit korrigiert, daher kannst du diesen Wert recht hoch setzen. 1s sollte in den meisten Situationen funktionieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RangeAveragingTime": {
+      "v": 1,
+      "t": "Mittelungszeit Entfernung {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RangeAveragingTime_tip": {
+      "v": 2,
+      "t": "Der Zeitraum, über den Entfernungsschätzungen gemittelt werden. Setzt du dies z. B. auf fünf, werden alle Entfernungsmessungen der letzten fünf Sekunden zur Berechnung der aktuellen gefilterten Entfernung verwendet. Niedrige Werte führen zu geringerer Verzögerung, aber höherer Ungenauigkeit. Hohe Werte führen zu genaueren Messungen gegen langsame Ziele, aber zu größeren Verzögerungen gegen schnellere Ziele. Alte Peilungsmessungen werden vor der Verwendung mit deiner aktuellen Position und der Feindgeschwindigkeit korrigiert, daher kannst du diesen Wert recht hoch setzen. 1s sollte in den meisten Situationen funktionieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedAveragingTime": {
+      "v": 1,
+      "t": "Mittelungszeit Geschwindigkeit {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedAveragingTime_tip": {
+      "v": 2,
+      "t": "Die Geschwindigkeit wird aus der Änderung der gefilterten Feindposition während der 'Mittelungszeit Geschwindigkeit' berechnet. Höhere Werte glätten schnelle Schwankungen der Zielbewegung, reagieren aber schlecht, nachdem ein Feind gewendet hat. 2s sollten in den meisten Situationen reichen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumDetectionPoints": {
+      "v": 1,
+      "t": "Min. Erfassungspunkte {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumDetectionPoints_tip": {
+      "v": 1,
+      "t": "Die Mindestanzahl der zu verwendenden Erfassungspunkte; überschreibt die Mittelungszeiten für Peilung/Entfernung. So kannst du kürzere Mittelungszeiten nutzen, ohne bei niedriger Erfassungsrate ein Ziel zu verlieren oder auf die automatische Erfassung zurückzufallen. Beispiel: Erhältst du 5 Erfassungen pro Sekunde, setzt die Mittelungszeiten auf 1s und diesen Wert auf 10, werden Erfassungen aus 2s gemittelt.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

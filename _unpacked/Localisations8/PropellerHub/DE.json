@@ -1,0 +1,563 @@
+{
+  "Items": {
+    "Tip_Thrust": {
+      "v": 1,
+      "t": "Schub: {0}/{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Direction_Forward": {
+      "v": 1,
+      "t": "Vorwärts",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Direction_Reverse": {
+      "v": 1,
+      "t": "Rückwärts",
+      "s": 0,
+      "d": ""
+    },
+    "Error_RotationBlocked": {
+      "v": 1,
+      "t": "Blattdrehung ist blockiert!",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PropOutputScaled": {
+      "v": 1,
+      "t": "Schub skaliert auf:",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Power": {
+      "v": 1,
+      "t": "Leistungsbedarf: {0}/{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AverageClearance": {
+      "v": 1,
+      "t": "Freiraum",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ClearanceEfficiency": {
+      "v": 1,
+      "t": "Freiraum unter {0}%, Effizienz",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_OverlapLoss": {
+      "v": 1,
+      "t": "Freiraumverlust durch Überlappung",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TotalEffectiveArea": {
+      "v": 1,
+      "t": "Effektive Fläche",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ThrustPerArea": {
+      "v": 1,
+      "t": "Schub pro Fläche",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ThrustPerPower": {
+      "v": 1,
+      "t": "Schub pro Leistung",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TimeToReachMax": {
+      "v": 1,
+      "t": "Zeit bis 100% Schub",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AsymmetryLowThrust": {
+      "v": 1,
+      "t": "Asymmetrisch, Schub reduziert auf",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AirDensityLowThrust": {
+      "v": 1,
+      "t": "Geringe Luftdichte, Schub reduziert auf",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Direction": {
+      "v": 1,
+      "t": "Schubrichtung:",
+      "s": 0,
+      "d": ""
+    },
+    "Header_InvertRotation": {
+      "v": 1,
+      "t": "Modelldrehung umkehren (nur optisch)",
+      "s": 0,
+      "d": ""
+    },
+    "UpToggle": {
+      "v": 1,
+      "t": "Darstellung des 'oberen' Blatts aktivieren.",
+      "s": 0,
+      "d": ""
+    },
+    "DownToggle": {
+      "v": 1,
+      "t": "Darstellung des 'unteren' Blatts aktivieren.",
+      "s": 0,
+      "d": ""
+    },
+    "LeftToggle": {
+      "v": 1,
+      "t": "Darstellung des 'linken' Blatts aktivieren.",
+      "s": 0,
+      "d": ""
+    },
+    "RightToggle": {
+      "v": 1,
+      "t": "Darstellung des 'rechten' Blatts aktivieren.",
+      "s": 0,
+      "d": ""
+    },
+    "UpAngle": {
+      "v": 1,
+      "t": "Drehung des 'oberen' Blatts {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "UpAngle_tip": {
+      "v": 2,
+      "t": "Dreht das 'obere' Blatt",
+      "s": 0,
+      "d": ""
+    },
+    "DownAngle": {
+      "v": 1,
+      "t": "Drehung des 'unteren' Blatts {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "DownAngle_tip": {
+      "v": 2,
+      "t": "Dreht das 'untere' Blatt",
+      "s": 0,
+      "d": ""
+    },
+    "LeftAngle": {
+      "v": 1,
+      "t": "Drehung des 'linken' Blatts {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "LeftAngle_tip": {
+      "v": 2,
+      "t": "Dreht das 'linke' Blatt",
+      "s": 0,
+      "d": ""
+    },
+    "RightAngle": {
+      "v": 1,
+      "t": "Drehung des 'rechten' Blatts {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "RightAngle_tip": {
+      "v": 2,
+      "t": "Dreht das 'rechte' Blatt",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BladeShape": {
+      "v": 1,
+      "t": "Blattform",
+      "s": 0,
+      "d": ""
+    },
+    "Header_EndEffectOptional": {
+      "v": 1,
+      "t": "Blattspitze (optional)",
+      "s": 0,
+      "d": ""
+    },
+    "Header_StartEffectOptional": {
+      "v": 1,
+      "t": "Blattwurzel (optional)",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BladeHub": {
+      "v": 1,
+      "t": "Blattnabe",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Iron": {
+      "v": 1,
+      "t": "Eisen",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RedCedar": {
+      "v": 1,
+      "t": "Rotzeder",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Alloy": {
+      "v": 1,
+      "t": "Legierung",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_HeavyArmour": {
+      "v": 1,
+      "t": "Schwere Panzerung",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Lead": {
+      "v": 1,
+      "t": "Blei",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Metal": {
+      "v": 1,
+      "t": "Metall",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Rubber": {
+      "v": 1,
+      "t": "Gummi",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Stone": {
+      "v": 1,
+      "t": "Stein",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Wing": {
+      "v": 1,
+      "t": "Flügel",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Applique": {
+      "v": 1,
+      "t": "Zusatzpanzerung",
+      "s": 0,
+      "d": ""
+    },
+    "Header_VisualNodes": {
+      "v": 1,
+      "t": "Optische Knoten",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ApplyPreset": {
+      "v": 1,
+      "t": "Voreinstellung anwenden: Standard",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ApplyPreset2": {
+      "v": 1,
+      "t": "Voreinstellung anwenden: linear",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ApplyPreset2_Tip": {
+      "v": 1,
+      "t": "Ein einzelner Knoten, der nichts beeinflusst",
+      "s": 0,
+      "d": ""
+    },
+    "Button_InsertNode": {
+      "v": 1,
+      "t": "Knoten einfügen ▼",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Delete": {
+      "v": 1,
+      "t": "Löschen ▲",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ReorderNodes": {
+      "v": 1,
+      "t": "Knoten neu ordnen",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BladeOn/Off": {
+      "v": 1,
+      "t": "Blatt an/aus und Versatz",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Options": {
+      "v": 1,
+      "t": "Optionen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyDesign": {
+      "v": 1,
+      "t": "Design kopieren",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteDesign": {
+      "v": 1,
+      "t": "Design einfügen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AllOnVehicle": {
+      "v": 1,
+      "t": "Auf alle im Fahrzeug anwenden",
+      "s": 0,
+      "d": ""
+    },
+    "Header_InvertRotation_tip": {
+      "v": 1,
+      "t": "Umschalten, um in die andere Richtung zu drehen",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeRotation": {
+      "v": 1,
+      "t": "Blattdrehung {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeRotation_tip": {
+      "v": 1,
+      "t": "Die Drehung ('Anstellwinkel') der Blätter an der Nabe",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeWidth": {
+      "v": 1,
+      "t": "Blattbreite {0}",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeWidth_tip": {
+      "v": 1,
+      "t": "Ein Multiplikator für die Breite des Blatts",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeThickness": {
+      "v": 1,
+      "t": "Blattdicke {0}",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeThickness_tip": {
+      "v": 1,
+      "t": "Ein Multiplikator für die Dicke des Blatts",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeUniformFraction": {
+      "v": 1,
+      "t": "Länge Spitzenverjüngung {0}",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeUniformFraction_tip": {
+      "v": 1,
+      "t": "Verjüngt das Blatt zur Spitze hin. 0 schaltet die Verjüngung ab.",
+      "s": 0,
+      "d": ""
+    },
+    "VisualPower": {
+      "v": 1,
+      "t": "Kurvenexponent {0}",
+      "s": 0,
+      "d": ""
+    },
+    "VisualPower_tip": {
+      "v": 1,
+      "t": "Bestimmt die Form der Verjüngung.",
+      "s": 0,
+      "d": ""
+    },
+    "VisualWidth": {
+      "v": 1,
+      "t": "Endbreite {0}",
+      "s": 0,
+      "d": ""
+    },
+    "VisualWidth_tip": {
+      "v": 1,
+      "t": "Die kleinste Breite, auf die sich das Blattende verjüngt.",
+      "s": 0,
+      "d": ""
+    },
+    "VisualStartExtent": {
+      "v": 1,
+      "t": "Länge Wurzelverjüngung {0}",
+      "s": 0,
+      "d": ""
+    },
+    "VisualStartExtent_tip": {
+      "v": 1,
+      "t": "Verjüngt das Blatt an der Nabe. 0 schaltet die Verjüngung ab.",
+      "s": 0,
+      "d": ""
+    },
+    "VisualStartExtentMinimum": {
+      "v": 1,
+      "t": "Mindestbreite {0}",
+      "s": 0,
+      "d": ""
+    },
+    "VisualStartExtentMinimum_tip": {
+      "v": 1,
+      "t": "Legt die Mindestbreite der Verjüngung an der Nabe fest.",
+      "s": 0,
+      "d": ""
+    },
+    "ForwardsOffset": {
+      "v": 1,
+      "t": "Blattversatz {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "ForwardsOffset_tip": {
+      "v": 1,
+      "t": "Verschiebt den Verbindungspunkt zwischen Blatt und Nabe",
+      "s": 0,
+      "d": ""
+    },
+    "VerticalOffset": {
+      "v": 1,
+      "t": "Vertikaler Versatz {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "VerticalOffset_tip": {
+      "v": 1,
+      "t": "Schiebt das Blatt an der Nabe nach unten",
+      "s": 0,
+      "d": ""
+    },
+    "ExtraProjection": {
+      "v": 1,
+      "t": "Zusätzliche Länge {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "ExtraProjection_tip": {
+      "v": 1,
+      "t": "Verlängert das Blatt optisch",
+      "s": 0,
+      "d": ""
+    },
+    "NodeWidth": {
+      "v": 1,
+      "t": "Breite {0}",
+      "s": 0,
+      "d": ""
+    },
+    "NodeWidth_tip": {
+      "v": 1,
+      "t": "Ändert die Breite des Blatts an diesem Kontrollpunkt",
+      "s": 0,
+      "d": ""
+    },
+    "NodeThickness": {
+      "v": 1,
+      "t": "Dicke {0}",
+      "s": 0,
+      "d": ""
+    },
+    "NodeThickness_tip": {
+      "v": 1,
+      "t": "Ändert die Dicke des Blatts an diesem Kontrollpunkt",
+      "s": 0,
+      "d": ""
+    },
+    "NodeRotation": {
+      "v": 1,
+      "t": "Drehung {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "NodeRotation_tip": {
+      "v": 1,
+      "t": "Dreht das Blatt an diesem Kontrollpunkt",
+      "s": 0,
+      "d": ""
+    },
+    "NodePosition": {
+      "v": 1,
+      "t": "{0} entlang des Blatts",
+      "s": 0,
+      "d": ""
+    },
+    "NodePosition_tip": {
+      "v": 1,
+      "t": "Die Position dieses Kontrollpunkts auf dem Blatt.",
+      "s": 0,
+      "d": ""
+    },
+    "NodeEdge": {
+      "v": 1,
+      "t": "Vorderkante verschoben {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "NodeEdge_tip": {
+      "v": 1,
+      "t": "Verschiebt die Vorderkante an diesem Kontrollpunkt nach vorne oder hinten.",
+      "s": 0,
+      "d": ""
+    },
+    "NodeShaping": {
+      "v": 1,
+      "t": "Wölbung {0}",
+      "s": 0,
+      "d": ""
+    },
+    "NodeShaping_tip": {
+      "v": 1,
+      "t": "Höhere Werte erzeugen an diesem Kontrollpunkt eine konvexe Oberseite und eine konkave Unterseite.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Texture": {
+      "v": 1,
+      "t": "Textur",
+      "s": 0,
+      "d": ""
+    },
+    "SpinMultiplier": {
+      "v": 1,
+      "t": "Drehrate vortäuschen * {0}",
+      "s": 0,
+      "d": ""
+    },
+    "SpinMultiplier_tip": {
+      "v": 1,
+      "t": "Täuscht die Drehanimation vor",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

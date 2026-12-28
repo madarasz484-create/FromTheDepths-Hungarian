@@ -1,0 +1,353 @@
+{
+  "Items": {
+    "PivotDesc": {
+      "v": 1,
+      "t": "Orbit: {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Avatar\\AvatarCamera\\Cams\\ConstructFocusMode.cs"
+    },
+    "String_StartEngine": {
+      "v": 1,
+      "t": "Press {0} to drive",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Avatar\\Control\\Hud\\HudDisplay.cs"
+    },
+    "String_StopEngine": {
+      "v": 1,
+      "t": "Press {0} to stop",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Avatar\\Control\\Hud\\HudDisplay.cs"
+    },
+    "String_FindConstruct": {
+      "v": 1,
+      "t": "Find a construct to drive...",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Avatar\\Control\\Hud\\HudDisplay.cs"
+    },
+    "String_AddController": {
+      "v": 1,
+      "t": "Place a vehicle controller to drive...",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Avatar\\Control\\Hud\\HudDisplay.cs"
+    },
+    "Attribute_Yaw": {
+      "v": 1,
+      "t": "Yaw {0}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\FocusOption.cs"
+    },
+    "Attribute_Yaw_tip": {
+      "v": 1,
+      "t": "The yaw of the camera point. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\FocusOption.cs"
+    },
+    "Attribute_Pitch": {
+      "v": 1,
+      "t": "Pitch {0}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\FocusOption.cs"
+    },
+    "Attribute_Pitch_tip": {
+      "v": 1,
+      "t": "The pitch of the camera point. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\FocusOption.cs"
+    },
+    "Attribute_PivotDistance": {
+      "v": 1,
+      "t": "Orbit distance {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\FocusOption.cs"
+    },
+    "Attribute_PivotDistance_tip": {
+      "v": 1,
+      "t": "The distance between camera and focus point. ",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\FocusOption.cs"
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Camera focus points",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\ConstructFocusEditorUi.cs"
+    },
+    "GeneralTab": {
+      "v": 1,
+      "t": "General",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "IsDefault": {
+      "v": 1,
+      "t": "Is the default",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "IsDefaultTip": {
+      "v": 1,
+      "t": "Set this as the default",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "RemoveRoll": {
+      "v": 1,
+      "t": "[Stabilise] Remove roll",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "RemoveRollTip": {
+      "v": 1,
+      "t": "Removes any roll so the view is stabilised",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "RemovePitch": {
+      "v": 1,
+      "t": "[Stabilise] Remove pitch",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "RemovePitchTip": {
+      "v": 1,
+      "t": "Removes any pitch so the view is stabilised",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "RemoveYaw": {
+      "v": 1,
+      "t": "[Stabilise] Remove yaw",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "RemoveYawTip": {
+      "v": 1,
+      "t": "Removes any yaw so the view is stabilised",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "RelocateCom": {
+      "v": 1,
+      "t": "[Relocate] Relocate to Centre of Mass",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "RelocateComTip": {
+      "v": 1,
+      "t": "Relocated the camera to the centre of mass of the hull",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "MaintainPoint": {
+      "v": 1,
+      "t": "[Adjust] Maintain point above the \"skin\" of the hull",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "MaintainPointTip": {
+      "v": 1,
+      "t": "Automatically moves the point to be above the skin of the hull",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "ApplyToCam": {
+      "v": 2,
+      "t": "Reset camera\n[Reset]",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "CopyFrom": {
+      "v": 2,
+      "t": "Copy from camera\n[Save]\n<<{0}>>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "DuplicateCopy": {
+      "v": 1,
+      "t": "Duplicate a copy",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "SelectThis": {
+      "v": 1,
+      "t": "Select this camera option. <color=red>Right click to delete it</color>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "AddNewOption": {
+      "v": 1,
+      "t": "Add new camera option",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "DropDown_CameraPositionsShared": {
+      "v": 1,
+      "t": "Use shared camera positions",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "DropDown_CameraPositionsShared_Tip": {
+      "v": 1,
+      "t": "Use the camera positions saved by other players",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "DropDown_CameraPositionsCustom": {
+      "v": 1,
+      "t": "Use custom camera positions",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "DropDown_CameraPositionsCustom_Tip": {
+      "v": 1,
+      "t": "Use player-specific camera positions",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "MaintainLosByMoving": {
+      "v": 1,
+      "t": "[Adjust] Maintain LOS by moving camera forwards",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "MaintainLosByMovingTip": {
+      "v": 2,
+      "t": "Automatically point the camera forwards so that the vehicle is not in the way of the line of sight",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "MaintainLosByUnrendering": {
+      "v": 1,
+      "t": "[Adjust] Maintain LOS by unrendering vehicle",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "MaintainLosByUnrenderingTip": {
+      "v": 1,
+      "t": "Automatically disable rendering of the vehicle if it gets in the way of fire mode.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "MaintainLosWithCutAways": {
+      "v": 2,
+      "t": "[Adjust] Maintain LOS by creating a tunnel through the vehicle",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "MaintainLosWithCutAwaysTip": {
+      "v": 2,
+      "t": "Automatically un-render bits of the vehicle that block the LOS in fire mode.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "KeepAboveWater": {
+      "v": 1,
+      "t": "[Adjust] Keep above water",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "KeepAboveWaterTip": {
+      "v": 1,
+      "t": "keeps the camera above water as long as the camera point is above water",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "String_SwapActiveController": {
+      "v": 1,
+      "t": "Swap cont.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Avatar\\Control\\Hud\\HudDisplay.cs"
+    },
+    "SELECTED": {
+      "v": 1,
+      "t": "<&SELECTED&>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\ConstructFocusEditor.cs"
+    },
+    "None": {
+      "v": 1,
+      "t": "[Disabled] No firing mode adjustments",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "NoneTip": {
+      "v": 1,
+      "t": "No adjustments to the focus point when in fire mode.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "Header_SaveCameraSettings": {
+      "v": 1,
+      "t": "Move camera to slot number",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "SelectSlot": {
+      "v": 1,
+      "t": "Select this slot",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "Header_CameraOptions": {
+      "v": 1,
+      "t": "Options",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "Header_Stabilisation": {
+      "v": 1,
+      "t": "Stabilisation",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "WalkingMode": {
+      "v": 1,
+      "t": "[Stabilise] Walking mode",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "WalkingModeTip": {
+      "v": 1,
+      "t": "Removes stabilisation as you manually move the camera, to make it easier to inspect your vehicle. Returning to the focus point (TAB) will re-enable stabilisation.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "Header_Repositioning": {
+      "v": 1,
+      "t": "Repositioning",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "Header_FireControl": {
+      "v": 1,
+      "t": "Fire control",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "Header_NameAndDefault": {
+      "v": 1,
+      "t": "Name",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "Header_Tweaking": {
+      "v": 1,
+      "t": "Tweaking",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "Header_CameraOptions2": {
+      "v": 1,
+      "t": "Cameras",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    },
+    "SharedOrUser": {
+      "v": 1,
+      "t": "Use shared (recommended) or personal camera positions?",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Ftd\\Constructs\\Modules\\Main\\CameraOptions\\Ui\\GeneralTab.cs"
+    }
+  },
+  "Language": 1
+}

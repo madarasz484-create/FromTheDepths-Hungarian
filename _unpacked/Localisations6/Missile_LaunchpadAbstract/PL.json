@@ -1,0 +1,275 @@
+{
+  "Items": {
+    "Param_WarheadArmDelay": {
+      "v": 1,
+      "t": "Opóźnienie uzbrojenia głowicy",
+      "s": 0,
+      "d": ""
+    },
+    "Param_WarheadArmDelay_Desc": {
+      "v": 1,
+      "t": "Rakieta nie wybuchnie, dopóki od odpalenia nie upłynie ten czas",
+      "s": 0,
+      "d": ""
+    },
+    "Param_WarheadArmDelay_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Param_GuideActDelay": {
+      "v": 1,
+      "t": "Opóźnienie aktywacji naprowadzania",
+      "s": 0,
+      "d": ""
+    },
+    "Param_GuideActDelay_Desc": {
+      "v": 1,
+      "t": "Naprowadzanie włączy się po upływie tego czasu od odpalenia",
+      "s": 0,
+      "d": ""
+    },
+    "Param_GuideActDelay_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectElev_Desc": {
+      "v": 1,
+      "t": "Rakieta zostanie wyrzucona z wyrzutni pod tym kątem podniesienia",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectElev_Format": {
+      "v": 1,
+      "t": "{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectAzi": {
+      "v": 1,
+      "t": "Azymut wyrzutu",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectAzi_Desc": {
+      "v": 1,
+      "t": "Rakieta zostanie wyrzucona z wyrzutni pod tym azymutem",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectAzi_Format": {
+      "v": 1,
+      "t": "{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FreeSpaceUsedFor": {
+      "v": 1,
+      "t": "Wolna przestrzeń wewnętrzna na",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FreeSpaceUsedFor_Desc": {
+      "v": 1,
+      "t": "Wolna objętość wewnętrzna niektórych komponentów zostanie wykorzystana w tym celu",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ThrustBeforeLocking": {
+      "v": 1,
+      "t": "Ciąg przed namierzeniem",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ThrustBelowLocking_Desc": {
+      "v": 1,
+      "t": "Przed pierwszym namierzeniem celu ciąg zostanie zmieniony na tę wartość. Ciąg nie może spaść poniżej 50% minimum danego komponentu napędowego.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ThrustBelowLocking_Format": {
+      "v": 1,
+      "t": "{0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Error_NoGantries": {
+      "v": 1,
+      "t": "Brak prowadnic",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_ConnectsForwards": {
+      "v": 1,
+      "t": "Łączy się z przodu z blokami rakiet",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_SupportsOneMissile": {
+      "v": 1,
+      "t": "Jedna rakieta na wyrzutnię",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FullAmmoCost": {
+      "v": 2,
+      "t": "Koszt materiałów pełnego załadunku: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LaunchSpeed": {
+      "v": 2,
+      "t": "Prędkość startowa: <<{0}m/s>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Ejectors": {
+      "v": 3,
+      "t": "Wyrzutniki podłączone do tej wyrzutni: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_EjectElev": {
+      "v": 2,
+      "t": "Kąt podniesienia wyrzutu: <<{0}°>>, azymut: <<{1}°>>",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectEli": {
+      "v": 1,
+      "t": "Kąt podniesienia wyrzutu",
+      "s": 0,
+      "d": ""
+    },
+    "No": {
+      "v": 1,
+      "t": "Nie",
+      "s": 0,
+      "d": ""
+    },
+    "Yes": {
+      "v": 1,
+      "t": "Tak",
+      "s": 0,
+      "d": ""
+    },
+    "Param_RailEject": {
+      "v": 1,
+      "t": "Zrzucana jak bomba",
+      "s": 0,
+      "d": ""
+    },
+    "Param_RailEject_Desc": {
+      "v": 1,
+      "t": "Rakieta zostanie wyrzucona z wyrzutni szynowej pod kątem 90°, z małą prędkością",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughMaterialToReload": {
+      "v": 1,
+      "t": "Za mało materiałów, aby dokończyć przeładowanie",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughEnergyToReload": {
+      "v": 1,
+      "t": "Za mało energii, aby dokończyć przeładowanie",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance": {
+      "v": 1,
+      "t": "Domyślne naprowadzanie",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance_Desc": {
+      "v": 1,
+      "t": "Wybierz domyślne naprowadzanie, używane przy braku innego naprowadzania o wyższym priorytecie",
+      "s": 0,
+      "d": ""
+    },
+    "SeaSkim": {
+      "v": 1,
+      "t": "Lot nad samą wodą|Przez pierwsze kilka sekund leć w kierunku odpalenia, a potem w kierunku, w którym skierowana jest rakieta. Utrzymuj wysokość tuż poniżej wysokości odpalenia i tuż nad wodą. ",
+      "s": 0,
+      "d": ""
+    },
+    "StraightLineFiring": {
+      "v": 1,
+      "t": "Prosto (linia strzału)| Zawsze leć w kierunku wystrzelenia.",
+      "s": 0,
+      "d": ""
+    },
+    "StraightLineMissile": {
+      "v": 1,
+      "t": "Prosto (obecny kierunek rakiety)| Zawsze leć dalej w obecnym kierunku lotu.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_EjectLimitedByHatch": {
+      "v": 1,
+      "t": "<<Kąt wyrzutu ograniczony przez pokrywę wyrzutni>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HackingCableUsed": {
+      "v": 1,
+      "t": "Zużyty kabel hakujący: {0}/{1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HackingProgress": {
+      "v": 1,
+      "t": "Przejmowanie hakowaniem: {0}% – pozostało {1}s",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HackingProgressHeld": {
+      "v": 1,
+      "t": "Przejmowanie hakowaniem: {0}% – {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ThrustBelowLocking_Desc2": {
+      "v": 1,
+      "t": "Ciąg przed pierwszym namierzeniem celu przez rakietę, jako część ciągu jej silnika. Nigdy nie spada poniżej minimum silnika, a 0% wyłącza silnik do tego czasu. Rakieta bez głowicy naprowadzającej nigdy nie namierza celu, więc leci tak przez całą drogę. Silniki krótkiego zasięgu to ignorują.",
+      "s": 0,
+      "d": ""
+    },
+    "LevelOff": {
+      "v": 1,
+      "t": "Lot poziomy|Przez pierwsze kilka sekund leć w kierunku odpalenia, a potem własnym kursem rakiety. Leć poziomo na wysokości, na której jest rakieta.",
+      "s": 0,
+      "d": ""
+    },
+    "SetAltitude": {
+      "v": 1,
+      "t": "Zadana wysokość|Przez pierwsze kilka sekund leć w kierunku odpalenia, a potem własnym kursem rakiety. Wznieś się lub zniż do wysokości domyślnego naprowadzania i utrzymuj ją.",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance_Altitude": {
+      "v": 1,
+      "t": "Wysokość domyślnego naprowadzania",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance_Altitude_Desc": {
+      "v": 1,
+      "t": "Wysokość, na której leci rakieta z ustawieniem „Zadana wysokość”, dopóki nie ma celu. Wartości poniżej 0 oznaczają lot pod wodą.",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance_Altitude_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

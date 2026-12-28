@@ -1,0 +1,581 @@
+{
+  "Items": {
+    "Attribute_DesiredGauge": {
+      "v": 1,
+      "t": "Gewünschtes Kaliber von {0} mm",
+      "s": 0,
+      "d": ""
+    },
+    "BarrelCount_tip": {
+      "v": 1,
+      "t": "Die Anzahl der Rohre.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedROF": {
+      "v": 1,
+      "t": "Feuerrate: <<{0} Schuss/min>> ({1}s/Schuss)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellPower": {
+      "v": 1,
+      "t": "Geschosskraft: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedFirepower": {
+      "v": 1,
+      "t": "Feuerkraft: <<{0}>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanMagnetsSpin": {
+      "v": 1,
+      "t": "Erlaube Rotation von Schienenkanonenmagneten",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanMagnetsSpin_tip": {
+      "v": 2,
+      "t": "Aktiviere die Rotation der Schienenkanonenmagneten.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsSpin": {
+      "v": 1,
+      "t": "Erlaube Rotation der Geschützrohre",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsSpin_tip": {
+      "v": 2,
+      "t": "Aktiviere die Rotation der Geschützrohre.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "Vertikale Ruhestellung: {0} Grad",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "Stelle den Ruhevertikalwinkel der Waffe in Grad ein",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM": {
+      "v": 1,
+      "t": "Maximale Feuerate: {0} Schuss pro Minute",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM_tip": {
+      "v": 1,
+      "t": "Setze die maximale Schusszahl pro Minute. Diese Einstellung beeinflusst auch die Rotationsgeschwindigkeit der Geschützrohre, wenn die Option zur Rohrdrehung aktiviert ist. ",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BarrelSpacing": {
+      "v": 1,
+      "t": "Rohrdistanz: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BarrelSpacing_tip": {
+      "v": 1,
+      "t": "Du kannst den Abstand zwischen den Rohren bei mehrrohrigen Waffen verringern, indem du diesen Wert senkst. Bei 0 stehen sie so dicht wie möglich beieinander, bei 0,5m so weit wie möglich auseinander. Alles dazwischen: Probier es aus!",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ForceGauge": {
+      "v": 1,
+      "t": "Erzwinge gewünschtes Kaliber",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ForceGauge_tip": {
+      "v": 1,
+      "t": "Das Geschütz wird immer das erwünschte Kaliber benutzen. Die Geschossmagazine werden nicht entleert und neu befüllt, und das Geschütz kann nicht feuern, wenn nicht genug Kalibervergrößerer verfügbar sind.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoIntakeAssigned": {
+      "v": 1,
+      "t": "Eine Geschossaufnahme ist nicht zugewiesen.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoShellLoaded": {
+      "v": 2,
+      "t": "Kein Geschoss geladen",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Slot": {
+      "v": 1,
+      "t": "Waffengruppe: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoShellLoaded": {
+      "v": 1,
+      "t": "<!KEIN GESCHOSS GELADEN!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellsAvailable": {
+      "v": 1,
+      "t": "Geschosse verfügbar: <<{0}/{1}>> (<<{2}>> Material)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellSpeed_Rails": {
+      "v": 1,
+      "t": "Mündungsgeschwindigkeit: <<{0}m/s>> (davon <<{1}m/s>> von Schienenkanonen)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellSpeed": {
+      "v": 1,
+      "t": "Mündungsgeschwindigkeit: <<{0}m/s>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Inaccuracy": {
+      "v": 1,
+      "t": "<<{0}{1}>> durch Rückstoß",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Inaccuracy_Multibarrel": {
+      "v": 1,
+      "t": "<<{0}{1}>> durch Multirohraufbau",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Extra_Inaccuracy_Existing": {
+      "v": 1,
+      "t": "{0}, {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Extra_Inacccuracy_New": {
+      "v": 1,
+      "t": " ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FinalAccuracy": {
+      "v": 1,
+      "t": "Ungenauigkeit: <<{0}{1}>>{2}",
+      "s": 0,
+      "d": ""
+    },
+    "BarrelCount": {
+      "v": 1,
+      "t": "Rohranzahl {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MultibarrelMultiplier": {
+      "v": 3,
+      "t": "\nMultirohrsystem: {0}x Kühlzeitmodifikator",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BarrelCooldown": {
+      "v": 3,
+      "t": "\nRohrkühlzeit: {0}s ({1} Kühleinheiten)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyUsed": {
+      "v": 1,
+      "t": "{0}% der Energie wird für Genauigkeitsverbesserung benutzt",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CoolingLimit": {
+      "v": 1,
+      "t": "Kühlzeit-Limit: {0} Schuss/min (+{1} (Schuss/min)/Kühleinheit)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_IntakeLimit": {
+      "v": 1,
+      "t": "Geschossaufnahme-Limit: {0} Schuss/min",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AutoloaderLimit": {
+      "v": 1,
+      "t": "Selbstlader-Limit: {0} Schuss/min",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedAmmo": {
+      "v": 2,
+      "t": "Materialverbrauch: <<{0}/s>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Stats_SustainedAmmo": {
+      "v": 1,
+      "t": " (anhaltend: <<{0}/s>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Stats_SustainedFirepower": {
+      "v": 1,
+      "t": " (anhaltend: <<{0}>>)",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Hauptkomponente für das Advanced Projectile System (APS)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Gauge": {
+      "v": 2,
+      "t": "Kaliber: <<{0}mm>> (<<{1}>> Kalibervergrößerer verfügbar)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetGauge_NonForced": {
+      "v": 2,
+      "t": "Gewünschtes Kaliber: <<{0}mm>> (<<{1}/{2}>> Kalibervergrößerer vorhanden)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NotEnoughGaugeIncreases": {
+      "v": 2,
+      "t": "<!Nicht genug Kalibervergrößerungen, Feuern unmöglich!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetGauge": {
+      "v": 1,
+      "t": "Gewünschtes Kaliber: <<{0}mm>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CantFireOverMaxGauge": {
+      "v": 1,
+      "t": "<!Feuern unmöglich, maximales Kaliber mit {0} Rohren: {1}mm!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RailDisplay": {
+      "v": 1,
+      "t": "Energieverbrauch: <<{0}>> ({1}/s). Kapazität: <<{2}>>/{3} ({4}/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RecoilDisplay": {
+      "v": 1,
+      "t": "Rückstoß: <<{0}>> ({1}/s). Dämpfung: <<{2}>>/{3} ({4}/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CannonUsingMaxComponents": {
+      "v": 2,
+      "t": "Die Kanone benutzt {0} Komponenten",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_InaccuracyAfterTracer": {
+      "v": 1,
+      "t": "Ungenauigkeit nach Leuchtspurschuss: <<{0}%>> (<<-{1}°>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireWhenPartiallyCharged_tip": {
+      "v": 1,
+      "t": "Wenn diese Option nicht aktiviert ist, wird die Schienenkanone nur feuern, wenn sie vollständig aufgeladen ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireWhenPartiallyCharged": {
+      "v": 1,
+      "t": "Erlaube der Schienenkanone, mit unvollständiger Aufladung zu feuern",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ArcType_tip": {
+      "v": 1,
+      "t": "Die Art der Flugbahn, mit der diese Kanone zielt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ArcType": {
+      "v": 1,
+      "t": "Flugbahntyp",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxEnergy_tip": {
+      "v": 1,
+      "t": "Für jeden Schuss wird diese Menge an Energie oder das Maximum für das geladene Geschoss verbraucht, je nachdem, welcher Wert kleiner ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxEnergy": {
+      "v": 1,
+      "t": "Maximaler Energieverbrauch pro Schuss: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reserve_tip": {
+      "v": 1,
+      "t": "Dieser Prozentsatz der Energie des Fahrzeugs wird niemals von der Schienenkanone benutzt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reserve": {
+      "v": 1,
+      "t": "Unberührbare Energiereserve {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DontFireUntil_tip": {
+      "v": 1,
+      "t": "Die Schienenkanone wird erst feuern, wenn die Batterie bis zu diesem Grad gefüllt ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DontFireUntil": {
+      "v": 1,
+      "t": "Erst feuern, wenn Batterie zu {0}% voll",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Overclocking_tip": {
+      "v": 1,
+      "t": "Die Übertaktungszeit erlaubt Feuern bevor die Kühlzeit vorbei ist. Dies verschlechtert die Genauigkeit und erhöht den Rückstoß",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Overclocking": {
+      "v": 1,
+      "t": "Übertaktungszeit {0} Sekunden",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyUsed_tip": {
+      "v": 1,
+      "t": "Der Prozentsatz der Energie, der zur Verbesserung der Genauigkeit benutzt wird. Diese Energie trägt nicht zur Geschwindigkeit bei. Schienentreibladungen im Geschoss verbessern diesen Effekt.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChargerOverclock_tip": {
+      "v": 1,
+      "t": "Übertakte deine Schienenkanone. Dieser Wert multipliziert die effektive Nummer an Magneten und Ladegeräten mit dem eingestellten Wert - multipliziert aber auch den Energieverbrauch mit diesem Wert. Eine hoher Wert führt zu geringer Energieeffizienz aber auch geringerem Platzaufwand.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChargerOverclock": {
+      "v": 1,
+      "t": "Ladegerät-Übertaktung {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DesiredGauge_tip": {
+      "v": 1,
+      "t": "Das gewünschte Kaliber. Nutze dies, um die Kanone auf ein bestimmtes Kaliber zu begrenzen, das kleiner ist als das theoretisch mögliche",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Azimuth_Value": {
+      "v": 2,
+      "t": "Horizontaler Richtwinkel zwischen <<{0}{1}>> und <<{2}{3}>> ",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Elevation_Value": {
+      "v": 2,
+      "t": "Vertikaler Richtwinkel: <<{0}{1}>> bis <<{2}{3}>> ",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 2,
+      "t": "APS-Schraubenverschluss <color=white>({0})</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughEnergyToReload": {
+      "v": 1,
+      "t": "Nicht genug Energie zum Nachladen",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughMaterialToReload": {
+      "v": 1,
+      "t": "Nicht genug Material zum Nachladen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsRetract": {
+      "v": 2,
+      "t": "Rohrrücklauf deaktivieren",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsRetract_tip": {
+      "v": 1,
+      "t": "Verhindert, dass die Rohre beim Feuern zurücklaufen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "Ruheazimut {0} Grad",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "Legt den Azimutwinkel der Waffe in Ruhestellung fest, in Grad",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_RotationIsOdd": {
+      "v": 1,
+      "t": "Kanonenverschluss und Kanonenblende wurden mit unterschiedlicher Drehung platziert",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_InvertSpinDirection": {
+      "v": 1,
+      "t": "Drehrichtung umkehren",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_InvertSpinDirection_tip": {
+      "v": 1,
+      "t": "Kehrt die Drehrichtung der Rohre um",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClearClips": {
+      "v": 1,
+      "t": "Befehl: Alle Magazine leeren",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClearClips_tip": {
+      "v": 1,
+      "t": "Jeder Eingangswert ungleich 0 löst dies aus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth": {
+      "v": 1,
+      "t": "Außenhauttiefe der Vereinfachung: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SimplificationSkinDepth_tip": {
+      "v": 1,
+      "t": "0 = aus. 1 vereinfacht alle inneren Blöcke (nur die äußerste Schicht bleibt detailliert). Höhere Werte lassen mehr innere Schichten detailliert. Verringert die Vertexanzahl bei großen APS-Systemen.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName_v2": {
+      "v": 1,
+      "t": "APS-Kanonenverschluss",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AutoloaderKeptUp": {
+      "v": 1,
+      "t": "Dauerhaft, mit Gurt-Nachladepausen: {0} Schuss/min",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers": {
+      "v": 1,
+      "t": "Inneres ausblenden, äußere Schichten behalten: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers_tip": {
+      "v": 1,
+      "t": "0 = aus. 1 blendet die Blöcke im Inneren der APS-Kanone aus und behält nur die äußere Schicht. 2 behält zwei Schichten und so weiter. Ausgeblendete Blöcke funktionieren weiter. Große APS-Kanonen werden dadurch schneller gezeichnet.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowRailgunElectricity": {
+      "v": 1,
+      "t": "Elektrizität der Schienenkanone anzeigen",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowRailgunElectricity_tip": {
+      "v": 1,
+      "t": "Zeigt das elektrische Leuchten entlang der Schienenkanonenmagnete, während sie laden. Schalte es aus, wenn es deine Dekorationen verdeckt.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RecoilPush": {
+      "v": 1,
+      "t": "Rückstoßschub auf das Fahrzeug: <<{0}%>>. Schnelle Geschosse und Treibladung, die das Rohr nicht verbrennen kann, schieben weniger.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId": {
+      "v": 1,
+      "t": "ID des Munitionsdekorators",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId_tip": {
+      "v": 1,
+      "t": "Versieht die Geschosse dieser Kanone mit den Dekorationen eines Munitionsdekorator-Blocks",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail": {
+      "v": 1,
+      "t": "Geschossspur",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail_tip": {
+      "v": 1,
+      "t": "Schalte es aus, um die Geschosse ohne Spur abzufeuern",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength": {
+      "v": 1,
+      "t": "Spurlänge {0}x",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength_tip": {
+      "v": 1,
+      "t": "Wie lang die Spur hinter jedem Geschoss ist. 1 ist die normale Länge. Die im Geschosseditor eingestellte Länge einer Leuchtspur gilt weiterhin",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM2": {
+      "v": 1,
+      "t": "Maximale Feuerrate: {0} Schuss pro Minute",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM2_tip": {
+      "v": 1,
+      "t": "Setze die maximale Schusszahl pro Minute.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

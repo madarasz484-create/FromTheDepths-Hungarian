@@ -1,0 +1,995 @@
+{
+  "Items": {
+    "DropDown_InPlay": {
+      "v": 1,
+      "t": "I spel",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_InPlay_Tip": {
+      "v": 1,
+      "t": "Placerar ut denna styrka i spel. Användbart för spelarens startutrustning. I berättelseuppdrag och flerspelarkartor ska alla styrkor vara i spel när de har placerats ut.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OfPlay": {
+      "v": 1,
+      "t": "Utanför spel",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OfPlay_Tip": {
+      "v": 1,
+      "t": "Placerar ut denna styrka utanför spel. Detta är rätt tillstånd för styrkor som inte tillhör spelare och befinner sig långt från startplatsen.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Prescribed": {
+      "v": 1,
+      "t": "Förutbestämd (inget val)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Prescribed_Tip": {
+      "v": 1,
+      "t": "Styrkan är förutbestämd för spelaren och ritningen kan inte ändras.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Similar": {
+      "v": 1,
+      "t": "Liknande (samma typ av konstruktion)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Similar_Tip": {
+      "v": 1,
+      "t": "Styrkan kan ändras, men spelarens val måste vara av samma typ (fordon, byggnad, fästning) som det ursprungliga valet.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Optional": {
+      "v": 1,
+      "t": "Valfri (ta bort eller byt)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Optional_Tip": {
+      "v": 1,
+      "t": "Styrkan kan tas bort helt ur spelet eller bytas mot vilken annan ritning som helst",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Cartesian": {
+      "v": 1,
+      "t": "Kartesisk [relativt instansens referenssystem]",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Cartesian_Tip": {
+      "v": 1,
+      "t": "Ange en utplaceringsrektangel längs nord-, öst- och vertikalaxeln och rotera den sedan om du vill",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Polar": {
+      "v": 1,
+      "t": "Polär [relativt instansens referenssystem]",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Polar_Tip": {
+      "v": 1,
+      "t": "Ange en utplaceringssektor relativt mitten av instansens origo.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCanSpawnHere": {
+      "v": 1,
+      "t": "Du KAN placeras ut här",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCanSpawnHere_Tip": {
+      "v": 1,
+      "t": "Denna zon markeras med grönt och utplacering är tillåten inom den",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCannotSpawnHere": {
+      "v": 1,
+      "t": "Du KAN INTE placeras ut här",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCannotSpawnHere_Tip": {
+      "v": 1,
+      "t": "Denna zon markeras med rött och utplacering är inte tillåten inom den. Den har företräde framför en grön zon.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedClockwise": {
+      "v": 1,
+      "t": "Medurs",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedClockwise_Tip": {
+      "v": 1,
+      "t": "Gäller från startvinkeln medurs till slutvinkeln",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedAnticlockwise": {
+      "v": 1,
+      "t": "Moturs",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedAnticlockwise_Tip": {
+      "v": 1,
+      "t": "Gäller från startvinkeln moturs till slutvinkeln",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated": {
+      "v": 1,
+      "t": "Användarskapade och alla fraktioner",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated_Tip": {
+      "v": 1,
+      "t": "Ersättare kan väljas bland användarskapade designer och alla fraktioners designer",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreatedSameFaction": {
+      "v": 1,
+      "t": "Användarskapade och samma fraktion",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreatedSameFaction_Tip": {
+      "v": 1,
+      "t": "Ersättare kan väljas bland användarskapade designer och denna fraktions designer",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SameFaction": {
+      "v": 1,
+      "t": "Samma fraktion",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SameFaction_Tip": {
+      "v": 1,
+      "t": "Ersättare kan väljas bland denna fraktions designer",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AllFactions": {
+      "v": 1,
+      "t": "Alla fraktioner",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AllFactions_Tip": {
+      "v": 1,
+      "t": "Ersättare kan väljas bland alla fraktioners designer",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated2": {
+      "v": 1,
+      "t": "Användarskapade",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated2_Tip": {
+      "v": 1,
+      "t": "Ersättare kan väljas bland användarskapade designer",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialInstructions": {
+      "v": 1,
+      "t": "Inga särskilda instruktioner",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialInstructions_Tip": {
+      "v": 1,
+      "t": "Inga särskilda instruktioner för denna styrka vid utplacering",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoRawResources": {
+      "v": 1,
+      "t": "Placera ut utan råresurser",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoRawResources_Tip": {
+      "v": 1,
+      "t": "Tömmer alla behållare för råresurser vid utplacering",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAiModeOverride": {
+      "v": 1,
+      "t": "Inget tvingat AI-läge vid utplacering",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAiModeOverride_Tip": {
+      "v": 1,
+      "t": "Låt saker ha sin gång; designen hamnar troligen i stridsläge.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetMoveMode": {
+      "v": 1,
+      "t": "Tvinga till flottförflyttningsläge.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetMoveMode_Tip": {
+      "v": 1,
+      "t": "Tvingar fram flottförflyttningsläge så att designer i spel kan få vägpunkter i redigeraren som de följer när de placeras ut. Användbart för uppdrag.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Design": {
+      "v": 1,
+      "t": "Design",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Design_Tip": {
+      "v": 1,
+      "t": "Välj en design som vi kan bygga",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Corporation": {
+      "v": 1,
+      "t": "Företag",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Corporation_Tip": {
+      "v": 1,
+      "t": "Välj ett företag vars designer vi kan bygga",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None": {
+      "v": 1,
+      "t": "Ingen (bara användbart för flerspelarkartor)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None_Tip": {
+      "v": 1,
+      "t": "På flerspelarkartor kan det vara användbart att ta bort standardutplaceringarna",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialFleet": {
+      "v": 1,
+      "t": "Ingen specialflotta",
+      "s": 0,
+      "d": ""
+    },
+    "GenericFleet": {
+      "v": 1,
+      "t": "En generisk flotta (inte special) kan anpassas som du vill",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ReferenceFrameAdjustment": {
+      "v": 1,
+      "t": "Justering av referenssystem",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MoveAllFleetsAndZones": {
+      "v": 1,
+      "t": "Flytta alla flottor och resurszoner",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MoveAllFleetsAndZones_Tip": {
+      "v": 1,
+      "t": "Flyttar alla flottor och resurszoner till en ny position. Vänsterklicka för att flytta, högerklicka och håll ned för att även justera rotationen.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelMove": {
+      "v": 1,
+      "t": "Avbryt flytt",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelMove_Tip": {
+      "v": 1,
+      "t": "Klicka för att avbryta",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetReferenceFrame": {
+      "v": 1,
+      "t": "Ställ in referenssystem",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetReferenceFrame_Tip": {
+      "v": 1,
+      "t": "Klicka för att kunna ställa in referenssystemet (görs sedan med ett vänsterklick på kartan). Med ett referenssystem kan alla flottor och styrkor i ett scenario enkelt flyttas, och instansen visas på några av kartredigerarens flikar så att ändringar av höjdkartor inte förstör uppdrag. ",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveReferenceFrame": {
+      "v": 1,
+      "t": "Ta bort referenssystem",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveReferenceFrame_Tip": {
+      "v": 2,
+      "t": "Det kan vara bra att ta bort referenssystemet om din kampanj täcker stora delar av spelvärlden",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelSetReferenceFrame": {
+      "v": 1,
+      "t": "Avbryt inställning av referenssystem",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelSetReferenceFrame_Tip": {
+      "v": 1,
+      "t": "Klicka för att sluta ställa in referenssystemet.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Wsf&": {
+      "v": 1,
+      "t": "WSF&F",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Wsf&_Tip": {
+      "v": 1,
+      "t": "Läs om hur du placerar flottor och styrkor.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_CurrentlyControlling": {
+      "v": 1,
+      "t": "Styr just nu...",
+      "s": 0,
+      "d": ""
+    },
+    "String_Order": {
+      "v": 1,
+      "t": "Högerklicka för att flytta flottans förflyttningsorder",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fleet": {
+      "v": 1,
+      "t": "Högerklicka för att flytta flottan",
+      "s": 0,
+      "d": ""
+    },
+    "String_Force": {
+      "v": 1,
+      "t": "Högerklicka för att flytta styrkan",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForceCannotBecauseSpecial": {
+      "v": 1,
+      "t": "Det går inte att flytta styrkor i en specialflotta",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForceMoveFleetBecauseFlagship": {
+      "v": 1,
+      "t": "Högerklicka för att flytta flaggskeppet, vilket även flyttar flottan",
+      "s": 0,
+      "d": ""
+    },
+    "String_FleetConstraint": {
+      "v": 1,
+      "t": "Högerklicka och dra för att ange begränsningar för flottans placering",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Errors": {
+      "v": 1,
+      "t": "Fel",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ForceEditor": {
+      "v": 1,
+      "t": "Styrkeredigerare",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TypeOfConstructable_Tip": {
+      "v": 1,
+      "t": "Typ av konstruktion",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Tag": {
+      "v": 1,
+      "t": "Tagg",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Tag_Tip": {
+      "v": 1,
+      "t": "I berättelseuppdrag får styrkor i senare uppdrag som har samma tagg automatiskt samma spelardesigner. Om du vinner ett uppdrag med ritning A och nästa uppdrag har ett fordon med samma tagg försöker spelet automatiskt tilldela ritning A till uppdraget",
+      "s": 0,
+      "d": ""
+    },
+    "Display_UniqueId": {
+      "v": 1,
+      "t": "Unikt ID",
+      "s": 0,
+      "d": ""
+    },
+    "Display_UniqueId_Tip": {
+      "v": 1,
+      "t": "Det unika ID:t får aldrig vara detsamma för två styrkor, och du bör aldrig överväga att ändra det",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveFlagship": {
+      "v": 1,
+      "t": "Ta bort flaggskepp",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveFlagship_Tip": {
+      "v": 1,
+      "t": "Lämna denna styrka utan flaggskepp",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MakeFlagship": {
+      "v": 1,
+      "t": "Gör till flaggskepp",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MakeFlagship_Tip": {
+      "v": 1,
+      "t": "Gör denna styrka till flaggskepp",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumFractionalRpCost": {
+      "v": 1,
+      "t": "Minsta andel RP-kostnad",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumFractionalRpCost_Tip": {
+      "v": 1,
+      "t": "Den minsta RP-kostnad som denna styrka kan ha. Används i flerspelarspel för att utgifterna ska bli ungefär jämna över en flotta. Ställ på 0 för att ignorera värdet.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisForce": {
+      "v": 1,
+      "t": "Ta bort denna styrka",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisForce_Tip": {
+      "v": 2,
+      "t": "Tar bort denna styrka från flottan permanent. Det går bara om flottan inte är en specialflotta eller har ett ospecificerat antal styrkor",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete": {
+      "v": 1,
+      "t": "Ta bort {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete_Desc": {
+      "v": 1,
+      "t": "Vill du verkligen ta bort {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisForce": {
+      "v": 1,
+      "t": "Fokusera på denna styrka",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisForce_Tip": {
+      "v": 1,
+      "t": "Flyttar kameran så att den visar denna styrka",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenDesignInfo": {
+      "v": 1,
+      "t": "Öppna designinformation för denna styrka",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenDesignInfo_Tip": {
+      "v": 1,
+      "t": "Byter tillbaka till fliken Fraktionsspecifikation och öppnar denna design",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnThisForce": {
+      "v": 1,
+      "t": "Placera ut denna styrka [30s]",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnThisForce_Tip": {
+      "v": 1,
+      "t": "Placerar ut styrkan i 30 sekunder så att du ser hur placeringen ser ut.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FactionSelection": {
+      "v": 1,
+      "t": "Val av fraktion",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Fleet": {
+      "v": 1,
+      "t": "<color=cyan>[{0}]</color>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FleetSelection": {
+      "v": 1,
+      "t": "Val av flotta",
+      "s": 0,
+      "d": ""
+    },
+    "Object_InPlay": {
+      "v": 1,
+      "t": "{0} + {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewFleet": {
+      "v": 1,
+      "t": "Lägg till ny flotta",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewFleet_Tip": {
+      "v": 1,
+      "t": "Lägg till en ny flotta för {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_NewFleet": {
+      "v": 1,
+      "t": "Ny flotta",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FleetEditor": {
+      "v": 1,
+      "t": "Flottredigerare",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpecialFleet_Tip": {
+      "v": 1,
+      "t": "Registrering som specialflotta bestämmer vilka styrkor som ingår i flottan. Om specialflottan saknar ett bestämt antal styrkor kan du lägga till styrkor i den. Om du inte registrerar den som specialflotta kan du välja vilken kombination av styrkor du vill för flottan.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Forces_Tip": {
+      "v": 1,
+      "t": "Nedan finns listan över styrkorna i flottan och knappar för att lägga till nya styrkor (om det är möjligt). Välj en styrka för att öppna styrkeredigeraren och styra styrkans position (högerklicka på kartan)",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Flagship": {
+      "v": 1,
+      "t": "<color=cyan>[F]</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoValidDesign": {
+      "v": 1,
+      "t": "Ingen giltig design",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForce": {
+      "v": 1,
+      "t": "Lägg till styrka",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForce_Tip": {
+      "v": 1,
+      "t": "Lägger till en styrka i flottan. Det går bara för ”generiska” flottor",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForceToSpecialFleet": {
+      "v": 1,
+      "t": "Lägg till styrka i specialflotta",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForceToSpecialFleet_Tip": {
+      "v": 1,
+      "t": "Lägger till en styrka i flottan. Det går bara när ”Exakt antal styrkor” är avstängt för specialflottan.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpecialFleetNotFound_Desc": {
+      "v": 1,
+      "t": "Flottan ({0}) hade en koppling till en specialflotta, men den pekade inte på någon giltig specialflotta. Kopplingen har tagits bort.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MovementOrders_Tip": {
+      "v": 1,
+      "t": "Lägg till förflyttningsorder för flottan.",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Order_Tip": {
+      "v": 1,
+      "t": "Välj denna order för att kunna ändra den",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder": {
+      "v": 1,
+      "t": "Lägg till ny order",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder_Tip": {
+      "v": 1,
+      "t": "Lägger till en order för denna flotta. Du kan ange orderns plats och mål",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpawnTime": {
+      "v": 1,
+      "t": "Utplaceringstid",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpawnTime_Tip": {
+      "v": 1,
+      "t": "Flottans utplaceringstid anger när flottan kommer in i världen. Användbart för berättelseuppdrag och kampanjer. Du kan inte tilldela en startpunkt till en styrka som inte placeras ut vid tid 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FactionHq": {
+      "v": 1,
+      "t": "Fraktionens högkvarter?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawningConstraint": {
+      "v": 1,
+      "t": "Skapa en utplaceringsbegränsning",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawningConstraint_Tip": {
+      "v": 1,
+      "t": "Utplaceringsbegränsningar används i flerspelarspel så att spelarna kan ändra var deras flottor placeras ut innan striden börjar.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisFleet": {
+      "v": 1,
+      "t": "Fokusera på denna flotta",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisFleet_Tip": {
+      "v": 1,
+      "t": "Flyttar kameran så att den visar denna flotta",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisFleet": {
+      "v": 1,
+      "t": "Ta bort denna flotta",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisFleet_Tip": {
+      "v": 2,
+      "t": "Tar bort denna flotta permanent",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete2": {
+      "v": 1,
+      "t": "Ta bort {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete2_Desc": {
+      "v": 1,
+      "t": "Vill du verkligen ta bort {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FortressEditor": {
+      "v": 1,
+      "t": "Fästningsredigerare",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IsPrimaryHq": {
+      "v": 1,
+      "t": "Huvudhögkvarter?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IsPrimaryHq_Desc": {
+      "v": 1,
+      "t": "Välj ett huvudhögkvarter per lag - det hjälper den strategiska AI:n att förstå läget.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewCategoryOfThing": {
+      "v": 1,
+      "t": "Lägg till ny kategori att bygga",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewCategoryOfThing_Tip": {
+      "v": 2,
+      "t": "Utan kategori bygger fästningen allt möjligt (specialflottor, generiska flottor). Om du anger en kategori bygger den bara saker ur den kategorin.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_BuildEditor": {
+      "v": 1,
+      "t": "Redigerare för byggobjekt",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisThing": {
+      "v": 1,
+      "t": "Ta bort detta byggobjekt",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisThing_Tip": {
+      "v": 2,
+      "t": "Tar bort denna kategori av byggobjekt permanent",
+      "s": 0,
+      "d": ""
+    },
+    "Area_OrderEditor": {
+      "v": 1,
+      "t": "Orderredigerare",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisOrder": {
+      "v": 1,
+      "t": "Ta bort denna order",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisOrder_Tip": {
+      "v": 2,
+      "t": "Tar bort denna order permanent",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SpawnConstraintEditor": {
+      "v": 1,
+      "t": "Redigerare för utplaceringsbegränsningar",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumAltitude": {
+      "v": 1,
+      "t": "Minsta höjd",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumAltitude_Tip": {
+      "v": 1,
+      "t": "Ställer in den lägsta höjd som denna flotta kan placeras ut på",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaximumAltitude": {
+      "v": 1,
+      "t": "Högsta höjd",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaximumAltitude_Tip": {
+      "v": 1,
+      "t": "Ställer in den högsta höjd som denna flotta kan placeras ut på",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RectangleRotation": {
+      "v": 1,
+      "t": "Rektangelns rotation",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RectangleRotation_Tip": {
+      "v": 1,
+      "t": "Ställer in rektangelns rotation (-180 till 180)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy": {
+      "v": 1,
+      "t": "Kopiera",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy_Tip": {
+      "v": 1,
+      "t": "Kopierar denna begränsning så att du kan klistra in den någon annanstans",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste": {
+      "v": 1,
+      "t": "Klistra in",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste_Tip": {
+      "v": 1,
+      "t": "Klistrar in den tidigare kopierade begränsningen över denna",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SpecialFleet": {
+      "v": 1,
+      "t": "Specialflotta?",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Forces": {
+      "v": 1,
+      "t": "Styrkor",
+      "s": 0,
+      "d": ""
+    },
+    "Header_MovementOrders": {
+      "v": 1,
+      "t": "Förflyttningsorder",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Order": {
+      "v": 1,
+      "t": "Order: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoLimitations": {
+      "v": 1,
+      "t": "Inga begränsningar",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoLimitations_Tip": {
+      "v": 1,
+      "t": "Inga begränsningar när spelaren styr den",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAccess": {
+      "v": 1,
+      "t": "Ingen åtkomst till dess material ",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAccess_Tip": {
+      "v": 1,
+      "t": "Du kan inte byta material med den och du kan inte skrota den",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Origin": {
+      "v": 1,
+      "t": "{0}m från origo",
+      "s": 0,
+      "d": ""
+    },
+    "ProtectFromDestruct": {
+      "v": 1,
+      "t": "Skydda mot automatisk förstörelse",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition": {
+      "v": 1,
+      "t": "Håll positionen?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition_Tip": {
+      "v": 1,
+      "t": "Fraktionens AI håller den här flottan där den är placerad. Den utvinner och försvarar där och skickas aldrig någon annanstans. Av: AI:n använder den där den behövs.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder_Tip2": {
+      "v": 1,
+      "t": "Lägger till en förflyttningsorder i slutet av flottans rutt. Högerklicka på kartan för att ange vart den går.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MovementOrders_Tip2": {
+      "v": 1,
+      "t": "Flottan följer dessa order i tur och ordning när den anländer. En AI-fraktion låter den vara tills den har slutfört dem.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderHoldsAtEnd": {
+      "v": 1,
+      "t": "Den här flottan håller positionen vid sin sista order.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderHowTo": {
+      "v": 1,
+      "t": "Högerklicka på kartan för att ange vart den här ordern skickar flottan.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderPatrols": {
+      "v": 1,
+      "t": "Den här flottan patrullerar längs sina order.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition_Tip2": {
+      "v": 1,
+      "t": "Fraktionens AI håller den här flottan där den är placerad, eller vid slutet av dess förflyttningsorder. Den utvinner och försvarar där och skickas aldrig någon annanstans. Av: AI:n använder den där den behövs.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Patrol": {
+      "v": 1,
+      "t": "Patrullera?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Patrol_Tip": {
+      "v": 1,
+      "t": "Fraktionens AI skickar den här flottan längs dess förflyttningsorder och tillbaka till där den är placerad, om och om igen. Den lämnar rutten bara för att tanka eller försvara en plats i närheten.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

@@ -1,0 +1,737 @@
+{
+  "Items": {
+    "Display_Identifier": {
+      "v": 1,
+      "t": "Identifier",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Display_Identifier_Tip": {
+      "v": 1,
+      "t": "The unique identifier for this block",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Display_Material": {
+      "v": 1,
+      "t": "Material To Use",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Display_Material_Tip": {
+      "v": 1,
+      "t": "Paste in the material ID.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Display_Mesh": {
+      "v": 1,
+      "t": "Mesh To Use",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Display_Mesh_Tip": {
+      "v": 1,
+      "t": "Paste in the mesh ID.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_MaterialCost": {
+      "v": 1,
+      "t": "Material Cost",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_MaterialCost_Tip": {
+      "v": 1,
+      "t": "The material cost of this item",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_ChangingBlockPlacingSurfaces": {
+      "v": 1,
+      "t": "Changing block placing surfaces",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_ChangingBlockPlacingSurfaces_Tip": {
+      "v": 1,
+      "t": "The surfaces on which this block can connect to the other blocks in the vehicle in order to be placed",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "GUI_AnotherBlockInIn": {
+      "v": 2,
+      "t": "{0} surfaces can connect to other blocks",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_Weight": {
+      "v": 1,
+      "t": "Weight",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_Weight_Tip": {
+      "v": 1,
+      "t": "The weight of the block.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_Health": {
+      "v": 1,
+      "t": "Health",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_Health_Tip": {
+      "v": 1,
+      "t": "The health of the block.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_ArmourClass": {
+      "v": 1,
+      "t": "Armour Class",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_ArmourClass_Tip": {
+      "v": 1,
+      "t": "The armour class of the block.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Button_CalcRadar": {
+      "v": 1,
+      "t": "Calc radar from mesh",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Button_CalcRadar_Tip": {
+      "v": 1,
+      "t": "Calculate the average radar return from the mesh",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_ExtendedOptions": {
+      "v": 1,
+      "t": "Extended Options",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_ExtendedOptions_Tip": {
+      "v": 1,
+      "t": "Press the toggle button below to allow the edit of the extended options",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_ViewExtraSettings": {
+      "v": 1,
+      "t": "View  extra settings",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_ViewExtraSettings_Tip": {
+      "v": 1,
+      "t": "Toggle the viewing of extra options",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_WaterTight": {
+      "v": 1,
+      "t": "Water tight",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_WaterTight_Tip": {
+      "v": 1,
+      "t": "Water tight blocks create sealed spaces in which air pumps can operate.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_BlockPathfinding": {
+      "v": 1,
+      "t": "Block pathfinding",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_BlockPathfinding_Tip": {
+      "v": 1,
+      "t": "All blocks with the exception of doors currently block pathfinding. NPCs and repair bots can pathfind and move through doors.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_ViewMesh": {
+      "v": 1,
+      "t": "View mesh when placing",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_ViewMesh_Tip": {
+      "v": 1,
+      "t": "View the mesh of the block, not a cube, when placing the block.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_PointForward": {
+      "v": 1,
+      "t": "Always point forward",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_PointForward_Tip": {
+      "v": 1,
+      "t": "Always point the block forwards on the vehicle.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_PlaceableOnSkyFortress": {
+      "v": 1,
+      "t": "Placeable on sky fortress",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_PlaceableOnSkyFortress_Tip": {
+      "v": 1,
+      "t": "Allow or disallow placement on a fortress.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_PlaceableOnStructure": {
+      "v": 1,
+      "t": "Placeable on structure",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_PlaceableOnStructure_Tip": {
+      "v": 1,
+      "t": "Allow or disallow placement on a structure.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_PlaceableOnVehicle": {
+      "v": 1,
+      "t": "Placeable on vehicle",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_PlaceableOnVehicle_Tip": {
+      "v": 1,
+      "t": "Allow or disallow placement on a vehicle.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_AutomaticallyGenerate": {
+      "v": 1,
+      "t": "Automatically generate a collider",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_AutomaticallyGenerate_Tip": {
+      "v": 1,
+      "t": "The game generates colliders to cover all the blocks where this is ticked.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_StructuralComponent": {
+      "v": 1,
+      "t": "Structural component?",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_StructuralComponent_Tip": {
+      "v": 1,
+      "t": "Structural components increase Armour Class when stacked.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_ListInEntireBlockCatalogue": {
+      "v": 1,
+      "t": "List these in the EntireBlockCatalogue?",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_ListInEntireBlockCatalogue_Tip": {
+      "v": 1,
+      "t": "MainConstruct.iBlockTypeStorage.EntireBlockCatalogue and GetConstructableOrSubConstructable().iBlockTypeStorageSpecific.EntireBlockCatalogue will keep a record of all blocks of this type that are placed if you tick this box",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_CustomizableName": {
+      "v": 2,
+      "t": "Get a unique ID?",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_CustomizableName_Tip": {
+      "v": 2,
+      "t": "Tells the block to get a unique ID integer to put into its IdSet.Id property.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_LowerLevelOfDetail": {
+      "v": 1,
+      "t": "Render at a lower level of detail when available.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_LowerLevelOfDetail_Tip": {
+      "v": 1,
+      "t": "Disable this for barrels and other things which are NOT part of the normal render process",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_ImportantComponentView": {
+      "v": 1,
+      "t": "Show in 'important component view'",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_ImportantComponentView_Tip": {
+      "v": 1,
+      "t": "Build mode has a setting to display only 'important components'. Toggle this true to display in that mode.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_VisibleBandTransmission": {
+      "v": 1,
+      "t": "Allows visible band transmission",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_VisibleBandTransmission_Tip": {
+      "v": 1,
+      "t": "If this is true it will not obscure the view of visible band sensors.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_IrBandTransmission": {
+      "v": 1,
+      "t": "Allows IR band transmission",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_IrBandTransmission_Tip": {
+      "v": 1,
+      "t": "If this is true it will not obscure the view of IR band sensors.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_RadarBandTransmission": {
+      "v": 1,
+      "t": "Allows radar band transmission",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_RadarBandTransmission_Tip": {
+      "v": 1,
+      "t": "If this is true it will not obscure the view of radar band sensors.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_SonarBandTransmission": {
+      "v": 1,
+      "t": "Allows sonar band transmission",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_SonarBandTransmission_Tip": {
+      "v": 1,
+      "t": "If this is true it will not obscure the view of sonar band sensors.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_EmpSusceptability": {
+      "v": 1,
+      "t": "Emp Susceptability",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_EmpSusceptability_Tip": {
+      "v": 1,
+      "t": "The EMP susceptability determines how much of the EMP strike this block can be damaged by.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_EmpDamageFactor": {
+      "v": 1,
+      "t": "Emp Damage Factor",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_EmpDamageFactor_Tip": {
+      "v": 1,
+      "t": "The EMP Damage factor allows you to make a protective block by setting susceptability high and damage factor low. The block will drain EMP but take small damage..",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_EmpResistivity": {
+      "v": 1,
+      "t": "Emp Resistivity",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_EmpResistivity_Tip": {
+      "v": 1,
+      "t": "The EMP Resistivity drains EMP potential as the EMP moves through the block. The block takes no damage from this. Wood has high resistivity.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_HeatDamage": {
+      "v": 1,
+      "t": "HEAT Damage",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_HeatDamage_Tip": {
+      "v": 1,
+      "t": "The damage taken when a HEAT jet moves through the block.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_DefaultDragModifiersHelperTool": {
+      "v": 1,
+      "t": "Default drag modifiers helper tool",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_DefaultDragModifiersHelperTool_Tip": {
+      "v": 1,
+      "t": "Apply default drag for common geometries using the tool below",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_DragOptions": {
+      "v": 1,
+      "t": "Drag Options",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_DragOptions_Tip": {
+      "v": 1,
+      "t": "Press the toggle button below to allow the edit of the drag options",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_ViewDragSettings": {
+      "v": 1,
+      "t": "View drag settings",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_ViewDragSettings_Tip": {
+      "v": 1,
+      "t": "Toggle the viewing of drag options",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Display_HorizontalMirrorReplacement": {
+      "v": 1,
+      "t": "Horizontal Mirror Replacement",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Display_HorizontalMirrorReplacement_Tip": {
+      "v": 1,
+      "t": "Paste the GUID of another item in here and when this item is mirrored it will place that item",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Display_VerticalMirrorReplacement": {
+      "v": 1,
+      "t": "Vertical Mirror Replacement",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Display_VerticalMirrorReplacement_Tip": {
+      "v": 1,
+      "t": "Paste the GUID of another item in here and when this item is mirrored it will place that item",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_BlockGroupOptions": {
+      "v": 1,
+      "t": "Coding and block group options",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_BlockGroupOptions_Tip": {
+      "v": 1,
+      "t": "Show tweakable variables and things relating to block groups",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_Show": {
+      "v": 1,
+      "t": "Show these values",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_Show_Tip": {
+      "v": 1,
+      "t": "Display the code and block group options",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_ItemSizeInformation": {
+      "v": 1,
+      "t": "Item size information",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_ItemSizeInformation_Tip": {
+      "v": 1,
+      "t": "Show item size",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_Show_Tip2": {
+      "v": 1,
+      "t": "Show item size editing options",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Button_PreviewThisItem": {
+      "v": 1,
+      "t": "Preview this item",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Button_PreviewThisItem_Tip": {
+      "v": 1,
+      "t": "Creates and renders this item",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Button_LowLevelOfDetailColor": {
+      "v": 1,
+      "t": "Low Level of Detail (LOD) Color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Button_LowLevelOfDetailColor_Tip": {
+      "v": 1,
+      "t": "Pick the base color for rendering at a low level of detail",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Popup_HighlightColor": {
+      "v": 1,
+      "t": "Highlight color",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_GeometricPresetSelection": {
+      "v": 1,
+      "t": "Geometric Preset Selection",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_GeometricPresetSelection_Tip": {
+      "v": 1,
+      "t": "Use the following options to set a preset shape",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Button_AssignPresets": {
+      "v": 1,
+      "t": "Assign presets for block geometry: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Button_AssignPresets_Tip": {
+      "v": 1,
+      "t": "Sets the mesh, item size, volume factor and drag according to a preset size. Does not set costs or masses.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Tip_MaterialCost": {
+      "v": 1,
+      "t": "Material Cost: <b>{0}</b>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Tip_Health": {
+      "v": 1,
+      "t": "<i>Health: </i><b>{0}</b><i> | Armour: </i><b>{1}</b> | <i>Weight: </i><b>{2}</b> | {3}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Tip_ThisComponentIsStructurallySound": {
+      "v": 3,
+      "t": "Structurally sound, adds armour to other structural blocks",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Tip_FullyLoaded": {
+      "v": 1,
+      "t": "Comes fully loaded, content cost: <b>{0}</b> materials",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "String_RelativeBuoyancyOf": {
+      "v": 2,
+      "t": "Relative buoyancy: {2}{0} (empty space has +{1})",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Tip_StructuralBonus": {
+      "v": 2,
+      "t": "Max structural armour boost:",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Tip_StructuralBonusValue": {
+      "v": 1,
+      "t": "+{0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Tip_BeamHealthBonus": {
+      "v": 1,
+      "t": "Extra health from {0}m length:",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_Exhaust": {
+      "v": 1,
+      "t": "Allows exhausts to go through",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_Exhaust_Tip": {
+      "v": 1,
+      "t": "If this is true it will not block exhausts.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_ChangingSupportSurfaces": {
+      "v": 1,
+      "t": "Changing support surfaces",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Header_ChangingSupportSurfaces_Tip": {
+      "v": 1,
+      "t": "Support surfaces enables attachment ignoring the attached block's restrictions.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "GUI_SupportOtherBlocks": {
+      "v": 1,
+      "t": "{0} surfaces can support other blocks",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Display_ActiveBlock": {
+      "v": 1,
+      "t": "Active block link",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Display_ActiveBlock_Tip": {
+      "v": 1,
+      "t": "Paste in the active block identifier so the subconstruct knows which block to spawn.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_PlaceableInPrefab": {
+      "v": 1,
+      "t": "Useable in prefabs?",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_PlaceableInPrefab_Tip": {
+      "v": 1,
+      "t": "Disable to disallow the saving of this block into a prefab or the placing of this block from historic prefabs. Used for obsoleting old blocks.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_Flammability": {
+      "v": 1,
+      "t": "Flammability",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_Flammability_Tip": {
+      "v": 1,
+      "t": "When burning the material adds this amount of fuel to the fire affecting it for each point of damage taken",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_FireResistance": {
+      "v": 1,
+      "t": "Fire Resistance",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_FireResistance_Tip": {
+      "v": 1,
+      "t": "Highly resistant materials take reduced damage (or none at all) from low intensity fires.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_StoppingPower": {
+      "v": 1,
+      "t": "StoppingPower",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Option_StoppingPower_Tip": {
+      "v": 1,
+      "t": "The amount of damaga a block can take from a single hit before it lets the projectile pass through. (uses value of health if negative)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Tip_LimitedStoppingPowerWarning": {
+      "v": 2,
+      "t": "Piercing attacks that exceed this blocks stopping power will damage the block and pass through.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Tip_PoleAirgapWarning": {
+      "v": 1,
+      "t": "Due to their round shape, poles do not provide a sufficent airgap to trigger HEAT/HESH near the areas connected to other blocks",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Tip_StoppingPower": {
+      "v": 1,
+      "t": "<i>Stopping power: </i><b>{0}</b><i>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Tip_ArmourForHeatAndHesh": {
+      "v": 1,
+      "t": "HEAT and HESH pass through this block as they do through armour.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_ArmourForHeatAndHesh": {
+      "v": 1,
+      "t": "Armour for HEAT and HESH?",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Toggle_ArmourForHeatAndHesh_Tip": {
+      "v": 1,
+      "t": "HEAT and HESH pass through this block as they do through armour, instead of using themselves up on it. Use it for large blocks with a lot of health. Structural components are armour for HEAT and HESH anyway.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Button_MirrorSymmetry": {
+      "v": 1,
+      "t": "Mirror symmetry: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    },
+    "Button_MirrorSymmetry_Tip": {
+      "v": 1,
+      "t": "The direction this block looks the same in a mirror. The build mirror turns the copy so the difference does not show. Press to change. Only used when there is no mirror replacement.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Modding\\Types\\ItemDefinition.cs"
+    }
+  },
+  "Language": 1
+}

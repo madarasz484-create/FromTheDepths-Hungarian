@@ -1,0 +1,17 @@
+{
+  "Items": {
+    "Attribute_ResponseWidth": {
+      "v": 1,
+      "t": "Antwortbreite {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ResponseWidth_tip": {
+      "v": 1,
+      "t": "Bei 0 gibt der Controller 1 aus, wenn der Sollwert über dem Istwert liegt, und -1, wenn er darunter liegt. Setzt du die Antwortbreite auf 5, gibt der Controller 1 aus, wenn der Istwert 5 Punkte unter dem Sollwert liegt, und -1, wenn der Istwert 5 Punkte über dem Sollwert liegt, und interpoliert linear dazwischen, sodass die Stellgröße 0 ist, wenn der Istwert dem Sollwert entspricht. Das glättet die Regelung etwas.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

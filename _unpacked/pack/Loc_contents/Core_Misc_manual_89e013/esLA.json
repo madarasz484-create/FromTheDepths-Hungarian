@@ -1,0 +1,233 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Descripción del controlador PID",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "df8d7c90-48ea-4fd4-aec9-25bb0f74e30a_header": {
+      "v": 1,
+      "t": "Teoría",
+      "s": 0,
+      "d": ""
+    },
+    "5910f37e-087a-48b0-808e-b90551ebf557_header": {
+      "v": 1,
+      "t": "Nombre",
+      "s": 0,
+      "d": ""
+    },
+    "427c1f83-804a-46ad-bd16-9e2e6c54115b_header": {
+      "v": 1,
+      "t": "Conceptos básicos",
+      "s": 0,
+      "d": ""
+    },
+    "2c9d3d4c-a00c-477f-8280-d83c8246a655_header": {
+      "v": 1,
+      "t": "La ecuación PID",
+      "s": 0,
+      "d": ""
+    },
+    "2c9d3d4c-a00c-477f-8280-d83c8246a655_paragraph": {
+      "v": 1,
+      "t": "<<CV = kP ( (SP-PV) + I/Ti + d*Td)>>",
+      "s": 0,
+      "d": ""
+    },
+    "80418b16-0437-461d-b94e-dca834095292_header": {
+      "v": 1,
+      "t": "CV",
+      "s": 0,
+      "d": ""
+    },
+    "80418b16-0437-461d-b94e-dca834095292_paragraph": {
+      "v": 1,
+      "t": "<<Variable de control>>. La salida del sistema. En todos los sistemas de FtD está entre -1 y 1.",
+      "s": 0,
+      "d": ""
+    },
+    "6aab4668-9806-44de-9ef2-a3587ee14090_header": {
+      "v": 1,
+      "t": "SP",
+      "s": 0,
+      "d": ""
+    },
+    "6aab4668-9806-44de-9ef2-a3587ee14090_paragraph": {
+      "v": 1,
+      "t": "<<Consigna>>. Es el valor que queremos que alcance la <<variable de proceso (PV)>>",
+      "s": 0,
+      "d": ""
+    },
+    "9f114838-10e2-402a-9693-fb70010469bf_header": {
+      "v": 1,
+      "t": "PV",
+      "s": 0,
+      "d": ""
+    },
+    "9f114838-10e2-402a-9693-fb70010469bf_paragraph": {
+      "v": 1,
+      "t": "<<Variable de proceso>>. Es el valor actual del sistema. Queremos que alcance la <<consigna (SP)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "1c7ba324-6a29-46f5-aa93-893f41bfec8a_header": {
+      "v": 1,
+      "t": "e (no se muestra)",
+      "s": 0,
+      "d": ""
+    },
+    "1c7ba324-6a29-46f5-aa93-893f41bfec8a_paragraph": {
+      "v": 1,
+      "t": "<<e>> es <<(SP-PV)>> y es el error actual entre donde queremos que esté el sistema (<<SP>>) y donde está ahora (<<PV>>)",
+      "s": 0,
+      "d": ""
+    },
+    "908a18e3-6d45-40cf-8db5-ac8c4271a291_header": {
+      "v": 1,
+      "t": "I",
+      "s": 0,
+      "d": ""
+    },
+    "908a18e3-6d45-40cf-8db5-ac8c4271a291_paragraph": {
+      "v": 1,
+      "t": "<<I>> es la integral (suma) de todos los <<errores (e)>> anteriores.",
+      "s": 0,
+      "d": ""
+    },
+    "cd907409-8ac4-48af-ab8b-c6e8deab217f_header": {
+      "v": 1,
+      "t": "d",
+      "s": 0,
+      "d": ""
+    },
+    "cd907409-8ac4-48af-ab8b-c6e8deab217f_paragraph": {
+      "v": 1,
+      "t": "<<d>> es la velocidad de cambio del <<error (e)>> con el tiempo. <<d*Td>> es el error adicional previsto en un momento situado <<Td>> segundos en el futuro.",
+      "s": 0,
+      "d": ""
+    },
+    "a862d543-795a-43d1-b530-d9d2e4cd0055_header": {
+      "v": 1,
+      "t": "Ti",
+      "s": 0,
+      "d": ""
+    },
+    "a862d543-795a-43d1-b530-d9d2e4cd0055_paragraph": {
+      "v": 1,
+      "t": "<<Ti>> es el <<tiempo integral>>. Su significado físico es 'nuestro sistema anulará todos los errores medidos anteriormente a lo largo de los próximos <<Ti>> segundos'",
+      "s": 0,
+      "d": ""
+    },
+    "b222ef77-d023-4390-b0f7-9bee96607c74_header": {
+      "v": 1,
+      "t": "Td",
+      "s": 0,
+      "d": ""
+    },
+    "b222ef77-d023-4390-b0f7-9bee96607c74_paragraph": {
+      "v": 1,
+      "t": "<<Td>> es el <<tiempo derivativo>>. Su significado físico es 'nuestro sistema anulará el error que prevemos que se acumule durante los próximos <<Td>> segundos'",
+      "s": 0,
+      "d": ""
+    },
+    "dd538c26-a643-421f-ab82-cdf123abfb3a_header": {
+      "v": 1,
+      "t": "Saturación integral",
+      "s": 0,
+      "d": ""
+    },
+    "dd538c26-a643-421f-ab82-cdf123abfb3a_paragraph": {
+      "v": 1,
+      "t": "I se limita de forma que el valor de <<(I * kP / Ti)>> nunca supere las entradas máximas del sistema de control (1 y -1 en todos los casos)",
+      "s": 0,
+      "d": ""
+    },
+    "2d30878d-58be-4853-9442-8040552f326c_header": {
+      "v": 1,
+      "t": "Bloques",
+      "s": 0,
+      "d": ""
+    },
+    "20b6eb3c-6911-4fe6-899c-fdbbc418fca2_header": {
+      "v": 1,
+      "t": "PID de IA",
+      "s": 0,
+      "d": ""
+    },
+    "20b6eb3c-6911-4fe6-899c-fdbbc418fca2_paragraph": {
+      "v": 1,
+      "t": "Hay un PID de IA que te permite ajustar cómo controla la IA los sistemas que necesita controlar. Colócalo conectado al mainframe de IA para que funcione.",
+      "s": 0,
+      "d": ""
+    },
+    "2cfdbde7-3b33-419b-b83e-1cb64ef862c5_header": {
+      "v": 1,
+      "t": "PID de uso general",
+      "s": 0,
+      "d": ""
+    },
+    "2cfdbde7-3b33-419b-b83e-1cb64ef862c5_paragraph": {
+      "v": 1,
+      "t": "Hay un PID de uso general (GP) que controla automáticamente varias cosas del vehículo. Puede colocarse en cualquier sitio.",
+      "s": 0,
+      "d": ""
+    },
+    "8728cd57-71f2-4011-8277-80138dbbc4f1_header": {
+      "v": 1,
+      "t": "Ajuste",
+      "s": 0,
+      "d": ""
+    },
+    "d36f3ac0-1a74-42b8-a303-305abee91e3a_header": {
+      "v": 1,
+      "t": "Interfaz",
+      "s": 0,
+      "d": ""
+    },
+    "b677c3fc-0198-4875-89c3-82ad894f6281_header": {
+      "v": 1,
+      "t": "Gráficas",
+      "s": 0,
+      "d": ""
+    },
+    "b677c3fc-0198-4875-89c3-82ad894f6281_paragraph": {
+      "v": 1,
+      "t": "Ajusta los parámetros para que la <<variable de proceso (PV)>> alcance rápido la <<consigna (SP)>> y cesen las oscilaciones. La <<variable de control>> no debería superar con frecuencia su límite superior. La suma integral tampoco debería superar con frecuencia su límite superior.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Sistemas",
+      "s": 0,
+      "d": ""
+    },
+    "5910f37e-087a-48b0-808e-b90551ebf557_paragraph": {
+      "v": 1,
+      "t": "<<PID>> significa controlador <<proporcional, integral y derivativo>>. Es confuso, así que abreviémoslo como <<P>>, <<I>> y <<D>>. <<P (proporcional)>> significa 'nuestra corrección será proporcional al error actual'. <<I (integral)>> significa simplemente 'nuestra corrección corregirá todos los errores sufridos anteriormente'. <<D (derivativo)>> significa 'nuestra corrección corregirá un error futuro previsto'. El controlador <<PID>> no tiene por qué usar los tres términos (<<P, I, D>>). Podemos crear controladores <<PI>> o <<PD>> anulando <<D>> o <<I>> respectivamente.",
+      "s": 0,
+      "d": ""
+    },
+    "427c1f83-804a-46ad-bd16-9e2e6c54115b_paragraph": {
+      "v": 1,
+      "t": "Un sistema de control puede entenderse como una forma de controlar un número ajustando otro número. Por ejemplo, podemos controlar la altitud de un barco ajustando la fracción de flotabilidad de la bomba de aire. O controlar el alabeo de un avión ajustando la petición a los alerones. Desarrollando esa definición, el número que controlamos es la <<variable de proceso (PV)>>. Queremos llevarla a la <<consigna (SP)>>. El valor que manejamos es la <<variable de control>>. Con este lenguaje, podemos tomar la <<variable de proceso altitud>> y controlarla para alcanzar la <<consigna de 0m sobre el nivel del mar>> usando la <<variable de control fracción de flotabilidad de la bomba de aire>>.",
+      "s": 0,
+      "d": ""
+    },
+    "d36f3ac0-1a74-42b8-a303-305abee91e3a_paragraph": {
+      "v": 1,
+      "t": "Presiona Q sobre un PID para abrir su interfaz.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

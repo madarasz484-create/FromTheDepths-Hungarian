@@ -1,0 +1,119 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Nogi, cykle chodu i tworzące je przeguby",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Pojazdy kroczące",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systemy",
+      "s": 0,
+      "d": ""
+    },
+    "9f1c0a52-4d3b-4e17-8a26-1b7c05d9e340_header": {
+      "v": 1,
+      "t": "Z czego składa się pojazd kroczący",
+      "s": 0,
+      "d": ""
+    },
+    "9f1c0a52-4d3b-4e17-8a26-1b7c05d9e340_paragraph": {
+      "v": 2,
+      "t": "Pojazd kroczący to <<generator chodu>> i kilka nóg. Generator odmierza cykl na nazwanym kanale, a każdy przegub i każda stopa na tym kanale podąża za nim z własną fazą. Dwie nogi przesunięte o pół cyklu to chód. Płytka stykowa nie jest potrzebna.\n\nNoga to przegub biodra, zwykle drugi przegub kolana, często trzeci kostki, a na dole <<stopa z zaciskiem>>, która trzyma się podłoża. Do chodzenia wystarczą biodro i kolano. To, którego przegubu użyć jako biodra, zależy od sposobu zawieszenia nogi: patrz następna sekcja.\n\n<<Nic nie trzeba podłączać, aby nim sterować.>> Przytrzymaj „do przodu”, aby iść, „do tyłu”, aby iść wstecz, i puść, aby się zatrzymać. AI może nim sterować w ten sam sposób. Podczas budowy zaznacz w generatorze <<działaj zawsze>>, aby oglądać cykl bez jazdy.",
+      "s": 0,
+      "d": ""
+    },
+    "2b8e6d14-77af-42c0-9c58-3ea1d0b95f76_header": {
+      "v": 1,
+      "t": "Jak ustawić przeguby?",
+      "s": 0,
+      "d": ""
+    },
+    "2b8e6d14-77af-42c0-9c58-3ea1d0b95f76_paragraph": {
+      "v": 2,
+      "t": "Nogę można zawiesić na przegubie na dwa sposoby. Gra sama ustala, który zbudowano, a tryb budowania ostrzeże, jeśli wyszło coś pomiędzy.\n\n<<Zawieszenie obok osi.>> Przykręć przegub bokiem, tak aby jego oś wychodziła z boku pojazdu, a noga zwisała obok niej jak drzwi na zawiasie. Obrót przegubu to krok, więc wystarczy zwykły <<blok obrotowy>>. Oś musi leżeć w poprzek pojazdu kroczącego: skieruj ją wzdłuż, a noga będzie się wychylać na bok i pojazd będzie wiosłować.\n\n<<Zawieszenie na końcu osi.>> Odwróć przegub tak, aby jego trzpień wskazywał w dół, i buduj nogę wzdłuż niego. Teraz obrót przegubu tylko obraca nogę wokół jej długości, więc krok wymaga drugiej osi: użyj <<przegubu kulowego>>. Trzpień musi wskazywać w dół, bo wzdłuż niego mierzona jest wysokość postawy. Przegub musi być zwrócony wzdłuż pojazdu, bo w tej płaszczyźnie wychyla się noga. Obróć go o ćwierć obrotu, a noga będzie się wychylać na bok.\n\nZwrot do przodu czy do tyłu nie ma znaczenia, a biodro nie ma przełącznika odwrócenia. Przegub lekko krzywo ustawiony można skorygować suwakiem przechylenia nogi w zakładce Chód.\n\n<<Kolano>> jest prostsze. Jeśli noga zgina się w złą stronę, zaznacz <<To kolano jest zamontowane odwrotnie>>. Jeśli przegub stoi pod kątem przy wyprostowanej nodze, skoryguj to <<środkiem>>.",
+      "s": 0,
+      "d": ""
+    },
+    "60d4a7fb-1e95-4f38-b0c7-8d2569ae31c4_header": {
+      "v": 1,
+      "t": "Który blok na biodro?",
+      "s": 0,
+      "d": ""
+    },
+    "60d4a7fb-1e95-4f38-b0c7-8d2569ae31c4_paragraph": {
+      "v": 2,
+      "t": "Zależy to wyłącznie od tego, jak zwisa noga.\n\nNogę zwisającą obok przegubu wychyla obrót przegubu, więc <<blok obrotowy>> jest dobrym biodrem.\n\nNoga zwisająca na końcu osi wymaga <<przegubu kulowego>>. Jedna oś wychyla nogę, a druga utrzymuje jej przechylenie nieruchomo, bo kolano, kostka i stopa obracają się razem z tym przechyleniem. Obrót pozostaje tam, gdzie go ustawisz, i nie zmienia się z cyklem. Ustawienie dowolnej osi przegubu kulowego jako biodra ustawia też drugą.\n\n<<Kostka>> dzieli się tak samo. Zawieszona obok swojej osi utrzymuje stopę poziomo, cofając obrót przegubów powyżej. Na końcu osi jest to <<przegub kulowy>> skierowany ku ziemi, który potrafi też ułożyć stopę płasko na zboczu.",
+      "s": 0,
+      "d": ""
+    },
+    "a37f2c08-5b61-4d92-8e70-c419af6d8b25_header": {
+      "v": 1,
+      "t": "Konfiguracja nogi",
+      "s": 0,
+      "d": ""
+    },
+    "a37f2c08-5b61-4d92-8e70-c419af6d8b25_paragraph": {
+      "v": 2,
+      "t": "Na biodrze otwórz <<Chód>> i wybierz <<położenie stopy>>, a potem <<biodro>>. Nadaj nodze nazwę. Wpisz długość uda i goleni, wysokość, na jakiej ma stać pojazd kroczący, długość kroku i wysokość unoszenia stopy.\n\nNa kolanie wybierz <<położenie stopy>> i <<kolano>>, a potem nadaj tę samą nazwę nogi. Nic więcej nie trzeba: biodro oblicza, jak bardzo kolano ma się zgiąć.\n\nNa kostce wybierz <<poziomowanie stopy>>. Zamontuj ją skierowaną w dół z dołu goleni, ze stopą pod nią, w tym samym ułożeniu co inne przeguby nogi. Kostka znosi przechył od przegubów powyżej, więc stopa stoi płasko. Wymaga to obu osi przegubu, więc ustawienie jednej ustawia też drugą.\n\nNa stromym zboczu opadającym w bok stopa leży płasko, ale ustawia się w poprzek pojazdu kroczącego. Na zboczu opadającym do przodu lub do tyłu działa to dokładnie.\n\nNa stopie włącz <<synchronizację z kanałem chodu>>, podaj ten sam kanał i tę samą <<nazwę nogi>> co w biodrze, a jej zakres „Na podłożu” ustaw zgodnie z „Podparciem” biodra. Bez nazwy nogi każda stopa zaciska się i unosi w tej samej chwili, a pojazd kroczący nie zrobi kroku.",
+      "s": 0,
+      "d": ""
+    },
+    "7c4e1a90-63bd-4f52-9de8-2a0f5c81b743_header": {
+      "v": 1,
+      "t": "Skręcanie",
+      "s": 0,
+      "d": ""
+    },
+    "7c4e1a90-63bd-4f52-9de8-2a0f5c81b743_paragraph": {
+      "v": 2,
+      "t": "Pojazd kroczący skręca nogami. Gdy skręca, nogi po wewnętrznej stronie skrętu skracają krok, a zewnętrzne zachowują swój.\n\n<<Skręcanie nogami>> w generatorze określa, w jakim stopniu. Przy połowie nogi wewnętrzne drepczą w miejscu i pojazd obraca się wokół nich. Przy wartości 1 idą do tyłu i pojazd obraca się w miejscu. Przy zerze nogi kroczą równo, a pojazd skręca wyłącznie na swoich <<stopach z zaciskiem>>.\n\nKrok jest zawsze tylko skracany, nigdy wydłużany. Noga na osi symetrii nie bierze udziału w skręcie.",
+      "s": 0,
+      "d": ""
+    },
+    "c58b1e73-9042-4a6d-bf31-72e0d4a95c68_header": {
+      "v": 1,
+      "t": "Obejrzyj, zanim pojedziesz",
+      "s": 0,
+      "d": ""
+    },
+    "c58b1e73-9042-4a6d-bf31-72e0d4a95c68_paragraph": {
+      "v": 2,
+      "t": "Gdy zakładka <<Chód>> jest otwarta, noga jest rysowana w świecie w rzeczywistym rozmiarze.\n\n<<Niebieska linia>> to trzpień, kierunek nogi. <<Pomarańczowe kreski>> pokazują kierunek, w którym stopa wykonuje krok. <<Pętla>> to ścieżka, którą zakreśli stopa, a <<purpurowy krzyżyk>> to obecne położenie stopy w cyklu.\n\nDwie rzeczy zmieniają kolor na <<czerwony>>. Czerwona pętla oznacza, że noga jest za krótka, by sięgnąć tej części, więc stopa nie doniesie i będzie szurać. Czerwone kreski oznaczają, że przegub jest przechylony i noga wychylałaby się na bok. Popraw obie rzeczy, zanim zbudujesz kolejne takie same nogi.",
+      "s": 0,
+      "d": ""
+    },
+    "e2917d4a-b358-4c06-9d71-05af8362ce19_header": {
+      "v": 1,
+      "t": "Więcej niż dwie nogi",
+      "s": 0,
+      "d": ""
+    },
+    "e2917d4a-b358-4c06-9d71-05af8362ce19_paragraph": {
+      "v": 2,
+      "t": "Ustaw liczbę nóg w generatorze i wybierz wzór, a potem ponumeruj każdą nogę w jej biodrze. <<Naprzemienny>> przesuwa nogi nieparzyste o pół cyklu względem parzystych: dwunożny chód lub czworonożny kłus. <<Fala>> rozkłada nogi równomiernie w cyklu, dla sześciu lub ośmiu nóg.\n\nPo wybraniu wzoru faza wynika z numeru nogi, więc nie wpisujesz fazy w każdym przegubie.",
+      "s": 0,
+      "d": ""
+    },
+    "7d0a63c5-4e18-49bf-a2c9-1b6e57d0842f_header": {
+      "v": 1,
+      "t": "Gdy nie chodzi",
+      "s": 0,
+      "d": ""
+    },
+    "7d0a63c5-4e18-49bf-a2c9-1b6e57d0842f_paragraph": {
+      "v": 2,
+      "t": "Jeśli nic się nie rusza, najpierw sprawdź generator. Cykl działa tylko wtedy, gdy pojazd kroczący jest prowadzony, więc bez przepustnicy stoi. Podczas budowy włącz <<działaj zawsze>>. Zakładka generatora pokazuje położenie w cyklu i wszystkie osie, które za nim podążają, z fazą każdej i informacją, czy stoi na ziemi, czy jest w powietrzu. Dwie nogi, które powinny się przeplatać, pokażą tę samą fazę, jeśli są źle ustawione.\n\nJeśli rusza się źle, tryb budowania ostrzega o większości błędów: noga bez nazwy, kolano, którego noga nie ma biodra, dwa biodra przypisane do tej samej nogi, biodro na bloku, który nie może nim być, biodro przechylone tak, że noga wychyla się na bok, biodro, którego noga nie zwisa w dół, krok dłuższy, niż sięga noga, pojazd kroczący stojący na całkowicie wyprostowanych nogach.\n\nJeśli nogi się ruszają, ale pojazd stoi w miejscu, sprawdź stopy. Trzymają podłoże, gdy noga przesuwa się do tyłu, a każda stopa potrzebuje nazwy nogi biodra nad nią, aby przekazywać podparcie od nogi do nogi. Stopa bez niej jest oznaczana w trybie budowania.\n\nJeśli chodzi, ale się zatacza, sprawdź ustawienia <<poziomowania>> przegubów. Korygują one cykl, aby utrzymać pojazd kroczący w poziomie i na wysokości jazdy.\n\n<<Chodzi, ale przechyla się coraz bardziej.>> Noga stojąca pod środkiem pojazdu kroczącego nie utrzyma jego pochylenia. Z nogami obok siebie pojazd może utrzymać pochylenie tylko, przestawiając stopy do przodu i do tyłu. Do tego służy <<poziomowanie przód-tył>> w biodrze. Przycisk konfiguracji ustawi je za ciebie, a tryb budowania ostrzeże, jeśli nic nie utrzymuje pochylenia. Aby stać nieruchomo na zboczu, rozmieść nogi wzdłuż pojazdu: przycisk konfiguracji pokazuje, jakie pochylenie utrzyma każda noga, stojąc i krocząc.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

@@ -1,0 +1,467 @@
+{
+  "Items": {
+    "Attribute_Amplitude": {
+      "v": 1,
+      "t": "Wychylenie {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Amplitude_tip": {
+      "v": 1,
+      "t": "Jak daleko po obu stronach środka wychyla się ta oś. Wartość ujemna daje odbicie lustrzane, zwykle potrzebne nogom po drugiej stronie.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Centre": {
+      "v": 1,
+      "t": "Środek {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Centre_tip": {
+      "v": 1,
+      "t": "Kąt, wokół którego odbywa się wychylenie: poza stojąca.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Channel": {
+      "v": 1,
+      "t": "Nazwa kanału",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Channel_tip": {
+      "v": 1,
+      "t": "Cykl chodu, za którym podążać. Musi zgadzać się z nazwą kanału generatora chodu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Curve": {
+      "v": 1,
+      "t": "Krzywa",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Curve_tip": {
+      "v": 1,
+      "t": "Kształt ruchu w cyklu. „Podparcie i przenoszenie” dla nogi dotykającej ziemi; „Sinusoida” dla kołysania lub przegubu, który nigdy się nie opiera.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Driver": {
+      "v": 1,
+      "t": "Sterowane przez",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Driver_tip": {
+      "v": 1,
+      "t": "Co decyduje, gdzie wskazuje ta oś. Korekta poziomu jest dodawana do wszystkich opcji poza „Poziomowaniem stopy”.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundClearance": {
+      "v": 1,
+      "t": "Odstęp od podłoża {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundClearance_tip": {
+      "v": 1,
+      "t": "Jak wysoko nad podłożem powinna być podparta stopa. Odrobina zapobiega szuraniu; przy zbyt dużym odstępie stopa nigdy nie sięgnie podłoża.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundSeek": {
+      "v": 1,
+      "t": "Sięganie do podłoża {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundSeek_tip": {
+      "v": 1,
+      "t": "Stopnie ruchu tej osi na metr, o który jej stopa jest nad podłożem. Wymaga tej samej nazwy nogi na stopie. Sięga tylko w dół, więc użyj przegubu wydłużającego nogę, zwykle kolana.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HeightResponse": {
+      "v": 1,
+      "t": "Utrzymanie wysokości {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HeightResponse_tip": {
+      "v": 1,
+      "t": "Stopnie ruchu tej osi na metr powyżej prześwitu. Znak zależy od tego, w którą stronę przegub prostuje nogę. Wymaga prześwitu ustawionego na generatorze chodu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KneeForward": {
+      "v": 1,
+      "t": "Kolano zgina się do przodu – ludzkie, nie ptasie",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KneeForward_tip": {
+      "v": 1,
+      "t": "Wł.: ludzkie kolano, zginające się do przodu. Wył.: ptasie lub tylna noga psa. Dopasuj do budowy nogi. To nie to samo co „zamontowane odwrotnie” na przegubie kolana, które mówi, w którą stronę obraca się ten zawias.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegIndex": {
+      "v": 1,
+      "t": "Numer nogi {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegIndex_tip": {
+      "v": 1,
+      "t": "Na której nodze jest ta oś, licząc od jednego. Czytają go tylko wzorce „Naprzemienny” i „Fala” i wtedy zastępuje on fazę. Zero używa fazy.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Nazwa nogi",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "Do której nogi należy ta oś. Nadaj tę samą nazwę stopie z zaciskiem poniżej, aby ta oś mogła sięgać do podłoża.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Phase": {
+      "v": 1,
+      "t": "Faza {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Phase_tip": {
+      "v": 1,
+      "t": "W którym miejscu cyklu zaczyna ta oś, jako ułamek. Dwie naprzemienne nogi mają 0 i 0.5.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchResponse": {
+      "v": 1,
+      "t": "Poziomowanie przód-tył {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchResponse_tip": {
+      "v": 2,
+      "t": "Stopnie ruchu tej osi na stopień pochylenia pojazdu kroczącego przodem w dół. Przednie i tylne nogi potrzebują przeciwnych znaków. Odwróć znak, jeśli jest gorzej.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Raked": {
+      "v": 1,
+      "t": "Udo zbudowane pod kątem {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Raked_tip": {
+      "v": 1,
+      "t": "Jak daleko od osi przegubu zbudowano udo, w płaszczyźnie wychylenia. Zero to prosto na zewnątrz. Jeśli ta wartość jest błędna, stopa nie trafia tam, gdzie ma. Konfiguracja nogi mierzy ją.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reverse": {
+      "v": 1,
+      "t": "To kolano jest zamontowane odwrotnie",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reverse_tip": {
+      "v": 1,
+      "t": "Włącz tylko, jeśli ten przegub kolana obraca się odwrotnie, niż potrzebuje noga. Dla ludzkiego kolana użyj zamiast tego „kolano zgina się do przodu” na biodrze, inaczej noga złoży się na pół.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RollResponse": {
+      "v": 1,
+      "t": "Poziomowanie na boki {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RollResponse_tip": {
+      "v": 2,
+      "t": "Stopnie ruchu tej osi na stopień przechylenia pojazdu kroczącego w lewo. Lewe i prawe nogi potrzebują przeciwnych znaków.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Segment": {
+      "v": 1,
+      "t": "Część nogi",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Segment_tip": {
+      "v": 1,
+      "t": "Którą część nogi porusza ta oś. Ustaw górny przegub jako biodro, a ten poniżej jako kolano, z tą samą nazwą nogi.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shin": {
+      "v": 1,
+      "t": "Od kolana do stopy {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shin_tip": {
+      "v": 1,
+      "t": "Odległość od przegubu poniżej tego do stopy.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stance": {
+      "v": 1,
+      "t": "Podparcie {0} cyklu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWidth": {
+      "v": 1,
+      "t": "Rozstaw {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWidth_tip": {
+      "v": 2,
+      "t": "Jak daleko od swojego biodra stoi każda stopa. Wartość ujemna stawia ją do środka, pod pojazdem kroczącym. Większy rozstaw w którąkolwiek stronę zostawia mniej zasięgu na krok.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stance_tip": {
+      "v": 1,
+      "t": "Część cyklu, w której ta noga jest podparta. Ustaw tak samo stopę z zaciskiem poniżej.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandHeight": {
+      "v": 1,
+      "t": "Wysokość postawy {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandHeight_tip": {
+      "v": 2,
+      "t": "Jak nisko pod tym przegubem jest podparta stopa. Ustala, jak wysoko stoi pojazd kroczący i ile zasięgu zostaje na krok.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StepHeight": {
+      "v": 1,
+      "t": "Wysokość kroku {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StepHeight_tip": {
+      "v": 1,
+      "t": "Jak wysoko unosi się stopa przy przenoszeniu. Tyle, aby nie zahaczać o podłoże, nie więcej.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stride": {
+      "v": 1,
+      "t": "Krok {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stride_tip": {
+      "v": 1,
+      "t": "Jak daleko stopa przesuwa się po podłożu w jednym kroku. Zakładka ostrzeże, jeśli noga nie sięga.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Thigh": {
+      "v": 1,
+      "t": "Od biodra do kolana {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Thigh_tip": {
+      "v": 1,
+      "t": "Odległość od tego przegubu do przegubu poniżej. Wystarczy w przybliżeniu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrimLimit": {
+      "v": 1,
+      "t": "Limit korekty {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrimLimit_tip": {
+      "v": 2,
+      "t": "Maksymalny ruch tej osi przy korygowaniu pojazdu kroczącego. Trzymaj go z zapasem w zakresie przegubu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WideStance": {
+      "v": 1,
+      "t": "Szeroka postawa",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WideStance_tip": {
+      "v": 2,
+      "t": "Stopy stoją z boku bioder w odległości równej rozstawowi: na zewnątrz, więc nogi tworzą literę V, lub do środka pod pojazdem kroczącym. Tylko biodra na przegubach kulowych.",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_Driver": {
+      "v": 1,
+      "t": "Sterowane przez: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_Following": {
+      "v": 1,
+      "t": "Podąża za kanałem „{0}” z fazą {1}, wychylenie {2}° wokół {3}°",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_NoDriver": {
+      "v": 1,
+      "t": "Czeka na kanał „{0}” (żaden generator go nie prowadzi)",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_FullStretch": {
+      "v": 1,
+      "t": "Ta noga jest w pełni wyprostowana, więc nie ma miejsca na krok i stopa się nie ruszy. Obniż wysokość postawy poniżej {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipAxisNotAcross": {
+      "v": 2,
+      "t": "Oś tego biodra nie jest skierowana w poprzek pojazdu kroczącego, więc noga wychyla się na boki, a pojazd wiosłuje zamiast chodzić. Obróć przegub tak, aby jego oś wychodziła z boku pojazdu. Zakładka „Chód” pokazuje kierunek kroku na czerwono, dopóki nie będzie dobrze.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipNeedsTwoAxes": {
+      "v": 1,
+      "t": "Ta noga zwisa z końca osi przegubu, a do jej wychylania potrzeba dwóch osi; blok obrotowy ma tylko jedną. Użyj przegubu kulowego lub zamontuj ten blok bokiem, aby noga zwisała obok niego.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipNotHanging": {
+      "v": 1,
+      "t": "Noga tego biodra nie zwisa w dół. Obróć przegub, aby był skierowany w dół z kadłuba, lub zamontuj go bokiem, aby noga zwisała obok niego.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRange": {
+      "v": 1,
+      "t": "Ta noga wymaga nachylenia biodra między {0} a {1} stopni, ale dozwolone jest tylko od {2} do {3}, więc krok będzie za krótki. Poszerz zakres nachylenia lub skróć krok.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRolled": {
+      "v": 2,
+      "t": "To biodro jest obrócone, więc noga wychyla się na boki, a pojazd kroczący wiosłuje zamiast chodzić. Obróć przegub o ćwierć obrotu wokół trzonu, aby był skierowany wzdłuż pojazdu, lub użyj suwaka obrotu nogi. Zakładka „Chód” pokazuje kierunek kroku na czerwono, dopóki nie będzie dobrze.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_KneeRange": {
+      "v": 1,
+      "t": "Noga „{0}” wymaga ruchu tego kolana między {1} a {2} stopni, ale dozwolone jest tylko od {3} do {4}, więc stopa nie sięgnie podłoża. Poszerz zakres tego przegubu lub obniż wysokość kroku na biodrze.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_KneeWithNoHip": {
+      "v": 1,
+      "t": "To kolano należy do nogi „{0}”, ale żadne biodro nie ma tej nazwy nogi, więc kolano nie wie, jak mocno się zgiąć. Biodro to górny przegub nogi.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoLegName": {
+      "v": 1,
+      "t": "Ten przegub ma stawiać stopę, ale nie ma nazwy nogi, więc tylko stoi w miejscu. Nadaj mu nazwę nogi i użyj tej samej nazwy na kolanie poniżej.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NothingHoldsTheNose": {
+      "v": 2,
+      "t": "Ta noga jest tylko {0}m od środka masy wzdłuż pojazdu kroczącego, za blisko, aby utrzymać przód w górze, a jej poziomowanie przód-tył wynosi zero. Nic nie utrzymuje pochylenia pojazdu kroczącego, więc powoli się przewróci. Ustaw „Poziomowanie przód-tył” na tym biodrze, naciśnij przycisk konfiguracji lub rozstaw nogi szerzej wzdłuż pojazdu.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_StrideTooLong": {
+      "v": 1,
+      "t": "Od tej nogi wymagany jest krok {0}m, ale przy tej wysokości postawy da radę tylko {1}m, więc stopa szura na końcach kroku. Skróć krok lub obniż wysokość postawy.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_TwoHips": {
+      "v": 1,
+      "t": "Więcej niż jeden przegub jest biodrem nogi „{0}”. Używany jest tylko pierwszy. Nadaj każdej nodze własną nazwę.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FootForward": {
+      "v": 1,
+      "t": "Wysunięcie stopy {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FootForward_tip": {
+      "v": 1,
+      "t": "Jak daleko przed biodrem stoi stopa. Wartość ujemna oznacza z tyłu. Zostawia mniej zasięgu na krok.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SpreadMeetsTheOtherSide": {
+      "v": 1,
+      "t": "Ta stopa jest rozstawiona tak daleko do środka, że sięga środka pojazdu kroczącego, gdzie spotyka stopę z drugiej strony. Ustaw mniej ujemny rozstaw.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke": {
+      "v": 1,
+      "t": "Ruch biodra",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke_tip": {
+      "v": 1,
+      "t": "Jak to biodro przenosi stopę do przodu i do tyłu. Ustawiane przyciskiem konfiguracji generatora chodu.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipSwivelRange": {
+      "v": 1,
+      "t": "Ta noga wymaga obrotu biodra między {0} a {1} stopni, ale dozwolone jest tylko od {2} do {3}, więc krok będzie za krótki. Poszerz zakres obrotu lub skróć krok.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRollRange": {
+      "v": 1,
+      "t": "Ta noga wymaga przechylenia biodra między {0} a {1} stopni, ale dozwolone jest tylko od {2} do {3}, więc krok będzie za krótki. Poszerz zakres przechylenia lub skróć krok.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FollowsTheKnee": {
+      "v": 1,
+      "t": "Podąża za kolanem {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FollowsTheKnee_tip": {
+      "v": 1,
+      "t": "O ile obraca się ten przegub na każdy stopień zgięcia kolana powyżej. -1 utrzymuje dolną część nogi w linii z udem. 0 trzyma go nieruchomo. 1 zwija się razem z kolanem.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SecondKneeRange": {
+      "v": 1,
+      "t": "Noga „{0}” wymaga ruchu tego drugiego kolana między {1} a {2} stopni, ale dozwolone jest tylko od {3} do {4}. Poszerz zakres tego przegubu lub obniż „Podąża za kolanem”.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

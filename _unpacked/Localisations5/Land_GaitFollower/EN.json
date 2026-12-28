@@ -1,0 +1,467 @@
+{
+  "Items": {
+    "Attribute_Amplitude": {
+      "v": 1,
+      "t": "Sweep {0}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Amplitude_tip": {
+      "v": 1,
+      "t": "How far either side of the centre this axis swings. Negative mirrors it, as legs on the other side usually want.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Centre": {
+      "v": 1,
+      "t": "Centre {0}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Centre_tip": {
+      "v": 1,
+      "t": "The angle the swing is centred on: the standing pose.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Channel": {
+      "v": 1,
+      "t": "Channel name",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Channel_tip": {
+      "v": 1,
+      "t": "Walk cycle to follow. Must match a gait driver's channel name.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Curve": {
+      "v": 1,
+      "t": "Curve",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Curve_tip": {
+      "v": 1,
+      "t": "Shape traced over the cycle. Stance and swing for a leg that touches the ground; sine for a sway or a joint that never plants.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Driver": {
+      "v": 1,
+      "t": "Driven by",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Driver_tip": {
+      "v": 1,
+      "t": "What decides where this axis points. Levelling correction is added on top of all but keeping the foot level.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_GroundClearance": {
+      "v": 1,
+      "t": "Ground clearance {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_GroundClearance_tip": {
+      "v": 1,
+      "t": "How far above the ground a planted foot should sit. A little stops grinding; too much and the foot never reaches.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_GroundSeek": {
+      "v": 1,
+      "t": "Reach for the ground {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_GroundSeek_tip": {
+      "v": 1,
+      "t": "Degrees this axis moves per metre its foot is off the ground. Needs the same leg name on the foot. Only reaches down, so use a joint that lengthens the leg, usually the knee.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_HeightResponse": {
+      "v": 1,
+      "t": "Hold height {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_HeightResponse_tip": {
+      "v": 1,
+      "t": "Degrees this axis moves per metre above ride height. The sign depends on which way the joint extends the leg. Needs a ride height on the gait driver.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_KneeForward": {
+      "v": 1,
+      "t": "Knee bends forwards - human, not bird",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_KneeForward_tip": {
+      "v": 1,
+      "t": "On: a human knee, bending forwards. Off: a bird's, or a dog's back leg. Match how the leg is built. Not the same as 'mounted backwards' on the knee joint, which says which way that hinge turns.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_LegIndex": {
+      "v": 1,
+      "t": "Leg number {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_LegIndex_tip": {
+      "v": 1,
+      "t": "Which leg this axis is on, counting from one. Only the Alternating and Wave patterns read it, and then it replaces the phase. Zero uses the phase.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Leg name",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "Which leg this axis belongs to. Put the same name on the clampy foot below so this axis can reach for the ground.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Phase": {
+      "v": 1,
+      "t": "Phase {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Phase_tip": {
+      "v": 1,
+      "t": "Where in the cycle this axis starts, as a fraction. Two alternating legs are 0 and 0.5.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_PitchResponse": {
+      "v": 1,
+      "t": "Level fore and aft {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_PitchResponse_tip": {
+      "v": 2,
+      "t": "Degrees this axis moves per degree the walker tips nose down. Front and back legs need opposite signs. Flip it if it makes things worse.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Raked": {
+      "v": 1,
+      "t": "Thigh built raked {0}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Raked_tip": {
+      "v": 1,
+      "t": "How far the thigh is built off the joint's own axis, in the swing plane. Zero is straight out. If this is wrong the foot misses where it is sent. Setting the leg up measures it.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Reverse": {
+      "v": 1,
+      "t": "This knee is mounted backwards",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Reverse_tip": {
+      "v": 1,
+      "t": "Turn on only if this knee joint turns the opposite way to what the leg needs. For a human knee use 'knee bends forwards' on the hip instead, or the leg folds double.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_RollResponse": {
+      "v": 1,
+      "t": "Level side to side {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_RollResponse_tip": {
+      "v": 2,
+      "t": "Degrees this axis moves per degree the walker leans left. Left and right legs need opposite signs.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Segment": {
+      "v": 1,
+      "t": "Part of the leg",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Segment_tip": {
+      "v": 1,
+      "t": "Which part of the leg this axis moves. Set the top joint to hip and the one below to knee, with the same leg name.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Shin": {
+      "v": 1,
+      "t": "Knee to foot {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Shin_tip": {
+      "v": 1,
+      "t": "Distance from the joint below this one down to the foot.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Stance": {
+      "v": 1,
+      "t": "Stance {0} of the cycle",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_StanceWidth": {
+      "v": 1,
+      "t": "Spread {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_StanceWidth_tip": {
+      "v": 2,
+      "t": "How far out from its hip each foot stands. Negative stands it in, under the walker. Wider either way leaves less reach for the stride.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Stance_tip": {
+      "v": 1,
+      "t": "Share of the cycle this leg is planted. Set the clampy foot below to match.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_StandHeight": {
+      "v": 1,
+      "t": "Stand height {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_StandHeight_tip": {
+      "v": 2,
+      "t": "How far below this joint the planted foot sits. Sets how tall the walker stands and how much reach is left for a stride.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_StepHeight": {
+      "v": 1,
+      "t": "Step height {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_StepHeight_tip": {
+      "v": 1,
+      "t": "How high the foot lifts as it swings. Enough to clear the ground, no more.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Stride": {
+      "v": 1,
+      "t": "Stride {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Stride_tip": {
+      "v": 1,
+      "t": "How far the foot travels along the ground per step. The tab warns if the leg cannot reach it.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Thigh": {
+      "v": 1,
+      "t": "Hip to knee {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Thigh_tip": {
+      "v": 1,
+      "t": "Distance from this joint to the joint below. Roughly right is enough.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_TrimLimit": {
+      "v": 1,
+      "t": "Correction limit {0}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_TrimLimit_tip": {
+      "v": 2,
+      "t": "Most this axis may move to correct the walker. Keep it well inside the joint's range.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_WideStance": {
+      "v": 1,
+      "t": "Wide stance",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_WideStance_tip": {
+      "v": 2,
+      "t": "Feet stand to the side of the hips by the spread: out, so the legs make a V, or in under the walker. Ball joint hips only.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Describe_Driver": {
+      "v": 1,
+      "t": "Driven by: {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Describe_Following": {
+      "v": 1,
+      "t": "Following '{0}' at phase {1}, sweeping {2}° about {3}°",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Describe_NoDriver": {
+      "v": 1,
+      "t": "Waiting on channel '{0}' (no driver is running it)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Warning_FullStretch": {
+      "v": 1,
+      "t": "This leg is at full stretch, so it has no room to stride and the foot won't move. Lower the stand height below {0}m.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Warning_HipAxisNotAcross": {
+      "v": 2,
+      "t": "This hip's axis doesn't point across the walker, so the leg swings sideways and the walker paddles instead of walking. Turn the joint so its axis points out of the side of the vehicle. The Gait tab shows the step direction in red until it's right.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Warning_HipNeedsTwoAxes": {
+      "v": 1,
+      "t": "This leg hangs off the end of the joint's axis, which needs two axes to swing it, and a spin block only has one. Use a ball joint, or mount this one sideways so the leg hangs beside it.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Warning_HipNotHanging": {
+      "v": 1,
+      "t": "This hip's leg doesn't hang downwards. Turn the joint so it faces down out of the hull, or mount it sideways so the leg hangs beside it.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Warning_HipRange": {
+      "v": 1,
+      "t": "This leg needs the hip to tilt between {0} and {1} degrees, but it is only allowed {2} to {3}, so the stride will come up short. Widen the tilt range or shorten the stride.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Warning_HipRolled": {
+      "v": 2,
+      "t": "This hip is rolled, so the leg swings sideways and the walker paddles instead of walking. Turn the joint a quarter turn about its stalk so it faces along the vehicle, or use the leg roll slider. The Gait tab shows the step direction in red until it's right.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Warning_KneeRange": {
+      "v": 1,
+      "t": "Leg '{0}' needs this knee to move between {1} and {2} degrees, but it is only allowed {3} to {4}, so the foot won't reach the ground. Widen this joint's range, or lower the step height on the hip.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Warning_KneeWithNoHip": {
+      "v": 1,
+      "t": "This knee is on leg '{0}', but no hip has that leg name, so it doesn't know how far to bend. The hip is the top joint of the leg.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Warning_NoLegName": {
+      "v": 1,
+      "t": "This joint is set to place a foot but has no leg name, so it just holds still. Give it a leg name, and use the same name on the knee below.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Warning_NothingHoldsTheNose": {
+      "v": 2,
+      "t": "This leg is only {0}m from the centre of mass along the walker, too close to hold the nose up, and its fore and aft levelling is zero. Nothing is holding the walker's pitch, so it will slowly tip over. Set 'level fore and aft' on this hip, press the setup button, or spread the legs further along the vehicle.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Warning_StrideTooLong": {
+      "v": 1,
+      "t": "This leg is asked for a {0}m stride but can only manage {1}m at this stand height, so the foot scuffs at each end of the step. Shorten the stride or lower the stand height.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Warning_TwoHips": {
+      "v": 1,
+      "t": "More than one joint is the hip of leg '{0}'. Only the first one is used. Give each leg its own name.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Attribute_FootForward": {
+      "v": 1,
+      "t": "Foot ahead {0}m",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_FootForward_tip": {
+      "v": 1,
+      "t": "How far ahead of the hip the foot stands. Negative is behind. Leaves less reach for the stride.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Warning_SpreadMeetsTheOtherSide": {
+      "v": 1,
+      "t": "This foot is spread so far in that it reaches the middle of the walker, where it meets the foot from the other side. Make the spread less negative.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Attribute_Stroke": {
+      "v": 1,
+      "t": "Hip stroke",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_Stroke_tip": {
+      "v": 1,
+      "t": "How this hip carries the foot forward and back. Set by the gait driver's setup button.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Warning_HipRollRange": {
+      "v": 1,
+      "t": "This leg needs the hip to roll between {0} and {1} degrees, but it is only allowed {2} to {3}, so the stride will come up short. Widen the roll range or shorten the stride.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Warning_HipSwivelRange": {
+      "v": 1,
+      "t": "This leg needs the hip to swivel between {0} and {1} degrees, but it is only allowed {2} to {3}, so the stride will come up short. Widen the swivel range or shorten the stride.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    },
+    "Attribute_FollowsTheKnee": {
+      "v": 1,
+      "t": "Follows the knee {0}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Attribute_FollowsTheKnee_tip": {
+      "v": 1,
+      "t": "How far this joint turns for each degree the knee above bends. -1 keeps the lower leg in line with the thigh. 0 holds it still. 1 curls with the knee.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\Gait\\GaitFollower.cs"
+    },
+    "Warning_SecondKneeRange": {
+      "v": 1,
+      "t": "Leg '{0}' needs this second knee to move between {1} and {2} degrees, but it is only allowed {3} to {4}. Widen this joint's range, or lower 'Follows the knee'.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\PrecisionSpinBlock.cs"
+    }
+  },
+  "Language": 1
+}

@@ -1,0 +1,299 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Découvrez le fonctionnement de l'équipement de détection",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Détection",
+      "s": 0,
+      "d": ""
+    },
+    "bba8ee90-aceb-4e32-99a5-7b26e1597df8_header": {
+      "v": 1,
+      "t": "Les bases",
+      "s": 0,
+      "d": ""
+    },
+    "0bd7b53a-ad38-4bad-b14f-727cadb8fddd_header": {
+      "v": 1,
+      "t": "Quand avez-vous besoin de détection ?",
+      "s": 0,
+      "d": ""
+    },
+    "0bd7b53a-ad38-4bad-b14f-727cadb8fddd_paragraph": {
+      "v": 1,
+      "t": "Certains modes de jeu ou planètes permettent aux mainframes de détecter automatiquement tous les autres véhicules avec une très grande précision. La plupart des planètes et modes de jeu offrent des détections peu précises, et certains n'en offrent aucune. Si les détections automatiques sont de mauvaise qualité, il vous faut de l'équipement de détection pour obtenir des estimations précises de la position et de la vitesse de l'ennemi.",
+      "s": 0,
+      "d": ""
+    },
+    "68e8fe02-9798-42a2-bde7-b202f3f4d875_header": {
+      "v": 1,
+      "t": "Distance",
+      "s": 0,
+      "d": ""
+    },
+    "68e8fe02-9798-42a2-bde7-b202f3f4d875_paragraph": {
+      "v": 1,
+      "t": "La distance est l'un des deux paramètres que mesure l'équipement de détection. Les télémètres laser, les radars, les sonars et les télémètres à coïncidence l'estiment bien.",
+      "s": 0,
+      "d": ""
+    },
+    "c994c61b-86cc-4268-a12f-915270fc785a_header": {
+      "v": 1,
+      "t": "Relèvement",
+      "s": 0,
+      "d": ""
+    },
+    "c994c61b-86cc-4268-a12f-915270fc785a_paragraph": {
+      "v": 1,
+      "t": "Le second paramètre que mesure l'équipement de détection est le relèvement. Les caméras ont la meilleure précision de relèvement. ",
+      "s": 0,
+      "d": ""
+    },
+    "fb7e2e80-a91a-478a-89b0-1cab95bcb3f4_header": {
+      "v": 1,
+      "t": "Position",
+      "s": 0,
+      "d": ""
+    },
+    "fb7e2e80-a91a-478a-89b0-1cab95bcb3f4_paragraph": {
+      "v": 1,
+      "t": "La position de l'ennemi est déduite de son relèvement et de sa distance. Le mainframe d'IA peut calculer la moyenne du relèvement et de la distance sur de nombreuses détections. L'estimation de position est conservée afin de pouvoir calculer la vitesse de l'ennemi.",
+      "s": 0,
+      "d": ""
+    },
+    "1f18ebaa-7fb1-4f7d-a37f-45d6c6384c1f_header": {
+      "v": 1,
+      "t": "Vitesse",
+      "s": 0,
+      "d": ""
+    },
+    "1f18ebaa-7fb1-4f7d-a37f-45d6c6384c1f_paragraph": {
+      "v": 1,
+      "t": "La vitesse de l'ennemi est calculée à partir des estimations de position passées. Vous pouvez indiquer au mainframe d'IA sur quelle durée calculer la vitesse.",
+      "s": 0,
+      "d": ""
+    },
+    "d8b527af-463c-41fc-8695-104846fdfb39_header": {
+      "v": 1,
+      "t": "Cadences de détection",
+      "s": 0,
+      "d": ""
+    },
+    "d8b527af-463c-41fc-8695-104846fdfb39_paragraph": {
+      "v": 1,
+      "t": "Chaque capteur a une cadence de détection, c'est-à-dire le nombre d'occasions de détecter des cibles par seconde. La cadence réelle dépend en plus d'une chance de détection, qui dépend de la signature de la cible et de sa distance. Un capteur à cadence de détection 20 générera en moyenne 10 détections par seconde contre une cible à 50 % de chance de détection.",
+      "s": 0,
+      "d": ""
+    },
+    "8c01af03-e32b-49eb-acd4-635d44a348a7_header": {
+      "v": 1,
+      "t": "Signatures de détection",
+      "s": 0,
+      "d": ""
+    },
+    "8c01af03-e32b-49eb-acd4-635d44a348a7_paragraph": {
+      "v": 1,
+      "t": "Un véhicule a une signature de détection pour chaque type de détection ; elle s'affiche en mode construction, ou en activant la vue de détection, en choisissant le type de détection voulu et en survolant le véhicule avec la souris. Cette signature nominale est la distance à laquelle les capteurs ennemis ont 50 % de chance de détection ; cette chance diminue lentement au-delà, pour atteindre zéro à 25 fois la distance nominale.",
+      "s": 0,
+      "d": ""
+    },
+    "fa2d4ad3-5b75-4d78-8c80-408cee3b0295_header": {
+      "v": 1,
+      "t": "Puissance de calcul",
+      "s": 0,
+      "d": ""
+    },
+    "fa2d4ad3-5b75-4d78-8c80-408cee3b0295_paragraph": {
+      "v": 1,
+      "t": "Chaque instrument demande une certaine puissance de calcul. Placez des <<cartes de calcul polyvalentes>> pour la fournir, sinon votre cadence de détection baissera.",
+      "s": 0,
+      "d": ""
+    },
+    "1edfaa9e-43fb-4607-b94c-4b5a478a3d23_header": {
+      "v": 1,
+      "t": "Partage des détections",
+      "s": 0,
+      "d": ""
+    },
+    "1edfaa9e-43fb-4607-b94c-4b5a478a3d23_paragraph": {
+      "v": 1,
+      "t": "Les mainframes d'IA d'une même équipe sur des véhicules différents peuvent partager leurs estimations de position. Il faut pour cela un <<émetteur inter-véhicules>> sur le mainframe qui ENVOIE les détections. Le mainframe qui REÇOIT utilise l'estimation de position la plus précise. En partageant les estimations de position, chaque mainframe peut toujours choisir sa meilleure durée d'estimation de vitesse. Seules les détections de véhicules sont partagées ; celles des missiles et des projectiles ne le sont pas.",
+      "s": 0,
+      "d": ""
+    },
+    "9f07447f-9509-4c8d-8e3f-a510e3cb09cf_header": {
+      "v": 1,
+      "t": "Types de détection",
+      "s": 0,
+      "d": ""
+    },
+    "8a395d23-8777-4cae-9630-ce98f6f6fc3d_header": {
+      "v": 1,
+      "t": "Visible",
+      "s": 0,
+      "d": ""
+    },
+    "8a395d23-8777-4cae-9630-ce98f6f6fc3d_paragraph": {
+      "v": 1,
+      "t": "Les capteurs visibles (caméras) voient à travers le verre et détectent les cibles au-dessus de l'eau. Les systèmes de rétroréflexion peuvent cependant détecter ces capteurs. La fumée gêne la détection visible : les véhicules qui produisent de la fumée sont visibles de plus loin (le nuage de fumée se voit très bien), mais les capteurs visibles sont peu précis s'il y a de la fumée entre le capteur et la cible.",
+      "s": 0,
+      "d": ""
+    },
+    "e5c3ff21-13a3-42d1-ac15-974bfab6a7b5_header": {
+      "v": 1,
+      "t": "Infrarouge",
+      "s": 0,
+      "d": ""
+    },
+    "e5c3ff21-13a3-42d1-ac15-974bfab6a7b5_paragraph": {
+      "v": 1,
+      "t": "Les capteurs infrarouges détectent les cibles au-dessus de l'eau et ne peuvent pas être détectés par rétroréflexion. Les cibles doivent être chaudes. Les capteurs IR voient à travers la fumée. Comme les cibles rapides sont souvent chaudes, du fait de la propulsion et de l'échauffement par traînée, l'IR est idéal pour détecter précisément les cibles rapides.",
+      "s": 0,
+      "d": ""
+    },
+    "2475b13c-10db-4176-96c5-4276c6ba3f76_header": {
+      "v": 1,
+      "t": "Radar",
+      "s": 0,
+      "d": ""
+    },
+    "2475b13c-10db-4176-96c5-4276c6ba3f76_paragraph": {
+      "v": 1,
+      "t": "Le radar détecte les cibles au-dessus de l'eau, mais révèle votre position aux radars passifs ennemis. Les paillettes réduisent la précision des radars actifs, de la même façon que la fumée gêne la détection visible.",
+      "s": 0,
+      "d": ""
+    },
+    "452c3193-da42-4854-8bd1-b91e76e78707_header": {
+      "v": 1,
+      "t": "Sonar",
+      "s": 0,
+      "d": ""
+    },
+    "452c3193-da42-4854-8bd1-b91e76e78707_paragraph": {
+      "v": 1,
+      "t": "Le sonar détecte les cibles sous l'eau, mais révèle votre position aux sonars passifs ennemis",
+      "s": 0,
+      "d": ""
+    },
+    "6e86ea35-4d2d-4431-b856-5d0fe120b048_header": {
+      "v": 1,
+      "t": "Écoute sans fil",
+      "s": 0,
+      "d": ""
+    },
+    "6e86ea35-4d2d-4431-b856-5d0fe120b048_paragraph": {
+      "v": 1,
+      "t": "Vous pouvez détecter les signaux sans fil des IA ennemies s'ils sont assez proches et que vous avez un écouteur sans fil.",
+      "s": 0,
+      "d": ""
+    },
+    "041878c2-774e-4874-b3c4-3bfd618b83d2_header": {
+      "v": 1,
+      "t": "Filtrage et estimation",
+      "s": 0,
+      "d": ""
+    },
+    "5de292cf-b311-463a-83e8-12cbff6d5541_header": {
+      "v": 1,
+      "t": "Filtrage du relèvement",
+      "s": 0,
+      "d": ""
+    },
+    "5de292cf-b311-463a-83e8-12cbff6d5541_paragraph": {
+      "v": 1,
+      "t": "Le mainframe peut choisir une durée de filtrage du relèvement. Si vous la réglez par exemple sur 3 secondes, toutes les estimations de relèvement des 3 dernières secondes serviront à calculer le relèvement actuel de la cible. Les anciennes détections sont projetées jusqu'à l'instant présent pour réduire (sans l'éliminer) le retard que cela pourrait causer. En général, plus vous filtrez d'estimations de relèvement, plus votre relèvement sera précis. Contre des cibles très manœuvrantes à courte distance, vous voudrez peut-être réduire la durée de filtrage pour que votre relèvement suive mieux les virages rapides de l'ennemi. Le jeu pondère automatiquement ces observations selon leur précision : ajouter un capteur imprécis ne fausse donc pas la moyenne.",
+      "s": 0,
+      "d": ""
+    },
+    "6bf1e0a6-7a36-4977-ad54-91073929973f_header": {
+      "v": 1,
+      "t": "Filtrage de la distance",
+      "s": 0,
+      "d": ""
+    },
+    "6bf1e0a6-7a36-4977-ad54-91073929973f_paragraph": {
+      "v": 1,
+      "t": "Ce qui est possible (et décrit plus haut) pour le relèvement l'est aussi pour la distance.",
+      "s": 0,
+      "d": ""
+    },
+    "3896a5ee-09dc-45d9-9eda-69149798c455_header": {
+      "v": 1,
+      "t": "Position",
+      "s": 0,
+      "d": ""
+    },
+    "3896a5ee-09dc-45d9-9eda-69149798c455_paragraph": {
+      "v": 1,
+      "t": "La position calculée par le mainframe d'IA combine le relèvement de l'ennemi et la distance qui vous en sépare.",
+      "s": 0,
+      "d": ""
+    },
+    "ba96a11e-e4e0-48f1-84a8-e52461b85e3a_header": {
+      "v": 1,
+      "t": "Estimation de la vitesse",
+      "s": 0,
+      "d": ""
+    },
+    "ba96a11e-e4e0-48f1-84a8-e52461b85e3a_paragraph": {
+      "v": 1,
+      "t": "La vitesse est calculée à partir de la position actuelle et de la position d'il y a X secondes, X étant l'intervalle d'estimation de la vitesse (configurable). Un intervalle élevé aide à filtrer les mouvements erratiques de la cible et à obtenir une bonne estimation de vitesse avec des détections de qualité plutôt médiocre. Un intervalle court aide à pister une cible qui vire ou qui vole en cercle.",
+      "s": 0,
+      "d": ""
+    },
+    "3b9c99a0-87fb-4c6c-a059-4d84c8f0b69d_header": {
+      "v": 1,
+      "t": "Détection des missiles et projectiles",
+      "s": 0,
+      "d": ""
+    },
+    "40ff1aa2-56f5-4aea-a27c-277fcabe6061_header": {
+      "v": 1,
+      "t": "Signatures",
+      "s": 0,
+      "d": ""
+    },
+    "40ff1aa2-56f5-4aea-a27c-277fcabe6061_paragraph": {
+      "v": 1,
+      "t": "Les missiles et projectiles ont une signature de détection active et une passive. La signature active dépend de la taille du projectile, la signature passive de la poussée. (La signature passive est donc nulle pour les projectiles d'artillerie, les missiles planeurs, les mines magnétiques, etc. Seuls les missiles et torpilles propulsés ont une signature.)",
+      "s": 0,
+      "d": ""
+    },
+    "35d4d503-8d60-4497-a9ba-289c17e3f489_header": {
+      "v": 1,
+      "t": "Capteurs",
+      "s": 0,
+      "d": ""
+    },
+    "35d4d503-8d60-4497-a9ba-289c17e3f489_paragraph": {
+      "v": 1,
+      "t": "Le radar actif peut détecter les missiles et projectiles au-dessus de l'eau grâce à leur signature active. Les capteurs IR et visibles (sauf les pisteurs, les télémètres à coïncidence et les bouées) peuvent détecter les missiles par leur signature passive. Sous l'eau, le sonar actif peut détecter tous les missiles (y compris les mines dérivantes) et le sonar passif peut détecter les torpilles. Les capteurs 360 degrés fonctionnent aussi, mais avec des portées bien plus courtes.",
+      "s": 0,
+      "d": ""
+    },
+    "0a28b920-4bf8-4e78-8c58-f819f48dd6d7_header": {
+      "v": 1,
+      "t": "Détecteurs de munitions",
+      "s": 0,
+      "d": ""
+    },
+    "0a28b920-4bf8-4e78-8c58-f819f48dd6d7_paragraph": {
+      "v": 1,
+      "t": "Les détecteurs de munitions détectent les signatures actives et passives, mais pas les véhicules. Ils sont donc généralement inutiles sur les véhicules dotés d'un ensemble de capteurs polyvalent.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systèmes",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

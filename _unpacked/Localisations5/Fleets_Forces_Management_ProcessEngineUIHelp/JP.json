@@ -1,0 +1,371 @@
+{
+  "Items": {
+    "String_MaterialPerMinute": {
+      "v": 1,
+      "t": "<b>生産量</b>（RZ内）<<毎分{0}マテリアル>>ですが{1}だけの出力が必要",
+      "s": 0,
+      "d": ""
+    },
+    "String_RtgCreationEnergyPerMinute": {
+      "v": 1,
+      "t": "<b>RTG</b>が<<毎分{0}電力>>を生み出している",
+      "s": 0,
+      "d": ""
+    },
+    "String_ElectricEngineOutputPower": {
+      "v": 1,
+      "t": "<b>電気エンジン</b>は<<{0}パワー>>を出力している<i>（優先度{1}）</i>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SteamEngineOutputPower": {
+      "v": 1,
+      "t": "<b>蒸気エンジン</b>は<<{0}パワー>>（{1}%が発電）を出力している<i>（<<1マテリアルあたり{2}パワー>>）（優先度{3}）</i>",
+      "s": 0,
+      "d": ""
+    },
+    "String_CjeGenerator": {
+      "v": 1,
+      "t": "<b>カスタムジェットジェネレーター</b>は<<毎分{0}電力>>（最大{1}%）を出力している（<<1マテリアルあたり{2}電力>>）",
+      "s": 0,
+      "d": ""
+    },
+    "String_CjeGeneratorEngineOutputPower": {
+      "v": 1,
+      "t": "<b>カスタムジェットジェネレーター</b>は<<{0}パワー>>（<<1マテリアルあたり{1}パワー>>）を出力している<i>（優先度{2}）</i>",
+      "s": 0,
+      "d": ""
+    },
+    "String_EnergyPerMaterial": {
+      "v": 1,
+      "t": "<b>蒸気タービン</b>は<<分間{0}電力>>（最大{1}%）を出力している（<<1マテリアルあたり{2}電力>>）",
+      "s": 0,
+      "d": ""
+    },
+    "String_FuelEngineOutputPower": {
+      "v": 2,
+      "t": "<b>燃料エンジン</b>は<<{0}パワー>>（{1}%が発電）を出力している<i>（<<1マテリアルあたり{2}パワー>>）（優先度{3}）</i>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Middle": {
+      "v": 1,
+      "t": "中央",
+      "s": 0,
+      "d": ""
+    },
+    "String_CostsNoPower": {
+      "v": 2,
+      "t": "移動に出力やマテリアルを消費しない",
+      "s": 0,
+      "d": ""
+    },
+    "String_TopSpeed": {
+      "v": 1,
+      "t": "最高速度（{0}m/s）での移動コスト：\n\t",
+      "s": 0,
+      "d": ""
+    },
+    "String_Utilisation%": {
+      "v": 1,
+      "t": "<color=green>（利用率{0}%）</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Utilisation%3": {
+      "v": 1,
+      "t": "<color=green>（利用率{0}%）</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Utilisation%2": {
+      "v": 1,
+      "t": "<color=green>（利用率{0}%）</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_First": {
+      "v": 1,
+      "t": "先頭",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoCjeGeneratorEnergyProvision": {
+      "v": 1,
+      "t": "カスジェジェネレーターによる電力供給なし",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoCjeGeneratorPowerProvision": {
+      "v": 1,
+      "t": "カスジェジェネレーターによる出力供給なし",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PriorityHigh": {
+      "v": 1,
+      "t": "{0}の優先度 = 高",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoFuelEnginePowerProvision": {
+      "v": 1,
+      "t": "燃料エンジンによる出力供給なし",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoSteamEnginePowerProvision": {
+      "v": 1,
+      "t": "蒸気エンジンによる出力供給なし",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoSteamTurbineEnergyProvision": {
+      "v": 1,
+      "t": "蒸気タービンによる電力供給なし",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoElectricEnginePowerProvision": {
+      "v": 1,
+      "t": "電気エンジンによる出力供給なし",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PriorityHigh_Tip": {
+      "v": 1,
+      "t": "非実体化時に{0}を最初に動かす",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PriorityMiddle_Tip": {
+      "v": 1,
+      "t": "非実体化時に{0}を2番目に動かす",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PriorityMiddle": {
+      "v": 1,
+      "t": "{0}の優先度 = 中",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PriorityLowest_Tip": {
+      "v": 1,
+      "t": "非実体化時に{0}を最後（必要なときだけ）に動かす",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PriorityLowest": {
+      "v": 1,
+      "t": "{0} の優先度 = 低",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_TopSpeed": {
+      "v": 1,
+      "t": "最高速度",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_TopSpeed_Tip": {
+      "v": 1,
+      "t": "最高記録速度で非実体化時に移動",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CruiseSpeed": {
+      "v": 1,
+      "t": "巡航速度、計測された場合",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CruiseSpeed_Tip": {
+      "v": 1,
+      "t": "計測された巡航速度の設定で非実体化時に移動（賢明なら、リソースの消費が少なくなるかもしれない）",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Disable": {
+      "v": 1,
+      "t": "{0}を無効化",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Disable_Tip": {
+      "v": 1,
+      "t": "非実体化時に{0}パイプラインの使用を無効化",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FuelEngineBatteryCharge%": {
+      "v": 1,
+      "t": "燃料エンジンのバッテリー発電{0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FuelEngineBatteryCharge%_Tip": {
+      "v": 1,
+      "t": "燃料エンジンの一部をバッテリー発電に使用する割合を変更。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_SteamEngineBatteryCharge%": {
+      "v": 1,
+      "t": "蒸気エンジンのバッテリー発電{0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_SteamEngineBatteryCharge%_Tip": {
+      "v": 1,
+      "t": "蒸気エンジンの一部をバッテリー発電に使用する割合を変更。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_SteamTurbineBatteryCharge%": {
+      "v": 1,
+      "t": "スチームタービンバッテリー発電{0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_SteamTurbineBatteryCharge%_Tip": {
+      "v": 1,
+      "t": "蒸気タービンの一部をバッテリー発電に使用する割合を変更。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FuelEngineBatteryCharge%_Tip2": {
+      "v": 1,
+      "t": "燃料エンジンの一部をバッテリー発電に使用する割合を変更。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_SteamEngineBatteryCharge%_Tip2": {
+      "v": 1,
+      "t": "蒸気エンジンの一部をバッテリー発電に使用する割合を変更。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_SteamTurbineBatteryCharge%_Tip2": {
+      "v": 1,
+      "t": "蒸気タービンの一部をバッテリー発電に使用する割合を変更。",
+      "s": 0,
+      "d": ""
+    },
+    "String_Deactivated": {
+      "v": 1,
+      "t": "無効化された",
+      "s": 0,
+      "d": ""
+    },
+    "String_Last": {
+      "v": 1,
+      "t": "後方",
+      "s": 0,
+      "d": ""
+    },
+    "String_Undefined": {
+      "v": 1,
+      "t": "未定義",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoRtgProductionCapability": {
+      "v": 1,
+      "t": "RTG生産能力なし",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoFuelProductionCapability": {
+      "v": 1,
+      "t": "燃料生産能力がない",
+      "s": 0,
+      "d": ""
+    },
+    "String_FuelProductionFuelPerMinute": {
+      "v": 2,
+      "t": "精製装置は、<<毎分{0}>>のペースでグローバルコモディティを生産し、そのコストは毎分{1}マテリアルである。",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoMaterialHarvestingCapability": {
+      "v": 1,
+      "t": "マテリアル収穫能力がない",
+      "s": 0,
+      "d": ""
+    },
+    "String_Power": {
+      "v": 1,
+      "t": "<<{0} エンジン出力>> {1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_FuelPerMinute": {
+      "v": 2,
+      "t": "<<{0} CJEのためのマテリアル毎分 >> {1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaterialPerMinute3": {
+      "v": 2,
+      "t": "<<{0} スチーム用のマテリアル毎分 >> {1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_CruiseSpeed": {
+      "v": 1,
+      "t": "\n巡航速度 ({0}m/s) の移動コスト:\n\t",
+      "s": 0,
+      "d": ""
+    },
+    "String_MaterialPerMinute4": {
+      "v": 2,
+      "t": "<<{0} スチーム用のマテリアル毎分 >> {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_CjeGeneratorBatteryCharge%": {
+      "v": 1,
+      "t": "CJEジェネレーターのバッテリー発電{0}％",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_CjeGeneratorBatteryCharge%_Tip": {
+      "v": 1,
+      "t": "CJEジェネレーター（電力モード）の使用割合を変更",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_CjeGenBatteryCharge%": {
+      "v": 1,
+      "t": "CJEジェネレーターのバッテリー発電{0}％",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_CjeGenBatteryCharge%_Tip2": {
+      "v": 1,
+      "t": "。CJEジェネレーター（電力モード）の一部をバッテリーの充電に使用する割合を変更。",
+      "s": 0,
+      "d": ""
+    },
+    "String_Materials": {
+      "v": 1,
+      "t": "精製装置が稼働する前に<<必要な{0} マテリアル>>がない。あなたは{1}を持っている。",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrategicAntennas": {
+      "v": 1,
+      "t": "<b>戦略アンテナ</b>は最大<<{0}の出力>>を使用（余剰出力のみ）",
+      "s": 0,
+      "d": ""
+    },
+    "String_AntennaSupply": {
+      "v": 1,
+      "t": " <color=green>（供給率{0}%）</color>",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

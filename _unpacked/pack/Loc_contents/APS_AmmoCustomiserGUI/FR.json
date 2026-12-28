@@ -1,0 +1,1505 @@
+{
+  "Items": {
+    "AreaTitle_ShellStatistics": {
+      "v": 2,
+      "t": "Statistiques du projectile",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ShellDiameter": {
+      "v": 1,
+      "t": "Calibre du projectile [mm]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ShellDiameter_Tip": {
+      "v": 1,
+      "t": "Le calibre du projectile affecte les stats. Utilise le curseur pour voir les stats du projectile pour tout les calibres possible.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity": {
+      "v": 2,
+      "t": "Vitesse initial attendu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_Tip": {
+      "v": 2,
+      "t": "La vitesse initial",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FirePowerPerIntake_Tip": {
+      "v": 1,
+      "t": "Chaque distributeur de munitions pleinement utilisé ajoute autant de puissance de feu (1 puissance de feu = les dégâts d'une ogive de petit missile par seconde).",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellPower_Tip": {
+      "v": 1,
+      "t": "Chaque projectile fait à peu près les mêmes dégâts qu'autant d'ogives de petit missile.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellInaccuracy_Tip": {
+      "v": 3,
+      "t": "Les modules changent la précision de base à cette valeur.\nCeci n'est pas pris en compte dans la précision affichée selon la longueur du canon.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthFor0.3_Tip": {
+      "v": 3,
+      "t": "Avant application des modificateurs du projectile.\nL'imprécision est de 0.3 * (cette_longueur / longueur_du_canon)^0.4",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_lengthForFullBurn_Tip": {
+      "v": 1,
+      "t": "C'est la longueur minimale nécessaire pour que toutes les charges de poudre à canon soient consommées et que le projectile atteigne sa vitesse maximale. L'équation est 6 * Quantité_de_charges_de_poudre_à_canon^0.75.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize_Tip": {
+      "v": 1,
+      "t": "La longueur de râtelier requise pour prendre ce projectile à ce calibre.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimeAndRange_Tip": {
+      "v": 1,
+      "t": "Le temps avant que les frottements de l'air n'affecte le projectile et ne le ralentissent massivement.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost_Tip": {
+      "v": 2,
+      "t": "C'est le coût en matériaux de chaque projectile pour ce calibre",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime_Tip": {
+      "v": 1,
+      "t": "Le temps qu'il faut pour recharger un projectile des distributeurs jusqu'aux râteliers/chargeurs ou des chargeurs jusqu'à la chambre.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CoolDown_Tip": {
+      "v": 1,
+      "t": "Le temps de refroidissement augmente lorsque l'on rajoute plus de charges de poudre à canon.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic": {
+      "v": 2,
+      "t": "Dégats cinétique attendu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_Tip": {
+      "v": 2,
+      "t": "Les dégats cinétiques fait par le projectile, directement proportionel à sa vitesse.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP": {
+      "v": 2,
+      "t": "Pénétration attendu (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_Tip": {
+      "v": 2,
+      "t": "La valeur de pénétration de blindage, directement proportionnelle à la vitesse du projectile.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHEDamage_Tip": {
+      "v": 1,
+      "t": "Les dégâts d'explosion quand le projectile détone.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHERadius_Tip": {
+      "v": 1,
+      "t": "Le rayon de l'explosion quand le projectile détone.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakDamage_Tip": {
+      "v": 1,
+      "t": "Les dégâts d'explosion flak quand le projectile détone.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakRadius_Tip": {
+      "v": 1,
+      "t": "Le rayon de l'explosion flak quand le projectile détone.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHSpall_Tip": {
+      "v": 5,
+      "t": "Les dégâts totaux des fragments générés valent cette valeur divisée par la racine carrée de la somme du blindage des blocs traversés.\nL'AP des fragments générés est égale à la moyenne, pondérée par l'épaisseur, du blindage des blocs traversés par l'onde de choc HESH ; la couche d'où provient l'écaillage compte triple.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragCount_Tip": {
+      "v": 1,
+      "t": "Le nombre de fragments créés au cours de l'explosion",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragDamage_Tip": {
+      "v": 1,
+      "t": "Les dégâts des fragments. Plus le cône de fragmentation est grand, plus les dégâts sont élevés.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle_Tip": {
+      "v": 1,
+      "t": "Le cône dans lequel les fragments s'éparpilleront. C'est la moyenne de celui de chaque module du projectile.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATPenMetric": {
+      "v": 2,
+      "t": "Pénétration du jet de HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATFragCount": {
+      "v": 2,
+      "t": "{0} ({1} dégâts/{2} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATPenMetric": {
+      "v": 2,
+      "t": "Indice de pénétration HEAT secondaire",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATFragCount": {
+      "v": 1,
+      "t": "Nombre de fragment de HEAT secondaire {0} ({1} dégats/{2} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EMPStrength_Tip": {
+      "v": 1,
+      "t": "La puissance du pic EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction_Tip": {
+      "v": 1,
+      "t": "Une pénalité cumulable de façon multiplicative sur la puissance actuelle des boucliers.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength": {
+      "v": 3,
+      "t": "{0} (intensité du laser réduite à {1} %)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange": {
+      "v": 2,
+      "t": "Portée de détection",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange_Tip": {
+      "v": 1,
+      "t": "La portée sous laquelle un détecteur de munitions détectera ce projectile.",
+      "s": 0,
+      "d": ""
+    },
+    "DisplayAttribute_Health": {
+      "v": 4,
+      "t": "Santé de l'obus (blindage {0})",
+      "s": 0,
+      "d": ""
+    },
+    "DisplayAttribute_Health_Desc": {
+      "v": 2,
+      "t": "Les dégâts que le projectile pourra subir avant d'être détruit. C'est une fonction du volume du projectile et des modules particuliers qui le composent.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_InvalidDesign": {
+      "v": 1,
+      "t": "Design invalide",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Invalid": {
+      "v": 2,
+      "t": "Le design du projectile est invalide. Les têtes doivent être devant et les charges de poudre à canon ou de railgun doivent être à l'arrière. Il doit y avoir au moins 1 composant qui n'est pas une charge de poudre à canon ou de railgun.",
+      "s": 0,
+      "d": ""
+    },
+    "AreaTitle_PartInfo": {
+      "v": 1,
+      "t": "Info sur le module",
+      "s": 0,
+      "d": ""
+    },
+    "Box_SelectOrMove": {
+      "v": 1,
+      "t": "Séléction ou place ta souris sur un module pour en voir les explications.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Detectability": {
+      "v": 1,
+      "t": "Facteur de détectabilité {0} (pour les détecteurs ennemis)",
+      "s": 0,
+      "d": ""
+    },
+    "Box_ShellHealth": {
+      "v": 1,
+      "t": "Durabilité du projectile multipliée par {0} (pour la protection contre les lasers anti-munitions)",
+      "s": 0,
+      "d": ""
+    },
+    "Box_MaxLength": {
+      "v": 1,
+      "t": "Longueur maximale du module {0}mm",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LengthCap": {
+      "v": 1,
+      "t": "Les projectiles de calibre supérieur à {0}mm auront leurs {1} limité à {0}mm en longeur",
+      "s": 0,
+      "d": ""
+    },
+    "Box_SpeedModifier": {
+      "v": 1,
+      "t": "Modificateur de vitesse {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_APModifier": {
+      "v": 1,
+      "t": "Modificateur d'AP {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_KineticModifier": {
+      "v": 1,
+      "t": "Modificateur de dégâts cinétiques {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Box_InaccuracyModifier": {
+      "v": 1,
+      "t": "Modificateur d'imprécision {0}",
+      "s": 0,
+      "d": ""
+    },
+    "AreaTitle_CustomisePart": {
+      "v": 1,
+      "t": "Personnalisez votre <b>{0}</b>",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_TimedFuse": {
+      "v": 2,
+      "t": "Détonateur chronométré {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_TimedFuse_Tip": {
+      "v": 1,
+      "t": "Le projectile explosera automatiquement ce nombre de secondes après avoir été tiré",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeAbove": {
+      "v": 2,
+      "t": "Explose au-dessus de {0} m alt.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeAbove_Tip": {
+      "v": 1,
+      "t": "Le projectile explosera automatiquement en passant au-dessus de cette altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeBelow": {
+      "v": 2,
+      "t": "Explose en dessous de {0} m alt.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ExplodeBelow_Tip": {
+      "v": 1,
+      "t": "Le projectile explosera automatiquement en passant en dessous de cette altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle": {
+      "v": 2,
+      "t": "L'angle du cône de dispersion des fragments {0} [deg]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_Tip": {
+      "v": 1,
+      "t": "L'angle du demi-cône de dispersion. 180° dispersera les fragments dans une sphère complète.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset": {
+      "v": 2,
+      "t": "Décalage Élév. des fragments {0} [deg]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_Tip": {
+      "v": 1,
+      "t": "Le décalage d'élévation du cône de dispersion. Pratique pour faire en sorte que les fragments aillent vers le haut ou vers le bas.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_2": {
+      "v": 1,
+      "t": "L'angle du cône [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ConeAngle_2_Tip": {
+      "v": 1,
+      "t": "L'angle du demi-cône de dispersion. 180° dispersera les fragment dans une sphère complète.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_2": {
+      "v": 1,
+      "t": "Décalage Elév. [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ElevOffset_2_Tip": {
+      "v": 1,
+      "t": "Le décalage d'élévation du cone. Pratique pour fair en sorte que le cone explose vers le haut ou vers le bas.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ProxFuseDistance": {
+      "v": 1,
+      "t": "Distance du det. prox. [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ProxFuseDistance_Tip": {
+      "v": 1,
+      "t": "Le détonateur de proximité ne vérife que droit devant et est assez innéfficace. Ca aura plus de chance de détonner si vous mettez une plus grande valeur.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_DepthDistance": {
+      "v": 2,
+      "t": "Profondeur {0} [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_DepthDistance_Tip": {
+      "v": 1,
+      "t": "La profondeur pénétrée dans la cible avant que le projectile n'explose. Si le projectile n'a pas assez d'énergie cinétique pour aller aussi profond, il explosera automatiquement.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FirstSurface": {
+      "v": 2,
+      "t": "Temps après la première surface {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FirstSurface_Tip": {
+      "v": 2,
+      "t": "L'obus explosera ce nombre de secondes après avoir touché sa première surface.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_AngleTolerance": {
+      "v": 2,
+      "t": "Tolérance d'angle {0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_AngleTolerance_Tip": {
+      "v": 1,
+      "t": "L'angle de déviation du projectile à partir duquel le détonateur inertiel se déclenche.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Color": {
+      "v": 1,
+      "t": "Couleur [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Color_Tip": {
+      "v": 1,
+      "t": "La couleur du traceur lumineux",
+      "s": 0,
+      "d": ""
+    },
+    "Label_Color": {
+      "v": 1,
+      "t": "Couleur",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SpecialFactor": {
+      "v": 2,
+      "t": "Facteur spécial HE {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SpecialFactor_Tip": {
+      "v": 3,
+      "t": "Lorsqu'une charge explosive HE se trouve derrière une ogive spéciale (charge creuse ou ogive écrasable), sa puissance explosive est canalisée vers cette ogive.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PropellantAmount": {
+      "v": 2,
+      "t": "Quantité de poudre {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PropellantAmount_Tip": {
+      "v": 1,
+      "t": "Réduit la quantité de poudre pour réduire la vitesse et la longueur du projectile.",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactor_Desc": {
+      "v": 1,
+      "t": "Change l'équilibre entre le volume de cuivre (nombre de fragment) et la profondeur de pénétration. Monter ce paramétre permet de pénétrer de plus grande distances (ce qui peut endommager ou même détruire certain blocs) mais ne génère que peut de fragments. Baiser se paramètre réduit la distance parcouru par le jet mais beaucoups plus de fragments sont généré à la fin.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PenFactor": {
+      "v": 1,
+      "t": "Facteur de pénétration [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_SecPenFactor": {
+      "v": 2,
+      "t": "Facteur de pénétration HEAT secondaire {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Box_HealthModifier": {
+      "v": 1,
+      "t": "Modificateur de durabilité {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailDraw": {
+      "v": 1,
+      "t": "Consomation d'énergie [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction": {
+      "v": 1,
+      "t": "Force du bouclier réduite à {0}% de la valeur actuelle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EMPStrength": {
+      "v": 2,
+      "t": "Force EMP",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle": {
+      "v": 2,
+      "t": "Angle du cône de dispersion des fragments",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragDamage": {
+      "v": 3,
+      "t": "Dégâts par fragment ({0} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragCount": {
+      "v": 2,
+      "t": "Nombre de fragments",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakRadius": {
+      "v": 4,
+      "t": "Rayon d'explosion anti-munitions",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedFlakDamage": {
+      "v": 4,
+      "t": "Dégâts anti-munitions",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHERadius": {
+      "v": 3,
+      "t": "Rayon d'explosion attendu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedHEDamage": {
+      "v": 3,
+      "t": "Dégâts explosifs attendus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedRecoil": {
+      "v": 2,
+      "t": "Recul attendu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailDraw": {
+      "v": 2,
+      "t": "Force électromagnétique maximale",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CoolDown": {
+      "v": 2,
+      "t": "Temps de refroidissement du canon",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime": {
+      "v": 2,
+      "t": "{0}s ({1} coups/min par distributeur)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost": {
+      "v": 3,
+      "t": "{0} ({1}/s par distributeur)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimeAndRange": {
+      "v": 1,
+      "t": "Portée effective {1}m en {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize": {
+      "v": 1,
+      "t": "{0}m râteliers pour cette obus de {1}mm ({2}mm sans la poudre à canon)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthForFullBurn": {
+      "v": 2,
+      "t": "Longueur du canon pour une combustion complète de la poudre à canon",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LengthFor0.3": {
+      "v": 2,
+      "t": "Longueur du canon pour une imprécision de base de 0.3°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellInaccuracy": {
+      "v": 2,
+      "t": "Modificateur d'imprécision du projectile",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellPower": {
+      "v": 2,
+      "t": "Puissance de feu du projectile",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FirepowerPerIntake": {
+      "v": 2,
+      "t": "Puissance de feu par distributeur",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength_Tip": {
+      "v": 2,
+      "t": "La puissance des fumées et des boucliers qui affectent un laser est additionnée avant le calcul de la réduction d'intensité.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedRecoil_Tip": {
+      "v": 1,
+      "t": "Le recul peut être affecté par des types particuliers de canon ainsi qu'augmenté par l'énergie qui est utilisée si c'est un railgun",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailDraw_Tip": {
+      "v": 1,
+      "t": "La quantité d'énergie maximale qui peut être utilisée avant de détruire le projectile. Ajoutez des charges de railgun pour l'augmenter.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailDraw_Tip": {
+      "v": 1,
+      "t": "Le railgun consome de l'énergie de unités de charge de railgun.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorB": {
+      "v": 1,
+      "t": "Bleu [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorG": {
+      "v": 1,
+      "t": "Vert [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Width_Tip": {
+      "v": 2,
+      "t": "La largeur de la traînée éclairante, relative à celle d'un projectile standard.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Width": {
+      "v": 3,
+      "t": "Multiplicateur de la largeur du traceur {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_ColorR": {
+      "v": 1,
+      "t": "Rouge [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FixInvalid_Tip": {
+      "v": 1,
+      "t": "Déplace à l'arrière les charges qui étaient à l'avant du projectile, et remplace les têtes et charges qui étaient au milieu avec l'ogive la plus commune du projectile (HE s'il n'y a pas d'ogive)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FixInvalid": {
+      "v": 1,
+      "t": "Corriger le projectile",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FillWithLastPart_Tip": {
+      "v": 1,
+      "t": "Copie le dernier module placé dans chaque emplacement jusqu'à atteindre la position de la tête",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FillWithLastPart": {
+      "v": 1,
+      "t": "Remplir jusqu'à la tête avec {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyLastPart_Tip": {
+      "v": 1,
+      "t": "Ajouter une autre pièce correspondante après la dernière placée",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyLastPart": {
+      "v": 1,
+      "t": "Ajouter {0} à la position {1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Warhead": {
+      "v": 1,
+      "t": "OGIVE",
+      "s": 0,
+      "d": ""
+    },
+    "String_Utility": {
+      "v": 1,
+      "t": "UTILITAIRE",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fuse": {
+      "v": 1,
+      "t": "DÉTONATEUR",
+      "s": 0,
+      "d": ""
+    },
+    "String_Cap": {
+      "v": 1,
+      "t": "TÊTE",
+      "s": 0,
+      "d": ""
+    },
+    "String_Propellant": {
+      "v": 1,
+      "t": "POUDRE À CANON",
+      "s": 0,
+      "d": ""
+    },
+    "String_Nose": {
+      "v": 1,
+      "t": "TÊTE",
+      "s": 0,
+      "d": ""
+    },
+    "String_Body": {
+      "v": 1,
+      "t": "CORPS",
+      "s": 0,
+      "d": ""
+    },
+    "String_Rear": {
+      "v": 1,
+      "t": "CULOT",
+      "s": 0,
+      "d": ""
+    },
+    "String_Casing": {
+      "v": 1,
+      "t": "CHARGE",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeStrength_Name": {
+      "v": 1,
+      "t": "Force de la fumée",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Smoke": {
+      "v": 1,
+      "t": "Fumée",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShieldReduction_Name": {
+      "v": 1,
+      "t": "Réduction de la puissance d'un bouclier",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Shield": {
+      "v": 1,
+      "t": "Perturbation de bouclier",
+      "s": 0,
+      "d": ""
+    },
+    "Table_EMP": {
+      "v": 1,
+      "t": "Impulsion électromagnétique (EMP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATFragCount_Name": {
+      "v": 1,
+      "t": "Nombre de fragments HEAT secondaires",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATFragCount_Name": {
+      "v": 1,
+      "t": "Nombre de fragments HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Table_HEAT": {
+      "v": 1,
+      "t": "Explosif à charge creuse (HEAT)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump_Name": {
+      "v": 1,
+      "t": "Dégâts d'impact HESH ({0} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_HESH": {
+      "v": 1,
+      "t": "Explosif à tête d'écrasement (HESH)",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Degrees": {
+      "v": 1,
+      "t": "{0} [°]",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Fragments": {
+      "v": 1,
+      "t": "Fragmentation",
+      "s": 0,
+      "d": ""
+    },
+    "Table_High_Explosive": {
+      "v": 1,
+      "t": "Explosif (HE)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Kinetic": {
+      "v": 1,
+      "t": "Cinétique",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReloadTime_Name": {
+      "v": 1,
+      "t": "Temps de rechargement",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Kinetic": {
+      "v": 1,
+      "t": "{0} (le modificateur est x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP2": {
+      "v": 1,
+      "t": "{0} (le modificateur est x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP2": {
+      "v": 1,
+      "t": "{0} (le modificateur est x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AmmoCost_Name": {
+      "v": 1,
+      "t": "Coût en matériaux",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Reload": {
+      "v": 1,
+      "t": "Rechargement",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellLength_Tip": {
+      "v": 1,
+      "t": "La longueur du projectile (hors charges)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellLength_Name": {
+      "v": 1,
+      "t": "Longueur du projectile",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_LengthMm": {
+      "v": 1,
+      "t": "{0} [mm]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellAndCasingLength_Tip": {
+      "v": 1,
+      "t": "La longueur du projectile et de ses charges",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellAndCasingLength_Name": {
+      "v": 1,
+      "t": "Longueur projectile + charges",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RequiredRackSize_Name": {
+      "v": 1,
+      "t": "Longueur de râtelier requise",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Gun": {
+      "v": 1,
+      "t": "Prérequis du canon",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Firepower": {
+      "v": 1,
+      "t": "Puissance de feu",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Percent": {
+      "v": 1,
+      "t": "{0} %",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Range_Tip": {
+      "v": 1,
+      "t": "La portée (basée sur la vitesse initiale) avant que la traînée ne commence à affecter le projectile et à le ralentir",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Range_Name": {
+      "v": 1,
+      "t": "Portée effective (estimation)",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Seconds": {
+      "v": 1,
+      "t": "{0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Time_Tip": {
+      "v": 1,
+      "t": "Le temps avant que la traînée ne commence à affecter le projectile et à le ralentir",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Time_Name": {
+      "v": 1,
+      "t": "Temps effectif",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_LengthMeter": {
+      "v": 1,
+      "t": "{0} [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_Speed_Modifier": {
+      "v": 1,
+      "t": "{0} [m/s] (le modificateur est x{1})",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Basics": {
+      "v": 1,
+      "t": "Éléments de base",
+      "s": 0,
+      "d": ""
+    },
+    "StatsError": {
+      "v": 1,
+      "t": "Les statistiques du projectile s'affichent lorsqu'un projectile valide est créé.",
+      "s": 0,
+      "d": ""
+    },
+    "EightMShell_Tip": {
+      "v": 1,
+      "t": "Voir les stats d'un projectile qui tient dans un râtelier de 8m",
+      "s": 0,
+      "d": ""
+    },
+    "EightMShell": {
+      "v": 1,
+      "t": "{0}mm (pour un râtelier de 8m)",
+      "s": 0,
+      "d": ""
+    },
+    "SixMShell_Tip": {
+      "v": 1,
+      "t": "Voir les stats d'un projectile qui tient dans un râtelier de 6m",
+      "s": 0,
+      "d": ""
+    },
+    "SizMShell": {
+      "v": 1,
+      "t": "{0}mm (pour un râtelier de 6m)",
+      "s": 0,
+      "d": ""
+    },
+    "FourMShell_Tip": {
+      "v": 1,
+      "t": "Voir les stats d'un projectile qui tient dans un râtelier de 4m",
+      "s": 0,
+      "d": ""
+    },
+    "FourMShell": {
+      "v": 1,
+      "t": "{0}mm (pour un râtelier de 4m)",
+      "s": 0,
+      "d": ""
+    },
+    "ThreeMShell_Tip": {
+      "v": 1,
+      "t": "Voir les stats d'un projectile qui tient dans un râtelier de 3m",
+      "s": 0,
+      "d": ""
+    },
+    "ThreeMShell": {
+      "v": 1,
+      "t": "{0}mm (pour un râtelier de 3m)",
+      "s": 0,
+      "d": ""
+    },
+    "TwoMShell_Tip": {
+      "v": 1,
+      "t": "Voir les stats d'un projectile qui tient dans un râtelier de 2m",
+      "s": 0,
+      "d": ""
+    },
+    "TwoMShell": {
+      "v": 1,
+      "t": "{0}mm (pour un râtelier de 2m)",
+      "s": 0,
+      "d": ""
+    },
+    "OneMShell_Tip": {
+      "v": 1,
+      "t": "Voir les stats d'un projectile qui tient dans un râtelier de 1m",
+      "s": 0,
+      "d": ""
+    },
+    "OneMShell": {
+      "v": 1,
+      "t": "{0}mm (pour un râtelier de 1m)",
+      "s": 0,
+      "d": ""
+    },
+    "ApsStatView": {
+      "v": 1,
+      "t": "Afficher les stats du projectile en utilisant le calibre de ce canon",
+      "s": 0,
+      "d": ""
+    },
+    "APS Key": {
+      "v": 1,
+      "t": "Afficher les stats pour la chambre {0} ({1} mm)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDownExplanation_Tip": {
+      "v": 1,
+      "t": "Utilisez cette liste déroulante pour sélectionner un calibre qu'une de vos armes utilise, ou trouvez un calibre qui remplira parfaitement la longueur d'un râtelier.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDownExplanation": {
+      "v": 1,
+      "t": "Liste déroulante des préréglages du calibre",
+      "s": 0,
+      "d": ""
+    },
+    "SliderPurpose": {
+      "v": 3,
+      "t": "Choisissez le calibre et la charge des rails pour afficher les statistiques. Sans effet sur le comportement du canon.",
+      "s": 0,
+      "d": ""
+    },
+    "RightClick": {
+      "v": 1,
+      "t": "<color=magenta>Clic droit pour rapidement assigner <color=orange>\"{0}\"</color> ici</color>",
+      "s": 0,
+      "d": ""
+    },
+    "TracerColor": {
+      "v": 1,
+      "t": "Sélecteur de couleur pour traceur",
+      "s": 0,
+      "d": ""
+    },
+    "Pick color button": {
+      "v": 1,
+      "t": "Choisir la couleur du traceur",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_PriPenFactor": {
+      "v": 1,
+      "t": "Facteur de pénétration HEAT {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Shell_Header": {
+      "v": 1,
+      "t": "Projectile",
+      "s": 0,
+      "d": ""
+    },
+    "Casing_Header": {
+      "v": 1,
+      "t": "Charges",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ShellEditor": {
+      "v": 2,
+      "t": "Éditeur de projectile",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHSpall": {
+      "v": 2,
+      "t": "Dégâts de base des fragments d'impact HESH",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HESHThump_Tip": {
+      "v": 1,
+      "t": "Les dégâts cinétiques d'impact créés par l'explosion d'une HESH.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_Tip": {
+      "v": 2,
+      "t": "Les dégats d'impact ignorent les bonus de superposition de blindage ainsi que l'angle d'impact.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP": {
+      "v": 2,
+      "t": "Pénétration de l'onde de choc de l'impact (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_Tip": {
+      "v": 2,
+      "t": "Les dégat d'impact fait par le projectile, directement proportionel à sa vitesse.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump": {
+      "v": 2,
+      "t": "Dégâts d'impact attendus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP": {
+      "v": 1,
+      "t": "KD × AP attendu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKDAP_Tip": {
+      "v": 1,
+      "t": "Les dégâts cinétiques, multipliés par la valeur de pénétration de blindage",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireFuel": {
+      "v": 1,
+      "t": "Combustible incendiaire",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireFuel_Tip": {
+      "v": 1,
+      "t": "La quantité de combustible incendiaire emportée par le projectile.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireIntensity": {
+      "v": 1,
+      "t": "Intensité incendiaire",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireIntensity_Tip": {
+      "v": 1,
+      "t": "Les incendies de forte intensité consomment le combustible plus vite et endommagent davantage les matériaux résistants au feu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireOxidizer": {
+      "v": 1,
+      "t": "Comburant incendiaire",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireOxidizer_Tip": {
+      "v": 1,
+      "t": "Chaque unité de comburant permet de brûler 1 unité de combustible sous l'eau.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP": {
+      "v": 1,
+      "t": "TD × AP attendu",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP2": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpKDAP_Tip": {
+      "v": 1,
+      "t": "Les dégâts d'impact, multipliés par la valeur de pénétration de blindage",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactorSec_Desc": {
+      "v": 1,
+      "t": "Modifie l'équilibre entre le volume de cuivre (nombre de fragments) et la profondeur de pénétration. Une valeur élevée permet des distances de pénétration énormes (pouvant endommager, voire détruire certains blocs) mais produit peu de fragments d'impact. Une valeur basse donne une pénétration moindre mais davantage de fragments en sortie. Concrètement : régler bas pour obtenir 100 % d'émission d'une grande quantité de fragments après 1 mètre de blindage, contre régler haut pour obtenir 100 % d'émission d'une petite quantité de fragments après 4 mètres de blindage métallique.",
+      "s": 0,
+      "d": ""
+    },
+    "PenFactorShaped_Desc": {
+      "v": 1,
+      "t": "Modifie l'équilibre entre le volume de cuivre (nombre de fragments) et la profondeur de pénétration. Une valeur élevée permet des distances de pénétration énormes mais produit peu de fragments d'impact. Une valeur basse donne une pénétration moindre mais davantage de fragments.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryIntensity": {
+      "v": 1,
+      "t": "Intensité incendiaire {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryIntensity_Tip": {
+      "v": 1,
+      "t": "L'intensité de l'incendie déclenché par le projectile.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryOxidizer": {
+      "v": 1,
+      "t": "Comburant incendiaire {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_IncendiaryOxidizer_Tip": {
+      "v": 1,
+      "t": "La quantité de comburant contenue dans le projectile.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Length": {
+      "v": 1,
+      "t": "Multiplicateur de longueur du traceur {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_Length_Tip": {
+      "v": 1,
+      "t": "La longueur de la traînée lumineuse, par rapport à un projectile standard",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Fire": {
+      "v": 1,
+      "t": "Incendiaire",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DetectionRange_v2": {
+      "v": 1,
+      "t": "Portée de détection",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_Tip_v2": {
+      "v": 1,
+      "t": "La valeur de pénétration de blindage, directement proportionnelle à la vitesse du projectile.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedAP_v2": {
+      "v": 1,
+      "t": "Pénétration de blindage attendue (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_Tip_v2": {
+      "v": 1,
+      "t": "Les dégâts cinétiques infligés, directement proportionnels à la vitesse du projectile.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedKinetic_v2": {
+      "v": 1,
+      "t": "Dégâts cinétiques attendus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_Tip_v2": {
+      "v": 1,
+      "t": "Les dégâts d'impact infligés, directement proportionnels à la vitesse du projectile",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedThump_v2": {
+      "v": 1,
+      "t": "Dégâts d'impact attendus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_Tip_v2": {
+      "v": 1,
+      "t": "La vitesse initiale",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ExpectedVelocity_v2": {
+      "v": 1,
+      "t": "Vitesse initiale attendue",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HEATPenMetric_v2": {
+      "v": 1,
+      "t": "Indice de pénétration HEAT",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailCasingDraw": {
+      "v": 1,
+      "t": "Énergie de rail des charges de railgun",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRailCasingDraw_Tip": {
+      "v": 1,
+      "t": "La quantité d'énergie de rail dont le recul n'est que de {0} % grâce aux charges de railgun",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed": {
+      "v": 1,
+      "t": "Perte de pénétration par mètre",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed2": {
+      "v": 1,
+      "t": "{0} % du restant",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PierceShed_Tip": {
+      "v": 2,
+      "t": "Pendant qu'il perce, le projectile dépense cette fraction de ses dégâts cinétiques restants par mètre de bloc structurel traversé. Ces dégâts sont infligés latéralement sous forme d'impact, avec l'AP du projectile, et déduits de son budget cinétique. Cela empêche les projectiles à l'AP excessive de traverser proprement tout un véhicule.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SecHEATPenMetric_v2": {
+      "v": 1,
+      "t": "Indice de pénétration HEAT secondaire",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_Tip_v2": {
+      "v": 1,
+      "t": "Les dégâts d'impact ignorent les bonus d'empilement de blindage et l'angle d'impact.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ThumpAP_v2": {
+      "v": 1,
+      "t": "Pénétration de blindage de l'impact (AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Box_FinInaccuracy": {
+      "v": 1,
+      "t": "Le modificateur d'imprécision diminue avec la part du corps du projectile composée d'ailettes, avec des rendements décroissants : un cinquième du corps en ailettes donne {0}, la moitié donne {1} et un corps entièrement en ailettes donne {2}. Ce sont les premières ailettes montées qui valent le coup.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailChargeCapacity": {
+      "v": 1,
+      "t": "Capacité de charge de rail {0} [-]",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_RailChargeCapacity_Tip": {
+      "v": 1,
+      "t": "Règle la capacité de charge de rail. Réduit l'énergie de rail maximale et la longueur de la charge.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyShell": {
+      "v": 1,
+      "t": "Copier le projectile",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyShell_Tip": {
+      "v": 1,
+      "t": "Copie ce modèle de projectile pour pouvoir le coller dans un projectile intégré de n'importe quel véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell": {
+      "v": 1,
+      "t": "Coller le projectile",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell_Tip": {
+      "v": 1,
+      "t": "Remplace ce modèle de projectile par le projectile copié <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteShell_TipEmpty": {
+      "v": 1,
+      "t": "Copiez d'abord un projectile",
+      "s": 0,
+      "d": ""
+    },
+    "Box_PayloadModifier": {
+      "v": 1,
+      "t": "Modificateur de dégâts de la charge {0} (HE, fragmentation, flak, EMP, incendiaire, HEAT et HESH)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold": {
+      "v": 1,
+      "t": "Un projectile toutes les {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold_Name": {
+      "v": 1,
+      "t": "Garde un nuage au maximum",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SmokeToHold_Tip": {
+      "v": 1,
+      "t": "Si l'un de ces projectiles tombe dans le même nuage à cette fréquence, chaque projectile le remplit à nouveau au maximum. Un nuage contient au plus {0} et se dissipe entre les projectiles.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_FinInaccuracy2": {
+      "v": 2,
+      "t": "Le modificateur d'imprécision diminue à mesure que le corps du projectile comporte plus d'ailettes, avec des rendements décroissants : un cinquième du corps en ailettes donne {0}, la moitié donne {1} et un corps entièrement en ailettes donne {2}. Le corps comprend tous les modules sauf la tête et les charges.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

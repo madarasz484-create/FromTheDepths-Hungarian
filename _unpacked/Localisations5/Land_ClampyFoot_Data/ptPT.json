@@ -1,0 +1,113 @@
+{
+  "Items": {
+    "Attribute_ClampHeight": {
+      "v": 1,
+      "t": "Altura de fixação",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanClamp": {
+      "v": 1,
+      "t": "Estado da fixação",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestLean": {
+      "v": 1,
+      "t": "Inclinação máxima {0} graus/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestTurn": {
+      "v": 1,
+      "t": "Curva máxima {0} graus/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GaitChannel": {
+      "v": 1,
+      "t": "Nome do canal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Aderência {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Nome da perna",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWindow": {
+      "v": 1,
+      "t": "Apoiado de {0} a {1} do ciclo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseGait": {
+      "v": 1,
+      "t": "Sincronizar com um canal de marcha",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClampHeight_tip": {
+      "v": 2,
+      "t": "A altura em que o pé se fixa automaticamente (se estiver a descer) e a altura em que o pé é forçado a soltar a fixação",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanClamp_tip": {
+      "v": 1,
+      "t": "Se a fixação está ativada",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestLean_tip": {
+      "v": 2,
+      "t": "A velocidade com que os controlos de arfagem e rolamento podem inclinar o veículo. Por predefinição é mais lenta do que a curva, para que não tombe. Zero significa sem limite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestTurn_tip": {
+      "v": 2,
+      "t": "A velocidade com que os controlos podem girar o veículo. Manter premida a tecla de curva gira a essa taxa, e soltá-la interrompe a curva em vez de a deixar continuar por inércia. Zero significa sem limite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GaitChannel_tip": {
+      "v": 1,
+      "t": "O nome do ciclo de caminhada usado para a sincronização. Precisa de ser igual ao nome do canal num bloco acionador de marcha.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "Com que força este pé pode empurrar ao longo do chão antes de escorregar, por newton de peso sobre ele. Com todos os pés apoiados, o veículo pode acelerar a cerca deste número de g. Um é uma boa aderência na terra. Zero cria um patim que sustenta peso mas não consegue empurrar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "Em qual perna este pé está. Precisa de ser exatamente igual ao nome da perna na anca acima dele. Define quando o pé se apoia e deixa as articulações acima estenderem-se até o pé encontrar o chão.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWindow_tip": {
+      "v": 1,
+      "t": "A parte do ciclo de caminhada em que este pé fica no chão. Ajuste-a para coincidir com o apoio da articulação que move esta perna. A janela pode passar do fim do ciclo e recomeçar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseGait_tip": {
+      "v": 1,
+      "t": "Só se fixa durante a parte do ciclo de caminhada deste pé. Sem isto, o pé fixa-se sempre que estiver suficientemente baixo e a descer.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

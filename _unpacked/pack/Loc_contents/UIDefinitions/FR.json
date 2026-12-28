@@ -1,0 +1,1091 @@
+{
+  "Items": {
+    "UI_AttackingSalvage_Tip": {
+      "v": 1,
+      "t": "Active l'attaque des « épaves » (véhicules sans IA).",
+      "s": 0,
+      "d": ""
+    },
+    "CAM_PerturbCam_Tip": {
+      "v": 1,
+      "t": "La caméra véhicule a été déplacée. Vous pouvez la réinitialiser ou enregistrer sa nouvelle position.",
+      "s": 0,
+      "d": ""
+    },
+    "CAM_TAM_ToFree": {
+      "v": 1,
+      "t": "Passer à la caméra libre",
+      "s": 0,
+      "d": ""
+    },
+    "Cam0": {
+      "v": 1,
+      "t": "Point de caméra 0",
+      "s": 0,
+      "d": ""
+    },
+    "Cam5": {
+      "v": 1,
+      "t": "Point de caméra 5",
+      "s": 0,
+      "d": ""
+    },
+    "CameraPoint": {
+      "v": 1,
+      "t": "Point de caméra",
+      "s": 0,
+      "d": ""
+    },
+    "CharacterSheet_1": {
+      "v": 1,
+      "t": "Cliquez pour ouvrir votre fiche de personnage et gérer votre inventaire",
+      "s": 0,
+      "d": ""
+    },
+    "RightClickOpensOptions": {
+      "v": 1,
+      "t": "<<Clic droit>> pour ouvrir le panneau complet des options",
+      "s": 0,
+      "d": ""
+    },
+    "Supply_Cargo_Tip": {
+      "v": 2,
+      "t": "<<Cargo>> : les producteurs rempliront votre stockage de ressources. Votre surplus sera transmis aux consommateurs (vos niveaux d'approvisionnement seront maintenus). Vous maintiendrez également les producteurs à leur niveau d'approvisionnement.",
+      "s": 0,
+      "d": ""
+    },
+    "Supply_ChainIndex_Tip": {
+      "v": 1,
+      "t": "Définir l'indice de chaîne d'approvisionnement (cargos et producteurs uniquement). Un cargo dont l'indice est inférieur à celui d'un producteur ne sera rempli qu'à son niveau d'approvisionnement, et non à sa capacité maximale. Un producteur dont l'indice est supérieur à celui d'un cargo sera rempli au maximum par celui-ci, et pas seulement à son niveau d'approvisionnement. Utilisez ces indices si vous devez mettre en place un « relais » de matériaux de A vers B, puis vers C, et ainsi de suite. (« Producteur A » et « Cargo A->B » doivent avoir l'indice 0. « Producteur B » et « Cargo B->C » l'indice 1. « Producteur C » l'indice 2.)",
+      "s": 0,
+      "d": ""
+    },
+    "Supply_Creator_Tip": {
+      "v": 2,
+      "t": "<<Producteur>> : les ressources excédentaires sont transférées aux cargos et aux consommateurs (vos niveaux d'approvisionnement seront maintenus).",
+      "s": 0,
+      "d": ""
+    },
+    "Supply_Off_Tip": {
+      "v": 1,
+      "t": "Ne partager ni matériaux ni énergie avec aucune autre force.",
+      "s": 0,
+      "d": ""
+    },
+    "Supply_User_Tip": {
+      "v": 1,
+      "t": "<<Consommateur>> : les producteurs et les cargos vous remplissent jusqu'à vos niveaux d'approvisionnement, et vous vous équilibrez avec les autres consommateurs afin que les ressources soient réparties équitablement. Si vous avez un surplus, vous maintiendrez les producteurs et les cargos à leur niveau d'approvisionnement.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BattleSetupPhaseUse": {
+      "v": 1,
+      "t": "Porter cette force à la priorité maximale. Lors de la phase de préparation de bataille, la baguette magique (ci-dessous) permet de définir très simplement l'ordre d'apparition de tous vos navires",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AIEdit_Tip": {
+      "v": 1,
+      "t": "Modifier les mainframes d'IA des engins sélectionnés (jusqu'à quatre interfaces peuvent s'ouvrir simultanément)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AI_Tip": {
+      "v": 1,
+      "t": "Modifier ce mainframe d'IA",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AddPoint_Tip": {
+      "v": 1,
+      "t": "Ajouter un point de caméra à cette position",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AirMode_Tip": {
+      "v": 1,
+      "t": "Désigner cette force comme véhicule aérien. Ces véhicules peuvent se déplacer partout où l'altitude du terrain est inférieure à leur altitude maximale.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AllTerrainMode_Tip": {
+      "v": 1,
+      "t": "Désigner cette force comme véhicule tout-terrain. Ces véhicules peuvent se déplacer sur l'eau comme sur la terre, à une hauteur de 0 mètre au-dessus de l'eau et du relief.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AmmoEmpty_Tip": {
+      "v": 1,
+      "t": "Ne conserver aucune munition",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AmmoFull_Tip": {
+      "v": 1,
+      "t": "Conserver un plein de munitions (100 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AmmoHigh_Tip": {
+      "v": 1,
+      "t": "Conserver un niveau élevé de munitions (70 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AmmoLow_Tip": {
+      "v": 1,
+      "t": "Conserver peu de munitions (30 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AmmoMedium_Tip": {
+      "v": 1,
+      "t": "Conserver un niveau normal de munitions (50 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AmmoMinimal_Tip": {
+      "v": 1,
+      "t": "Conserver très peu de munitions (20 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AmmoProduction_Tip": {
+      "v": 1,
+      "t": "Activer la production de munitions par les transformateurs de munitions",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AmmoSuperHigh_Tip": {
+      "v": 1,
+      "t": "Conserver un niveau très élevé de munitions (80 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Annotations_Tip": {
+      "v": 1,
+      "t": "<<Clic gauche>> pour afficher ou masquer les annotations de ce véhicule (pour cette session de jeu uniquement). <<Clic droit>> pour ajouter une annotation à la position du marqueur de construction.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ApartShips_Tip": {
+      "v": 1,
+      "t": "Séparer chacune de ces forces dans une nouvelle flotte",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AvatarCam_Tip": {
+      "v": 1,
+      "t": "Mode caméra avatar",
+      "s": 0,
+      "d": ""
+    },
+    "UI_BeginRepairs_Tip": {
+      "v": 1,
+      "t": "Lancer les réparations des véhicules sélectionnés. Nécessite des robots de réparation ou des tentacules de réparation à proximité (1 km).",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Binos_Tip": {
+      "v": 1,
+      "t": "Centrer la caméra sur cette force",
+      "s": 0,
+      "d": ""
+    },
+    "UI_BuildOnForce_Tip": {
+      "v": 2,
+      "t": "Construire sur cette force",
+      "s": 0,
+      "d": ""
+    },
+    "UI_BuildOnMainHull_Tip": {
+      "v": 1,
+      "t": "Construire sur la coque principale",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Build_Tip": {
+      "v": 1,
+      "t": "Passer en mode construction",
+      "s": 0,
+      "d": ""
+    },
+    "UI_BuyAmmo_Tip": {
+      "v": 1,
+      "t": "Remplir les conteneurs de munitions de la force sélectionnée (10 munitions coûtent 1 matériau)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_BuyFuel_Tip": {
+      "v": 1,
+      "t": "Remplir les réservoirs de carburant de la force sélectionnée (10 carburant coûtent 1 matériau)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_CannotPlayBlueprint_Tip": {
+      "v": 1,
+      "t": "Cette force est un plan mort : vous devez lancer sa réparation avant de pouvoir la mettre en jeu",
+      "s": 0,
+      "d": ""
+    },
+    "UI_CapturePrefab_Tip": {
+      "v": 1,
+      "t": "Capturer le préfabriqué maintenant. Un clic gauche en mode construction (sans l'ATH étendu) fait la même chose.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ClearPrefab_Tip": {
+      "v": 1,
+      "t": "Vider le préfabriqué pour permettre d'en capturer un nouveau",
+      "s": 0,
+      "d": ""
+    },
+    "UI_CombatMode_Tip": {
+      "v": 1,
+      "t": "Basculer les mainframes d'IA en mode comportement automatique. Ils utiliseront les routines de comportement sélectionnées pour engager les adversaires.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Commodities_Tip": {
+      "v": 2,
+      "t": "Afficher les barres de ressources (matériaux et énergie)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ConstructCam_Tip": {
+      "v": 1,
+      "t": "Mode caméra véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ConstructToAvatar_Tip": {
+      "v": 1,
+      "t": "Passer à la caméra avatar",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Cost_Tip": {
+      "v": 1,
+      "t": "Afficher le coût relatif des blocs",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Cross_Tip": {
+      "v": 1,
+      "t": "Retirer cette flotte de la sélection actuelle",
+      "s": 0,
+      "d": ""
+    },
+    "UI_CruiseSpeed": {
+      "v": 2,
+      "t": "Activer le mode de déplacement à vitesse de croisière (si une vitesse de croisière a été mesurée manuellement depuis le menu « V »). Vous vous déplacerez à la vitesse de croisière enregistrée, et consommerez l'énergie, le carburant et les matériaux consommés à ce moment-là !",
+      "s": 0,
+      "d": ""
+    },
+    "UI_DetectionLines_Tip": {
+      "v": 2,
+      "t": "Activer l'affichage des lignes de détection. Elles montrent la précision du ciblage entre chaque véhicule.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Diplomacy_Tip": {
+      "v": 2,
+      "t": "Consulter les informations sur les factions et leurs relations.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Docking_Tip": {
+      "v": 1,
+      "t": "Amarrer et désamarrer vos rayons tracteurs",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Drag_Tip": {
+      "v": 1,
+      "t": "Afficher la traînée des différents composants",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Drone_Tip": {
+      "v": 1,
+      "t": "Cette force ne peut pas être jouée car c'est un drone d'un vaisseau-mère — jouez plutôt la force du vaisseau-mère",
+      "s": 0,
+      "d": ""
+    },
+    "UI_DumpPickup": {
+      "v": 1,
+      "t": "Activer ou désactiver la récupération des dépôts de ressources. Après avoir largué des ressources, cette option est désactivée pour éviter que votre unité ne les ramasse aussitôt.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Duplicate_Tip": {
+      "v": 1,
+      "t": "Dupliquer toute la sélection en nouveaux plans morts à réparer",
+      "s": 0,
+      "d": ""
+    },
+    "UI_EndRepairs_Tip": {
+      "v": 1,
+      "t": "Arrêter les réparations des véhicules sélectionnés",
+      "s": 0,
+      "d": ""
+    },
+    "UI_EnergyEmpty_Tip": {
+      "v": 1,
+      "t": "Ne conserver aucune énergie",
+      "s": 0,
+      "d": ""
+    },
+    "UI_EnergyFull_Tip": {
+      "v": 1,
+      "t": "Conserver un plein d'énergie (100 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_EnergyHigh_Tip": {
+      "v": 1,
+      "t": "Conserver un niveau élevé d'énergie (70 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_EnergyLow_Tip": {
+      "v": 1,
+      "t": "Conserver peu d'énergie (30 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_EnergyMedium_Tip": {
+      "v": 1,
+      "t": "Conserver un niveau normal d'énergie (50 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_EnergyMinimal_Tip": {
+      "v": 1,
+      "t": "Conserver très peu d'énergie (20 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_EnergySuperHigh_Tip": {
+      "v": 1,
+      "t": "Conserver un niveau très élevé d'énergie (80 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_EraseArea_Tip": {
+      "v": 2,
+      "t": "Effacer tous les blocs situés dans la boîte de délimitation actuelle. Un clic droit en mode construction (sans l'ATH étendu) fait la même chose.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_FivePercent": {
+      "v": 1,
+      "t": "Remplir à 5 %",
+      "s": 0,
+      "d": ""
+    },
+    "UI_FleetMoveMode_Tip": {
+      "v": 1,
+      "t": "Basculer les mainframes d'IA en mode déplacement de flotte. Dans ce mode, ils prendront leur position dans la formation de flotte.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_FleetName_Tip": {
+      "v": 1,
+      "t": "Renommer la flotte sélectionnée",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ForceName_Tip": {
+      "v": 1,
+      "t": "Renommer la force sélectionnée",
+      "s": 0,
+      "d": ""
+    },
+    "UI_FreeToConstruct_Tip": {
+      "v": 1,
+      "t": "Passer à la caméra véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Freeze_Tip": {
+      "v": 1,
+      "t": "Figer le véhicule et le faire flotter en l'air pour faciliter la construction",
+      "s": 0,
+      "d": ""
+    },
+    "UI_FuelEmpty_Tip": {
+      "v": 1,
+      "t": "Ne conserver aucun carburant",
+      "s": 0,
+      "d": ""
+    },
+    "UI_FuelFull_Tip": {
+      "v": 1,
+      "t": "Conserver un plein de carburant (100 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_FuelHigh_Tip": {
+      "v": 1,
+      "t": "Conserver un niveau élevé de carburant (70 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_FuelLow_Tip": {
+      "v": 1,
+      "t": "Conserver peu de carburant (30 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_FuelMedium_Tip": {
+      "v": 1,
+      "t": "Conserver un niveau normal de carburant (50 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_FuelMinimal_Tip": {
+      "v": 1,
+      "t": "Conserver très peu de carburant (20 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_FuelProduction_Tip": {
+      "v": 3,
+      "t": "Activer la production de ressources dans la raffinerie.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_FuelSuperHigh_Tip": {
+      "v": 1,
+      "t": "Conserver un niveau très élevé de carburant (80 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Gift100k_Tip": {
+      "v": 1,
+      "t": "Offrir <<100k>> ressources à cette force. Les ressources sont produites par les raffineries et peuvent être offertes sur votre territoire et les territoires voisins. <!Impossible lors des batailles de campagne.!>",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Gift10k_Tip": {
+      "v": 1,
+      "t": "Offrir <<10k>> ressources à cette force. Les ressources sont produites par les raffineries et peuvent être offertes sur votre territoire et les territoires voisins. <!Impossible lors des batailles de campagne.!>",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Gift1k_Tip": {
+      "v": 1,
+      "t": "Offrir <<1k>> ressources à cette force. Les ressources sont produites par les raffineries et peuvent être offertes sur votre territoire et les territoires voisins. <!Impossible lors des batailles de campagne.!>",
+      "s": 0,
+      "d": ""
+    },
+    "UI_HeightMinus_Tip": {
+      "v": 1,
+      "t": "Retirer 1 m à la hauteur de cette boîte de capture de préfabriqué. Clic droit pour retirer 5 m.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_HeightPlus_Tip": {
+      "v": 1,
+      "t": "Ajouter 1 m à la hauteur de cette boîte de capture de préfabriqué. Clic droit pour ajouter 5 m.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Height_Tip": {
+      "v": 1,
+      "t": "Hauteur du préfabriqué",
+      "s": 0,
+      "d": ""
+    },
+    "UI_IR_Tip": {
+      "v": 1,
+      "t": "Afficher la portée de détection infrarouge (IR) du véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Important_Tip": {
+      "v": 2,
+      "t": "N'afficher que les composants marqués comme importants",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Inventory_Tip": {
+      "v": 1,
+      "t": "Ouvrir l'inventaire",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Invincible_Tip": {
+      "v": 1,
+      "t": "Ce véhicule EST invulnérable et ne peut subir aucun dégât (disponible uniquement en mode concepteur).",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Invincible_Tip2": {
+      "v": 1,
+      "t": "Rendre ce véhicule invulnérable afin qu'il ne puisse subir aucun dégât (disponible uniquement en mode concepteur).",
+      "s": 0,
+      "d": ""
+    },
+    "UI_KeepAboveWater_Tip": {
+      "v": 1,
+      "t": "Maintenir la caméra au-dessus de l'eau",
+      "s": 0,
+      "d": ""
+    },
+    "UI_KillDesign_Tip": {
+      "v": 1,
+      "t": "Démanteler cette force et récupérer 100 % des matériaux. La force sera entièrement détruite.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_KillDesign_Tip2": {
+      "v": 2,
+      "t": "Détruire définitivement ce plan",
+      "s": 0,
+      "d": ""
+    },
+    "UI_LandMode_Tip": {
+      "v": 1,
+      "t": "Désigner cette force comme véhicule terrestre. Les flottes composées uniquement de véhicules terrestres n'iront pas en mer",
+      "s": 0,
+      "d": ""
+    },
+    "UI_LengthMinus_Tip": {
+      "v": 1,
+      "t": "Retirer 1 m à la longueur de cette boîte de capture de préfabriqué. Clic droit pour retirer 5 m.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_LengthPlus_Tip": {
+      "v": 1,
+      "t": "Ajouter 1 m à la longueur de cette boîte de capture de préfabriqué. Clic droit pour ajouter 5 m.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Length_Tip": {
+      "v": 1,
+      "t": "Longueur du préfabriqué",
+      "s": 0,
+      "d": ""
+    },
+    "UI_LoadPrefab_Tip": {
+      "v": 1,
+      "t": "Charger un préfabriqué enregistré",
+      "s": 0,
+      "d": ""
+    },
+    "UI_MakeFlagship_Tip": {
+      "v": 1,
+      "t": "Faire de cette force le navire amiral de la flotte",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Mass_Tip": {
+      "v": 1,
+      "t": "Afficher la masse des différents composants",
+      "s": 0,
+      "d": ""
+    },
+    "UI_MaterialEmpty_Tip": {
+      "v": 1,
+      "t": "Ne conserver aucun matériau",
+      "s": 0,
+      "d": ""
+    },
+    "UI_MaterialFull_Tip": {
+      "v": 1,
+      "t": "Conserver un plein de matériaux (100 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_MaterialHigh_Tip": {
+      "v": 1,
+      "t": "Conserver un niveau élevé de matériaux (70 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_MaterialLow_Tip": {
+      "v": 1,
+      "t": "Conserver peu de matériaux (30 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_MaterialMedium_Tip": {
+      "v": 1,
+      "t": "Conserver un niveau normal de matériaux (50 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_MaterialMinimal_Tip": {
+      "v": 1,
+      "t": "Conserver très peu de matériaux (20 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_MaterialSuperHigh_Tip": {
+      "v": 1,
+      "t": "Conserver un niveau très élevé de matériaux (80 %)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Mimic_Tip": {
+      "v": 1,
+      "t": "N'afficher que les mimétiques",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Mirror_Tip": {
+      "v": 1,
+      "t": "Poser une ligne de miroir. Un clic droit place ou retire le miroir au centre du véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Mission_Tip": {
+      "v": 1,
+      "t": "Consulter les informations sur la mission",
+      "s": 0,
+      "d": ""
+    },
+    "UI_MovementOff": {
+      "v": 1,
+      "t": "Désactiver le déplacement.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_OnePercent": {
+      "v": 1,
+      "t": "Remplir à 1 %",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Passive_Radar_Tip": {
+      "v": 1,
+      "t": "Afficher la portée de détection du radar passif du véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Passive_Sonar_Tip": {
+      "v": 1,
+      "t": "Afficher la portée de détection du sonar passif du véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Paths_Tip": {
+      "v": 1,
+      "t": "Afficher les trajectoires et les actions de l'IA sur vos véhicules",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PatrolMode_Tip": {
+      "v": 1,
+      "t": "Basculer les mainframes d'IA en mode patrouille. Dans ce mode, ils suivront les itinéraires de patrouille que vous aurez définis.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Pause_Tip": {
+      "v": 1,
+      "t": "Mettre le jeu en pause",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PerturbTheCam_Tip": {
+      "v": 1,
+      "t": "Déplacer la caméra modifie légèrement son fonctionnement. Enregistrez vos changements avec {0}",
+      "s": 0,
+      "d": ""
+    },
+    "UI_PrefabMode_Tip": {
+      "v": 1,
+      "t": "Démarrer le mode préfabriqué. Ce mode permet de sélectionner, copier et enregistrer de grandes portions de votre véhicule.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Pull_Tip": {
+      "v": 1,
+      "t": "Retirer ces forces du jeu",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Radar_Tip": {
+      "v": 1,
+      "t": "Afficher la portée de détection du radar du véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "UI_RemovePoint_Tip": {
+      "v": 1,
+      "t": "Supprimer le point de caméra actuel",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Repairs_Tip": {
+      "v": 1,
+      "t": "Activer et désactiver les réparations",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ResourceJettison": {
+      "v": 1,
+      "t": "Choisir les ressources à larguer dans un dépôt de ravitaillement.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ResourcesView_Tip": {
+      "v": 1,
+      "t": "Activer la vue des ressources (options supplémentaires et barres de ressources)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Retreat_Tip": {
+      "v": 1,
+      "t": "Mettre fin à la bataille depuis l'interface de bataille de la carte",
+      "s": 0,
+      "d": ""
+    },
+    "UI_RetrofitQuick_Tip": {
+      "v": 1,
+      "t": "Cet utilitaire recherche des versions plus récentes de vos plans et vous permet de moderniser automatiquement vers la dernière version. Il vous demandera confirmation, vous pourrez donc toujours changer d'avis.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Retrofit_Tip": {
+      "v": 1,
+      "t": "Moderniser la force sélectionnée",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Rotate_Tip": {
+      "v": 1,
+      "t": "Cliquez pour en savoir plus sur la rotation d'une conception, si vous l'avez construite à l'envers ou de travers !",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SavePrefab_Tip": {
+      "v": 1,
+      "t": "Enregistrer sur le disque le préfabriqué capturé",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Scrap_Tip": {
+      "v": 1,
+      "t": "Démanteler cette force et récupérer 100 % des matériaux — la force deviendra un plan mort, elle ne sera pas entièrement détruite",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Shrink_Tip": {
+      "v": 1,
+      "t": "Réduire tous les blocs afin de voir facilement à travers le véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Sonar_Tip": {
+      "v": 1,
+      "t": "Afficher la portée de détection du sonar du véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "UI_StabilisePitch_Tip": {
+      "v": 1,
+      "t": "Stabiliser le tangage de la caméra",
+      "s": 0,
+      "d": ""
+    },
+    "UI_StabiliseRoll_Tip": {
+      "v": 1,
+      "t": "Stabiliser le roulis de la caméra",
+      "s": 0,
+      "d": ""
+    },
+    "UI_StabiliseYaw_Tip": {
+      "v": 1,
+      "t": "Stabiliser le lacet de la caméra",
+      "s": 0,
+      "d": ""
+    },
+    "UI_StandardEye_Tip": {
+      "v": 1,
+      "t": "Afficher tous les blocs dans leurs couleurs peintes",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Structural_Tip": {
+      "v": 1,
+      "t": "Masquer l'affichage des blocs structurels (murs, etc.)",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SubobjectMode_Tip": {
+      "v": 1,
+      "t": "Charger et enregistrer des sous-objets",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SupplyExchange_Tip": {
+      "v": 1,
+      "t": "Désigner les flottes sélectionnées comme flottes de ravitaillement et définir les flottes auprès desquelles elles prélèvent et auxquelles elles fournissent",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Suppress_Tip": {
+      "v": 1,
+      "t": "Cette force est clouée par le feu ennemi et ne peut pas être retirée (elle a perdu au moins 10 % de sa santé au cours des 15 dernières secondes). Vous devrez rompre le pilonnage ou la démanteler.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Surface_Tip": {
+      "v": 1,
+      "t": "Afficher les blocs appartenant aux surfaces gauche/droite (rouge), haut/bas (vert) et avant/arrière (bleu). Ces blocs peuvent être protégés par des boucliers annulaires et contribuent aux sections de détection.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Swap_Tip": {
+      "v": 1,
+      "t": "Basculer sur n'importe quel bloc que vous survolez",
+      "s": 0,
+      "d": ""
+    },
+    "UI_TenPercent": {
+      "v": 1,
+      "t": "Remplir à 10 %",
+      "s": 0,
+      "d": ""
+    },
+    "UI_ThirdPersonCam_Tip": {
+      "v": 1,
+      "t": "Mode caméra à la troisième personne",
+      "s": 0,
+      "d": ""
+    },
+    "UI_TogetherBoth_Tip": {
+      "v": 1,
+      "t": "Fusionner ces forces au sein d'une flotte. Attention : la sélection contient une structure, et la flotte ne pourra pas se déplacer tant que celle-ci n'en aura pas été retirée.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_TogetherShips_Tip": {
+      "v": 1,
+      "t": "Fusionner ces forces au sein d'une flotte",
+      "s": 0,
+      "d": ""
+    },
+    "UI_TopSpeed": {
+      "v": 2,
+      "t": "Activer le mode de déplacement à vitesse maximale — vous vous déplacerez à la vitesse la plus élevée jamais enregistrée pour ce véhicule, et consommerez l'énergie, le carburant et les matériaux consommés à ce moment-là !",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Unperturb_Tip": {
+      "v": 1,
+      "t": "Revenir à la position de caméra enregistrée",
+      "s": 0,
+      "d": ""
+    },
+    "UI_UpIntoConstructCam_Tip": {
+      "v": 1,
+      "t": "Monter vers le mode caméra véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "UI_VehiclePlay_Tip": {
+      "v": 1,
+      "t": "Mettre en jeu ces forces actuellement hors jeu",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Visual_Tip": {
+      "v": 1,
+      "t": "Afficher la portée de détection visuelle du véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "UI_WandClear_Tip": {
+      "v": 1,
+      "t": "Effacer les lignes de ravitaillement. Cette baguette permet d'annuler des lignes de ravitaillement. Clic droit pour quitter le mode une fois commencé.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_WandForceGive_Tip": {
+      "v": 1,
+      "t": "Choisir les flottes auxquelles FORCER LE DON de ravitaillement (nous donnerons jusqu'à ce qu'elles soient pleines, et non jusqu'à leur niveau d'approvisionnement). Clic droit pour quitter le mode une fois commencé.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_WandForceTake_Tip": {
+      "v": 1,
+      "t": "Choisir les flottes auprès desquelles FORCER LE PRÉLÈVEMENT de ravitaillement (nous prélèverons jusqu'à être pleins, et non jusqu'à notre niveau d'approvisionnement). Clic droit pour quitter le mode une fois commencé.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_WandGive_Tip": {
+      "v": 1,
+      "t": "Choisir les flottes auxquelles DONNER du ravitaillement. Clic droit pour quitter le mode une fois commencé. ",
+      "s": 0,
+      "d": ""
+    },
+    "UI_WandTake_Tip": {
+      "v": 1,
+      "t": "Choisir les flottes auprès desquelles PRÉLEVER du ravitaillement. Clic droit pour quitter le mode une fois commencé.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Warp_Tip": {
+      "v": 1,
+      "t": "Téléporter votre avatar vers cette force",
+      "s": 0,
+      "d": ""
+    },
+    "UI_WaterMode_Tip": {
+      "v": 1,
+      "t": "Désigner cette force comme véhicule maritime. Les flottes composées uniquement de véhicules maritimes n'iront pas sur la terre ferme",
+      "s": 0,
+      "d": ""
+    },
+    "UI_WeaponsOff_Tip": {
+      "v": 1,
+      "t": "Désactiver le tir des armes",
+      "s": 0,
+      "d": ""
+    },
+    "UI_WeaponsOn": {
+      "v": 1,
+      "t": "Activer le tir des armes",
+      "s": 0,
+      "d": ""
+    },
+    "UI_WidthMinus_Tip": {
+      "v": 1,
+      "t": "Retirer 1 m à la largeur de cette boîte de capture de préfabriqué. Clic droit pour retirer 5 m.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_WidthPlus_Tip": {
+      "v": 1,
+      "t": "Ajouter 1 m à la largeur de cette boîte de capture de préfabriqué. Clic droit pour ajouter 5 m.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Width_Tip": {
+      "v": 1,
+      "t": "Largeur du préfabriqué",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Wireless_Tip": {
+      "v": 1,
+      "t": "Afficher la portée de détection sans fil du véhicule",
+      "s": 0,
+      "d": ""
+    },
+    "UI_Withdraw_Tip": {
+      "v": 1,
+      "t": "Retirer ces forces du combat",
+      "s": 0,
+      "d": ""
+    },
+    "coBackground": {
+      "v": 1,
+      "t": "Activer ou désactiver un fond vert. Désactive le rendu du ciel.",
+      "s": 0,
+      "d": ""
+    },
+    "coMode": {
+      "v": 1,
+      "t": "Activer les options de caméra",
+      "s": 0,
+      "d": ""
+    },
+    "coOcean": {
+      "v": 1,
+      "t": "Activer ou désactiver le rendu de l'océan",
+      "s": 0,
+      "d": ""
+    },
+    "coOrthographic": {
+      "v": 1,
+      "t": "Activer ou désactiver la vue orthographique. Désactive le rendu du terrain et de l'océan.",
+      "s": 0,
+      "d": ""
+    },
+    "coScreenshot": {
+      "v": 1,
+      "t": "Prendre une capture d'écran (F12)",
+      "s": 0,
+      "d": ""
+    },
+    "coSky": {
+      "v": 1,
+      "t": "Activer ou désactiver le rendu du ciel",
+      "s": 0,
+      "d": ""
+    },
+    "coTerrain": {
+      "v": 1,
+      "t": "Activer ou désactiver le rendu du terrain",
+      "s": 0,
+      "d": ""
+    },
+    "toolMode": {
+      "v": 1,
+      "t": "Cliquez pour passer en mode outil",
+      "s": 0,
+      "d": ""
+    },
+    "UI_CaptureStructureOnly_Tip": {
+      "v": 1,
+      "t": "Capturer le préfabriqué sans aucune décoration. Seuls les blocs seront sauvegardés.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_RemoveForceFromSelection_Tip": {
+      "v": 2,
+      "t": "Retirer ce véhicule de la sélection.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SensorRanges_Tip": {
+      "v": 1,
+      "t": "Afficher la portée des capteurs de la flotte sélectionnée",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SubmarineMode_Tip": {
+      "v": 2,
+      "t": "Désigner cette force comme sous-marin. Elle se déplace sous l'eau à sa profondeur de croisière, aussi profond que le fond marin le permet, et ne va pas sur terre.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_SurfaceView_Tip": {
+      "v": 1,
+      "t": "Affiche les blocs les plus extérieurs vus de chaque côté : gauche/droite en rouge, haut/bas en vert, avant/arrière en bleu. Ces blocs déterminent la surface équivalente radar et sonar.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_GaitDriver_Tip": {
+      "v": 1,
+      "t": "Ouvrir le générateur de démarche",
+      "s": 0,
+      "d": ""
+    },
+    "UI_AllTerrainMode_Tip2": {
+      "v": 1,
+      "t": "Désigner cette force comme véhicule tout-terrain. Elle se déplace sur l'eau et sur terre. Tournez la molette en plaçant un ordre de déplacement pour l'envoyer sous l'eau ou au-dessus.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_BuildBeside_Tip": {
+      "v": 1,
+      "t": "Construire un nouveau véhicule à côté de celui-ci. Choisissez un modèle, puis placez-le à moins de 1 km. Il arrive sous forme de plan mort à réparer.",
+      "s": 0,
+      "d": ""
+    },
+    "UI_CampaignBuild_Tip": {
+      "v": 1,
+      "t": "Construire un nouveau véhicule près de vos flottes. Choisissez un modèle, puis cliquez dans la zone ombrée pour le placer. Il arrive sous forme de plan mort à réparer.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

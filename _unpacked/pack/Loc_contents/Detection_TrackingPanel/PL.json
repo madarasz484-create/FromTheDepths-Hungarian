@@ -1,0 +1,359 @@
+{
+  "Items": {
+    "Attribute_TrackIndex": {
+      "v": 1,
+      "t": "Indeks śledzenia {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrackIndex_tip": {
+      "v": 1,
+      "t": "Przełącza między celami wykrywanymi przez twoją konstrukcję.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MainframeIndex": {
+      "v": 1,
+      "t": "Indeks komputera głównego {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MainframeIndex_tip": {
+      "v": 1,
+      "t": "Wyświetla i edytuje dane tego komputera głównego.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowDetections": {
+      "v": 1,
+      "t": "Pokazane wykrycia: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowDetections_tip": {
+      "v": 1,
+      "t": "Maksymalna liczba wykryć jednocześnie pokazanych na wykresie",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mainframe_Tip": {
+      "v": 1,
+      "t": "Zmień wybrany komputer główny suwakiem „Indeks komputera głównego”",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BearingError": {
+      "v": 1,
+      "t": "Błąd namiaru",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BearingError_Tip": {
+      "v": 1,
+      "t": "Pokazuje błąd w stopniach między rzeczywistym namiarem celu a wykrytym. Możesz też sprawdzić, jak filtr namiaru komputera głównego poprawia dokładność.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Range": {
+      "v": 1,
+      "t": "Odległość",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Range_Tip": {
+      "v": 1,
+      "t": "Pokazuje odległość podawaną przez komponenty wykrywania. Możesz też sprawdzić, jak filtr odległości komputera głównego poprawia dokładność.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VelocityVectorError": {
+      "v": 1,
+      "t": "Błąd wektora prędkości",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VelocityVectorError_Tip": {
+      "v": 1,
+      "t": "Pokazuje błąd kątowy w stopniach między kierunkiem ruchu celu wyznaczonym przez filtr prędkości komputera głównego a rzeczywistym kierunkiem ruchu celu",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Speed": {
+      "v": 1,
+      "t": "Prędkość",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Speed_Tip": {
+      "v": 1,
+      "t": "Pokazuje prędkość celu obliczoną przez filtr prędkości komputera głównego i porównuje ją z rzeczywistą prędkością celu.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PositionError": {
+      "v": 1,
+      "t": "Błąd położenia",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PositionError_Tip": {
+      "v": 1,
+      "t": "Pokazuje błąd (w metrach) szacowanej pozycji. Opiera się na szacowanym namiarze i odległości.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FuturePositionError": {
+      "v": 1,
+      "t": "Błąd przyszłej pozycji",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FuturePositionError_Tip": {
+      "v": 1,
+      "t": "Pokazuje błąd (w metrach) szacowanej pozycji za 5 sekund. Opiera się na szacowanym namiarze i odległości oraz na ich dokładności w czasie.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TrackingOf": {
+      "v": 1,
+      "t": "Śledzenie celu {0} przez {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoMainframe": {
+      "v": 1,
+      "t": "Brak komputera głównego",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoTarget": {
+      "v": 1,
+      "t": "Brak celu. Komputer główny {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ViewMainframeInformation": {
+      "v": 1,
+      "t": "Brak celu. Potrzebujesz celu, aby wyświetlić informacje komputera głównego.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MainframeInformation": {
+      "v": 1,
+      "t": "Informacje o celu i komputerze głównym",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError": {
+      "v": 1,
+      "t": "Chwilowy błąd szacowanej pozycji: <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError_Tip": {
+      "v": 1,
+      "t": "Odległość między szacowaną a rzeczywistą pozycją",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError5S": {
+      "v": 1,
+      "t": "Chwilowy błąd szacowanej pozycji za 5 s: <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError5S_Tip": {
+      "v": 1,
+      "t": "Odległość między szacowaną pozycją za 5 s a rzeczywistą pozycją za 5 s, przy założeniu, że prędkość celu się nie zmieni",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetRange": {
+      "v": 1,
+      "t": "Odległość celu [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_S": {
+      "v": 1,
+      "t": "s",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_M": {
+      "v": 1,
+      "t": "m",
+      "s": 0,
+      "d": ""
+    },
+    "String_TrueRange": {
+      "v": 1,
+      "t": "Rzeczywista odległość",
+      "s": 0,
+      "d": ""
+    },
+    "String_FilteredRange": {
+      "v": 1,
+      "t": "Filtrowana odległość",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetRange_Tip": {
+      "v": 1,
+      "t": "Krzyżyki to rzeczywiste chwilowe pomiary odległości do celu (od twojego środka masy do jego). Cienka biała linia to rzeczywista odległość, pokazana wyłącznie dla porównania. Grubsza turkusowa linia to <b>filtrowana odległość</b>, której AI używa do walki z celem.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetSpeed": {
+      "v": 1,
+      "t": "Prędkość celu [m/s]",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_M/S": {
+      "v": 1,
+      "t": "m/s",
+      "s": 0,
+      "d": ""
+    },
+    "String_TrueSpeed": {
+      "v": 1,
+      "t": "Rzeczywista prędkość",
+      "s": 0,
+      "d": ""
+    },
+    "String_FilteredSpeed": {
+      "v": 1,
+      "t": "Filtrowana prędkość",
+      "s": 0,
+      "d": ""
+    },
+    "1_ThinWhiteLineIs": {
+      "v": 1,
+      "t": "Cienka biała linia to rzeczywista prędkość pojazdu, pokazana wyłącznie dla porównania. Grubsza turkusowa linia to <b>filtrowana prędkość</b>, której AI używa do walki z celem.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_BearingAngularError": {
+      "v": 1,
+      "t": "Błąd kątowy namiaru [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "String_ErrorOfFilteredDirection": {
+      "v": 1,
+      "t": "Błąd filtrowanego kierunku",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_BearingAngularError_Tip": {
+      "v": 1,
+      "t": "Krzyżyki to błąd kątowy w stopniach między zmierzonym a rzeczywistym kierunkiem do celu. Turkusowa linia to błąd kątowy wyniku filtra śledzenia. Wartości bliskie 0 stopni są oczywiście idealne.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError": {
+      "v": 1,
+      "t": "Błąd pozycji [m]",
+      "s": 0,
+      "d": ""
+    },
+    "String_ErrorOfFilteredPosition": {
+      "v": 1,
+      "t": "Błąd filtrowanej pozycji",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError_Tip": {
+      "v": 1,
+      "t": "Krzyżyki to błąd w metrach każdego pojedynczego wykrycia po przeliczeniu na szacowaną pozycję celu. Gruba turkusowa linia to błąd filtrowanej szacowanej pozycji. Wartości bliskie 0 oznaczają dobrą dokładność namiaru i odległości.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError5S": {
+      "v": 1,
+      "t": "Błąd pozycji za 5 sekund na podstawie bieżącej prędkości celu [m]",
+      "s": 0,
+      "d": ""
+    },
+    "String_ErrorIn5s": {
+      "v": 1,
+      "t": "Błąd przewidywanej pozycji za 5 s",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError5S_Tip": {
+      "v": 1,
+      "t": "Linia pokazuje błąd w metrach modułu śledzącego po przeliczeniu na szacowaną pozycję celu za 5 sekund. Wartości bliskie 0 oznaczają dobrą dokładność obu pomiarów i odpowiedni czas szacowania prędkości w komputerze głównym.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_VelocityVectorAngularError": {
+      "v": 1,
+      "t": "Błąd kątowy wektora prędkości [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_VelocityVectorAngularError_Tip": {
+      "v": 1,
+      "t": "Linia pokazuje błąd kątowy w stopniach między filtrowanym a rzeczywistym wektorem prędkości celu. Wartości bliskie 0 stopni są oczywiście idealne.",
+      "s": 0,
+      "d": ""
+    },
+    "String_InstrumentsAttached": {
+      "v": 1,
+      "t": "{0}\nLiczba przyrządów podłączonych do tego komputera głównego, które wykrywają ten cel: {1}.",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoTarget": {
+      "v": 1,
+      "t": "Brak celu",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mainframe": {
+      "v": 1,
+      "t": "Komputer główny <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TrackerMode": {
+      "v": 1,
+      "t": "Tryb przydziału modułów śledzących:",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TrackerMode_Tip": {
+      "v": 1,
+      "t": "Określa, jak komputer główny przydziela moduły śledzące. Niezależnie od ustawienia moduł śledzący zostanie przydzielony tylko do celów, do których ma linię wzroku i niezerową szansę wykrycia.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TwoPerTarget": {
+      "v": 1,
+      "t": "Dwa na cel",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TwoPerTarget_Tip": {
+      "v": 1,
+      "t": "Przydziela każdemu celowi jeden moduł śledzący nastawiony na namiar i jeden na odległość, w kolejności malejącego priorytetu (pomijając cele, których nie widzi żaden moduł), i powtarza to, aż wszystkie moduły zostaną przydzielone.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryTarget": {
+      "v": 1,
+      "t": "Cel główny",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryTarget_Tip": {
+      "v": 1,
+      "t": "Przydziela wszystkie moduły śledzące do celu o najwyższym priorytecie, który widzą.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

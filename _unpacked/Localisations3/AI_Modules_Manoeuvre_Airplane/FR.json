@@ -1,0 +1,191 @@
+{
+  "Items": {
+    "Attribute_IdleThrust": {
+      "v": 2,
+      "t": "Poussée au repos : {0} %",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleThrust_tip": {
+      "v": 1,
+      "t": "Utilise cette poussée hors combat et lorsqu'il ne se dirige pas vers un point de passage.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance": {
+      "v": 2,
+      "t": "Distance d'orbite au repos : {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance_tip": {
+      "v": 1,
+      "t": "Au repos, tourne à cette distance autour du dernier point de passage.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Pitch": {
+      "v": 1,
+      "t": "Maintien d'un tangage nul",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchDemandOf": {
+      "v": 2,
+      "t": "Tangage demandé : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AdjustYaw": {
+      "v": 1,
+      "t": "Tangage pour corriger le lacet",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Pitching": {
+      "v": 1,
+      "t": "Tangage pour pointer vers le point de passage",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ReachWaypointAltitude": {
+      "v": 1,
+      "t": "Tangage pour atteindre l'altitude du point de passage",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingUp": {
+      "v": 1,
+      "t": "{0}. Cabrage ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingDown": {
+      "v": 1,
+      "t": "{0}. Piqué ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Roll": {
+      "v": 1,
+      "t": "Maintien d'un roulis nul",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AchievingRollDemandOf": {
+      "v": 2,
+      "t": "Atteinte du roulis demandé : {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Banking": {
+      "v": 2,
+      "t": "Inclinaison à {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingRight": {
+      "v": 1,
+      "t": "{0}. Roulis à droite ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingLeft": {
+      "v": 1,
+      "t": "{0}. Roulis à gauche ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ControlPitch": {
+      "v": 1,
+      "t": "Lacet pour contrôler le tangage",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Yawing": {
+      "v": 1,
+      "t": "Lacet vers le point de passage",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingRight": {
+      "v": 1,
+      "t": "{0}. Lacet à droite ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingLeft": {
+      "v": 1,
+      "t": "{0}. Lacet à gauche ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "String_SetPointIs": {
+      "v": 1,
+      "t": "La consigne est le tangage visé, la variable de contrôle est le tangage actuel. Pendant un virage incliné, la valeur de contrôle est l'erreur d'angle de lacet et la consigne est 0.",
+      "s": 0,
+      "d": ""
+    },
+    "String_BringVehiclePitchControlVariable": {
+      "v": 1,
+      "t": "Dans un virage incliné, ce module sert à amener le tangage du véhicule (variable de contrôle) à la consigne voulue. Sinon, il sert à ramener l'erreur de lacet à 0.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurRoll": {
+      "v": 1,
+      "t": "La consigne est un roulis visé. La variable de contrôle est notre roulis. Contrôle l'équipement de l'axe de roulis",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurAltitude": {
+      "v": 1,
+      "t": "La consigne est notre altitude visée, la variable de contrôle est notre altitude. La sortie contrôle l'équipement de l'axe de sustentation. Elle sert aussi à déterminer la consigne de tangage du module de lacet pendant un virage incliné. En mode « tangage pour atteindre l'altitude visée », la sortie de sustentation (multipliée par la valeur de tangage max.) est envoyée comme consigne au contrôleur de tangage.",
+      "s": 0,
+      "d": ""
+    },
+    "String_VehicleRolledAbove45Strafing": {
+      "v": 1,
+      "t": "Quand le véhicule est incliné à plus de 45°, la translation est utilisée pour atteindre l'altitude voulue en contrôlant l'équipement de l'axe de translation.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Unused": {
+      "v": 1,
+      "t": "Inutilisé",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_CannotSitStationary": {
+      "v": 1,
+      "t": "{0} provoquera un écrasement si vous ne pouvez pas <<rester immobile sans vous écraser>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReliesOnHoverPid": {
+      "v": 1,
+      "t": "{0} dépend du <<PID de sustentation>> ainsi que du contrôleur de tangage.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_BankingTurnsBenefit": {
+      "v": 1,
+      "t": "Les virages inclinés profitent d'un bon <<PID de sustentation>> pour aider à contrôler le tangage (via le contrôleur de lacet) pendant le virage",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_OptionalFeatureOfThisAi": {
+      "v": 1,
+      "t": "Le <<contrôle d'altitude>> est une fonction utile (facultative) de cette IA.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_InForwardMotionOnly": {
+      "v": 1,
+      "t": "Si le véhicule a la <<marche arrière>>, envisagez les manœuvres à six axes ou de vol stationnaire. Cette manœuvre ne vous fera avancer que vers l'avant.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

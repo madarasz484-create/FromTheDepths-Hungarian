@@ -1,0 +1,467 @@
+{
+  "Items": {
+    "Button_AutoConfigure": {
+      "v": 1,
+      "t": "Ganzes Bein nach seinem Bau einrichten",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigure_Tip": {
+      "v": 1,
+      "t": "Vermisst dieses Bein und richtet Hüfte, Knie, Knöchel und Fuß ein. Einmal drücken, an einem beliebigen Gelenk des Beins. Wählt eine Schrittlänge und Schritthöhe, die die Gelenke schaffen, benennt das Bein und erweitert den Bereich eines Gelenks, wenn es die gebaute Pose nicht halten kann. Details im Protokoll.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Opposite": {
+      "v": 1,
+      "t": "Zum gegenüberliegenden Bein machen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Opposite_Tip": {
+      "v": 1,
+      "t": "Verschiebt dieses Gelenk um einen halben Zyklus und kehrt seinen Ausschlag um, sodass aus einem kopierten Bein das gegenüberliegende wird. Kopiere ein fertiges Bein hinüber und drücke dies dann an den Kopien.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Report": {
+      "v": 1,
+      "t": "Gangart-Bericht ins Protokoll schreiben",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Report_Tip": {
+      "v": 2,
+      "t": "Protokolliert alles über den Gang dieses Läufers: den Taktgeber, wie jedes Gelenk montiert ist, was jede Achse verlangt und welche Füße aufgesetzt sind. Schicke dies, wenn ein Läufer nicht laufen will.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ShapeToAll": {
+      "v": 1,
+      "t": "Diese Form auf alle anderen Gelenke anwenden",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ShapeToAll_Tip": {
+      "v": 1,
+      "t": "Kopiert 'Gesteuert von', Kanal, Ausschlag, Mitte, Kurve und Standphase dieses Gelenks auf jedes andere Gelenk des Fahrzeugs. Phasen bleiben unverändert.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Sine": {
+      "v": 1,
+      "t": "Sinus",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Sine_Tip": {
+      "v": 1,
+      "t": "Gleichmäßig hin und her. Für ein Schwanken des Rumpfs, ein Gegengewicht oder ein Gelenk, das nie einen Fuß aufsetzt.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_StanceSwing": {
+      "v": 1,
+      "t": "Stand und Schwung",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_StanceSwing_Tip": {
+      "v": 1,
+      "t": "Für ein Gelenk, dessen Fuß den Boden berührt. Bewegt sich gleichmäßig, solange der Fuß aufsetzt, und schwingt dann schnell durch die Luft zurück.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_SwingLift": {
+      "v": 1,
+      "t": "Anheben im Schwung (Knie)",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_SwingLift_Tip": {
+      "v": 1,
+      "t": "Für ein Knie. Hält die Stellung, solange der Fuß aufsetzt, und beugt sich dann einmal, um den Fuß beim Schwingen anzuheben. Gib ihm dieselbe Phase und Standphase wie seiner Hüfte.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Triangle": {
+      "v": 1,
+      "t": "Dreieck",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Triangle_Tip": {
+      "v": 1,
+      "t": "Gleichmäßig schnell hin und zurück, mit scharfer Wende an jedem Ende.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Ankle": {
+      "v": 1,
+      "t": "Setze ein Kugelgelenk nach unten gerichtet ans untere Ende des Beins, mit dem Fuß darunter, und stelle es auf 'Fuß waagerecht halten'. Es gleicht die Neigung der Gelenke darüber aus, damit der Fuß flach aufliegt. Dies nutzt beide Achsen, daher stellt das Einstellen einer Achse auch die andere ein.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Arrived": {
+      "v": 1,
+      "t": "streckt sich nicht (der Fuß ist bereits tief genug)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FootNow": {
+      "v": 1,
+      "t": "Fuß ist {0}m hoch, dieses Bein ist {1} und es {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_GroundSeek": {
+      "v": 2,
+      "t": "Lässt dieses Bein sich nach unten strecken, wenn sein Fuß den Boden nicht berührt, damit es in eine Senke treten kann. Gib dem Klemmfuß darunter denselben Beinnamen. Es streckt sich nur nach unten und nur, solange der Fuß aufgesetzt ist. Nutze ein Gelenk, das das Bein verlängert, meist das Knie, nicht die Hüfte.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMounting": {
+      "v": 1,
+      "t": "Eine Hüfte muss ein Kugelgelenk sein. Wird eine Achse auf Fußplatzierung gestellt, gilt das für beide.\n\nDer Schaft kann für ein Bein unter der Maschine nach unten zeigen oder für eines daneben zur Seite. Das Gelenk muss entlang des Fahrzeugs nach vorne oder hinten zeigen, sonst paddelt das Bein seitwärts. Solange dieser Tab offen ist, wird die Schrittrichtung auf der Maschine gezeichnet, in Rot, wenn das Gelenk zu weit gerollt ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Wähle, was jede Achse steuert: 'Eigener Controller', 'Der Gangzyklus', 'Wo der Fuß sein muss' oder 'Fuß waagerecht halten'. Nur die Einstellungen dieser Wahl werden angezeigt. Die Lagekorrektur kommt bei allen außer 'Fuß waagerecht halten' noch hinzu.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_KneeFit": {
+      "v": 1,
+      "t": "Aktiviere 'rückwärts montiert' nur, wenn sich dieses Gelenk entgegengesetzt zu dem dreht, was das Bein braucht. Nutze die Mitte, um einen Winkel auszugleichen, den es bei gestrecktem Bein hat.\n\nUm ein Menschen- oder Vogelknie zu wählen, nutze 'Knie beugt sich nach vorne' an der Hüfte. Kehrst du stattdessen das Knie um, klappt das Bein zusammen.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Levelling": {
+      "v": 2,
+      "t": "Damit gleicht diese Achse das Kippen des Läufers aus. Vorder- und Hinterbeine brauchen bei 'Längs ausgleichen' entgegengesetzte Vorzeichen, linke und rechte Beine bei 'Seitlich ausgleichen'. Wenn eine Einstellung es verschlimmert, kehre ihr Vorzeichen um.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoFoot": {
+      "v": 1,
+      "t": "Kein Klemmfuß heißt '{0}', daher kann diese Achse den Boden nicht suchen",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoLeg": {
+      "v": 1,
+      "t": "Kein Beinname, daher sucht diese Achse nicht den Boden",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoReach": {
+      "v": 1,
+      "t": "<!Bein voll gestreckt, kein Platz für einen Schritt. Senke die Standhöhe unter {0}m.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Now": {
+      "v": 1,
+      "t": "Diese Achse ist bei {0} ihres Zyklus",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PlaceFoot": {
+      "v": 1,
+      "t": "Diese Achse wird daraus berechnet, wo der Fuß sein muss: Stelle Schrittlänge und Schritthöhe ein, die Winkel ergeben sich. Stelle das oberste Gelenk des Beins auf Hüfte und das darunter auf Knie, mit demselben Beinnamen an beiden.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Planted": {
+      "v": 1,
+      "t": "Standphase",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Reach": {
+      "v": 1,
+      "t": "Dieses Bein schafft in dieser Höhe eine Schrittlänge von bis zu {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Reaching": {
+      "v": 1,
+      "t": "streckt sich {0}m weiter nach unten",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Swinging": {
+      "v": 1,
+      "t": "Schwungphase",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TooLong": {
+      "v": 1,
+      "t": "<!{0}m Schrittlänge verlangt, aber dieses Bein schafft in dieser Höhe nur {1}m. Der Fuß wird zu kurz aufsetzen.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Trim": {
+      "v": 1,
+      "t": "Korrigiert gerade um {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Ankle": {
+      "v": 1,
+      "t": "Fuß waagerecht halten",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Ankle_Tip": {
+      "v": 1,
+      "t": "Gleicht die Neigung aus, die die Gelenke darüber ins Bein bringen, und hält den Fuß flach. Nutzt beide Achsen. Es kommt keine Lagekorrektur hinzu.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Controller": {
+      "v": 1,
+      "t": "Eigener Controller",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Controller_Tip": {
+      "v": 2,
+      "t": "Hält den Winkel, den sein Controller verlangt, wie ein normaler Drehblock. Die Lagekorrektur kommt trotzdem noch hinzu.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Cycle": {
+      "v": 1,
+      "t": "Der Gangzyklus",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Cycle_Tip": {
+      "v": 1,
+      "t": "Folgt einem benannten Zyklus mit Phase, Ausschlag, Mitte und Kurve, von Hand eingestellt. Für Beine ist 'Wo der Fuß sein muss' meist besser und wird von der Einrichtungsschaltfläche verwendet. Nutze dies für Schwänze, Rumpfschwanken und Gelenke, die nie aufsetzen.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_PlaceFoot": {
+      "v": 1,
+      "t": "Wo der Fuß sein muss",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_PlaceFoot_Tip": {
+      "v": 1,
+      "t": "Aus der Bahn des Fußes berechnet: Stelle Schrittlänge und Schritthöhe ein, die Hüft- und Kniewinkel ergeben sich, ohne Gelenke gegeneinander abzustimmen.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ankle": {
+      "v": 1,
+      "t": "Knöchel",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ankle_Tip": {
+      "v": 1,
+      "t": "Dieses Gelenk zu dem machen, das den Fuß flach hält, während der Rest des Beins schwingt",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Swivel": {
+      "v": 1,
+      "t": "Drehachse",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Swivel_Tip": {
+      "v": 1,
+      "t": "Die Achse, um die sich ein einfacher Drehblock dreht",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Tilt": {
+      "v": 1,
+      "t": "Neigeachse",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Tilt_Tip": {
+      "v": 1,
+      "t": "Die zweite Achse des Kugelgelenks, die es aus seiner eigenen Achse neigt",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Gravity": {
+      "v": 1,
+      "t": "Schwerkraft",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Gravity_Tip": {
+      "v": 1,
+      "t": "Den Fuß waagerecht zum Horizont halten. Günstiger; gut für flaches Gelände.",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Ground": {
+      "v": 1,
+      "t": "Der Boden darunter",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Ground_Tip": {
+      "v": 1,
+      "t": "Den Fuß flach auf den Hang legen, damit die Sohle am Hang vollen Kontakt behält.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Hip": {
+      "v": 1,
+      "t": "Hüfte, das oberste Gelenk",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Hip_Tip": {
+      "v": 1,
+      "t": "Das oberste Gelenk des Beins. Speichert die Maße des Beins und berechnet die gesamte Stellung.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Knee": {
+      "v": 1,
+      "t": "Knie, das Gelenk darunter",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Knee_Tip": {
+      "v": 1,
+      "t": "Das Gelenk unter der Hüfte. Folgt der Hüfte und braucht nur denselben Beinnamen.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Dieses Gelenk von einem Gangzyklus statt einer Steckplatine steuern lassen",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Gangart",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Roll": {
+      "v": 1,
+      "t": "Rollachse",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Roll_Tip": {
+      "v": 1,
+      "t": "Die dritte Achse des Kugelgelenks. Das Platzieren eines Fußes und das Waagerechthalten bewegen sie nie, daher kann sie nur ihrem eigenen Controller oder dem Gangzyklus folgen.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FootStands": {
+      "v": 1,
+      "t": "Wo der Fuß relativ zur Hüfte steht. Wird beim Einrichten des Beins aus seinem Bau gemessen.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMountingQuarterTurn": {
+      "v": 1,
+      "t": "Eine Hüfte muss ein Kugelgelenk sein. Wird eine Achse auf Fußplatzierung gestellt, gilt das für beide.\n\nDer Schaft kann für ein Bein unter dem Läufer nach unten zeigen oder für eines daneben zur Seite. Eine Hüfte, die zur Seite hinaus zeigt, schwenkt ihren Oberschenkel seitlich aus, wie ein Krabbenbein. Solange dieser Tab offen ist, wird die Schrittrichtung auf dem Läufer gezeichnet, in Rot, wenn das Gelenk zu weit gerollt ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToLegJoints": {
+      "v": 1,
+      "t": "Auf die anderen Hüften oder Knie kopieren",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToLegJoints_Tip": {
+      "v": 1,
+      "t": "Richte dieses Gelenk als Hüfte oder Knie ein, um seine Einstellungen auf die anderen zu kopieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToHips": {
+      "v": 1,
+      "t": "Auf die anderen Hüften kopieren ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToKnees": {
+      "v": 1,
+      "t": "Auf die anderen Knie kopieren ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToHips_Tip": {
+      "v": 1,
+      "t": "Kopiert die Einstellungen dieser Hüfte auf jede andere Hüfte des Fahrzeugs. Jede behält ihren Beinnamen, ihre Phase und ihre Maße, und ihre Lagekorrektur behält ihre Richtung.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToKnees_Tip": {
+      "v": 1,
+      "t": "Kopiert die Einstellungen dieses Knies auf jedes andere Knie des Fahrzeugs. Jedes behält seinen Beinnamen, seine Phase und seine Maße, und seine Lagekorrektur behält ihre Richtung.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigureKeeping": {
+      "v": 1,
+      "t": "Dieses Bein einrichten, meine Einstellungen behalten",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigureKeeping_Tip": {
+      "v": 1,
+      "t": "Dasselbe, aber von dir geänderte Winkelgrenzen bleiben unverändert, und ein bereits eingerichtetes Bein behält Standhöhe, Schritthöhe, Knierichtung, Spreizung und Fußversatz. Die Schrittlänge wird gekürzt, damit sie in die Grenzen passt. Details im Protokoll.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMountingEitherJoint": {
+      "v": 2,
+      "t": "Eine Hüfte ist ein Kugelgelenk oder ein Drehblock, dessen Achse seitlich aus dem Fahrzeug zeigt. Stellst du bei einem Kugelgelenk eine Achse auf 'Wo der Fuß sein muss', gilt das für beide.\n\nDer Schaft kann für ein Bein unter dem Läufer nach unten zeigen oder für eines daneben zur Seite. Eine Hüfte, die seitlich herauszeigt, schwingt ihren Oberschenkel seitwärts aus, wie ein Krabbenbein. Solange dieser Reiter offen ist, wird die Schrittrichtung am Läufer gezeichnet, in Rot, wenn das Gelenk zu weit verdreht ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToSecondKnees": {
+      "v": 1,
+      "t": "Auf die anderen zweiten Knie kopieren ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToSecondKnees_Tip": {
+      "v": 1,
+      "t": "Kopiert die Einstellungen dieses zweiten Knies auf jedes andere zweite Knie des Fahrzeugs. Jedes behält seinen Beinnamen und seine Drehrichtung.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SecondKnee": {
+      "v": 1,
+      "t": "Dieses Gelenk dreht sich, wenn sich das Knie darüber beugt. Wähle mit 'Folgt dem Knie', wie weit. Das Einrichten des Beins von der Hüfte aus stellt den Rest ein.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_SecondKnee": {
+      "v": 1,
+      "t": "Zweites Knie, unter dem Knie",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_SecondKnee_Tip": {
+      "v": 1,
+      "t": "Ein Gelenk unter dem Knie. Dreht sich, wenn sich das Knie beugt, und braucht denselben Beinnamen.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

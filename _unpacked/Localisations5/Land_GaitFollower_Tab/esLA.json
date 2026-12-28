@@ -1,0 +1,455 @@
+{
+  "Items": {
+    "Button_AutoConfigure": {
+      "v": 1,
+      "t": "Configurar toda la pata según cómo está construida",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Opposite": {
+      "v": 1,
+      "t": "Convertir en la pata opuesta",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Report": {
+      "v": 1,
+      "t": "Escribir un informe de marcha en el registro",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Report_Tip": {
+      "v": 2,
+      "t": "Registra todo sobre la marcha de este caminante: el controlador, cómo está montada cada articulación, qué pide cada eje y qué pies están apoyados. Envíalo cuando un caminante no camine.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ShapeToAll": {
+      "v": 1,
+      "t": "Aplicar esta forma a todas las demás articulaciones",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ShapeToAll_Tip": {
+      "v": 1,
+      "t": "Copia el control, el canal, el barrido, el centro, la curva y el apoyo de esta articulación a todas las demás articulaciones del vehículo. Las fases no se tocan.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Sine": {
+      "v": 1,
+      "t": "Seno",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Sine_Tip": {
+      "v": 1,
+      "t": "Vaivén suave. Para un balanceo del cuerpo, un contrapeso o una articulación que nunca apoya un pie.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_StanceSwing": {
+      "v": 1,
+      "t": "Apoyo y vuelo",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_StanceSwing_Tip": {
+      "v": 1,
+      "t": "Para una articulación cuyo pie toca el suelo. Barre de forma constante mientras está apoyado y luego vuelve rápido por el aire.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_SwingLift": {
+      "v": 1,
+      "t": "Elevación en vuelo (rodillas)",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_SwingLift_Tip": {
+      "v": 1,
+      "t": "Para una rodilla. Mantiene la postura mientras está apoyada y luego se dobla una vez para levantar el pie en el aire. Dale la misma fase y apoyo que su cadera.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Triangle": {
+      "v": 1,
+      "t": "Triángulo",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Triangle_Tip": {
+      "v": 1,
+      "t": "Ritmo constante de ida y ritmo constante de vuelta, con un giro brusco en cada extremo.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Arrived": {
+      "v": 1,
+      "t": "sin buscar (el pie ya está lo bastante bajo)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FootNow": {
+      "v": 1,
+      "t": "El pie está a {0}m de altura, esta pata está {1} y {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoFoot": {
+      "v": 1,
+      "t": "Ningún pie de anclaje se llama '{0}', así que no hay nada que buscar",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoLeg": {
+      "v": 1,
+      "t": "Sin nombre de pata, así que este eje no busca nada",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoReach": {
+      "v": 1,
+      "t": "<!Pata totalmente estirada, sin margen para la zancada. Baja la altura de pie por debajo de {0}m.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Now": {
+      "v": 1,
+      "t": "Este eje está en {0} de su ciclo",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Planted": {
+      "v": 1,
+      "t": "apoyada",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Reach": {
+      "v": 1,
+      "t": "Esta pata puede dar una zancada de hasta {0}m a esta altura",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Reaching": {
+      "v": 1,
+      "t": "bajando {0}m más",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Swinging": {
+      "v": 1,
+      "t": "en el aire",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TooLong": {
+      "v": 1,
+      "t": "<!Se pide una zancada de {0}m, pero esta pata solo alcanza {1}m a esta altura. El pie se quedará corto.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Trim": {
+      "v": 1,
+      "t": "Corrigiendo {0}° ahora mismo",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Ankle": {
+      "v": 1,
+      "t": "Mantener el pie nivelado",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Ankle_Tip": {
+      "v": 1,
+      "t": "Anula la inclinación que las articulaciones de arriba dan a la pata y mantiene el pie plano. Usa ambos ejes. No se añade corrección de nivelación.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Controller": {
+      "v": 1,
+      "t": "Su propio controlador",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Controller_Tip": {
+      "v": 2,
+      "t": "Mantiene el ángulo que pida su controlador, como un bloque giratorio normal. Se sigue sumando la corrección de nivelación.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Cycle": {
+      "v": 1,
+      "t": "El ciclo de marcha",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_PlaceFoot": {
+      "v": 1,
+      "t": "Dónde tiene que estar el pie",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_PlaceFoot_Tip": {
+      "v": 1,
+      "t": "Se calcula a partir de la trayectoria del pie: ajusta la zancada y la altura del paso y los ángulos de cadera y rodilla se adaptan, sin ajustar unas articulaciones contra otras.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ankle": {
+      "v": 1,
+      "t": "Tobillo",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ankle_Tip": {
+      "v": 1,
+      "t": "Hacer de esta la articulación que mantiene el pie plano mientras el resto de la pata se mueve",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Swivel": {
+      "v": 1,
+      "t": "Eje de giro",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Swivel_Tip": {
+      "v": 1,
+      "t": "El eje sobre el que gira un bloque giratorio normal",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Tilt": {
+      "v": 1,
+      "t": "Eje de inclinación",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Tilt_Tip": {
+      "v": 1,
+      "t": "El segundo eje de la rótula, que la inclina fuera de su propio eje",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Gravity": {
+      "v": 1,
+      "t": "Gravedad",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Gravity_Tip": {
+      "v": 1,
+      "t": "Mantiene el pie nivelado con el horizonte. Más barato; sirve en terreno llano.",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Ground": {
+      "v": 1,
+      "t": "El suelo de debajo",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Ground_Tip": {
+      "v": 1,
+      "t": "Apoya el pie plano sobre la pendiente, para que la suela mantenga todo el contacto en una ladera.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Hip": {
+      "v": 1,
+      "t": "Cadera, la articulación superior",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Hip_Tip": {
+      "v": 1,
+      "t": "La articulación superior de la pata. Guarda las medidas de la pata y calcula toda la postura.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Knee": {
+      "v": 1,
+      "t": "Rodilla, la articulación de debajo",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Knee_Tip": {
+      "v": 1,
+      "t": "La articulación bajo la cadera. Sigue a la cadera y solo necesita el mismo nombre de pata.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Deja que un ciclo de marcha controle esta articulación en lugar de una protoboard",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Marcha",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Roll": {
+      "v": 1,
+      "t": "Eje de alabeo",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Roll_Tip": {
+      "v": 1,
+      "t": "El tercer eje de la rótula. Colocar un pie y mantenerlo nivelado nunca lo mueven, así que solo puede seguir a su propio controlador o al ciclo de marcha.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FootStands": {
+      "v": 1,
+      "t": "Dónde queda el pie respecto a la cadera. Configurar la pata lo mide según cómo está construida.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToHips": {
+      "v": 1,
+      "t": "Copiar a las demás caderas ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToHips_Tip": {
+      "v": 1,
+      "t": "Copia los ajustes de esta cadera a todas las demás caderas del vehículo. Cada una conserva su nombre de pata, su fase y sus medidas, y su nivelación conserva su sentido.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToKnees": {
+      "v": 1,
+      "t": "Copiar a las demás rodillas ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToKnees_Tip": {
+      "v": 1,
+      "t": "Copia los ajustes de esta rodilla a todas las demás rodillas del vehículo. Cada una conserva su nombre de pata, su fase y sus medidas, y su nivelación conserva su sentido.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToLegJoints": {
+      "v": 1,
+      "t": "Copiar a las demás caderas o rodillas",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToLegJoints_Tip": {
+      "v": 1,
+      "t": "Configura esta articulación como cadera o rodilla para copiar sus ajustes a las demás.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigureKeeping": {
+      "v": 1,
+      "t": "Configurar esta pata, conservando mis ajustes",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToSecondKnees": {
+      "v": 1,
+      "t": "Copiar a las demás segundas rodillas ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToSecondKnees_Tip": {
+      "v": 1,
+      "t": "Copia los ajustes de esta segunda rodilla a todas las demás segundas rodillas del vehículo. Cada una conserva su nombre de pata y su sentido de giro.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SecondKnee": {
+      "v": 1,
+      "t": "Esta articulación gira cuando se dobla la rodilla de arriba. Elige cuánto con 'Sigue a la rodilla'. Configurar la pata desde su cadera ajusta el resto.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_SecondKnee": {
+      "v": 1,
+      "t": "Segunda rodilla, bajo la rodilla",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_SecondKnee_Tip": {
+      "v": 1,
+      "t": "Una articulación bajo la rodilla. Gira cuando se dobla la rodilla y necesita el mismo nombre de pata.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigure_Tip": {
+      "v": 1,
+      "t": "Mide esta pata y configura su cadera, rodilla, tobillo y pie. Presiónalo una vez, en cualquier articulación de la pata. Elige una zancada y una altura de paso que las articulaciones puedan manejar, pone nombre a la pata y amplía el intervalo de una articulación si no puede mantener la postura construida. Detalles en el registro.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Opposite_Tip": {
+      "v": 1,
+      "t": "Desplaza esta articulación medio ciclo e invierte su barrido, convirtiendo una pata copiada en la opuesta. Copia una pata terminada al otro lado y presiona esto en las copias.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Ankle": {
+      "v": 1,
+      "t": "Pon una rótula al final de la pata, mirando hacia abajo, con el pie debajo, y ajústala a 'mantener el pie nivelado'. Anula la inclinación de las articulaciones de arriba para que el pie quede plano. Usa ambos ejes, así que ajustar uno ajusta el otro.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_GroundSeek": {
+      "v": 2,
+      "t": "Permite que esta pata baje cuando su pie no toca el suelo, para que pueda meterse en un hueco. Pon el mismo nombre de pata en el pie de anclaje de debajo. Solo baja, y solo mientras está apoyada. Usa una articulación que alargue la pata, normalmente la rodilla, no la cadera.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Elige qué controla cada eje: su propio controlador, el ciclo de marcha, dónde tiene que estar el pie o mantener el pie nivelado. Solo se muestran los ajustes de esa opción. La corrección de nivelación se suma a todas salvo mantener el pie nivelado.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_KneeFit": {
+      "v": 1,
+      "t": "Activa 'montada al revés' solo si esta articulación gira al contrario de lo que necesita la pata. Usa el centro para compensar cualquier ángulo que tenga con la pata recta.\n\nPara elegir rodilla humana o de ave, usa 'la rodilla se dobla hacia delante' en la cadera. Invertir la rodilla dobla la pata por la mitad.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Levelling": {
+      "v": 2,
+      "t": "Esto hace que este eje corrija la inclinación del caminante. Las patas delanteras y traseras necesitan signos opuestos de proa a popa; las izquierdas y derechas, signos opuestos de lado a lado. Si un ajuste lo empeora, cambia su signo.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PlaceFoot": {
+      "v": 1,
+      "t": "Este eje se calcula a partir de dónde tiene que estar el pie: ajusta la zancada y la altura del paso y los ángulos se adaptan. Pon la articulación superior de la pata como cadera y la de debajo como rodilla, con el mismo nombre de pata en ambas.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Cycle_Tip": {
+      "v": 1,
+      "t": "Sigue un ciclo con nombre con fase, barrido, centro y curva ajustados a mano. Para patas, 'dónde tiene que estar el pie' suele ser mejor y es lo que usa el botón de configuración. Usa esto para colas, balanceos del cuerpo y articulaciones que nunca se apoyan.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigureKeeping_Tip": {
+      "v": 1,
+      "t": "Lo mismo, pero los límites de ángulo que hayas cambiado no se tocan, y una pata ya configurada conserva su altura de pie, altura del paso, sentido de la rodilla, separación y desplazamiento del pie. La zancada se acorta para caber dentro de los límites. Detalles en el registro.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMountingEitherJoint": {
+      "v": 2,
+      "t": "Una cadera es una rótula, o un bloque giratorio con el eje saliendo por el costado del vehículo. En una rótula, poner un eje en colocar el pie pone los dos.\n\nEl vástago puede apuntar hacia abajo para una pata bajo el caminante, o de lado para una junto a él. Una cadera que mira hacia el costado mueve el muslo hacia fuera, de lado, como la pata de un cangrejo. Mientras esta pestaña está abierta, la dirección del paso se dibuja sobre el caminante, en rojo si la articulación está demasiado girada sobre sí misma.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

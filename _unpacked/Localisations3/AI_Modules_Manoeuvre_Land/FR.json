@@ -1,0 +1,221 @@
+{
+  "Items": {
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "Autoriser la sustentation",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "Pour les aéroglisseurs. Utilise l'équipement réglé sur l'« axe de sustentation » pour tenir une hauteur au-dessus du sol, que vous réglez dans l'onglet Ajustements. Laissez désactivé pour les roues et les chenilles.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CorneringMargin": {
+      "v": 1,
+      "t": "Virer à {0} de la limite de renversement",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CorneringMargin_tip": {
+      "v": 1,
+      "t": "Part de sa limite de renversement que le véhicule utilise en virage. Cette limite dépend de l'écartement des roues et de la hauteur du centre de masse. Cela l'empêche seulement de se renverser, pas de déraper. Réglez sur 0 pour virer aussi vite que les gaz le permettent.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Land": {
+      "v": 1,
+      "t": "Mouvement terrestre",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Land_desc": {
+      "v": 1,
+      "t": "Pour les véhicules à roues, à chenilles et les aéroglisseurs sur terre. Ralentit à l'approche de son dernier point de passage et laisse le tangage et le roulis à la suspension.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Repartir {0} m au-delà",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Distance au-delà de la distance d'arrêt sur laquelle le véhicule peut être poussé ou rouler avant de repartir. Cette marge l'empêche de démarrer et de s'arrêter sans cesse à la limite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shunt": {
+      "v": 1,
+      "t": "Reculer pour un virage impossible",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shunt_tip": {
+      "v": 1,
+      "t": "Permet à un véhicule à roues directrices de reculer quand le point de passage est trop sur le côté pour y tourner, comme un demi-tour en trois manœuvres. Sans cela, il peut finir par tourner indéfiniment autour du point de passage. Sans effet sur les véhicules capables de tourner sur place.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowOnSlopes": {
+      "v": 1,
+      "t": "Lever le pied au-delà de {0}° de pente",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowOnSlopes_tip": {
+      "v": 1,
+      "t": "Réduit les gaz quand le véhicule est incliné vers le haut ou le bas au-delà de cette valeur, pour qu'il ne se retourne pas sur les pentes raides et ne s'emballe pas en descente. N'utilise pas l'axe de tangage. Réglez sur 0 pour ignorer les pentes.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast": {
+      "v": 1,
+      "t": "Ralentir sur les {0} derniers m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast_tip": {
+      "v": 1,
+      "t": "Distance du dernier point de passage à laquelle le véhicule commence à ralentir. Sa vitesse visée baisse à mesure qu'il approche et atteint zéro à la distance d'arrêt. Les véhicules terrestres freinent bien, cette distance peut donc être courte, mais les plus rapides en ont quand même besoin. Réglez sur 0 pour rouler à plein gaz jusqu'au bout.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopToTurn": {
+      "v": 1,
+      "t": "S'arrêter pour tourner {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopToTurn_tip": {
+      "v": 1,
+      "t": "Indique s'il faut ralentir fortement et pivoter vers un point de passage nettement sur le côté. Les chars tournent le plus serré à l'arrêt, mais les voitures ne peuvent pas tourner du tout sans avancer.\n\n« Quand les roues le permettent » décide d'après les roues : les véhicules à direction par glissement pivotent, ceux à roues directrices non.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "S'arrêter à moins de {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "Distance au dernier point de passage à partir de laquelle le véhicule est considéré comme arrivé. Une fois dedans, il cesse complètement de rouler au lieu d'essayer de tenir une vitesse nulle, pour ne pas avancer et reculer par à-coups.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "Si nous pouvons <<rester immobiles sans nous écraser>>, nous n'avons pas besoin de {0} (c'est un gaspillage de carburant).",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForcedPivot": {
+      "v": 1,
+      "t": "« S'arrêter pour tourner » est réglé sur « toujours », mais ce véhicule a des roues directrices. Une fois arrêté, il ne peut pas tourner et restera donc sur place. Réglez-le sur « quand les roues le permettent ».",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "Le <<contrôle de sustentation>> est nécessaire pour {0}. Laissez-le désactivé pour tout ce qui roule sur roues ou chenilles.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStill": {
+      "v": 1,
+      "t": "À cause de {0}, le véhicule cesse de rouler à son arrivée : il doit donc pouvoir <<rester immobile sans s'écraser>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_EasingForTheCorner": {
+      "v": 1,
+      "t": "Je lève le pied : ce virage passe à {0} m/s et je suis à {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Reversing": {
+      "v": 1,
+      "t": "Ordre de marche arrière - je recule",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RunningIn": {
+      "v": 1,
+      "t": "Ralentissement : objectif {0} m/s à {1} m",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Shunting": {
+      "v": 1,
+      "t": "Je recule : le point de passage est dans mon rayon de braquage",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Stopped": {
+      "v": 1,
+      "t": "Arrêté au point de passage",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Utilisé pendant le ralentissement vers le dernier point de passage. La consigne est une vitesse en m/s qui tombe à zéro à la distance d'arrêt, la variable de contrôle est notre vitesse avant. Plus loin, les gaz sont réglés directement, et une fois arrêté, rien n'est demandé.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverUsage": {
+      "v": 1,
+      "t": "Utilisé uniquement si « Autoriser la sustentation » est coché. Tient l'altitude du point de passage, réglée dans l'onglet Ajustements.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 1,
+      "t": "Inutilisé. Les véhicules terrestres laissent le tangage à leur suspension. Le ralentissement en pente lit directement l'angle à la place.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollUsage": {
+      "v": 1,
+      "t": "Inutilisé. Les véhicules terrestres laissent le roulis à leur suspension.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SettingOff": {
+      "v": 1,
+      "t": "Départ : {0} m à parcourir depuis l'arrêt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithinAndBrake": {
+      "v": 1,
+      "t": "S'arrêter à moins de {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithinAndBrake_tip": {
+      "v": 1,
+      "t": "Distance au dernier point de passage, ou à l'endroit choisi par un comportement comme 'Pointer vers', à partir de laquelle le véhicule est considéré comme arrivé. Une fois dedans, il freine jusqu'à l'arrêt puis cesse de rouler, pour ne pas avancer et reculer par à-coups.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Braking": {
+      "v": 1,
+      "t": "Arrivé : freinage depuis {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StoppedFacing": {
+      "v": 1,
+      "t": "Arrêté à ma place, face à la direction demandée par le comportement",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

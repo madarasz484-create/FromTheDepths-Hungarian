@@ -1,0 +1,155 @@
+{
+  "Items": {
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "Allow hover",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "Use equipment listening to the 'hover axis', such as submarine ballast or hovercraft lift, to hold depth or height. Set the altitude you want in the Adjustments tab.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Attribute_IdealPitch": {
+      "v": 1,
+      "t": "Ideal trim angle {0}°",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Attribute_IdealPitch_tip": {
+      "v": 1,
+      "t": "The pitch angle to hold. With 'use pitch controls' on, the pitch axis is used to reach it. With it off, the ship eases off the throttle when it pitches past this angle.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Get under way again {0}m beyond that",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "How far past the hold station distance the ship can drift before it moves again. The gap stops it starting and stopping over and over at the edge.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Attribute_Ship": {
+      "v": 1,
+      "t": "Ship movement",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Attribute_Ship_desc": {
+      "v": 1,
+      "t": "For vessels on or under the water. Slows down as it nears its last waypoint so it stops there instead of overshooting.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Attribute_SlowsOverTheLast": {
+      "v": 1,
+      "t": "Slow down over the last {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Attribute_SlowsOverTheLast_tip": {
+      "v": 1,
+      "t": "How far out from the last waypoint the ship starts slowing down. Its target speed drops as it gets closer and reaches zero at the hold station distance.\n\nIf your ship still overshoots, increase this. Fast or heavy ships need more room. Set to 0 to go at full power all the way in.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Hold station within {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "How close to the last waypoint counts as arrived. The ship aims to have stopped by the time it gets this close, so be generous with big ships.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Attribute_UsePitchControls": {
+      "v": 1,
+      "t": "Use pitch controls",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Attribute_UsePitchControls_tip": {
+      "v": 1,
+      "t": "Use equipment on the 'pitch axis', such as hydroplanes or thrusters, to hold the trim angle. When off, the angle only decides when to ease off the throttle.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "If we can <<sit stationary without crashing>> we don't need {0} (it's a waste of fuel).",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "<<hover control>> is needed for {0}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Issue_ReverseHelpsTheRunIn": {
+      "v": 1,
+      "t": "Slowing down for a waypoint uses <<reverse>> to brake. Without it the ship can only coast to a stop, so raise {0} to give it more room.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Issue_SpotIsNeeded": {
+      "v": 1,
+      "t": "<<turn on the spot>> is needed for {0} to be able to control yaw while it holds station.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Message_Astern": {
+      "v": 1,
+      "t": "Told to reverse - going astern",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Message_HoldingStation": {
+      "v": 1,
+      "t": "Holding station at the waypoint",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Message_RunningIn": {
+      "v": 1,
+      "t": "Slowing down: aiming for {0}m/s at {1}m out",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Used while slowing down for the last waypoint and while holding station. Set point is a speed in m/s that drops to zero at the hold station distance, control variable is our forward speed. Further out, the throttle is set directly.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "String_HoverUsage": {
+      "v": 1,
+      "t": "Only used with 'allow hover' checked. Set point is the waypoint's altitude (set in the Adjustments tab), control variable is our altitude. A fake set point holds a fixed height above sea level instead.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "String_PitchUsage": {
+      "v": 1,
+      "t": "With 'use pitch controls' checked, the pitch controller drives the pitch response axis to hold the trim angle. Without it, the pitch only decides how much to throttle back.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    },
+    "Message_SettingOff": {
+      "v": 1,
+      "t": "Setting off: {0}m to go and no way on yet",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Maneouver\\Examples\\Ftd\\ShipManoeuvre.cs"
+    }
+  },
+  "Language": 1
+}

@@ -1,0 +1,83 @@
+{
+  "Items": {
+    "Body_Cone": {
+      "v": 1,
+      "t": "Szerokość wiązki to wybór między pokryciem a siłą: czterokrotnie większy obszar to czterokrotnie mniejszy błąd naprowadzania, jaki dostaje każda rakieta w wiązce. Wąskie wiązki działają mocno, ale głowica musi utrzymać w nich rakietę. Jeden zagłuszacz może dodać rakiecie najwyżej {0}m błędu.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Controller": {
+      "v": 2,
+      "t": "Kontroler wybiera rakietę według swoich zestawów reguł i obraca do niej głowicę, na tych samych zasadach co inną broń: połączenie z komputerem głównym, włączone strzelanie i cel we własnym polu ostrzału zagłuszacza. Przyjmuje tylko rakiety zdalnie naprowadzane lub naprowadzane przez Lua w swoim zasięgu, więc może dzielić kontroler z działami i dostaje najlepszą rakietę z listy, którą może zagłuszyć.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_PowerWhileAimed": {
+      "v": 1,
+      "t": "Moc jest pobierana tylko wtedy, gdy kontroler celuje nim w rakietę, którą może zagłuszyć. Wiązka zakłóca wtedy każdą wykrytą rakietę zdalnie naprowadzaną lub naprowadzaną przez Lua w swoim stożku, nie tylko tę jedną.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_State": {
+      "v": 1,
+      "t": "Zagłuszane rakiety: {0}, pobór mocy: {1} z {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Strength": {
+      "v": 1,
+      "t": "Siła x{0} wiązki o połowie kąta {1}°. Jeden zagłuszacz dodaje rakiecie najwyżej {2}m błędu. Zasięg {3}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Jammer": {
+      "v": 1,
+      "t": "Zagłuszacz",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Jammer_Tip": {
+      "v": 1,
+      "t": "Dostosuj moc i szerokość wiązki zagłuszacza",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Controller2": {
+      "v": 2,
+      "t": "Kontroler obraca głowicę do najlepszej rakiety ze swojej listy, którą zagłuszacz może zagłuszyć: ze zdalnym naprowadzaniem, odbiornikiem Lua lub odbiornikiem płytki stykowej, w zasięgu. Obowiązują zwykłe zasady dla broni: połączenie z komputerem głównym, włączone strzelanie i rakieta w polu ostrzału zagłuszacza. Może dzielić kontroler z działami.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_PowerWhileAimed2": {
+      "v": 1,
+      "t": "Moc jest pobierana tylko wtedy, gdy kontroler celuje nim w rakietę, którą może zagłuszyć. Wiązka zakłóca wtedy każdą wykrytą rakietę ze zdalnym naprowadzaniem, odbiornikiem Lua lub odbiornikiem płytki stykowej w swoim stożku, nie tylko tę jedną.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Sight": {
+      "v": 2,
+      "t": "Wiązka wymaga wolnej linii do każdej rakiety. Teren i bloki pojazdów, także tego pojazdu, zatrzymują ją, więc zamontuj zagłuszacz tam, gdzie widzi niebo.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_Breadboard": {
+      "v": 1,
+      "t": "Gdy nic nią nie celuje, głowica spoczywa pod kątami spoczynkowymi. Płytka stykowa może obracać głowicę, ustawiając je, i włączać wiązkę poleceniem „Rozkaz strzału teraz”.",
+      "s": 0,
+      "d": ""
+    },
+    "Body_PowerWhileAimed3": {
+      "v": 2,
+      "t": "Moc jest pobierana tylko wtedy, gdy wiązka jest włączona: gdy kontroler celuje nią w rakietę, którą może zagłuszyć, albo odpala ją płytka stykowa. Wiązka zakłóca wtedy każdą wykrytą rakietę ze zdalnym naprowadzaniem, odbiornikiem Lua lub odbiornikiem płytki stykowej w swoim stożku.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Jammer_Tip2": {
+      "v": 1,
+      "t": "Dostosuj moc, szerokość wiązki i kąty spoczynkowe zagłuszacza",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

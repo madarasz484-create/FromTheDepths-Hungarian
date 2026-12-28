@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Return_Description": {
+      "v": 1,
+      "t": "Changes which {0} is being controlled.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\LinkSwapperBase.cs"
+    },
+    "Return_TriggerPulse": {
+      "v": 1,
+      "t": "<color=orange>Trigger pulse</color>. Anything other than 0 triggers the selection of the {0} listed in the drop down menu. You do not need this input if using the <<Cycling signal>> or the <<Selection signal>>.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\LinkSwapperBase.cs"
+    },
+    "Return_CyclingSignal": {
+      "v": 1,
+      "t": "<color=orange>Cycling signal</color>. Rounded to an integer and used to cycle to a new {0}. i.e a value of 1 means it will pick the next {0} in the list and -1 means the previous {0} in the list. If the <<Trigger pulse>> is connected then this will only happen when the pulse is > 0. This input is ignored if the <<Selection signal>> is connected.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\LinkSwapperBase.cs"
+    },
+    "Return_SelectionSignal": {
+      "v": 1,
+      "t": "<color=orange>Selection signal</color>. Rounded to an integer and used to pick a new {0}. i.e a value of 1 means it will pick the first {0} in the list. A value below 1 does nothing. If the value is 3 but there are only 2 {0}s then it will cycle back to pick the first {0}. If the <<Trigger pulse>> is connected then this will only happen when the pulse is > 0. This input overrides the <<Cycling signal>>.",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\LinkSwapperBase.cs"
+    },
+    "Return_IndexSelect": {
+      "v": 1,
+      "t": "{0} index select\n{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\LinkSwapperBase.cs"
+    },
+    "Return_IndexCycle": {
+      "v": 1,
+      "t": "{0} index cycle\n{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\LinkSwapperBase.cs"
+    },
+    "Return_IDSelect": {
+      "v": 1,
+      "t": "{0} ID select\n{1}\nId: {2}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\LinkSwapperBase.cs"
+    },
+    "Return_Changer": {
+      "v": 1,
+      "t": "{0} changer\n{1}",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\LinkSwapperBase.cs"
+    },
+    "String_WhatClickingDoes": {
+      "v": 1,
+      "t": "Select this {0} on receipt of a <<Trigger pulse>> > 0 (if no other input is attached)",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\LinkSwapperBase.cs"
+    },
+    "Display_OwnACharacterPackDlc": {
+      "v": 1,
+      "t": "<color=orange>You need to own a character pack DLC to use this feature</color>",
+      "s": 100,
+      "d": "\\Code\\Ftd\\Blocks\\BreadBoards\\Animator\\LinkSwapperBase.cs"
+    }
+  },
+  "Language": 1
+}

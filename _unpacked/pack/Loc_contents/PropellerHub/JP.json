@@ -1,0 +1,563 @@
+{
+  "Items": {
+    "Tip_Power": {
+      "v": 1,
+      "t": "エンジン出力使用量：{0}/{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Error_RotationBlocked": {
+      "v": 1,
+      "t": "ブレードの回転がブロックされています！",
+      "s": 0,
+      "d": ""
+    },
+    "UpToggle": {
+      "v": 1,
+      "t": "上方ブレードのレンダリングを有効にします。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_InvertRotation": {
+      "v": 1,
+      "t": "モデルの回転方向を反転（見た目のみ）",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Direction": {
+      "v": 1,
+      "t": "推力方向:",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Direction_Reverse": {
+      "v": 1,
+      "t": "後方",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Direction_Forward": {
+      "v": 1,
+      "t": "前方",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AirDensityLowThrust": {
+      "v": 1,
+      "t": "空気密度低、推力が次の値まで減少",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AsymmetryLowThrust": {
+      "v": 1,
+      "t": "非対称、推力が次の値まで減少",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TimeToReachMax": {
+      "v": 1,
+      "t": "推力100%に達するまでの時間",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ThrustPerPower": {
+      "v": 1,
+      "t": "出力あたり推力",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ThrustPerArea": {
+      "v": 1,
+      "t": "面積あたりの推力",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TotalEffectiveArea": {
+      "v": 1,
+      "t": "有効面積",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_OverlapLoss": {
+      "v": 1,
+      "t": "オーバーラップクリアランス損失",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ClearanceEfficiency": {
+      "v": 1,
+      "t": "クリアランスが{0}％未満、効率",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AverageClearance": {
+      "v": 1,
+      "t": "クリアランス",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Thrust": {
+      "v": 1,
+      "t": "推力: {0}/{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PropOutputScaled": {
+      "v": 1,
+      "t": "出力スケール：",
+      "s": 0,
+      "d": ""
+    },
+    "DownToggle": {
+      "v": 1,
+      "t": "下方ブレードのレンダリングを有効にします。",
+      "s": 0,
+      "d": ""
+    },
+    "NodeShaping_tip": {
+      "v": 1,
+      "t": "値を大きくすると、この制御点にキャンバーが作成されます。",
+      "s": 0,
+      "d": ""
+    },
+    "NodeShaping": {
+      "v": 1,
+      "t": "キャンバー {0}",
+      "s": 0,
+      "d": ""
+    },
+    "NodeEdge_tip": {
+      "v": 1,
+      "t": "この制御点で前縁を前後に動かします。",
+      "s": 0,
+      "d": ""
+    },
+    "NodeEdge": {
+      "v": 1,
+      "t": "前縁移動 {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "NodePosition_tip": {
+      "v": 1,
+      "t": "ブレード上でのこの制御点の位置",
+      "s": 0,
+      "d": ""
+    },
+    "NodePosition": {
+      "v": 1,
+      "t": "ブレード{0}の位置",
+      "s": 0,
+      "d": ""
+    },
+    "NodeRotation_tip": {
+      "v": 1,
+      "t": "この制御点でブレードの迎え角を変更します",
+      "s": 0,
+      "d": ""
+    },
+    "NodeRotation": {
+      "v": 1,
+      "t": "迎え角 {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "NodeThickness_tip": {
+      "v": 1,
+      "t": "この制御点でブレードの厚さを変更します",
+      "s": 0,
+      "d": ""
+    },
+    "NodeThickness": {
+      "v": 1,
+      "t": "厚さ {0}",
+      "s": 0,
+      "d": ""
+    },
+    "NodeWidth_tip": {
+      "v": 1,
+      "t": "この制御点でブレードの幅を変更します",
+      "s": 0,
+      "d": ""
+    },
+    "NodeWidth": {
+      "v": 1,
+      "t": "幅 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "ExtraProjection_tip": {
+      "v": 1,
+      "t": "ブレードの長さを視覚的に延長します。",
+      "s": 0,
+      "d": ""
+    },
+    "ExtraProjection": {
+      "v": 1,
+      "t": "延長描画 {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "VerticalOffset_tip": {
+      "v": 1,
+      "t": "ブレードをハブに押し下げます",
+      "s": 0,
+      "d": ""
+    },
+    "VerticalOffset": {
+      "v": 1,
+      "t": "垂直オフセット {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "ForwardsOffset_tip": {
+      "v": 1,
+      "t": "ブレードとハブの接続点を移動します",
+      "s": 0,
+      "d": ""
+    },
+    "ForwardsOffset": {
+      "v": 1,
+      "t": "ブレードオフセット {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "VisualStartExtentMinimum_tip": {
+      "v": 1,
+      "t": "この効果による最小幅を設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "VisualStartExtentMinimum": {
+      "v": 1,
+      "t": "最小幅 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "VisualStartExtent_tip": {
+      "v": 1,
+      "t": "ハブに向かってブレードを薄くします。 この影響を無視する場合は0に設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "VisualStartExtent": {
+      "v": 1,
+      "t": "始端効果長さ {0}",
+      "s": 0,
+      "d": ""
+    },
+    "VisualWidth_tip": {
+      "v": 1,
+      "t": "この効果が生成するブレード終端の最小幅。",
+      "s": 0,
+      "d": ""
+    },
+    "VisualWidth": {
+      "v": 1,
+      "t": "終端幅 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "VisualPower_tip": {
+      "v": 1,
+      "t": "このエフェクトの形状を制御します。",
+      "s": 0,
+      "d": ""
+    },
+    "VisualPower": {
+      "v": 1,
+      "t": "曲線強さ {0}",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeUniformFraction_tip": {
+      "v": 1,
+      "t": "先端に向かって薄くします。 この影響を無視する場合は0に設定します。",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeUniformFraction": {
+      "v": 1,
+      "t": "終端効果長さ {0}",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeThickness_tip": {
+      "v": 1,
+      "t": "ブレードの厚さの倍率",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeThickness": {
+      "v": 1,
+      "t": "ブレード厚さ {0}",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeWidth_tip": {
+      "v": 1,
+      "t": "ブレード幅の倍率",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeWidth": {
+      "v": 1,
+      "t": "ブレード幅 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeRotation_tip": {
+      "v": 1,
+      "t": "ハブ上のブレードの回転（「迎え角」）",
+      "s": 0,
+      "d": ""
+    },
+    "VisualBladeRotation": {
+      "v": 1,
+      "t": "ブレードの回転 {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Header_InvertRotation_tip": {
+      "v": 1,
+      "t": "逆転に切り替え",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AllOnVehicle": {
+      "v": 1,
+      "t": "ビークル上のすべてのプロペラに適用",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PasteDesign": {
+      "v": 1,
+      "t": "デザインを貼り付け",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyDesign": {
+      "v": 1,
+      "t": "デザインをコピー",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Options": {
+      "v": 1,
+      "t": "オプション",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BladeOn/Off": {
+      "v": 1,
+      "t": "ブレード表示のON／OFFと移動",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ReorderNodes": {
+      "v": 1,
+      "t": "ノードを並べ替え",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Delete": {
+      "v": 1,
+      "t": "削除 ▲",
+      "s": 0,
+      "d": ""
+    },
+    "Button_InsertNode": {
+      "v": 1,
+      "t": "ノードを挿入 ▼",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ApplyPreset2_Tip": {
+      "v": 1,
+      "t": "何にも干渉しない単一のノード",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ApplyPreset2": {
+      "v": 1,
+      "t": "プリセットの適用：線形",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ApplyPreset": {
+      "v": 1,
+      "t": "プリセットの適用：デフォルト",
+      "s": 0,
+      "d": ""
+    },
+    "Header_VisualNodes": {
+      "v": 1,
+      "t": "ビジュアルノード",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Applique": {
+      "v": 1,
+      "t": "アップリケ",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Wing": {
+      "v": 1,
+      "t": "ウィング",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Stone": {
+      "v": 1,
+      "t": "石",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Rubber": {
+      "v": 1,
+      "t": "ゴム",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Metal": {
+      "v": 1,
+      "t": "メタル",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Lead": {
+      "v": 1,
+      "t": "鉛",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_HeavyArmour": {
+      "v": 1,
+      "t": "ヘビーアーマー",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Alloy": {
+      "v": 1,
+      "t": "軽合金",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RedCedar": {
+      "v": 1,
+      "t": "レッドシダー",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Iron": {
+      "v": 1,
+      "t": "鉄",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BladeHub": {
+      "v": 1,
+      "t": "ブレードハブ",
+      "s": 0,
+      "d": ""
+    },
+    "Header_StartEffectOptional": {
+      "v": 1,
+      "t": "始端効果（オプション）",
+      "s": 0,
+      "d": ""
+    },
+    "Header_EndEffectOptional": {
+      "v": 1,
+      "t": "終端効果（オプション）",
+      "s": 0,
+      "d": ""
+    },
+    "Header_BladeShape": {
+      "v": 1,
+      "t": "ブレード形状",
+      "s": 0,
+      "d": ""
+    },
+    "RightAngle_tip": {
+      "v": 2,
+      "t": "右ブレードを回転",
+      "s": 0,
+      "d": ""
+    },
+    "RightAngle": {
+      "v": 1,
+      "t": "右ブレードの回転角度{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "LeftAngle_tip": {
+      "v": 2,
+      "t": "左ブレードを回転",
+      "s": 0,
+      "d": ""
+    },
+    "LeftAngle": {
+      "v": 1,
+      "t": "左ブレードの回転角度{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "DownAngle_tip": {
+      "v": 2,
+      "t": "下方ブレードを回転",
+      "s": 0,
+      "d": ""
+    },
+    "DownAngle": {
+      "v": 1,
+      "t": "下方ブレードの回転角度{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "UpAngle_tip": {
+      "v": 2,
+      "t": "上方ブレードを回転",
+      "s": 0,
+      "d": ""
+    },
+    "UpAngle": {
+      "v": 1,
+      "t": "上方ブレードの回転角度{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "RightToggle": {
+      "v": 1,
+      "t": "右ブレードのレンダリングを有効にします。",
+      "s": 0,
+      "d": ""
+    },
+    "LeftToggle": {
+      "v": 1,
+      "t": "左ブレードのレンダリングを有効にします。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Texture": {
+      "v": 1,
+      "t": "テクスチャ",
+      "s": 0,
+      "d": ""
+    },
+    "SpinMultiplier": {
+      "v": 1,
+      "t": "偽の回転数×{0}",
+      "s": 0,
+      "d": ""
+    },
+    "SpinMultiplier_tip": {
+      "v": 1,
+      "t": "偽のスピンアニメーション",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

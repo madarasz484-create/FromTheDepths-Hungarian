@@ -1,0 +1,89 @@
+{
+  "Items": {
+    "Attribute_TimePerSample": {
+      "v": 1,
+      "t": "Tid per mätpunkt {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TimePerSample_tip": {
+      "v": 1,
+      "t": "Tiden det tar att mäta accelerationen vid varje steg. Ju högre den är, desto noggrannare blir mätningen, men om hela processen tar för lång tid kan allt gå fel...",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Steps": {
+      "v": 1,
+      "t": "Steg {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Steps_tip": {
+      "v": 1,
+      "t": "Antal steg som mäts (mellan -1 och 1)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RampingPoint": {
+      "v": 1,
+      "t": "Rampningspunkt {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RampingPoint_tip": {
+      "v": 1,
+      "t": "Inställningssystemet rampar upp med detta värde och sedan ned till minus detta värde. För roll, tippning och girning passar värden på 30 (grader). För svävaxeln passar ett värde på 50 (meter).",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ErrorWeighting": {
+      "v": 1,
+      "t": "Felviktning {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ErrorWeighting_tip": {
+      "v": 1,
+      "t": "Verktyget mäter felet genom att addera (rampningstiden i sekunder) till (integralen av det absoluta positionsfelet multiplicerad med denna felterm). Om rampningstiden ska vara viktigare, sätt ett lågt värde. Om stabilitet i vila ska vara viktigare, sätt ett högt värde.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Gain": {
+      "v": 1,
+      "t": "Förstärkning {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Gain_tip": {
+      "v": 1,
+      "t": "kP (förstärkning)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DerivativeTime": {
+      "v": 1,
+      "t": "Derivatatid {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DerivativeTime_tip": {
+      "v": 1,
+      "t": "kD (derivatatid) i sekunder",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IntegralTime": {
+      "v": 1,
+      "t": "Integraltid {0} [s]",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IntegralTime_tip": {
+      "v": 1,
+      "t": "kI (integraltid) i sekunder",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

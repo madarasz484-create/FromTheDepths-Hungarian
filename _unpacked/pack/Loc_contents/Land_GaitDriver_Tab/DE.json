@@ -1,0 +1,581 @@
+{
+  "Items": {
+    "Button_Configure": {
+      "v": 1,
+      "t": "Ganze Maschine zum Laufen einrichten",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Configure_Tip": {
+      "v": 1,
+      "t": "Findet und vermisst jedes Bein, legt seine Phase für die Gangart oben fest und kopiert die Haftung auf jeden Fuß. Überschreibt von Hand eingestellte Beine, drücke dies also vor dem Feinabstimmen, nicht danach. Details stehen im Protokoll.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace": {
+      "v": 1,
+      "t": "Gangart {0} Sekunden aufzeichnen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace_Tip": {
+      "v": 1,
+      "t": "Protokolliert {0} Sekunden lang jedes Bein, pro Achse und Physikschritt: Zyklusposition, Phase, Standphase und wo der Fuß sein soll gegenüber dem, wo er ist. Anders als die Aufzeichnung des Klemmfußes enthält dies auch Füße in der Luft. Lauf los, halte an und lass die Aufzeichnung weiterlaufen.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Attitude": {
+      "v": 1,
+      "t": "Um {0}° mit der Nase nach unten und {1}° nach links geneigt, {2}m hoch",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Channel": {
+      "v": 1,
+      "t": "Gibt den Takt auf Kanal '{0}' vor",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Clash": {
+      "v": 1,
+      "t": "<!{0} Taktgeber sind auf '{1}' gesetzt!> Nur der erste läuft. Gib jedem einen eigenen Namen.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Grip": {
+      "v": 2,
+      "t": "Die Haftung begrenzt die Beschleunigung: grob so viele g mit allen Füßen am Boden. Die Einrichtungsschaltfläche kopiert sie auf jeden Klemmfuß. Bewegt sich der Läufer langsamer, als seine Beine schreiten, rutschen die Füße: Erhöhe sie.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HeightError": {
+      "v": 1,
+      "t": ", was {0}m von der Fahrhöhe abweicht",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HowTo": {
+      "v": 1,
+      "t": "Einrichtung von Hand: Wähle Manuell und schalte 'Immer laufen' ein. Gib auf dem Gangart-Reiter jedes Gelenks einer Seite Phase 0 und der anderen 0.5, und lass jeden Klemmfuß über den Teil des Zyklus aufsetzen, den sein Bein überstreicht. Schalte 'Immer laufen' danach aus.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Lässt einen Gangzyklus auf einem benannten Kanal laufen. Jedes Kugelgelenk, jeder Drehblock und jeder Klemmfuß auf diesem Kanal folgt ihm mit eigener Phase.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Left": {
+      "v": 1,
+      "t": "links",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoChannel": {
+      "v": 1,
+      "t": "Kein Kanalname gesetzt, daher kann diesem Taktgeber nichts folgen",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoSidestep": {
+      "v": 1,
+      "t": "Kein Seitschritt angefordert.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Pattern": {
+      "v": 2,
+      "t": "Wähle eine Gangart und drücke dann 'Ganze Maschine zum Laufen einrichten'. Dabei wird jedes Bein gesucht (ein Gelenk, ein Gelenk darunter, ein Klemmfuß am unteren Ende), vermessen und bekommt je nach seiner Position am Läufer seine Phase.\n\nTrab passt für die meisten Läufer. Welle hält die meisten Füße am Boden, nutze sie also, wenn der Läufer umfällt. Drücke erneut, nachdem du die Gangart geändert oder ein Bein hinzugefügt oder verloren hast.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Position": {
+      "v": 1,
+      "t": "Zyklusposition {0} von 1",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Power": {
+      "v": 1,
+      "t": "Gelenke drehen sich 45°/s kostenlos und zahlen für alles Schnellere Leistung, mehr bei schwereren Beinen. Dies begrenzt, was das Laufen ziehen darf; reicht es nicht, werden alle Beine gemeinsam langsamer. Null bedeutet keine Grenze. Setze eine, damit das Laufen Schilde oder Motoren nicht aushungert.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerDraw": {
+      "v": 1,
+      "t": "Beine ziehen {0} von {1} erlaubter Leistung/s.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerDrawNoLimit": {
+      "v": 1,
+      "t": "Beine ziehen {0} Leistung/s, keine Begrenzung.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerNotStarved": {
+      "v": 1,
+      "t": " Jedes Bein hat die Leistung, sich so schnell wie verlangt zu drehen.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PowerSomeStarved": {
+      "v": 1,
+      "t": " <!Einigen Beinen fehlt Leistung, sie drehen sich langsamer als verlangt.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Rate": {
+      "v": 1,
+      "t": "Läuft mit {0} Zyklen pro Sekunde",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Right": {
+      "v": 1,
+      "t": "rechts",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Sidestep": {
+      "v": 1,
+      "t": "Seitschritt {0} nach {1}; Schrittrichtung weicht {2}° von geradeaus ab.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepHinged": {
+      "v": 1,
+      "t": " {0} von {1} Hüften können nicht seitwärts treten: Ihre Beine hängen an einem Scharnier, das einen Schritt nicht seitwärts richten kann. Beine an einem Kugelgelenk können es.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepNotAiming": {
+      "v": 1,
+      "t": " Die Beine treten nicht schräg, daher bewegt sich der Läufer nicht seitwärts.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed": {
+      "v": 1,
+      "t": "Geschwindigkeit ist Zyklusrate mal Schrittlänge, erhöhe also die Zyklusrate, um schneller zu werden. Ein schnellerer Zyklus kostet Leistung: Gelenke können bis zum Dreifachen ihrer Geschwindigkeit ohne Leistung erkaufen. Du wirst gewarnt, wenn Beine sich nicht schnell genug drehen können oder es sich nicht leisten können.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit": {
+      "v": 1,
+      "t": " Das ist die Grenze der Beine. Für mehr gib ihnen mehr Leistung, leichtere oder längere Beine - ein längerer Schritt allein hilft nicht.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedCould": {
+      "v": 2,
+      "t": " Die Beine könnten {0} Zyklen/s folgen (etwa {1}m/s). Erhöhe die Zyklusrate.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedNow": {
+      "v": 1,
+      "t": "Vollgas: etwa {0}m/s ({1}m pro Zyklus bei {2} Zyklen/s).",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StandHeight": {
+      "v": 2,
+      "t": "Standhöhe als Anteil der Beinreichweite. Zu hoch, und die Beine haben keinen Platz für Schritte, sodass der Läufer bei hoher Schrittfrequenz zittert. Beginne bei etwa 0.75. Null behält die Höhe, in der die Beine gebaut sind.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Stride": {
+      "v": 1,
+      "t": "Die Schrittlänge jedes Beins wird bei der Einrichtung aus seiner Reichweite gemessen. Dies legt fest, wie viel davon die Beine bei wenig Gas aufgeben; null behält die volle Schrittlänge bei jeder Geschwindigkeit. Geschwindigkeit ist Schrittlänge mal Schrittfrequenz, ein höherer Wert macht wenig Gas also viel langsamer.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Legs": {
+      "v": 1,
+      "t": "Beine auf diesem Kanal",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Legs_Tip": {
+      "v": 1,
+      "t": "Jede Achse, die diesem Kanal folgt, und wo sie im Zyklus ist. Schalte 'Immer laufen' ein, um die Abstände zu prüfen",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Now": {
+      "v": 1,
+      "t": "Aktueller Lauf",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Now_Tip": {
+      "v": 1,
+      "t": "Was der Zyklus in diesem Moment tut",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Pattern": {
+      "v": 1,
+      "t": "Wie diese Maschine läuft",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Pattern_Tip": {
+      "v": 1,
+      "t": "Wähle eine Gangart und drücke dann die Einrichtungsschaltfläche, um jedes Bein daran anzupassen",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_None": {
+      "v": 1,
+      "t": "Diesem Kanal folgt noch nichts. Trage diesen Kanalnamen auf dem Gangart-Reiter eines Gelenks ein.",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Numbered": {
+      "v": 1,
+      "t": "Bein {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Planted": {
+      "v": 1,
+      "t": "Standphase",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Row": {
+      "v": 1,
+      "t": "{0}, {1}: Phase {2}, bei {3} des eigenen Zyklus, {4}",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Swinging": {
+      "v": 1,
+      "t": "Schwungphase",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Swivel": {
+      "v": 1,
+      "t": "Drehachse",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Tilt": {
+      "v": 1,
+      "t": "Neigeachse",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Unnumbered": {
+      "v": 1,
+      "t": "Unnummeriertes Bein",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Alternating": {
+      "v": 1,
+      "t": "Abwechselnd (nach Beinnummer)",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Alternating_Tip": {
+      "v": 2,
+      "t": "Alte Gangart: Beine mit ungerader Nummer treten, dann die geraden. Für ältere Läufer erhalten. Nutze stattdessen Trab.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Amble": {
+      "v": 1,
+      "t": "Tölt",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Amble_Tip": {
+      "v": 2,
+      "t": "Ein Pass, bei dem die Beine jeder Seite leicht versetzt sind, sodass der Läufer nie nur auf einer Seite steht. Viel stabiler als ein Pass.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Bound": {
+      "v": 1,
+      "t": "Sprunglauf",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Bound_Tip": {
+      "v": 1,
+      "t": "Vorderbeine zusammen, dann Hinterbeine zusammen.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_FrontThenBack": {
+      "v": 1,
+      "t": "Vorne, dann hinten",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_FrontThenBack_Tip": {
+      "v": 2,
+      "t": "Die vordere Hälfte tritt, dann die hintere, ohne Rücksicht auf die Seiten. Für Läufer ohne zwei gleiche Seiten, etwa ein Dreibein.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Gallop": {
+      "v": 1,
+      "t": "Galopp",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Gallop_Tip": {
+      "v": 2,
+      "t": "Hinterbeine, dann Vorderbeine, eine Seite führt. Am schnellsten und am wenigsten stabil, oft auf zwei Füßen oder weniger.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Manual": {
+      "v": 1,
+      "t": "Manuell",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Manual_Tip": {
+      "v": 1,
+      "t": "Lässt die eingetippte Phase jedes Gelenks unverändert.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Pace": {
+      "v": 1,
+      "t": "Pass",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Pace_Tip": {
+      "v": 2,
+      "t": "Beide Beine einer Seite zusammen. Der Läufer schaukelt von Seite zu Seite.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Ripple": {
+      "v": 1,
+      "t": "Welle rund um die Maschine",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Ripple_Tip": {
+      "v": 1,
+      "t": "Ein Bein nach dem anderen rundherum, jedes übergibt an seinen Nachbarn. Die stabilste Gangart für eine ungerade Anzahl Beine.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot": {
+      "v": 1,
+      "t": "Trab",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot_Tip": {
+      "v": 1,
+      "t": "Diagonale Paare zusammen. Richtig für die meisten Maschinen. Auf sechs Beinen ist es der Dreifußgang, auf zwei ein Gehen.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition": {
+      "v": 1,
+      "t": "Welle",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition_Tip": {
+      "v": 1,
+      "t": "Ein Fuß nach dem anderen, von hinten nach vorne. Am langsamsten und stabilsten - am besten für schwere oder vielbeinige Maschinen.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Der Taktgeber für einen Gangzyklus",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Gangart-Taktgeber",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Roll": {
+      "v": 1,
+      "t": "Rollachse",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Power2": {
+      "v": 1,
+      "t": "Gelenke drehen sich bis {0}°/s kostenlos. Schneller kostet einen gleichbleibenden Betrag, mehr bei schwereren Beinen und schnellerem Zyklus. Der Reiter 'Beinleistung' zeigt jedes Bein. Dies begrenzt, was das Laufen ziehen darf; reicht es nicht, werden alle Beine gemeinsam langsamer. Null bedeutet keine Grenze.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Stroke": {
+      "v": 1,
+      "t": "Hüftbewegung: wie Hüften mit seitlich abgespreizten Füßen den Fuß vor und zurück führen. 'Gieren' und 'Beide' brauchen eine Kugelgelenk-Hüfte, deren Schaft nach unten zeigt. Andere Beine behalten 'Rollen'.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Wave": {
+      "v": 1,
+      "t": "Insekten-Dreifußgang: 0.5 und 0.5. Tetrapod-Gang: 0.33 und 0.33. Tausendfüßer: 0.1 und 0. Hundertfüßer: 0.1 und 0.5, von vorne nach hinten.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Metachronal": {
+      "v": 1,
+      "t": "Metachrone Welle",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Metachronal_Tip": {
+      "v": 1,
+      "t": "Eine Welle von Schritten entlang jeder Seite, mit dem unten eingestellten Versatz. Deckt Insekten, Tausendfüßer und Hundertfüßer ab.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Tetrapod": {
+      "v": 1,
+      "t": "Tetrapod-Gang",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Tetrapod_Tip": {
+      "v": 1,
+      "t": "Die Beine schwingen in diagonalen Paaren, drei Takte pro Zyklus, sodass immer vier Füße am Boden sind. So laufen Insekten langsam.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot_Tip2": {
+      "v": 1,
+      "t": "Diagonale Paare zusammen. Passt für die meisten Läufer. Auf sechs Beinen ist es der Dreifußgang eines Insekts, auf acht der Gang einer Spinne oder eines Skorpions, auf zwei normales Gehen.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition_Tip2": {
+      "v": 1,
+      "t": "Ein Fuß nach dem anderen, von hinten nach vorne. Am langsamsten und stabilsten. Auf vier Beinen der Gang einer Echse, auf sechs der eines langsamen Insekts.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Both": {
+      "v": 1,
+      "t": "Beide",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Both_Tip": {
+      "v": 1,
+      "t": "Gieren und Rollen zusammen, wie sich der Oberschenkel einer Echse bewegt.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Roll": {
+      "v": 1,
+      "t": "Rollen",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Roll_Tip": {
+      "v": 1,
+      "t": "Das Bein dreht sich um seine eigene Längsachse und schwingt den Fuß darunter wie ein Pendel.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Yaw": {
+      "v": 1,
+      "t": "Gieren",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Yaw_Tip": {
+      "v": 1,
+      "t": "Das ganze Bein schwenkt um die Hüfte vor und zurück, so wie Insekten, Spinnen und Flusskrebse schreiten. Nutzt die Rollachse des Kugelgelenks.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit2": {
+      "v": 1,
+      "t": " Das ist die Grenze der Beine. Für mehr baue leichtere oder längere Beine - ein längerer Schritt allein hilft nicht.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed2": {
+      "v": 1,
+      "t": "Geschwindigkeit ist Zyklusrate mal Schrittlänge, erhöhe also die Zyklusrate, um schneller zu werden. Du wirst gewarnt, wenn sich die Beine nicht schnell genug drehen können, um mitzuhalten.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Cycle": {
+      "v": 1,
+      "t": "Der Gangzyklus",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Cycle_Tip": {
+      "v": 1,
+      "t": "Wie schnell der Zyklus läuft und worauf er reagiert",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed3": {
+      "v": 1,
+      "t": "Geschwindigkeit ist Zyklusrate mal Schrittlänge, erhöhe also die Zyklusrate, um schneller zu werden. Eine Warnung erscheint, wenn die Beine Leistung brauchen, um mitzuhalten.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit3": {
+      "v": 1,
+      "t": " So schnell können die Beine folgen, ohne Leistung zu ziehen. Schneller kostet Leistung, die an jedem Gelenk angezeigt wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WalkingCost": {
+      "v": 1,
+      "t": " Das Fahrzeug zu tragen kostet beim Gehen {0} Leistung.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConfigureKeeping": {
+      "v": 1,
+      "t": "Einrichten, meine Einstellungen behalten",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConfigureKeeping_Tip": {
+      "v": 1,
+      "t": "Dasselbe, aber von dir geänderte Winkelgrenzen bleiben unverändert, und bereits eingerichtete Beine behalten Standhöhe, Schritthöhe, Knierichtung, Spreizung und Fußversatz. Die Schrittlänge wird gekürzt, damit sie in die Grenzen passt. Details stehen im Protokoll.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepSpinBlocks": {
+      "v": 1,
+      "t": " {0} von {1} Hüften können keinen Seitschritt machen: Eine Drehblock-Hüfte schwingt ihr Bein nur in eine Richtung. Kugelgelenk-Hüften können es.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip": {
+      "v": 1,
+      "t": "Haftung an jedem Fuß",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip_Applied": {
+      "v": 1,
+      "t": "Wird beim Ziehen des Reglers auf jeden Klemmfuß übertragen.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

@@ -1,0 +1,191 @@
+{
+  "Items": {
+    "Attribute_BombingRun": {
+      "v": 2,
+      "t": "攻击回合2.0（掉头）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AbortTimerStartDistance_tip": {
+      "v": 1,
+      "t": "在此距离内开始终止倒计时。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AbortTimerStartDistance": {
+      "v": 2,
+      "t": "中止计时器开始距离：{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AbortTime_tip": {
+      "v": 1,
+      "t": "首次进入中止计时开始距离后，经过这么长时间便强制停止当前攻击。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AbortTime": {
+      "v": 2,
+      "t": "中止时间：{0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TargetDistance_tip": {
+      "v": 1,
+      "t": "低于此距离，将俯仰以指向目标。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TargetDistance": {
+      "v": 2,
+      "t": "俯仰指向目标的距离：{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReengageTime_tip": {
+      "v": 1,
+      "t": "自上次中止以来已经过了这么长时间，就开始另一次轰炸。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReengageTime": {
+      "v": 2,
+      "t": "再来一次的时间：{0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReengageDistance_tip": {
+      "v": 1,
+      "t": "离目标这么远时就开始另一次轰炸",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReengageDistance": {
+      "v": 2,
+      "t": "再来一次的距离：{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BreakoffDistance_tip": {
+      "v": 1,
+      "t": "到达离目标这个距离(忽略高度)时完成轰炸。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BreakoffDistance": {
+      "v": 2,
+      "t": "脱离距离：{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BombingRun_desc": {
+      "v": 2,
+      "t": "向目标发起攻击回合，然后掉头并逃到安全距离。重复。",
+      "s": 0,
+      "d": ""
+    },
+    "String_BombingRun": {
+      "v": 2,
+      "t": "攻击回合2.0",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NoHoverControl": {
+      "v": 1,
+      "t": "如果有{0}且没有<<悬停控制>>，则载具将无法控制高度并且可能会坠落",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BreakoffAltitude_tip": {
+      "v": 1,
+      "t": "如果我们的海拔高度低于此值就结束攻击。接战海上载具时，这是一项重要的安全功能。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BreakoffAltitude": {
+      "v": 1,
+      "t": "脱离高度(海平面以上)：{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Aircraft": {
+      "v": 1,
+      "t": "攻击出击 3.0（整合 1.0 和 2.0）",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Aircraft_desc": {
+      "v": 1,
+      "t": "对目标实施攻击突进，随后撤离至安全距离。重复。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngagementAltitude": {
+      "v": 1,
+      "t": "交战高度（高于目标）：{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EngagementAltitude_tip": {
+      "v": 1,
+      "t": "攻击航程中将使用的、相对目标上方或下方的高度。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreAltitude": {
+      "v": 1,
+      "t": "距离测量时忽略高度",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreAltitude_tip": {
+      "v": 1,
+      "t": "决定是否在距离计算中使用与目标的高度差。若你的平面经常在未开火时脱离，禁用此功能可能会有所帮助。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePrediction": {
+      "v": 1,
+      "t": "使用预测功能",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UsePrediction_tip": {
+      "v": 1,
+      "t": "确定我们将直接朝向敌人前进，还是朝向敌人的预测位置前进。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PointDirect": {
+      "v": 1,
+      "t": "恢复直接瞄准目标的距离：{0}米",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PointDirect_tip": {
+      "v": 1,
+      "t": "关键在于我们可以忽略预测，直接瞄准目标。这对于在航程末段瞄准无制导武器（dumbfire）很有用。",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FlyOverOrUturn": {
+      "v": 1,
+      "t": "飞越敌人还是要掉头？",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FlyOverOrUturn_tip": {
+      "v": 1,
+      "t": "决定我们是要飞越敌人，还是掉头脱离。",
+      "s": 0,
+      "d": ""
+    },
+    "String_Aircraft": {
+      "v": 1,
+      "t": "攻击突进 (3.0)",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

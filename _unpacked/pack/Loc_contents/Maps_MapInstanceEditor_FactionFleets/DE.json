@@ -1,0 +1,995 @@
+{
+  "Items": {
+    "Button_Copy": {
+      "v": 1,
+      "t": "Kopieren",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste": {
+      "v": 1,
+      "t": "Einfügen",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_InPlay": {
+      "v": 1,
+      "t": "Im Spiel",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_InPlay_Tip": {
+      "v": 1,
+      "t": "Diese Streitkraft im Spiel spawnen. Nützlich für die Startausrüstung des Spielers. In Storymissionen und Mehrspielerkarten sollten alle Streitkräfte nach dem Spawnen im Spiel sein.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OfPlay": {
+      "v": 1,
+      "t": "Außer Spiel",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OfPlay_Tip": {
+      "v": 1,
+      "t": "Diese Streitkraft außer Spiel spawnen. Das ist der passende Zustand für Streitkräfte, die nicht dem Spieler gehören und weit vom Startort entfernt sind.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Prescribed": {
+      "v": 1,
+      "t": "Vorgegeben (keine Wahl)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Prescribed_Tip": {
+      "v": 1,
+      "t": "Die Streitkraft ist dem Spieler vorgegeben und der Bauplan kann nicht geändert werden.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Similar": {
+      "v": 1,
+      "t": "Ähnlich (gleiche Konstruktart)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Similar_Tip": {
+      "v": 1,
+      "t": "Die Streitkraft kann geändert werden, aber die Wahl des Spielers muss vom gleichen Typ (Fahrzeug, Bauwerk, Festung) sein wie die ursprüngliche.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Optional": {
+      "v": 1,
+      "t": "Optional (entfernen oder tauschen)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Optional_Tip": {
+      "v": 1,
+      "t": "Die Streitkraft kann vollständig aus dem Spiel entfernt oder gegen einen beliebigen anderen Bauplan getauscht werden",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Cartesian": {
+      "v": 1,
+      "t": "Kartesisch [relativ zum Bezugssystem der Instanz]",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Cartesian_Tip": {
+      "v": 1,
+      "t": "Lege ein Spawnrechteck entlang der Nord-, Ost- und Vertikalachse fest und drehe es optional",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Polar": {
+      "v": 1,
+      "t": "Polar [relativ zum Bezugssystem der Instanz]",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Polar_Tip": {
+      "v": 1,
+      "t": "Lege einen Spawnsektor relativ zum Mittelpunkt des Instanzursprungs fest.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCanSpawnHere": {
+      "v": 1,
+      "t": "Du KANNST hier spawnen",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCanSpawnHere_Tip": {
+      "v": 1,
+      "t": "Diese Zone wird grün markiert, in ihr kann gespawnt werden",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCannotSpawnHere": {
+      "v": 1,
+      "t": "Du KANNST hier NICHT spawnen",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCannotSpawnHere_Tip": {
+      "v": 1,
+      "t": "Diese Zone wird rot markiert, in ihr kann nicht gespawnt werden. Sie hat Vorrang vor einer grünen Zone.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedClockwise": {
+      "v": 1,
+      "t": "Im Uhrzeigersinn angewendet",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedClockwise_Tip": {
+      "v": 1,
+      "t": "Vom Startwinkel im Uhrzeigersinn bis zum Endwinkel angewendet",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedAnticlockwise": {
+      "v": 1,
+      "t": "Gegen den Uhrzeigersinn angewendet",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedAnticlockwise_Tip": {
+      "v": 1,
+      "t": "Vom Startwinkel gegen den Uhrzeigersinn bis zum Endwinkel angewendet",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated": {
+      "v": 1,
+      "t": "Vom Benutzer erstellt und alle Fraktionen",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated_Tip": {
+      "v": 1,
+      "t": "Ersatz kann aus vom Benutzer erstellten Designs und den Designs aller Fraktionen gewählt werden",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreatedSameFaction": {
+      "v": 1,
+      "t": "Vom Benutzer erstellt und gleiche Fraktion",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreatedSameFaction_Tip": {
+      "v": 1,
+      "t": "Ersatz kann aus vom Benutzer erstellten Designs und Designs dieser Fraktion gewählt werden",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SameFaction": {
+      "v": 1,
+      "t": "Gleiche Fraktion",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SameFaction_Tip": {
+      "v": 1,
+      "t": "Ersatz kann aus Designs dieser Fraktion gewählt werden",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AllFactions": {
+      "v": 1,
+      "t": "Alle Fraktionen",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AllFactions_Tip": {
+      "v": 1,
+      "t": "Ersatz kann aus Designs aller Fraktionen gewählt werden",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated2": {
+      "v": 1,
+      "t": "Vom Benutzer erstellt",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated2_Tip": {
+      "v": 1,
+      "t": "Ersatz kann aus vom Benutzer erstellten Designs gewählt werden",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialInstructions": {
+      "v": 1,
+      "t": "Keine besonderen Anweisungen",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialInstructions_Tip": {
+      "v": 1,
+      "t": "Keine besonderen Anweisungen für diese Streitkraft beim Spawnen",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoRawResources": {
+      "v": 1,
+      "t": "Ohne Ressourcen spawnen",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoRawResources_Tip": {
+      "v": 1,
+      "t": "Leert beim Spawnen alle Ressourcenspeicher",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAiModeOverride": {
+      "v": 1,
+      "t": "Keine Überschreibung des KI-Modus beim Spawnen",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAiModeOverride_Tip": {
+      "v": 1,
+      "t": "Lass der Natur ihren Lauf, das Design landet wahrscheinlich im Kampfmodus.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetMoveMode": {
+      "v": 1,
+      "t": "In den Flottenbewegungsmodus zwingen.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetMoveMode_Tip": {
+      "v": 1,
+      "t": "In den Flottenbewegungsmodus zwingen, damit Designs im Spiel im Editor Wegpunkte erhalten können, denen sie beim Spawnen folgen. Nützlich für Missionen.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Design": {
+      "v": 1,
+      "t": "Design",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Design_Tip": {
+      "v": 1,
+      "t": "Wähle ein Design, das wir bauen können",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Corporation": {
+      "v": 1,
+      "t": "Konzern",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Corporation_Tip": {
+      "v": 1,
+      "t": "Wähle einen Konzern, den wir bauen können",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None": {
+      "v": 1,
+      "t": "Keine (nur für MP-Karten nützlich)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None_Tip": {
+      "v": 1,
+      "t": "Bei Mehrspielerkarten kann es nützlich sein, die standardmäßig gespawnten Fahrzeuge zu entfernen",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialFleet": {
+      "v": 1,
+      "t": "Keine Spezialflotte",
+      "s": 0,
+      "d": ""
+    },
+    "GenericFleet": {
+      "v": 1,
+      "t": "Eine generische (nicht spezielle) Flotte kann nach Belieben angepasst werden",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ReferenceFrameAdjustment": {
+      "v": 1,
+      "t": "Anpassung des Bezugssystems",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MoveAllFleetsAndZones": {
+      "v": 1,
+      "t": "Alle Flotten & Ressourcenzonen verschieben",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MoveAllFleetsAndZones_Tip": {
+      "v": 1,
+      "t": "Verschiebt alle Flotten und Ressourcenzonen an eine neue Position. Linksklick zum Verschieben, Rechtsklick gedrückt halten, um auch die Drehung anzupassen.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelMove": {
+      "v": 1,
+      "t": "Verschieben abbrechen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelMove_Tip": {
+      "v": 1,
+      "t": "Klicken zum Abbrechen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetReferenceFrame": {
+      "v": 1,
+      "t": "Bezugssystem festlegen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetReferenceFrame_Tip": {
+      "v": 1,
+      "t": "Klicke, um das Festlegen des Bezugssystems zu ermöglichen (danach per Linksklick auf die Karte). Mit einem Bezugssystem lassen sich alle Flotten und Streitkräfte eines Szenarios leicht verschieben, und die Instanz wird auf einigen Tabs des Karteneditors angezeigt, damit Änderungen an Höhenkarten keine Missionen kaputt machen. ",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveReferenceFrame": {
+      "v": 1,
+      "t": "Bezugssystem entfernen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveReferenceFrame_Tip": {
+      "v": 2,
+      "t": "Das Bezugssystem zu entfernen kann sinnvoll sein, wenn deine Kampagne große Teile der Spielwelt abdeckt",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelSetReferenceFrame": {
+      "v": 1,
+      "t": "Festlegen des Bezugssystems abbrechen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelSetReferenceFrame_Tip": {
+      "v": 1,
+      "t": "Klicke, um das Festlegen des Bezugssystems zu beenden.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Wsf&": {
+      "v": 1,
+      "t": "WSF&F",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Wsf&_Tip": {
+      "v": 1,
+      "t": "Erfahre, wie man Flotten und Streitkräfte platziert.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_CurrentlyControlling": {
+      "v": 1,
+      "t": "Derzeit gesteuert...",
+      "s": 0,
+      "d": ""
+    },
+    "String_Order": {
+      "v": 1,
+      "t": "Rechtsklick, um den Bewegungsbefehl der Flotte zu verschieben",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fleet": {
+      "v": 1,
+      "t": "Rechtsklick, um die Flotte zu verschieben",
+      "s": 0,
+      "d": ""
+    },
+    "String_Force": {
+      "v": 1,
+      "t": "Rechtsklick, um die Streitkraft zu verschieben",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForceCannotBecauseSpecial": {
+      "v": 1,
+      "t": "Streitkräfte in einer Spezialflotte können nicht verschoben werden",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForceMoveFleetBecauseFlagship": {
+      "v": 1,
+      "t": "Rechtsklick, um das Flaggschiff zu verschieben, wodurch auch die Flotte verschoben wird",
+      "s": 0,
+      "d": ""
+    },
+    "String_FleetConstraint": {
+      "v": 1,
+      "t": "Rechtsklick und ziehen, um Platzierungsbeschränkungen der Flotte festzulegen",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Errors": {
+      "v": 1,
+      "t": "Fehler",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ForceEditor": {
+      "v": 1,
+      "t": "Streitkrafteditor",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TypeOfConstructable_Tip": {
+      "v": 1,
+      "t": "Die Art des Konstrukts",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Tag": {
+      "v": 1,
+      "t": "Tag",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Tag_Tip": {
+      "v": 1,
+      "t": "In Storymissionen erhalten Streitkräfte in späteren Missionen mit demselben Tag automatisch dieselben Spielerdesigns. Wenn du also eine Mission mit Bauplan A gewinnst und die nächste Mission ein Fahrzeug mit demselben Tag hat, wird automatisch versucht, Bauplan A dieser Mission zuzuweisen",
+      "s": 0,
+      "d": ""
+    },
+    "Display_UniqueId": {
+      "v": 1,
+      "t": "Eindeutige ID",
+      "s": 0,
+      "d": ""
+    },
+    "Display_UniqueId_Tip": {
+      "v": 1,
+      "t": "Die eindeutige ID sollte nie für zwei Streitkräfte gleich sein, und du solltest sie zu keinem Zeitpunkt ändern",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveFlagship": {
+      "v": 1,
+      "t": "Flaggschiff entfernen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveFlagship_Tip": {
+      "v": 1,
+      "t": "Diese Streitkraft ohne Flaggschiff lassen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MakeFlagship": {
+      "v": 1,
+      "t": "Zum Flaggschiff machen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MakeFlagship_Tip": {
+      "v": 1,
+      "t": "Diese Streitkraft zum Flaggschiff machen",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumFractionalRpCost": {
+      "v": 1,
+      "t": "Minimale anteilige RP-Kosten",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumFractionalRpCost_Tip": {
+      "v": 1,
+      "t": "Die minimalen RP-Kosten, die diese Streitkraft haben kann. Wird in Mehrspielerpartien genutzt, um ungefähr gleiche Ausgaben über eine Flotte sicherzustellen. Auf 0 setzen, um diesen Wert zu ignorieren.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisForce": {
+      "v": 1,
+      "t": "Diese Streitkraft löschen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisForce_Tip": {
+      "v": 2,
+      "t": "Entfernt diese Streitkraft endgültig aus der Flotte. Das ist nur möglich, wenn die Flotte nicht speziell ist oder eine unbestimmte Anzahl an Streitkräften hat",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete": {
+      "v": 1,
+      "t": "{0} löschen?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete_Desc": {
+      "v": 1,
+      "t": "Bist du sicher, dass du {0} löschen willst?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisForce": {
+      "v": 1,
+      "t": "Auf diese Streitkraft fokussieren",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisForce_Tip": {
+      "v": 1,
+      "t": "Bewegt die Kamera zu dieser Streitkraft",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenDesignInfo": {
+      "v": 1,
+      "t": "Designinfo dieser Streitkraft öffnen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenDesignInfo_Tip": {
+      "v": 1,
+      "t": "Wechselt zurück zum Reiter Fraktionen und öffnet dieses Design",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnThisForce": {
+      "v": 1,
+      "t": "Diese Streitkraft spawnen [30s]",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnThisForce_Tip": {
+      "v": 1,
+      "t": "Spawnt die Streitkraft für 30 Sekunden, um zu sehen, wie ihre Platzierung aussieht.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FactionSelection": {
+      "v": 1,
+      "t": "Fraktionsauswahl",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Fleet": {
+      "v": 1,
+      "t": "<color=cyan>[{0}]</color>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FleetSelection": {
+      "v": 1,
+      "t": "Flottenauswahl",
+      "s": 0,
+      "d": ""
+    },
+    "Object_InPlay": {
+      "v": 1,
+      "t": "{0} + {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewFleet": {
+      "v": 1,
+      "t": "Neue Flotte hinzufügen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewFleet_Tip": {
+      "v": 1,
+      "t": "Eine neue Flotte für {0} hinzufügen",
+      "s": 0,
+      "d": ""
+    },
+    "String_NewFleet": {
+      "v": 1,
+      "t": "Neue Flotte",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FleetEditor": {
+      "v": 1,
+      "t": "Flotteneditor",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpecialFleet_Tip": {
+      "v": 1,
+      "t": "Die Registrierung als Spezialflotte legt fest, welche Streitkräfte in der Flotte sind. Hat die Spezialflotte keine festgelegte Anzahl an Streitkräften, kannst du der Flotte Streitkräfte hinzufügen. Registrierst du sie nicht als Spezialflotte, kannst du beliebige Kombinationen von Streitkräften für die Flotte wählen.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Forces_Tip": {
+      "v": 1,
+      "t": "Unten findest du die Liste der Streitkräfte in der Flotte und Schaltflächen zum Hinzufügen neuer Streitkräfte (falls möglich). Wähle eine Streitkraft, um den Streitkrafteditor zu öffnen und ihre Position zu steuern (Rechtsklick auf die Karte)",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Flagship": {
+      "v": 1,
+      "t": "<color=cyan>[F]</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoValidDesign": {
+      "v": 1,
+      "t": "Kein gültiges Design",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForce": {
+      "v": 1,
+      "t": "Streitkraft hinzufügen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForce_Tip": {
+      "v": 1,
+      "t": "Fügt der Flotte eine Streitkraft hinzu. Das ist nur bei \"generischen\" Flotten möglich",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForceToSpecialFleet": {
+      "v": 1,
+      "t": "Streitkraft zur Spezialflotte hinzufügen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForceToSpecialFleet_Tip": {
+      "v": 1,
+      "t": "Fügt der Flotte eine Streitkraft hinzu. Das ist nur möglich, wenn die Spezialflotte nicht auf \"Anzahl der Streitkräfte aus der Liste verwenden\" gestellt ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpecialFleetNotFound_Desc": {
+      "v": 1,
+      "t": "Flotte ({0}) hatte eine Verknüpfung zu einer Spezialflotte, die aber auf keine gültige Spezialflotte zeigte. Die Verknüpfung wurde entfernt.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MovementOrders_Tip": {
+      "v": 1,
+      "t": "Füge der Flotte Bewegungsbefehle hinzu.",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Order_Tip": {
+      "v": 1,
+      "t": "Wähle diesen Befehl, um ihn ändern zu können",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder": {
+      "v": 1,
+      "t": "Neuen Befehl hinzufügen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder_Tip": {
+      "v": 1,
+      "t": "Fügt einen Befehl für diese Flotte hinzu. Du kannst Ort und Ziel des Befehls festlegen",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpawnTime": {
+      "v": 1,
+      "t": "Spawnzeit",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpawnTime_Tip": {
+      "v": 1,
+      "t": "Die Spawnzeit legt fest, wann diese Flotte die Welt betritt. Nützlich für Storymissionen oder Kampagnen. Einer Streitkraft, die nicht zum Zeitpunkt 0 spawnt, kannst du keinen Spawnpunkt zuweisen.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FactionHq": {
+      "v": 1,
+      "t": "Fraktions-HQ?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawningConstraint": {
+      "v": 1,
+      "t": "Spawnbeschränkung erstellen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawningConstraint_Tip": {
+      "v": 1,
+      "t": "Spawnbeschränkungen werden in Mehrspielerpartien genutzt, damit die Spieler die Startpositionen ihrer Flotten vor Beginn der Schlacht ändern können.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisFleet": {
+      "v": 1,
+      "t": "Auf diese Flotte fokussieren",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisFleet_Tip": {
+      "v": 1,
+      "t": "Bewegt die Kamera zu dieser Flotte",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisFleet": {
+      "v": 1,
+      "t": "Diese Flotte löschen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisFleet_Tip": {
+      "v": 2,
+      "t": "Diese Flotte endgültig löschen",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete2": {
+      "v": 1,
+      "t": "{0} löschen?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete2_Desc": {
+      "v": 1,
+      "t": "Bist du sicher, dass du {0} löschen willst?",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FortressEditor": {
+      "v": 1,
+      "t": "Festungseditor",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IsPrimaryHq": {
+      "v": 1,
+      "t": "Haupt-HQ?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IsPrimaryHq_Desc": {
+      "v": 1,
+      "t": "Wähle ein Haupt-HQ pro Team - das hilft der strategischen KI, sich zurechtzufinden.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewCategoryOfThing": {
+      "v": 1,
+      "t": "Neue Kategorie für Bauobjekte hinzufügen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewCategoryOfThing_Tip": {
+      "v": 2,
+      "t": "Ohne Kategorie baut die Festung alles Mögliche (Spezialflotten, generische Flotten). Wenn du eine Kategorie festlegst, baut sie nur noch Objekte aus dieser Kategorie.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_BuildEditor": {
+      "v": 1,
+      "t": "Bauobjekt-Editor",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisThing": {
+      "v": 1,
+      "t": "Dieses Bauobjekt löschen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisThing_Tip": {
+      "v": 2,
+      "t": "Löscht diese Bauobjekt-Kategorie dauerhaft.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_OrderEditor": {
+      "v": 1,
+      "t": "Befehlseditor",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisOrder": {
+      "v": 1,
+      "t": "Diesen Befehl löschen",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisOrder_Tip": {
+      "v": 2,
+      "t": "Löscht diesen Befehl dauerhaft.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SpawnConstraintEditor": {
+      "v": 1,
+      "t": "Spawnbeschränkungs-Editor",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumAltitude": {
+      "v": 1,
+      "t": "Minimale Höhe",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumAltitude_Tip": {
+      "v": 1,
+      "t": "Legt die minimale Höhe fest, auf der diese Flotte gespawnt werden kann.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaximumAltitude": {
+      "v": 1,
+      "t": "Maximale Höhe",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaximumAltitude_Tip": {
+      "v": 1,
+      "t": "Legt die maximale Höhe fest, auf der diese Flotte gespawnt werden kann.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RectangleRotation": {
+      "v": 1,
+      "t": "Rechteckdrehung",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RectangleRotation_Tip": {
+      "v": 1,
+      "t": "Legt die Drehung des Rechtecks fest (-180 bis 180).",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy_Tip": {
+      "v": 1,
+      "t": "Kopiert diese Beschränkung, damit du sie anderswo einfügen kannst.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste_Tip": {
+      "v": 1,
+      "t": "Fügt die zuvor kopierte Beschränkung über dieser ein.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SpecialFleet": {
+      "v": 1,
+      "t": "Spezialflotte?",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Forces": {
+      "v": 1,
+      "t": "Streitkräfte",
+      "s": 0,
+      "d": ""
+    },
+    "Header_MovementOrders": {
+      "v": 1,
+      "t": "Bewegungsbefehle",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Order": {
+      "v": 1,
+      "t": "Befehl: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoLimitations": {
+      "v": 1,
+      "t": "Keine Einschränkungen",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoLimitations_Tip": {
+      "v": 1,
+      "t": "Keine Einschränkungen, wenn sie vom Spieler gesteuert wird",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAccess": {
+      "v": 1,
+      "t": "Kein Zugriff auf ihr Material ",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAccess_Tip": {
+      "v": 1,
+      "t": "Du kannst kein Material mit ihr tauschen und sie nicht verschrotten",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Origin": {
+      "v": 1,
+      "t": "{0}m vom Ursprung",
+      "s": 0,
+      "d": ""
+    },
+    "ProtectFromDestruct": {
+      "v": 1,
+      "t": "Vor automatischer Zerstörung schützen",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition": {
+      "v": 1,
+      "t": "Position halten?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition_Tip": {
+      "v": 1,
+      "t": "Die KI der Fraktion hält diese Flotte dort, wo sie platziert ist. Sie baut dort ab und verteidigt dort und wird nie woandershin geschickt. Aus: Die KI setzt sie überall ein, wo sie gebraucht wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder_Tip2": {
+      "v": 1,
+      "t": "Fügt am Ende der Route der Flotte einen Bewegungsbefehl hinzu. Rechtsklick auf die Karte, um festzulegen, wohin er führt.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MovementOrders_Tip2": {
+      "v": 1,
+      "t": "Die Flotte folgt diesen Befehlen der Reihe nach, sobald sie eintrifft. Eine KI-Fraktion lässt sie in Ruhe, bis sie alle ausgeführt hat.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderHoldsAtEnd": {
+      "v": 1,
+      "t": "Diese Flotte hält die Position bei ihrem letzten Befehl.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderHowTo": {
+      "v": 1,
+      "t": "Rechtsklick auf die Karte, um festzulegen, wohin dieser Befehl die Flotte schickt.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderPatrols": {
+      "v": 1,
+      "t": "Diese Flotte patrouilliert entlang ihrer Befehle.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition_Tip2": {
+      "v": 1,
+      "t": "Die KI der Fraktion hält diese Flotte dort, wo sie platziert ist, oder am Ende ihrer Bewegungsbefehle. Sie baut dort ab und verteidigt dort und wird nie woandershin geschickt. Aus: Die KI setzt sie überall ein, wo sie gebraucht wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Patrol": {
+      "v": 1,
+      "t": "Patrouillieren?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Patrol_Tip": {
+      "v": 1,
+      "t": "Die KI der Fraktion schickt diese Flotte immer wieder entlang ihrer Bewegungsbefehle und zurück zu ihrem Platz. Sie verlässt die Route nur, um aufzutanken oder einen Ort in der Nähe zu verteidigen.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

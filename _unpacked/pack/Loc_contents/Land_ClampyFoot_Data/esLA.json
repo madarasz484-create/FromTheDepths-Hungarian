@@ -1,0 +1,113 @@
+{
+  "Items": {
+    "Attribute_ClampHeight": {
+      "v": 1,
+      "t": "Altura de anclaje",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClampHeight_tip": {
+      "v": 2,
+      "t": "La altura a la que el pie se anclará automáticamente (si está bajando) y la altura a la que el pie se verá obligado a soltar su anclaje",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanClamp": {
+      "v": 1,
+      "t": "Estado de anclaje",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanClamp_tip": {
+      "v": 1,
+      "t": "Si el anclaje está activado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestLean": {
+      "v": 1,
+      "t": "Inclinación máxima {0} grados/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestLean_tip": {
+      "v": 2,
+      "t": "La velocidad máxima a la que los controles de cabeceo y alabeo pueden inclinar el vehículo. Por defecto es más lenta que el giro, para que no vuelque. Cero significa sin límite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestTurn": {
+      "v": 1,
+      "t": "Giro máximo {0} grados/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GaitChannel": {
+      "v": 1,
+      "t": "Nombre del canal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GaitChannel_tip": {
+      "v": 1,
+      "t": "El nombre del ciclo de marcha con el que sincronizarse. Debe coincidir con el nombre del canal de un bloque generador de marcha.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Agarre {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Nombre de pata",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWindow": {
+      "v": 1,
+      "t": "Apoyado de {0} a {1} del ciclo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseGait": {
+      "v": 1,
+      "t": "Sincronizar con un canal de marcha",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseGait_tip": {
+      "v": 1,
+      "t": "Solo se ancla durante la parte del ciclo de marcha de este pie. Sin ello, el pie se ancla siempre que esté lo bastante bajo y bajando.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestTurn_tip": {
+      "v": 2,
+      "t": "La velocidad máxima a la que los controles pueden girar el vehículo. Mantener presionada la tecla de giro gira a esta velocidad, y al soltarla el giro se detiene en lugar de seguir por inercia. Cero significa sin límite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "Con cuánta fuerza puede empujar este pie contra el suelo antes de resbalar, por cada newton de peso que soporta. Con todos los pies apoyados, el vehículo puede acelerar a unas tantas g. Uno es un buen agarre sobre tierra. Cero hace un patín que soporta peso pero no puede empujar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "En qué pata está este pie. Debe coincidir exactamente con el nombre de pata de la cadera que tiene encima. Determina cuándo se apoya el pie y permite que las articulaciones superiores bajen hasta que el pie encuentre el suelo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWindow_tip": {
+      "v": 1,
+      "t": "La parte del ciclo de marcha en la que este pie está en el suelo. Ajústala para que coincida con la fase de apoyo de la articulación que mueve esta pata. El intervalo puede pasar del final del ciclo y continuar desde el principio.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

@@ -1,0 +1,89 @@
+{
+  "Items": {
+    "Attribute_Threshold": {
+      "v": 1,
+      "t": "Tröskelvärde",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Threshold_tip": {
+      "v": 2,
+      "t": "Tröskelvärde för brytarsignalen innan brytaren sluts och den primära ingången skickas till utgången",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OpenValue": {
+      "v": 1,
+      "t": "Värde (öppen)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OpenValue_tip": {
+      "v": 1,
+      "t": "Värdet som skickas till utgången när brytaren är öppen (brytarvärdet når inte över tröskelvärdet).",
+      "s": 0,
+      "d": ""
+    },
+    "Return_SwitchIsClosed": {
+      "v": 1,
+      "t": "Signalen som skickas till utgången när brytaren är ’sluten’",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ThresholdOfInOrder": {
+      "v": 1,
+      "t": "Brytarsignalen. Den måste överstiga ’tröskelvärdet’ {0} för att ’sluta’ brytaren och skicka den andra signalen till utgången",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Input": {
+      "v": 1,
+      "t": "Ingången",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DefaultOpenValue": {
+      "v": 1,
+      "t": "Standardvärdet när brytaren är öppen",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DefaultValueOfIsPassed": {
+      "v": 1,
+      "t": "Den första ingångssignalen kommer ut här när brytaren är ’sluten’. När den är ’öppen’ skickas standardvärdet {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Brytare - skickar den primära ingången till alla utgångar endast när ’brytaringången’ har en signal över {0}. Annars skickas det konstanta värdet {1} till alla utgångar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Switch": {
+      "v": 1,
+      "t": "Brytare",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Switch_tip": {
+      "v": 2,
+      "t": "Skickar den primära ingången till alla utgångar endast när ’brytaringången’ har en signal över ett tröskelvärde. Annars skickas ett konstant värde som du väljer till alla utgångar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LogicGate": {
+      "v": 1,
+      "t": "Logisk grind",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LogicGate_tip": {
+      "v": 1,
+      "t": "En logisk grind för flera ändamål med ett valfritt antal ingångar.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

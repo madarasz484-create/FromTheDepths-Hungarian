@@ -1,0 +1,89 @@
+{
+  "Items": {
+    "Return_Input": {
+      "v": 1,
+      "t": "Die Eingabe",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Threshold": {
+      "v": 1,
+      "t": "Schwellenwert",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Threshold_tip": {
+      "v": 2,
+      "t": "Schwellenwert für das Schaltsignal, ab dem der Schalter geschlossen und die primäre Eingabe an den Ausgang weitergegeben wird",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OpenValue": {
+      "v": 1,
+      "t": "Wert (offen)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OpenValue_tip": {
+      "v": 1,
+      "t": "Wert, der an den Ausgang weitergegeben wird, wenn der Schalter offen ist (das Schaltsignal überschreitet den Schwellenwert nicht).",
+      "s": 0,
+      "d": ""
+    },
+    "Return_SwitchIsClosed": {
+      "v": 1,
+      "t": "Das Signal, das an den Ausgang weitergegeben wird, wenn der Schalter 'geschlossen' ist",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ThresholdOfInOrder": {
+      "v": 1,
+      "t": "Das Schaltsignal. Es muss den 'Schwellenwert' von {0} überschreiten, um den Schalter zu 'schließen' und das andere Signal an den Ausgang weiterzugeben",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DefaultOpenValue": {
+      "v": 1,
+      "t": "Der Standardwert bei offenem Schalter",
+      "s": 0,
+      "d": ""
+    },
+    "Return_DefaultValueOfIsPassed": {
+      "v": 1,
+      "t": "Das erste Eingangssignal tritt hier aus, wenn der Schalter 'geschlossen' ist. Ist er 'offen', wird ein Standardwert von {0} weitergegeben",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Schalter - gibt die primäre Eingabe nur dann an alle Ausgänge weiter, wenn der 'Schalteingang' ein Signal über {0} hat. Andernfalls wird ein konstanter Wert von {1} an alle Ausgänge weitergegeben.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Switch": {
+      "v": 1,
+      "t": "Schalter",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Switch_tip": {
+      "v": 2,
+      "t": "Gibt die primäre Eingabe nur dann an alle Ausgänge weiter, wenn der 'Schalteingang' ein Signal über einem Schwellenwert hat. Andernfalls wird ein konstanter Wert deiner Wahl an alle Ausgänge weitergegeben",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LogicGate": {
+      "v": 1,
+      "t": "Logikgatter",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LogicGate_tip": {
+      "v": 1,
+      "t": "Ein Mehrzweck-Logikgatter mit variabler Anzahl an Eingängen.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

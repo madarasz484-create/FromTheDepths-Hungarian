@@ -1,0 +1,119 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Legs, walk cycles and the joints that make them",
+      "s": 300,
+      "d": "Walkers"
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Walkers",
+      "s": 300,
+      "d": "Walkers"
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systems",
+      "s": 300,
+      "d": "Walkers"
+    },
+    "9f1c0a52-4d3b-4e17-8a26-1b7c05d9e340_header": {
+      "v": 1,
+      "t": "What a walker is made of",
+      "s": 300,
+      "d": "Info 0 (header)"
+    },
+    "9f1c0a52-4d3b-4e17-8a26-1b7c05d9e340_paragraph": {
+      "v": 2,
+      "t": "A walker is a <<Gait Driver>> and some legs. The driver runs a clock on a named channel, and every joint and foot on that channel follows it at its own phase. Two legs half a cycle apart make a walk. No breadboard is needed.\n\nA leg is a joint for the hip, usually a second for the knee, often a third for the ankle, and a <<Clampy Foot>> at the bottom to grip the ground. Only the hip and the knee are needed to walk. Which joint to use for the hip depends on how the leg hangs: see the next section.\n\n<<Nothing needs wiring to drive it.>> Hold forward to walk, back to walk backwards, and let go to stop. The AI can drive it the same way. While you are building, tick <<always run>> on the driver to watch the cycle without driving.",
+      "s": 300,
+      "d": "Info 0 (para)"
+    },
+    "2b8e6d14-77af-42c0-9c58-3ea1d0b95f76_header": {
+      "v": 1,
+      "t": "Which way round do the joints go?",
+      "s": 300,
+      "d": "Info 1 (header)"
+    },
+    "2b8e6d14-77af-42c0-9c58-3ea1d0b95f76_paragraph": {
+      "v": 2,
+      "t": "There are two ways to hang a leg off a joint. The game works out which one you built, and build mode warns you if it is somewhere between the two.\n\n<<Hanging beside the axis.>> Bolt the joint on sideways, so its axis points out of the side of the vehicle and the leg hangs down beside it like a door on its hinge. Turning the joint is the step, so a plain <<Spin Block>> will do. The axis must lie across the walker: point it fore and aft and the leg swings out sideways and the walker paddles.\n\n<<Hanging off the end of the axis.>> Turn the joint over so its stalk points down and build the leg down it. Turning the joint now only rolls the leg about its length, so the step needs a second axis: use a <<Ball Joint>>. The stalk must point downwards, because the stand height is measured along it. The joint must face along the vehicle, because that is the plane the leg swings in. Roll it a quarter turn and the leg swings out sideways.\n\nFacing forwards or backwards makes no difference, and a hip has no reverse switch. A joint slightly out of square can be corrected with the leg roll slider on the Gait tab.\n\nA <<knee>> is simpler. If the leg folds the wrong way, turn <<reverse>> on. If the joint sits at an angle when the leg is straight, dial that out with <<centre>>.",
+      "s": 300,
+      "d": "Info 1 (para)"
+    },
+    "60d4a7fb-1e95-4f38-b0c7-8d2569ae31c4_header": {
+      "v": 1,
+      "t": "Which block for the hip?",
+      "s": 300,
+      "d": "Info 2 (header)"
+    },
+    "60d4a7fb-1e95-4f38-b0c7-8d2569ae31c4_paragraph": {
+      "v": 2,
+      "t": "It depends only on how the leg hangs.\n\nA leg hanging beside the joint is swung by the joint's turn, so a <<Spin Block>> makes a good hip.\n\nA leg hanging on the end of the axis needs a <<Ball Joint>>. One axis swings the leg and the other holds its roll still, because the knee, ankle and foot all turn with that roll. The swivel stays where you set it and does not move with the cycle. Setting either axis of a ball joint up as a hip sets up the other one too.\n\nAn <<ankle>> follows the same split. Hanging beside its axis, it keeps the foot flat by undoing the turn of the joints above it. On the end of an axis it is a <<Ball Joint>> aimed at the ground, and it can also lie the foot flat on a slope.",
+      "s": 300,
+      "d": "Info 2 (para)"
+    },
+    "a37f2c08-5b61-4d92-8e70-c419af6d8b25_header": {
+      "v": 1,
+      "t": "Setting a leg up",
+      "s": 300,
+      "d": "Info 3 (header)"
+    },
+    "a37f2c08-5b61-4d92-8e70-c419af6d8b25_paragraph": {
+      "v": 2,
+      "t": "On the hip, open <<Gait>> and choose <<where the foot has to be>>, then <<hip>>. Give the leg a name. Type in the length of the thigh and the shin, how high the walker should stand, how long a stride you want and how high to lift the foot.\n\nOn the knee, choose <<where the foot has to be>> and <<knee>>, and give it the same leg name. It needs nothing else: the hip works out how far it bends.\n\nOn the ankle, choose <<keep the foot level>>. Mount it facing down out of the bottom of the shin with the foot below it, the same way round as the other joints on the leg. It cancels the tilt from the joints above so the foot stays flat. This takes both of the joint's axes, so setting either one sets up the other.\n\nOn a steep side slope the foot goes flat but ends up pointing across the walker. Fore and aft it is exact.\n\nOn the foot, turn <<time with a gait channel>> on, give it the same channel and <<leg name>> as the hip, and set its planted window to match the hip's stance fraction. Without the leg name every foot clamps and lifts at the same moment and the walker cannot step.",
+      "s": 300,
+      "d": "Info 3 (para)"
+    },
+    "7c4e1a90-63bd-4f52-9de8-2a0f5c81b743_header": {
+      "v": 1,
+      "t": "Turning",
+      "s": 300,
+      "d": "Info 4 (header)"
+    },
+    "7c4e1a90-63bd-4f52-9de8-2a0f5c81b743_paragraph": {
+      "v": 2,
+      "t": "A walker steers with its legs. When it turns, the legs on the inside of the turn shorten their stride while the outside legs keep theirs.\n\n<<Steer with the legs>> on the driver sets how much. At a half the inside legs mark time and the walker turns about them. At one they walk backwards and it spins on the spot. At zero the legs stride evenly and it turns on its <<Clampy Feet>> alone.\n\nThe stride is only ever shortened, never lengthened. A leg on the centre line takes no part in a turn.",
+      "s": 300,
+      "d": "Info 4 (para)"
+    },
+    "c58b1e73-9042-4a6d-bf31-72e0d4a95c68_header": {
+      "v": 1,
+      "t": "Watch it before you fly it",
+      "s": 300,
+      "d": "Info 5 (header)"
+    },
+    "c58b1e73-9042-4a6d-bf31-72e0d4a95c68_paragraph": {
+      "v": 2,
+      "t": "While the <<Gait>> tab is open the leg is drawn in the world at true size.\n\nThe <<blue line>> is the stalk, the way the leg runs. The <<orange dashes>> show the way the foot steps forward. The <<loop>> is the path the foot will trace, and the <<magenta cross>> is where the foot is in the cycle now.\n\nTwo things turn <<red>>. A red loop means the leg is too short to reach that part, so the foot will fall short and scuff. Red dashes mean the joint is rolled and the leg would swing sideways. Fix both before building more legs the same way.",
+      "s": 300,
+      "d": "Info 5 (para)"
+    },
+    "e2917d4a-b358-4c06-9d71-05af8362ce19_header": {
+      "v": 1,
+      "t": "More than two legs",
+      "s": 300,
+      "d": "Info 6 (header)"
+    },
+    "e2917d4a-b358-4c06-9d71-05af8362ce19_paragraph": {
+      "v": 2,
+      "t": "Set the number of legs on the driver and pick a pattern, then number each leg on its hip. <<Alternating>> puts the odd legs half a cycle from the even ones: a two legged walk or a four legged trot. <<Wave>> spreads the legs evenly round the cycle, for six or eight legs.\n\nWith a pattern chosen, the phase comes from the leg number, so you don't type a phase into every joint.",
+      "s": 300,
+      "d": "Info 6 (para)"
+    },
+    "7d0a63c5-4e18-49bf-a2c9-1b6e57d0842f_header": {
+      "v": 1,
+      "t": "When it does not walk",
+      "s": 300,
+      "d": "Info 7 (header)"
+    },
+    "7d0a63c5-4e18-49bf-a2c9-1b6e57d0842f_paragraph": {
+      "v": 2,
+      "t": "If nothing moves at all, check the driver first. The cycle only runs when the walker is being driven, so with no throttle it stands still. Turn <<always run>> on while you are building. The driver's tab shows the cycle position and lists every axis following it, with its phase and whether it is planted or swinging. Two legs that should alternate will show the same phase if they are set up wrong.\n\nIf it moves wrongly, build mode warns about most mistakes: a leg with no name, a knee whose leg has no hip, two hips on the same leg, a hip on a block that cannot be one, a hip rolled so its leg swings sideways, a hip whose leg does not hang downwards, a stride longer than the leg can reach, a walker standing at full stretch.\n\nIf the legs move but the walker stays where it is, check the feet. They grip the ground while the leg sweeps back, and each foot needs the leg name of the hip above it to hand over from one leg to the next. A foot without one is flagged in build mode.\n\nIf it walks but staggers, check the <<levelling>> settings on the joints. They correct the cycle to keep the walker level and at its ride height.\n\n<<It walks, but it leans further and further over.>> A leg standing under the middle of the walker cannot hold its pitch. With the legs side by side, the walker can only hold its pitch by stepping its feet fore and aft. That is what <<level fore and aft>> on the hip does. The setup button sets it for you, and build mode warns if nothing holds the pitch. To stand still on a slope, spread the legs along the vehicle: the setup button prints how much pitch each leg can hold, planted and stepping.",
+      "s": 300,
+      "d": "Info 7 (para)"
+    }
+  },
+  "Language": 1
+}

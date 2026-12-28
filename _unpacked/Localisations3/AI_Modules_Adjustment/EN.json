@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "Attribute_AltitudeAboveLand": {
+      "v": 1,
+      "t": "Min. altitude above land {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_AltitudeAboveLand_tip": {
+      "v": 2,
+      "t": "Minimum limits how low we can go above land.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_AltitudeAboveWater": {
+      "v": 1,
+      "t": "Min. altitude above water {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_AltitudeAboveWater_tip": {
+      "v": 2,
+      "t": "Minimum limits how low we can go above water. Setting negative allows travel underwater.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_Max": {
+      "v": 1,
+      "t": "Max. altitude {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_Max_tip": {
+      "v": 1,
+      "t": "Maximum altitude above sea level",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_WaterDepthRequired": {
+      "v": 1,
+      "t": "{0}m water depth required",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_WaterDepthRequired_tip": {
+      "v": 1,
+      "t": "If you set this negative you'll be able to travel up onto the shore (-2 = shore of height 2m)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_LandHeightRequired": {
+      "v": 1,
+      "t": "{0}m land height required",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_LandHeightRequired_tip": {
+      "v": 1,
+      "t": "The height of land you need. If you set this to -2 you'll be able to pathfind through water 2 meters deep.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_AllowReverse": {
+      "v": 1,
+      "t": "Allow Reverse",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_AllowReverse_tip": {
+      "v": 1,
+      "t": "Uncheck this box if your vehicle cannot reverse.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_AllowUpwindPathfinding": {
+      "v": 1,
+      "t": "Allow upwind pathfinding",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_AllowUpwindPathfinding_tip": {
+      "v": 1,
+      "t": "Sail boats often cannot travel upwind. Uncheck this box if your vehicle relies heavily on sails.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_TurningCircle": {
+      "v": 1,
+      "t": "Turning circle {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_TurningCircle_tip": {
+      "v": 3,
+      "t": "The tightest circle this vehicle can really turn in. The pathfinder plans its routes around this.\n\nSetting it smaller won't make the vehicle turn any faster. It just gets routes with corners it can't make, and that usually shows up as an <<out of control>> warning. If a big ship keeps getting that warning, try raising this first. Ship movement and Land movement show the circle the vehicle has actually turned in.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_TerrainHeightPredictionTime": {
+      "v": 1,
+      "t": "Terrain height prediction time {0}s",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_TerrainHeightPredictionTime_tip": {
+      "v": 1,
+      "t": "The time used to estimate the terrain height in the future. For example, if you set this to 2 seconds, it will probe the terrain height under the vehicle 2 seconds in the future and use this to adjust the waypoint altitude to avoid hitting the terrain.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Return_AltitudeLimited": {
+      "v": 1,
+      "t": "Waypoints have their altitude <<limited to {0}m>>. Following this they are adjusted so that they are <<at least {1}m above land>> and finally adjusted so that they are <<{2}m {3} the wave level>>.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_Above": {
+      "v": 1,
+      "t": "above",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_Below": {
+      "v": 1,
+      "t": "below",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Return_WaypointsConverted": {
+      "v": 1,
+      "t": "<<Waypoints are converted to ocean/terrain height due to surface pathfinding>>. Waypoints then have their altitude <<limited to {0}m>>. Following this they are adjusted so that they are <<at least {1}m above land>> and finally adjusted so that they are <<{2}m {3} the wave level>>.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Return_TurningCircle": {
+      "v": 1,
+      "t": "Vehicle has a turning circle of {0} meters. It will use a pathfinding grid size of {1}m which equates to a step size on the full resolution grid of {2} elements.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Return_TankStayOnLand": {
+      "v": 1,
+      "t": "Tank will stay on land with a height above water greater than {0}m.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Return_TankStayOnLandAndShallowWater": {
+      "v": 1,
+      "t": "Tank can travel on land <<and in water no deeper than {0}m>>.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Return_StayOnWater": {
+      "v": 1,
+      "t": "Ship will stay on water with a depth greater than {0}m.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Return_ShipStayOnWaterAndShallowLand": {
+      "v": 1,
+      "t": "Ship will stay on water <<and land no deeper than {0}m>>.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_xzAdjustedSea": {
+      "v": 1,
+      "t": "Collision avoidance (bearing)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_seaSurfacePathfinding": {
+      "v": 1,
+      "t": "Sea surface pathfinding",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_colissionAdjusted": {
+      "v": 1,
+      "t": "Collision avoidance (vertical)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_altitudeChangedSea": {
+      "v": 1,
+      "t": "Alt. adjustment",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_xZAdjustedLand": {
+      "v": 1,
+      "t": "Collision avoidance (bearing)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_landSurfacePathfinding": {
+      "v": 1,
+      "t": "Land surface pathfinding",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_collisionAdjustedLand": {
+      "v": 1,
+      "t": "Collision avoidance (vertical)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_altitudeChangedLand": {
+      "v": 1,
+      "t": "Alt. adjustment",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_collisionAvoidanceXz": {
+      "v": 1,
+      "t": "Collision avoidance (bearing)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_WaypointBroughtwithin": {
+      "v": 1,
+      "t": "Waypoint brought to within {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_WaypointBroughtwithin2": {
+      "v": 1,
+      "t": "Waypoint brought to within {0}m",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_caVertical": {
+      "v": 1,
+      "t": "Collision avoidance (vertical)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "String_caAltAdj": {
+      "v": 1,
+      "t": "Alt. adjustment",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_VerticalCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Lookahead time alt. {0}s",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_VerticalCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Collisions expected within this time will trigger altitude-change avoidance routines",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_BearingCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Lookahead time bearing {0}s",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_BearingCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Collisions expected within this time will trigger bearing-change avoidance routines",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_FromMeanSeaLevel": {
+      "v": 1,
+      "t": "Measure from mean sea level",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Attribute_FromMeanSeaLevel_tip": {
+      "v": 2,
+      "t": "Min. altitude above water is measured from mean sea level instead of the waves under the vehicle, so waves don't make the hover controller jumpy when flying low and fast. Set the minimum high enough to clear the waves. On by default.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Return_AltitudeLimitedMeanSea": {
+      "v": 1,
+      "t": "Waypoints have their altitude <<limited to {0}m>>. Following this they are adjusted so that they are <<at least {1}m above land>> and finally adjusted so that they are <<{2}m {3} mean sea level>>.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    },
+    "Return_WaypointsConvertedMeanSea": {
+      "v": 1,
+      "t": "<<Waypoints are converted to ocean/terrain height due to surface pathfinding>>. Waypoints then have their altitude <<limited to {0}m>>. Following this they are adjusted so that they are <<at least {1}m above land>> and finally adjusted so that they are <<{2}m {3} mean sea level>>.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Modules\\Adjustment\\Adjustment.cs"
+    }
+  },
+  "Language": 1
+}

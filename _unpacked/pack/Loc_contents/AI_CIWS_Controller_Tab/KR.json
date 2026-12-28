@@ -1,0 +1,167 @@
+{
+  "Items": {
+    "Section_Controller": {
+      "v": 1,
+      "t": "제어기",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Controller_Tip": {
+      "v": 1,
+      "t": "CIWS 제어기를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_WeaponControllerSettings": {
+      "v": 1,
+      "t": "무장 제어기 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Header_TargetEvaluationSettings": {
+      "v": 1,
+      "t": "표적 평가 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Header_AimingSettings": {
+      "v": 1,
+      "t": "조준 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Visualization": {
+      "v": 1,
+      "t": "시각화",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ACircleIsDrawn": {
+      "v": 1,
+      "t": "감지된 각 발사체 주위에 원이 표시됩니다. 회색 원이 있는 발사체는 무시됩니다. 가중치가 가장 높은 발사체는 빨간색 원으로, 가장 낮은 발사체는 녹색 원으로 표시됩니다. 그 밖의 발사체는 상대 가중치를 나타내는 중간 색상으로 표시됩니다. 무장에서 현재 조준 중인 발사체(가중치가 가장 높은 발사체)까지 선이 표시됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetPersistent": {
+      "v": 1,
+      "t": "지속 표시로 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetPersistent_Tip": {
+      "v": 1,
+      "t": "UI를 닫은 뒤에도 이 제어기를 계속 시각화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ClearPersistent": {
+      "v": 1,
+      "t": "지속 표시 해제",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ClearPersistent_Tip": {
+      "v": 1,
+      "t": "이 제어기의 지속 시각화를 중지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy": {
+      "v": 1,
+      "t": "복사하기",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy_Tip": {
+      "v": 1,
+      "t": "모든 설정을 클립보드에 복사합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste": {
+      "v": 1,
+      "t": "붙여넣기",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste_Tip": {
+      "v": 1,
+      "t": "클립보드의 모든 설정을 이 제어기에 붙여넣습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OtherCiwsControllers": {
+      "v": 1,
+      "t": "유사한 무장을 가진 다른 CIWS 제어기에 적용",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OtherCiwsControllers_Tip": {
+      "v": 1,
+      "t": "유사성은 제어기가 조준하는 데 사용하는 무장의 유형, 화력 및 발사체 속도를 비교하여 결정됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoIdleAim": {
+      "v": 1,
+      "t": "대기 조준 없음",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoIdleAim_Tip": {
+      "v": 1,
+      "t": "사용 가능한 표적이 없으면 무장이 대기 방향으로 되돌아가게 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_IdleAimEnemy": {
+      "v": 1,
+      "t": "적 기체로 대기 조준",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_IdleAimEnemy_Tip": {
+      "v": 1,
+      "t": "사용 가능한 표적이 없으면 무장을 적 기체 쪽으로 조준합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_IdleAimCurrentWeaponDirection": {
+      "v": 1,
+      "t": "현재 무장 방향으로 대기 조준",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_IdleAimCurrentWeaponDirection_Tip": {
+      "v": 1,
+      "t": "적이 있지만 사용 가능한 표적이 없으면 무장 방향을 유지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LeftRight": {
+      "v": 1,
+      "t": "좌우 각 4셀",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LeftRight_Tip": {
+      "v": 1,
+      "t": "LWC가 2개 방향의 무장만 제어할 수 있지만 범위가 늘어납니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Standard": {
+      "v": 1,
+      "t": "모든 방향 각 2셀",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Standard_Tip": {
+      "v": 1,
+      "t": "LWC가 모든 방향의 무장을 제어할 수 있지만 범위가 좁습니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

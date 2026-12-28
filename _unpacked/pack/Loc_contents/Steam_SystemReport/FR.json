@@ -1,0 +1,113 @@
+{
+  "Items": {
+    "Check_AtCap": {
+      "v": 2,
+      "t": "{0} est à son plafond de puissance de boîte de vitesses de {1} (3 × l'énergie qu'il stocke). Plus de pièces d'arbre relèvent le plafond. Plus de pistons le maintiennent plein.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_AtCapAfterOthers": {
+      "v": 2,
+      "t": "{0} donne à sa boîte de vitesses ce qui reste une fois que ses transmissions, hélices, foreuses et générateurs ont pris {2} par seconde. Le plafond est de {1} (3 × l'énergie qu'il stocke). Plus de pièces d'arbre ou plus de pistons le relèvent.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_BeltSuspended": {
+      "v": 1,
+      "t": "{0} : {1} roues de courroie sont détachées de leur courroie, car les tr/min maximaux des arbres diffèrent. La courroie se remet en place d'elle-même quand ils correspondent de nouveau.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Belted": {
+      "v": 1,
+      "t": "{0} est relié par courroie à {1} : ils doivent garder les mêmes tr/min maximaux. Tant qu'une limite de tr/min de boîte de vitesses, un rapport de démultiplication ou un rapport de moteur les rend différents, la courroie est détachée.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Friction": {
+      "v": 2,
+      "t": "{0} perd {1} par seconde en frottements, {2} % de ce qui entre. Les frottements dépendent de la vitesse de l'arbre, et un arbre plein tourne à sa vitesse maximale même quand rien ne demande de puissance. Une limite de tr/min de boîte de vitesses plus basse réduit les frottements proportionnellement, mais l'énergie stockée et le plafond de puissance selon son carré.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Idle": {
+      "v": 2,
+      "t": "{0} : ses {1} chaudières sont inactives. La pression est au maximum et rien ne prend la vapeur.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_NoBoiler": {
+      "v": 1,
+      "t": "Aucune chaudière : rien ne produit de vapeur. Une chaudière a besoin d'un brûleur et d'une conduite vers les pistons ou les turbines.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_OneRequest": {
+      "v": 2,
+      "t": "{0} : ses {1} hélices partagent une seule vitesse. L'arbre suit la plus forte demande, actuellement {2} % venant de {3}. La direction différentielle nécessite un arbre par hélice.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_OpenFaces": {
+      "v": 1,
+      "t": "{0} a {1} faces de conduite ouvertes : il fuit {2} de vapeur par seconde, même quand rien ne fonctionne.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_PropOnGearbox": {
+      "v": 2,
+      "t": "{0} : ses {1} hélices sont sur un arbre de boîte de vitesses, elles tournent donc toujours en marche avant à pleine vitesse d'arbre et leur commande n'a aucun effet. Placez-les derrière une transmission pour en régler les gaz.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_TransmissionRate": {
+      "v": 2,
+      "t": "La transmission sur {0} transfère {1} des {2} par seconde dont elle est capable, donc ses hélices et foreuses ne peuvent pas accélérer plus vite. Une transmission plus grande transfère davantage.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Venting": {
+      "v": 1,
+      "t": "{0} évacue {1} % de la vapeur qui y entre. Des pistons de second étage sur les échappements en transformeraient une partie en travail.",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_Gearbox": {
+      "v": 1,
+      "t": "boîte de vitesses",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_Motor": {
+      "v": 1,
+      "t": "moteur",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_None": {
+      "v": 1,
+      "t": "aucun régulateur",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_Transmission": {
+      "v": 1,
+      "t": "transmission",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Network": {
+      "v": 1,
+      "t": "Réseau {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Shaft": {
+      "v": 1,
+      "t": "Arbre {0}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}

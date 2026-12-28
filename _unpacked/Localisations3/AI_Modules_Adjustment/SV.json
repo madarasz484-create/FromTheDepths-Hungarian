@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "Attribute_AltitudeAboveLand": {
+      "v": 1,
+      "t": "Min höjd över land {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveLand_tip": {
+      "v": 2,
+      "t": "Minimum begränsar hur lågt vi kan gå över land.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater": {
+      "v": 1,
+      "t": "Min höjd över vatten {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater_tip": {
+      "v": 2,
+      "t": "Minimum begränsar hur lågt vi kan gå över vatten. Ett negativt värde tillåter färd under vattnet.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max": {
+      "v": 1,
+      "t": "Max höjd {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max_tip": {
+      "v": 1,
+      "t": "Maximal höjd över havet",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired": {
+      "v": 1,
+      "t": "{0}m vattendjup krävs",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired_tip": {
+      "v": 1,
+      "t": "Om du sätter detta negativt kan du ta dig upp på stranden (-2 = strand med höjden 2m)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired": {
+      "v": 1,
+      "t": "{0}m landhöjd krävs",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired_tip": {
+      "v": 1,
+      "t": "Den landhöjd du behöver. Om du sätter detta till -2 kan vägsökningen gå genom 2 meter djupt vatten.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse": {
+      "v": 1,
+      "t": "Tillåt backning",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse_tip": {
+      "v": 1,
+      "t": "Avmarkera rutan om ditt fordon inte kan backa.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding": {
+      "v": 1,
+      "t": "Tillåt vägsökning mot vinden",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding_tip": {
+      "v": 1,
+      "t": "Segelbåtar kan ofta inte färdas mot vinden. Avmarkera rutan om ditt fordon är starkt beroende av segel.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle": {
+      "v": 1,
+      "t": "Svängradie {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle_tip": {
+      "v": 3,
+      "t": "Den snävaste cirkel fordonet verkligen kan svänga i. Vägsökningen planerar sina rutter efter detta.\n\nEtt mindre värde får inte fordonet att svänga snabbare. Det får bara rutter med kurvor det inte klarar, och det syns oftast som en varning om <<utom kontroll>>. Om ett stort fartyg ofta får den varningen, prova att höja detta först. Fartygsrörelse och Markrörelse visar den cirkel fordonet faktiskt har svängt i.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime": {
+      "v": 1,
+      "t": "Förutsägelsetid för terränghöjd {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime_tip": {
+      "v": 1,
+      "t": "Tiden som används för att uppskatta terränghöjden framåt i tiden. Om du till exempel sätter detta till 2 sekunder känner den av terränghöjden under fordonet 2 sekunder framåt och använder den för att justera vägpunktens höjd så att terrängen undviks.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimited": {
+      "v": 1,
+      "t": "Vägpunkterna får sin höjd <<begränsad till {0}m>>. Därefter justeras de så att de ligger <<minst {1}m över land>> och slutligen så att de ligger <<{2}m {3} vågnivån>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Above": {
+      "v": 1,
+      "t": "över",
+      "s": 0,
+      "d": ""
+    },
+    "String_Below": {
+      "v": 1,
+      "t": "under",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConverted": {
+      "v": 1,
+      "t": "<<Vägpunkterna omvandlas till havs-/terränghöjd på grund av ytvägsökning>>. Därefter får vägpunkterna sin höjd <<begränsad till {0}m>>. Sedan justeras de så att de ligger <<minst {1}m över land>> och slutligen så att de ligger <<{2}m {3} vågnivån>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TurningCircle": {
+      "v": 1,
+      "t": "Fordonet har en svängradie på {0} meter. Det använder en rutnätsstorlek för vägsökning på {1}m, vilket motsvarar en stegstorlek på {2} element i rutnätet med full upplösning.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLand": {
+      "v": 1,
+      "t": "Stridsvagnen håller sig på land med en höjd över vattnet större än {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLandAndShallowWater": {
+      "v": 1,
+      "t": "Stridsvagnen kan färdas på land <<och i vatten som inte är djupare än {0}m>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_StayOnWater": {
+      "v": 1,
+      "t": "Fartyget håller sig på vatten med ett djup större än {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ShipStayOnWaterAndShallowLand": {
+      "v": 1,
+      "t": "Fartyget håller sig på vatten <<och land som inte är djupare än {0}m>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_xzAdjustedSea": {
+      "v": 1,
+      "t": "Kollisionsundvikning (bäring)",
+      "s": 0,
+      "d": ""
+    },
+    "String_seaSurfacePathfinding": {
+      "v": 1,
+      "t": "Vägsökning på havsytan",
+      "s": 0,
+      "d": ""
+    },
+    "String_colissionAdjusted": {
+      "v": 1,
+      "t": "Kollisionsundvikning (vertikal)",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedSea": {
+      "v": 1,
+      "t": "Höjdjustering",
+      "s": 0,
+      "d": ""
+    },
+    "String_xZAdjustedLand": {
+      "v": 1,
+      "t": "Kollisionsundvikning (bäring)",
+      "s": 0,
+      "d": ""
+    },
+    "String_landSurfacePathfinding": {
+      "v": 1,
+      "t": "Vägsökning på markytan",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAdjustedLand": {
+      "v": 1,
+      "t": "Kollisionsundvikning (vertikal)",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedLand": {
+      "v": 1,
+      "t": "Höjdjustering",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAvoidanceXz": {
+      "v": 1,
+      "t": "Kollisionsundvikning (bäring)",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin": {
+      "v": 1,
+      "t": "Vägpunkten flyttad till inom {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin2": {
+      "v": 1,
+      "t": "Vägpunkten flyttad till inom {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "String_caVertical": {
+      "v": 1,
+      "t": "Kollisionsundvikning (vertikal)",
+      "s": 0,
+      "d": ""
+    },
+    "String_caAltAdj": {
+      "v": 1,
+      "t": "Höjdjustering",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Framförhållningstid höjd {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Kollisioner som väntas inom denna tid utlöser undvikningsrutiner med höjdändring",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Framförhållningstid bäring {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Kollisioner som väntas inom denna tid utlöser undvikningsrutiner med bäringsändring",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel": {
+      "v": 1,
+      "t": "Mät från medelhavsnivån",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel_tip": {
+      "v": 2,
+      "t": "Min höjd över vatten mäts från medelhavsnivån i stället för vågorna under fordonet, så att vågorna inte gör svävstyrningen ryckig vid låg och snabb flygning. Sätt minimum högt nog för att gå fritt från vågorna. På som standard.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimitedMeanSea": {
+      "v": 1,
+      "t": "Vägpunkterna får sin höjd <<begränsad till {0}m>>. Därefter justeras de så att de ligger <<minst {1}m över land>> och slutligen så att de ligger <<{2}m {3} medelhavsnivån>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConvertedMeanSea": {
+      "v": 1,
+      "t": "<<Vägpunkterna omvandlas till havs-/terränghöjd på grund av ytvägsökning>>. Därefter får vägpunkterna sin höjd <<begränsad till {0}m>>. Sedan justeras de så att de ligger <<minst {1}m över land>> och slutligen så att de ligger <<{2}m {3} medelhavsnivån>>.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 10
+}

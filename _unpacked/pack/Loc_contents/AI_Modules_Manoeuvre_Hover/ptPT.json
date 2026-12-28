@@ -1,0 +1,143 @@
+{
+  "Items": {
+    "Attribute_HoverMovement": {
+      "v": 1,
+      "t": "Movimento de pairar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance": {
+      "v": 2,
+      "t": "Distância de bloqueio de guinada: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Message_DesiredRotation": {
+      "v": 1,
+      "t": "Azimute controlado para girar até a rotação desejada",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AzimuthTooHigh": {
+      "v": 1,
+      "t": "Sem deslocamento lateral. Azimute demasiado alto.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Move": {
+      "v": 1,
+      "t": "para ir ao ponto de rota",
+      "s": 0,
+      "d": ""
+    },
+    "Message_CancelLateralSpeedYawLock": {
+      "v": 1,
+      "t": "para cancelar a velocidade lateral (bloqueio de guinada)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoverMovement_desc": {
+      "v": 2,
+      "t": "Uma boa escolha para aerodeslizadores e helicópteros. Mais útil quando o veículo pode pairar, deslocar-se lateralmente, arfar e rolar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance_tip": {
+      "v": 1,
+      "t": "Fora de combate, para de usar a guinada para conduzir dentro desta distância do ponto de rota, usando só o movimento para a frente/lateral. Terminará de girar até à rotação dada no comando de movimento.",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeUsage": {
+      "v": 1,
+      "t": "Uma variável controlada POSITIVA é deslocamento lateral à direita. O ponto de ajuste é sempre 0. Acima da \"Distância de bloqueio de guinada\", cancelamos a nossa velocidade lateral (usando a velocidade lateral como variável de processo). Abaixo da \"Distância de bloqueio de guinada\", a variável de processo é o deslocamento esquerda/direita até ao ponto de rota.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 2,
+      "t": "O ponto de ajuste é a arfagem desejada e a variável de processo é a arfagem atual do veículo. Uma variável controlada POSITIVA significa um comando de arfagem para baixo e uma variável controlada NEGATIVA significa arfagem para cima. Ao mover-se para a frente ou para trás mais de 20%, o ponto de ajuste de arfagem virá da variável \"Arfagem para a frente...\" multiplicada pela propulsão para a frente. Alguns comportamentos especificam a arfagem a usar como ponto de ajuste e, nesse caso, esta manobra obedecerá.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollUsage": {
+      "v": 2,
+      "t": "O ponto de ajuste é o rolamento desejado e a variável de processo é o rolamento atual do veículo. Uma variável controlada POSITIVA significa um comando de rolamento à direita e uma variável controlada NEGATIVA significa rolamento à esquerda. Ao deslocar-se lateralmente, o ponto de ajuste de rolamento virá da variável \"Rolamento para esquerda/direita....\" multiplicada pela propulsão lateral. Alguns comportamentos especificam o rolamento a usar como ponto de ajuste e, nesse caso, esta manobra obedecerá.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WaypointYawLock": {
+      "v": 1,
+      "t": "Azimute controlado para mirar no ponto de rota (bloqueio de guinada)",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StrafingRight": {
+      "v": 1,
+      "t": "A deslocar à direita {0}: {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StrafingLeft": {
+      "v": 1,
+      "t": "A deslocar à esquerda {0}: {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReachAWaypointSuccessfully": {
+      "v": 1,
+      "t": "{0} requer <<deslocamento lateral>> para atingir um ponto de rota com sucesso.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_TurnOn": {
+      "v": 1,
+      "t": "{0} beneficia de <<girar no lugar>>, ou o veículo pode ficar demasiado lento para virar de forma eficaz.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_StrafingIsRequired": {
+      "v": 1,
+      "t": "<<deslocamento lateral>> é necessário para seguir pontos de rota enquanto apontamos para o nosso alvo.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverAxisIsRequired": {
+      "v": 1,
+      "t": "<<controlo de pairar>> usando o eixo de pairar é necessário para qualquer controlo de altitude.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStationary": {
+      "v": 1,
+      "t": "<<ficar parado sem cair>> será necessário, pois a propulsão para a frente será cortada/invertida.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForwardsPropulsion": {
+      "v": 1,
+      "t": "<<marcha-atrás>> será necessária, pois a propulsão para a frente será invertida.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReduceForwardWhileStillTurning": {
+      "v": 1,
+      "t": "Reduzir avanço e remover deslocamento lateral ao girar mais de: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReduceForwardWhileStillTurning_tip": {
+      "v": 1,
+      "t": "Enquanto o veículo ainda tiver mais que este ângulo para girar, ele avança com apenas 30% da potência e para o deslocamento lateral, para girar mais rápido.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage2": {
+      "v": 1,
+      "t": "A distância é enviada ao módulo de controlo como variável de processo e um ponto de ajuste de 0 é sempre mantido. Um valor de controlo NEGATIVO será um comando para a frente e um valor de controlo POSITIVO será um comando para trás. O valor de controlo é reduzido a 30% enquanto o veículo ainda tiver mais que o ângulo de \"Reduzir avanço e remover deslocamento lateral ao girar mais de\" para girar.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

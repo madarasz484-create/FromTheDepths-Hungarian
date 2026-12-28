@@ -1,0 +1,281 @@
+{
+  "Items": {
+    "Attribute_PermanentlyRemove": {
+      "v": 1,
+      "t": "영구 제거",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PermanentlyRemove_tip": {
+      "v": 1,
+      "t": "분리한 블록을 영구 제거할지, 손상 상태로 남겨 수리할 수 있게 할지 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "분리기",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "전면에 부착된 모든 블록을 기체와 분리할 수 있게 해줍니다",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToTrigger": {
+      "v": 1,
+      "t": "<<Q>>를 눌러 분리를 실행하세요!",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReadFromAttachedVehicle": {
+      "v": 1,
+      "t": "부착된 기체에서 읽기",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReadFromAttachedVehicle_tip": {
+      "v": 1,
+      "t": "활성화하면 연결된 기체의 정보로 이 분리기의 모든 설정을 덮어씁니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleName": {
+      "v": 1,
+      "t": "이름",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleName_tip": {
+      "v": 1,
+      "t": "분리하여 만들어진 기체에 붙여진 이름입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SupplyType": {
+      "v": 1,
+      "t": "공급 유형",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SupplyType_tip": {
+      "v": 1,
+      "t": "새 기체의 보급 유형입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SupplyChainIndex": {
+      "v": 1,
+      "t": "보급망 번호",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SupplyChainIndex_tip": {
+      "v": 1,
+      "t": "분리하여 만든 기체가 속할 보급망 번호입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaterialProcurement": {
+      "v": 1,
+      "t": "자재 조달",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaterialProcurement_tip": {
+      "v": 1,
+      "t": "새 기체의 자재 조달량입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyProcurement": {
+      "v": 1,
+      "t": "에너지 조달",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyProcurement_tip": {
+      "v": 1,
+      "t": "새 기체의 에너지 조달량입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisablePropulsionOnAttaching": {
+      "v": 1,
+      "t": "추진 장치 비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisablePropulsionOnAttaching_tip": {
+      "v": 1,
+      "t": "이 옵션을 켠 상태에서 기체를 분리기에 부착하면, 부착된 기체의 모든 추진 부품의 출력 배율을 0으로 설정하여 비활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnablePropulsionOnSeparating": {
+      "v": 1,
+      "t": "추진 활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnablePropulsionOnSeparating_tip": {
+      "v": 1,
+      "t": "이 옵션을 켠 상태에서 기체를 분리하면, 분리된 기체의 모든 추진 부품의 출력 배율을 최댓값으로 설정하여 활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OnlySeparateIfRepaired": {
+      "v": 1,
+      "t": "수리를 기다려",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OnlySeparateIfRepaired_tip": {
+      "v": 3,
+      "t": "이 옵션을 켜면 분리할 부분에 파괴된 블록이 하나라도 있는 동안 분리를 실행하지 않습니다. 끄면 파괴된 블록에서 분리가 멈추고 그 블록들은 기체에 남습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeparatorMode": {
+      "v": 1,
+      "t": "분리 모드",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeparatorMode_tip": {
+      "v": 1,
+      "t": "어떤 블록을 분리할지 결정하는 모드입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_TooManyBlocks": {
+      "v": 1,
+      "t": "블록이 너무 많아",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_TooManyBlocks_Tip": {
+      "v": 1,
+      "t": "분리하려는 블록이 너무 많습니다. 분리할 부분이 주 기체에 연결되어 있지 않은지 확인하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ConnectedToMainVehicle": {
+      "v": 1,
+      "t": "주요 기체와 연결",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ConnectedToMainVehicle_Tip": {
+      "v": 1,
+      "t": "분리할 수 없는 이유는 분리하려는 기체 부품이 주 기체와 연결되어 있기 때문입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SeparatingDeadBlock": {
+      "v": 1,
+      "t": "분리할 부분에 파괴된 블록이 있음",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SeparatingDeadBlock_Tip": {
+      "v": 1,
+      "t": "아직 수리해야 할 블록들이 남아 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_NoVehicle": {
+      "v": 1,
+      "t": "기체 없음",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_NoVehicle_Tip": {
+      "v": 1,
+      "t": "부착 지점이 있는 기체가 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_OutOfRange": {
+      "v": 1,
+      "t": "부착 범위 밖",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_OutOfRange_Tip": {
+      "v": 1,
+      "t": "기체가 너무 멀어서 붙을 수 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Rotation": {
+      "v": 1,
+      "t": "잘못된 회전",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Rotation_Tip": {
+      "v": 1,
+      "t": "기체의 회전이 이 기체의 회전과 일치하지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_NoSpace": {
+      "v": 1,
+      "t": "공간이 없어",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_NoSpace_Tip": {
+      "v": 1,
+      "t": "기체를 부착할 여유 공간이 충분하지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SeparatingRoot": {
+      "v": 1,
+      "t": "서브 오브젝트 루트 분리 불가",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SeparatingRoot_Tip": {
+      "v": 1,
+      "t": "구성 요소의 루트 블록을 자신과 분리할 수 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Separate": {
+      "v": 1,
+      "t": "지금 분리(가능하다면 말이죠)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Separate_tip": {
+      "v": 1,
+      "t": "0이 아닌 값을 입력하면 분리합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reattachment": {
+      "v": 1,
+      "t": "지금 다시 붙여 주기 (가능하면)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reattachment_tip": {
+      "v": 1,
+      "t": "0이 아닌 값을 입력하면 다시 부착합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Vehicle": {
+      "v": 1,
+      "t": "기체",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

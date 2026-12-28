@@ -1,0 +1,251 @@
+{
+  "Items": {
+    "Attribute_MotorDrive": {
+      "v": 1,
+      "t": "Propulsión del motor",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MotorDrive_tip": {
+      "v": 2,
+      "t": "La propulsión del motor consume potencia del motor proporcional a la velocidad de giro y a la masa.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsForceFraction": {
+      "v": 1,
+      "t": "Fracción de fuerza ascendente",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsForceFraction_tip": {
+      "v": 1,
+      "t": "La fracción de la fuerza que se aplica directamente hacia arriba.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AdvControllerInstaspinFactor": {
+      "v": 1,
+      "t": "Factor de giro instantáneo del controlador avanzado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AdvControllerInstaspinFactor_tip": {
+      "v": 1,
+      "t": "Si no es cero, las órdenes del sistema de control avanzado y del controlador de bloques giratorios provocan un cambio instantáneo de la velocidad de rotación, en lugar de su efecto normal de aumentar o reducir la velocidad de rotación en reposo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedDetermined": {
+      "v": 1,
+      "t": "\"Rotar\" a una velocidad determinada por el controlador de velocidad",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedDetermined_tip": {
+      "v": 1,
+      "t": "En el modo de rotación la velocidad de giro es fija, salvo que actives esta opción, en cuyo caso usará la velocidad ajustada en ese momento en el controlador de velocidad",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Bloque giratorio",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Una subconstrucción que puede hacer girar los bloques construidos sobre ella",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToChange": {
+      "v": 1,
+      "t": "Pulsa <<Q>> para cambiar la configuración del bloque giratorio",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ContinuousMode": {
+      "v": 1,
+      "t": "Modo: continuo",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ReversedContinuousMode": {
+      "v": 1,
+      "t": "Modo: continuo (¡INVERTIDO!)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RotatableMode": {
+      "v": 1,
+      "t": "Modo: rotable",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RotationValue": {
+      "v": 1,
+      "t": "Rotación: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ReversedRotatableMode": {
+      "v": 1,
+      "t": "Modo: rotable (INVERTIDO)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MotorFactorAdjusted": {
+      "v": 1,
+      "t": "Factor del motor ajustado a {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_UpFractionAdjusted": {
+      "v": 1,
+      "t": "Fracción ascendente ajustada a {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Locked": {
+      "v": 1,
+      "t": "<!¡Bloqueado!!>",
+      "s": 0,
+      "d": ""
+    },
+    "Return_XRadiansPerSecond": {
+      "v": 1,
+      "t": "Velocidad: {0} x {1} = {2} radianes por segundo",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PowerScaleIs0": {
+      "v": 1,
+      "t": "Velocidad 0, ya que la escala de potencia es 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_RadiansPerSecond": {
+      "v": 1,
+      "t": "Velocidad: {0} radianes por segundo",
+      "s": 0,
+      "d": ""
+    },
+    "Return_XRadiansPerSecond2": {
+      "v": 1,
+      "t": "Velocidad: {0} x {1} = {2} radianes por segundo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReverseRotationInReverse": {
+      "v": 1,
+      "t": "Invertir el ángulo de rotación cuando el vehículo va marcha atrás",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReverseRotationInReverse_tip": {
+      "v": 1,
+      "t": "Invierte el ángulo de rotación cuando el vehículo va marcha atrás. Útil con timones grandes.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Power": {
+      "v": 1,
+      "t": "Consumo de potencia: {0}/{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ConstructMass": {
+      "v": 1,
+      "t": "Peso de la construcción",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MaxRotationSpeed": {
+      "v": 1,
+      "t": "Velocidad máx. de rotación",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IsLocked": {
+      "v": 1,
+      "t": "Bloqueado",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedBudget": {
+      "v": 1,
+      "t": "Potencia para velocidad {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedBudget_tip": {
+      "v": 1,
+      "t": "Cuánta potencia puede gastar esta articulación para girar más rápido. Las articulaciones giran 45° por segundo gratis; más rápido cuesta potencia, más con cargas pesadas, hasta el triple de la velocidad sin potencia.\n\nCon 1 usa lo que necesite, lo que conviene a las patas de los caminantes, ya que la velocidad de las patas fija la velocidad al caminar. Con 0 se queda en los 45°/s gratuitos. No es lo mismo que la propulsión del motor, que solo afecta al giro continuo.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShortOfPower": {
+      "v": 1,
+      "t": "<color=orange>Frenada por falta de potencia.</color> Esta articulación pide {0}°/s pero recibe {1}. Todo lo que supere los {2}°/s gratuitos necesita potencia, así que añade más o sube la prioridad de potencia de esta articulación.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SpeedNow": {
+      "v": 1,
+      "t": "Girando a / gratis / máx. con potencia",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AngleRange": {
+      "v": 1,
+      "t": "Intervalo de ángulo de {0}° a {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AngleRange_tip": {
+      "v": 1,
+      "t": "Cuánto puede girar el bloque giratorio en los modos \"Rotar a un ángulo\". Déjalo de -180 a 180 para que dé la vuelta completa.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AngleRange": {
+      "v": 1,
+      "t": "Intervalo de ángulo: de {0}° a {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedBudget2": {
+      "v": 1,
+      "t": "Potencia para velocidad {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedBudget2_tip": {
+      "v": 1,
+      "t": "Cuánta potencia puede gastar esta articulación para girar más rápido. Girar hasta 172° (3 radianes) por segundo es gratis. Más rápido cuesta una cantidad constante, más con cargas pesadas, hasta el triple de la velocidad sin potencia.\n\nCon 1 usa lo que necesite, lo que conviene a las patas de los caminantes, ya que la velocidad de las patas fija la velocidad al caminar. Con 0 se queda en la velocidad gratuita. No es lo mismo que la propulsión del motor, que solo afecta al giro continuo.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FlatRate": {
+      "v": 1,
+      "t": "Usa {0} de potencia/s mientras gira a más de {1}°/s. Baja el controlador de velocidad para gastar menos.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FastTurnCost": {
+      "v": 1,
+      "t": "Girar hasta un ángulo a más de {0} rad/s cuesta {1} de potencia",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SupportCost": {
+      "v": 1,
+      "t": "Sostener el vehículo cuesta {0} de potencia al caminar, repartida entre las patas con un pie en el suelo",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

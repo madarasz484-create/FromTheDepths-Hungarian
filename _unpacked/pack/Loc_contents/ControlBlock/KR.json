@@ -1,0 +1,6563 @@
+{
+  "Items": {
+    "Status_Disabled": {
+      "v": 1,
+      "t": "<color=red><b>비활성화됨</b></color>",
+      "s": 0,
+      "d": ""
+    },
+    "Status_Executing": {
+      "v": 1,
+      "t": "<color=lime><b>실행 중</b></color>",
+      "s": 0,
+      "d": ""
+    },
+    "Status_DelayedExecution": {
+      "v": 1,
+      "t": "<color=cyan><i>지연 실행 진행 중</i></color>",
+      "s": 0,
+      "d": ""
+    },
+    "Status_TooSoon": {
+      "v": 1,
+      "t": "<color=grey>너무 빨리 실행할 수 없습니다</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Status_Enabled": {
+      "v": 1,
+      "t": "활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Name": {
+      "v": 1,
+      "t": "자동 제어 블록",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Description": {
+      "v": 1,
+      "t": "제어 가능한 블록을 자동화할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Disabled": {
+      "v": 1,
+      "t": "<!비활성화!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Priority": {
+      "v": 1,
+      "t": "우선순위:",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SlaveCondition": {
+      "v": 1,
+      "t": "이것은 종속 조건 ACB입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SlaveAction": {
+      "v": 1,
+      "t": "이것은 종속 동작 ACB입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Activate": {
+      "v": 1,
+      "t": "활성화 ",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Executing": {
+      "v": 1,
+      "t": "<*실행 중*>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_DelayedExecution": {
+      "v": 1,
+      "t": "<<지연 실행 진행 중>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TooSoon": {
+      "v": 1,
+      "t": "<&아직 실행할 수 없음&>",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Modes": {
+      "v": 7,
+      "t": "ACB 모드 3종:\n\t. 일반 ACB(조건과 동작 설정)\n\t. 종속 동작(동작만 설정)\n\t. 종속 조건(조건만 설정)",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ConnectionMultiple": {
+      "v": 1,
+      "t": "종속 ACB는 여러 일반 ACB에 연결할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ConnectionRequirements": {
+      "v": 1,
+      "t": "연결되기 위해 종속 ACB는 다른 ACB에 접촉해야 하며, 그러다 일반 ACB에 도달할 때까지 계속됩니다",
+      "s": 0,
+      "d": ""
+    },
+    "Info_ConnectionRequired": {
+      "v": 1,
+      "t": "'종속' ACB는 적어도 하나의 일반 ACB에 '연결'되어야 합니다",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SlaveAction": {
+      "v": 1,
+      "t": "종속 동작은 연결된 일반 ACB가 실행될 때 실행됩니다",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SlaveCondition": {
+      "v": 1,
+      "t": "종속 조건은 연결된 일반 ACB에 조건을 '추가'하며, 'AND' 논리 게이트를 사용하므로 두 조건이 모두 충족되어야 일반 ACB가 실행됩니다",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "설정을 구성하려면 <<Q>>을 누르기",
+      "s": 0,
+      "d": ""
+    },
+    "Description_OrIf": {
+      "v": 1,
+      "t": "또는 if",
+      "s": 0,
+      "d": ""
+    },
+    "Description_If": {
+      "v": 1,
+      "t": "if",
+      "s": 0,
+      "d": ""
+    },
+    "Description_Or": {
+      "v": 1,
+      "t": " 또는 ",
+      "s": 0,
+      "d": ""
+    },
+    "Description_Pressed": {
+      "v": 1,
+      "t": "가 눌러졌을 때",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Priority": {
+      "v": 1,
+      "t": "우선순위 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Priority_Tip": {
+      "v": 1,
+      "t": "ACB는 우선순위에 따라 실행됩니다. 우선순위가 같은 ACB가 둘이면 먼저 배치한 ACB가 먼저 실행됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Enabled": {
+      "v": 1,
+      "t": "활성화됨",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Enabled_Tip": {
+      "v": 1,
+      "t": "자동 제어 블록을 활성화하거나 비활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EffectDelay": {
+      "v": 1,
+      "t": "효과 지연 {0}초",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EffectDelay_Tip": {
+      "v": 1,
+      "t": "트리거 펄스와 실제 효과가 발생하는 사이의 지연 시간(초 단위).",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AffectRange": {
+      "v": 1,
+      "t": "영향 범위 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AffectRange_Tip": {
+      "v": 1,
+      "t": "영향을 받는 블록의 범위를 조정합니다. 슬라이더를 최대로 설정하면 기체의 모든 블록이 영향을 받습니다. 거리는 유클리드 거리가 아닌 맨해튼 거리로 계산하며, 단위는 블록입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Seconds": {
+      "v": 1,
+      "t": "초",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Hours": {
+      "v": 1,
+      "t": "시간",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Meters": {
+      "v": 1,
+      "t": "m",
+      "s": 0,
+      "d": ""
+    },
+    "Units_MetersPerSeconds": {
+      "v": 1,
+      "t": "m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Degrees": {
+      "v": 1,
+      "t": "°",
+      "s": 0,
+      "d": ""
+    },
+    "Units_DegreesPerSecond": {
+      "v": 1,
+      "t": "°/초",
+      "s": 0,
+      "d": ""
+    },
+    "Units_Percent": {
+      "v": 1,
+      "t": "%",
+      "s": 0,
+      "d": ""
+    },
+    "ActionNone": {
+      "v": 1,
+      "t": "없음",
+      "s": 0,
+      "d": ""
+    },
+    "ActionNone_ToolTip": {
+      "v": 1,
+      "t": "아무 동작도 하지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Buoyancy_ActionCategory": {
+      "v": 1,
+      "t": "부력",
+      "s": 0,
+      "d": ""
+    },
+    "AirPumps": {
+      "v": 1,
+      "t": "에어 펌프",
+      "s": 0,
+      "d": ""
+    },
+    "AirPumps_Tooltip": {
+      "v": 1,
+      "t": "에어 펌프 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPumps": {
+      "v": 1,
+      "t": "헬륨 펌프",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPumps_Tooltip": {
+      "v": 1,
+      "t": "헬륨 펌프 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoils": {
+      "v": 1,
+      "t": "수중익",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoils_Tooltip": {
+      "v": 1,
+      "t": "수중익 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Balloons": {
+      "v": 1,
+      "t": "풍선",
+      "s": 0,
+      "d": ""
+    },
+    "Balloons_Tooltip": {
+      "v": 1,
+      "t": "공기 풍선 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AI_ActionCategory": {
+      "v": 1,
+      "t": "AI",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframes": {
+      "v": 1,
+      "t": "메인프레임",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframes_Tooltip": {
+      "v": 1,
+      "t": "메인프레임 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Detection": {
+      "v": 1,
+      "t": "탐지장치",
+      "s": 0,
+      "d": ""
+    },
+    "Detection_Tooltip": {
+      "v": 1,
+      "t": "탐지 부품 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint": {
+      "v": 1,
+      "t": "조준점 선택 카드",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_Tooltip": {
+      "v": 1,
+      "t": "조준점 선택 카드 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ACBs": {
+      "v": 1,
+      "t": "ACB",
+      "s": 0,
+      "d": ""
+    },
+    "ACBs_Tooltip": {
+      "v": 1,
+      "t": "ACB 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "GPPIDs": {
+      "v": 1,
+      "t": "범용 PID",
+      "s": 0,
+      "d": ""
+    },
+    "GPPIDs_Tooltip": {
+      "v": 1,
+      "t": "범용 PID 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitters": {
+      "v": 1,
+      "t": "무선 송신기",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitters_Tooltip": {
+      "v": 1,
+      "t": "무선 송신기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceivers": {
+      "v": 1,
+      "t": "무선 수신기",
+      "s": 0,
+      "d": ""
+    },
+    "Simulators": {
+      "v": 1,
+      "t": "적 시뮬레이터",
+      "s": 0,
+      "d": ""
+    },
+    "Simulators_Tooltip": {
+      "v": 1,
+      "t": "표적 시뮬레이터 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "MovingPartsDrones_ActionCategory": {
+      "v": 1,
+      "t": "움직이는 부품 / 드론",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblocks": {
+      "v": 1,
+      "t": "스핀 블록",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblocks_Tooltip": {
+      "v": 1,
+      "t": "스핀블록 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Pistons": {
+      "v": 1,
+      "t": "피스톤",
+      "s": 0,
+      "d": ""
+    },
+    "Pistons_Tooltip": {
+      "v": 1,
+      "t": "피스톤 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Spawners": {
+      "v": 1,
+      "t": "기체 스폰 장치",
+      "s": 0,
+      "d": ""
+    },
+    "Spawners_Tooltip": {
+      "v": 1,
+      "t": "기체 스폰 장치 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Docking": {
+      "v": 1,
+      "t": "도킹 스테이션",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Tooltip": {
+      "v": 1,
+      "t": "도킹 스테이션 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Turrets": {
+      "v": 1,
+      "t": "포탑",
+      "s": 0,
+      "d": ""
+    },
+    "Turrets_Tooltip": {
+      "v": 1,
+      "t": "포탑 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Controls_ActionCategory": {
+      "v": 1,
+      "t": "조작",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion": {
+      "v": 1,
+      "t": "추진 구성 요소",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_Tooltip": {
+      "v": 1,
+      "t": "추진 블록 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Warp": {
+      "v": 1,
+      "t": "워프 드라이브",
+      "s": 0,
+      "d": ""
+    },
+    "Warp_Tooltip": {
+      "v": 1,
+      "t": "워프 드라이브 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Sails": {
+      "v": 1,
+      "t": "돛",
+      "s": 0,
+      "d": ""
+    },
+    "Sails_Tooltip": {
+      "v": 1,
+      "t": "돛 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "WeaponsDefenses_ActionCategory": {
+      "v": 1,
+      "t": "무기 / 방어",
+      "s": 0,
+      "d": ""
+    },
+    "Shields": {
+      "v": 1,
+      "t": "실드 프로젝터",
+      "s": 0,
+      "d": ""
+    },
+    "Shields_Tooltip": {
+      "v": 1,
+      "t": "실드 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS": {
+      "v": 1,
+      "t": "LAMS",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_Tooltip": {
+      "v": 1,
+      "t": "LAMS 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Weapons": {
+      "v": 1,
+      "t": "무기 시스템",
+      "s": 0,
+      "d": ""
+    },
+    "Weapons_Tooltip": {
+      "v": 1,
+      "t": "무기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Missiles": {
+      "v": 1,
+      "t": "미사일 시스템",
+      "s": 0,
+      "d": ""
+    },
+    "Missiles_Tooltip": {
+      "v": 1,
+      "t": "미사일 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "APS": {
+      "v": 1,
+      "t": "APS",
+      "s": 0,
+      "d": ""
+    },
+    "APS_Tooltip": {
+      "v": 1,
+      "t": "APS 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Lasers": {
+      "v": 1,
+      "t": "레이저 시스템",
+      "s": 0,
+      "d": ""
+    },
+    "Lasers_Tooltip": {
+      "v": 1,
+      "t": "레이저 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoIntakes": {
+      "v": 1,
+      "t": "탄약 급탄기",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoIntakes_Tooltip": {
+      "v": 1,
+      "t": "탄약 급탄기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "PoweredDecoys": {
+      "v": 1,
+      "t": "동력식 유인체",
+      "s": 0,
+      "d": ""
+    },
+    "PoweredDecoys_Tooltip": {
+      "v": 1,
+      "t": "모든 동력식 유인체(열·레이더·소나) 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoys": {
+      "v": 1,
+      "t": "열 유인체",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoys_Tooltip": {
+      "v": 1,
+      "t": "열 유인체 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoys": {
+      "v": 1,
+      "t": "레이더 유인체",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoys_Tooltip": {
+      "v": 1,
+      "t": "레이더 유인체 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoys": {
+      "v": 1,
+      "t": "소나 유인체",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoys_Tooltip": {
+      "v": 1,
+      "t": "소나 유인체 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffDecoys": {
+      "v": 1,
+      "t": "채프 방출기",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffDecoys_Tooltip": {
+      "v": 1,
+      "t": "채프 방출기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SimpleWeapons": {
+      "v": 1,
+      "t": "심플웨폰",
+      "s": 0,
+      "d": ""
+    },
+    "SimpleWeapons_Tooltip": {
+      "v": 1,
+      "t": "심플웨폰 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Resources_ActionCategory": {
+      "v": 1,
+      "t": "자원",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessors": {
+      "v": 1,
+      "t": "탄약 처리기",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessors_Tooltip": {
+      "v": 1,
+      "t": "탄약 처리기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Refineries": {
+      "v": 1,
+      "t": "정제소",
+      "s": 0,
+      "d": ""
+    },
+    "Refineries_Tooltip": {
+      "v": 1,
+      "t": "정제소 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Power_ActionCategory": {
+      "v": 1,
+      "t": "동력",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngines": {
+      "v": 1,
+      "t": "전기 엔진",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngines_Tooltip": {
+      "v": 1,
+      "t": "전기 엔진 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngines": {
+      "v": 1,
+      "t": "연료 엔진",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngines_Tooltip": {
+      "v": 1,
+      "t": "연료 엔진 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SteamBoilers": {
+      "v": 1,
+      "t": "증기 보일러",
+      "s": 0,
+      "d": ""
+    },
+    "SteamBoilers_Tooltip": {
+      "v": 2,
+      "t": "증기 보일러 제어기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Misc_ActionCategory": {
+      "v": 1,
+      "t": "기타",
+      "s": 0,
+      "d": ""
+    },
+    "Lights": {
+      "v": 1,
+      "t": "조명",
+      "s": 0,
+      "d": ""
+    },
+    "Lights_Tooltip": {
+      "v": 1,
+      "t": "조명 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Spotlights": {
+      "v": 1,
+      "t": "스포트라이트",
+      "s": 0,
+      "d": ""
+    },
+    "Spotlights_Tooltip": {
+      "v": 1,
+      "t": "스포트라이트 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerators": {
+      "v": 1,
+      "t": "연기 생성기",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerators_Tooltip": {
+      "v": 1,
+      "t": "연기 생성기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VideoScreens": {
+      "v": 1,
+      "t": "비디오 스크린",
+      "s": 0,
+      "d": ""
+    },
+    "VideoScreens_Tooltip": {
+      "v": 1,
+      "t": "비디오 스크린 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "HologramProjectors": {
+      "v": 1,
+      "t": "홀로그램 프로젝터",
+      "s": 0,
+      "d": ""
+    },
+    "HologramProjectors_Tooltip": {
+      "v": 1,
+      "t": "홀로그램 프로젝터 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "MissileLaserEmitters": {
+      "v": 1,
+      "t": "미사일 레이저 방출기",
+      "s": 0,
+      "d": ""
+    },
+    "MissileLaserEmitters_Tooltip": {
+      "v": 1,
+      "t": "미사일 레이저 방출기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispensers": {
+      "v": 1,
+      "t": "연막 장치",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispensers_Tooltip": {
+      "v": 1,
+      "t": "연막 장치 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlocks": {
+      "v": 1,
+      "t": "소리 블록",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlocks_Tooltip": {
+      "v": 1,
+      "t": "소리 블록 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_ActivateAtFull": {
+      "v": 1,
+      "t": "100%에서 활성화",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_ActivateAtFull_Description": {
+      "v": 1,
+      "t": "에어 펌프를 100%로 작동시키기",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_ActivateAtFull_ToolTip": {
+      "v": 1,
+      "t": "에어 펌프를 100%로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_Disable": {
+      "v": 1,
+      "t": "비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_Disable_Description": {
+      "v": 1,
+      "t": "에어 펌프 비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_Disable_ToolTip": {
+      "v": 1,
+      "t": "에어 펌프를 비활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_SetValue": {
+      "v": 1,
+      "t": "부력을 설정",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_SetValue_Description": {
+      "v": 1,
+      "t": "에어 펌프 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AirPump_SetValue_ToolTip": {
+      "v": 1,
+      "t": "에어 펌프 비율을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_ActivateAtFull": {
+      "v": 1,
+      "t": "100%에서 활성화",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_ActivateAtFull_Description": {
+      "v": 1,
+      "t": "헬륨 펌프를 100%로 작동시키기",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_ActivateAtFull_ToolTip": {
+      "v": 1,
+      "t": "헬륨 펌프를 100%로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_Disable": {
+      "v": 1,
+      "t": "비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_Disable_Description": {
+      "v": 1,
+      "t": "헬륨 펌프 비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_Disable_ToolTip": {
+      "v": 1,
+      "t": "헬륨 펌프를 비활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_SetValue": {
+      "v": 1,
+      "t": "부력을 설정",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_SetValue_Description": {
+      "v": 1,
+      "t": "헬륨 펌프 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "HeliumPump_SetValue_ToolTip": {
+      "v": 1,
+      "t": "헬륨 펌프 비율을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoil_Set": {
+      "v": 1,
+      "t": "각도 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoil_Set_Description": {
+      "v": 1,
+      "t": "수중익 각도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Hydrofoil_Set_ToolTip": {
+      "v": 1,
+      "t": "수중익 각도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Activate": {
+      "v": 1,
+      "t": "활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Activate_Description": {
+      "v": 1,
+      "t": "풍선을 작동시키기",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Activate_ToolTip": {
+      "v": 1,
+      "t": "풍선을 전개합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Disable": {
+      "v": 1,
+      "t": "비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Disable_Description": {
+      "v": 1,
+      "t": "풍선 비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_Disable_ToolTip": {
+      "v": 1,
+      "t": "풍선을 분리합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_SetSizeTo": {
+      "v": 1,
+      "t": "크기 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_SetSizeTo_Description": {
+      "v": 1,
+      "t": "풍선 크기 설정: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Balloon_SetSizeTo_ToolTip": {
+      "v": 1,
+      "t": "풍선 크기를 설정합니다(0~1).",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_ON": {
+      "v": 1,
+      "t": "무장만 사용",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_ON_Description": {
+      "v": 1,
+      "t": "무기는 활성화되었으나 이동은 비활성화되었다",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_ON_ToolTip": {
+      "v": 1,
+      "t": "무장 제어를 활성화하고 이동을 비활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_OFF": {
+      "v": 1,
+      "t": "끄기",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_OFF_Description": {
+      "v": 1,
+      "t": "무장과 이동 비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_OFF_ToolTip": {
+      "v": 1,
+      "t": "메인프레임을 종료합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_COMBAT": {
+      "v": 1,
+      "t": "전투",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_COMBAT_Description": {
+      "v": 1,
+      "t": "메인프레임을 전투 모드로 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_COMBAT_ToolTip": {
+      "v": 1,
+      "t": "메인프레임을 전투 모드로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_PATROL": {
+      "v": 1,
+      "t": "순찰",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_PATROL_Description": {
+      "v": 1,
+      "t": "메인프레임을 순찰 모드로 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_PATROL_ToolTip": {
+      "v": 1,
+      "t": "메인프레임을 순찰 모드로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_FLEET_MOVE": {
+      "v": 1,
+      "t": "함대 이동",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_FLEET_MOVE_Description": {
+      "v": 1,
+      "t": "메인프레임을 함대 이동으로 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_FLEET_MOVE_ToolTip": {
+      "v": 1,
+      "t": "메인프레임을 함대 이동 모드로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseFire": {
+      "v": 1,
+      "t": "사격 중지",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseFire_Description": {
+      "v": 1,
+      "t": "무기 끄기",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseFire_ToolTip": {
+      "v": 1,
+      "t": "무장 제어를 비활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_Fire": {
+      "v": 1,
+      "t": "발사 허용",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_Fire_Description": {
+      "v": 1,
+      "t": "무기 다시 켜기",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_Fire_ToolTip": {
+      "v": 1,
+      "t": "무장 제어를 활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseMovement": {
+      "v": 1,
+      "t": "이동 중지",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseMovement_Description": {
+      "v": 1,
+      "t": "이동 끄기",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_CeaseMovement_ToolTip": {
+      "v": 1,
+      "t": "이동을 중지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBehaviour": {
+      "v": 1,
+      "t": "행동 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBehaviour_Description": {
+      "v": 1,
+      "t": "메인프레임의 행동 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBehaviour_ToolTip": {
+      "v": 1,
+      "t": "선택한 행동을 해당 행동을 지원하는 메인프레임에 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Detector_SetOnOff": {
+      "v": 1,
+      "t": "켜기/끄기",
+      "s": 0,
+      "d": ""
+    },
+    "Detector_SetOnOff_Description": {
+      "v": 1,
+      "t": "탐지 구성요소 상태: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Detector_SetOnOff_ToolTip": {
+      "v": 1,
+      "t": "탐지 장치를 켜거나 끕니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToRandom": {
+      "v": 1,
+      "t": "무작위로 설정",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToRandom_Description": {
+      "v": 1,
+      "t": "조준점 선택 카드를 무작위로 설정",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToRandom_ToolTip": {
+      "v": 1,
+      "t": "조준점 선택 카드가 표적 블록을 무작위로 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToSpecific": {
+      "v": 1,
+      "t": "무작위로 설정",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToSpecific_Description": {
+      "v": 1,
+      "t": "조준점 선택 카드를 무작위로 설정",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTypeToSpecific_ToolTip": {
+      "v": 1,
+      "t": "조준점 선택 카드가 표적으로 삼을 블록을 무작위로 선택합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTimeTo": {
+      "v": 1,
+      "t": "타이머 설정",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTimeTo_Description": {
+      "v": 1,
+      "t": "조준점 선택 카드 타이머를 [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AimPoint_SetTimeTo_ToolTip": {
+      "v": 1,
+      "t": "조준점 선택 카드가 같은 표적 기체의 다른 블록을 선택하기까지의 지연 시간을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_ON": {
+      "v": 1,
+      "t": "활성화",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_ON_Description": {
+      "v": 1,
+      "t": "ACB 켜기",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_ON_ToolTip": {
+      "v": 1,
+      "t": "ACB를 활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_OFF": {
+      "v": 1,
+      "t": "비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_OFF_Description": {
+      "v": 1,
+      "t": "ACB 꺼짐",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_OFF_ToolTip": {
+      "v": 1,
+      "t": "ACB를 비활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_Execute": {
+      "v": 1,
+      "t": "실행",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_Execute_Description": {
+      "v": 1,
+      "t": "ACB 실행",
+      "s": 0,
+      "d": ""
+    },
+    "ACB_Execute_ToolTip": {
+      "v": 2,
+      "t": "ACB를 강제로 실행합니다('테스트' 버튼을 누른 것과 같습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Spawn": {
+      "v": 1,
+      "t": "기본 기체 스폰",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Spawn_Description": {
+      "v": 1,
+      "t": "기본 기체 스폰",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Spawn_ToolTip": {
+      "v": 1,
+      "t": "기본 기체를 스폰합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_RotateTo": {
+      "v": 1,
+      "t": "회전",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_RotateTo_Description": {
+      "v": 1,
+      "t": "스핀블록 회전 목표: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_RotateTo_ToolTip": {
+      "v": 1,
+      "t": "스핀블록을 회전합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetRotationSpeed": {
+      "v": 1,
+      "t": "회전 속도 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetRotationSpeed_Description": {
+      "v": 1,
+      "t": "스핀블록 회전 속도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetRotationSpeed_ToolTip": {
+      "v": 1,
+      "t": "스핀블록 속도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetContinuousSpeed": {
+      "v": 1,
+      "t": "회전 속도 설정 (연속 모드일 경우)",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetContinuousSpeed_Description": {
+      "v": 2,
+      "t": "스핀블록 회전 속도 설정값: [value] (연속 모드)",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_SetContinuousSpeed_ToolTip": {
+      "v": 1,
+      "t": "스핀블록 속도를 설정합니다(연속 모드인 스핀블록만 해당).",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_InstaSpinTo": {
+      "v": 1,
+      "t": "즉시 회전",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_InstaSpinTo_Description": {
+      "v": 1,
+      "t": "스핀블록 즉시 회전",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_InstaSpinTo_ToolTip": {
+      "v": 1,
+      "t": "스핀블록을 즉시 회전합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_ReverseInstaSpin": {
+      "v": 1,
+      "t": "역방향 즉시 회전",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_ReverseInstaSpin_Description": {
+      "v": 1,
+      "t": "스핀블록 역방향 즉시 회전",
+      "s": 0,
+      "d": ""
+    },
+    "Spinblock_ReverseInstaSpin_ToolTip": {
+      "v": 1,
+      "t": "스핀블록을 역방향으로 즉시 회전합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtension": {
+      "v": 1,
+      "t": "확장 설정 (%)",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtension_Description": {
+      "v": 1,
+      "t": "피스톤 확장 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtension_ToolTip": {
+      "v": 1,
+      "t": "피스톤의 확장을 설정합니다(비율 입력 사용).",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtensionTo": {
+      "v": 1,
+      "t": "확장 설정 (m)",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtensionTo_Description": {
+      "v": 1,
+      "t": "피스톤 확장 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetExtensionTo_ToolTip": {
+      "v": 1,
+      "t": "피스톤의 확장을 설정합니다(거리 입력 사용).",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetVelocity": {
+      "v": 1,
+      "t": "속도 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetVelocity_Description": {
+      "v": 1,
+      "t": "피스톤 확장 속도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Piston_SetVelocity_ToolTip": {
+      "v": 1,
+      "t": "피스톤 확장 속도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleAzimuth": {
+      "v": 1,
+      "t": "포탑 방위 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleAzimuth_Description": {
+      "v": 1,
+      "t": "포탑 대기 방위 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleAzimuth_ToolTip": {
+      "v": 1,
+      "t": "포탑 대기 방위를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleElevation": {
+      "v": 1,
+      "t": "포탑 고각 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleElevation_Description": {
+      "v": 1,
+      "t": "포탑 대기 고각 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_IdleElevation_ToolTip": {
+      "v": 1,
+      "t": "포탑 대기 고각을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "APS_IdleElevation": {
+      "v": 1,
+      "t": "APS 고각 설정",
+      "s": 0,
+      "d": ""
+    },
+    "APS_IdleElevation_Description": {
+      "v": 1,
+      "t": "APS 발사장치의 대기 고각 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "APS_IdleElevation_ToolTip": {
+      "v": 1,
+      "t": "APS 발사 장치의 대기 고각을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleAzimuth": {
+      "v": 1,
+      "t": "심플웨폰 방위각 설정",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleAzimuth_Description": {
+      "v": 1,
+      "t": "심플웨폰 대기 방위각 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleAzimuth_ToolTip": {
+      "v": 1,
+      "t": "심플웨폰의 대기 방위각을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleElevation": {
+      "v": 1,
+      "t": "심플웨폰 고각 설정",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleElevation_Description": {
+      "v": 1,
+      "t": "심플웨폰 대기 고각 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SW_IdleElevation_ToolTip": {
+      "v": 1,
+      "t": "심플웨폰의 대기 고각을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_MainDrive": {
+      "v": 1,
+      "t": "주 구동 명령 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_MainDrive_Description": {
+      "v": 1,
+      "t": "주 구동 명령 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_MainDrive_ToolTip": {
+      "v": 1,
+      "t": "주 구동 명령을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_SecondaryDrive": {
+      "v": 1,
+      "t": "보조 구동 명령 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_SecondaryDrive_Description": {
+      "v": 1,
+      "t": "보조 구동 명령 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_SecondaryDrive_ToolTip": {
+      "v": 1,
+      "t": "보조 구동 명령을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_TertiaryDrive": {
+      "v": 1,
+      "t": "3차 구동 명령 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_TertiaryDrive_Description": {
+      "v": 1,
+      "t": "3차 구동 명령 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_TertiaryDrive_ToolTip": {
+      "v": 1,
+      "t": "3차 구동 명령을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_FortressControl": {
+      "v": 1,
+      "t": "요새 터빈 명령 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_FortressControl_Description": {
+      "v": 1,
+      "t": "요새 터빈 명령 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Vehicle_FortressControl_ToolTip": {
+      "v": 1,
+      "t": "요새 터빈 명령을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_ReleaseAll": {
+      "v": 1,
+      "t": "할당된 모든 기체 해제",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_ReleaseAll_Description": {
+      "v": 1,
+      "t": "할당된 모든 기체 해제",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_ReleaseAll_ToolTip": {
+      "v": 1,
+      "t": "도킹된 기체를 해제합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_RecallAll": {
+      "v": 1,
+      "t": "할당된 모든 기체 호출",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_RecallAll_Description": {
+      "v": 1,
+      "t": "할당된 모든 기체 호출",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_RecallAll_ToolTip": {
+      "v": 1,
+      "t": "도킹할 기체를 호출합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Undock": {
+      "v": 1,
+      "t": "모선과 도킹 해제",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Undock_Description": {
+      "v": 1,
+      "t": "모선과 도킹 해제",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Undock_ToolTip": {
+      "v": 1,
+      "t": "기체의 모선 도킹을 해제합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Dock": {
+      "v": 1,
+      "t": "모선에 도킹",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Dock_Description": {
+      "v": 1,
+      "t": "모선에 도킹",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Dock_ToolTip": {
+      "v": 1,
+      "t": "기체를 모선에 도킹합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Distance": {
+      "v": 1,
+      "t": "거리 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Distance_Description": {
+      "v": 1,
+      "t": "트랙터 빔 거리 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Docking_Distance_ToolTip": {
+      "v": 1,
+      "t": "도킹 거리를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetTypeTo": {
+      "v": 1,
+      "t": "유형 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetTypeTo_Description": {
+      "v": 1,
+      "t": "실드 유형 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetTypeTo_ToolTip": {
+      "v": 1,
+      "t": "실드 유형을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveTo": {
+      "v": 1,
+      "t": "기본 구동 강도 설정(1 미만이면 비활성화)",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveTo_Description": {
+      "v": 1,
+      "t": "실드의 기본 구동 강도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveTo_ToolTip": {
+      "v": 1,
+      "t": "실드의 기본 구동 강도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveFactoredBy": {
+      "v": 1,
+      "t": "외부 구동 계수 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveFactoredBy_Description": {
+      "v": 1,
+      "t": "실드의 외부 구동 계수 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetDriveFactoredBy_ToolTip": {
+      "v": 1,
+      "t": "실드의 기본 구동 강도에 곱하는 외부 구동 계수를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetColorTo": {
+      "v": 1,
+      "t": "색상 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetColorTo_Description": {
+      "v": 1,
+      "t": "실드 색상 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Shield_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "실드 색상을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_ActivateFor": {
+      "v": 1,
+      "t": "활성화",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_ActivateFor_Description": {
+      "v": 1,
+      "t": "적 시뮬레이션 활성화 시간: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_ActivateFor_ToolTip": {
+      "v": 1,
+      "t": "적 시뮬레이션을 활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_Disable": {
+      "v": 1,
+      "t": "비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_Disable_Description": {
+      "v": 1,
+      "t": "적 시뮬레이션 비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySimulator_Disable_ToolTip": {
+      "v": 1,
+      "t": "적 시뮬레이션을 중지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngine_SetOutputTo": {
+      "v": 1,
+      "t": "출력 설정",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngine_SetOutputTo_Description": {
+      "v": 1,
+      "t": "전기 엔진 출력 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "ElectricEngine_SetOutputTo_ToolTip": {
+      "v": 1,
+      "t": "전기 엔진 출력 비율을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_Fire": {
+      "v": 1,
+      "t": "발사",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_Fire_Description": {
+      "v": 1,
+      "t": "무기 발사",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_Fire_ToolTip": {
+      "v": 1,
+      "t": "무장을 발사합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetLasersColorTo": {
+      "v": 1,
+      "t": "레이저 색상 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetLasersColorTo_Description": {
+      "v": 1,
+      "t": "레이저 색상 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetLasersColorTo_ToolTip": {
+      "v": 1,
+      "t": "레이저 색상을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_OpenHatches": {
+      "v": 1,
+      "t": "해치 강제 열기",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_OpenHatches_Description": {
+      "v": 1,
+      "t": "해치를 강제로 열기",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_OpenHatches_ToolTip": {
+      "v": 1,
+      "t": "해치를 강제로 엽니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_CloseHatches": {
+      "v": 1,
+      "t": "해치 자동화",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_CloseHatches_Description": {
+      "v": 1,
+      "t": "해치 자동화",
+      "s": 0,
+      "d": ""
+    },
+    "Missile_CloseHatches_ToolTip": {
+      "v": 1,
+      "t": "해치를 강제로 열지 않습니다. AI가 적을 감지하거나 무장을 선택하면 해치가 열립니다.",
+      "s": 0,
+      "d": ""
+    },
+    "APS_ClearClips": {
+      "v": 1,
+      "t": "포탄 비우기",
+      "s": 0,
+      "d": ""
+    },
+    "APS_ClearClips_Description": {
+      "v": 1,
+      "t": "모든 포탄을 비워",
+      "s": 0,
+      "d": ""
+    },
+    "APS_ClearClips_ToolTip": {
+      "v": 1,
+      "t": "이 무기의 모든 포탄과 탄창을 제거합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetAmmoInputFeederTo": {
+      "v": 1,
+      "t": "탄약 급탄기 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetAmmoInputFeederTo_Description": {
+      "v": 1,
+      "t": "탄약 급탄기 연결 대상 탄약 제어기 ID: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_SetAmmoInputFeederTo_ToolTip": {
+      "v": 1,
+      "t": "연결된 탄약 제어기를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitter_SetChannel": {
+      "v": 1,
+      "t": "채널 설정",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitter_SetChannel_Description": {
+      "v": 1,
+      "t": "송신기의 채널 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessTransmitter_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "무선 송신기의 채널을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceiver_SetChannel": {
+      "v": 1,
+      "t": "채널 설정",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceiver_SetChannel_Description": {
+      "v": 1,
+      "t": "수신기의 채널 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceiver_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "무선 수신기의 채널을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetDrive": {
+      "v": 1,
+      "t": "출력 배율 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetDrive_Description": {
+      "v": 1,
+      "t": "추진 블록의 출력 배율 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetDrive_ToolTip": {
+      "v": 1,
+      "t": "추진 블록의 출력 배율을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessor_TurnOn": {
+      "v": 1,
+      "t": "켬",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessor_TurnOn_Description": {
+      "v": 1,
+      "t": "탄약 처리기를 켬",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessor_TurnOn_ToolTip": {
+      "v": 1,
+      "t": "탄약 처리기를 켭니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessor_TurnOff": {
+      "v": 1,
+      "t": "끔",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessor_TurnOff_Description": {
+      "v": 1,
+      "t": "탄약 처리기를 끔",
+      "s": 0,
+      "d": ""
+    },
+    "AmmoProcessor_TurnOff_ToolTip": {
+      "v": 1,
+      "t": "탄약 처리기를 끕니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AllDecoy_SetPower": {
+      "v": 1,
+      "t": "소비 설정",
+      "s": 0,
+      "d": ""
+    },
+    "AllDecoy_SetPower_Description": {
+      "v": 1,
+      "t": "모든 동력식 유인체의 동력 소비량 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AllDecoy_SetPower_ToolTip": {
+      "v": 1,
+      "t": "열·소나·레이더 유인체의 동력 소비량을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoy_SetPower": {
+      "v": 1,
+      "t": "소비 설정",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoy_SetPower_Description": {
+      "v": 1,
+      "t": "열 유인체의 동력 소비량 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "HeatDecoy_SetPower_ToolTip": {
+      "v": 1,
+      "t": "열 유인체의 동력 소비량을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoy_SetPower": {
+      "v": 1,
+      "t": "소비 설정",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoy_SetPower_Description": {
+      "v": 1,
+      "t": "레이더 유인체의 동력 소비량 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "RadarDecoy_SetPower_ToolTip": {
+      "v": 1,
+      "t": "레이더 유인체의 동력 소비량을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoy_SetPower": {
+      "v": 1,
+      "t": "소비 설정",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoy_SetPower_Description": {
+      "v": 1,
+      "t": "소나 유인체의 동력 소비량 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SonarDecoy_SetPower_ToolTip": {
+      "v": 1,
+      "t": "소나 유인체의 동력 소비량을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffEmitter_SetMaterial": {
+      "v": 1,
+      "t": "소비 설정",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffEmitter_SetMaterial_Description": {
+      "v": 1,
+      "t": "채프 방출기 자재 소비량 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "ChaffEmitter_SetMaterial_ToolTip": {
+      "v": 1,
+      "t": "채프 방출기의 자재 소비량을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Refinery_SetOnOff": {
+      "v": 1,
+      "t": "켜기/끄기",
+      "s": 0,
+      "d": ""
+    },
+    "Refinery_SetOnOff_Description": {
+      "v": 1,
+      "t": "정제소 상태: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Refinery_SetOnOff_ToolTip": {
+      "v": 2,
+      "t": "정제소를 켜거나 끕니다.",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_TurnFakePointOnOff": {
+      "v": 1,
+      "t": "가상 설정점 켜기/끄기",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_TurnFakePointOnOff_Description": {
+      "v": 1,
+      "t": "가상 설정점 전환: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_TurnFakePointOnOff_ToolTip": {
+      "v": 1,
+      "t": "가상 설정점을 켜거나 끕니다.",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTo": {
+      "v": 1,
+      "t": "가상 설정점 값 설정",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTo_Description": {
+      "v": 1,
+      "t": "범용 PID의 가상 설정점 값 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTo_ToolTip": {
+      "v": 1,
+      "t": "범용 PID 테스트 자극을 설정합니다(테스트 자극 사용을 활성화하지는 않음에 유의).",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetChangeTo": {
+      "v": 1,
+      "t": "가상 설정점 가산값 설정",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetChangeTo_Description": {
+      "v": 1,
+      "t": "범용 PID의 가상 설정점 가산값 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetChangeTo_ToolTip": {
+      "v": 1,
+      "t": "이 값을 더해 범용 PID의 가상 설정점을 변경합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetMulTo": {
+      "v": 1,
+      "t": "가상 설정점 배율 설정",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetMulTo_Description": {
+      "v": 1,
+      "t": "범용 PID의 가상 설정점 배율 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetMulTo_ToolTip": {
+      "v": 1,
+      "t": "이 값을 곱해 범용 PID의 가상 설정점을 변경합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetModeTo": {
+      "v": 1,
+      "t": "모드 설정",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetModeTo_Description": {
+      "v": 1,
+      "t": "모드 설정: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetModeTo_ToolTip": {
+      "v": 1,
+      "t": "GP PID 제어기 모드를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetInput": {
+      "v": 1,
+      "t": "입력 설정",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetInput_Description": {
+      "v": 1,
+      "t": "입력 설정: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetInput_ToolTip": {
+      "v": 1,
+      "t": "GP PID에 사용할 입력을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetOutput": {
+      "v": 1,
+      "t": "출력 설정",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetOutput_Description": {
+      "v": 1,
+      "t": "출력 설정: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetOutput_ToolTip": {
+      "v": 1,
+      "t": "GP PID에 사용할 출력을 설정합니다(다른 모든 출력 비활성화).",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_AddOutput": {
+      "v": 1,
+      "t": "출력 추가",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_AddOutput_Description": {
+      "v": 1,
+      "t": "출력 추가: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_AddOutput_ToolTip": {
+      "v": 1,
+      "t": "GP PID에 사용할 출력을 추가합니다. 다른 출력은 계속 활성화됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_RemoveOutput": {
+      "v": 1,
+      "t": "출력 제거",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_RemoveOutput_Description": {
+      "v": 1,
+      "t": "출력 제거: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_RemoveOutput_ToolTip": {
+      "v": 1,
+      "t": "GP PID에 사용할 출력을 제거합니다. 다른 출력은 계속 활성화됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTypeTo": {
+      "v": 1,
+      "t": "PID 유형 설정(폐기 예정)",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTypeTo_Description": {
+      "v": 1,
+      "t": "GP PID 유형 설정값: [value] (폐기 예정)",
+      "s": 0,
+      "d": ""
+    },
+    "GPID_SetTypeTo_ToolTip": {
+      "v": 1,
+      "t": "범용 PID 유형을 설정합니다(폐기 예정).",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetTo": {
+      "v": 1,
+      "t": "최대 RPM 설정",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetTo_Description": {
+      "v": 1,
+      "t": "연료 엔진 최대 RPM 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetTo_ToolTip": {
+      "v": 1,
+      "t": "연료 엔진 최대 RPM을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetBatteryFractionTo": {
+      "v": 1,
+      "t": "배터리 충전 설정",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetBatteryFractionTo_Description": {
+      "v": 1,
+      "t": "연료 엔진 배터리 충전 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "FuelEngine_SetBatteryFractionTo_ToolTip": {
+      "v": 1,
+      "t": "연료 엔진 배터리 충전 비율을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetIntensityTo": {
+      "v": 1,
+      "t": "강도 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetIntensityTo_Description": {
+      "v": 1,
+      "t": "조명 강도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetIntensityTo_ToolTip": {
+      "v": 1,
+      "t": "조명 강도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetRangeTo": {
+      "v": 1,
+      "t": "범위 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetRangeTo_Description": {
+      "v": 1,
+      "t": "조명 범위 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetRangeTo_ToolTip": {
+      "v": 1,
+      "t": "조명 범위를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetColorTo": {
+      "v": 1,
+      "t": "색상 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetColorTo_Description": {
+      "v": 1,
+      "t": "조명 색상 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "조명 색상을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetConeAngleTo": {
+      "v": 1,
+      "t": "콘 각도 설정",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetConeAngleTo_Description": {
+      "v": 1,
+      "t": "스포트라이트 콘 각도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetConeAngleTo_ToolTip": {
+      "v": 1,
+      "t": "스포트라이트 콘 각도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetAzimuthAngleTo": {
+      "v": 1,
+      "t": "방위각 설정",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetAzimuthAngleTo_Description": {
+      "v": 1,
+      "t": "스포트라이트 방위각 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetAzimuthAngleTo_ToolTip": {
+      "v": 1,
+      "t": "스포트라이트 방위각을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetElevationAngleTo": {
+      "v": 1,
+      "t": "고도각 설정",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetElevationAngleTo_Description": {
+      "v": 1,
+      "t": "스포트라이트 고도각 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SpotLight_SetElevationAngleTo_ToolTip": {
+      "v": 1,
+      "t": "스포트라이트의 고도각을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_Warp": {
+      "v": 2,
+      "t": "강제 작동",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_Warp_Description": {
+      "v": 2,
+      "t": "거리와 상관없이 워프 드라이브 작동",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_Warp_ToolTip": {
+      "v": 2,
+      "t": "워프 드라이브를 강제로 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ComplexController_ActivateControl": {
+      "v": 1,
+      "t": "활성화",
+      "s": 0,
+      "d": ""
+    },
+    "ComplexController_ActivateControl_Description": {
+      "v": 1,
+      "t": "콤플렉스 제어 키 활성화: '[value]'",
+      "s": 0,
+      "d": ""
+    },
+    "ComplexController_ActivateControl_ToolTip": {
+      "v": 1,
+      "t": "콤플렉스 제어를 실행합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Sail_WinchInOut": {
+      "v": 1,
+      "t": "윈치 올리기/내리기",
+      "s": 0,
+      "d": ""
+    },
+    "Sail_WinchInOut_Description": {
+      "v": 1,
+      "t": "돛 윈치 상태: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Sail_WinchInOut_ToolTip": {
+      "v": 1,
+      "t": "돛을 감거나 풉니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Boiler_SetTo": {
+      "v": 1,
+      "t": "연소 속도 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Boiler_SetTo_Description": {
+      "v": 1,
+      "t": "보일러 연소 속도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Boiler_SetTo_ToolTip": {
+      "v": 1,
+      "t": "증기 보일러 연소 속도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetType": {
+      "v": 1,
+      "t": "유형 설정",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetType_Description": {
+      "v": 1,
+      "t": "연기 생성기 종류 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetType_ToolTip": {
+      "v": 1,
+      "t": "연기 생성기 방출 유형을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSpeed": {
+      "v": 1,
+      "t": "속도 설정",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSpeed_Description": {
+      "v": 1,
+      "t": "연기 생성기 속도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSpeed_ToolTip": {
+      "v": 1,
+      "t": "연기 생성기 방출 속도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSize": {
+      "v": 1,
+      "t": "크기 설정",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSize_Description": {
+      "v": 1,
+      "t": "연기 생성기 크기 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSize_ToolTip": {
+      "v": 1,
+      "t": "연기 생성기 방출 크기를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSmokeColor": {
+      "v": 1,
+      "t": "연기 색상 설정",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSmokeColor_Description": {
+      "v": 1,
+      "t": "연기 생성기 색상 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetSmokeColor_ToolTip": {
+      "v": 1,
+      "t": "연기 생성기의 연기 색상을 설정합니다. 불꽃 생성으로 설정된 경우에는 적용되지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetStandardSmoke": {
+      "v": 1,
+      "t": "표준 연기 색상 설정",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetStandardSmoke_Description": {
+      "v": 1,
+      "t": "연기 생성기의 연기 색상을 표준으로 설정",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeGenerator_SetStandardSmoke_ToolTip": {
+      "v": 1,
+      "t": "연기 생성기의 연기를 기본 색상으로 설정합니다. 불꽃 생성으로 설정된 경우에는 적용되지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispenser_Release": {
+      "v": 1,
+      "t": "연막 방출",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispenser_Release_Description": {
+      "v": 1,
+      "t": "연막 장치에서 연막 방출",
+      "s": 0,
+      "d": ""
+    },
+    "SmokeDispenser_Release_ToolTip": {
+      "v": 1,
+      "t": "연막 장치에서 연막을 강제로 방출합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetColorTo": {
+      "v": 1,
+      "t": "색상 설정",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetColorTo_Description": {
+      "v": 1,
+      "t": "LAMS 색상 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "LAMS 색상을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetRangeTo": {
+      "v": 1,
+      "t": "범위 설정",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetRangeTo_Description": {
+      "v": 1,
+      "t": "LAMS 범위 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetRangeTo_ToolTip": {
+      "v": 1,
+      "t": "LAMS 범위를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetAngleTo": {
+      "v": 1,
+      "t": "각도 설정",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetAngleTo_Description": {
+      "v": 1,
+      "t": "LAMS 각도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "LAMS_SetAngleTo_ToolTip": {
+      "v": 1,
+      "t": "LAMS 교전 각도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Video_On": {
+      "v": 1,
+      "t": "켬",
+      "s": 0,
+      "d": ""
+    },
+    "Video_On_Description": {
+      "v": 1,
+      "t": "비디오 스크린 켜기",
+      "s": 0,
+      "d": ""
+    },
+    "Video_On_ToolTip": {
+      "v": 1,
+      "t": "비디오 화면을 켜고 재생을 자동으로 시작합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Off": {
+      "v": 1,
+      "t": "끔",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Off_Description": {
+      "v": 1,
+      "t": "비디오 스크린 끄기",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Off_ToolTip": {
+      "v": 1,
+      "t": "비디오 화면을 끄고 재생을 자동으로 중지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Video_SetChannel": {
+      "v": 1,
+      "t": "채널 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Video_SetChannel_Description": {
+      "v": 1,
+      "t": "비디오 스크린 채널 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Video_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "원하는 채널을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Video_PreviousChannel": {
+      "v": 1,
+      "t": "이전 채널",
+      "s": 0,
+      "d": ""
+    },
+    "Video_PreviousChannel_Description": {
+      "v": 1,
+      "t": "비디오 스크린 채널을 이전 채널로 변경",
+      "s": 0,
+      "d": ""
+    },
+    "Video_PreviousChannel_ToolTip": {
+      "v": 1,
+      "t": "이전 유효 채널로 이동합니다. URL이 설정되었거나 카메라가 선택된 채널만 유효합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Video_NextChannel": {
+      "v": 1,
+      "t": "다음 채널",
+      "s": 0,
+      "d": ""
+    },
+    "Video_NextChannel_Description": {
+      "v": 1,
+      "t": "비디오 화면 채널을 다음 채널로 변경",
+      "s": 0,
+      "d": ""
+    },
+    "Video_NextChannel_ToolTip": {
+      "v": 1,
+      "t": "다음 유효 채널로 이동합니다. URL이 설정되었거나 카메라가 선택된 채널만 유효합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Play": {
+      "v": 1,
+      "t": "재생",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Play_Description": {
+      "v": 1,
+      "t": "비디오 재생",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Play_ToolTip": {
+      "v": 1,
+      "t": "비디오를 재생합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Pause": {
+      "v": 1,
+      "t": "일시 정지",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Pause_Description": {
+      "v": 1,
+      "t": "비디오 일시 정지",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Pause_ToolTip": {
+      "v": 1,
+      "t": "비디오를 일시 정지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Stop": {
+      "v": 1,
+      "t": "정지",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Stop_Description": {
+      "v": 1,
+      "t": "비디오 정지",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Stop_ToolTip": {
+      "v": 1,
+      "t": "비디오를 정지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Rewind": {
+      "v": 1,
+      "t": "되감기",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Rewind_Description": {
+      "v": 1,
+      "t": "비디오 되감기",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Rewind_ToolTip": {
+      "v": 1,
+      "t": "비디오를 30초 되감습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Video_FastForward": {
+      "v": 1,
+      "t": "빨리 감기",
+      "s": 0,
+      "d": ""
+    },
+    "Video_FastForward_Description": {
+      "v": 1,
+      "t": "비디오 빨리 감기",
+      "s": 0,
+      "d": ""
+    },
+    "Video_FastForward_ToolTip": {
+      "v": 1,
+      "t": "비디오를 30초 빨리 감습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Volume": {
+      "v": 1,
+      "t": "볼륨 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Volume_Description": {
+      "v": 1,
+      "t": "비디오 볼륨 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Video_Volume_ToolTip": {
+      "v": 1,
+      "t": "비디오 볼륨을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Video_MaxVolumeDistance": {
+      "v": 1,
+      "t": "최대 볼륨 거리 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Video_MaxVolumeDistance_Description": {
+      "v": 1,
+      "t": "최대 볼륨 거리 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Video_MaxVolumeDistance_ToolTip": {
+      "v": 1,
+      "t": "비디오 볼륨이 최대가 되는 거리를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_On": {
+      "v": 1,
+      "t": "켬",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_On_Description": {
+      "v": 1,
+      "t": "홀로그램 프로젝터 켜기",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_On_ToolTip": {
+      "v": 1,
+      "t": "홀로그램 프로젝터를 켭니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_Off": {
+      "v": 1,
+      "t": "끔",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_Off_Description": {
+      "v": 1,
+      "t": "홀로그램 프로젝터 끄기",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_Off_ToolTip": {
+      "v": 1,
+      "t": "홀로그램 프로젝터를 끕니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_ImageColor": {
+      "v": 1,
+      "t": "이미지 색상 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_ImageColor_Description": {
+      "v": 1,
+      "t": "투사되는 이미지 색상 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_ImageColor_ToolTip": {
+      "v": 1,
+      "t": "투사 이미지의 색상을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_TextColor": {
+      "v": 1,
+      "t": "텍스트 색상 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_TextColor_Description": {
+      "v": 1,
+      "t": "투사된 텍스트 색상 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Hologram_TextColor_ToolTip": {
+      "v": 1,
+      "t": "투사된 텍스트의 색상을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "MLE_SetTypeTo": {
+      "v": 1,
+      "t": "유형 설정",
+      "s": 0,
+      "d": ""
+    },
+    "MLE_SetTypeTo_Description": {
+      "v": 1,
+      "t": "미사일 레이저 방출기 유형 설정: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "MLE_SetTypeTo_ToolTip": {
+      "v": 1,
+      "t": "미사일 레이저 방출기 유형을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Play": {
+      "v": 1,
+      "t": "소리를 재생합니다",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Play_Description": {
+      "v": 1,
+      "t": "소리를 재생합니다",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Play_ToolTip": {
+      "v": 1,
+      "t": "소리를 재생합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Stop": {
+      "v": 1,
+      "t": "소리 중지",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Stop_Description": {
+      "v": 1,
+      "t": "소리 재생을 중지합니다",
+      "s": 0,
+      "d": ""
+    },
+    "SoundBlock_Stop_ToolTip": {
+      "v": 1,
+      "t": "소리 재생을 중지합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Misc_ConditionCategory": {
+      "v": 1,
+      "t": "기타",
+      "s": 0,
+      "d": ""
+    },
+    "ConditionNone": {
+      "v": 1,
+      "t": "없음",
+      "s": 0,
+      "d": ""
+    },
+    "ConditionNone_Description": {
+      "v": 1,
+      "t": "스스로는 절대 작동하지 않으며 주변 ACB의 종속입니다",
+      "s": 0,
+      "d": ""
+    },
+    "ConditionNone_ToolTip": {
+      "v": 1,
+      "t": "테스트 버튼으로 수동 실행하지 않는 한 작동하지 않습니다. 이 설정을 사용하면 ACB가 '종속 동작' ACB로 바뀌며, 유효한 조건으로 작동한 인접 ACB가 이 ACB를 실행할 수 있습니다. 이를 통해 여러 동작을 동시에 실행할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "OnStart": {
+      "v": 1,
+      "t": "시작",
+      "s": 0,
+      "d": ""
+    },
+    "OnStart_Description": {
+      "v": 1,
+      "t": "시작 시",
+      "s": 0,
+      "d": ""
+    },
+    "OnStart_ToolTip": {
+      "v": 1,
+      "t": "기체를 불러오거나 '플레이 상태에 투입할 때' 트리거됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ACBTakingDamage": {
+      "v": 1,
+      "t": "ACB가 피해를 입음",
+      "s": 0,
+      "d": ""
+    },
+    "ACBTakingDamage_Description": {
+      "v": 1,
+      "t": "ACB가 피해를 입을 때",
+      "s": 0,
+      "d": ""
+    },
+    "ACBTakingDamage_ToolTip": {
+      "v": 1,
+      "t": "ACB가 피해를 입을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Timer": {
+      "v": 1,
+      "t": "타이머",
+      "s": 0,
+      "d": ""
+    },
+    "Timer_Description": {
+      "v": 1,
+      "t": "매 [input]마다",
+      "s": 0,
+      "d": ""
+    },
+    "Timer_ToolTip": {
+      "v": 1,
+      "t": "X초마다 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ObjectPresence": {
+      "v": 1,
+      "t": "객체 존재",
+      "s": 0,
+      "d": ""
+    },
+    "ObjectPresence_Description": {
+      "v": 1,
+      "t": "객체가 [[min]..[max]] 범위 내에 [inverted?없는:있는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "ObjectPresence_ToolTip": {
+      "v": 1,
+      "t": "다른 기체, 플레이어, 블록 등의 물체가 ACB 전방의 일정 거리 안에 들어오면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "TimeOfDay": {
+      "v": 1,
+      "t": "시간대",
+      "s": 0,
+      "d": ""
+    },
+    "TimeOfDay_Description": {
+      "v": 1,
+      "t": "현재 시간이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "TimeOfDay_ToolTip": {
+      "v": 1,
+      "t": "하루 시간(24시간제)이 특정 범위에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "WithinResourceZone": {
+      "v": 1,
+      "t": "자원 구역 내",
+      "s": 0,
+      "d": ""
+    },
+    "WithinResourceZone_Description": {
+      "v": 1,
+      "t": "자원 구역 [inverted?밖에:안에] 있는 경우",
+      "s": 0,
+      "d": ""
+    },
+    "WithinResourceZone_ToolTip": {
+      "v": 1,
+      "t": "ACB가 자원 구역 안에 있으면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleStats_ConditionCategory": {
+      "v": 1,
+      "t": "기체 통계",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleHealth": {
+      "v": 1,
+      "t": "내구도",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleHealth_Description": {
+      "v": 1,
+      "t": "기체 내구도가 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleHealth_ToolTip": {
+      "v": 1,
+      "t": "기체 내구도가 일정 범위 안에 있으면 작동합니다. 단위는 백분율입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmo": {
+      "v": 2,
+      "t": "탄약 접근",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmo_Description": {
+      "v": 2,
+      "t": "기체의 탄약 공급 비율이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmo_ToolTip": {
+      "v": 2,
+      "t": "기체의 자재-탄약 허용치가 일정 범위 안에 있으면 작동합니다. 단위는 백분율입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuel": {
+      "v": 2,
+      "t": "연료 접근",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuel_Description": {
+      "v": 2,
+      "t": "기체의 연료 공급 비율이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuel_ToolTip": {
+      "v": 2,
+      "t": "기체의 자재-연료 접근 허용치가 일정 범위 안에 있으면 작동합니다. 단위는 백분율입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBattery": {
+      "v": 1,
+      "t": "배터리",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBattery_Description": {
+      "v": 1,
+      "t": "기체의 배터리 충전 비율이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBattery_ToolTip": {
+      "v": 1,
+      "t": "기체의 배터리 충전 비율이 특정 범위에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePower": {
+      "v": 1,
+      "t": "동력",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePower_Description": {
+      "v": 1,
+      "t": "기체의 가용 동력 비율이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePower_ToolTip": {
+      "v": 1,
+      "t": "기체의 최대 동력 대비 가용 동력 비율이 설정 범위 안에 있으면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleLaserAttack": {
+      "v": 1,
+      "t": "레이저 공격",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleLaserAttack_Description": {
+      "v": 2,
+      "t": "선체/포탑/스피너가 최근 [input] 동안 레이저 공격을 [inverted?받지 않은:받은] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleLaserAttack_ToolTip": {
+      "v": 2,
+      "t": "ACB가 장착된 선체, 포탑 또는 스피너가 최근 레이저 공격을 받았을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SteamPressure": {
+      "v": 2,
+      "t": "보일러 압력(가장 가까운)",
+      "s": 0,
+      "d": ""
+    },
+    "SteamPressure_Description": {
+      "v": 1,
+      "t": "가장 가까운 보일러 제어기의 압력이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "SteamPressure_ToolTip": {
+      "v": 1,
+      "t": "가장 가까운 보일러 제어기의 압력이 특정 범위에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAttitude_ConditionCategory": {
+      "v": 1,
+      "t": "기체 자세",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleSpeed": {
+      "v": 1,
+      "t": "속도",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleSpeed_Description": {
+      "v": 1,
+      "t": "기체 속도가 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleSpeed_ToolTip": {
+      "v": 1,
+      "t": "기체 속도가 특정 범위 내에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleForwardVelocity": {
+      "v": 1,
+      "t": "전진 속도",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleForwardVelocity_Description": {
+      "v": 1,
+      "t": "기체 전진 속도가 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleForwardVelocity_ToolTip": {
+      "v": 1,
+      "t": "기체의 전진 속도가 특정 범위에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePitch": {
+      "v": 1,
+      "t": "피치",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePitch_Description": {
+      "v": 1,
+      "t": "기체 피치가 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePitch_ToolTip": {
+      "v": 1,
+      "t": "기체 피치가 특정 범위 내에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleRoll": {
+      "v": 1,
+      "t": "롤",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleRoll_Description": {
+      "v": 1,
+      "t": "기체 롤이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleRoll_ToolTip": {
+      "v": 1,
+      "t": "기체 롤이 특정 범위 내에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitude": {
+      "v": 1,
+      "t": "고도",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitude_Description": {
+      "v": 1,
+      "t": "기체 고도가 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitude_ToolTip": {
+      "v": 1,
+      "t": "기체 고도(0은 평균 해수면)가 특정 범위에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverSeaOrTerrain": {
+      "v": 1,
+      "t": "해수면 또는 지형 위 고도",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverSeaOrTerrain_Description": {
+      "v": 1,
+      "t": "해수면 또는 지형을 기준으로 한 기체 고도가 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverSeaOrTerrain_ToolTip": {
+      "v": 1,
+      "t": "평균 해수면/지형 위 높이가 특정 범위 내에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverTerrain": {
+      "v": 1,
+      "t": "지형 위 고도",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverTerrain_Description": {
+      "v": 1,
+      "t": "지형을 기준으로 한 기체 고도가 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAltitudeOverTerrain_ToolTip": {
+      "v": 1,
+      "t": "기체의 지형(해저 포함) 위 고도가 특정 범위 내에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Control_ConditionCategory": {
+      "v": 1,
+      "t": "제어",
+      "s": 0,
+      "d": ""
+    },
+    "ControlYaw": {
+      "v": 1,
+      "t": "요 명령",
+      "s": 0,
+      "d": ""
+    },
+    "ControlYaw_Description": {
+      "v": 1,
+      "t": "요 명령이 [input]과 [inverted?일치하지 않는:일치하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "ControlYaw_ToolTip": {
+      "v": 1,
+      "t": "기체가 요 명령을 받을 때 트리거됩니다. '없음', '좌측', 또는 '우측'을 선택하고, 필요하다면 조건을 반대로 설정할 수 있음을 참고: (예: '요 명령이 '없음'이 아닐 때').",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPitch": {
+      "v": 1,
+      "t": "피치 명령",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPitch_Description": {
+      "v": 1,
+      "t": "피치 명령이 [input]과 [inverted?일치하지 않는:일치하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPitch_ToolTip": {
+      "v": 1,
+      "t": "기체가 피치 명령을 받을 때 작동합니다. '없음', '위', '아래' 중에서 선택하며, 필요하면 조건을 반전할 수 있습니다(예: 피치 명령이 '없음'이 아닐 때).",
+      "s": 0,
+      "d": ""
+    },
+    "ControlRoll": {
+      "v": 1,
+      "t": "롤 명령",
+      "s": 0,
+      "d": ""
+    },
+    "ControlRoll_Description": {
+      "v": 1,
+      "t": "롤 명령이 [input]과 [inverted?일치하지 않는:일치하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "ControlRoll_ToolTip": {
+      "v": 1,
+      "t": "기체가 롤 명령을 받을 때 트리거됩니다. '없음', '좌측 롤', 또는 '우측 롤'을 선택하고, 필요하다면 조건을 반대로 설정할 수 있음을 참고: (예: '롤 명령이 '없음'이 아닐 때').",
+      "s": 0,
+      "d": ""
+    },
+    "ControlStrafe": {
+      "v": 1,
+      "t": "횡이동 명령",
+      "s": 0,
+      "d": ""
+    },
+    "ControlStrafe_Description": {
+      "v": 1,
+      "t": "횡이동 명령이 [input]과 [inverted?일치하지 않는:일치하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "ControlStrafe_ToolTip": {
+      "v": 1,
+      "t": "기체가 횡이동 명령을 받을 때 트리거됩니다. '없음', '좌측으로 횡이동', 또는 '우측으로 횡이동' 중에서 선택하고, 필요시 조건을 반전시킬 수 있는 것도 참고:(예: \"횡이동 명령이 '없음'이 아닐 때\").",
+      "s": 0,
+      "d": ""
+    },
+    "ControlHover": {
+      "v": 1,
+      "t": "호버 명령",
+      "s": 0,
+      "d": ""
+    },
+    "ControlHover_Description": {
+      "v": 1,
+      "t": "호버 명령이 [input]과 [inverted?일치하지 않는:일치하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "ControlHover_ToolTip": {
+      "v": 1,
+      "t": "기체가 호버 명령을 받을 때 트리거됩니다. '없음', '위로 호버', 또는 '아래로 호버' 중에서 선택하고, 필요시 조건을 반전시킬 수 있는 것도 참고:(예: \"호버 명령이 '없음'이 아닐 때\").",
+      "s": 0,
+      "d": ""
+    },
+    "MiscHigh": {
+      "v": 1,
+      "t": "기타 입력 높음",
+      "s": 0,
+      "d": ""
+    },
+    "MiscHigh_Description": {
+      "v": 1,
+      "t": "기타 입력 [input] 명령이 0보다 [inverted?높지 않은:높은] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "MiscHigh_ToolTip": {
+      "v": 1,
+      "t": "기체가 양수 기타 명령(A, B, C, D 또는 E 중 선택)을 받을 때 트리거합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPropulsion": {
+      "v": 1,
+      "t": "추진 명령",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPropulsion_Description": {
+      "v": 1,
+      "t": "추진 명령이 [input]과 [inverted?일치하지 않는:일치하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "ControlPropulsion_ToolTip": {
+      "v": 1,
+      "t": "기체가 주 구동을 증가 또는 감소시키는 명령을 받거나 전진/후진 축을 사용할 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "MainDrive": {
+      "v": 1,
+      "t": "주 구동 명령",
+      "s": 0,
+      "d": ""
+    },
+    "MainDrive_Description": {
+      "v": 1,
+      "t": "기체 주 구동 명령이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "MainDrive_ToolTip": {
+      "v": 1,
+      "t": "기체의 주 구동 명령값이 지정 범위 안에 있으면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryDrive": {
+      "v": 1,
+      "t": "보조 구동 명령",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryDrive_Description": {
+      "v": 1,
+      "t": "기체 보조 구동 명령이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryDrive_ToolTip": {
+      "v": 1,
+      "t": "기체의 보조 구동 명령값이 지정 범위 안에 있으면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "TertiaryDrive": {
+      "v": 1,
+      "t": "3차 구동 명령",
+      "s": 0,
+      "d": ""
+    },
+    "TertiaryDrive_Description": {
+      "v": 1,
+      "t": "기체 3차 구동 명령이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "TertiaryDrive_ToolTip": {
+      "v": 1,
+      "t": "기체의 3차 구동 명령값이 지정 범위 안에 있으면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "PrimaryPropCommand": {
+      "v": 2,
+      "t": "1차 STIM 구동 명령",
+      "s": 0,
+      "d": ""
+    },
+    "PrimaryPropCommand_Description": {
+      "v": 1,
+      "t": "기체 1차 STIM 구동 명령이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "PrimaryPropCommand_ToolTip": {
+      "v": 1,
+      "t": "기체의 1차 STIM 구동 명령값(콤플렉스 제어기, 구동 유지 장치 등)이 지정 범위 안에 있으면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryPropCommand": {
+      "v": 2,
+      "t": "2차 STIM 구동 명령",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryPropCommand_Description": {
+      "v": 1,
+      "t": "기체 2차 STIM 구동 명령이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "SecondaryPropCommand_ToolTip": {
+      "v": 1,
+      "t": "기체의 2차 STIM 구동 명령값(콤플렉스 제어기, 구동 유지 장치 등)이 지정 범위 안에 있으면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "TertiarPropCommand": {
+      "v": 2,
+      "t": "3차 STIM 구동 명령",
+      "s": 0,
+      "d": ""
+    },
+    "TertiarPropCommand_Description": {
+      "v": 1,
+      "t": "기체 3차 STIM 구동 명령이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "TertiarPropCommand_ToolTip": {
+      "v": 1,
+      "t": "기체의 3차 STIM 구동 명령값(콤플렉스 제어기, 구동 유지 장치 등)이 지정 범위 안에 있으면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Enemy_ConditionCategory": {
+      "v": 1,
+      "t": "적",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyRange": {
+      "v": 1,
+      "t": "거리",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyRange_Description": {
+      "v": 1,
+      "t": "[[min]..[max]] 거리 범위 내에 적이 [inverted?없는:있는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyRange_ToolTip": {
+      "v": 1,
+      "t": "탐지된 적 기체와의 거리가 특정 범위 안에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyAltitude": {
+      "v": 1,
+      "t": "고도",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyAltitude_Description": {
+      "v": 1,
+      "t": "고도가 [[min]..[max]] 범위인 적이 [inverted?없는:있는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyAltitude_ToolTip": {
+      "v": 1,
+      "t": "감지된 적 기체가 특정 고도 범위 안에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyBearing": {
+      "v": 1,
+      "t": "방위각",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyBearing_Description": {
+      "v": 1,
+      "t": "[[min]..[max]] 방위각 범위 내에 적이 [inverted?없는:있는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyBearing_ToolTip": {
+      "v": 1,
+      "t": "탐지된 적의 방위각(요각)이 일정 범위 안에 있으면 작동합니다. 예를 들어 -20°~20°는 기체 정면을 기준으로 한 범위입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySpeed": {
+      "v": 1,
+      "t": "속도",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySpeed_Description": {
+      "v": 1,
+      "t": "속도가 [[min]..[max]] 범위인 적이 [inverted?없는:있는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "EnemySpeed_ToolTip": {
+      "v": 1,
+      "t": "탐지된 적의 속도가 일정 범위 안에 있으면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyHealth": {
+      "v": 1,
+      "t": "내구도",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyHealth_Description": {
+      "v": 1,
+      "t": "내구도가 [[min]..[max]] 범위인 적이 [inverted?없는:있는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyHealth_ToolTip": {
+      "v": 1,
+      "t": "적 기체의 내구도 비율이 일정 범위 안에 있으면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyPower": {
+      "v": 1,
+      "t": "동력",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyPower_Description": {
+      "v": 1,
+      "t": "최대 동력이 [[min]..[max]] 범위인 적이 [inverted?없는:있는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyPower_ToolTip": {
+      "v": 1,
+      "t": "최대 동력이 설정 범위 안에 있는 적이 있으면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "HostileMissile": {
+      "v": 1,
+      "t": "미사일 / 어뢰",
+      "s": 0,
+      "d": ""
+    },
+    "HostileMissile_Description": {
+      "v": 1,
+      "t": "[[min]..[max]] 범위 내에 [input]이 [inverted?없는:있는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "HostileMissile_ToolTip": {
+      "v": 1,
+      "t": "미사일 또는 어뢰가 기체로부터 특정 거리 범위 안에서 탐지될 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Target_ConditionCategory": {
+      "v": 1,
+      "t": "목표",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyRange": {
+      "v": 1,
+      "t": "거리",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyRange_Description": {
+      "v": 1,
+      "t": "채널 [input]에서 지정한 적과의 거리가 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyRange_ToolTip": {
+      "v": 1,
+      "t": "ACB가 메인프레임의 통신을 가로채려면 무선 송신기와 수신기가 모두 통신 중이어야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyAltitude": {
+      "v": 1,
+      "t": "고도",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyAltitude_Description": {
+      "v": 1,
+      "t": "채널 [input]에서 지정한 적의 고도가 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyAltitude_ToolTip": {
+      "v": 1,
+      "t": "ACB가 메인프레임의 통신을 가로채려면 무선 송신기와 수신기가 모두 통신 중이어야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyBearing": {
+      "v": 1,
+      "t": "방위각",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyBearing_Description": {
+      "v": 1,
+      "t": "채널 [input]에서 지정한 적의 방위각이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyBearing_ToolTip": {
+      "v": 1,
+      "t": "ACB가 메인프레임의 통신을 가로채려면 무선 송신기와 수신기가 모두 통신 중이어야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemySpeed": {
+      "v": 1,
+      "t": "속도",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemySpeed_Description": {
+      "v": 2,
+      "t": "채널 [input]에서 지정한 적의 속도가 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemySpeed_ToolTip": {
+      "v": 1,
+      "t": "ACB가 메인프레임의 통신을 가로채려면 무선 송신기와 수신기가 모두 통신 중이어야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyHealth": {
+      "v": 1,
+      "t": "내구도",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyHealth_Description": {
+      "v": 2,
+      "t": "채널 [input]에서 지정한 적의 내구도가 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyHealth_ToolTip": {
+      "v": 1,
+      "t": "ACB가 메인프레임의 통신을 가로채려면 무선 송신기와 수신기가 모두 통신 중이어야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyPower": {
+      "v": 1,
+      "t": "동력",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyPower_Description": {
+      "v": 1,
+      "t": "채널 [input]에서 지정한 적의 최대 동력이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyPower_ToolTip": {
+      "v": 1,
+      "t": "ACB가 메인프레임의 통신을 가로채려면 무선 송신기와 수신기가 모두 통신 중이어야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Units_RadsPerSecond": {
+      "v": 1,
+      "t": "라디안/초",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScramblers": {
+      "v": 2,
+      "t": "ECM 신호 재머",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScramblers_Tooltip": {
+      "v": 2,
+      "t": "신호 재머 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScrambler_SetPower": {
+      "v": 1,
+      "t": "소비 설정",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScrambler_SetPower_Description": {
+      "v": 2,
+      "t": "신호 재머의 동력 소비량 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "SensorScrambler_SetPower_ToolTip": {
+      "v": 2,
+      "t": "신호 재머의 동력 소비량을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Release": {
+      "v": 1,
+      "t": "기체 해제",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Release_Description": {
+      "v": 1,
+      "t": "현재 보유 중인 기체 방출",
+      "s": 0,
+      "d": ""
+    },
+    "Spawner_Release_ToolTip": {
+      "v": 1,
+      "t": "현재 보유 중인 기체를 방출합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Units_RPM": {
+      "v": 1,
+      "t": "RPM",
+      "s": 0,
+      "d": ""
+    },
+    "Units_CubeMeters": {
+      "v": 1,
+      "t": "세제곱미터",
+      "s": 0,
+      "d": ""
+    },
+    "Doors": {
+      "v": 1,
+      "t": "문",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Tooltip": {
+      "v": 1,
+      "t": "문 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "RingShields": {
+      "v": 1,
+      "t": "링 실드",
+      "s": 0,
+      "d": ""
+    },
+    "RingShields_Tooltip": {
+      "v": 1,
+      "t": "링 실드 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Open": {
+      "v": 1,
+      "t": "열기",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Open_Description": {
+      "v": 1,
+      "t": "문 열기",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Open_ToolTip": {
+      "v": 1,
+      "t": "문을 엽니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Close": {
+      "v": 1,
+      "t": "닫기",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Close_Description": {
+      "v": 1,
+      "t": "문 닫기",
+      "s": 0,
+      "d": ""
+    },
+    "Doors_Close_ToolTip": {
+      "v": 1,
+      "t": "문을 닫습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetDriveTo": {
+      "v": 1,
+      "t": "기본 구동 강도 설정",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetDriveTo_Description": {
+      "v": 1,
+      "t": "링 실드의 기본 구동 강도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetDriveTo_ToolTip": {
+      "v": 1,
+      "t": "링 실드의 기본 구동 강도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetPowerScaleTo": {
+      "v": 1,
+      "t": "출력 배율 설정",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetPowerScaleTo_Description": {
+      "v": 1,
+      "t": "링 실드 출력 배율 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "RingShield_SetPowerScaleTo_ToolTip": {
+      "v": 1,
+      "t": "링 실드의 출력 배율을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "OnLoadedOrBuilt": {
+      "v": 1,
+      "t": "불러왔거나 제작됨",
+      "s": 0,
+      "d": ""
+    },
+    "OnLoadedOrBuilt_Description": {
+      "v": 1,
+      "t": "불러왔거나 제작되었을 때",
+      "s": 0,
+      "d": ""
+    },
+    "OnLoadedOrBuilt_ToolTip": {
+      "v": 1,
+      "t": "기체를 불러오거나 '플레이 상태에 투입하거나' 제작했을 때 트리거됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestSubconstructHealth": {
+      "v": 2,
+      "t": "가장 가까운 서브오브젝트 내구도",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestSubconstructHealth_Description": {
+      "v": 1,
+      "t": "가장 가까운 서브오브젝트의 내구도가 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestSubconstructHealth_ToolTip": {
+      "v": 1,
+      "t": "가장 가까운 서브오브젝트 내구도(백분율)가 특정 범위 내에 있을 때 트리거됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmoQuantity": {
+      "v": 2,
+      "t": "탄약 접근 최대",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmoQuantity_Description": {
+      "v": 2,
+      "t": "기체의 최대 탄약 공급량이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleAmmoQuantity_ToolTip": {
+      "v": 2,
+      "t": "기체의 최대 자재-탄약 허용량이 특정 수량 범위에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuelQuantity": {
+      "v": 2,
+      "t": "연료 접근 최대",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuelQuantity_Description": {
+      "v": 2,
+      "t": "기체의 최대 연료 공급량이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleFuelQuantity_ToolTip": {
+      "v": 2,
+      "t": "기체의 최대 자재-연료 허용량이 특정 범위에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBatteryQuantity": {
+      "v": 1,
+      "t": "배터리 저장량",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBatteryQuantity_Description": {
+      "v": 1,
+      "t": "기체의 배터리 저장량이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleBatteryQuantity_ToolTip": {
+      "v": 1,
+      "t": "기체의 배터리 저장량이 설정 범위 안에 들어오면 지정된 동작을 트리거합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePowerQuantity": {
+      "v": 1,
+      "t": "가용 동력량",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePowerQuantity_Description": {
+      "v": 1,
+      "t": "기체의 가용 동력량이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehiclePowerQuantity_ToolTip": {
+      "v": 1,
+      "t": "기체의 가용 동력량이 설정 범위 안에 있으면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterial": {
+      "v": 1,
+      "t": "자재",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterial_Description": {
+      "v": 2,
+      "t": "기체의 자재 잔량 비율(%)이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterial_ToolTip": {
+      "v": 1,
+      "t": "기체의 미사용 자재 공급 비율이 특정 범위에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterialQuantity": {
+      "v": 1,
+      "t": "자재량",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterialQuantity_Description": {
+      "v": 1,
+      "t": "기체의 자재량이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "VehicleMaterialQuantity_ToolTip": {
+      "v": 1,
+      "t": "기체의 자재 보유량이 설정 범위 안에 들어오면 지정된 동작을 트리거합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestGearboxRPM": {
+      "v": 2,
+      "t": "증기 RPM (가장 가까운 것)",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestGearboxRPM_Description": {
+      "v": 1,
+      "t": "가장 가까운 증기 기관 기어박스의 RPM이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "ClosestGearboxRPM_ToolTip": {
+      "v": 2,
+      "t": "가장 가까운 증기 기관 기어박스의 RPM이 특정 범위에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "HighestGearboxRPM": {
+      "v": 2,
+      "t": "증기 RPM (최대)",
+      "s": 0,
+      "d": ""
+    },
+    "HighestGearboxRPM_Description": {
+      "v": 1,
+      "t": "증기 기관 기어박스의 최고 RPM이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "HighestGearboxRPM_ToolTip": {
+      "v": 2,
+      "t": "증기 기관 기어박스의 최고 RPM이 특정 범위에 있을 때 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyVolume": {
+      "v": 1,
+      "t": "부피",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyVolume_Description": {
+      "v": 1,
+      "t": "부피이 [[min]..[max]] 범위인 적이 [inverted?없는:있는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "EnemyVolume_ToolTip": {
+      "v": 1,
+      "t": "적 기체의 부피가 지정 범위 안에 있으면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyVolume": {
+      "v": 1,
+      "t": "부피",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyVolume_Description": {
+      "v": 1,
+      "t": "채널 [input]에서 지정한 적의 부피이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyVolume_ToolTip": {
+      "v": 1,
+      "t": "ACB가 메인프레임의 통신을 가로채려면 무선 송신기와 수신기가 모두 통신 중이어야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_AmmoStorageRestriction": {
+      "v": 2,
+      "t": "자재/에너지 저장량 제한 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_AmmoStorageRestriction_Description": {
+      "v": 2,
+      "t": "자재/에너지 저장량 제한 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Weapon_AmmoStorageRestriction_ToolTip": {
+      "v": 2,
+      "t": "발사(또는 재장전)에 필요한 최소 자재/에너지 저장 비율을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetYaw": {
+      "v": 1,
+      "t": "요 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetYaw_Description": {
+      "v": 1,
+      "t": "요 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetYaw_ToolTip": {
+      "v": 1,
+      "t": "추력의 요 각도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetPitch": {
+      "v": 1,
+      "t": "피치 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetPitch_Description": {
+      "v": 1,
+      "t": "피치 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetPitch_ToolTip": {
+      "v": 1,
+      "t": "추력의 피치 각도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Control surfaces": {
+      "v": 1,
+      "t": "조종면 구성 요소 제어",
+      "s": 0,
+      "d": ""
+    },
+    "ControlSurface_Tooltip": {
+      "v": 1,
+      "t": "조종면 블록 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverLandTo": {
+      "v": 1,
+      "t": "육지 상 최소 고도 설정",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverLandTo_Description": {
+      "v": 1,
+      "t": "AI 지상 최소 고도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverLandTo_ToolTip": {
+      "v": 1,
+      "t": "육지 상 최소 고도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverWaterTo": {
+      "v": 1,
+      "t": "수상 최소 고도 설정",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverWaterTo_Description": {
+      "v": 1,
+      "t": "AI 수상 최소 고도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMinAltitudeOverWaterTo_ToolTip": {
+      "v": 1,
+      "t": "수상 최소 고도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMaxAltitudeTo": {
+      "v": 1,
+      "t": "최대 고도 설정",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMaxAltitudeTo_Description": {
+      "v": 1,
+      "t": "AI의 최대 고도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetMaxAltitudeTo_ToolTip": {
+      "v": 1,
+      "t": "최대 고도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetCombatAltitudeTo": {
+      "v": 1,
+      "t": "전투/호버 고도 설정",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetCombatAltitudeTo_Description": {
+      "v": 1,
+      "t": "공중 AI의 전투/호버 고도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AerialCard_SetCombatAltitudeTo_ToolTip": {
+      "v": 1,
+      "t": "전투/호버 고도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ControlSurface_SetPowerScale": {
+      "v": 1,
+      "t": "출력 배율 설정",
+      "s": 0,
+      "d": ""
+    },
+    "ControlSurface_SetPowerScale_Description": {
+      "v": 1,
+      "t": "출력 배율 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "ControlSurface_SetPowerScale_ToolTip": {
+      "v": 1,
+      "t": "조종면 블록의 출력 배율을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannons": {
+      "v": 1,
+      "t": "파티클 캐논",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannons_Tooltip": {
+      "v": 1,
+      "t": "파티클 캐논 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerators": {
+      "v": 1,
+      "t": "커스텀 제트 발전기",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerators_Tooltip": {
+      "v": 1,
+      "t": "커스텀 제트 발전기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBearingAverage": {
+      "v": 1,
+      "t": "방위 평균",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBearingAverage_Description": {
+      "v": 1,
+      "t": "방위 평균 간격 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetBearingAverage_ToolTip": {
+      "v": 1,
+      "t": "방위 평균 기간을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetRangeAverage": {
+      "v": 1,
+      "t": "거리 평균",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetRangeAverage_Description": {
+      "v": 1,
+      "t": "거리 평균 간격 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetRangeAverage_ToolTip": {
+      "v": 1,
+      "t": "거리 평균 기간을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetVelocityAverage": {
+      "v": 1,
+      "t": "속도 평균",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetVelocityAverage_Description": {
+      "v": 1,
+      "t": "속도 평균 간격 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetVelocityAverage_ToolTip": {
+      "v": 1,
+      "t": "속도 평균 기간을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetMinimumDetections": {
+      "v": 1,
+      "t": "최소 탐지 수",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetMinimumDetections_Description": {
+      "v": 1,
+      "t": "평균을 내기 위한 최소 탐지 수 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetMinimumDetections_ToolTip": {
+      "v": 1,
+      "t": "평균을 내기 위한 최소 탐지 수를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetTrackerMode": {
+      "v": 1,
+      "t": "추적기 모드 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetTrackerMode_Description": {
+      "v": 1,
+      "t": "추적기 할당 모드 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Mainframe_SetTrackerMode_ToolTip": {
+      "v": 1,
+      "t": "추적기 할당 모드를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Aimpoint_SetType": {
+      "v": 1,
+      "t": "조준점 유형 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Aimpoint_SetType_Description": {
+      "v": 1,
+      "t": "조준점 유형 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Aimpoint_SetType_ToolTip": {
+      "v": 1,
+      "t": "조준점 유형을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetChargeTime": {
+      "v": 1,
+      "t": "충전 시간 설정",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetChargeTime_Description": {
+      "v": 1,
+      "t": "PAC 충전 시간 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetChargeTime_ToolTip": {
+      "v": 1,
+      "t": "파티클 캐논의 충전 시간을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetDamageType": {
+      "v": 1,
+      "t": "입자 유형 설정",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetDamageType_Description": {
+      "v": 1,
+      "t": "PAC 입자 유형 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "ParticleCannon_SetDamageType_ToolTip": {
+      "v": 1,
+      "t": "입자 유형을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetMaxThrustFraction": {
+      "v": 1,
+      "t": "사용할 추력 비율 설정",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetMaxThrustFraction_Description": {
+      "v": 1,
+      "t": "제트 발전기 사용 추력 비율 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetMaxThrustFraction_ToolTip": {
+      "v": 1,
+      "t": "제트 발전기 사용 추력 비율을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModePower": {
+      "v": 1,
+      "t": "출력을 동력으로 설정",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModePower_Description": {
+      "v": 1,
+      "t": "출력을 동력으로 변경",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModePower_ToolTip": {
+      "v": 1,
+      "t": "출력 형식을 동력으로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModeEnergy": {
+      "v": 1,
+      "t": "출력을 에너지로 설정",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModeEnergy_Description": {
+      "v": 1,
+      "t": "출력을 에너지로 변경",
+      "s": 0,
+      "d": ""
+    },
+    "JetGenerator_SetOutputModeEnergy_ToolTip": {
+      "v": 1,
+      "t": "출력 형식을 에너지로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "OnPressQ": {
+      "v": 1,
+      "t": "상호작용",
+      "s": 0,
+      "d": ""
+    },
+    "OnPressQ_Description": {
+      "v": 1,
+      "t": "빌드 모드 외부에서 상호작용할 때",
+      "s": 0,
+      "d": ""
+    },
+    "OnPressQ_ToolTip": {
+      "v": 1,
+      "t": "빌드 모드가 아닐 때 블록을 바라보고 상호작용하면 작동합니다(기본 키: <<Q>>).",
+      "s": 0,
+      "d": ""
+    },
+    "HostileCram": {
+      "v": 1,
+      "t": "CRAM",
+      "s": 0,
+      "d": ""
+    },
+    "HostileCram_Description": {
+      "v": 1,
+      "t": "[[min]..[max]] 범위 내에 CRAM 포탄이 [inverted?없는:있는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "HostileCram_ToolTip": {
+      "v": 1,
+      "t": "탐지된 CRAM 포탄이 일정 거리 범위 안에 들어오면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionError": {
+      "v": 1,
+      "t": "탐지 오차",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionError_Description": {
+      "v": 1,
+      "t": "채널 [input]에서 지정한 적의 탐지 오차가 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionError_ToolTip": {
+      "v": 1,
+      "t": "ACB가 메인프레임의 통신을 가로채려면 무선 송신기와 수신기가 모두 통신 중이어야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionSignature": {
+      "v": 1,
+      "t": "피탐지 신호 특성",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionSignature_Description": {
+      "v": 1,
+      "t": "채널 [input]에서 지정한 적의 [extraInput] 신호 특성이 [[min]..[max]] 범위에 [inverted?속하지 않는:속하는] 경우",
+      "s": 0,
+      "d": ""
+    },
+    "TargetedEnemyDetectionSignature_ToolTip": {
+      "v": 1,
+      "t": "ACB가 메인프레임의 통신을 가로채려면 무선 송신기와 수신기가 모두 통신 중이어야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetShadowTo": {
+      "v": 1,
+      "t": "그림자 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetShadowTo_Description": {
+      "v": 1,
+      "t": "조명의 그림자 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Light_SetShadowTo_ToolTip": {
+      "v": 1,
+      "t": "조명의 그림자가 생성되는 방식을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpads": {
+      "v": 1,
+      "t": "발사대",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpads_Tooltip": {
+      "v": 1,
+      "t": "발사대 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpad_SetColorTo": {
+      "v": 1,
+      "t": "연기 색상 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpad_SetColorTo_Description": {
+      "v": 1,
+      "t": "발사대 연기 색상 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Launchpad_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "발사대 연기 색상을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetColorTo": {
+      "v": 1,
+      "t": "연기 색상 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetColorTo_Description": {
+      "v": 1,
+      "t": "제트 연기 색상 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_SetColorTo_ToolTip": {
+      "v": 1,
+      "t": "제트 연기 색을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValves": {
+      "v": 1,
+      "t": "증기 밸브",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValves_Tooltip": {
+      "v": 1,
+      "t": "증기 밸브 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceOpen": {
+      "v": 1,
+      "t": "밸브 열기",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceOpen_Description": {
+      "v": 1,
+      "t": "압력 설정에 관계없이 밸브 열기(파손 감지 시에는 해당 보호 동작이 우선함)",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceOpen_ToolTip": {
+      "v": 1,
+      "t": "증기 밸브를 엽니다.",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceClosed": {
+      "v": 1,
+      "t": "밸브 닫기",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceClosed_Description": {
+      "v": 1,
+      "t": "압력 설정에 관계없이 밸브 닫기",
+      "s": 0,
+      "d": ""
+    },
+    "SteamValve_ForceClosed_ToolTip": {
+      "v": 1,
+      "t": "증기 밸브를 닫습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_WarpIfDistanceIsPossible": {
+      "v": 1,
+      "t": "작동",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_WarpIfDistanceIsPossible_Description": {
+      "v": 1,
+      "t": "목표 점프가 가능하면 워프 드라이브 작동",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_WarpIfDistanceIsPossible_ToolTip": {
+      "v": 1,
+      "t": "워프 드라이브를 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetTargetDistance": {
+      "v": 1,
+      "t": "목표 거리 설정",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetTargetDistance_Description": {
+      "v": 1,
+      "t": "목표 거리 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetTargetDistance_ToolTip": {
+      "v": 1,
+      "t": "워프할 거리를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetChargeRate": {
+      "v": 1,
+      "t": "충전 속도 설정",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetChargeRate_Description": {
+      "v": 1,
+      "t": "워프 충전 속도 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "WarpDrive_SetChargeRate_ToolTip": {
+      "v": 1,
+      "t": "워프 로드 충전 속도를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Will": {
+      "v": 1,
+      "t": ">동작: </color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Will2": {
+      "v": 1,
+      "t": "동작: ",
+      "s": 0,
+      "d": ""
+    },
+    "String_And": {
+      "v": 1,
+      "t": ">\n그리고 </color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_And2": {
+      "v": 1,
+      "t": "\n와",
+      "s": 0,
+      "d": ""
+    },
+    "String_TriggerThisAcb": {
+      "v": 1,
+      "t": "이 ACB 작동(‘테스트’ 버튼과 동일)\n{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToActivate": {
+      "v": 1,
+      "t": "활성화하려면 <<Q>>를 누르세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels": {
+      "v": 1,
+      "t": "차륜",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_Tooltip": {
+      "v": 1,
+      "t": "차륜 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringForceTo": {
+      "v": 1,
+      "t": "스프링 힘 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringForceTo_Description": {
+      "v": 1,
+      "t": "차륜 스프링 힘 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringForceTo_ToolTip": {
+      "v": 1,
+      "t": "차륜 스프링 힘을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetExtensionLengthTo": {
+      "v": 1,
+      "t": "연장 길이 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetExtensionLengthTo_Description": {
+      "v": 1,
+      "t": "차륜 연장 길이 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetExtensionLengthTo_ToolTip": {
+      "v": 1,
+      "t": "차륜 연장 길이를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringLengthTo": {
+      "v": 1,
+      "t": "스프링 길이 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringLengthTo_Description": {
+      "v": 1,
+      "t": "차륜 스프링 길이 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSpringLengthTo_ToolTip": {
+      "v": 1,
+      "t": "차륜 스프링 길이를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetForwardFrictionTo": {
+      "v": 1,
+      "t": "전방 마찰 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetForwardFrictionTo_Description": {
+      "v": 1,
+      "t": "차륜 전방 마찰 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetForwardFrictionTo_ToolTip": {
+      "v": 1,
+      "t": "차륜 전방 마찰을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSideFrictionTo": {
+      "v": 1,
+      "t": "측면 마찰 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSideFrictionTo_Description": {
+      "v": 1,
+      "t": "차륜 측면 마찰 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetSideFrictionTo_ToolTip": {
+      "v": 1,
+      "t": "차륜 측면 마찰을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperBumpForceTo": {
+      "v": 1,
+      "t": "댐퍼 범프 힘 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperBumpForceTo_Description": {
+      "v": 1,
+      "t": "차륜 댐퍼 범프 힘 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperBumpForceTo_ToolTip": {
+      "v": 1,
+      "t": "차륜 댐퍼 범프 힘을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperReboundForceTo": {
+      "v": 1,
+      "t": "댐퍼 리바운드 힘 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperReboundForceTo_Description": {
+      "v": 1,
+      "t": "차륜 댐퍼 리바운드 힘 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetDamperReboundForceTo_ToolTip": {
+      "v": 1,
+      "t": "차륜 댐퍼 리바운드 힘을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetAxleOffsetTo": {
+      "v": 1,
+      "t": "액슬 오프셋 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetAxleOffsetTo_Description": {
+      "v": 1,
+      "t": "차륜 액슬 오프셋 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Wheels_SetAxleOffsetTo_ToolTip": {
+      "v": 1,
+      "t": "차륜 액슬 오프셋을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "String_And_Nand": {
+      "v": 1,
+      "t": "\n와 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "WirelessReceivers_Tooltip": {
+      "v": 1,
+      "t": "무선 수신기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "MissileWirelessTransmitters": {
+      "v": 1,
+      "t": "미사일 무선 송신기",
+      "s": 0,
+      "d": ""
+    },
+    "MissileWirelessTransmitters_Tooltip": {
+      "v": 1,
+      "t": "미사일 무선 송신기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "MissileWirelessReceivers": {
+      "v": 1,
+      "t": "미사일 무선 수신기",
+      "s": 0,
+      "d": ""
+    },
+    "MissileWirelessReceivers_Tooltip": {
+      "v": 1,
+      "t": "미사일 무선 수신기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "MissileTransmitter_SetChannel": {
+      "v": 1,
+      "t": "미사일 무선 송신기 채널 설정",
+      "s": 0,
+      "d": ""
+    },
+    "MissileTransmitter_SetChannel_Description": {
+      "v": 1,
+      "t": "미사일 무선 송신기 채널 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "MissileTransmitter_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "미사일 무선 송신기 채널을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "MissileReceiver_SetChannel": {
+      "v": 1,
+      "t": "미사일 무선 수신기 채널 설정",
+      "s": 0,
+      "d": ""
+    },
+    "MissileReceiver_SetChannel_Description": {
+      "v": 1,
+      "t": "미사일 무선 수신기 채널 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "MissileReceiver_SetChannel_ToolTip": {
+      "v": 1,
+      "t": "미사일 무선 수신기 채널을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBars": {
+      "v": 1,
+      "t": "안티롤 바",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBars_Tooltip": {
+      "v": 1,
+      "t": "안티롤 바 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBar_SetStabilizationForceTo": {
+      "v": 1,
+      "t": "안정화 힘 설정",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBar_SetStabilizationForceTo_Description": {
+      "v": 1,
+      "t": "안티롤 바의 안정화 힘 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AntiRollBar_SetStabilizationForceTo_ToolTip": {
+      "v": 1,
+      "t": "안티롤 바 안정화 힘을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet": {
+      "v": 1,
+      "t": "고정식 발판",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Tooltip": {
+      "v": 1,
+      "t": "고정식 발판 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Clamp": {
+      "v": 1,
+      "t": "클램프",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Clamp_Description": {
+      "v": 1,
+      "t": "발판 고정",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Clamp_ToolTip": {
+      "v": 1,
+      "t": "고정식 발판을 고정합니다. 여러 고정식 발판을 대상으로 실행해도 하나만 고정되며, 어느 발판이 고정될지는 알 수 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Unclamp": {
+      "v": 1,
+      "t": "클램프 해제",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Unclamp_Description": {
+      "v": 1,
+      "t": "발판 고정 해제",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_Unclamp_ToolTip": {
+      "v": 1,
+      "t": "고정식 발판의 고정을 해제합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_EnableDisableClamping": {
+      "v": 1,
+      "t": "클램핑 활성/비활성",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_EnableDisableClamping_Description": {
+      "v": 1,
+      "t": "클램핑 상태: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "ClampyFeet_EnableDisableClamping_ToolTip": {
+      "v": 1,
+      "t": "고정식 발판을 켜거나 끕니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Separator": {
+      "v": 1,
+      "t": "분리기",
+      "s": 0,
+      "d": ""
+    },
+    "Separator_Tooltip": {
+      "v": 1,
+      "t": "분리기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Seprator_Separate": {
+      "v": 1,
+      "t": "분리",
+      "s": 0,
+      "d": ""
+    },
+    "Seprator_Separate_Description": {
+      "v": 1,
+      "t": "기체 분리",
+      "s": 0,
+      "d": ""
+    },
+    "Seprator_Separate_ToolTip": {
+      "v": 1,
+      "t": "분리기 블록에 부착된 블록을 분리해 새 기체로 만듭니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Separator_Attach": {
+      "v": 1,
+      "t": "부착",
+      "s": 0,
+      "d": ""
+    },
+    "Separator_Attach_Description": {
+      "v": 1,
+      "t": "기체 부착",
+      "s": 0,
+      "d": ""
+    },
+    "Separator_Attach_ToolTip": {
+      "v": 1,
+      "t": "부착 지점이 있는 기체가 충분히 가까우면 그 기체를 분리기 블록에 부착합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "OnAttached": {
+      "v": 1,
+      "t": "부착됨",
+      "s": 0,
+      "d": ""
+    },
+    "OnAttached_Description": {
+      "v": 1,
+      "t": "기체가 부착된 경우",
+      "s": 0,
+      "d": ""
+    },
+    "OnAttached_ToolTip": {
+      "v": 1,
+      "t": "분리기 블록으로 ACB가 다른 기체에 부착되면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "OnSeparated": {
+      "v": 1,
+      "t": "분리됨",
+      "s": 0,
+      "d": ""
+    },
+    "OnSeparated_Description": {
+      "v": 1,
+      "t": "기체가 분리된 경우",
+      "s": 0,
+      "d": ""
+    },
+    "OnSeparated_ToolTip": {
+      "v": 1,
+      "t": "분리기 블록으로 ACB가 모선에서 분리되면 작동합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetCustom": {
+      "v": 1,
+      "t": "사용자 정의 축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetCustom_Description": {
+      "v": 1,
+      "t": "사용자 정의 축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetCustom_ToolTip": {
+      "v": 1,
+      "t": "사용자 정의 축을 설정합니다('검색 문자열'이 축 이름으로 사용됩니다).",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustForward": {
+      "v": 1,
+      "t": "전진축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustForward_Description": {
+      "v": 1,
+      "t": "전진축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustForward_ToolTip": {
+      "v": 1,
+      "t": "전진 추력 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustBackward": {
+      "v": 1,
+      "t": "후진축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustBackward_Description": {
+      "v": 1,
+      "t": "후진축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetThrustBackward_ToolTip": {
+      "v": 1,
+      "t": "후진 추력 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeRight": {
+      "v": 1,
+      "t": "우측 이동축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeRight_Description": {
+      "v": 1,
+      "t": "우측 이동축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeRight_ToolTip": {
+      "v": 1,
+      "t": "우측 이동 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeLeft": {
+      "v": 1,
+      "t": "좌측 이동축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeLeft_Description": {
+      "v": 1,
+      "t": "좌측 이동축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetStrafeLeft_ToolTip": {
+      "v": 1,
+      "t": "좌측 이동 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverUp": {
+      "v": 1,
+      "t": "상승축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverUp_Description": {
+      "v": 1,
+      "t": "상승축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverUp_ToolTip": {
+      "v": 1,
+      "t": "상승 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverDown": {
+      "v": 1,
+      "t": "하강축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverDown_Description": {
+      "v": 1,
+      "t": "하강축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetHoverDown_ToolTip": {
+      "v": 1,
+      "t": "하강 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawRight": {
+      "v": 1,
+      "t": "우측 요축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawRight_Description": {
+      "v": 1,
+      "t": "우측 요축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawRight_ToolTip": {
+      "v": 1,
+      "t": "우 요 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawLeft": {
+      "v": 1,
+      "t": "좌측 요축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawLeft_Description": {
+      "v": 1,
+      "t": "좌측 요축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetYawLeft_ToolTip": {
+      "v": 1,
+      "t": "좌 요 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchUp": {
+      "v": 1,
+      "t": "피치 상승축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchUp_Description": {
+      "v": 1,
+      "t": "피치 상승축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchUp_ToolTip": {
+      "v": 1,
+      "t": "피치 상승 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchDown": {
+      "v": 1,
+      "t": "피치 하강축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchDown_Description": {
+      "v": 1,
+      "t": "피치 하강축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPitchDown_ToolTip": {
+      "v": 1,
+      "t": "피치 하강 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollRight": {
+      "v": 1,
+      "t": "우측 롤축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollRight_Description": {
+      "v": 1,
+      "t": "우측 롤축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollRight_ToolTip": {
+      "v": 1,
+      "t": "우 롤 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollLeft": {
+      "v": 1,
+      "t": "좌측 롤축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollLeft_Description": {
+      "v": 1,
+      "t": "좌측 롤축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetRollLeft_ToolTip": {
+      "v": 1,
+      "t": "좌 롤 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryIncrease": {
+      "v": 1,
+      "t": "주 구동 증가축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryIncrease_Description": {
+      "v": 1,
+      "t": "주 구동 증가축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryIncrease_ToolTip": {
+      "v": 1,
+      "t": "주 구동 입력 증가 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryDecrease": {
+      "v": 1,
+      "t": "주 구동 감소축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryDecrease_Description": {
+      "v": 1,
+      "t": "주 구동 감소축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryDecrease_ToolTip": {
+      "v": 1,
+      "t": "주 구동 입력 감소 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryIncrease": {
+      "v": 1,
+      "t": "보조 구동 증가축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryIncrease_Description": {
+      "v": 1,
+      "t": "보조 구동 증가축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryIncrease_ToolTip": {
+      "v": 1,
+      "t": "보조 구동 입력 증가 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryDecrease": {
+      "v": 1,
+      "t": "보조 구동 감소축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryDecrease_Description": {
+      "v": 1,
+      "t": "보조 구동 감소축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryDecrease_ToolTip": {
+      "v": 1,
+      "t": "보조 구동 입력 감소 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryIncrease": {
+      "v": 1,
+      "t": "3차 구동 증가축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryIncrease_Description": {
+      "v": 1,
+      "t": "3차 구동 증가축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryIncrease_ToolTip": {
+      "v": 1,
+      "t": "3차 구동 입력 증가 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryDecrease": {
+      "v": 1,
+      "t": "3차 구동 감소축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryDecrease_Description": {
+      "v": 1,
+      "t": "3차 구동 감소축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryDecrease_ToolTip": {
+      "v": 1,
+      "t": "3차 구동 입력 감소 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryRun": {
+      "v": 1,
+      "t": "주 구동 실행축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryRun_Description": {
+      "v": 1,
+      "t": "주 구동 실행축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetPrimaryRun_ToolTip": {
+      "v": 1,
+      "t": "주 구동 입력 실행 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryRun": {
+      "v": 1,
+      "t": "보조 구동 실행축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryRun_Description": {
+      "v": 1,
+      "t": "보조 구동 실행축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetSecondaryRun_ToolTip": {
+      "v": 1,
+      "t": "보조 구동 입력 실행 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryRun": {
+      "v": 1,
+      "t": "3차 구동 실행축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryRun_Description": {
+      "v": 1,
+      "t": "3차 구동 실행축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetTertiaryRun_ToolTip": {
+      "v": 1,
+      "t": "3차 구동 입력 실행 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetA": {
+      "v": 1,
+      "t": "A축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetA_Description": {
+      "v": 1,
+      "t": "A축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetA_ToolTip": {
+      "v": 1,
+      "t": "A 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetB": {
+      "v": 1,
+      "t": "B축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetB_Description": {
+      "v": 1,
+      "t": "B축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetB_ToolTip": {
+      "v": 1,
+      "t": "B 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetC": {
+      "v": 1,
+      "t": "C축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetC_Description": {
+      "v": 1,
+      "t": "C축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetC_ToolTip": {
+      "v": 1,
+      "t": "C 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetD": {
+      "v": 1,
+      "t": "D축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetD_Description": {
+      "v": 1,
+      "t": "D축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetD_ToolTip": {
+      "v": 1,
+      "t": "D 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetE": {
+      "v": 1,
+      "t": "E축 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetE_Description": {
+      "v": 1,
+      "t": "E축 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Axis_SetE_ToolTip": {
+      "v": 1,
+      "t": "E 축 값을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryTarget": {
+      "v": 1,
+      "t": "주 목표",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TwoPerTarget": {
+      "v": 1,
+      "t": "표적당 2개",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Random": {
+      "v": 1,
+      "t": "무작위",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BlockClusters": {
+      "v": 1,
+      "t": "블록 클러스터",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HotBlocks": {
+      "v": 1,
+      "t": "뜨거운 블록",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Impact": {
+      "v": 1,
+      "t": "충격",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Piercing": {
+      "v": 1,
+      "t": "관통",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Emp": {
+      "v": 1,
+      "t": "전자기펄스(EMP)",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Explosive": {
+      "v": 1,
+      "t": "폭발성",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_None": {
+      "v": 1,
+      "t": "없음",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AltitudeAbove": {
+      "v": 1,
+      "t": "평균 해수면 기준 고도",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AltitudeAboveTerrain": {
+      "v": 1,
+      "t": "지형 위 고도",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AltitudeAboveTerrain2": {
+      "v": 1,
+      "t": "지형 또는 파도 위 고도",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AltitudeAboveWaves": {
+      "v": 1,
+      "t": "파도 위 고도",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Roll": {
+      "v": 1,
+      "t": "롤",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Pitch": {
+      "v": 1,
+      "t": "피치",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Yaw": {
+      "v": 1,
+      "t": "요",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PropulsionRoll": {
+      "v": 1,
+      "t": "추진 롤",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PropulsionPitch": {
+      "v": 1,
+      "t": "추진 피치",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PropulsionVertical": {
+      "v": 1,
+      "t": "추진 수직",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_AirpumpFractionControl": {
+      "v": 1,
+      "t": "에어 펌프 작동률 제어",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HydrofoilAngleControl": {
+      "v": 1,
+      "t": "수중익 각도 제어",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FirstStimDrive": {
+      "v": 1,
+      "t": "1차 STIM 구동",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SecondStimDrive": {
+      "v": 1,
+      "t": "2차 STIM 구동",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ThirdStimDrive": {
+      "v": 1,
+      "t": "3차 STIM 구동",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryDrive": {
+      "v": 1,
+      "t": "주 구동",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_SecondaryDrive": {
+      "v": 1,
+      "t": "보조 구동",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TertiaryDrive": {
+      "v": 1,
+      "t": "3차 구동",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Left": {
+      "v": 1,
+      "t": "좌측",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Right": {
+      "v": 1,
+      "t": "우측",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Up": {
+      "v": 1,
+      "t": "위",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Down": {
+      "v": 1,
+      "t": "아래",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RollLeft": {
+      "v": 1,
+      "t": "좌측 롤",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_RollRight": {
+      "v": 1,
+      "t": "우측 롤",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StrafeLeft": {
+      "v": 1,
+      "t": "좌측 횡이동",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StrafeRight": {
+      "v": 1,
+      "t": "우측 횡이동",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoverUp": {
+      "v": 1,
+      "t": "위로 호버",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoverDown": {
+      "v": 1,
+      "t": "아래로 호버",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Forward": {
+      "v": 1,
+      "t": "전진",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Reverse": {
+      "v": 1,
+      "t": "후진",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_MissilesOrTorpedoes": {
+      "v": 1,
+      "t": "미사일 또는 어뢰",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Missiles": {
+      "v": 1,
+      "t": "미사일",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Torpedoes": {
+      "v": 1,
+      "t": "어뢰",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Channel": {
+      "v": 1,
+      "t": "채널 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Heat": {
+      "v": 1,
+      "t": "열",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Visible": {
+      "v": 1,
+      "t": "가시",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Radar": {
+      "v": 1,
+      "t": "레이더",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PassiveRadar": {
+      "v": 1,
+      "t": "수동 레이더",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Sonar": {
+      "v": 1,
+      "t": "소나",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PassiveSonar": {
+      "v": 1,
+      "t": "수동 소나",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_WirelessSnoop": {
+      "v": 1,
+      "t": "무선 감청",
+      "s": 0,
+      "d": ""
+    },
+    "AllPumps": {
+      "v": 1,
+      "t": "모든 펌프",
+      "s": 0,
+      "d": ""
+    },
+    "AllPumps_Tooltip": {
+      "v": 1,
+      "t": "에어 펌프와 헬륨 펌프 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_ActivateAtFull": {
+      "v": 1,
+      "t": "100%에서 활성화",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_ActivateAtFull_Description": {
+      "v": 1,
+      "t": "펌프를 100%로 작동",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_ActivateAtFull_ToolTip": {
+      "v": 1,
+      "t": "펌프를 100%로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_Disable": {
+      "v": 1,
+      "t": "비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_Disable_Description": {
+      "v": 1,
+      "t": "펌프 비활성화",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_Disable_ToolTip": {
+      "v": 1,
+      "t": "펌프를 비활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_SetValue": {
+      "v": 1,
+      "t": "부력을 설정",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_SetValue_Description": {
+      "v": 1,
+      "t": "펌프 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "AllPump_SetValue_ToolTip": {
+      "v": 1,
+      "t": "펌프 비율을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_EnableFlame": {
+      "v": 1,
+      "t": "추진기 화염",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_EnableFlame_Description": {
+      "v": 1,
+      "t": "제트 화염 상태: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Propulsion_EnableFlame_ToolTip": {
+      "v": 1,
+      "t": "추진기 화염 효과를 활성화하거나 비활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PropulsionYaw": {
+      "v": 1,
+      "t": "추진 요",
+      "s": 0,
+      "d": ""
+    },
+    "_Tooltip": {
+      "v": 1,
+      "t": "무선 수신기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Complex": {
+      "v": 1,
+      "t": "콤플렉스 제어",
+      "s": 0,
+      "d": ""
+    },
+    "Complex_Tooltip": {
+      "v": 1,
+      "t": "콤플렉스 제어 동작",
+      "s": 0,
+      "d": ""
+    },
+    "Drive controls": {
+      "v": 1,
+      "t": "구동 제어",
+      "s": 0,
+      "d": ""
+    },
+    "DriveControls_Tooltip": {
+      "v": 1,
+      "t": "구동 제어 동작",
+      "s": 0,
+      "d": ""
+    },
+    "Fortress": {
+      "v": 1,
+      "t": "요새 제어",
+      "s": 0,
+      "d": ""
+    },
+    "Fortress_Tooltip": {
+      "v": 1,
+      "t": "요새 제어 동작",
+      "s": 0,
+      "d": ""
+    },
+    "Speed": {
+      "v": 1,
+      "t": "목표 속도",
+      "s": 0,
+      "d": ""
+    },
+    "Speed_Tooltip": {
+      "v": 1,
+      "t": "속도 명령 동작",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Roll": {
+      "v": 1,
+      "t": "롤 설정",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Roll_Description": {
+      "v": 1,
+      "t": "볼 조인트 롤 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Roll_ToolTip": {
+      "v": 1,
+      "t": "볼 조인트의 롤을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Swivel": {
+      "v": 1,
+      "t": "회전 설정",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Swivel_Description": {
+      "v": 1,
+      "t": "볼 조인트 회전 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Swivel_ToolTip": {
+      "v": 1,
+      "t": "볼 조인트의 회전을 설정합니다(스핀 블록의 각도와 같습니다).",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Tilt": {
+      "v": 1,
+      "t": "기울기 설정",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Tilt_Description": {
+      "v": 1,
+      "t": "볼 조인트 기울기 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoint_Tilt_ToolTip": {
+      "v": 1,
+      "t": "볼 조인트의 기울기를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoints": {
+      "v": 1,
+      "t": "볼 조인트",
+      "s": 0,
+      "d": ""
+    },
+    "BallJoints_Tooltip": {
+      "v": 1,
+      "t": "볼 조인트 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm": {
+      "v": 1,
+      "t": "지향성 ECM 재머",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_Fire": {
+      "v": 1,
+      "t": "발사",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_Fire_Description": {
+      "v": 1,
+      "t": "지향성 ECM 재머의 빔 켜기",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_Fire_ToolTip": {
+      "v": 1,
+      "t": "헤드가 향한 방향으로 빔을 켭니다. ACB가 계속 발사하는 동안 빔이 켜져 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleAzimuth": {
+      "v": 1,
+      "t": "대기 방위각 설정",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleAzimuth_Description": {
+      "v": 1,
+      "t": "지향성 ECM 재머 대기 방위각 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleAzimuth_ToolTip": {
+      "v": 1,
+      "t": "아무것도 조준하지 않을 때 헤드가 머무는 위치를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleElevation": {
+      "v": 1,
+      "t": "대기 고각 설정",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleElevation_Description": {
+      "v": 1,
+      "t": "지향성 ECM 재머 대기 고각 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_IdleElevation_ToolTip": {
+      "v": 1,
+      "t": "아무것도 조준하지 않을 때 헤드가 머무는 위치를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetBeamHalfAngle": {
+      "v": 1,
+      "t": "빔 반각 설정",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetBeamHalfAngle_Description": {
+      "v": 1,
+      "t": "지향성 ECM 재머 빔 반각 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetBeamHalfAngle_ToolTip": {
+      "v": 1,
+      "t": "빔 반각을 설정합니다. 빔이 좁을수록 강합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetPower": {
+      "v": 1,
+      "t": "소비 설정",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetPower_Description": {
+      "v": 1,
+      "t": "지향성 ECM 재머의 동력 소비량 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_SetPower_ToolTip": {
+      "v": 1,
+      "t": "빔이 켜져 있는 동안 재머가 소비하는 동력을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DirectionalEcm_Tooltip": {
+      "v": 1,
+      "t": "지향성 ECM 재머 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetEnergy": {
+      "v": 1,
+      "t": "배터리 에너지 소모 설정",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetEnergy_Description": {
+      "v": 1,
+      "t": "동력 흡수기의 배터리 에너지 소모 설정값: 초당 [value]",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetEnergy_ToolTip": {
+      "v": 1,
+      "t": "동력 흡수기가 초당 소모하는 배터리 에너지를 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetPower": {
+      "v": 1,
+      "t": "엔진 동력 소모 설정",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetPower_Description": {
+      "v": 1,
+      "t": "동력 흡수기의 엔진 동력 소모 설정값: 초당 [value]",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSink_SetPower_ToolTip": {
+      "v": 1,
+      "t": "동력 흡수기가 초당 소모하는 엔진 동력을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSinks": {
+      "v": 1,
+      "t": "동력 흡수기",
+      "s": 0,
+      "d": ""
+    },
+    "PowerSinks_Tooltip": {
+      "v": 1,
+      "t": "동력 흡수기 관련 동작입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_Roll": {
+      "v": 1,
+      "t": "포탑 롤 설정",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_Roll_Description": {
+      "v": 1,
+      "t": "볼 터렛 롤 설정값: [value]",
+      "s": 0,
+      "d": ""
+    },
+    "Turret_Roll_ToolTip": {
+      "v": 1,
+      "t": "볼 터렛의 롤을 설정합니다. 다른 포탑은 롤할 수 없습니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

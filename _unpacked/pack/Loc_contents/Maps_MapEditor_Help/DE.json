@@ -1,0 +1,455 @@
+{
+  "Items": {
+    "Heading_Name": {
+      "v": 1,
+      "t": "Name",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Pages": {
+      "v": 1,
+      "t": "Hilfeseiten",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetFundamentals": {
+      "v": 1,
+      "t": "Planetengrundlagen, Speichern und Laden",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetFundamentals_Tip": {
+      "v": 1,
+      "t": "Erfahre mehr über das Speichern und Laden von Planeten. Es gibt einige grundlegende Konzepte, die du verstehen musst, bevor du beginnst.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetCoreSettings": {
+      "v": 1,
+      "t": "Grundeinstellungen des Planeten",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetCoreSettings_Tip": {
+      "v": 1,
+      "t": "Erfahre mehr über die Einstellungen, die die Grundlagen eines Planeten festlegen. Es lohnt sich, sie richtig einzustellen, bevor du viele Inhalte für deinen Planeten erstellst.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_InstanceFleets&Forces": {
+      "v": 1,
+      "t": "Instanz-Flotten & Streitkräfte",
+      "s": 0,
+      "d": ""
+    },
+    "Button_InstanceFleets&Forces_Tip": {
+      "v": 1,
+      "t": "Erfahre, wie du die Flotten und Streitkräfte in einer Instanz festlegst.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Back": {
+      "v": 1,
+      "t": "Zurück",
+      "s": 0,
+      "d": ""
+    },
+    "Area_LoadingPlanets": {
+      "v": 1,
+      "t": "Planeten speichern und laden",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Identifiers": {
+      "v": 1,
+      "t": "Kennungen",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Filename": {
+      "v": 1,
+      "t": "Dateiname",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Filename_Tip": {
+      "v": 1,
+      "t": "Derselbe Planet kann unter mehreren verschiedenen Dateinamen gespeichert werden. So kannst du eigene Sicherungen oder ein Versionssystem anlegen.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Planet": {
+      "v": 1,
+      "t": "Planetenname",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Planet_Tip": {
+      "v": 1,
+      "t": "Planeten haben in ihrer <<Header-Datei>> ein Attribut <<Name>>. Dieses identifiziert deinen Planeten NICHT eindeutig, und du kannst es nach Belieben ändern. Es muss nicht mit dem <<Dateinamen>> übereinstimmen.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier": {
+      "v": 1,
+      "t": "Eindeutige Kennung - und was sie bewirkt.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2": {
+      "v": 1,
+      "t": "Eindeutige Kennung",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2_Tip": {
+      "v": 1,
+      "t": "Die <<Header-Datei>> enthält eine <<GUID>> (einen eindeutigen Code), mit der <<FtD>> die <<Planeten>> einordnet, die es sieht.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Sharing": {
+      "v": 1,
+      "t": "Gemeinsame Kennung",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Sharing_Tip": {
+      "v": 1,
+      "t": "Wenn Neter1.planet und Neter2.planet dieselbe <<Eindeutige Kennung>> haben, teilen sie dasselbe <<InstancePersistentStorage>>-Objekt und auch denselben Bestand an Spielständen. Du kannst also ein in Neter1 begonnenes Spiel speichern und in Neter2 laden. Außerdem wird der Fortschritt bei den Missionen in Neter1 mit Neter2 geteilt. Das ist völlig in Ordnung, wenn Neter1 nur eine Sicherung oder ein früherer Stand von Neter2 ist.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_ChangingIdentifier": {
+      "v": 1,
+      "t": "Kennung ändern",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_ChangingIdentifier_Tip": {
+      "v": 1,
+      "t": "Wenn aus Neter2.planet HistoricalBattlesOfThe19thCentry.planet entstehen soll, willst du sehr wahrscheinlich NICHT dieselbe <<Eindeutige Kennung>> behalten. Unter Einstellungen->Bearbeiten gibt es eine Schaltfläche, um eine neue eindeutige Kennung zu erzeugen. Der Planet legt dann ein neues <<InstancePersistenceStoreage>> an und speichert und lädt Kampagnenstände aus einem anderen Verzeichnis.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier": {
+      "v": 1,
+      "t": "Eindeutige Versionskennung - und was sie bewirkt.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier2": {
+      "v": 1,
+      "t": "Eindeutige Versionskennung",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier2_Tip": {
+      "v": 1,
+      "t": "Die <<Header-Datei>> enthält eine zweite <<GUID>> (einen eindeutigen Code), mit der <<FtD>> die Version der <<Planeten>> einordnet, die es sieht.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_VersionIdentifier": {
+      "v": 1,
+      "t": "Speichern und die Versionskennung",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_VersionIdentifier_Tip": {
+      "v": 1,
+      "t": "Jedes Mal, wenn du deinen Planeten speicherst, auch ohne Änderungen, ändert sich die Versions-<<GUID>>. Wenn im Mehrspielermodus eigene Planeten verwendet werden, müssen alle Spieler Planeten mit derselben GUID-Kennung und derselben GUID-Versionskennung laden.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FileStructureOf": {
+      "v": 1,
+      "t": "Dateistruktur eines gespeicherten Planeten",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_HeaderFile": {
+      "v": 1,
+      "t": "Header-Datei",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_HeaderFile_Tip": {
+      "v": 1,
+      "t": "Trägt den Namen <<Dateiname>>.planet. Das Spiel sucht nach diesen Dateien, wenn es deine installierten Planeten durchsucht. Enthält einfache Informationen über den Planeten, die im Planetenbrowser geladen und angezeigt werden können.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldFile": {
+      "v": 1,
+      "t": "Weltdatei",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldFile_Tip": {
+      "v": 1,
+      "t": "Trägt den Namen <<Dateiname>>.world. Enthält Gelände, Phasen, Wetter, Gebiete und Physikeinstellungen",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FactionFile": {
+      "v": 1,
+      "t": "Fraktionsdatei",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FactionFile_Tip": {
+      "v": 1,
+      "t": "Trägt den Namen <<Dateiname>>.faction. Enthält die Informationen über die Fraktionen auf dem Planeten: Designs, spezielle Flotten, generische Flotten, Grafiken, Farben, Beschreibungen usw.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_CampaignFile": {
+      "v": 1,
+      "t": "Kampagnendatei",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_CampaignFile_Tip": {
+      "v": 1,
+      "t": "Trägt den Namen <<Dateiname>>.campaign. Enthält die <<Instanzspezifikation>> der Kampagne",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_MissionFile": {
+      "v": 1,
+      "t": "Missionsdatei",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_MissionFile_Tip": {
+      "v": 1,
+      "t": "Trägt den Namen <<Dateiname>>.mission. Enthält die <<Instanzspezifikationen>> der Missionen",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DesignerFile": {
+      "v": 1,
+      "t": "Designer-Datei",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DesignerFile_Tip": {
+      "v": 1,
+      "t": "Trägt den Namen <<Dateiname>>.designer. Enthält die <<Instanzspezifikationen>> für den Designer",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification": {
+      "v": 1,
+      "t": "Planet vs. Instanzspezifikation vs. Instanz",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Planet": {
+      "v": 1,
+      "t": "Planet",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Planet_Tip": {
+      "v": 1,
+      "t": "Enthält Informationen, die unabhängig vom Spielmodus gleich bleiben. Wetter, Phasen, Kartengebiete, Gelände, Physik usw. werden nur ein einziges Mal im Planeten gespeichert.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification2": {
+      "v": 1,
+      "t": "Instanzspezifikation",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification2_Tip": {
+      "v": 1,
+      "t": "Kampagnen, Missionen, Designer-Welten und Mehrspielerkarten werden in Instanzspezifikationen festgelegt, die weitgehend identisch sind. Diese werden im Editor geändert, aber während des Spiels nie verändert.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Instance": {
+      "v": 1,
+      "t": "Instanz",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Instance_Tip": {
+      "v": 1,
+      "t": "Kampagnen, Missionen, Designer-Welten und Mehrspielerkarten laufen auf einer tiefen Kopie der gewählten Instanzspezifikation. Sobald sie zur Bearbeitung kopiert ist, heißt sie Instanz. In der Kampagne kannst du deine Instanz auf der Festplatte speichern und laden.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_CoreSettings": {
+      "v": 1,
+      "t": "Grundeinstellungen",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FtdWorldWorks": {
+      "v": 1,
+      "t": "Wie die FtD-Welt funktioniert",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSections": {
+      "v": 1,
+      "t": "Kartenabschnitte",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSections_Tip": {
+      "v": 1,
+      "t": "Kartenabschnitte bestehen aus Rastern von n mal n <<Geländekacheln>>. Kartenabschnitte sind die Objekte, die von Fraktionen eingenommen werden und zu bestimmten <<Kartengebieten>> gehören.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainSections": {
+      "v": 1,
+      "t": "Geländekacheln",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainSections_Tip": {
+      "v": 1,
+      "t": "Geländekacheln legen die Höhenkarte und die Biome der Welt fest.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldDimensions": {
+      "v": 1,
+      "t": "Weltgröße",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSectionCount": {
+      "v": 1,
+      "t": "Anzahl Kartenabschnitte",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSectionCount_Tip": {
+      "v": 1,
+      "t": "Die Anzahl der Kartenabschnitte nach Osten und Norden bestimmt nicht nur, wie groß der Planet wird, sondern auch, wie viele einzelne Kartenabschnitte es gibt, die verschiedenen Gebieten oder Fraktionen zugewiesen werden können. Der Standard ist 15.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainsPerBoardSection": {
+      "v": 1,
+      "t": "Geländekacheln pro Kartenabschnitt",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainsPerBoardSection_Tip": {
+      "v": 1,
+      "t": "Normalerweise liegen 5 Geländekacheln von 1024 Metern entlang jeder Seite eines Kartenabschnitts (insgesamt 25). Ein Kartenabschnitt ist daher meist etwa 5km groß.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary": {
+      "v": 1,
+      "t": "Name, Zusammenfassung, Kennung",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Name_Tip": {
+      "v": 1,
+      "t": "Gib deinem Planeten einen Namen. Er muss ihn nicht eindeutig identifizieren, und es macht nichts, wenn er sich ändert.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary2": {
+      "v": 1,
+      "t": "Zusammenfassung",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary2_Tip": {
+      "v": 1,
+      "t": "Gib deinem Planeten eine Zusammenfassung. Sie ist im Planetenbrowser sichtbar, damit man vor dem Laden weiß, worum es auf dem Planeten geht.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2_Tip2": {
+      "v": 1,
+      "t": "Stelle unbedingt sicher, dass du verstehst, was diese Kennung bedeutet. Mehr dazu im Reiter <<Planetengrundlagen, Speichern und Laden>> dieser Hilfe. .",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DefaultOrigin": {
+      "v": 1,
+      "t": "Standard-Ursprung",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseOne": {
+      "v": 1,
+      "t": "Verwendung 1",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseOne_Tip": {
+      "v": 1,
+      "t": "Wenn du den Designer im Vanilla-Modus, ein Tutorial oder das Hauptmenü startest, wird an diesem Ursprungspunkt gespawnt.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseTwo": {
+      "v": 1,
+      "t": "Verwendung 2",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseTwo_Tip": {
+      "v": 1,
+      "t": "Wenn du den Karteneditor alle Fahrzeuge spawnen und neu speichern lässt, spawnt er sie hier.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Requirements": {
+      "v": 1,
+      "t": "Anforderungen",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Requirements_Tip": {
+      "v": 1,
+      "t": "Es sollte eine große Wasserfläche mit mildem Wetter sein. Der Spawn sollte auf Wasserhöhe liegen (Höhe 0).",
+      "s": 0,
+      "d": ""
+    },
+    "Area_InstanceFleets&Forces": {
+      "v": 1,
+      "t": "Instanz-Flotten & Streitkräfte",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceFleets": {
+      "v": 1,
+      "t": "Was sind Instanz-Flotten und -Streitkräfte",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets&Forces": {
+      "v": 1,
+      "t": "Flotten & Streitkräfte",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets&Forces_Tip": {
+      "v": 1,
+      "t": "Diese legen die Starteinheiten jeder Fraktion in einer Instanz fest (Kampagne, Mission, Designer, Mehrspielerkarte). Sie können verzögert spawnen. Nur so lassen sich Fraktions-Hauptquartiere für Kampagnen einrichten.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets": {
+      "v": 1,
+      "t": "Flotten",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

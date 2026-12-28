@@ -1,0 +1,401 @@
+{
+  "Items": {
+    "String_None": {
+      "v": 1,
+      "t": "无",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Pid": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "String_Pid": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "String_Default": {
+      "v": 1,
+      "t": "默认",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type_Tip": {
+      "v": 1,
+      "t": "选择你要使用的控制器类型。如果选择“无”，则返回的控制信号将始终为零。这将让你将通用PID有效地集成到你的设计中，而不会与人工智能 PID冲突。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SettingTiToMaximumValue": {
+      "v": 1,
+      "t": "你可以通过将Td设置为0来创建PI控制器。可以通过将Ti设置为最大值来创建PD控制器(不要这样做！)。你可以通过将Td设置为0并将Ti设置为最大值来创建P控制器。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_PidWorks_Tip": {
+      "v": 1,
+      "t": "以下文字说明了PID控制器如何工作",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NecessaryComponents_Tip": {
+      "v": 1,
+      "t": "如果你没有指派的人工智能 PID块，则将无法使用PID控制器选项",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type_Desc": {
+      "v": 2,
+      "t": "使用{0}控制器",
+      "s": 0,
+      "d": ""
+    },
+    "String_Simple": {
+      "v": 1,
+      "t": "简单",
+      "s": 0,
+      "d": ""
+    },
+    "String_Desired": {
+      "v": 2,
+      "t": "所需（设定点）",
+      "s": 0,
+      "d": ""
+    },
+    "String_Actual": {
+      "v": 2,
+      "t": "实际（过程变量）",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Tip": {
+      "v": 1,
+      "t": "创建一个假的设定点，这样你可以，例如，使你的载具的仰角为5度而不是0度。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Saturated": {
+      "v": 1,
+      "t": "输出饱和（{0}）。设定点{1}。当前值{2}。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Normal": {
+      "v": 1,
+      "t": "输出为{0}。设定点{1}。当前值{2}。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint": {
+      "v": 1,
+      "t": "启用假设定点",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint": {
+      "v": 1,
+      "t": "<<假>>设定点：{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Disable": {
+      "v": 1,
+      "t": "禁用假设定点",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint_Tip": {
+      "v": 1,
+      "t": "更改假设定点",
+      "s": 0,
+      "d": ""
+    },
+    "String_Error": {
+      "v": 1,
+      "t": "误差（过程变量 - 设定点）",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FakeSetPoint_Desc": {
+      "v": 2,
+      "t": "将假设定点从{0}更改为{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Section_SetPointAdjustment": {
+      "v": 1,
+      "t": "设定点调节",
+      "s": 0,
+      "d": ""
+    },
+    "Section_FakeSetPointAdjustment": {
+      "v": 1,
+      "t": "假设定点调节",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_EnableFakeSetPoint_Enable": {
+      "v": 1,
+      "t": "启用假设定点",
+      "s": 0,
+      "d": ""
+    },
+    "Table_NoneMode": {
+      "v": 1,
+      "t": "“无模式”设置",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoneConstant": {
+      "v": 1,
+      "t": "无（恒定）",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime_Desc": {
+      "v": 1,
+      "t": "将PID的积分消除时间设置为{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Error": {
+      "v": 1,
+      "t": "输出为{0}。误差{1}。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ToUseThisPidOption": {
+      "v": 1,
+      "t": "你有可以使用此PID选项的必要组件。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime": {
+      "v": 1,
+      "t": "<<微分>>时间{0}秒",
+      "s": 0,
+      "d": ""
+    },
+    "Section_TypeSelection": {
+      "v": 1,
+      "t": "类型选择",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain": {
+      "v": 1,
+      "t": "<<增益>>：",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableCv": {
+      "v": 3,
+      "t": "<color=cyan>蓝色是控制变量（CV）。这是PID控制器的输出和推进系统的输入。它的最大值和最小值分别位于图表的顶部和底部。</color>",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcessVariablePv2": {
+      "v": 1,
+      "t": "<color=lime>控制器的设定点(SP)为0，因此为了简单，我们可以将绿线(即过程变量(PV))解释为错误。此值应尽可能接近0(黑色细线)。</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_Drive": {
+      "v": 2,
+      "t": "驱动(控制变量)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SystemGain": {
+      "v": 1,
+      "t": "kP是系统增益。从很小的数字开始，以防止输出饱和。当输出饱和时，你将收到一条警告。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DerivativeTime": {
+      "v": 1,
+      "t": "Td是微分时间，如果将其设置为2秒，系统将提前2秒预测误差并立即尝试将其移除。提前2秒预测误差通常是非常非常不准确的，因此将此项保持较低(例如百分之一秒)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_IntegralTime": {
+      "v": 1,
+      "t": "Ti是积分时间，如果将其设置为2秒，系统将尝试在接下来的2秒内纠正所有先前累积的误差。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StandardForm": {
+      "v": 1,
+      "t": "此PID为“标准格式”。输出是kP(e+I/Ti+Td d)， 其中kP是增益，Ti是积分时间，Td是微分时间，I是误差在全部时间上的积分，d是误差随时间的变化率，e是当前误差。",
+      "s": 0,
+      "d": ""
+    },
+    "Header_PidWorks": {
+      "v": 1,
+      "t": "PID的工作原理",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Tip": {
+      "v": 1,
+      "t": "显示输出(控制值)并在输出饱和(-100％或+100％)时发出警告。如果输出饱和，则考虑降低增益。",
+      "s": 0,
+      "d": ""
+    },
+    "Table_DefaultMode": {
+      "v": 1,
+      "t": "“默认模式”设置",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime_Tip": {
+      "v": 1,
+      "t": "调整PID的微分预测时间。将此项设置得很低以忽略它。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime_Tip": {
+      "v": 1,
+      "t": "调整PID的积分消除时间。要取消积分项，将此数字设为高。如果此数字较低，则积分将变得非常重要。",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Tip": {
+      "v": 1,
+      "t": "调整PID的增益。从低开始，仅在必要时增加。",
+      "s": 0,
+      "d": ""
+    },
+    "Table_PidModeSettings": {
+      "v": 1,
+      "t": "PID模式设置",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Type": {
+      "v": 1,
+      "t": "类型：",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_HelpPid_Tip": {
+      "v": 1,
+      "t": "了解PID控制器如何运行。",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_HelpPid": {
+      "v": 1,
+      "t": "PID的帮助和说明",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Pid_Tip": {
+      "v": 1,
+      "t": "调整PID控制器的设置并查看图表",
+      "s": 0,
+      "d": ""
+    },
+    "String_NwhiteIs": {
+      "v": 3,
+      "t": "\n白色是积分项的值 (I * kP / Ti)。其最大值和最小值分别位于图表的顶部和底部。",
+      "s": 0,
+      "d": ""
+    },
+    "String_SystemSetPointsp": {
+      "v": 2,
+      "t": "<color=red> 红色为系统设定点（SP）。 这就是需求。</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Desc": {
+      "v": 1,
+      "t": "将PID的增益设置为{0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProcessVariablePv": {
+      "v": 1,
+      "t": "<color=lime>绿色是过程变量（PV）。这是当前值。</color>\n",
+      "s": 0,
+      "d": ""
+    },
+    "String_PidNotOkay": {
+      "v": 1,
+      "t": "PID <color=red>（分配人工智能 PID块）</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Output_Saturated_NoSetPoint": {
+      "v": 1,
+      "t": "输出饱和({0})。误差{1}。",
+      "s": 0,
+      "d": ""
+    },
+    "String_Integral": {
+      "v": 1,
+      "t": "积分",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NecessaryComponents_DontHave": {
+      "v": 1,
+      "t": "你要将组件指派给此控制模块，以便能够使用PID选项。恢复到默认控制器，直到修复。",
+      "s": 0,
+      "d": ""
+    },
+    "b_AutotuningSettings_Tip": {
+      "v": 1,
+      "t": "对于某些PID，你可以使用自动调谐器。单击此处了解更多信息，节省时间并避免头痛！",
+      "s": 0,
+      "d": ""
+    },
+    "b_AutotuningSettings": {
+      "v": 1,
+      "t": "打开此PID的<<自动调整>>设置",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_DerivativeTime_Desc": {
+      "v": 1,
+      "t": "将PID的微分预测时间设置为{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_IntegralTime": {
+      "v": 1,
+      "t": "<<积分>>时间{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Off": {
+      "v": 1,
+      "t": "关闭",
+      "s": 0,
+      "d": ""
+    },
+    "Table_BasicMode": {
+      "v": 1,
+      "t": "“基本模式”设置",
+      "s": 0,
+      "d": ""
+    },
+    "String_Basic": {
+      "v": 1,
+      "t": "基本",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Gain_Tip2": {
+      "v": 2,
+      "t": "调整PID的增益。从低开始，仅在必要时增加。小而轻的载具需要比大型载具低得多的增益。在输入框中键入，最低可到0.00001。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 8
+}

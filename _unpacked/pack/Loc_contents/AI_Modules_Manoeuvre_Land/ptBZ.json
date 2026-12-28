@@ -1,0 +1,221 @@
+{
+  "Items": {
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "Permitir pairar",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "Para aerodeslizadores. Usa os equipamentos que respondem ao \"eixo de pairar\" para manter uma altura sobre o solo, que você define na aba Ajustes. Deixe desligado para rodas e esteiras.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CorneringMargin": {
+      "v": 1,
+      "t": "Fazer curvas a {0} do que o tombaria",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CorneringMargin_tip": {
+      "v": 1,
+      "t": "Quanto do seu limite de capotamento o veículo usará em uma curva. O limite vem da largura entre as rodas e da altura do centro de massa. Isso só impede que ele tombe, não que derrape. Defina como 0 para fazer curvas tão rápido quanto o acelerador permitir.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Land": {
+      "v": 1,
+      "t": "Movimento terrestre",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Land_desc": {
+      "v": 1,
+      "t": "Para veículos com rodas, esteiras e aerodeslizadores em terra. Desacelera ao se aproximar do último ponto de rota e deixa a arfagem e a rolagem para a suspensão.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Voltar a andar {0}m além disso",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Quanto além da distância de parada o veículo pode ser empurrado ou rolar antes de voltar a andar. A folga impede que ele fique arrancando e parando sem parar na borda.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shunt": {
+      "v": 1,
+      "t": "Dar ré em uma curva que não consegue fazer",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shunt_tip": {
+      "v": 1,
+      "t": "Permite que um veículo com rodas direcionais dê ré quando o ponto de rota está perto demais de um lado para virar, como em uma manobra em três pontos. Sem isso, ele pode acabar circulando o ponto de rota para sempre. Não faz nada em veículos que podem girar no lugar.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowOnSlopes": {
+      "v": 1,
+      "t": "Aliviar acima de {0}° de inclinação",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowOnSlopes_tip": {
+      "v": 1,
+      "t": "Alivia o acelerador quando o veículo está inclinado para cima ou para baixo mais que isso, para não capotar em morros íngremes nem disparar descendo-os. Não usa o eixo de arfagem. Defina como 0 para ignorar inclinações.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast": {
+      "v": 1,
+      "t": "Desacelerar nos últimos {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast_tip": {
+      "v": 1,
+      "t": "A que distância do último ponto de rota o veículo começa a desacelerar. Sua velocidade alvo cai conforme se aproxima e chega a zero na distância de parada. Veículos terrestres freiam bem, então isso pode ser curto, mas os rápidos ainda precisam de alguma distância. Defina como 0 para ir com o acelerador no máximo até o fim.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopToTurn": {
+      "v": 1,
+      "t": "Parar para virar {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopToTurn_tip": {
+      "v": 1,
+      "t": "Se deve desacelerar bastante e pivotar em direção a um ponto de rota que está bem para um lado. Tanques viram mais fechado parados, mas carros não conseguem virar a menos que estejam em movimento.\n\n\"Quando as rodas permitirem\" decide pelas rodas: veículos com direção por derrapagem pivotam, veículos com rodas direcionais não.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Parar a {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "A que distância do último ponto de rota conta como chegada. Uma vez dentro, o veículo para de andar por completo em vez de tentar manter velocidade zero, para não ficar indo e voltando.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "Se pudermos <<ficar parado sem cair>>, não precisamos de {0} (é um desperdício de combustível).",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForcedPivot": {
+      "v": 1,
+      "t": "Parar para virar está em \"sempre\", mas este veículo tem rodas direcionais. Depois de parar, ele não consegue virar e vai ficar parado. Mude para \"quando as rodas permitirem\".",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "<<controle de pairar>> é necessário para {0}. Deixe desligado para qualquer coisa com rodas ou esteiras.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStill": {
+      "v": 1,
+      "t": "Por causa de {0}, o veículo para de andar ao chegar, então precisa <<ficar parado sem cair>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_EasingForTheCorner": {
+      "v": 1,
+      "t": "Aliviando: esta curva aceita {0}m/s e estou a {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Reversing": {
+      "v": 1,
+      "t": "Ordem de ré - recuando",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RunningIn": {
+      "v": 1,
+      "t": "Desacelerando: buscando {0}m/s a {1}m de distância",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Shunting": {
+      "v": 1,
+      "t": "Dando ré: o ponto de rota está dentro do meu raio de curva",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Stopped": {
+      "v": 1,
+      "t": "Parado no ponto de rota",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Usado ao desacelerar para o último ponto de rota. O ponto de ajuste é uma velocidade em m/s que cai a zero na distância de parada, a variável controlada é a nossa velocidade para frente. Mais longe, o acelerador é definido diretamente, e depois de parado nada é solicitado.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverUsage": {
+      "v": 1,
+      "t": "Usado só com \"permitir pairar\" marcado. Mantém a altitude do ponto de rota, definida na aba Ajustes.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 1,
+      "t": "Não usado. Veículos terrestres deixam a arfagem para a suspensão. O alívio em inclinações lê o ângulo diretamente.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollUsage": {
+      "v": 1,
+      "t": "Não usado. Veículos terrestres deixam a rolagem para a suspensão.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SettingOff": {
+      "v": 1,
+      "t": "Partindo: faltam {0}m, a partir do repouso",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithinAndBrake": {
+      "v": 1,
+      "t": "Parar a {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithinAndBrake_tip": {
+      "v": 1,
+      "t": "A que distância do último ponto de rota, ou do lugar que um comportamento como 'Apontar para' escolhe, conta como chegada. Uma vez dentro, o veículo freia até parar e depois para de andar, para não ficar indo e voltando.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Braking": {
+      "v": 1,
+      "t": "Chegou: freando de {0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StoppedFacing": {
+      "v": 1,
+      "t": "Parado no meu lugar, de frente para onde o comportamento pede",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

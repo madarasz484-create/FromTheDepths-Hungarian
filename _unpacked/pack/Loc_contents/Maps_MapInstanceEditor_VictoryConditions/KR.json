@@ -1,0 +1,539 @@
+{
+  "Items": {
+    "DropDown_Pass": {
+      "v": 1,
+      "t": "성공",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Pass_Tip": {
+      "v": 1,
+      "t": "이 조건이 충족되면 선택된 진영이 승리하거나, 부분 조건이라면 승리에 한 걸음 더 가까워집니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Fail": {
+      "v": 1,
+      "t": "실패",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Fail_Tip": {
+      "v": 2,
+      "t": "이 조건이 충족되면 선택한 진영이 패배합니다. 부분 조건이면 패배에 한 단계 가까워집니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None": {
+      "v": 1,
+      "t": "없음",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None_Tip": {
+      "v": 1,
+      "t": "목표 없음 - 이 조건은 아무 효과가 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDead": {
+      "v": 1,
+      "t": "플레이어 한 명 이상 사망",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDead_Tip": {
+      "v": 1,
+      "t": "플레이어가 사망하면 이 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ElapsedTime": {
+      "v": 1,
+      "t": "경과 시간",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ElapsedTime_Tip": {
+      "v": 1,
+      "t": "게임 시간이 이 값을 초과하면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthBelow": {
+      "v": 1,
+      "t": "기체 유닛 내구도 X 미만",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthBelow_Tip": {
+      "v": 1,
+      "t": "지정한 기체 유닛의 내구도가 X 미만이면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoHeartStone": {
+      "v": 1,
+      "t": "하트 스톤 없음",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoHeartStone_Tip": {
+      "v": 1,
+      "t": "선택한 기체 유닛에 하트 스톤이 더 이상 없으면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceCaptured": {
+      "v": 1,
+      "t": "기체 유닛 포획",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceCaptured_Tip": {
+      "v": 1,
+      "t": "선택한 기체 유닛이 특정 팀에 포획되면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_MarkerReached": {
+      "v": 1,
+      "t": "마커 도달",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_MarkerReached_Tip": {
+      "v": 1,
+      "t": "마커에 도달하면 조건이 충족됩니다. 마커에 도달하여 이벤트를 발생시킬 수 있는 팀을 지정할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_EnginePowerExceeds": {
+      "v": 1,
+      "t": "엔진 동력 기준값 이상",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_EnginePowerExceeds_Tip": {
+      "v": 1,
+      "t": "선택한 기체 유닛의 엔진 동력이 지정한 기준값 이상이면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AirPumpVolume": {
+      "v": 1,
+      "t": "에어 펌프 부피",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AirPumpVolume_Tip": {
+      "v": 1,
+      "t": "선택한 기체 유닛의 에어 펌프가 유지하는 비침수 공간의 총부피가 지정값 이상이면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LaserEnergy": {
+      "v": 1,
+      "t": "레이저 에너지",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LaserEnergy_Tip": {
+      "v": 1,
+      "t": "모든 CW 및 펄스 레이저 에너지의 합이 지정값 이상이면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthAbove": {
+      "v": 1,
+      "t": "기체 유닛 내구도 X 초과",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ForceHealthAbove_Tip": {
+      "v": 1,
+      "t": "지정한 기체 유닛의 내구도가 X를 초과하면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GroupCondition": {
+      "v": 1,
+      "t": "연결된 그룹 조건 없음",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected": {
+      "v": 1,
+      "t": "선택된 기체 유닛 없음",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoForceSelected_Tip": {
+      "v": 1,
+      "t": "이 목표를 사용하려면 기체 유닛을 선택해야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionName": {
+      "v": 1,
+      "t": "{0} {1} {2}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FactionName_Tip": {
+      "v": 1,
+      "t": "진영 ID는 {0}입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_HeaderEditor": {
+      "v": 1,
+      "t": "헤더 편집기",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ConditionIsMet": {
+      "v": 1,
+      "t": "조건 충족 시 결과...(성공 또는 실패)",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ConditionIsMet_Tip": {
+      "v": 1,
+      "t": "조건 충족이 성공과 실패 중 어느 결과를 뜻하는지 지정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_FollowingFaction": {
+      "v": 1,
+      "t": "...다음 진영에 적용",
+      "s": 0,
+      "d": ""
+    },
+    "Header_FollowingFaction_Tip": {
+      "v": 1,
+      "t": "승리 또는 실패 조건의 영향을 받는 진영을 지정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LinerDescriptionOf": {
+      "v": 1,
+      "t": "조건 한 줄 설명",
+      "s": 0,
+      "d": ""
+    },
+    "Header_LinerDescriptionOf_Tip": {
+      "v": 1,
+      "t": "조건의 간단하고 기억에 남는 이름입니다. 인스턴스가 실행 중일 때 F1 GUI에 표시됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Summary": {
+      "v": 1,
+      "t": "요약",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Pass/FailDescription": {
+      "v": 1,
+      "t": "승리/패배 설명(결과 화면에 표시)",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SettingsEditor": {
+      "v": 1,
+      "t": "설정 편집기",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold": {
+      "v": 1,
+      "t": "기체 유닛 내구도 조건 임계값",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold_Tip": {
+      "v": 1,
+      "t": "기체 유닛 내구도가 이 비율 아래로 떨어지면 조건이 충족됩니다. 0.5는 일반적으로 기체를 무력화하는 기준으로 적절합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ElapsedTimeRequirement": {
+      "v": 1,
+      "t": "경과 시간 요구 조건(초)",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ElapsedTimeRequirement_Tip": {
+      "v": 1,
+      "t": "지정한 시간(초)이 지나면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_PumpedVolumeRequired": {
+      "v": 1,
+      "t": "필요 펌핑 부피 [m³]",
+      "s": 0,
+      "d": ""
+    },
+    "option_PumpedVolumeRequired_Tip": {
+      "v": 1,
+      "t": "에어 펌프가 유지하는 비침수 공간의 총부피가 지정한 값(m³) 이상이면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EnginePowerRequired": {
+      "v": 1,
+      "t": "필요 엔진 동력[100% 사용 시]",
+      "s": 0,
+      "d": ""
+    },
+    "Option_EnginePowerRequired_Tip": {
+      "v": 1,
+      "t": "기체의 엔진 동력이 지정한 기준값 이상이면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LaserPowerRequired": {
+      "v": 1,
+      "t": "필요 레이저 에너지",
+      "s": 0,
+      "d": ""
+    },
+    "Option_LaserPowerRequired_Tip": {
+      "v": 1,
+      "t": "다목적 레이저 블록에 저장된 CW 및 펄스 에너지의 합이 이 기준값 이상이면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold2": {
+      "v": 1,
+      "t": "기체 유닛 내구도 조건 임계값",
+      "s": 0,
+      "d": ""
+    },
+    "Option_ForceHealthConditionThreshold2_Tip": {
+      "v": 1,
+      "t": "기체 유닛 내구도가 이 비율을 초과하면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_HeaderEditor2": {
+      "v": 1,
+      "t": "헤더 편집기",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Delete": {
+      "v": 1,
+      "t": "삭제",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected_Tip": {
+      "v": 2,
+      "t": "이 전체 조건을 영구적으로 제거합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected2_Tip": {
+      "v": 2,
+      "t": "이 그룹 조건을 영구적으로 제거합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelectedPartialCondition": {
+      "v": 1,
+      "t": "선택된 부분 조건 삭제",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelectedPartialCondition_Tip": {
+      "v": 2,
+      "t": "이 부분 조건을 영구적으로 제거합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Full": {
+      "v": 1,
+      "t": "완전",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFullCondition": {
+      "v": 1,
+      "t": "새 전체 조건 추가",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewFullCondition_Tip": {
+      "v": 1,
+      "t": "전체 조건은 단일 이벤트를 기준으로 팀의 승리 또는 패배를 결정합니다. 여러 이벤트의 조합으로 승패를 결정하려면 그룹 조건과 부분 조건을 사용하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Group": {
+      "v": 1,
+      "t": "그룹",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewGroupCondition": {
+      "v": 1,
+      "t": "새 그룹 조건 추가",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewGroupCondition_Tip": {
+      "v": 1,
+      "t": "그룹 조건은 연결된 모든 부분 조건이 충족되었는지 확인한 뒤 게임의 승패를 결정합니다. 단일 이벤트를 기준으로 승패를 결정하려면 전체 조건을 사용하세요.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Partial": {
+      "v": 1,
+      "t": "부분",
+      "s": 0,
+      "d": ""
+    },
+    "String_BrokenLink": {
+      "v": 1,
+      "t": "그룹 ID 연결 끊김:",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPartialCondition": {
+      "v": 1,
+      "t": "새 부분 조건 추가",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewPartialCondition_Tip": {
+      "v": 1,
+      "t": "부분 조건은 그룹 조건과 연결되며, 여러 조건의 조합으로 게임의 승패를 결정할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PushThisCondition": {
+      "v": 1,
+      "t": "이 조건을 목록 맨 위로 이동",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PushThisCondition_Tip": {
+      "v": 1,
+      "t": "모든 항목은 순서가 중요합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected": {
+      "v": 1,
+      "t": "선택 삭제 ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteSelected2": {
+      "v": 1,
+      "t": "선택 삭제 ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "String_OneLiner": {
+      "v": 1,
+      "t": "{0}:",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadFaction": {
+      "v": 1,
+      "t": "한 진영의 모든 플레이어 사망",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadFaction_Tip": {
+      "v": 1,
+      "t": "한 진영의 모든 플레이어가 한 번씩 사망하면 조건이 충족됩니다. 진영을 지정하지 않으면 모든 플레이어가 한 번씩 사망해야 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadNotFaction": {
+      "v": 1,
+      "t": "이 진영에 속하지 않은 모든 플레이어 사망",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_PlayerDeadNotFaction_Tip": {
+      "v": 1,
+      "t": "지정한 진영에 속하지 않은 모든 플레이어가 사망하면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllTerritory": {
+      "v": 1,
+      "t": "모든 영토 상실",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllTerritory_Tip": {
+      "v": 1,
+      "t": "지정한 진영의 마지막 보드 섹션이 적대 진영에 점령되면 조건이 충족됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_GroupCondition_Tip": {
+      "v": 1,
+      "t": "연결된 그룹 조건이 없으면 이 부분 조건은 아무 효과가 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DiplomaticVictory": {
+      "v": 1,
+      "t": "외교적 승리",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DiplomaticVictory_Tip": {
+      "v": 1,
+      "t": "모든 전쟁이 끝나고 남은 모든 국가가 플레이어에게 호의적인 상태입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RequiredRelationship": {
+      "v": 1,
+      "t": "필요 관계도",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RequiredRelationship_Tip": {
+      "v": 1,
+      "t": "남은 진영과의 관계도가 이 값 이상이어야 승리합니다. 기본값은 75입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllCraft": {
+      "v": 1,
+      "t": "모든 기체 상실",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllCraft_Tip": {
+      "v": 1,
+      "t": "지정한 진영에 기체나 구조물이 하나도 남지 않으면 조건이 충족됩니다. 건조 대기 중인 블루프린트는 포함되지 않습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllHqs": {
+      "v": 1,
+      "t": "모든 본부 상실",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LostAllHqs_Tip": {
+      "v": 1,
+      "t": "지정한 진영의 본부가 하나도 남지 않으면 조건이 충족됩니다. 본부는 그 함대의 기체와 구조물이 모두 사라지면 상실됩니다.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

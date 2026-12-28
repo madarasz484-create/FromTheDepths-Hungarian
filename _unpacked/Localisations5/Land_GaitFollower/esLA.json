@@ -1,0 +1,467 @@
+{
+  "Items": {
+    "Attribute_Amplitude": {
+      "v": 1,
+      "t": "Barrido {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Amplitude_tip": {
+      "v": 1,
+      "t": "Cuánto oscila este eje a cada lado del centro. Un valor negativo lo refleja, como suelen necesitar las patas del otro lado.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Centre": {
+      "v": 1,
+      "t": "Centro {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Centre_tip": {
+      "v": 1,
+      "t": "El ángulo en el que se centra la oscilación: la postura de pie.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Channel": {
+      "v": 1,
+      "t": "Nombre del canal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Channel_tip": {
+      "v": 1,
+      "t": "Ciclo de marcha que se sigue. Debe coincidir con el nombre de canal de un controlador de marcha.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Curve": {
+      "v": 1,
+      "t": "Curva",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Curve_tip": {
+      "v": 1,
+      "t": "Forma trazada a lo largo del ciclo. Apoyo y vuelo para una pata que toca el suelo; seno para un balanceo o una articulación que nunca se apoya.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Driver": {
+      "v": 1,
+      "t": "Controlado por",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Driver_tip": {
+      "v": 1,
+      "t": "Lo que decide hacia dónde apunta este eje. La corrección de nivelación se suma a todas las opciones salvo mantener el pie nivelado.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundClearance": {
+      "v": 1,
+      "t": "Distancia al suelo {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundClearance_tip": {
+      "v": 1,
+      "t": "A qué altura sobre el suelo debe quedar un pie apoyado. Un poco evita el roce; demasiado y el pie nunca llega.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundSeek": {
+      "v": 1,
+      "t": "Buscar el suelo {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HeightResponse": {
+      "v": 1,
+      "t": "Mantener altura {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HeightResponse_tip": {
+      "v": 1,
+      "t": "Grados que se mueve este eje por cada metro por encima de la altura del cuerpo. El signo depende de hacia dónde extiende la pata la articulación. Necesita una altura del cuerpo en el controlador de marcha.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KneeForward": {
+      "v": 1,
+      "t": "La rodilla se dobla hacia delante: humana, no de ave",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegIndex": {
+      "v": 1,
+      "t": "Número de pata {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegIndex_tip": {
+      "v": 1,
+      "t": "En qué pata está este eje, contando desde uno. Solo lo leen los patrones Alterna y Onda, y entonces sustituye a la fase. Cero usa la fase.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Nombre de la pata",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "A qué pata pertenece este eje. Pon el mismo nombre en el pie de anclaje de debajo para que este eje pueda buscar el suelo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Phase": {
+      "v": 1,
+      "t": "Fase {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Phase_tip": {
+      "v": 1,
+      "t": "En qué punto del ciclo empieza este eje, como fracción. Dos patas alternas son 0 y 0.5.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchResponse": {
+      "v": 1,
+      "t": "Nivelar de proa a popa {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PitchResponse_tip": {
+      "v": 2,
+      "t": "Grados que se mueve este eje por cada grado que el caminante se inclina morro abajo. Las patas delanteras y traseras necesitan signos opuestos. Cámbialo si empeora las cosas.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Raked": {
+      "v": 1,
+      "t": "Muslo construido inclinado {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reverse": {
+      "v": 1,
+      "t": "Esta rodilla está montada al revés",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reverse_tip": {
+      "v": 1,
+      "t": "Actívalo solo si esta articulación de rodilla gira al contrario de lo que necesita la pata. Para una rodilla humana usa 'la rodilla se dobla hacia delante' en la cadera, o la pata se doblará por la mitad.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RollResponse": {
+      "v": 1,
+      "t": "Nivelar de lado a lado {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RollResponse_tip": {
+      "v": 2,
+      "t": "Grados que se mueve este eje por cada grado que el caminante se inclina a la izquierda. Las patas izquierdas y derechas necesitan signos opuestos.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Segment": {
+      "v": 1,
+      "t": "Parte de la pata",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Segment_tip": {
+      "v": 1,
+      "t": "Qué parte de la pata mueve este eje. Pon la articulación superior como cadera y la de debajo como rodilla, con el mismo nombre de pata.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shin": {
+      "v": 1,
+      "t": "De rodilla a pie {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shin_tip": {
+      "v": 1,
+      "t": "Distancia desde la articulación de debajo de esta hasta el pie.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stance": {
+      "v": 1,
+      "t": "Apoyo {0} del ciclo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWidth": {
+      "v": 1,
+      "t": "Separación {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWidth_tip": {
+      "v": 2,
+      "t": "Cuánto se separa cada pie de su cadera. Negativo lo mete hacia dentro, bajo el caminante. Más ancho en cualquier sentido deja menos alcance para la zancada.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stance_tip": {
+      "v": 1,
+      "t": "Fracción del ciclo en que esta pata está apoyada. Ajusta igual el pie de anclaje de debajo.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandHeight": {
+      "v": 1,
+      "t": "Altura de pie {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandHeight_tip": {
+      "v": 2,
+      "t": "Cuánto por debajo de esta articulación queda el pie apoyado. Determina a qué altura se mantiene el caminante y cuánto alcance queda para la zancada.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StepHeight": {
+      "v": 1,
+      "t": "Altura del paso {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StepHeight_tip": {
+      "v": 1,
+      "t": "Cuánto se eleva el pie al moverse por el aire. Lo justo para no tocar el suelo, no más.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stride": {
+      "v": 1,
+      "t": "Zancada {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stride_tip": {
+      "v": 1,
+      "t": "Cuánto avanza el pie sobre el suelo en cada paso. La pestaña avisa si la pata no llega.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Thigh": {
+      "v": 1,
+      "t": "De cadera a rodilla {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Thigh_tip": {
+      "v": 1,
+      "t": "Distancia desde esta articulación hasta la de debajo. Basta con que sea aproximada.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrimLimit": {
+      "v": 1,
+      "t": "Límite de corrección {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrimLimit_tip": {
+      "v": 2,
+      "t": "Máximo que puede moverse este eje para corregir el caminante. Mantenlo bien dentro del intervalo de la articulación.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WideStance": {
+      "v": 1,
+      "t": "Postura abierta",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WideStance_tip": {
+      "v": 2,
+      "t": "Los pies quedan al lado de las caderas según la separación: hacia fuera, de modo que las patas forman una V, o hacia dentro bajo el caminante. Solo caderas de rótula.",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_Driver": {
+      "v": 1,
+      "t": "Controlado por: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_Following": {
+      "v": 1,
+      "t": "Siguiendo '{0}' con fase {1}, barriendo {2}° en torno a {3}°",
+      "s": 0,
+      "d": ""
+    },
+    "Describe_NoDriver": {
+      "v": 1,
+      "t": "Esperando el canal '{0}' (ningún controlador lo ejecuta)",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_FullStretch": {
+      "v": 1,
+      "t": "Esta pata está totalmente estirada, así que no tiene margen para dar zancadas y el pie no se moverá. Baja la altura de pie por debajo de {0}m.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipNotHanging": {
+      "v": 1,
+      "t": "La pata de esta cadera no cuelga hacia abajo. Gira la articulación para que mire hacia abajo fuera del casco, o móntala de lado para que la pata cuelgue junto a ella.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRange": {
+      "v": 1,
+      "t": "Esta pata necesita que la cadera se incline entre {0} y {1} grados, pero solo se le permite de {2} a {3}, así que la zancada se quedará corta. Amplía el intervalo de inclinación o acorta la zancada.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_KneeWithNoHip": {
+      "v": 1,
+      "t": "Esta rodilla está en la pata '{0}', pero ninguna cadera tiene ese nombre de pata, así que no sabe cuánto doblarse. La cadera es la articulación superior de la pata.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoLegName": {
+      "v": 1,
+      "t": "Esta articulación está configurada para colocar un pie pero no tiene nombre de pata, así que se queda quieta. Dale un nombre de pata y usa el mismo nombre en la rodilla de debajo.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_StrideTooLong": {
+      "v": 1,
+      "t": "A esta pata se le pide una zancada de {0}m pero solo alcanza {1}m a esta altura de pie, así que el pie roza en cada extremo del paso. Acorta la zancada o baja la altura de pie.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_TwoHips": {
+      "v": 1,
+      "t": "Más de una articulación es la cadera de la pata '{0}'. Solo se usa la primera. Da a cada pata su propio nombre.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FootForward": {
+      "v": 1,
+      "t": "Pie adelantado {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FootForward_tip": {
+      "v": 1,
+      "t": "Cuánto por delante de la cadera queda el pie. Negativo es por detrás. Deja menos alcance para la zancada.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SpreadMeetsTheOtherSide": {
+      "v": 1,
+      "t": "Este pie está separado tan hacia dentro que llega al centro del caminante, donde se encuentra con el pie del otro lado. Haz la separación menos negativa.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke": {
+      "v": 1,
+      "t": "Movimiento de cadera",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke_tip": {
+      "v": 1,
+      "t": "Cómo esta cadera lleva el pie hacia delante y hacia atrás. Lo ajusta el botón de configuración del controlador de marcha.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRollRange": {
+      "v": 1,
+      "t": "Esta pata necesita un alabeo de la cadera de entre {0} y {1} grados, pero solo se le permite de {2} a {3}, así que la zancada se quedará corta. Amplía el intervalo de alabeo o acorta la zancada.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipSwivelRange": {
+      "v": 1,
+      "t": "Esta pata necesita que la cadera gire entre {0} y {1} grados, pero solo se le permite de {2} a {3}, así que la zancada se quedará corta. Amplía el intervalo de giro o acorta la zancada.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FollowsTheKnee": {
+      "v": 1,
+      "t": "Sigue a la rodilla {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FollowsTheKnee_tip": {
+      "v": 1,
+      "t": "Cuánto gira esta articulación por cada grado que se dobla la rodilla de arriba. -1 mantiene la parte baja de la pata en línea con el muslo. 0 la deja quieta. 1 se curva con la rodilla.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SecondKneeRange": {
+      "v": 1,
+      "t": "La pata '{0}' necesita que esta segunda rodilla se mueva entre {1} y {2} grados, pero solo se le permite de {3} a {4}. Amplía el intervalo de esta articulación o baja 'Sigue a la rodilla'.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GroundSeek_tip": {
+      "v": 1,
+      "t": "Grados que se mueve este eje por cada metro que su pie está separado del suelo. Necesita el mismo nombre de pata en el pie. Solo busca hacia abajo, así que usa una articulación que alargue la pata, normalmente la rodilla.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_KneeForward_tip": {
+      "v": 1,
+      "t": "Activado: rodilla humana, que se dobla hacia delante. Desactivado: la de un ave o la pata trasera de un perro. Hazlo coincidir con cómo está construida la pata. No es lo mismo que 'montada al revés' en la articulación de la rodilla, que indica hacia dónde gira esa bisagra.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Raked_tip": {
+      "v": 1,
+      "t": "Cuánto se desvía el muslo construido respecto al eje propio de la articulación, en el plano de oscilación. Cero es recto hacia fuera. Si es incorrecto, el pie no llega a donde se le envía. Configurar la pata lo mide.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipAxisNotAcross": {
+      "v": 2,
+      "t": "El eje de esta cadera no apunta de lado a lado del caminante, así que la pata oscila de lado y el caminante chapotea en lugar de caminar. Gira la articulación para que su eje salga por el costado del vehículo. La pestaña Marcha muestra la dirección del paso en rojo hasta que esté bien.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipNeedsTwoAxes": {
+      "v": 1,
+      "t": "Esta pata cuelga del extremo del eje de la articulación, lo que necesita dos ejes para moverla, y un bloque giratorio solo tiene uno. Usa una rótula, o monta este de lado para que la pata cuelgue junto a él.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_HipRolled": {
+      "v": 2,
+      "t": "Esta cadera está girada sobre sí misma, así que la pata oscila de lado y el caminante chapotea en lugar de caminar. Gira la articulación un cuarto de vuelta sobre su vástago para que mire a lo largo del vehículo, o usa el control deslizante de alabeo de la pata. La pestaña Marcha muestra la dirección del paso en rojo hasta que esté bien.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_KneeRange": {
+      "v": 1,
+      "t": "La pata '{0}' necesita que esta rodilla se mueva entre {1} y {2} grados, pero solo se le permite de {3} a {4}, así que el pie no llegará al suelo. Amplía el intervalo de esta articulación o baja la altura del paso en la cadera.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NothingHoldsTheNose": {
+      "v": 2,
+      "t": "Esta pata está a solo {0}m del centro de masas a lo largo del caminante, demasiado cerca para sostener el morro, y su nivelación de proa a popa es cero. Nada mantiene el cabeceo del caminante, así que acabará volcando poco a poco. Ajusta 'nivelar de proa a popa' en esta cadera, presiona el botón de configuración o separa más las patas a lo largo del vehículo.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 14
+}

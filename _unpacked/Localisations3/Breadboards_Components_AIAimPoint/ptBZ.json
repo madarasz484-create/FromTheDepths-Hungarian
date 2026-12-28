@@ -1,0 +1,95 @@
+{
+  "Items": {
+    "Attribute_AIBehaviourInput": {
+      "v": 1,
+      "t": "Entrada de comportamento da IA",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AIBehaviourInput_tip": {
+      "v": 1,
+      "t": "Envia informações de ponto de direção para os módulos de IA de vínculo de comportamento com protoboard",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Filter": {
+      "v": 1,
+      "t": "Texto de filtro",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Envia informações de ponto de direção para os comportamentos de IA de vínculo de comportamento com protoboard",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AimPointInput": {
+      "v": 1,
+      "t": "O ponto de mira a passar para a interface (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ImpliedDistanceInput": {
+      "v": 1,
+      "t": "A distância total do trajeto (float)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookAtInputOffset": {
+      "v": 2,
+      "t": "[Opcional] Um deslocamento da rotação do veículo em relação ao ponto a observar, útil para bordadas. Vetores são tratados como um conjunto de ângulos de Euler de arfagem/guinada/rolagem (Quaternion/Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PriorityInput": {
+      "v": 1,
+      "t": "[Opcional] A prioridade deste módulo, usada para escolher o módulo que fornece dados à IA. Menor significa maior prioridade.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Displayed": {
+      "v": 2,
+      "t": "Filtro: {0}\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Input_FilterString": {
+      "v": 1,
+      "t": "Texto de filtro",
+      "s": 0,
+      "d": ""
+    },
+    "Input_FilterString_Tip": {
+      "v": 1,
+      "t": "Digite uma palavra-chave que a IA possa usar para encontrar este módulo",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasNoOutputs": {
+      "v": 1,
+      "t": "Não tem saídas",
+      "s": 0,
+      "d": ""
+    },
+    "Return_FullRotation": {
+      "v": 1,
+      "t": "[Opcional] A rotação final desejada do veículo, se usar um quaternion, ou, se usar um vetor, os ângulos de Euler dessa rotação. Apenas uma entrada de direção é necessária. (Quaternion/Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookDirection": {
+      "v": 1,
+      "t": "[Opcional] A direção para onde olhar. Apenas uma entrada de direção é necessária. (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_LookCoordinate": {
+      "v": 1,
+      "t": "[Opcional] A coordenada para onde olhar. Apenas uma entrada de direção é necessária. (Vector3)",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

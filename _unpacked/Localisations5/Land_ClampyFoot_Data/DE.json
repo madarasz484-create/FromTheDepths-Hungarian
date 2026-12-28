@@ -1,0 +1,113 @@
+{
+  "Items": {
+    "Attribute_ClampHeight": {
+      "v": 1,
+      "t": "Klemmhöhe",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClampHeight_tip": {
+      "v": 2,
+      "t": "Die Höhe, auf der sich der Fuß automatisch festklemmt (bei Abwärtsbewegung), und die Höhe, auf der der Fuß seine Klemmung lösen muss",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanClamp": {
+      "v": 1,
+      "t": "Klemmzustand",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanClamp_tip": {
+      "v": 1,
+      "t": "Ist das Klemmen aktiviert",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestLean": {
+      "v": 1,
+      "t": "Schnellste Neigung {0} Grad/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestLean_tip": {
+      "v": 2,
+      "t": "Wie schnell die Nick- und Rollsteuerung das Fahrzeug neigen darf. Standardmäßig langsamer als das Drehen, damit es nicht umkippt. Null bedeutet keine Begrenzung.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestTurn": {
+      "v": 1,
+      "t": "Schnellste Drehung {0} Grad/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FastestTurn_tip": {
+      "v": 2,
+      "t": "Wie schnell die Steuerung das Fahrzeug drehen darf. Solange die Drehtaste gehalten wird, dreht es sich mit dieser Geschwindigkeit; beim Loslassen stoppt die Drehung, statt auszulaufen. Null bedeutet keine Begrenzung.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GaitChannel": {
+      "v": 1,
+      "t": "Kanalname",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_GaitChannel_tip": {
+      "v": 1,
+      "t": "Der Name des Gangzyklus, nach dem getaktet wird. Muss mit dem Kanalnamen eines Gangart-Taktgebers übereinstimmen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Haftung {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "Wie stark dieser Fuß pro Newton Gewicht am Boden entlang schieben kann, bevor er rutscht. Mit allen Füßen am Boden kann das Fahrzeug mit etwa so vielen g beschleunigen. Eins ist gute Haftung auf Erde. Null ergibt eine Kufe, die Gewicht trägt, aber nicht schieben kann.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName": {
+      "v": 1,
+      "t": "Beinname",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegName_tip": {
+      "v": 1,
+      "t": "An welchem Bein dieser Fuß sitzt. Muss genau mit dem Beinnamen der Hüfte darüber übereinstimmen. Bestimmt, wann der Fuß aufsetzt, und lässt die Gelenke darüber nach unten greifen, bis der Fuß den Boden findet.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWindow": {
+      "v": 1,
+      "t": "Standphase von {0} bis {1} des Zyklus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StanceWindow_tip": {
+      "v": 1,
+      "t": "Der Teil des Gangzyklus, in dem dieser Fuß am Boden ist. Stelle ihn passend zur Standphase des Gelenks ein, das dieses Bein antreibt. Das Fenster darf über das Ende des Zyklus hinausreichen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseGait": {
+      "v": 1,
+      "t": "Nach Gangart-Kanal takten",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseGait_tip": {
+      "v": 1,
+      "t": "Nur während des Abschnitts dieses Fußes im Gangzyklus klemmen. Ohne dies klemmt der Fuß, sobald er tief genug ist und sich nach unten bewegt.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

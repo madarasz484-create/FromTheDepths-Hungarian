@@ -1,0 +1,233 @@
+{
+  "Items": {
+    "Attribute_AvoidReversing": {
+      "v": 1,
+      "t": "Evitar marcha atrás",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AvoidReversing_tip": {
+      "v": 1,
+      "t": "Se da la vuelta y camina hacia delante en vez de caminar hacia atrás. Cambiar de sentido le cuesta a un caminante unos pasos sin avanzar. Los trayectos cortos siguen haciéndose marcha atrás; consulta 'Dar la vuelta solo en trayectos de más de'.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeastWorthwhileDemand": {
+      "v": 1,
+      "t": "Moverse como mínimo a {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LeastWorthwhileDemand_tip": {
+      "v": 1,
+      "t": "La potencia mínima a la que se moverá el caminante. Las órdenes pequeñas hacen que dé pasos cortos y lentos, así que arrastra los pies. Esto hace que o se quede quieto o camine de verdad.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MostOfTheTurn": {
+      "v": 1,
+      "t": "Girar con como máximo {0} de la orden",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MostOfTheTurn_tip": {
+      "v": 2,
+      "t": "Limita lo fuerte que gira el caminante. Los giros bruscos gastan el agarre que necesita para caminar, así que esto reserva una parte. Solo se aplica a caminantes que pueden dar pasos laterales. El resto gira tan fuerte como puede.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Volver a arrancar {0}m más allá",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Cuánto puede desviarse el caminante más allá de la distancia de quedarse quieto antes de volver a caminar. Este margen evita que sus patas suban y bajen sin parar mientras intenta asentarse.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SidestepWithin": {
+      "v": 1,
+      "t": "Caminar recto a un destino dentro de {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SidestepWithin_tip": {
+      "v": 1,
+      "t": "Dentro de este ángulo respecto al frente, el caminante camina recto hacia su destino. Más allá, camina menos y da más pasos laterales, hasta que a 90° llega al destino solo con pasos laterales. No afecta a los caminantes que no pueden dar pasos laterales.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Sidestepping": {
+      "v": 1,
+      "t": "Pasos laterales {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Sidestepping_tip": {
+      "v": 1,
+      "t": "Si el caminante da pasos laterales hacia su objetivo en vez de girarse primero hacia él.\n\n'Cuando las caderas lo permitan' lo deduce de las patas: las patas colgadas de una rótula pueden dar pasos laterales, las colgadas de una bisagra no.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin": {
+      "v": 1,
+      "t": "Quedarse quieto a menos de {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithin_tip": {
+      "v": 1,
+      "t": "A qué distancia de su punto de ruta debe estar el caminante para detenerse y quedarse quieto.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnOnTheSpot": {
+      "v": 1,
+      "t": "Girar sobre sí mismo",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnOnTheSpot_tip": {
+      "v": 1,
+      "t": "Si el caminante puede girar sobre sí mismo. Desactivado, nunca gira y tiene que rodear con pasos laterales, así que los pasos laterales deben estar disponibles.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnsRoundBeyond": {
+      "v": 1,
+      "t": "Dar la vuelta solo en trayectos de más de {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnsRoundBeyond_tip": {
+      "v": 1,
+      "t": "Con 'Evitar marcha atrás' activado, los trayectos más cortos que esto se siguen haciendo caminando hacia atrás (o con pasos laterales), porque darse la vuelta y volver tardaría más. Ajústalo a 0 para darse siempre la vuelta.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WalkerMovement": {
+      "v": 1,
+      "t": "Movimiento de caminante",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WalkerMovement_desc": {
+      "v": 1,
+      "t": "Para caminantes. Prefiere los pasos laterales a los giros, y o camina de verdad o se queda quieto en vez de arrastrar los pies.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance": {
+      "v": 1,
+      "t": "Distancia de bloqueo de guiñada: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_YawLockDistance_tip": {
+      "v": 1,
+      "t": "Fuera de combate y a más de esta distancia de su punto de ruta, el caminante se gira hacia el punto de ruta y camina hasta él, en vez de ir de lado como un cangrejo todo el camino.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_FinerThanAStep": {
+      "v": 1,
+      "t": "Un ciclo de marcha mueve a este caminante {0}m, así que no puede detenerse más cerca de unos {1}m. La distancia de quedarse quieto es menor, así que se usa {1}m en su lugar.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForcedSidestep": {
+      "v": 1,
+      "t": "Los pasos laterales están en 'siempre', pero este vehículo no puede moverse en <<lateral>>. Las patas colgadas de una bisagra no pueden dar pasos laterales. Ajusta los pasos laterales a 'cuando las caderas lo permitan'.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NeitherTurnNorStep": {
+      "v": 1,
+      "t": "<<Girar sobre sí mismo>> y los pasos laterales están desactivados, así que este caminante no tiene forma de girarse hacia su objetivo. Permite uno de ellos.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_Reverse": {
+      "v": 1,
+      "t": "Esta maniobra puede pedir <<marcha atrás>>: o 'Evitar marcha atrás' está desactivado, o el caminante aún va marcha atrás en trayectos cortos.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStationary": {
+      "v": 1,
+      "t": "Se requiere <<quedarse inmóvil sin estrellarse>>, ya que esta maniobra detiene en seco al caminante al llegar.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_TurnOnTheSpot": {
+      "v": 1,
+      "t": "Esta maniobra gira al caminante con sus patas, lo que requiere <<girar sobre sí mismo>>. Sin ello, el caminante girará despacio.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_TurnRateMismatch": {
+      "v": 1,
+      "t": "Las patas de este caminante solo pueden girarlo a unos {0}° por segundo, pero sus pies están ajustados para pedir hasta {1}. La IA no pedirá más de lo que pueden las patas, pero le costará seguir encarando algo cercano y rápido. Ayudarán zancadas más largas, un ciclo más rápido, más <<autoridad de dirección>> en el controlador de marcha o una postura más estrecha.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_DesiredRotation": {
+      "v": 1,
+      "t": "Girando hasta la rotación pedida",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NotSidestepping": {
+      "v": 1,
+      "t": "Sin pasos laterales.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_NotTurning": {
+      "v": 1,
+      "t": "Sin girar sobre sí mismo. Rodeando con pasos en su lugar.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SteppingLeft": {
+      "v": 1,
+      "t": "Paso a la izquierda {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SteppingRight": {
+      "v": 1,
+      "t": "Paso a la derecha {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_WaypointYawLock": {
+      "v": 1,
+      "t": "Apuntando al punto de ruta (bloqueo de guiñada)",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "La distancia hacia delante al punto de ruta es la variable de proceso, con una consigna de 0. Un valor de control NEGATIVO es una orden hacia delante. La propulsión hacia delante se reduce para destinos hacia un lado (hasta el 30% a 90°) y se rechaza cuando se aplica 'Evitar marcha atrás'. Después se eleva al mínimo de 'Moverse como mínimo a', o se anula dentro de la distancia de quedarse quieto.",
+      "s": 0,
+      "d": ""
+    },
+    "String_StrafeUsage": {
+      "v": 1,
+      "t": "La distancia izquierda/derecha al punto de ruta es la variable de proceso, con una consigna de 0. Un valor de control POSITIVO da pasos a la derecha. Fuera de combate, más allá de la distancia de bloqueo de guiñada, solo anula la deriva lateral. No se usa si las caderas no permiten pasos laterales.",
+      "s": 0,
+      "d": ""
+    },
+    "String_YawUsage": {
+      "v": 1,
+      "t": "El acimut al objetivo es la variable de proceso, con una consigna de 0. Un valor de control NEGATIVO gira a la derecha. El resultado está limitado por 'Girar con como máximo' (salvo que el caminante no pueda dar pasos laterales) y por el giro más rápido que puedan lograr sus patas.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

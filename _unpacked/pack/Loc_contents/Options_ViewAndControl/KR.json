@@ -1,0 +1,353 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "시점 및 조작",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "게임의 표시 방식과 조작 방식을 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FoV": {
+      "v": 2,
+      "t": "수직 시야각 {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FoV_Tip": {
+      "v": 2,
+      "t": "카메라의 <b>수직</b> 시야각입니다. 도 단위로 측정됩니다. 수평 시야각은 화면비에 따라 계산됩니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_CameraSpeed": {
+      "v": 1,
+      "t": "카메라 속도 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_CameraSpeed_Tip": {
+      "v": 1,
+      "t": "외부 카메라의 이동 속도입니다. 영상 촬영에서는 보통 저속이 더 좋습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MouseHorizontal": {
+      "v": 2,
+      "t": "수평 시점 감도 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MouseHorizontal_Tip": {
+      "v": 2,
+      "t": "수평 방향의 카메라 회전 감도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MouseVertical": {
+      "v": 2,
+      "t": "수직 시점 감도 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MouseVertical_Tip": {
+      "v": 2,
+      "t": "수직 방향의 카메라 회전 감도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_TopDownView": {
+      "v": 1,
+      "t": "탑다운 시점 (전략 UI)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_TopDownView_Tip": {
+      "v": 1,
+      "t": "게임의 전략 UI에 탑다운 시점을 강제 적용합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FocusDistance": {
+      "v": 1,
+      "t": "초점 시 카메라 거리 {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FocusDistance_Tip": {
+      "v": 1,
+      "t": "SHIFT+TAB으로 초점을 맞춘 대상과 카메라 사이의 거리입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BoostCameraSpeed": {
+      "v": 1,
+      "t": "카메라 부스트 속도 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BoostCameraSpeed_Tip": {
+      "v": 1,
+      "t": "속도 상승 키(<<{0}>>)를 누르고 있을 때 외부 카메라의 이동 속도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RotationSmoothing": {
+      "v": 1,
+      "t": "회전 보정량 {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RotationSmoothing_Tip": {
+      "v": 1,
+      "t": "카메라 움직임 보정이 켜져 있을 때 적용되는 회전 보정량입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_TransitionTime": {
+      "v": 1,
+      "t": "카메라 전환 시간 {0}초",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_TransitionTime_Tip": {
+      "v": 1,
+      "t": "카메라가 한 위치에서 다른 위치로 전환하는 데 사용할 최대 시간입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ShowCameraSpeedOptions": {
+      "v": 1,
+      "t": "카메라 속도",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_CameraSpeedDescription": {
+      "v": 1,
+      "t": "일반 카메라 이동 속도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BoostCameraSpeedDescription": {
+      "v": 1,
+      "t": "카메라를 빠르게 이동할 때의 부스트 이동 속도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ShowCameraRotationOptions": {
+      "v": 1,
+      "t": "카메라 회전",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MouseHorizontalDescription": {
+      "v": 1,
+      "t": "좌/우 시점 이동 시의 카메라 회전 감도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MouseVerticalDescription": {
+      "v": 1,
+      "t": "상/하 시점 이동 시의 카메라 회전 감도입니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_CameraSmoothing": {
+      "v": 1,
+      "t": "카메라 움직임 보정",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ShowCameraPerspectiveOptions": {
+      "v": 1,
+      "t": "카메라 시점과 전환",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FoVDescription": {
+      "v": 1,
+      "t": "시야각을 도 단위로 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ReturnOrbit": {
+      "v": 1,
+      "t": "이동 후 궤도 복귀",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ReturnOrbit_Tip": {
+      "v": 1,
+      "t": "궤도 모드에서 벗어난 뒤 카메라 모드를 전환하면 다시 궤도 모드로 돌아갑니다. 여기서 카메라 모드는 아바타 카메라, 기체 카메라, 자유 카메라 간 전환을 의미합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SkipOrbit": {
+      "v": 1,
+      "t": "이동 후 궤도 건너뛰기",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SkipOrbit_Tip": {
+      "v": 1,
+      "t": "궤도 모드에서 벗어난 뒤 카메라 모드를 전환하면 다음 카메라 모드로 이동합니다. 여기서 카메라 모드는 아바타 카메라, 기체 카메라, 자유 카메라 간 전환을 의미합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoOrbit": {
+      "v": 1,
+      "t": "궤도 모드 사용 안 함",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoOrbit_Tip": {
+      "v": 1,
+      "t": "궤도 모드를 비활성화합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AFC": {
+      "v": 1,
+      "t": "아바타 카메라 -> 자유 카메라 -> 기체 카메라",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AFC_Tip": {
+      "v": 1,
+      "t": "이 순서대로 카메라를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ACF": {
+      "v": 1,
+      "t": "아바타 카메라 -> 기체 카메라 -> 자유 카메라",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ACF_Tip": {
+      "v": 1,
+      "t": "이 순서대로 카메라를 전환합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ETaps": {
+      "v": 1,
+      "t": "4.2 이전 설정",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ETaps_Tip": {
+      "v": 1,
+      "t": "아바타 카메라와 기체 카메라 사이에서만 전환할 수 있습니다. 자유 카메라는 전략 시점에 진입했다가 나와야 사용할 수 있습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_ShowCameraControlOptions": {
+      "v": 1,
+      "t": "카메라 제어",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ConstructCameraBeh": {
+      "v": 1,
+      "t": "기체 카메라 동작",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ConstructCameraUsePivot": {
+      "v": 1,
+      "t": "피봇 이동 사용",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ConstructCameraUsePivot_Tip": {
+      "v": 1,
+      "t": "궤도 모드의 회전 기준점을 함께 이동합니다. 비활성화하면 단순한 고정 기준 자유 카메라를 사용합니다. \"궤도 모드 사용 안 함\"에서는 효과가 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ConstructCameraRecordPosition": {
+      "v": 1,
+      "t": "카메라 위치 기록",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ConstructCameraRecordPosition_Tip": {
+      "v": 1,
+      "t": "자유 카메라 또는 아바타 카메라 모드에서 기체 카메라 모드로 다시 진입할 때 이전 위치로 돌아갑니다. \"이동 후 궤도 복귀\" 설정에서는 효과가 없습니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ConstructCameraAvatarOrigin": {
+      "v": 1,
+      "t": "아바타 앵커",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ConstructCameraAvatarOrigin_Tip": {
+      "v": 1,
+      "t": "아바타가 초점 기체에 있을 때만 기체 카메라가 아바타에 고정되도록 합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Presets": {
+      "v": 1,
+      "t": "프리셋",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_legacy": {
+      "v": 1,
+      "t": "레거시",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_legacy_Tip": {
+      "v": 1,
+      "t": "카메라 조작을 4.2 업데이트 이전 방식으로 설정합니다. 기체 키의 동시 모드도 함께 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Standard": {
+      "v": 1,
+      "t": "표준",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Standard_Tip": {
+      "v": 1,
+      "t": "카메라 조작을 4.2 업데이트 기준 방식으로 설정합니다. 기체 키의 토글 모드도 함께 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Streamlined": {
+      "v": 1,
+      "t": "간소화",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Streamlined_Tip": {
+      "v": 1,
+      "t": "권장 카메라 설정입니다. 4.2 이후 카메라 기능을 유지하면서 조작 복잡도를 줄입니다. 기체 키의 동시 모드도 함께 설정합니다.",
+      "s": 0,
+      "d": ""
+    },
+    "OverlapDetected": {
+      "v": 1,
+      "t": "중복 감지",
+      "s": 0,
+      "d": ""
+    },
+    "OverlapDetected_details": {
+      "v": 2,
+      "t": "동시 모드로 전환할 수 없습니다. \n 일부 사용자 지정 키 설정이 동시 모드 조작 키와 겹칩니다.\n \"기체 키\" 탭으로 이동해 문제를 해결하세요.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 12
+}

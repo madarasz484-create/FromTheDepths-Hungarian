@@ -1,0 +1,359 @@
+{
+  "Items": {
+    "Attribute_TrackIndex": {
+      "v": 1,
+      "t": "Índice de rastro {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TrackIndex_tip": {
+      "v": 1,
+      "t": "Percorre os alvos que seu construto está detectando",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MainframeIndex": {
+      "v": 1,
+      "t": "Índice do mainframe {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MainframeIndex_tip": {
+      "v": 1,
+      "t": "Ver e editar os dados deste mainframe",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowDetections": {
+      "v": 1,
+      "t": "Mostrar {0} detecções",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowDetections_tip": {
+      "v": 1,
+      "t": "Número máximo de detecções exibidas no gráfico ao mesmo tempo",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mainframe_Tip": {
+      "v": 1,
+      "t": "Mude o mainframe selecionado com o controle deslizante de índice do mainframe",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BearingError": {
+      "v": 1,
+      "t": "Erro de marcação",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_BearingError_Tip": {
+      "v": 1,
+      "t": "Mostra o erro, em graus, entre a marcação real do alvo e a detectada. Você também pode ver como o filtro de marcação do seu mainframe melhora a precisão.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Range": {
+      "v": 1,
+      "t": "Distância",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Range_Tip": {
+      "v": 1,
+      "t": "Mostra a distância informada pelos componentes de detecção. Você também pode ver como o filtro de distância do seu mainframe melhora a precisão.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VelocityVectorError": {
+      "v": 1,
+      "t": "Erro do vetor de velocidade",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_VelocityVectorError_Tip": {
+      "v": 1,
+      "t": "Mostra o erro angular, em graus, entre a direção de movimento do alvo segundo o filtro de velocidade do mainframe e a direção real de movimento do alvo",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Speed": {
+      "v": 1,
+      "t": "Velocidade",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Speed_Tip": {
+      "v": 1,
+      "t": "Mostra a velocidade do alvo calculada pelo filtro de velocidade do seu mainframe e a compara com a velocidade real do alvo.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PositionError": {
+      "v": 1,
+      "t": "Erro de posição",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PositionError_Tip": {
+      "v": 1,
+      "t": "Mostra o erro (em metros) da sua estimativa de posição. Ele se baseia nas suas estimativas de marcação e distância.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FuturePositionError": {
+      "v": 1,
+      "t": "Erro de posição futura",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FuturePositionError_Tip": {
+      "v": 1,
+      "t": "Mostra o erro (em metros) da sua estimativa de posição daqui a 5 segundos. Ele se baseia nas suas estimativas de marcação e distância e na precisão delas ao longo do tempo.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TrackingOf": {
+      "v": 1,
+      "t": "Rastreamento de {0} por {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoMainframe": {
+      "v": 1,
+      "t": "Nenhum mainframe",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoTarget": {
+      "v": 1,
+      "t": "Nenhum alvo. Mainframe {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ViewMainframeInformation": {
+      "v": 1,
+      "t": "Nenhum alvo. Você precisa de um alvo para ver as informações do mainframe.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MainframeInformation": {
+      "v": 1,
+      "t": "Informações do alvo e do mainframe",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError": {
+      "v": 1,
+      "t": "Erro instantâneo da estimativa de posição: <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError_Tip": {
+      "v": 1,
+      "t": "Distância entre a posição estimada e a posição real",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError5S": {
+      "v": 1,
+      "t": "Erro instantâneo da estimativa de posição daqui a 5s: <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Return_PositionEstimateError5S_Tip": {
+      "v": 1,
+      "t": "Distância entre a posição estimada daqui a 5s e a posição real daqui a 5s, supondo que a velocidade do alvo não mude",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetRange": {
+      "v": 1,
+      "t": "Distância do alvo [m]",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_S": {
+      "v": 1,
+      "t": "s",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_M": {
+      "v": 1,
+      "t": "m",
+      "s": 0,
+      "d": ""
+    },
+    "String_TrueRange": {
+      "v": 1,
+      "t": "Distância real",
+      "s": 0,
+      "d": ""
+    },
+    "String_FilteredRange": {
+      "v": 1,
+      "t": "Distância filtrada",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetRange_Tip": {
+      "v": 1,
+      "t": "As cruzes são medições instantâneas reais da distância até o alvo (do seu centro de massa até o dele). A linha branca fina é a distância real e aparece apenas como referência. A linha ciano mais grossa é a <b>distância filtrada</b>, que é a distância que a IA usa para engajar o alvo.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_TargetSpeed": {
+      "v": 1,
+      "t": "Velocidade do alvo [m/s]",
+      "s": 0,
+      "d": ""
+    },
+    "Unit_M/S": {
+      "v": 1,
+      "t": "m/s",
+      "s": 0,
+      "d": ""
+    },
+    "String_TrueSpeed": {
+      "v": 1,
+      "t": "Velocidade real",
+      "s": 0,
+      "d": ""
+    },
+    "String_FilteredSpeed": {
+      "v": 1,
+      "t": "Velocidade filtrada",
+      "s": 0,
+      "d": ""
+    },
+    "1_ThinWhiteLineIs": {
+      "v": 1,
+      "t": "A linha branca fina é a velocidade real do veículo e aparece apenas como referência. A linha ciano mais grossa é a <b>velocidade filtrada</b>, que é a velocidade que a IA usa para engajar o alvo.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_BearingAngularError": {
+      "v": 1,
+      "t": "Erro angular de marcação [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "String_ErrorOfFilteredDirection": {
+      "v": 1,
+      "t": "Erro da direção filtrada",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_BearingAngularError_Tip": {
+      "v": 1,
+      "t": "As cruzes são o erro angular, em graus, entre a direção medida até o alvo e a direção real até o alvo. A linha ciano é o erro angular da saída do filtro de rastreamento. Valores próximos de 0 graus são, obviamente, o ideal.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError": {
+      "v": 1,
+      "t": "Erro de posição [m]",
+      "s": 0,
+      "d": ""
+    },
+    "String_ErrorOfFilteredPosition": {
+      "v": 1,
+      "t": "Erro da posição filtrada",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError_Tip": {
+      "v": 1,
+      "t": "As cruzes são o erro, em metros, de cada detecção individual depois de convertida em uma posição estimada do alvo. A linha ciano grossa é o erro da estimativa de posição filtrada. Valores próximos de 0 indicam boa precisão de marcação e distância.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError5S": {
+      "v": 1,
+      "t": "Erro de posição daqui a 5 segundos com base na velocidade atual do alvo [m]",
+      "s": 0,
+      "d": ""
+    },
+    "String_ErrorIn5s": {
+      "v": 1,
+      "t": "Erro da posição prevista em 5s",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_PositionError5S_Tip": {
+      "v": 1,
+      "t": "A linha mostra o erro, em metros, do rastreador depois de convertido em uma estimativa da posição do alvo daqui a 5 segundos. Valores próximos de 0 indicam boa precisão das duas medições e um tempo de estimativa de velocidade adequado no mainframe.",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_VelocityVectorAngularError": {
+      "v": 1,
+      "t": "Erro angular do vetor de velocidade [{0}]",
+      "s": 0,
+      "d": ""
+    },
+    "Graph_VelocityVectorAngularError_Tip": {
+      "v": 1,
+      "t": "A linha mostra o erro angular, em graus, entre o vetor de velocidade filtrado do alvo e o vetor de velocidade real do alvo. Valores próximos de 0 graus são, obviamente, o ideal.",
+      "s": 0,
+      "d": ""
+    },
+    "String_InstrumentsAttached": {
+      "v": 1,
+      "t": "{0}\n{1} instrumentos ligados a este mainframe estão fornecendo detecções deste alvo.",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoTarget": {
+      "v": 1,
+      "t": "Nenhum alvo",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Mainframe": {
+      "v": 1,
+      "t": "Mainframe <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TrackerMode": {
+      "v": 1,
+      "t": "Modo de atribuição de rastreadores:",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TrackerMode_Tip": {
+      "v": 1,
+      "t": "Define como o mainframe distribui os rastreadores. Seja qual for a configuração, os rastreadores só serão atribuídos a alvos com os quais tenham linha de visão e uma chance de detecção maior que zero.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TwoPerTarget": {
+      "v": 1,
+      "t": "Dois por alvo",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_TwoPerTarget_Tip": {
+      "v": 1,
+      "t": "Atribui um rastreador focado em marcação e um focado em distância a cada alvo, em ordem decrescente de prioridade (ignorando alvos que nenhum rastreador vê), e repete até que todos os rastreadores tenham sido atribuídos.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryTarget": {
+      "v": 1,
+      "t": "Alvo principal",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_PrimaryTarget_Tip": {
+      "v": 1,
+      "t": "Atribui todos os rastreadores ao alvo de maior prioridade que eles conseguem ver.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 11
+}

@@ -1,0 +1,737 @@
+{
+  "Items": {
+    "Button_Reset": {
+      "v": 1,
+      "t": "リセット",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_GeneralInfo": {
+      "v": 1,
+      "t": "一般の情報",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CostMaterials": {
+      "v": 1,
+      "t": "コスト<b><color=green>{0}</color></b>マテリアル",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AmmoCost_Tip": {
+      "v": 1,
+      "t": "砲やミサイルのクリップ／ラック／等に格納されている弾薬のマテリアルコスト",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CostMaterials_Tip": {
+      "v": 2,
+      "t": "船体、すべてのサブオブジェクト、すべてのドローン上の生きているブロック（ただしマテリアルストレージは除く）のマテリアルの合計です。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AmmoCost": {
+      "v": 2,
+      "t": "弾薬コスト：<b><color=green>{0}</color></b>マテリアル",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AmmoUsage": {
+      "v": 1,
+      "t": "武器のマテリアル使用量は1分間に<b><color=green>{0}</color></b>マテリアルです。弾薬箱により1分間に{1}まで使用できます。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FuelUsage": {
+      "v": 1,
+      "t": "エンジン／カスタムジェットのマテリアル使用量は1分間に<b><color=green>{0}</color></b>マテリアルです。燃料タンクにより1分間に{1}まで使用できます。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_EnergyCost": {
+      "v": 1,
+      "t": "電力コスト：<b><color=green>{0}</color></b>マテリアル",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Weight": {
+      "v": 1,
+      "t": "重量：<b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AmmoUsage_Tip": {
+      "v": 1,
+      "t": "全ての武器が発射された場合の弾薬の最大使用量",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FuelUsage_Tip": {
+      "v": 1,
+      "t": "全てのエンジン／カスタムジェットが最大出力で動作した場合の燃料の1分間の最大使用量（推定）",
+      "s": 0,
+      "d": ""
+    },
+    "Display_LengthWidthHeight": {
+      "v": 3,
+      "t": "全長: <b><color=green>{0}</color></b>, 全幅: <b><color=green>{1}</color></b>, 全高: <b><color=green>{2}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Blocks": {
+      "v": 5,
+      "t": "ブロック：全体の<b><color=green>{1}</color></b>ブロックの内<b><color=green>{0}</color></b>ブロックが破壊されていません。体積{2}m³、占有体積<b><color=green>{3}</color></b>（<b><color=green>{4}</color></b>がサブオブジェクト上に存在）",
+      "s": 0,
+      "d": ""
+    },
+    "String_TotalFirepower": {
+      "v": 2,
+      "t": "合計火力：<b><color=cyan>{0}</color></b>{1}{2}{3}{4}{5}{6}{7}{8}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Cram": {
+      "v": 1,
+      "t": "、CRAM：<b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Aps": {
+      "v": 1,
+      "t": "、アドバンスドキャノン（APS）：<b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Missile": {
+      "v": 1,
+      "t": "、ミサイル：<b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Laser": {
+      "v": 1,
+      "t": "、レーザー：<b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SimpleLaser": {
+      "v": 1,
+      "t": "、シンプルレーザー：<b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Cost": {
+      "v": 1,
+      "t": "コストとサイズと体積",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaxSpeed": {
+      "v": 3,
+      "t": "速度モード「最高速度」：{4}<<{0}m/s>> {5}{4}最高速度時の出力使用量 <<{1}>>{4}カスタムジェットのマテリアル燃焼量 <<{2}毎秒>>{4}蒸気エンジンスクリュー／ジェットのマテリアル燃焼量<<{3}毎秒>>",
+      "s": 0,
+      "d": ""
+    },
+    "String_ArmorCost": {
+      "v": 1,
+      "t": "装甲のコスト：<b><color=cyan>{0}%</color></b> ({1}マテリアル)",
+      "s": 0,
+      "d": ""
+    },
+    "String_SimpleCannon": {
+      "v": 1,
+      "t": "、シンプルキャノン：<b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_ParticleCannon": {
+      "v": 1,
+      "t": "、粒子砲：<b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "Section_PerformanceFigures": {
+      "v": 1,
+      "t": "パフォーマンス数値",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CruiseSpeed": {
+      "v": 2,
+      "t": "速度モード 「巡航速度」：{4}<<{0}m/s>>、{5}{4}巡航速度時の出力使用量 <<{1}>>{4}カスタムジェットのマテリアル燃焼量 <<{2}毎秒>>{4}蒸気エンジンスクリュー／ジェットのマテリアル燃焼量<<{3}毎秒>>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ProtectionOfBlocks_Tip": {
+      "v": 1,
+      "t": "v3.1.0では、新しい接続ロジックが導入されました。このバージョンより前に配置されたブロックは、古い接続ロジックを維持します。これを解除したい場合は、こちらをクリックしてください。ブロックがすぐに落ちないよう接続ルールはオフになりますが、接続ルールをオンに戻す前に再接続が必要なブロックがあるかもしれません（ビルドモードでバックスペースキー）。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Reset_Tip": {
+      "v": 1,
+      "t": "すべての統計をリセット",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveDeco": {
+      "v": 3,
+      "t": "{0}個のデコレーションとミミックを削除",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveSubConstructs": {
+      "v": 1,
+      "t": "サブオブジェクトを全て削除",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ProtectionOfBlocks": {
+      "v": 1,
+      "t": "v3.1.0以降の新しい接続ルールからの保護をキャンセル",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SubConstructDragFactor": {
+      "v": 1,
+      "t": "サブオブジェクト抵抗倍数\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Input_ConstructName": {
+      "v": 1,
+      "t": "ビークル名",
+      "s": 0,
+      "d": ""
+    },
+    "Input_ConstructName_Tip": {
+      "v": 1,
+      "t": "あなたのビークルの名前",
+      "s": 0,
+      "d": ""
+    },
+    "Section_NameAndAuthor": {
+      "v": 1,
+      "t": "名前と作者",
+      "s": 0,
+      "d": ""
+    },
+    "Input_SongHashtags": {
+      "v": 1,
+      "t": "BGMハッシュタグ",
+      "s": 0,
+      "d": ""
+    },
+    "Input_SongHashtags_Tip": {
+      "v": 2,
+      "t": "ビークルにかける音楽を定義します。#DWG[0.5]　#SS[2] とすると、ディープウォーター・ガードのBGMは0.5倍、スチール・ストライダーズのBGMは2倍という設定になります。ゲームは、出現している全てのビークルの優先度と、その他多くの状況に応じてBGMを選択します。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DefaultAutosaveRules": {
+      "v": 1,
+      "t": "デフォルトのオートセーブルール",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OptoutOfAutosaving_Tip": {
+      "v": 1,
+      "t": "このブループリントは二度とオートセーブしません",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DefaultAutosaveRules_Tip": {
+      "v": 1,
+      "t": "オプションメニューでオートセーブをオンにすると、このブループリントは自動保存されます",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OptingIn_Tip": {
+      "v": 1,
+      "t": "このブループリントは、グローバル設定でオプトイン方式で特定のビークルのみを自動保存するように設定されていても、自動保存されます。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OptingIn": {
+      "v": 1,
+      "t": "オートセーブ有効",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OptoutOfAutosaving": {
+      "v": 1,
+      "t": "オートセーブ無効",
+      "s": 0,
+      "d": ""
+    },
+    "Section_OutOfPlay": {
+      "v": 1,
+      "t": "非実体化時の性能統計",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DisplayedInThisSection": {
+      "v": 1,
+      "t": "<i>ここでは非実体化時の性能数値が表示されています。</i>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaxAltitude": {
+      "v": 1,
+      "t": "非実体化時の最高高度は{0}mです。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MeasureCruiseSpeed_Tip2": {
+      "v": 1,
+      "t": "クリックすると、ビークルの巡航速度を計測できます。巡航速度を計測すると、非実体化時のユニットの移動（マップ上など）のために巡航モードを有効にすることができます。巡航速度の計測を行うと、すべての推進力の出力使用量、燃料使用量、マテリアル使用量も計測されます。巡航速度計測中にビークルの速度やリソース使用量を下げることで、マップ上でより効率的にビークルを移動させることができます。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MeasureCruiseSpeed_Now": {
+      "v": 1,
+      "t": "巡航速度を計測",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MeasureCruiseSpeedNow": {
+      "v": 1,
+      "t": "巡航速度はまだ計測されていません。「巡航速度を計測」を押してください。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MeasureCruiseSpeed_Waiting": {
+      "v": 1,
+      "t": "<i>巡航速度の計測の待機中</i>",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Physics": {
+      "v": 1,
+      "t": "物理",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveSubConstructsTip": {
+      "v": 1,
+      "t": "この糞ったれ飛行機のサブオブジェクトにはもううんざりだ！",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveDecoTip": {
+      "v": 2,
+      "t": "この糞ったれ飛行機のデコにはもううんざりだ！",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ElectricPower_Tip": {
+      "v": 1,
+      "t": "電気エンジン出力なし",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SteamPower_Tip": {
+      "v": 1,
+      "t": "蒸気エンジン出力なし",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaxPowerCreation_Tip": {
+      "v": 1,
+      "t": "燃料エンジン出力なし",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MeasureCruiseSpeed_Tip": {
+      "v": 1,
+      "t": "このビークルでは次の有効なタイミングで巡航速度を測定します",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ElectricPower": {
+      "v": 1,
+      "t": "最大容量{1}から現在{2}%のバッテリーに接続された電気エンジンにより生産される出力は{0}です。非実体化時の優先度は{3}です。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SteamPower": {
+      "v": 1,
+      "t": "蒸気エンジンにより生産される出力は{0}で1マテリアルあたりの出力は{1}です。非実体化時の優先度は{2}です。非実体化時のバッテリー充電に使用する（最大）使用量は{3}%です。",
+      "s": 0,
+      "d": ""
+    },
+    "Section_HistoricCombatStatistics": {
+      "v": 1,
+      "t": "過去の戦闘統計",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Velocity": {
+      "v": 1,
+      "t": "速度{0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaxPowerCreation": {
+      "v": 3,
+      "t": "燃料エンジンにより生産される出力は{0}で1マテリアルあたりの出力は{1}です。非実体化時の優先度は{2}です。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AngularDrag": {
+      "v": 2,
+      "t": "{0}\n回転抵抗：{1}{2}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragForward": {
+      "v": 1,
+      "t": "抵抗（前）\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragBack": {
+      "v": 1,
+      "t": "抵抗（後）\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragUp": {
+      "v": 1,
+      "t": "抵抗（上）\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragDown": {
+      "v": 1,
+      "t": "抵抗（下）\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragRight": {
+      "v": 1,
+      "t": "抵抗（右）\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragLeft": {
+      "v": 1,
+      "t": "抵抗（左）\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Jet/IonThrustToCancel": {
+      "v": 1,
+      "t": "ウィングがない場合、海面すぐ上の高度でビークルのジェット／イオンスラスターの推力がビークル質量を打ち消すために必要な仰角は{0}{1}です。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WingsToCancel": {
+      "v": 1,
+      "t": "海面すぐ上の高度でビークルのウィングがビークル質量を打ち消すために必要な速度は{0}m/sです。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Gravity": {
+      "v": 1,
+      "t": "この高度での重力：{0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AirDensity_Tip": {
+      "v": 1,
+      "t": "ジェット、操舵面、ウィング、ヘリコプターブレードなどの推進力の推力・揚力が調整されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AirDensity": {
+      "v": 1,
+      "t": "この高度での空気密度：{0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Altitude": {
+      "v": 1,
+      "t": "高度{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StlFileOfThisVehicle_Tip": {
+      "v": 1,
+      "t": "このビークルのSTLファイルを、マイドキュメントのFrom the Depthsフォルダのルートフォルダに保存します。STLファイルは3Dモデリングソフトウェアで表示でき、理論的には3Dプリント可能です。3Dプリントが成功する保証はありません。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StlFileOfThisVehicle": {
+      "v": 1,
+      "t": "このビークルのSTLファイルを出力（頂点数{0}）",
+      "s": 0,
+      "d": ""
+    },
+    "Section_StlFileCreator": {
+      "v": 1,
+      "t": "STLファイル出力",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_DisablePumpWaterRemovalEffect_Tip": {
+      "v": 1,
+      "t": "エアポンプは水面に四角い穴を開け、ビークル内をよく見えるようにします。この効果は、ここで無効にすることができます。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_DisablePumpWaterRemovalEffect": {
+      "v": 1,
+      "t": "エアポンプの水抜きの視覚効果を無効化",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Misc": {
+      "v": 1,
+      "t": "その他のオプション",
+      "s": 0,
+      "d": ""
+    },
+    "Button_EditThisColor_Tip": {
+      "v": 1,
+      "t": "この色を編集",
+      "s": 0,
+      "d": ""
+    },
+    "Table_PaintColorPalette": {
+      "v": 1,
+      "t": "ペイントカラーパレット",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_GeneralInfo_Tip": {
+      "v": 1,
+      "t": "このビークルの一般的な情報",
+      "s": 0,
+      "d": ""
+    },
+    "Button_HighLightBlocks": {
+      "v": 1,
+      "t": "ブロック検索",
+      "s": 0,
+      "d": ""
+    },
+    "Input_BlockName": {
+      "v": 2,
+      "t": "インベントリ名で検索",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConvertMimicNearest": {
+      "v": 1,
+      "t": "{0}個のミミックをデコレーションに変換（最も近いブロックに結び付け）",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConvertMimicNearestTip": {
+      "v": 1,
+      "t": "この糞ったれ飛行機のミミックにはもううんざりだ！",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConvertMimicTip": {
+      "v": 1,
+      "t": "この糞ったれ飛行機のミミックにはもううんざりだ！",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConvertMimic": {
+      "v": 1,
+      "t": "{0}個のミミックをデコレーションに変換（一括結び付け）",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_BuildToolsPanel": {
+      "v": 1,
+      "t": "ビルドツール",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_BuildToolsPanel_Tip": {
+      "v": 1,
+      "t": "建造の支援をするツール",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlasmaCannon": {
+      "v": 1,
+      "t": "、プラズマ砲：<b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ExactTip": {
+      "v": 1,
+      "t": "計算に正確な重心を使用。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Exact": {
+      "v": 1,
+      "t": "正確な重心",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RoundedToHalfUnitsTip": {
+      "v": 1,
+      "t": "従来、FtDの全ビークルの重心は、重心後方の推力バランスを取りやすくするため、50cm刻みで丸められてきた。",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RoundedToHalfUnits": {
+      "v": 1,
+      "t": "0.5m単位間隔に丸められた重心",
+      "s": 0,
+      "d": ""
+    },
+    "String_Flamethrower": {
+      "v": 1,
+      "t": "、火炎放射器：<b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CameraPositionsShared": {
+      "v": 1,
+      "t": "共有されているカメラ位置の使用",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CameraPositionsShared_Tip": {
+      "v": 1,
+      "t": "他のプレイヤーに保存されたカメラ位置を使用します",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CameraPositionsCustom": {
+      "v": 1,
+      "t": "カスタムなカメラ位置を使用",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CameraPositionsCustom_Tip": {
+      "v": 1,
+      "t": "プレイヤー固有のカメラ位置を使用する",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FreezeHeight": {
+      "v": 1,
+      "t": "固定高度{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FreezeHeight_Result": {
+      "v": 1,
+      "t": "固定高度を{0}mから{1}mに変更",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FreezeHeight_Tip": {
+      "v": 1,
+      "t": "ビークルの固定中に重心が保たれる、平均海面からの高度です。上に表示されている高度と同じ基準で測ります。負の値にするとビークルは水中に置かれます。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_UseCustomFreezeHeight": {
+      "v": 1,
+      "t": "指定した高度でビークルを固定",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_UseCustomFreezeHeight_Tip": {
+      "v": 1,
+      "t": "ビークルを固定すると、通常は最も低いブロックが真下の地形または水面から15m離れるまで持ち上げられます。これをオンにすると、代わりに移動先の高度を指定できます。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FreezeHeight_TipTerrain": {
+      "v": 1,
+      "t": "ビークルの固定中に重心が保たれる、平均海面からの高度です。上に表示されている高度と同じ基準で測ります。負の値にするとビークルは水中に置かれます。ビークルは常に真下の地形から{0}m以上の高さに保たれます。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StlSolidInside": {
+      "v": 1,
+      "t": "内部を埋める",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StlSolidInside_Tip": {
+      "v": 1,
+      "t": "外から見えないブロックと閉じた空間を、中身の詰まったひとつの塊として書き出します。ファイルが小さくなり、中まで詰まった状態で印刷されます。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StlDetailedBlocksAsBoxes": {
+      "v": 1,
+      "t": "細かいブロックを箱にする",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StlDetailedBlocksAsBoxes_Tip": {
+      "v": 1,
+      "t": "三角形が{0}個を超えるブロック（レーザーポンプなど）は、単純な箱として書き出します。装甲と装飾は形を保ちます。",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StlFileOfThisVehicleWithOptions": {
+      "v": 1,
+      "t": "このビークルのSTLファイルを出力",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StlFileOfThisVehicle_TipProfileFolder": {
+      "v": 2,
+      "t": "このビークルのSTLファイルを、3Dモデリングソフトウェアや3Dプリント用に{0}に保存します。印刷が成功する保証はありません。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IgnoredByEnemies": {
+      "v": 1,
+      "t": "敵はこのビークルを無視する",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IgnoredByEnemies_Tip": {
+      "v": 1,
+      "t": "敵AIはこのビークルをターゲットにせず、ミサイルも追尾しません。流れ弾は当たることがあります。デザイナーでのみ有効で、ビークルと一緒にセーブされます。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IgnoredByEnemies_Tip2": {
+      "v": 1,
+      "t": "敵AIはこのビークルをターゲットにせず、ミサイルも追尾しません。流れ弾は当たることがあります。デザイナーとマルチプレイヤーデザイナーでのみ有効で、ビークルと一緒にセーブされます。",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ResourcesNotUsedUp": {
+      "v": 1,
+      "t": "マテリアルと電力を消費しない",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ResourcesNotUsedUp_Tip": {
+      "v": 1,
+      "t": "このビークルが使うマテリアルとバッテリーの電力は消費されないため、なくなることはありません。ただし、それぞれの支払いに足りる量を蓄えている必要があります。デザイナーとマルチプレイヤーデザイナーでのみ有効で、ビークルと一緒にセーブされます。",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FreezeHeight_TipPhysics": {
+      "v": 2,
+      "t": "ビークルの固定中に重心が保たれる、平均海面からの高度です。「物理」セクションの「高度」と同じ基準で測ります。負の値にするとビークルは水中に置かれます。真下の地形から{0}m未満の高さに保たれることはありません。",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WingsCannotCancel": {
+      "v": 1,
+      "t": "海面すぐ上の高度では、ビークルのウィングはビークル質量を打ち消せません。{0}m/sを超えるとウィングの揚力は増えなくなります。",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 7
+}

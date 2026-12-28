@@ -1,0 +1,191 @@
+{
+  "Items": {
+    "Attribute_IdleThrust": {
+      "v": 2,
+      "t": "Empuje en reposo: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleThrust_tip": {
+      "v": 1,
+      "t": "Usa este empuje cuando no está en combate ni se dirige a un punto de ruta.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance": {
+      "v": 2,
+      "t": "Distancia de círculos en reposo: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance_tip": {
+      "v": 1,
+      "t": "En reposo, gira en círculos a esta distancia alrededor del último punto de ruta.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Pitch": {
+      "v": 1,
+      "t": "Manteniendo cabeceo 0",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchDemandOf": {
+      "v": 2,
+      "t": "Cabeceo solicitado: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AdjustYaw": {
+      "v": 1,
+      "t": "Cabeceando para ajustar la guiñada",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Pitching": {
+      "v": 1,
+      "t": "Cabeceando para apuntar al punto de ruta",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ReachWaypointAltitude": {
+      "v": 1,
+      "t": "Cabeceando para alcanzar la altitud del punto de ruta",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingUp": {
+      "v": 1,
+      "t": "{0}. Morro arriba ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingDown": {
+      "v": 1,
+      "t": "{0}. Morro abajo ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Roll": {
+      "v": 1,
+      "t": "Manteniendo alabeo 0",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AchievingRollDemandOf": {
+      "v": 2,
+      "t": "Alcanzando el alabeo solicitado: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Banking": {
+      "v": 2,
+      "t": "Inclinándose a {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingRight": {
+      "v": 1,
+      "t": "{0}. Alabeando a la derecha ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingLeft": {
+      "v": 1,
+      "t": "{0}. Alabeando a la izquierda ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ControlPitch": {
+      "v": 1,
+      "t": "Guiñando para controlar el cabeceo",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Yawing": {
+      "v": 1,
+      "t": "Guiñando hacia el punto de ruta",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingRight": {
+      "v": 1,
+      "t": "{0}. Guiñada a la derecha ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingLeft": {
+      "v": 1,
+      "t": "{0}. Guiñada a la izquierda ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "String_SetPointIs": {
+      "v": 1,
+      "t": "La consigna es el cabeceo objetivo y la variable de control es el cabeceo actual. Durante un giro inclinado, el valor de control es el error del ángulo de guiñada y la consigna es 0.",
+      "s": 0,
+      "d": ""
+    },
+    "String_BringVehiclePitchControlVariable": {
+      "v": 1,
+      "t": "En un giro inclinado, este módulo se usa para llevar el cabeceo del vehículo (variable de control) a la consigna deseada. En otro caso, se usa para llevar el error de guiñada a 0.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurRoll": {
+      "v": 1,
+      "t": "La consigna es un alabeo objetivo y la variable de control es nuestro alabeo. Controla el equipo del eje de alabeo",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurAltitude": {
+      "v": 1,
+      "t": "La consigna es nuestra altitud objetivo y la variable de control es nuestra altitud. La salida controla el equipo del eje vertical. La salida también se usa para determinar la consigna de cabeceo del módulo de guiñada durante un giro inclinado. En el modo 'cabecear para alcanzar la altitud objetivo', la salida vertical (multiplicada por el valor de cabeceo máximo) se introduce en el controlador de cabeceo como consigna.",
+      "s": 0,
+      "d": ""
+    },
+    "String_VehicleRolledAbove45Strafing": {
+      "v": 1,
+      "t": "Cuando el vehículo alabea más de 45°, se usará el movimiento lateral para alcanzar la altitud deseada controlando el equipo del eje lateral.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Unused": {
+      "v": 1,
+      "t": "Sin usar",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_CannotSitStationary": {
+      "v": 1,
+      "t": "{0} provocará que te estrelles si no puedes <<quedarte inmóvil sin estrellarte>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReliesOnHoverPid": {
+      "v": 1,
+      "t": "{0} depende del <<PID vertical>> además del controlador de cabeceo.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_BankingTurnsBenefit": {
+      "v": 1,
+      "t": "Los giros inclinados se benefician de un buen <<PID vertical>> que ayude a controlar el cabeceo (con el controlador de guiñada) durante el giro",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_OptionalFeatureOfThisAi": {
+      "v": 1,
+      "t": "El <<control de altitud>> es una función útil (opcional) de esta IA.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_InForwardMotionOnly": {
+      "v": 1,
+      "t": "Si el vehículo tiene <<marcha atrás>>, considera las maniobras de seis ejes o de vuelo estacionario. Esta maniobra solo te mantendrá avanzando.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 9
+}

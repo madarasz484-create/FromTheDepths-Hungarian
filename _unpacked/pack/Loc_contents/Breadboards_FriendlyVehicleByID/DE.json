@@ -1,0 +1,221 @@
+{
+  "Items": {
+    "Attribute_FriendlyVehicle": {
+      "v": 1,
+      "t": "Verbündetes Fahrzeug (ID)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FriendlyVehicle_tip": {
+      "v": 1,
+      "t": "Informationen über ein verbündetes Fahrzeug, das per Index aus der Liste der verbündeten Fahrzeuge ausgewählt wird.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TargetUniqueID": {
+      "v": 1,
+      "t": "Fahrzeugindex: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TargetUniqueID_tip": {
+      "v": 1,
+      "t": "Index des auszuwählenden verbündeten Fahrzeugs (0=1., 1=2. usw.)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter": {
+      "v": 1,
+      "t": "Namensfilter",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_NameFilter_tip": {
+      "v": 1,
+      "t": "Filtert verbündete Fahrzeuge nach Bauplanname (~ oder ! zum Invertieren)",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Gibt Informationen über ein per Index ausgewähltes verbündetes Fahrzeug aus (0=1., 1=2., 2=3. usw.). Wähle es im Dropdown-Menü aus oder verbinde den Index-Eingang.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_FriendlyVehicle": {
+      "v": 1,
+      "t": "Verbündet (ID)\nIndex:{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueIDInput": {
+      "v": 1,
+      "t": "Fahrzeugindex-Eingang (0=1., 1=2. usw. Überschreibt Schieberegler/Dropdown)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly": {
+      "v": 1,
+      "t": "Verbündetes Fahrzeug vorhanden (0/1)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance": {
+      "v": 1,
+      "t": "Entfernung zum Verbündeten (m)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude": {
+      "v": 1,
+      "t": "Höhe des Verbündeten (m)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed": {
+      "v": 1,
+      "t": "Geschwindigkeit des Verbündeten (m/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position": {
+      "v": 1,
+      "t": "Position des Verbündeten (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity": {
+      "v": 1,
+      "t": "Geschwindigkeitsvektor des Verbündeten (Vector3)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing": {
+      "v": 1,
+      "t": "Peilwinkel zum Verbündeten (Grad)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID": {
+      "v": 1,
+      "t": "UniqueID des verbündeten Fahrzeugs",
+      "s": 0,
+      "d": ""
+    },
+    "Return_BlueprintName": {
+      "v": 1,
+      "t": "Bauplanname des Verbündeten (Text)",
+      "s": 0,
+      "d": ""
+    },
+    "Return_NoFriendly": {
+      "v": 1,
+      "t": "Kein Verbündeter: k. A.",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter": {
+      "v": 1,
+      "t": "Fahrzeugnamensfilter",
+      "s": 0,
+      "d": ""
+    },
+    "Input_VehicleNameFilter_Tip": {
+      "v": 1,
+      "t": "Filtert nach Bauplanname (Teilübereinstimmung). Verwende ~ oder !, um auszuschließen.",
+      "s": 0,
+      "d": ""
+    },
+    "Dropdown_NoVehicles": {
+      "v": 1,
+      "t": "Keine verbündeten Fahrzeuge gefunden",
+      "s": 0,
+      "d": ""
+    },
+    "Dropdown_NoVehicles_Tip": {
+      "v": 1,
+      "t": "Kein verbündetes Fahrzeug passt zum Filter",
+      "s": 0,
+      "d": ""
+    },
+    "Dropdown_NotInGame": {
+      "v": 1,
+      "t": "Nicht im Spiel - keine Fahrzeuge verfügbar",
+      "s": 0,
+      "d": ""
+    },
+    "Dropdown_NotInGame_Tip": {
+      "v": 1,
+      "t": "Das Dropdown-Menü wird im Spiel gefüllt",
+      "s": 0,
+      "d": ""
+    },
+    "Return_HasFriendly2": {
+      "v": 1,
+      "t": "Verbündeter vorhanden: Ja",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Distance2": {
+      "v": 1,
+      "t": "Entfernung: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Altitude2": {
+      "v": 1,
+      "t": "Höhe: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Speed2": {
+      "v": 1,
+      "t": "Geschwindigkeit: {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Position2": {
+      "v": 1,
+      "t": "Position: ({0:F0}, {1:F0}, {2:F0})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Velocity2": {
+      "v": 1,
+      "t": "Geschwindigkeitsvektor: ({0:F1}, {1:F1}, {2:F1})",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Bearing2": {
+      "v": 1,
+      "t": "Peilung: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Return_UniqueID2": {
+      "v": 1,
+      "t": "UniqueID: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Blueprint2": {
+      "v": 1,
+      "t": "Bauplan: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ID": {
+      "v": 1,
+      "t": "[{0}] {1} (ID: {2})",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ID_Tip": {
+      "v": 1,
+      "t": "Fahrzeug {0}: {1} auswählen",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 3
+}

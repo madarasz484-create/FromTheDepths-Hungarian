@@ -1,0 +1,347 @@
+{
+  "Items": {
+    "Tab_Pid": {
+      "v": 1,
+      "t": "PID",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Tab_Pid_Tip": {
+      "v": 1,
+      "t": "Adjust the settings of the PID controller and view the graphs",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Header_PidWorks": {
+      "v": 1,
+      "t": "How a PID works",
+      "s": 100,
+      "d": "\\Code\\Ui\\Examples\\Pids\\PidInfoTab.cs"
+    },
+    "Header_PidWorks_Tip": {
+      "v": 1,
+      "t": "The text below explains how a PID controller works",
+      "s": 100,
+      "d": "\\Code\\Ui\\Examples\\Pids\\PidInfoTab.cs"
+    },
+    "Display_StandardForm": {
+      "v": 1,
+      "t": "This PID is in the \"Standard Form\". The output is kP (e  +  I/Ti  +  Td d) where kP is Gain, Ti is the integral time, Td is the derivative time, I is the integral of the error over all time and d is the rate of change of the error with time. e is the current error.",
+      "s": 100,
+      "d": "\\Code\\Ui\\Examples\\Pids\\PidInfoTab.cs"
+    },
+    "Display_IntegralTime": {
+      "v": 1,
+      "t": "Ti is the integral time and if you set it to 2 seconds the system will try to correct all previously integrated errors over the course of the next 2 seconds.",
+      "s": 100,
+      "d": "\\Code\\Ui\\Examples\\Pids\\PidInfoTab.cs"
+    },
+    "Display_DerivativeTime": {
+      "v": 1,
+      "t": "Td is the derivative time and if you set it to 2 seconds the system will predict the error 2 seconds in advance and try and remove it now. Predicting the error 2 seconds in advance is generally very very inaccurate so keep this term low (hundredths of a second, for example)",
+      "s": 100,
+      "d": "\\Code\\Ui\\Examples\\Pids\\PidInfoTab.cs"
+    },
+    "Display_SystemGain": {
+      "v": 1,
+      "t": "kP is the system gain. Start with very small numbers for this to stop the output from saturating. You will receive a warning when the output saturates.",
+      "s": 100,
+      "d": "\\Code\\Ui\\Examples\\Pids\\PidInfoTab.cs"
+    },
+    "Display_SettingTiToMaximumValue": {
+      "v": 1,
+      "t": "You can create a PI controller by setting Td to 0. You can create a PD controller (don't do this!) by setting Ti to maximum value. You can create a P controller by setting Td to 0 and Ti to maximum value.",
+      "s": 100,
+      "d": "\\Code\\Ui\\Examples\\Pids\\PidInfoTab.cs"
+    },
+    "Display_Output_Saturated": {
+      "v": 1,
+      "t": "Output saturated ({0}). Set point {1}. Current value {2}.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Display_Output_Normal": {
+      "v": 1,
+      "t": "Output is {0}. Set point {1}. Current value {2}.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Display_Output_Tip": {
+      "v": 1,
+      "t": "Displays the output (control value) and warns when the output is saturated (-100% or +100%). If the output is saturated then consider reducing the gain.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Table_NoneMode": {
+      "v": 1,
+      "t": "'None mode' settings",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Table_PidModeSettings": {
+      "v": 1,
+      "t": "PID mode settings",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Bar_Gain": {
+      "v": 1,
+      "t": "<<Gain>>: ",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Bar_Gain_Desc": {
+      "v": 1,
+      "t": "Set the gain o0 the PID to {0}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Bar_IntegralTime_Desc": {
+      "v": 1,
+      "t": "Set the integral cancellation time o0 the PID to {0}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Bar_IntegralTime_Tip": {
+      "v": 1,
+      "t": "Adjust the integral cancellation time of the PID. To cancel the integral term make this number high. If this number is low then the integral will become very important.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Bar_DerivativeTime": {
+      "v": 1,
+      "t": "<<Derivative>> time {0} s",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Bar_DerivativeTime_Desc": {
+      "v": 1,
+      "t": "Set the derivative prediction time o0 the PID to {0}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Bar_DerivativeTime_Tip": {
+      "v": 1,
+      "t": "Adjust the derivative prediction time of the PID. Set this term very low to ignore it.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Section_FakeSetPointAdjustment": {
+      "v": 1,
+      "t": "Fake set point adjustment",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Toggle_EnableFakeSetPoint": {
+      "v": 1,
+      "t": "Enable fake set point",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Toggle_EnableFakeSetPoint_Tip": {
+      "v": 1,
+      "t": "Create a fake set point so that you can, for example, have your vehicle drive at an elevation of 5 degrees rather than 0 degrees.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Toggle_EnableFakeSetPoint_Enable": {
+      "v": 1,
+      "t": "Enable the fake set point",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Toggle_EnableFakeSetPoint_Disable": {
+      "v": 1,
+      "t": "Disable the fake set point",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Bar_FakeSetPoint": {
+      "v": 1,
+      "t": "<<Fake>> set point: {0}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Bar_FakeSetPoint_Desc": {
+      "v": 2,
+      "t": "Change fake set point from {0} to {1}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Bar_FakeSetPoint_Tip": {
+      "v": 1,
+      "t": "Change the fake set point",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Section_SetPointAdjustment": {
+      "v": 1,
+      "t": "Set point adjustment",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "String_Pid": {
+      "v": 1,
+      "t": "PID",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "String_None": {
+      "v": 1,
+      "t": "None",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Section_TypeSelection": {
+      "v": 1,
+      "t": "Type selection",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Input_Type": {
+      "v": 1,
+      "t": "Type:",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Input_Type_Tip": {
+      "v": 1,
+      "t": "Select the type of controller you want to use. If you chose 'None' then the control signal returned will always be zero. This will allow you to integrate General Purpose PIDs effectively into your design without them conflicting with AI PIDs.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Input_Type_Desc": {
+      "v": 2,
+      "t": "Use the {0} controller",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "String_Desired": {
+      "v": 2,
+      "t": "Desired (set point)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "String_Actual": {
+      "v": 2,
+      "t": "Actual (process variable)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "String_Drive": {
+      "v": 2,
+      "t": "Drive (control variable)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "String_Simple": {
+      "v": 1,
+      "t": "Simple",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "String_NoneConstant": {
+      "v": 1,
+      "t": "None (constant)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "String_Integral": {
+      "v": 1,
+      "t": "Integral",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Display_Output_Saturated_NoSetPoint": {
+      "v": 1,
+      "t": "Output saturated ({0}). Error {1}.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Display_Output_Error": {
+      "v": 1,
+      "t": "Output is {0}. Error {1}.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "String_Error": {
+      "v": 1,
+      "t": "Error (process variable - set point)",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Tab_HelpPid": {
+      "v": 1,
+      "t": "Help and explanation of PIDs",
+      "s": 100,
+      "d": "\\Code\\Ui\\Examples\\Pids\\PidInfoTab.cs"
+    },
+    "Tab_HelpPid_Tip": {
+      "v": 1,
+      "t": "Read about how PID controllers work.",
+      "s": 100,
+      "d": "\\Code\\Ui\\Examples\\Pids\\PidInfoTab.cs"
+    },
+    "String_SystemSetPointsp": {
+      "v": 2,
+      "t": "<color=red> Red is the system Set Point(SP).  This is the demand.</color>\n",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "String_ProcessVariablePv": {
+      "v": 1,
+      "t": "<color=lime>Green is the Process Variable (PV). This is the current value.</color>\n",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "String_ProcessVariablePv2": {
+      "v": 1,
+      "t": "<color=lime>The controller has a set point (SP) of 0, so for simplicity we can interpret the green line, which is the Process Variable (PV), as the error. It should be brought as close to 0 (thin black line) as possible.</color>\n",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "String_ControlVariableCv": {
+      "v": 3,
+      "t": "<color=cyan>Blue is the Control Variable (CV). This is the output from the PID and the input into the propulsion systems. It has its maximum and minimum values at the top and bottom of the graph, respectively.</color>",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "String_NwhiteIs": {
+      "v": 3,
+      "t": "\nWhite is the value of the integral term (I * kP / Ti). It has its maximum and minimum values at the top and bottom of the graph, respectively.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Bar_IntegralTime": {
+      "v": 1,
+      "t": "<<Integral>> time {0}",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Off": {
+      "v": 1,
+      "t": "off",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Table_BasicMode": {
+      "v": 1,
+      "t": "'Basic mode' settings",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "String_Basic": {
+      "v": 1,
+      "t": "Basic",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    },
+    "Bar_Gain_Tip2": {
+      "v": 2,
+      "t": "Adjust the gain of the PID. Start low and only increase if necessary. A small, light vehicle needs a much lower gain than a big one. Type it in the box to go as low as 0.00001.",
+      "s": 100,
+      "d": "\\Code\\Ai\\Control\\PIDs\\PidGraphTab.cs"
+    }
+  },
+  "Language": 1
+}

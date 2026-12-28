@@ -1,0 +1,41 @@
+{
+  "Items": {
+    "WindowTitle": {
+      "v": 2,
+      "t": "Interface de navegação a vela",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle2": {
+      "v": 1,
+      "t": "Navegação a vela",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ControlsSailWinches": {
+      "v": 1,
+      "t": "Controla guinchos de vela e blocos giratórios com velas. Os blocos giratórios devem ser posicionados voltados para a frente do veículo. Velas triangulares devem ser posicionadas ao longo do eixo frente/trás, enquanto velas redondas devem ser posicionadas ao longo do eixo esquerda/direita.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailingAiSends": {
+      "v": 2,
+      "t": "A IA de navegação a vela envia solicitações ao veículo por meio de solicitações de controlo nomeadas. Equipamentos como blocos giratórios e guinchos de vela podem escutar estas solicitações nomeadas. ",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailPosition": {
+      "v": 3,
+      "t": "A solicitação chamada \"sailposition\" é definida como -1 quando navegamos com as velas no lado esquerdo do navio e 1 quando navegamos com as velas no lado direito do navio. 0 significa que estamos bolinando, o que quer dizer que as velas devem estar caçadas (alinhadas com o navio). O recetor deve ser definido como 'Instantâneo' ao responder a isto. ",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SailRoll": {
+      "v": 1,
+      "t": "A solicitação chamada \"sailroll\" é definida como 1 quando o veículo está nivelado e vai para 0 quando o rolamento do veículo passa de 45 graus. Os guinchos de vela podem escutar isto e devem ser definidos como 'Instantâneo'. Reduzindo o tamanho das velas quando o rolamento fica demasiado alto, podemos garantir que o navio não emborque.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 15
+}

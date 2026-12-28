@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Attribute_SixAxis": {
+      "v": 1,
+      "t": "Sześć osi",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SixAxis_desc": {
+      "v": 1,
+      "t": "Regulator sześcioosiowy do sterowania osiami przechylenia, pochylenia, odchylenia, ruchu pionowego, ruchu bocznego i ruchu do przodu.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LookAhead": {
+      "v": 1,
+      "t": "Patrz naprzód {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LookAhead_tip": {
+      "v": 1,
+      "t": "Odchylenie i pochylenie mogą być sterowane patrzeniem w kierunku, w którym kazano nam patrzeć, albo w kierunku, w którym kazano nam się poruszać. Im wyższa wartość, tym bardziej patrzymy w kierunku, w którym kazano nam patrzeć.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Forward/BackwardControllerIsUsed": {
+      "v": 1,
+      "t": "Regulator ruchu do przodu/do tyłu służy do przemieszczania nas na punkt trasy. Sztuczna wartość zadana 10 skierowałaby nas 10 metrów za punkt trasy. Stałe wyjście regulatora w trybie „Brak” daje stałą wartość na osi ruchu do przodu/do tyłu",
+      "s": 0,
+      "d": ""
+    },
+    "String_ProvideAConstantValue": {
+      "v": 1,
+      "t": "Regulator ruchu bocznego służy do przemieszczania nas na punkt trasy. Sztuczna wartość zadana 10 skierowałaby nas 10 metrów na prawo od punktu trasy. Stałe wyjście regulatora w trybie „Brak” daje stałą wartość na osi ruchu bocznego",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ALookAheadDistanceOf": {
+      "v": 1,
+      "t": "Używa odległości patrzenia naprzód {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReachOurWaypoint": {
+      "v": 1,
+      "t": "{0} bez <<ruchu bocznego>> utrudnia dotarcie do punktu trasy, ponieważ nie będziemy na niego skierowani",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReverseOrders": {
+      "v": 1,
+      "t": "Pojazd powinien umieć <<cofać>>, ponieważ będą wydawane rozkazy cofania",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_NegativePropulsionOrders": {
+      "v": 1,
+      "t": "Pojazd powinien umieć <<stać w miejscu bez rozbicia się>>, ponieważ będą wydawane zerowe/ujemne rozkazy napędu.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 13
+}

@@ -1,0 +1,305 @@
+{
+  "Items": {
+    "Attribute_AlwaysRun": {
+      "v": 1,
+      "t": "Toujours actif",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AlwaysRun_tip": {
+      "v": 1,
+      "t": "Fait tourner le cycle à pleine vitesse en ignorant les gaz. Pour vérifier une marche avant de la piloter.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChannelName": {
+      "v": 1,
+      "t": "Nom du canal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChannelName_tip": {
+      "v": 1,
+      "t": "Nom de ce cycle de marche. Les articulations et pieds portant le même nom le suivent.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DeadZone": {
+      "v": 1,
+      "t": "Zone morte {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DeadZone_tip": {
+      "v": 1,
+      "t": "Commande nécessaire avant que les jambes bougent. Évite le piétinement quand le manche est presque centré.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FullStrideAt": {
+      "v": 1,
+      "t": "Foulée complète à {0} de la vitesse max.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FullStrideAt_tip": {
+      "v": 2,
+      "t": "La part de la vitesse maximale à laquelle le marcheur atteint sa foulée et sa cadence complètes. Une valeur basse y parvient presque aussitôt, une valeur haute prend plus de temps. Zéro désactive l'étagement. Le graphique montre où se situe le marcheur sur la courbe.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Adhérence de chaque pied {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "Poussée le long du sol par newton d'appui, soit à peu près l'accélération maximale du marcheur en g. Le bouton de réglage la copie sur chaque pied agrippant. Augmentez-la si les pieds glissent.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoldRideHeight": {
+      "v": 1,
+      "t": "Maintenir une garde au sol",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoldRideHeight_tip": {
+      "v": 2,
+      "t": "Les jambes de ce canal maintiennent le marcheur à la garde au sol. L'onglet Démarche de chaque jambe règle sa contribution.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegCount": {
+      "v": 1,
+      "t": "Jambes {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegCount_tip": {
+      "v": 2,
+      "t": "Nombre de jambes de ce marcheur. Rempli par le bouton de réglage.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LongestStride": {
+      "v": 1,
+      "t": "Foulée la plus longue {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LongestStride_tip": {
+      "v": 2,
+      "t": "Part de la foulée mesurée utilisée à vitesse élevée. Un correspond à la portée complète de la jambe. Diminuez-la si le marcheur trébuche sur lui-même à vitesse élevée.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pattern": {
+      "v": 1,
+      "t": "Schéma des jambes",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pattern_tip": {
+      "v": 1,
+      "t": "Répartition des jambes sur le cycle. Appliquée par « Régler toute la machine pour marcher ». Manuel laisse les phases saisies inchangées.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerBudget": {
+      "v": 1,
+      "t": "Puissance pour la marche {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PowerBudget_tip": {
+      "v": 1,
+      "t": "Puissance maximale par seconde que toutes les jambes peuvent consommer ensemble. Répartie selon la demande ; en cas de manque, toutes les jambes ralentissent ensemble. Zéro signifie aucune limite.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RideHeight": {
+      "v": 1,
+      "t": "Garde au sol {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RideHeight_tip": {
+      "v": 1,
+      "t": "Hauteur du centre de masse au-dessus du sol. Plus haut franchit les terrains accidentés ; plus bas est plus stable.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShortestStride": {
+      "v": 1,
+      "t": "Foulée la plus courte {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShortestStride_tip": {
+      "v": 2,
+      "t": "Part de la foulée utilisée à l'arrêt. Suit la vitesse réelle, pas les gaz : un marcheur bloqué contre un mur garde des pas courts. Réglez-la égale à Foulée la plus longue pour désactiver cela.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowestCadence": {
+      "v": 1,
+      "t": "Cadence la plus lente {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowestCadence_tip": {
+      "v": 1,
+      "t": "Part de la fréquence de cycle complète utilisée à l'arrêt. Se multiplie avec Foulée la plus courte : les deux basses donnent un départ lent. La rotation sur place n'est pas étagée. Réglez sur un pour n'étager que la foulée.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Speed": {
+      "v": 1,
+      "t": "Pleine vitesse {0} cycles/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Speed_tip": {
+      "v": 2,
+      "t": "Cycles de marche par seconde plein gaz. Chaque jambe fait un pas par cycle, les grands marcheurs lents demandent donc une valeur basse.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandFraction": {
+      "v": 1,
+      "t": "Posture à {0} de la portée des jambes",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandFraction_tip": {
+      "v": 2,
+      "t": "Hauteur de posture en part de la portée des jambes. Près de la portée complète, il ne reste plus de marge pour faire un pas et le marcheur tremble à cadence élevée. Commencez vers 0,75. Zéro garde la hauteur de construction.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StrideRamp": {
+      "v": 1,
+      "t": "Foulée croissant avec les gaz {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StrideRamp_tip": {
+      "v": 1,
+      "t": "De combien les pas sont raccourcis à bas régime. Zéro garde la foulée complète à toute vitesse ; un fait à peine de pas tant que la machine n'est pas pilotée. La vitesse est la foulée multipliée par la cadence : cela rend donc les bas régimes bien plus lents.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnAuthority": {
+      "v": 1,
+      "t": "Direction par les jambes {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnAuthority_tip": {
+      "v": 1,
+      "t": "Taille des pas pour tourner : un côté avance, l'autre recule, donc une rotation pure se fait sur place. Bas donne beaucoup de petits pas et une rotation lente ; haut donne moins de pas, plus longs, et une rotation rapide. Zéro désactive la direction par les jambes.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke": {
+      "v": 1,
+      "t": "Mouvement de hanche",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke_tip": {
+      "v": 1,
+      "t": "Comment les hanches aux pieds écartés sur le côté portent le pied vers l'avant et l'arrière. Appliqué par « Régler toute la machine pour marcher ».",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAcross": {
+      "v": 1,
+      "t": "Décalage entre les côtés {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAcross_tip": {
+      "v": 1,
+      "t": "Écart entre les pas des deux côtés. 0,5 les met en opposition, comme marchent les insectes et les scolopendres. 0 garde chaque paire ensemble, comme marchent les mille-pattes.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAlongASide": {
+      "v": 1,
+      "t": "Décalage le long d'un côté {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAlongASide_tip": {
+      "v": 1,
+      "t": "Retard du pas de chaque jambe sur sa voisine, en part du cycle. 0,5 donne le tripode d'un insecte, 0,33 son tétrapode, de petites valeurs une onde lente.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveRunsForwards": {
+      "v": 1,
+      "t": "Onde de l'arrière vers l'avant",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveRunsForwards_tip": {
+      "v": 1,
+      "t": "Activé : chaque côté avance à partir de sa jambe arrière, comme les insectes et les mille-pattes. Désactivé : de l'avant vers l'arrière, comme les scolopendres.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandTallWhenStopped": {
+      "v": 1,
+      "t": "Se redresser à l'arrêt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandTallWhenStopped_tip": {
+      "v": 1,
+      "t": "Tend les jambes quand le marcheur s'arrête. Elles se replient quand il repart.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandLowWhenStopped": {
+      "v": 1,
+      "t": "S'abaisser à l'arrêt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandLowWhenStopped_tip": {
+      "v": 1,
+      "t": "Plie les jambes pour abaisser le marcheur quand il s'arrête. Elles se tendent de nouveau quand il repart. Appuyez sur le bouton de réglage après avoir activé cette option pour que les articulations puissent se plier assez.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PauseOnEachStep": {
+      "v": 1,
+      "t": "Pause à chaque pas {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PauseOnEachStep_tip": {
+      "v": 1,
+      "t": "Pour une marche lourde : chaque pied se pose en douceur, le marcheur s'y appuie, puis repart. Zéro donne une marche régulière. Les pieds ont besoin d'adhérence pour arrêter le marcheur à chaque pas ; sans assez d'adhérence, ils glissent. Pas de pause lors des pas de côté.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_On": {
+      "v": 1,
+      "t": "Générateur de démarche actif",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_On_tip": {
+      "v": 1,
+      "t": "Désactivez-le pour arrêter les jambes et rester debout, quoi que demandent les commandes. Un breadboard peut le commuter.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 5
+}
