@@ -1,0 +1,230 @@
+name: Build Hungarian localisation
+
+on:
+  push:
+    paths:
+      - ".github/workflows/translate-hungarian.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hungarian-localisation
+  cancel-in-progress: false
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Create Hungarian JSON files from English source
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import copy
+          import json
+          import re
+          import time
+          import uuid
+          import urllib.parse
+          import urllib.request
+          from pathlib import Path
+
+          source_root = Path("_unpacked/pack/Loc_contents")
+          report_path = Path("_unpacked/pack/HUNGARIAN_TRANSLATION_REPORT.txt")
+          if not source_root.exists():
+              raise SystemExit("Missing canonical source folder: " + str(source_root))
+
+          tag_pattern = re.compile(
+              r"<[^>]+>|\{[^{}]+\}|%(?:[0-9]+\$)?[a-zA-Z]|"
+              r"\\[nrt]|\$[A-Za-z_][A-Za-z0-9_]*"
+          )
+          separator = "ZXQFTDSEPARATORZXQ"
+          cache = {}
+          report = []
+          translated_files = 0
+          skipped_files = 0
+          failed_strings = 0
+          translated_strings = 0
+
+          def google_translate(text):
+              params = [
+                  ("client", "gtx"), ("sl", "en"), ("tl", "hu"),
+                  ("dt", "t"), ("q", text)
+              ]
+              url = "https://translate.googleapis.com/translate_a/single?" + urllib.parse.urlencode(params)
+              request = urllib.request.Request(
+                  url,
+                  headers={"User-Agent": "Mozilla/5.0 (compatible; FTD-HU-localisation/1.0)"}
+              )
+              with urllib.request.urlopen(request, timeout=45) as response:
+                  data = json.loads(response.read().decode("utf-8"))
+              return "".join(part[0] for part in data[0] if part and part[0])
+
+          def protect(text):
+              tokens = {}
+              def replace(match):
+                  token = "ZXQFTD" + str(len(tokens)).zfill(4) + "QXZ"
+                  tokens[token] = match.group(0)
+                  return token
+              return tag_pattern.sub(replace, text), tokens
+
+          def restore(text, tokens):
+              for token, original in tokens.items():
+                  text = text.replace(token, original)
+              return text
+
+          def translate_batch(originals):
+              protected = []
+              token_maps = []
+              for item in originals:
+                  value, tokens = protect(item)
+                  protected.append(value)
+                  token_maps.append(tokens)
+
+              combined = separator.join(protected)
+              try:
+                  result = google_translate(combined)
+                  pieces = result.split(separator)
+                  if len(pieces) != len(originals):
+                      raise ValueError("The translation service changed the batch separator")
+                  return [restore(piece, tokens) for piece, tokens in zip(pieces, token_maps)]
+              except Exception:
+                  output = []
+                  for original, tokens, value in zip(originals, token_maps, protected):
+                      try:
+                          output.append(restore(google_translate(value), tokens))
+                          time.sleep(0.15)
+                      except Exception as exc:
+                          output.append(original)
+                          report.append("UNTRANSLATED: " + repr(original[:120]) + " | " + str(exc))
+                  return output
+
+          def translate_texts(texts):
+              global failed_strings, translated_strings
+              unique = list(dict.fromkeys(t for t in texts if t.strip()))
+              pending = [t for t in unique if t not in cache]
+              cursor = 0
+              while cursor < len(pending):
+                  batch = []
+                  size = 0
+                  while cursor < len(pending):
+                      candidate = pending[cursor]
+                      addition = len(candidate) + len(separator)
+                      if batch and size + addition > 2600:
+                          break
+                      batch.append(candidate)
+                      size += addition
+                      cursor += 1
+                  try:
+                      translated = translate_batch(batch)
+                      for original, result in zip(batch, translated):
+                          cache[original] = result
+                          if result == original and original.strip():
+                              failed_strings += 1
+                          else:
+                              translated_strings += 1
+                  except Exception as exc:
+                      for original in batch:
+                          cache[original] = original
+                          failed_strings += 1
+                          report.append("BATCH ERROR: " + str(exc))
+                  time.sleep(0.25)
+              return [cache.get(t, t) for t in texts]
+
+          def visit_items(node, strings):
+              if isinstance(node, dict):
+                  if isinstance(node.get("t"), str):
+                      strings.append(node["t"])
+                  for value in node.values():
+                      visit_items(value, strings)
+              elif isinstance(node, list):
+                  for value in node:
+                      visit_items(value, strings)
+
+          def apply_translations(node, iterator):
+              if isinstance(node, dict):
+                  if isinstance(node.get("t"), str):
+                      node["t"] = next(iterator)
+                      if "s" in node:
+                          node["s"] = 0
+                      if "d" in node:
+                          node["d"] = ""
+                  for value in node.values():
+                      apply_translations(value, iterator)
+              elif isinstance(node, list):
+                  for value in node:
+                      apply_translations(value, iterator)
+
+          english_files = sorted(source_root.rglob("EN.json"))
+          report.append("English source files found: " + str(len(english_files)))
+
+          for index, source_path in enumerate(english_files, 1):
+              target_path = source_path.with_name("HU.json")
+              if target_path.exists():
+                  skipped_files += 1
+                  continue
+              try:
+                  data = json.loads(source_path.read_text(encoding="utf-8-sig"))
+                  strings = []
+                  visit_items(data.get("Items", {}), strings)
+                  translated = translate_texts(strings)
+                  apply_translations(data.get("Items", {}), iter(translated))
+                  data["Language"] = 16
+                  target_path.write_text(
+                      json.dumps(data, ensure_ascii=False, indent=2) + "\n",
+                      encoding="utf-8"
+                  )
+                  meta_path = target_path.with_name("HU.json.meta")
+                  if not meta_path.exists():
+                      meta_path.write_text(
+                          "fileFormatVersion: 2\n"
+                          "guid: " + uuid.uuid4().hex + "\n"
+                          "DefaultImporter:\n"
+                          "  externalObjects: {}\n"
+                          "  userData: \n"
+                          "  assetBundleName: \n"
+                          "  assetBundleVariant: \n",
+                          encoding="utf-8"
+                      )
+                  translated_files += 1
+                  if index % 25 == 0:
+                      print(
+                          f"Progress: {index}/{len(english_files)} source files; "
+                          f"new HU files: {translated_files}; cached strings: {len(cache)}",
+                          flush=True
+                      )
+              except Exception as exc:
+                  report.append("FILE ERROR: " + str(source_path) + " | " + str(exc))
+                  print("FILE ERROR:", source_path, exc, flush=True)
+
+          report.extend([
+              "New Hungarian JSON files: " + str(translated_files),
+              "Existing Hungarian files skipped: " + str(skipped_files),
+              "Translated unique strings: " + str(translated_strings),
+              "Strings left in English after service errors: " + str(failed_strings),
+              "Unique source strings cached this run: " + str(len(cache)),
+              "Language field used: 16 (next unused identifier; in-game selection still requires testing)"
+          ])
+          report_path.write_text("\n".join(report) + "\n", encoding="utf-8")
+          print("\n".join(report), flush=True)
+          PY
+
+      - name: Commit Hungarian translation files
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _unpacked/pack/Loc_contents _unpacked/pack/HUNGARIAN_TRANSLATION_REPORT.txt
+          if git diff --cached --quiet; then
+            echo "No new Hungarian files to commit."
+          else
+            git commit -m "Add Hungarian localisation draft"
+            git push origin HEAD:main
+          fi
