@@ -60,13 +60,29 @@ jobs:
                   ("dt", "t"), ("q", text)
               ]
               url = "https://translate.googleapis.com/translate_a/single?" + urllib.parse.urlencode(params)
-              request = urllib.request.Request(
-                  url,
-                  headers={"User-Agent": "Mozilla/5.0 (compatible; FTD-HU-localisation/1.0)"}
-              )
-              with urllib.request.urlopen(request, timeout=45) as response:
-                  data = json.loads(response.read().decode("utf-8"))
-              return "".join(part[0] for part in data[0] if part and part[0])
+              last_error = None
+              for attempt in range(7):
+                  request = urllib.request.Request(
+                      url,
+                      headers={"User-Agent": "Mozilla/5.0 (compatible; FTD-HU-localisation/1.0)"}
+                  )
+                  try:
+                      with urllib.request.urlopen(request, timeout=60) as response:
+                          data = json.loads(response.read().decode("utf-8"))
+                      return "".join(part[0] for part in data[0] if part and part[0])
+                  except Exception as exc:
+                      last_error = exc
+                      retry_after = 0
+                      if isinstance(exc, urllib.error.HTTPError):
+                          try:
+                              retry_after = int(exc.headers.get("Retry-After", "0"))
+                          except Exception:
+                              retry_after = 0
+                      delay = max(retry_after, min(180, 8 * (2 ** attempt)))
+                      print(f"Translation request failed ({exc}); retry {attempt + 1}/7 in {delay}s", flush=True)
+                      if attempt < 6:
+                          time.sleep(delay)
+              raise last_error
 
           def protect(text):
               tokens = {}
@@ -136,7 +152,7 @@ jobs:
                           cache[original] = original
                           failed_strings += 1
                           report.append("BATCH ERROR: " + str(exc))
-                  time.sleep(0.25)
+                  time.sleep(1.5)
               return [cache.get(t, t) for t in texts]
 
           def visit_items(node, strings):
@@ -168,11 +184,25 @@ jobs:
 
           for index, source_path in enumerate(english_files, 1):
               target_path = source_path.with_name("HU.json")
-              if target_path.exists():
-                  skipped_files += 1
-                  continue
               try:
-                  data = json.loads(source_path.read_text(encoding="utf-8-sig"))
+                  source_data = json.loads(source_path.read_text(encoding="utf-8-sig"))
+                  source_strings = []
+                  visit_items(source_data.get("Items", {}), source_strings)
+
+                  if target_path.exists():
+                      data = json.loads(target_path.read_text(encoding="utf-8-sig"))
+                      existing_strings = []
+                      visit_items(data.get("Items", {}), existing_strings)
+                      if len(existing_strings) == len(source_strings):
+                          for original, existing in zip(source_strings, existing_strings):
+                              if original.strip() and existing != original:
+                                  cache[original] = existing
+                      else:
+                          report.append("STRUCTURE COUNT CHANGED; rebuilding: " + str(target_path))
+                          data = copy.deepcopy(source_data)
+                  else:
+                      data = copy.deepcopy(source_data)
+
                   strings = []
                   visit_items(data.get("Items", {}), strings)
                   translated = translate_texts(strings)
@@ -195,10 +225,10 @@ jobs:
                           encoding="utf-8"
                       )
                   translated_files += 1
-                  if index % 25 == 0:
+                  if index % 10 == 0:
                       print(
                           f"Progress: {index}/{len(english_files)} source files; "
-                          f"new HU files: {translated_files}; cached strings: {len(cache)}",
+                          f"files updated: {translated_files}; cached strings: {len(cache)}",
                           flush=True
                       )
               except Exception as exc:
