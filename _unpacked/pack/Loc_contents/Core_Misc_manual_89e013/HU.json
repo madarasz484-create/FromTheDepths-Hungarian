@@ -1,0 +1,233 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Description of the PID controller",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "PID",
+      "s": 0,
+      "d": ""
+    },
+    "df8d7c90-48ea-4fd4-aec9-25bb0f74e30a_header": {
+      "v": 1,
+      "t": "Theory",
+      "s": 0,
+      "d": ""
+    },
+    "5910f37e-087a-48b0-808e-b90551ebf557_header": {
+      "v": 1,
+      "t": "Név",
+      "s": 0,
+      "d": ""
+    },
+    "5910f37e-087a-48b0-808e-b90551ebf557_paragraph": {
+      "v": 1,
+      "t": "<<PID>> stands for <<Proportional Integral Derivative>> controller. That's confusing so let's shorten it to <<P>>, <<I>> and <<D>>. <<P (Proportional)>> means that 'our correction will be proportional to the current error'. <<I (integral)>> simply means 'our correction will correct all previously experienced errors'. <<D (Derivative)>> means 'our correction will correct for a future predicted error'. The <<PID>> controller does not need to use all three terms (<<P, I, D>>). We can create <<PI>> or <<PD>> controllers by cancelling <<D>> or <<I>> respectively.",
+      "s": 0,
+      "d": ""
+    },
+    "427c1f83-804a-46ad-bd16-9e2e6c54115b_header": {
+      "v": 1,
+      "t": "Absolute basics",
+      "s": 0,
+      "d": ""
+    },
+    "427c1f83-804a-46ad-bd16-9e2e6c54115b_paragraph": {
+      "v": 1,
+      "t": "A control system can be thought of as a way of controlling a number by setting another number. So for example we can control altitude of a ship by setting the air pump buoyancy fraction. Or control the roll of a plane by setting the request to the ailerons. Elaborating on that definition the number we are controlling is the <<Process Variable (PV)>>. We want to set it to the <<Set Point (SP)>>. The value we control is the <<Control Variable>>. In this language we can take the <<Process Variable of Altitude>> and control it to reach the <<Set Point of 0m above sea level>> using the <<Control Variable of Air Pump Buoyancy Fraction>>.",
+      "s": 0,
+      "d": ""
+    },
+    "2c9d3d4c-a00c-477f-8280-d83c8246a655_header": {
+      "v": 1,
+      "t": "The PID Equation",
+      "s": 0,
+      "d": ""
+    },
+    "2c9d3d4c-a00c-477f-8280-d83c8246a655_paragraph": {
+      "v": 1,
+      "t": "<<CV = kP ( (SP-PV) + I/Ti + d*Td)>>",
+      "s": 0,
+      "d": ""
+    },
+    "80418b16-0437-461d-b94e-dca834095292_header": {
+      "v": 1,
+      "t": "CV",
+      "s": 0,
+      "d": ""
+    },
+    "80418b16-0437-461d-b94e-dca834095292_paragraph": {
+      "v": 1,
+      "t": "<<Control Variable>>. The output of the system. For all FtD systems this is between -1 and 1.",
+      "s": 0,
+      "d": ""
+    },
+    "6aab4668-9806-44de-9ef2-a3587ee14090_header": {
+      "v": 1,
+      "t": "SP",
+      "s": 0,
+      "d": ""
+    },
+    "6aab4668-9806-44de-9ef2-a3587ee14090_paragraph": {
+      "v": 1,
+      "t": "<<Set point>>. This is the value we want the <<Process Variable (PV)>> to reach",
+      "s": 0,
+      "d": ""
+    },
+    "9f114838-10e2-402a-9693-fb70010469bf_header": {
+      "v": 1,
+      "t": "PV",
+      "s": 0,
+      "d": ""
+    },
+    "9f114838-10e2-402a-9693-fb70010469bf_paragraph": {
+      "v": 1,
+      "t": "<<Process Variable>>. This is the current value of the system. We want it to reach the <<Set Point (SP)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "1c7ba324-6a29-46f5-aa93-893f41bfec8a_header": {
+      "v": 1,
+      "t": "e (not shown)",
+      "s": 0,
+      "d": ""
+    },
+    "1c7ba324-6a29-46f5-aa93-893f41bfec8a_paragraph": {
+      "v": 1,
+      "t": "<<e>> is <<(SP-PV)>> and is the current error between where we want the system to be (<<SP>>), and where it currently is (<<PV>>)",
+      "s": 0,
+      "d": ""
+    },
+    "908a18e3-6d45-40cf-8db5-ac8c4271a291_header": {
+      "v": 1,
+      "t": "I",
+      "s": 0,
+      "d": ""
+    },
+    "908a18e3-6d45-40cf-8db5-ac8c4271a291_paragraph": {
+      "v": 1,
+      "t": "<<I>> is the integral (sum) of all previous <<errors (e)>>.",
+      "s": 0,
+      "d": ""
+    },
+    "cd907409-8ac4-48af-ab8b-c6e8deab217f_header": {
+      "v": 1,
+      "t": "d",
+      "s": 0,
+      "d": ""
+    },
+    "cd907409-8ac4-48af-ab8b-c6e8deab217f_paragraph": {
+      "v": 1,
+      "t": "<<d>> is the rate of change of the <<error (e)>> with time. <<d*Td>> is the predicted extra error at some point <<Td>> seconds into the future.",
+      "s": 0,
+      "d": ""
+    },
+    "a862d543-795a-43d1-b530-d9d2e4cd0055_header": {
+      "v": 1,
+      "t": "Ti",
+      "s": 0,
+      "d": ""
+    },
+    "a862d543-795a-43d1-b530-d9d2e4cd0055_paragraph": {
+      "v": 1,
+      "t": "<<Ti>> is the <<Integration Time>>. The physical meaning of this is 'our system will cancel all previously measured errors over the course of the next <<Ti>> seconds'",
+      "s": 0,
+      "d": ""
+    },
+    "b222ef77-d023-4390-b0f7-9bee96607c74_header": {
+      "v": 1,
+      "t": "Td",
+      "s": 0,
+      "d": ""
+    },
+    "b222ef77-d023-4390-b0f7-9bee96607c74_paragraph": {
+      "v": 1,
+      "t": "<<Td>> is the <<Derivative Time>>. The physical meaning of this is 'our system will cancel the error we predict to accumulate over the next <<Td>> seconds'",
+      "s": 0,
+      "d": ""
+    },
+    "dd538c26-a643-421f-ab82-cdf123abfb3a_header": {
+      "v": 1,
+      "t": "Integral Wind-up",
+      "s": 0,
+      "d": ""
+    },
+    "dd538c26-a643-421f-ab82-cdf123abfb3a_paragraph": {
+      "v": 1,
+      "t": "I is capped such that that value of <<(I * kP / Ti)>> never exceeds the maximum inputs to the control system (1 and -1 in all cases)",
+      "s": 0,
+      "d": ""
+    },
+    "2d30878d-58be-4853-9442-8040552f326c_header": {
+      "v": 1,
+      "t": "Blocks",
+      "s": 0,
+      "d": ""
+    },
+    "20b6eb3c-6911-4fe6-899c-fdbbc418fca2_header": {
+      "v": 1,
+      "t": "AI PID",
+      "s": 0,
+      "d": ""
+    },
+    "20b6eb3c-6911-4fe6-899c-fdbbc418fca2_paragraph": {
+      "v": 1,
+      "t": "There is an AI PID that allows you to tune how the AI controls the systems it needs to control. Place this with a connection to the AI Mainframe for it to work.",
+      "s": 0,
+      "d": ""
+    },
+    "2cfdbde7-3b33-419b-b83e-1cb64ef862c5_header": {
+      "v": 1,
+      "t": "GP PID",
+      "s": 0,
+      "d": ""
+    },
+    "2cfdbde7-3b33-419b-b83e-1cb64ef862c5_paragraph": {
+      "v": 1,
+      "t": "There is an General Purpose (GP) PID that controls various things on the vehicle automatically. This can be placed anywhere.",
+      "s": 0,
+      "d": ""
+    },
+    "8728cd57-71f2-4011-8277-80138dbbc4f1_header": {
+      "v": 1,
+      "t": "Tuning",
+      "s": 0,
+      "d": ""
+    },
+    "d36f3ac0-1a74-42b8-a303-305abee91e3a_header": {
+      "v": 1,
+      "t": "Interface",
+      "s": 0,
+      "d": ""
+    },
+    "d36f3ac0-1a74-42b8-a303-305abee91e3a_paragraph": {
+      "v": 1,
+      "t": "Press Q on a PID to bring up the interface.",
+      "s": 0,
+      "d": ""
+    },
+    "b677c3fc-0198-4875-89c3-82ad894f6281_header": {
+      "v": 1,
+      "t": "Graphs",
+      "s": 0,
+      "d": ""
+    },
+    "b677c3fc-0198-4875-89c3-82ad894f6281_paragraph": {
+      "v": 1,
+      "t": "Tweak the parameters so that the <<Process Variable (PV)>> is reaching the <<Set Point (SP)>> quickly and oscillations stop. The <<Control Variable>> should not be frequency exceeding it's upper limit. The integral sum should not frequently be exceeding it's upper limit either.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systems",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

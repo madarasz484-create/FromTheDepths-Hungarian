@@ -1,0 +1,101 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "Missile interceptor",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "Targets missiles and CRAM shells. The interceptor gets its target from the AI's Missile Warning Cameras. When it gets close enough to that target it'll detonate and saturate the area with tiny fragments, potentially destroying multiple nearby enemy projectiles. Larger projectiles get hit by more fragments.",
+      "s": 0,
+      "d": ""
+    },
+    "Target_MissileToIntercept": {
+      "v": 2,
+      "t": "Projectile to intercept",
+      "s": 0,
+      "d": ""
+    },
+    "Param_InterceptorType": {
+      "v": 2,
+      "t": "Target",
+      "s": 0,
+      "d": ""
+    },
+    "Param_InterceptorType_Desc": {
+      "v": 1,
+      "t": "Determines what kind of projectiles will the interceptors target",
+      "s": 0,
+      "d": ""
+    },
+    "String_AllProjectiles": {
+      "v": 1,
+      "t": "missiles & CRAMs",
+      "s": 0,
+      "d": ""
+    },
+    "String_MissilesOnly": {
+      "v": 1,
+      "t": "only missiles",
+      "s": 0,
+      "d": ""
+    },
+    "String_CramsOnly": {
+      "v": 1,
+      "t": "only CRAMs",
+      "s": 0,
+      "d": ""
+    },
+    "String_ACiwsTargetIsUnavailable": {
+      "v": 1,
+      "t": "The target projectile to aim at. Coordination will be used if a CIWS target is unavailable.",
+      "s": 0,
+      "d": ""
+    },
+    "String_AvoidOverkill": {
+      "v": 1,
+      "t": "Coordinate between interceptors to avoid overkill and bad targets",
+      "s": 0,
+      "d": ""
+    },
+    "PreferCiwsControllerTarget_String": {
+      "v": 2,
+      "t": "Prefer CIWS controller target at launch time (not recommended)",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage": {
+      "v": 1,
+      "t": "Count as incoming damage",
+      "s": 0,
+      "d": ""
+    },
+    "String_Off": {
+      "v": 1,
+      "t": "off",
+      "s": 0,
+      "d": ""
+    },
+    "String_On": {
+      "v": 1,
+      "t": "on",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_InterceptorHasDamageModules": {
+      "v": 2,
+      "t": "<b><color=red>Interceptor doesn't need any other damage modules — only its own fragments are fired at the intercepted projectile.</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "Param_CountAsIncomingDamage_Desc_v2": {
+      "v": 1,
+      "t": "Counts the damage this interceptor will do as incoming damage on the projectile it locks onto, where CIWS overkill prevention can see it. It counts while the interceptor flies at the projectile, and is taken back when it detonates, switches target or is destroyed.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

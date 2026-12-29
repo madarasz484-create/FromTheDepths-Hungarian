@@ -1,0 +1,257 @@
+{
+  "Items": {
+    "Attribute_Playback": {
+      "v": 1,
+      "t": "Lejátszás",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Playback_tip": {
+      "v": 1,
+      "t": "Hangklip lejátszása, ha az első bemenet 0 felett van. A második bemeneten a hangerő, a harmadikon pedig a hangmagasság állítható.",
+      "s": 0,
+      "d": ""
+    },
+    "Input": {
+      "v": 1,
+      "t": "Bármely nulla feletti bemenet hangfájlt fog lejátszani.",
+      "s": 0,
+      "d": ""
+    },
+    "VolumeInput": {
+      "v": 1,
+      "t": "A hallható távolság megszorzódik ezzel az értékkel",
+      "s": 0,
+      "d": ""
+    },
+    "PitchInput": {
+      "v": 1,
+      "t": "A hangmagasságot megszorozzuk ezzel az értékkel",
+      "s": 0,
+      "d": ""
+    },
+    "Output": {
+      "v": 1,
+      "t": "Az 1. bemeneten keresztül megy",
+      "s": 0,
+      "d": ""
+    },
+    "OutputVolume": {
+      "v": 1,
+      "t": "A hangerő-bemenet áthalad",
+      "s": 0,
+      "d": ""
+    },
+    "OutputPitch": {
+      "v": 1,
+      "t": "A hangmagasság-bemenet áthalad",
+      "s": 0,
+      "d": ""
+    },
+    "OutputLink": {
+      "v": 1,
+      "t": "A bemenet ismét elfogyott",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Delay": {
+      "v": 1,
+      "t": "Késleltetés {0}->{1}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Delay_tip": {
+      "v": 1,
+      "t": "Min és max értékek a lejátszási késleltetéshez",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AudibleDistance": {
+      "v": 1,
+      "t": "Hallható távolság {0}->{1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AudibleDistance_tip": {
+      "v": 1,
+      "t": "A hang hallható távolsága",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pitch": {
+      "v": 1,
+      "t": "Hangemelkedés {0}->{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pitch_tip": {
+      "v": 1,
+      "t": "A hang magassági szorzója",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoCharacter_Tip": {
+      "v": 1,
+      "t": "Ne hivatkozzon karakterhangfájlra, lehetővé téve bármilyen hangklip használatát (feltételezve, hogy ismeri a #hashtaget)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoCharacter": {
+      "v": 1,
+      "t": "Nincs karakter",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Locked_Tip": {
+      "v": 1,
+      "t": "{0} (feloldva a {1} DLC-vel)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Locked": {
+      "v": 2,
+      "t": "[ZÁRVA {1} DLC] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_MultipleSoundFiles": {
+      "v": 1,
+      "t": "Klip neve (több hangfájl is társítható ehhez)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Test": {
+      "v": 1,
+      "t": "Teszt",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Test_Tip": {
+      "v": 1,
+      "t": "Tesztelje a hangot",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Red": {
+      "v": 2,
+      "t": "Szám. Boolean. Egész szám. Piros egy szín. x VAGY teljes vektor3 egy vektor3 esetén. Szurok egy negyedóra. x VAGY a teljes vektor3 (csak x,y lesz felhasználva) a Vector2-hez.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Green": {
+      "v": 2,
+      "t": "Zöld színért. Y vektorhoz 3. Hajrá egy negyedóra. Y vektor2 esetén.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Blue": {
+      "v": 1,
+      "t": "Kék színnek. Z vektorhoz3. Tekerd fel egy kvaterniót.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Alpha": {
+      "v": 1,
+      "t": "Alfa egy színért.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_InputIsNonzero": {
+      "v": 1,
+      "t": "<color=orange>Trigger impulzus</color>. Hagyja szabadon, hogy figyelmen kívül hagyja. Csatlakoztatáskor semmi sem történik addig, amíg a bemenet értéke nem nulla",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Output": {
+      "v": 1,
+      "t": "A bemenetek a kapcsolódó kimenetre kerülnek",
+      "s": 0,
+      "d": ""
+    },
+    "String_Description": {
+      "v": 1,
+      "t": "Blokkadatokat állít be. Egy bemenetet használ a logikai értékekhez, lebegőpontokhoz és egész számokhoz. Legfeljebb 3 bemenetet használ vektorokhoz és kvaterniókhoz, és legfeljebb 4 bemenetet színekhez.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PickABlock": {
+      "v": 1,
+      "t": "[válassz egy blokkot]",
+      "s": 0,
+      "d": ""
+    },
+    "String_PickAProperty": {
+      "v": 1,
+      "t": "[válasszon ingatlant]",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoEffect": {
+      "v": 1,
+      "t": "[nincs hatás]",
+      "s": 0,
+      "d": ""
+    },
+    "String_NoBlocks": {
+      "v": 1,
+      "t": "[nincs blokk]",
+      "s": 0,
+      "d": ""
+    },
+    "Error_CannotWriteGUID": {
+      "v": 1,
+      "t": "Nem lehet GUID-be írni",
+      "s": 0,
+      "d": ""
+    },
+    "String_UnnamedVariable": {
+      "v": 1,
+      "t": "[névtelen változó]",
+      "s": 0,
+      "d": ""
+    },
+    "String_Slider": {
+      "v": 1,
+      "t": "[{0} – {1}]",
+      "s": 0,
+      "d": ""
+    },
+    "String_Locked": {
+      "v": 1,
+      "t": "[ZÁRVA] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_Locked2": {
+      "v": 1,
+      "t": "[ZÁRVA] {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Input_BlockNameFilter": {
+      "v": 1,
+      "t": "Blokknévszűrő",
+      "s": 0,
+      "d": ""
+    },
+    "Input_BlockNameFilter_Tip": {
+      "v": 1,
+      "t": "Ha a szűrőszöveg szerepel egy blokknévben, akkor a blokk kerül kiválasztásra",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Doppler": {
+      "v": 1,
+      "t": "Doppler {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Doppler_tip": {
+      "v": 1,
+      "t": "A hang Doppler-effektusának erőssége",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

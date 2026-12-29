@@ -1,0 +1,455 @@
+{
+  "Items": {
+    "Area_Pages": {
+      "v": 1,
+      "t": "Help Pages",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetFundamentals": {
+      "v": 1,
+      "t": "Planet Fundamentals, Saving and loading",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetFundamentals_Tip": {
+      "v": 1,
+      "t": "Learn about saving and loading planets. There are some fundamental concepts you need to understand before you begin.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetCoreSettings": {
+      "v": 1,
+      "t": "Planet Core Settings",
+      "s": 0,
+      "d": ""
+    },
+    "Button_PlanetCoreSettings_Tip": {
+      "v": 1,
+      "t": "Learn about the settings that define a the basics of a planet. It's useful to get this correct before you create a lot of content for your planet.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_InstanceFleets&Forces": {
+      "v": 1,
+      "t": "Instance Fleets&Forces",
+      "s": 0,
+      "d": ""
+    },
+    "Button_InstanceFleets&Forces_Tip": {
+      "v": 1,
+      "t": "Learn how to specify the fleets and forces in an instance.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Back": {
+      "v": 1,
+      "t": "Back",
+      "s": 0,
+      "d": ""
+    },
+    "Area_LoadingPlanets": {
+      "v": 1,
+      "t": "Saving and Loading Planets",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Identifiers": {
+      "v": 1,
+      "t": "Identifiers",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Filename": {
+      "v": 1,
+      "t": "Filename",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Filename_Tip": {
+      "v": 1,
+      "t": "The same planet can be saved to multiple different file names. This allows you to create your own back ups or version system.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Planet": {
+      "v": 1,
+      "t": "Planet Name",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Planet_Tip": {
+      "v": 1,
+      "t": "Planets contain a <<Name>> attribute in their <<Header File>>. This DOES NOT uniquely identify your planet and you can change this as you see fit. It does not need to match the <<Filename>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier": {
+      "v": 1,
+      "t": "Unique Identifier- and what it does.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2": {
+      "v": 1,
+      "t": "Unique Identifier",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2_Tip": {
+      "v": 1,
+      "t": "The <<Header File>> contains a <<GUID>> (a unique code) that is used by <<FtD>> to make sense of the <<Planets>> it can see.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Sharing": {
+      "v": 1,
+      "t": "Sharing an Identifier",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Sharing_Tip": {
+      "v": 1,
+      "t": "If Neter1.planet and Neter2.planet both contain the same <<Unique Identifier>> they will share the same <<InstancePersistentStorage>> object and also share the same pool of game saves. That means you can save a game you started in Neter1 and load it in Neter2. It also means the progress through Missions in Neter1 shared with Neter2. This is absolutely fine if Neter1 is simply a backup or previous state of Neter2.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_ChangingIdentifier": {
+      "v": 1,
+      "t": "Changing Identifier",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_ChangingIdentifier_Tip": {
+      "v": 1,
+      "t": "If Neter2.planet is used to Make HistoricalBattlesOfThe19thCentry.planet the chances are you DON'T want to keep the same <<Unique Identifier>>. There is a button in the Settings->Edit for creating a new unique identifier. The planet will now create a new <<InstancePersistenceStoreage>> and save and load Campaign states from a different directory.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier": {
+      "v": 1,
+      "t": "Unique Version Identifier- and what it does.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier2": {
+      "v": 1,
+      "t": "Unique Version Identifier",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueVersionIdentifier2_Tip": {
+      "v": 1,
+      "t": "The <<Header File>> contains a second <<GUID>> (a unique code) that is used by <<FtD>> to make sense of the version of the <<Planets>> it can see.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_VersionIdentifier": {
+      "v": 1,
+      "t": "Saving, and the Version Identifier",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_VersionIdentifier_Tip": {
+      "v": 1,
+      "t": "Whenever you save your planet, even if no changes were made, the version <<GUID>> is changed. In multiplayer if you use custom planets all players must be reading from planets that have the same GUID Identifier and the same GUID Version Identifier.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FileStructureOf": {
+      "v": 1,
+      "t": "File Structure of a planet once saved",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_HeaderFile": {
+      "v": 1,
+      "t": "Header File",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_HeaderFile_Tip": {
+      "v": 1,
+      "t": "Takes the name <<Filename>>.planet. The game looks for these files when browsing your installed planets. Contains simple information about the planet that can be loaded and displayed in the Planet Browser.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldFile": {
+      "v": 1,
+      "t": "World File",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldFile_Tip": {
+      "v": 1,
+      "t": "Takes the name <<Filename>>.world. Contains the terrain, phases, weather, areas and physics settings",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FactionFile": {
+      "v": 1,
+      "t": "Faction File",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FactionFile_Tip": {
+      "v": 1,
+      "t": "Takes the name <<Filename>>.faction. Contains the information about the factions on the planet. Designers, Special Fleets, Generic Fleets, Artwork, Colours, Descriptions etc.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_CampaignFile": {
+      "v": 1,
+      "t": "Campaign File",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_CampaignFile_Tip": {
+      "v": 1,
+      "t": "Takes the name <<Filename>>.campaign. Contains the Campaign <<Instance Specification>>",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_MissionFile": {
+      "v": 1,
+      "t": "Mission File",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_MissionFile_Tip": {
+      "v": 1,
+      "t": "Takes the name <<Filename>>.mission. Contains the Mission <<Instances Specification>>",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DesignerFile": {
+      "v": 1,
+      "t": "Designer File",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DesignerFile_Tip": {
+      "v": 1,
+      "t": "Takes the name <<Filename>>.designer. Contains the Designer <<Instances Specification>>",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification": {
+      "v": 1,
+      "t": "Planet vs. Instance Specification vs Instance",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Planet": {
+      "v": 1,
+      "t": "Planet",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Planet_Tip": {
+      "v": 1,
+      "t": "Holds information that remains the same regardless of game mode. Weather, Phases, Map Areas, Terrains, Physics etc are stored once and only one in the Planet.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification2": {
+      "v": 1,
+      "t": "Instance Specification",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceSpecification2_Tip": {
+      "v": 1,
+      "t": "Campaigns, Missions, Designer worlds and Multiplayer maps are specified in Instance Specifications which are largely identical. These are changed in the editor but never modified during game play.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Instance": {
+      "v": 1,
+      "t": "Instance",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Instance_Tip": {
+      "v": 1,
+      "t": "Campaigns, Missions, Designer worlds and Multiplayer maps run from a Deep Copy of the selected Instance Specification. Once copied for modification it is called an Instance. In Campaign you can save and load your instance to disk.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_CoreSettings": {
+      "v": 1,
+      "t": "Core Settings",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_FtdWorldWorks": {
+      "v": 1,
+      "t": "How FtD World Works",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSections": {
+      "v": 1,
+      "t": "Board Sections",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSections_Tip": {
+      "v": 1,
+      "t": "Board sections contain grids of n by n <<Terrain Sections>>. Board sections are the objects that are captured by factions and belong to specific <<Map Areas>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainSections": {
+      "v": 1,
+      "t": "Terrain Sections",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainSections_Tip": {
+      "v": 1,
+      "t": "Terrain Sections define the heightmap and biome of the world.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_WorldDimensions": {
+      "v": 1,
+      "t": "World Dimensions",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSectionCount": {
+      "v": 1,
+      "t": "Board Section Count",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_BoardSectionCount_Tip": {
+      "v": 1,
+      "t": "Board section count in East and North define not only how big the planet will be but how also how many distinct Board Sections there will be to assign to different areas or factions. The default is 15.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainsPerBoardSection": {
+      "v": 1,
+      "t": "Terrains per Board Section",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_TerrainsPerBoardSection_Tip": {
+      "v": 1,
+      "t": "Usually there are 5 1024 meter terrains along each side of a Board Section (25 terrains in total). The size of a Board Section is therefore usually approximately 5km.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary": {
+      "v": 1,
+      "t": "Name, Summary, Identifier",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Name": {
+      "v": 1,
+      "t": "Név",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Name_Tip": {
+      "v": 1,
+      "t": "Assign a name to your planet. This does not need to uniquely identify it and it does not matter if this changes.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary2": {
+      "v": 1,
+      "t": "Summary",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Summary2_Tip": {
+      "v": 1,
+      "t": "Assign a summary to your planet. This will be visible in the planet browser so you have an idea what the planet is about before you load it.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UniqueIdentifier2_Tip2": {
+      "v": 1,
+      "t": "Make absolutely sure you understand what this identifer means. See the <<Planet Fundamentals, Saving and loading>> tab of this help GUI for more info. .",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_DefaultOrigin": {
+      "v": 1,
+      "t": "Default Origin",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseOne": {
+      "v": 1,
+      "t": "Use 1",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseOne_Tip": {
+      "v": 1,
+      "t": "When you launch the Designer in Vanilla mode, launch a tutorial, or launch the Main Menu then they will spawn at this origin point.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseTwo": {
+      "v": 1,
+      "t": "Use 2",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_UseTwo_Tip": {
+      "v": 1,
+      "t": "When you tell the Map Editor to spawn and re-save all vehicles it will spawn them here.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Requirements": {
+      "v": 1,
+      "t": "Requirements",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Requirements_Tip": {
+      "v": 1,
+      "t": "It should be a large area of water with a mild weather system. The spawn should should be at water level (altitude 0).",
+      "s": 0,
+      "d": ""
+    },
+    "Area_InstanceFleets&Forces": {
+      "v": 1,
+      "t": "Instance Fleets & Forces",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_InstanceFleets": {
+      "v": 1,
+      "t": "What are instance fleets and forces",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets&Forces": {
+      "v": 1,
+      "t": "Fleets & Forces",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets&Forces_Tip": {
+      "v": 1,
+      "t": "These define the starting units for each faction in an instance (campaign, mission, designer, multiplayer map). They can have a delayed spawn time. This is the only way to set up Faction HQs for campaign games.",
+      "s": 0,
+      "d": ""
+    },
+    "Heading_Fleets": {
+      "v": 1,
+      "t": "Fleets",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

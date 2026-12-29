@@ -1,0 +1,527 @@
+{
+  "Items": {
+    "Attribute_DesiredGauge": {
+      "v": 1,
+      "t": "Kívánt szelvény {0} mm",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DesiredGauge_tip": {
+      "v": 1,
+      "t": "A kívánt mérőeszköz. Használja ezt, hogy korlátozza a fegyvert egy bizonyos méretre, amely kisebb, mint amit elméletileg kezelni tud",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyUsed": {
+      "v": 1,
+      "t": "Az energia {0}%-a a pontosság javításához",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyUsed_tip": {
+      "v": 1,
+      "t": "A pontosság javítására felhasznált energia százalékos aránya. Ezt az energiát nem használják fel a sebesség növelésére. A sínpisztolyház-héjmodulok nagyobb pontosságot biztosítanak ezzel a módszerrel.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DontFireUntil": {
+      "v": 1,
+      "t": "Ne gyújtson addig, amíg az akkumulátor {0}%-ban megtelt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DontFireUntil_tip": {
+      "v": 1,
+      "t": "A pisztoly nem hajlandó tüzelni, amíg az akkumulátor meg nem telik.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reserve": {
+      "v": 1,
+      "t": "Érinthetetlen energiatartalék {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reserve_tip": {
+      "v": 1,
+      "t": "Járműve energiájának ezt a százalékát soha nem fogja megérinteni a sínpisztoly.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxEnergy": {
+      "v": 1,
+      "t": "Lövésenkénti maximális energia: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxEnergy_tip": {
+      "v": 1,
+      "t": "Használjon ennyi energiát minden egyes lövéshez, vagy a lehető legtöbbet a betöltött kagylóhoz (amelyik alacsonyabb)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ArcType": {
+      "v": 1,
+      "t": "Célzó ív típus",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ArcType_tip": {
+      "v": 1,
+      "t": "a célzó ív típusa",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireWhenPartiallyCharged": {
+      "v": 1,
+      "t": "Hagyja tüzelni a sínpisztolyt részlegesen feltöltött állapotban",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FireWhenPartiallyCharged_tip": {
+      "v": 1,
+      "t": "Ha nincs bejelölve, a pisztoly csak a töltés befejeztével fog elsülni.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanMagnetsSpin": {
+      "v": 1,
+      "t": "Hagyja forogni a sínpisztolymágneseket",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanMagnetsSpin_tip": {
+      "v": 2,
+      "t": "Engedélyezze a sínpisztoly vizuális forgását",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsSpin": {
+      "v": 1,
+      "t": "Hagyja forogni a fegyvercsöveket",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsSpin_tip": {
+      "v": 2,
+      "t": "Engedélyezze a hordó vizuális forgását",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "Üresjárati magasság {0} fok",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "Állítsa be a fegyver nyugalmi magassági szögét fokban",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BarrelSpacing": {
+      "v": 1,
+      "t": "Hordótávolság {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BarrelSpacing_tip": {
+      "v": 1,
+      "t": "Ennek a számnak a csökkentésével csökkentheti a többcsövű fegyverek csőtávolságát. Állítsa nullára, és a lehető legközelebb legyenek egymáshoz, állítsa 0,5 m-re, és a lehető legtávolabb legyenek egymástól. Minden másért kísérletezzen!",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ForceGauge": {
+      "v": 1,
+      "t": "Force desired gauge",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ForceGauge_tip": {
+      "v": 1,
+      "t": "Mindig a kívánt mérőkészletet használja a csúszkán. Nem törli a klipeket, és nem indul el, ha nem áll rendelkezésre elegendő mérőnövekedés",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoIntakeAssigned": {
+      "v": 1,
+      "t": "Nincs hozzárendelve lőszerbevitel",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoShellLoaded": {
+      "v": 2,
+      "t": "Nincs shell betöltve",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Slot": {
+      "v": 1,
+      "t": "Fegyvernyílás: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoShellLoaded": {
+      "v": 1,
+      "t": "<!NO SHELL LOADED!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellsAvailable": {
+      "v": 1,
+      "t": "Kapható héjak: <<{0}/{1}>> (<<{2}>> anyagok)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellSpeed_Rails": {
+      "v": 1,
+      "t": "A héj sebessége: <<{0}m/s>> (beleértve a <<{1}m/s>> síneket is)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellSpeed": {
+      "v": 1,
+      "t": "A héj sebessége: <<{0}m/s>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Inaccuracy": {
+      "v": 1,
+      "t": "<<{0}{1}>> a visszarúgástól",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Inaccuracy_Multibarrel": {
+      "v": 1,
+      "t": "<<{0}{1}>> többhordóból",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Extra_Inaccuracy_Existing": {
+      "v": 1,
+      "t": "{0}, {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Extra_Inacccuracy_New": {
+      "v": 1,
+      "t": "({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FinalAccuracy": {
+      "v": 1,
+      "t": "Pontatlanság: <<{0}{1}>>{2}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_InaccuracyAfterTracer": {
+      "v": 1,
+      "t": "Pontatlanság a nyomkövető után: <<{0}%>> (<<-{1}°>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CannonUsingMaxComponents": {
+      "v": 2,
+      "t": "{0} alkatrészeket használó ágyú",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RecoilDisplay": {
+      "v": 1,
+      "t": "Visszarúgás: <<{0}>> ({1}/s). Abszorpció: <<{2}>>/{3} ({4}/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RailDisplay": {
+      "v": 1,
+      "t": "Sínhasználat: <<{0}>> ({1}/s). Kapacitás: <<{2}>>/{3} ({4}/s)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CantFireOverMaxGauge": {
+      "v": 1,
+      "t": "<!Can't fire, max gauge with {0} barrels: {1}mm!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetGauge": {
+      "v": 1,
+      "t": "Célszelvény: <<{0}mm>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NotEnoughGaugeIncreases": {
+      "v": 2,
+      "t": "<!Not enough gauge increasers, can't fire!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TargetGauge_NonForced": {
+      "v": 2,
+      "t": "Cél idomszer: <<{0}mm>> (<<{1}/{2}>> nyomtávnövelők kaphatók)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Gauge": {
+      "v": 2,
+      "t": "Mérő: <<{0}mm>> (<<{1}>> idomszernövelők kaphatók)",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "A fejlett lövedékrendszer fő összetevője",
+      "s": 0,
+      "d": ""
+    },
+    "Stats_SustainedFirepower": {
+      "v": 1,
+      "t": "(tartós: <<{0}>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Stats_SustainedAmmo": {
+      "v": 1,
+      "t": "(tartós: <<{0}/s>>)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedFirepower": {
+      "v": 1,
+      "t": "Firepower: <<{0}>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_ShellPower": {
+      "v": 1,
+      "t": "A héj teljesítménye: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedAmmo": {
+      "v": 2,
+      "t": "Anyagfelhasználás: <<{0}/s>>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SustainedROF": {
+      "v": 1,
+      "t": "Tűzsebesség: <<{0} RPM>> ({1}s/lövés)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AutoloaderLimit": {
+      "v": 1,
+      "t": "Autoloader limit: {0} RPM",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_IntakeLimit": {
+      "v": 1,
+      "t": "Lőszerbeviteli határ: {0} RPM",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_CoolingLimit": {
+      "v": 1,
+      "t": "Hűtési határ: {0} RPM (+{1} RPM/hűtő)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_BarrelCooldown": {
+      "v": 3,
+      "t": "Hordóhűtés: {0}s ({1} hűtők)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_MultibarrelMultiplier": {
+      "v": 3,
+      "t": "Többhordós: {0}X hűtési idő szorzó",
+      "s": 0,
+      "d": ""
+    },
+    "BarrelCount": {
+      "v": 1,
+      "t": "Hordószám {0}",
+      "s": 0,
+      "d": ""
+    },
+    "BarrelCount_tip": {
+      "v": 1,
+      "t": "A hordók száma.",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Azimuth_Value": {
+      "v": 2,
+      "t": "Azimut tartomány: <<{0}{1}>> - <<{2}{3}>>",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Elevation_Value": {
+      "v": 2,
+      "t": "Magassági tartomány: <<{0}{1}>> - <<{2}{3}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughMaterialToReload": {
+      "v": 1,
+      "t": "Nincs elég anyag az újratöltéshez",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughEnergyToReload": {
+      "v": 1,
+      "t": "Nincs elég energia az újratöltéshez",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsRetract": {
+      "v": 2,
+      "t": "A hordó viszonzás kikapcsolása",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CanBarrelsRetract_tip": {
+      "v": 1,
+      "t": "Akadályozza meg, hogy a csöveket kirúgáskor visszahúzzák",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "Üresjárati azimut {0} fok",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "Állítsa be a fegyver nyugalmi irányszögét fokban",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_RotationIsOdd": {
+      "v": 1,
+      "t": "Az elsütődarab és a köpeny különböző forgással kerül elhelyezésre",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_InvertSpinDirection": {
+      "v": 1,
+      "t": "Fordítsa meg a centrifugálás irányát",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_InvertSpinDirection_tip": {
+      "v": 1,
+      "t": "Fordítsa meg a hordók forgási irányát",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClearClips": {
+      "v": 1,
+      "t": "Az összes klip törlése parancs",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClearClips_tip": {
+      "v": 1,
+      "t": "A 0-tól eltérő bármely bevitel kiváltja ezt",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName_v2": {
+      "v": 1,
+      "t": "APS tüzelődarab",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AutoloaderKeptUp": {
+      "v": 1,
+      "t": "Szíjtáplálásos újratöltés mellett: {0} RPM",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers": {
+      "v": 1,
+      "t": "Belső elrejtése, külső rétegek megtartása: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers_tip": {
+      "v": 1,
+      "t": "0 = kikapcsolva. 1 elrejti a blokkokat a fejlett ágyú belsejében, és csak a külső rétegét tartja meg. A 2 két réteget tart, és így tovább. A rejtett blokkok továbbra is működnek. Gyorsabbá teszi a nagy, fejlett ágyúk rajzolását.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowRailgunElectricity": {
+      "v": 1,
+      "t": "Mutasd a vasúti fegyver elektromosságát",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShowRailgunElectricity_tip": {
+      "v": 1,
+      "t": "Mutasd meg az elektromos izzást a sínpisztoly mágnesei mentén töltés közben. Kapcsold ki, ha eltakarja a dekorációidat.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_RecoilPush": {
+      "v": 1,
+      "t": "Visszapattanás a járművön: <<{0}%>>. A gyors héjak és a hajtóanyag a hordóban nem éget, és kevésbé nyomják.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId": {
+      "v": 1,
+      "t": "Lőszer díszítő azonosító",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId_tip": {
+      "v": 1,
+      "t": "Öltöztesd fel ennek az ágyúnak a lövedékeit egy lőszerdíszítő blokkal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail": {
+      "v": 1,
+      "t": "Shell nyomvonal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail_tip": {
+      "v": 1,
+      "t": "Kapcsolja ki a lövedékeket nyom nélkül",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength": {
+      "v": 1,
+      "t": "Nyomvonal hossza {0}x",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength_tip": {
+      "v": 1,
+      "t": "Milyen hosszú az ösvény az egyes kagylók mögött. 1 a normál hossz. Az Ammo Customiser saját nyomjelzőjének hossza továbbra is érvényes",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM2": {
+      "v": 1,
+      "t": "Maximális tűzi sebesség {0} percenként",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRPM2_tip": {
+      "v": 1,
+      "t": "Állítsa be a percenkénti maximális lövésszámot.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

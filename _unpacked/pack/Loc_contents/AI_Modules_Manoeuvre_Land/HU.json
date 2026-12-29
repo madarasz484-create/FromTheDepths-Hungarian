@@ -1,0 +1,209 @@
+{
+  "Items": {
+    "Attribute_AllowHover": {
+      "v": 1,
+      "t": "Lebegtetés engedélyezése",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowHover_tip": {
+      "v": 1,
+      "t": "For hovercraft. A „lebegő tengelyre” figyelő berendezést használja a talaj feletti magasság megtartásához, amelyet a Beállítások lapon állíthat be. Hagyja ki a kerekeknél és a lánctalpoknál.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CorneringMargin": {
+      "v": 1,
+      "t": "Sarok a {0}-nél, ami megbillentené",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CorneringMargin_tip": {
+      "v": 1,
+      "t": "A borulási határból mennyit fog a jármű kanyarban használni. A határ a kerekek szélességéből és a tömegközéppont magasságából adódik. Ez csak azt akadályozza meg, hogy felboruljon, nem csúszik. Állítsa 0-ra a kanyarba, amilyen gyorsan a gázpedál engedi.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Land": {
+      "v": 1,
+      "t": "Földmozgás",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Land_desc": {
+      "v": 1,
+      "t": "Kerekes, lánctalpas és lebegő járművekhez szárazföldön. Lelassul, amint az utolsó fordulóponthoz közeledik, és elhagyja a dobást és a gurulást a felfüggesztéshez.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt": {
+      "v": 1,
+      "t": "Indulj el újra {0}m azon túl",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SetsOffAgainAt_tip": {
+      "v": 1,
+      "t": "Meddig lehet a féktávolságon túl tolni vagy elgurulni a járművet, mielőtt újra elindulna. A rés megakadályozza, hogy elinduljon és újra és újra megálljon a szélén.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shunt": {
+      "v": 1,
+      "t": "Hátráljon egy sarokba, amelyet nem tud bevinni",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shunt_tip": {
+      "v": 1,
+      "t": "Lehetővé teszi a kormányzott kerekekkel rendelkező járművet visszafelé, ha az útpont túl közel van az egyik oldalhoz ahhoz, hogy beforduljon, például egy hárompontos kanyar. Enélkül végleg körbejárhatja az útpontot. Nem tesz semmit azokon a járműveken, amelyek a helyszínen megfordulhatnak.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowOnSlopes": {
+      "v": 1,
+      "t": "Enyhüljön el a {0}° lejtőn túl",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowOnSlopes_tip": {
+      "v": 1,
+      "t": "Megkönnyíti a gázt, ha a jármű ennél nagyobb dőlésszöggel van felfelé vagy lefelé, így nem borul fel meredek lejtőn, és nem fut le rajtuk. Nem használja a pitch tengelyt. Állítsa 0-ra a lejtők figyelmen kívül hagyásához.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast": {
+      "v": 1,
+      "t": "Lassítson az utolsó {0}m alatt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowsOverTheLast_tip": {
+      "v": 1,
+      "t": "Milyen messze az utolsó fordulóponttól kezd lassítani a jármű. Célsebessége csökken, ahogy közeledik, és a féktávolságnál eléri a nullát. A szárazföldi járművek jól fékeznek, így ez rövid is lehet, de a gyorsaknak még kell. Állítsa 0-ra, hogy teljes gázzal vezessen.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopToTurn": {
+      "v": 1,
+      "t": "Álljon meg a {0} elforgatásához",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopToTurn_tip": {
+      "v": 1,
+      "t": "Le kell-e lassítani, és egy olyan útpont felé fordulni, amelyik jóval az egyik oldalon van. A tankok álló helyzetben fordulnak a legszorosabban, de az autók egyáltalán nem tudnak fordulni, hacsak nem mozognak.\n\nA 'Amikor a kerekek engedik' kidolgozza a kerekekből: a csúszókormányzású járművek forognak, a kormányzott kerekekkel rendelkező járművek nem.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_AWasteOfFuel": {
+      "v": 1,
+      "t": "Ha tudunk <<sit stationary without crashing>>, akkor nincs szükségünk {0}-re (ez az üzemanyag pazarlása).",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ForcedPivot": {
+      "v": 1,
+      "t": "A „Stop to turn” beállítása „mindig”, de ennek a járműnek kormányzott kerekei vannak. Amint megáll, nem tud elfordulni, így csak ülni fog. Állítsa „amikor a kerekek engedik” értékre.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_HoverControlIsNeeded": {
+      "v": 1,
+      "t": "A <<hover control>> szükséges a {0}-hez. Hagyja kikapcsolni bármit, ami kerekeken vagy síneken van.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_SitStill": {
+      "v": 1,
+      "t": "A {0} miatt a jármű megáll, amikor megérkezik, ezért <<sit stationary without crashing>>-t kell tennie.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_EasingForTheCorner": {
+      "v": 1,
+      "t": "Enyhülés: ez a sarok {0}m/s, én pedig {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Reversing": {
+      "v": 1,
+      "t": "Mondták, hogy fordítsunk vissza – hátrálás",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RunningIn": {
+      "v": 1,
+      "t": "Lassítás: cél a {0}m/s {1}m kilépésnél",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Shunting": {
+      "v": 1,
+      "t": "Hátrálás: az útpont a fordulókörömön belül van",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Stopped": {
+      "v": 1,
+      "t": "Megállt az útponton",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForwardUsage": {
+      "v": 1,
+      "t": "Az utolsó fordulóponthoz való lassítás során használatos. Az alapérték az a sebesség m/s-ban, amely a féktávolságnál nullára csökken, a vezérlőváltozó pedig a haladási sebességünk. Távolabb a fojtószelepet közvetlenül állítják be, és ha leállt, a rendszer nem kér semmit.",
+      "s": 0,
+      "d": ""
+    },
+    "String_HoverUsage": {
+      "v": 1,
+      "t": "Csak akkor használható, ha az „lebegés engedélyezése” be van jelölve. Tartja az útpont magasságát, amely a Beállítások lapon állítható be.",
+      "s": 0,
+      "d": ""
+    },
+    "String_PitchUsage": {
+      "v": 1,
+      "t": "Nem használt. A szárazföldi járművek felfüggesztik a pályát. A lejtőn való lazítás helyett közvetlenül a szög olvasható le.",
+      "s": 0,
+      "d": ""
+    },
+    "String_RollUsage": {
+      "v": 1,
+      "t": "Nem használt. A szárazföldi járművek felfüggesztik a gurulást.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithinAndBrake": {
+      "v": 1,
+      "t": "Álljon meg {0}m-en belül",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StopWithinAndBrake_tip": {
+      "v": 1,
+      "t": "Megérkezettnek számít, hogy milyen közel van az utolsó fordulóponthoz, vagy a ponthoz egy olyan viselkedés, mint a „pontpont” választás. A bejutást követően a jármű megállásra fékez, majd megáll, így nem kúszik össze-vissza.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Braking": {
+      "v": 1,
+      "t": "Érkezett: fékezés {0}m/s-tól",
+      "s": 0,
+      "d": ""
+    },
+    "Message_SettingOff": {
+      "v": 1,
+      "t": "Indulás: {0}m álló helyzetből",
+      "s": 0,
+      "d": ""
+    },
+    "Message_StoppedFacing": {
+      "v": 1,
+      "t": "Megállt a helyemen, és úgy nézett, ahogy a viselkedés kéri",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

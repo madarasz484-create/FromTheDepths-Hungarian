@@ -1,0 +1,395 @@
+{
+  "Items": {
+    "Info_BetterAiming": {
+      "v": 1,
+      "t": "You may notice that the Turret has better aiming for the above water targets now (if they are still alive).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_CameraFiring": {
+      "v": 1,
+      "t": "You will notice that the Turret has started to fire at the Target with no heat signature (or begun tracking it if it is still firing at the previous target).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Combinations": {
+      "v": 1,
+      "t": "In time you will find the combinations and placements of blocks that maximise Detection of a range of different targets while keeping your own detectability to a minimum.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Complete": {
+      "v": 1,
+      "t": "Well done this tutorial is complete!",
+      "s": 0,
+      "d": ""
+    },
+    "Info_GimbalTrackers": {
+      "v": 1,
+      "t": "Note that while Gimbal Tracker types provide enhanced detection of a single target, they cannot make the initial detection and thus rely on at least one other detector to begin tracking.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Infrared": {
+      "v": 1,
+      "t": "The Infrared(IR) <<Detection Equipment>> can detect and track hot objects. We will start off with an <<IR Camera 360>> as it has a greater detection arc than the IR Camera 90 and can make an initial detection of a target unlike the IR Camera Gimbal Tracker.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Intro": {
+      "v": 1,
+      "t": "This tutorial will show you how to place a working Detection system to allow the AI to properly target and predict enemy vehicles. The aim of the Detection system is to optimise the AIs <<Detection>> and <<Target prediction>> to suit your needs. It all starts with an AI Mainframe, which is already placed for you!",
+      "s": 0,
+      "d": ""
+    },
+    "Info_IrFiring": {
+      "v": 1,
+      "t": "You will notice that the Turret has started to fire at the Target with Heat Decoys and large motor.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_NeedsMainframe": {
+      "v": 1,
+      "t": "All Detection equipment requires a mainframe connection. We will start by placing a Wireless Receiver on the AI connectors that we'll be using for detection equipment. I've marked the locations in green.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Optical": {
+      "v": 1,
+      "t": "The Optical(camera) <<Detection Equipment>> can detect and track object by sight. We'll use a <<Camera 360>> as it has a greater detection arc than the Camera 90 and can make an initial detection of a target unlike the Camera Gimbal Tracker.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Rangefinder": {
+      "v": 1,
+      "t": "The Rangefinder <<Detection Equipment>> can be used quite effectively with turrets to enhance their targeting prediction. For now we will use a Range finder 5m and place it on the yellow AI connector on top of the APS cannon turret.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Sonar": {
+      "v": 1,
+      "t": "The Sonar <<Detection Equipment>> can detect and track underwater objects by emitting a sonar pulse. We'll use a <<Sonar 360>> as it has a greater detection arc than the Sonar 90.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_SonarFiring": {
+      "v": 1,
+      "t": "You will notice that the Turret has started to fire at the underwater Target (or begun tracking it if it is still firing at the previous target).",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Tuning": {
+      "v": 1,
+      "t": "Detection Equipment may be tuned by pressing <<{0}>> while mousing over any of the Detector blocks.",
+      "s": 0,
+      "d": ""
+    },
+    "Info_Varieties": {
+      "v": 1,
+      "t": "<<Detection Equipment>> comes in several varieties, each with their own advantages and disadvantages. They all require line of sight to detect a target as well as units of <<General purpose processing power>> to run at peak efficiency.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabCards": {
+      "v": 1,
+      "t": "Select the <<AI Tab>> and select <<General purpose processing card>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabCards_Completed": {
+      "v": 1,
+      "t": "Well done! You entered the <<AI>>. Now select <<General purpose processing card>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabIr": {
+      "v": 1,
+      "t": "Select the <<AI Tab>> and select <<Detection Equipment>> then select <<IR Camera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabIr_Completed": {
+      "v": 1,
+      "t": "Well done! You entered the <<AI>>. Now select <<Detection Equipment>> then select <<IR Camera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabTransmitter": {
+      "v": 1,
+      "t": "Select the <<AI Tab>> and select <<Wireless Transmitter>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_AiTabTransmitter_Completed": {
+      "v": 1,
+      "t": "Well done! You entered the <<AI>>. Now select <<Wireless Transmitter>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_BuildMode": {
+      "v": 1,
+      "t": "Enter <<Build Mode>> with <<{0}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_BuildMode_Completed": {
+      "v": 1,
+      "t": "Well done! You entered <<build mode>> with <<{0}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LeaveFireMode": {
+      "v": 1,
+      "t": "To allow AI control of the weapon leave fire mode by pressing <<{0}>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_LeaveFireMode_Completed": {
+      "v": 1,
+      "t": "Well done! AI will not fire if you have aiming control on the weapon.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryCamera": {
+      "v": 1,
+      "t": "Open the <<inventory>> with <<{0}>> and select <<Camera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryCamera_Completed": {
+      "v": 1,
+      "t": "Well done! You opened the inventory with {0}. Now select <<Camera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryCards": {
+      "v": 1,
+      "t": "Now we will place <<General purpose processing cards>> onto the AI Connectors. Open the <<inventory>> with <<{0}>>, select the <<AI Tab>> and select <<General purpose processing cards>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryCards_Completed": {
+      "v": 1,
+      "t": "Well done! You opened the inventory with {0}. Now open the AI tab and select <<General purpose processing card>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryIr": {
+      "v": 1,
+      "t": "Open the <<inventory>> with <<{0}>>, select the <<AI Tab>> and select <<Detection Equipment>> then select <<IR Camera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryIr_Completed": {
+      "v": 1,
+      "t": "Well done you opened the inventory with {0}. Now open the AI tab and select <<Detection Equipment>> then select <<IR Camera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryRangefinder": {
+      "v": 1,
+      "t": "Open the <<inventory>> with <<{0}>> and select <<Coincidence rangefinders>> then select <<Range finder 5m>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryRangefinder_Completed": {
+      "v": 1,
+      "t": "Well done! You opened the inventory with {0}. Now select <<Coincidence rangefinders>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryReceiver": {
+      "v": 1,
+      "t": "Open the <<inventory>> with <<{0}>>, select the <<AI Tab>> and select <<Wireless Transmitter>> then select <<Wireless Receiver>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventoryReceiver_Completed": {
+      "v": 1,
+      "t": "Well done! You opened the inventory with {0}. Now open the AI tab and select Wireless Transmitter, then Wireless Receiver.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventorySonar": {
+      "v": 1,
+      "t": "Open the <<inventory>> with <<{0}>> and select <<Sonar 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_OpenInventorySonar_Completed": {
+      "v": 1,
+      "t": "Well done! You opened the inventory with {0}. Now select <<Sonar 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceCamera": {
+      "v": 1,
+      "t": "Now we will place a <<Camera 360>> onto one of the green AI connectors we hooked up to the mainframe previously.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceCamera_Completed": {
+      "v": 1,
+      "t": "Well done! The <<Camera 360>> has successfully connected.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceCards": {
+      "v": 1,
+      "t": "Now place 8 <<General purpose processing cards>> into the <<AI Connectors>>. I've marked in blue the locations. <<Make sure the front of the cards face the Connectors>> or they won't work!. To rotate the <<Build Marker>> Press and hold <<{0}>> and then press <<{1}>> <<{2}>> <<{3}>> <<{4}>> <<{5}>> and <<{6}>> to rotate.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceCards_Completed": {
+      "v": 1,
+      "t": "Well done! 8 <<General purpose processing cards>> have successfully connected.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceIr": {
+      "v": 1,
+      "t": "Now we will place a <<IR Camera 360>> onto one of the green AI connectors we hooked up to the mainframe previously. I've marked the AI connectors in green.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceIr_Completed": {
+      "v": 1,
+      "t": "Well done! The <<IR Camera 360>> has successfully connected.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceRangefinder": {
+      "v": 1,
+      "t": "Now we will place a <<Range finder 5m>> onto the yellow AI connectors on top of the turret. I've marked the AI connector in yellow. Make sure you are in build mode on the turret and not the hull!",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceRangefinder_Completed": {
+      "v": 1,
+      "t": "Well done! The <<Range finder 5m>> has successfully connected.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceReceivers": {
+      "v": 1,
+      "t": "Place a <<Wireless Receivers>> on each of the AI connectors around the exterior of the boat. I've marked the AI connectors in green.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceReceivers_Completed": {
+      "v": 1,
+      "t": "Well done! You placed the Wireless Receivers.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceSonar": {
+      "v": 1,
+      "t": "Now we will place a <<Sonar 360>> onto the red AI connector on the bottom of the boat. I've marked the AI connector in red.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_PlaceSonar_Completed": {
+      "v": 1,
+      "t": "Well done! The <<Sonar 360>> has successfully connected.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectCamera": {
+      "v": 1,
+      "t": "Select <<Camera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectCamera_Completed": {
+      "v": 1,
+      "t": "Well done! You selected the <<Camera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectCard": {
+      "v": 1,
+      "t": "Select <<General purpose processing card>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectCard_Completed": {
+      "v": 1,
+      "t": "Well done! You selected the <<General purpose processing card>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectDetectionIr": {
+      "v": 1,
+      "t": "Select <<Detection Equipment>> and select <<IR Camera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectDetectionIr_Completed": {
+      "v": 1,
+      "t": "Well done! You selected the <<Detection Equipment>>. Now select <<IR Camera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectIr": {
+      "v": 1,
+      "t": "Select <<IR Camera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectIr_Completed": {
+      "v": 1,
+      "t": "Well done! You selected the <<IR Camera 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectRangefinder": {
+      "v": 1,
+      "t": "Select <<Coincidence rangefinders>> then <<Range finder 5m>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectRangefinder_Completed": {
+      "v": 1,
+      "t": "Well done! You selected the <<Range finder 5m>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectReceiver": {
+      "v": 1,
+      "t": "Select <<Wireless Receiver>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectReceiver_Completed": {
+      "v": 1,
+      "t": "Well done! You selected the <<Wireless Receiver>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectSonar": {
+      "v": 1,
+      "t": "Select <<Sonar 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectSonar_Completed": {
+      "v": 1,
+      "t": "Well done! You selected the <<Sonar 360>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectTransmitter": {
+      "v": 1,
+      "t": "Select <<Wireless Transmitter>>",
+      "s": 0,
+      "d": ""
+    },
+    "Step_SelectTransmitter_Completed": {
+      "v": 1,
+      "t": "Well done! You selected the <<Wireless Transmitter>>.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

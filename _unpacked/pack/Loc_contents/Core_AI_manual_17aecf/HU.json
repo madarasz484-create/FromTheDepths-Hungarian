@@ -1,0 +1,299 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Learn how the detection equipment works",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Detection",
+      "s": 0,
+      "d": ""
+    },
+    "bba8ee90-aceb-4e32-99a5-7b26e1597df8_header": {
+      "v": 1,
+      "t": "The basics",
+      "s": 0,
+      "d": ""
+    },
+    "0bd7b53a-ad38-4bad-b14f-727cadb8fddd_header": {
+      "v": 1,
+      "t": "When do you need detection?",
+      "s": 0,
+      "d": ""
+    },
+    "0bd7b53a-ad38-4bad-b14f-727cadb8fddd_paragraph": {
+      "v": 1,
+      "t": "Some game modes / planets allow mainframes to automatically detect with very high accuracy all other vehicles. Most planets and game modes offer low accuracy detections and some offer no detections. If the automatic detections are of low quality you need detection equipment to provide accurate position and speed estimates of the enemy.",
+      "s": 0,
+      "d": ""
+    },
+    "68e8fe02-9798-42a2-bde7-b202f3f4d875_header": {
+      "v": 1,
+      "t": "Tartomány",
+      "s": 0,
+      "d": ""
+    },
+    "68e8fe02-9798-42a2-bde7-b202f3f4d875_paragraph": {
+      "v": 1,
+      "t": "One of the two parameters detection equipment measures is range. Range finding lasers, radars, sonars and coincidence range finders are good at estimating this.",
+      "s": 0,
+      "d": ""
+    },
+    "c994c61b-86cc-4268-a12f-915270fc785a_header": {
+      "v": 1,
+      "t": "Bearing",
+      "s": 0,
+      "d": ""
+    },
+    "c994c61b-86cc-4268-a12f-915270fc785a_paragraph": {
+      "v": 1,
+      "t": "The second parameter detection equipment measures is bearing. Cameras have the highest bearing accuracy. ",
+      "s": 0,
+      "d": ""
+    },
+    "fb7e2e80-a91a-478a-89b0-1cab95bcb3f4_header": {
+      "v": 1,
+      "t": "Position",
+      "s": 0,
+      "d": ""
+    },
+    "fb7e2e80-a91a-478a-89b0-1cab95bcb3f4_paragraph": {
+      "v": 1,
+      "t": "Position of the enemy is based on the bearing and range of the enemy. The bearing and range used to calculate can be averaged averaged over many different detections by the AI Mainframe. The position estimate is stored so that velocity of the enemy can be calculated.",
+      "s": 0,
+      "d": ""
+    },
+    "1f18ebaa-7fb1-4f7d-a37f-45d6c6384c1f_header": {
+      "v": 1,
+      "t": "Velocity",
+      "s": 0,
+      "d": ""
+    },
+    "1f18ebaa-7fb1-4f7d-a37f-45d6c6384c1f_paragraph": {
+      "v": 1,
+      "t": "Velocity of the enemy is calculated using historical position estimates. You can tell the AI mainframe the period of time you want it to calculate the velocity over.",
+      "s": 0,
+      "d": ""
+    },
+    "d8b527af-463c-41fc-8695-104846fdfb39_header": {
+      "v": 1,
+      "t": "Detection rates",
+      "s": 0,
+      "d": ""
+    },
+    "d8b527af-463c-41fc-8695-104846fdfb39_paragraph": {
+      "v": 1,
+      "t": "Each sensor has a detection rate, which is the number of opportunities it has to detect targets each second. The actual detection rate is further modified by a detection chance, which depends on the target's signature and the range to the target. A sensor with a detection rate of 20 will, on average, generate 10 detections per second against a target with a 50% detection chance.",
+      "s": 0,
+      "d": ""
+    },
+    "8c01af03-e32b-49eb-acd4-635d44a348a7_header": {
+      "v": 1,
+      "t": "Detection signatures",
+      "s": 0,
+      "d": ""
+    },
+    "8c01af03-e32b-49eb-acd4-635d44a348a7_paragraph": {
+      "v": 1,
+      "t": "A vehicle has a detection signature for each detection type, which can be shown in build mode or by turning detection view on, selecting the detection type of interest, and hovering the mouse over the vehicle. This nominal signature is the range at which enemy sensors have a 50% detection chance; the chance falls off slowly over time, finally reaching zero at 25 times the nominal range.",
+      "s": 0,
+      "d": ""
+    },
+    "fa2d4ad3-5b75-4d78-8c80-408cee3b0295_header": {
+      "v": 1,
+      "t": "Processing power",
+      "s": 0,
+      "d": ""
+    },
+    "fa2d4ad3-5b75-4d78-8c80-408cee3b0295_paragraph": {
+      "v": 1,
+      "t": "Each instrument requires a certain amount of processing power. <<General Purpose Processing Cards>> must be placed to provide this power or your detection rate will decrease.",
+      "s": 0,
+      "d": ""
+    },
+    "1edfaa9e-43fb-4607-b94c-4b5a478a3d23_header": {
+      "v": 1,
+      "t": "Sharing detections",
+      "s": 0,
+      "d": ""
+    },
+    "1edfaa9e-43fb-4607-b94c-4b5a478a3d23_paragraph": {
+      "v": 1,
+      "t": "AI Mainframes on the same team but different vehicles can share their position estimates with each other. You need an <<intra vehicle transmitter>> on the mainframe that is SENDING detetions to do this. The most accurate position estimate is used by the RECEIVING mainframe. By sharing position estimates each mainframe can still chose the best velocity estimating time. Only vehicle detections are shared; missiles and projectiles are not.",
+      "s": 0,
+      "d": ""
+    },
+    "9f07447f-9509-4c8d-8e3f-a510e3cb09cf_header": {
+      "v": 1,
+      "t": "Detection Types",
+      "s": 0,
+      "d": ""
+    },
+    "8a395d23-8777-4cae-9630-ce98f6f6fc3d_header": {
+      "v": 1,
+      "t": "Visual",
+      "s": 0,
+      "d": ""
+    },
+    "8a395d23-8777-4cae-9630-ce98f6f6fc3d_paragraph": {
+      "v": 1,
+      "t": "Visual sensors (cameras) can see through glass and detect above water targets. Retroreflection systems can detect these sensors however. Smoke interferes with visual detection--vehicles producing smoke can be seen at longer range (the smoke cloud is highly visible), but visual sensors have poor accuracy if there is smoke between the sensor and the target.",
+      "s": 0,
+      "d": ""
+    },
+    "e5c3ff21-13a3-42d1-ac15-974bfab6a7b5_header": {
+      "v": 1,
+      "t": "Infrared",
+      "s": 0,
+      "d": ""
+    },
+    "e5c3ff21-13a3-42d1-ac15-974bfab6a7b5_paragraph": {
+      "v": 1,
+      "t": "Infrared sensors detect above water targets and cannot be detected by retroreflection. The targets must be hot. IR sensors can see through smoke. Since fast targets tend to be hot, due to propulsion and drag heating, IR is ideal for accurate detection of fast targets.",
+      "s": 0,
+      "d": ""
+    },
+    "2475b13c-10db-4176-96c5-4276c6ba3f76_header": {
+      "v": 1,
+      "t": "Radar",
+      "s": 0,
+      "d": ""
+    },
+    "2475b13c-10db-4176-96c5-4276c6ba3f76_paragraph": {
+      "v": 1,
+      "t": "Radar detects above water targets but alerts enemy passive radar equipment to your position. Chaff interferes with the accuracy of active radars, in the same way that smoke interferes with visual detection.",
+      "s": 0,
+      "d": ""
+    },
+    "452c3193-da42-4854-8bd1-b91e76e78707_header": {
+      "v": 1,
+      "t": "Sonar",
+      "s": 0,
+      "d": ""
+    },
+    "452c3193-da42-4854-8bd1-b91e76e78707_paragraph": {
+      "v": 1,
+      "t": "Sonar detects below water targets but alerts enemy passive sonar equipment to your position",
+      "s": 0,
+      "d": ""
+    },
+    "6e86ea35-4d2d-4431-b856-5d0fe120b048_header": {
+      "v": 1,
+      "t": "Wireless Snooping",
+      "s": 0,
+      "d": ""
+    },
+    "6e86ea35-4d2d-4431-b856-5d0fe120b048_paragraph": {
+      "v": 1,
+      "t": "You can detect enemy AI wireless signals if they are close enough and you have a wireless snooper.",
+      "s": 0,
+      "d": ""
+    },
+    "041878c2-774e-4874-b3c4-3bfd618b83d2_header": {
+      "v": 1,
+      "t": "Filtering and estimation",
+      "s": 0,
+      "d": ""
+    },
+    "5de292cf-b311-463a-83e8-12cbff6d5541_header": {
+      "v": 1,
+      "t": "Bearing filtering",
+      "s": 0,
+      "d": ""
+    },
+    "5de292cf-b311-463a-83e8-12cbff6d5541_paragraph": {
+      "v": 1,
+      "t": "The mainframe can select a bearing filter time interval. If you set this to, for example, 3 seconds, then every bearing estimate in the last 3 seconds will be used to calculate the current bearing of the target. Old detections are projected forward to the current time to reduce (but not eliminate) the lag you might expect to see when doing this. In general the more bearing estimates you filter the more accurate your bearing will be. For highly maneouverable targets at short range you may want to decrease the bearing filter time so that your bearing is more responsive to the quick turns of the enemy. The game automatically weights these observations by their accuracy, so adding an inaccurate sensor doesn't throw off the average.",
+      "s": 0,
+      "d": ""
+    },
+    "6bf1e0a6-7a36-4977-ad54-91073929973f_header": {
+      "v": 1,
+      "t": "Range filtering",
+      "s": 0,
+      "d": ""
+    },
+    "6bf1e0a6-7a36-4977-ad54-91073929973f_paragraph": {
+      "v": 1,
+      "t": "What is possible (and described above) for bearing is also possible for range.",
+      "s": 0,
+      "d": ""
+    },
+    "3896a5ee-09dc-45d9-9eda-69149798c455_header": {
+      "v": 1,
+      "t": "Position",
+      "s": 0,
+      "d": ""
+    },
+    "3896a5ee-09dc-45d9-9eda-69149798c455_paragraph": {
+      "v": 1,
+      "t": "The position that the AI mainframe calculates is the combination of the bearing of the enemy and the range to the enemy.",
+      "s": 0,
+      "d": ""
+    },
+    "ba96a11e-e4e0-48f1-84a8-e52461b85e3a_header": {
+      "v": 1,
+      "t": "Velocity estimation",
+      "s": 0,
+      "d": ""
+    },
+    "ba96a11e-e4e0-48f1-84a8-e52461b85e3a_paragraph": {
+      "v": 1,
+      "t": "Velocity is calculated using the position now and the position X seconds ago where X is the velocity estimation interval (and is configurable). Setting a high velocity estimation interval can help to filter out eratic movement of the target and help to create a good velocity estimate with relative poor quality detections. Setting it low can help to track a target pulling a turn or flying in a circle.",
+      "s": 0,
+      "d": ""
+    },
+    "3b9c99a0-87fb-4c6c-a059-4d84c8f0b69d_header": {
+      "v": 1,
+      "t": "Missile/projectile detection",
+      "s": 0,
+      "d": ""
+    },
+    "40ff1aa2-56f5-4aea-a27c-277fcabe6061_header": {
+      "v": 1,
+      "t": "Signatures",
+      "s": 0,
+      "d": ""
+    },
+    "40ff1aa2-56f5-4aea-a27c-277fcabe6061_paragraph": {
+      "v": 1,
+      "t": "Missiles and projectiles have both active and passive detection signatures. The active signature depends on projectile size; the passive signature on thrust. (The passive signature is thus zero for shells, gliding missiles, magnet mines, etc.--only powered missiles/torpedoes have a signature.)",
+      "s": 0,
+      "d": ""
+    },
+    "35d4d503-8d60-4497-a9ba-289c17e3f489_header": {
+      "v": 1,
+      "t": "Sensors",
+      "s": 0,
+      "d": ""
+    },
+    "35d4d503-8d60-4497-a9ba-289c17e3f489_paragraph": {
+      "v": 1,
+      "t": "Active radar can detect missiles and projectiles above water, using their active signature. IR and visual sensors (excluding trackers, coincidence rangefinders, and buoys) can detect missiles by their passive signature. Underwater, active sonar can detect all missiles (including drifting mines), and passive sonar can detect torpedoes. 360 degree sensors also work, but have much shorter ranges.",
+      "s": 0,
+      "d": ""
+    },
+    "0a28b920-4bf8-4e78-8c58-f819f48dd6d7_header": {
+      "v": 1,
+      "t": "Munition detectors",
+      "s": 0,
+      "d": ""
+    },
+    "0a28b920-4bf8-4e78-8c58-f819f48dd6d7_paragraph": {
+      "v": 1,
+      "t": "Munition detectors can detect both active and passive signatures, but not vehicles. They are thus usually unnecessary on vehicles with versatile sensor suites.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Systems",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

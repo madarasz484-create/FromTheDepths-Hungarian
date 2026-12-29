@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "Video Capture",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Video recording options",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoMicrophoneRecording": {
+      "v": 1,
+      "t": "<b>Offline:</b> maintain frame-rate and game speed. Never drop frames. No microphone recording.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoMicrophoneRecording_Tip": {
+      "v": 1,
+      "t": "Captures one frame of video for each physics frame. Cannot record the microphone because the video is not recorded in real time so cannot process real time microphone (e.g. speech).",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SlowsGameSpeed": {
+      "v": 1,
+      "t": "<b>Real time:</b> drops frames and slows game speed when necessary. Can record microphone.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SlowsGameSpeed_Tip": {
+      "v": 1,
+      "t": "Microphone capture is allowed but game video frame rate and game speed will be \"as seen\"",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAudioCapture": {
+      "v": 1,
+      "t": "No audio capture",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAudioCapture_Tip": {
+      "v": 1,
+      "t": "Record game sounds only",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RecordMicrophoneIncludesOptions": {
+      "v": 1,
+      "t": "Record microphone (includes options for recording all system sounds via \"loop back\")",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_StoreRelative": {
+      "v": 1,
+      "t": "Store relative to \"Videos\" folder",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_StoreRelative2": {
+      "v": 1,
+      "t": "Store relative to \"Desktop\" folder",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AbsolutePath": {
+      "v": 1,
+      "t": "Absolute path",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DontLimitVideoLength": {
+      "v": 1,
+      "t": "Don't limit video length",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_LimitVideoLength": {
+      "v": 1,
+      "t": "Limit by video length",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RealWorldDurationOfCapture": {
+      "v": 1,
+      "t": "Limit by real world duration of capture",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RealWorldDurationOfCapture_Tip": {
+      "v": 1,
+      "t": "e.g. 10 seconds on your wrist watch. In Offline mode this may result in a video that is less than 10 seconds long.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_CaptureModes": {
+      "v": 1,
+      "t": "Capture modes",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CaptureOneFrameOfVideo": {
+      "v": 1,
+      "t": "From the Depths has built in video capture. When set to \"real time\" mode it can record your microphone but when set to \"offline\" it will capture one frame of video for each frame of gameplay which ensures buttery smooth video regardless of the complexity of your scene and the apparent frame rate",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FrameRateHz": {
+      "v": 1,
+      "t": "Frame rate {0} Hz",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_FrameRateHz_Tip": {
+      "v": 1,
+      "t": "Change the frame rate of the video",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ConfigureBitrate": {
+      "v": 1,
+      "t": "Configure bitrate",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ConfigureBitrate_Tip": {
+      "v": 1,
+      "t": "If disabled it will use the default of your codec",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_AverageBitrate": {
+      "v": 1,
+      "t": "Average bitrate to aim for {0} Mbps",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MaximumBitrateMbps": {
+      "v": 1,
+      "t": "Maximum bitrate {0} Mbps",
+      "s": 0,
+      "d": ""
+    },
+    "Table_AudioSource": {
+      "v": 1,
+      "t": "Audio source",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AudioChannel": {
+      "v": 1,
+      "t": "Pick the audio channel you want to record",
+      "s": 0,
+      "d": ""
+    },
+    "Table_StorageLocation": {
+      "v": 1,
+      "t": "Storage location",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Pick": {
+      "v": 1,
+      "t": "Pick where you want your videos to be saved to.",
+      "s": 0,
+      "d": ""
+    },
+    "Input_AbsolutePathDirectory": {
+      "v": 1,
+      "t": "Absolute path (directory should exist)",
+      "s": 0,
+      "d": ""
+    },
+    "Input_AbsolutePath_Tip": {
+      "v": 1,
+      "t": "Give the absolute path that you want videos to be saved at.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ValidPath": {
+      "v": 1,
+      "t": "<color=green>Valid path</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_InvalidPath": {
+      "v": 1,
+      "t": "<color=red>Invalid path</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Subfolder": {
+      "v": 1,
+      "t": "Subfolder",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Subfolder_Tip": {
+      "v": 1,
+      "t": "Choose a name for the sub folder to save videos into",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CurrentlyTargetedDrive": {
+      "v": 1,
+      "t": "You have {0} Mb remaining on the currently targeted drive and your videos at the current location are taking up {1}Mb.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TakingUpMb": {
+      "v": 1,
+      "t": "Your videos at the current location are taking up {0}Mb.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BelowMbDiskSpace": {
+      "v": 1,
+      "t": "Stop recordings when below {0} Mb disk space.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_BelowMbDiskSpace_Tip": {
+      "v": 1,
+      "t": "Avoid filling your disk.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_BrowseRecordedFiles": {
+      "v": 1,
+      "t": "Browse recorded files",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenLatestFile": {
+      "v": 1,
+      "t": "Open latest file",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Triggering": {
+      "v": 1,
+      "t": "Triggering the capture",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaximumRecordingLengthInOrder": {
+      "v": 1,
+      "t": "Video capture is toggled by pressing <color=magenta>{0}</color>. You can remap this in the \"Key mapping\" tab. You can limit the maximum recording length in order to save disk space",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MaximumRecordingLengthSeconds": {
+      "v": 1,
+      "t": "Maximum recording length {0} seconds",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_MaximumRecordingLengthSeconds_Tip": {
+      "v": 1,
+      "t": "Change how long the recording will last. Useful for avoiding accidental recordings that could fill your disk space.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Record": {
+      "v": 1,
+      "t": "Record now",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StopNow": {
+      "v": 1,
+      "t": "Stop now",
+      "s": 0,
+      "d": ""
+    },
+    "Linux": {
+      "v": 1,
+      "t": "Unfortunately our built-in video capture software is not supported on Linux.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RecordWWise": {
+      "v": 1,
+      "t": "Record WWise audio",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

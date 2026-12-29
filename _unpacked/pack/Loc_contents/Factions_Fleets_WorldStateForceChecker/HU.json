@@ -1,0 +1,119 @@
+{
+  "Items": {
+    "Error_TooFarFromFleet": {
+      "v": 1,
+      "t": "{0} is too far from the fleet ({1}m). The maximum distance from the fleet is {2}m",
+      "s": 0,
+      "d": ""
+    },
+    "Error_TooFarFromFleet_Desc": {
+      "v": 1,
+      "t": "Pull the force closer to the fleet so that it is only {0}m away",
+      "s": 0,
+      "d": ""
+    },
+    "Error_ForceIsOfDifferentType": {
+      "v": 1,
+      "t": "Force {0} is of different type to the design specified for it.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_ForceWithNoLinkedDesign": {
+      "v": 1,
+      "t": "There is a force (ID:{0}) with no linked design at all. These is no fix for this at present.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DesignBelongsToDeletedFaction": {
+      "v": 1,
+      "t": "There is a force (ID:{0}) whos design belongs to a deleted faction. The solution is to delete the force or change the design.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_DesignLinkageNotValid": {
+      "v": 1,
+      "t": "There is a force (ID:{0}) whos design linkage is not valid. The solution is to pick a valid design linkage for that force.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_ForceWithNoName": {
+      "v": 1,
+      "t": "There is a force with no name. Generally forces have the name of the design they are using, or a custom name can be used.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_ForceWithNoName_Desc": {
+      "v": 1,
+      "t": "Give the force the name of the design it is using. This won't work if there is a preceeding error about the force not having a design assigned!",
+      "s": 0,
+      "d": ""
+    },
+    "Error_ForceIdIs-1": {
+      "v": 1,
+      "t": "There is a force whos Id is -1. Report this problem to the developer.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_ForceIdIs-1_Desc": {
+      "v": 1,
+      "t": "Take out a new Id for this force.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_ForceFleetIDIncorrectButParentFound": {
+      "v": 1,
+      "t": "There is a force whos FleetId was recorded incorrectly. The appropriate parent fleet has been found however.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_ForceFleetIDIncorrectButParentFound_Desc": {
+      "v": 1,
+      "t": "Assign this force ({0}) to the fleet called {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Error_ForceFleetIDIncorrectCouldntFindParent": {
+      "v": 1,
+      "t": "There is a force whos FleetId was recorded incorrectly. The appropriate parent fleet could not be found. Report this problem to the developer.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_IsBelowGroundLevel": {
+      "v": 1,
+      "t": "There is a force ({0}) in a fleet ({1}) who is below ground level.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_HasMandateButNotInPlayerFaction": {
+      "v": 1,
+      "t": "Force ({0}) has a mandate other than prescribed but is not in a player playable faction.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_HasMandateButNotInPlayerFaction_Desc": {
+      "v": 1,
+      "t": "Set the mandate to prescribed",
+      "s": 0,
+      "d": ""
+    },
+    "Error_ConstructableTypeUnknown2": {
+      "v": 1,
+      "t": "Force {0} has no vehicle type set, but its design has one.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_ConstructableTypeUnknown_Desc2": {
+      "v": 1,
+      "t": "Take the vehicle type from the design.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_ForceIsOfDifferentType_Desc2": {
+      "v": 1,
+      "t": "Take the vehicle type from the design.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

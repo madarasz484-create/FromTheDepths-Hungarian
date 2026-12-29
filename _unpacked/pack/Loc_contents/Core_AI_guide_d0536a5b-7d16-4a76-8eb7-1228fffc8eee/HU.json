@@ -1,0 +1,227 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Learn how to build AI",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "AI",
+      "s": 0,
+      "d": ""
+    },
+    "1817ef74-1d6e-496d-8c30-207ae9a4499c_description": {
+      "v": 1,
+      "t": "The AI in From the Depths allows for full automation of weapons and navigation on a design that can easily surpass the potential of a manually-controlled craft. The greatest conquerors construct fleets of AI-controlled designs and learning the ins and outs of the AI is essential to the mastery of From the Depths. In this guide we will go over the basics of the AI and all of its essential parts.",
+      "s": 0,
+      "d": ""
+    },
+    "7b942856-760b-451d-beb0-fb0b1a497d9e_extraNote": {
+      "v": 1,
+      "t": "You can configure the AI's behavior by pressing 'Q' on it to bring up its menu. There are several options available and there are parts you can add to expand the potential of the AI.",
+      "s": 0,
+      "d": ""
+    },
+    "7b942856-760b-451d-beb0-fb0b1a497d9e_description": {
+      "v": 1,
+      "t": "The AI mainframe is the core component of any AI system and is critical to have at least one. Should an AI-driven design lose all of its AI mainframes then it will cease to function. Make sure you protect this piece at all costs!",
+      "s": 0,
+      "d": ""
+    },
+    "f8e62815-de69-484f-83ea-e77e28b3e6f9_description": {
+      "v": 1,
+      "t": "Connectors simply connect the more important AI parts together and connect in a 6-way fashion. Connectors may not be required depending on how your AI parts are set up but they are inexpensive, making them better for short-range connection as opposed to wireless transmission (explained later.)",
+      "s": 0,
+      "d": ""
+    },
+    "dd399eb0-2991-4191-9893-38418025e50f_description": {
+      "v": 3,
+      "t": "The AI card slot supports the connection of behavioral cards to expand the potential of your AI. This includes extra navigational behavioral cards, target prioritization, and aim point selection. It takes cards on its left and right, and its other four faces connect to everything an AI connector does.",
+      "s": 0,
+      "d": ""
+    },
+    "1bfeda89-dfd7-4c71-926e-c5a0dc668855_description": {
+      "v": 1,
+      "t": "The target prioritization card allows you to configure values that will make your craft more likely to attack targets with higher priority values. For example, it can be configured to target small, fast planes over larger, slower ships. There are many options available to configure which can be accessed by pressing 'Q' on it.",
+      "s": 0,
+      "d": ""
+    },
+    "2a36b036-bf2f-4c3e-bbf1-a4588449cc11_description": {
+      "v": 1,
+      "t": "By default the AI will aim at a particular block on a design and keep firing at it until it is destroyed and then move onto another block. With the aim point selection card you can configure the design to change targeted blocks with a set timer and even tell it to specifically target blocks above water which is useful for lasers.",
+      "s": 0,
+      "d": ""
+    },
+    "4eda8bbb-3d6b-44ed-ba71-465a0327a8d8_description": {
+      "v": 1,
+      "t": "The additional routine card allows you to add extra navigational options to your AI. This is useful if you need to add special behaviors such as water start for a plane or to create changing behaviors that can be controlled via ACBs or Breadboard. You can add as many behavioral cards as needed.",
+      "s": 0,
+      "d": ""
+    },
+    "b4a9f99a-5312-440e-9d48-d431446f102f_description": {
+      "v": 1,
+      "t": "There are a few pre-configured plug and play behavioral cards available that allow easy setup of an AI's movement pattern. Beginners to the AI are recommended to take a look at these if you are having trouble configuring a more advanced behavior!",
+      "s": 0,
+      "d": ""
+    },
+    "a0323d7b-6759-42fc-85d7-64224064664f_description": {
+      "v": 1,
+      "t": "Now that we've gone over all the different AI cards, let's talk about how the AI can communicate to various other AI parts. The wireless transmitter allows you to set a channel that will communicate with wireless receivers that are on the same channel. It must be connected to the AI either directly or attached to a connector that is connected to the AI. This transmitter is useful to communicate with various scattered systems on your design that have wireless receivers.",
+      "s": 0,
+      "d": ""
+    },
+    "30404e02-a22f-4ca9-9d82-8f7204965fae_description": {
+      "v": 1,
+      "t": "The wireless receiver communicates with a wireless transmitter that is on the same channel. It can be placed anywhere on a craft that is connected with other AI parts as long as there is a wireless transmitter to communicate with.",
+      "s": 0,
+      "d": ""
+    },
+    "ee6bb997-5221-4074-a960-0fbca0be1ab0_description": {
+      "v": 1,
+      "t": "Local weapon controllers are essential to control the weapons on an AI-driven craft. They control all weapons that are within 2 straight blocks on any of the 6 axes. They must be connected to the AI either directly to the mainframe with connectors or with a wireless receiver. They can be configured by pressing 'Q' on them to adjust settings such as firing at targets only within a certain range, required size, and/or specific altitude.",
+      "s": 0,
+      "d": ""
+    },
+    "a7a4c636-facc-4a58-9634-47db78f31e5b_description": {
+      "v": 1,
+      "t": "This diagram shows all the possible locations for weapons that a local weapon controller can control, if it's connected to an AI.",
+      "s": 0,
+      "d": ""
+    },
+    "3833871b-6993-4a14-9dcf-46faebc78005_description": {
+      "v": 1,
+      "t": "If a local weapon controller is placed in an acceptable location around a turret block, it will control the turret and all of the weapons on it at the same time.",
+      "s": 0,
+      "d": ""
+    },
+    "d627ddad-b69a-460e-91cd-2e81019db172_description": {
+      "v": 1,
+      "t": "The failsafe is an attachment to the local weapon controller that allows you to set some parameters that the weapon will check before firing. If the parent craft or a friendly craft (if configured) is in the way of the firing path, the weapon will not fire until the path is clear.",
+      "s": 0,
+      "d": ""
+    },
+    "3bb5fc26-45dd-4ab7-a3f0-e7c316cbeecb_extraNote": {
+      "v": 1,
+      "t": "The AMCC will NOT control weapons that are not on a turret.",
+      "s": 0,
+      "d": ""
+    },
+    "3bb5fc26-45dd-4ab7-a3f0-e7c316cbeecb_description": {
+      "v": 1,
+      "t": "The AMCC is a special weapon controller that is designed to control turreted weapons to aim at missiles in a defensive fashion in order to destroy them and to protect the craft. It has a high variety of configurations and its effectiveness is based on the weapon it's controlling. It is designed to work with APS, lasers, and missile interceptors.",
+      "s": 0,
+      "d": ""
+    },
+    "dbb37582-fe88-4a66-8d97-b9c9c26f9087_extraNote": {
+      "v": 1,
+      "t": "Please see the detection guide for details on the various parts for detection!",
+      "s": 0,
+      "d": ""
+    },
+    "dbb37582-fe88-4a66-8d97-b9c9c26f9087_description": {
+      "v": 1,
+      "t": "The AI is also used to control detection such as radars, sonars, and missile warners. To do this they require general processing cards. Both detection and processing cards must connect to the AI through direct or wireless transmission.",
+      "s": 0,
+      "d": ""
+    },
+    "1817ef74-1d6e-496d-8c30-207ae9a4499c_name": {
+      "v": 1,
+      "t": "Overview",
+      "s": 0,
+      "d": ""
+    },
+    "7b942856-760b-451d-beb0-fb0b1a497d9e_name": {
+      "v": 1,
+      "t": "Mainframe",
+      "s": 0,
+      "d": ""
+    },
+    "f8e62815-de69-484f-83ea-e77e28b3e6f9_name": {
+      "v": 1,
+      "t": "Connectors",
+      "s": 0,
+      "d": ""
+    },
+    "dd399eb0-2991-4191-9893-38418025e50f_name": {
+      "v": 1,
+      "t": "AI Card Slot",
+      "s": 0,
+      "d": ""
+    },
+    "1bfeda89-dfd7-4c71-926e-c5a0dc668855_name": {
+      "v": 1,
+      "t": "Target Prioritization Card",
+      "s": 0,
+      "d": ""
+    },
+    "2a36b036-bf2f-4c3e-bbf1-a4588449cc11_name": {
+      "v": 1,
+      "t": "Aim Point Selection",
+      "s": 0,
+      "d": ""
+    },
+    "4eda8bbb-3d6b-44ed-ba71-465a0327a8d8_name": {
+      "v": 1,
+      "t": "Additional Routine Card",
+      "s": 0,
+      "d": ""
+    },
+    "b4a9f99a-5312-440e-9d48-d431446f102f_name": {
+      "v": 1,
+      "t": "Plug And Play Card",
+      "s": 0,
+      "d": ""
+    },
+    "a0323d7b-6759-42fc-85d7-64224064664f_name": {
+      "v": 1,
+      "t": "Wireless Transmitter",
+      "s": 0,
+      "d": ""
+    },
+    "30404e02-a22f-4ca9-9d82-8f7204965fae_name": {
+      "v": 1,
+      "t": "Wireless Receiver",
+      "s": 0,
+      "d": ""
+    },
+    "ee6bb997-5221-4074-a960-0fbca0be1ab0_name": {
+      "v": 1,
+      "t": "Local Weapon Controller",
+      "s": 0,
+      "d": ""
+    },
+    "a7a4c636-facc-4a58-9634-47db78f31e5b_name": {
+      "v": 1,
+      "t": "Local Weapon Controller (continued)",
+      "s": 0,
+      "d": ""
+    },
+    "3833871b-6993-4a14-9dcf-46faebc78005_name": {
+      "v": 1,
+      "t": "Local Weapon Controller (continued)",
+      "s": 0,
+      "d": ""
+    },
+    "d627ddad-b69a-460e-91cd-2e81019db172_name": {
+      "v": 1,
+      "t": "Hibabiztos",
+      "s": 0,
+      "d": ""
+    },
+    "3bb5fc26-45dd-4ab7-a3f0-e7c316cbeecb_name": {
+      "v": 1,
+      "t": "Anti Missile Cannon Controller",
+      "s": 0,
+      "d": ""
+    },
+    "dbb37582-fe88-4a66-8d97-b9c9c26f9087_name": {
+      "v": 1,
+      "t": "Detection",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

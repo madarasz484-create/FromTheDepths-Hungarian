@@ -1,0 +1,275 @@
+{
+  "Items": {
+    "Attribute_PermanentlyRemove": {
+      "v": 1,
+      "t": "Permanently remove",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PermanentlyRemove_tip": {
+      "v": 1,
+      "t": "Should we permanently remove the blocks we disconnect? Or just damage them so they can be repaired?",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Separator",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Allows separation from the vehicle of all blocks attached to the front face",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToTrigger": {
+      "v": 1,
+      "t": "Press <<Q>> to trigger the separation!",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReadFromAttachedVehicle": {
+      "v": 1,
+      "t": "Read from attached vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ReadFromAttachedVehicle_tip": {
+      "v": 1,
+      "t": "If enabled and a vehicle is attached to this separator, all settings in this separator will be overriden with the information of the attached vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleName": {
+      "v": 1,
+      "t": "Név",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VehicleName_tip": {
+      "v": 1,
+      "t": "The name given to the vehicle created by separating",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SupplyType": {
+      "v": 1,
+      "t": "Supply type",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SupplyType_tip": {
+      "v": 1,
+      "t": "The supply type of the created vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SupplyChainIndex": {
+      "v": 1,
+      "t": "Supply chain index",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SupplyChainIndex_tip": {
+      "v": 1,
+      "t": "The supply chain index of the created vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaterialProcurement": {
+      "v": 1,
+      "t": "Material procurement",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaterialProcurement_tip": {
+      "v": 1,
+      "t": "The material procurement of the created vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyProcurement": {
+      "v": 1,
+      "t": "Energy procurement",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnergyProcurement_tip": {
+      "v": 1,
+      "t": "The energy procurement of the created vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisablePropulsionOnAttaching": {
+      "v": 1,
+      "t": "Disable propulsion",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DisablePropulsionOnAttaching_tip": {
+      "v": 1,
+      "t": "If enabled and a vehicle is attached to this separator, then the power scale of all the propulsion components of the attached vehicle are set to 0 to disable them",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnablePropulsionOnSeparating": {
+      "v": 1,
+      "t": "Enable propulsion",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EnablePropulsionOnSeparating_tip": {
+      "v": 1,
+      "t": "If enabled and a vehicle is separated from this separator, then the power scale of all the propulsion components of the attached vehicle are set to their maximum setting to enable them",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OnlySeparateIfRepaired": {
+      "v": 1,
+      "t": "Wait on repairs",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_OnlySeparateIfRepaired_tip": {
+      "v": 3,
+      "t": "If enabled, nothing is separated while any block that would be cut is dead. If disabled, the cut stops at dead blocks and they stay behind.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeparatorMode": {
+      "v": 1,
+      "t": "Separation mode",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SeparatorMode_tip": {
+      "v": 1,
+      "t": "The mode for deciding which blocks to separate",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_TooManyBlocks": {
+      "v": 1,
+      "t": "Too many blocks",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_TooManyBlocks_Tip": {
+      "v": 1,
+      "t": "You are trying to separate too many blocks. Make sure the part you want to separate is not connected to the main vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ConnectedToMainVehicle": {
+      "v": 1,
+      "t": "Connected to main vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_ConnectedToMainVehicle_Tip": {
+      "v": 1,
+      "t": "Cannot separate because the part of the vehicle you want to separate is connected to the main vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SeparatingDeadBlock": {
+      "v": 1,
+      "t": "Separating dead block",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SeparatingDeadBlock_Tip": {
+      "v": 1,
+      "t": "There are still blocks that need to be repaired",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_NoVehicle": {
+      "v": 1,
+      "t": "No vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_NoVehicle_Tip": {
+      "v": 1,
+      "t": "There is no vehicle with an attachment point to attach to",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_OutOfRange": {
+      "v": 1,
+      "t": "Out of range",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_OutOfRange_Tip": {
+      "v": 1,
+      "t": "The vehicle too far away to attach",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Rotation": {
+      "v": 1,
+      "t": "Wrong rotation",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Rotation_Tip": {
+      "v": 1,
+      "t": "The vehicle's rotation does not match the rotation of this vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_NoSpace": {
+      "v": 1,
+      "t": "No space",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_NoSpace_Tip": {
+      "v": 1,
+      "t": "There is not enough free space to attach the vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SeparatingRoot": {
+      "v": 1,
+      "t": "Separating subconstruct root",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SeparatingRoot_Tip": {
+      "v": 1,
+      "t": "Cannot separate the root block of a construct from itself",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Separate": {
+      "v": 1,
+      "t": "Separate now (if possible)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Separate_tip": {
+      "v": 1,
+      "t": "A 0-tól eltérő bármely bevitel kiváltja ezt",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reattachment": {
+      "v": 1,
+      "t": "Reattach now (if possible)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Reattachment_tip": {
+      "v": 1,
+      "t": "A 0-tól eltérő bármely bevitel kiváltja ezt",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

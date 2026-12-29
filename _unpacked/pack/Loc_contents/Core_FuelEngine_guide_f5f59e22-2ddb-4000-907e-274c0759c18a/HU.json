@@ -1,0 +1,239 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Learn how to build engines that turn fuel into power.",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Fuel Engines",
+      "s": 0,
+      "d": ""
+    },
+    "a3b0010c-19c5-4a6a-b5ce-9a449a1c208c_name": {
+      "v": 1,
+      "t": "Overview",
+      "s": 0,
+      "d": ""
+    },
+    "a3b0010c-19c5-4a6a-b5ce-9a449a1c208c_description": {
+      "v": 1,
+      "t": "The fuel engine is the most standard of the engine types to power your vehicle. As the name implies, it uses fuel and converts it to power which is used for the craft's various functions. They can also charge batteries. Due to the versatility of the fuel engine it will be your go-to engine for most craft. This guide will go over how to construct a basic engine.",
+      "s": 0,
+      "d": ""
+    },
+    "90e41bd2-7d9b-4bda-8556-3906dbd23589_name": {
+      "v": 1,
+      "t": "Fuel Engine Generator",
+      "s": 0,
+      "d": ""
+    },
+    "90e41bd2-7d9b-4bda-8556-3906dbd23589_extraNote": {
+      "v": 1,
+      "t": "You can press 'Q' on the fuel engine generator block to adjust the maximum drive of the engine as well as its power used to charge batteries.",
+      "s": 0,
+      "d": ""
+    },
+    "90e41bd2-7d9b-4bda-8556-3906dbd23589_description": {
+      "v": 1,
+      "t": "The fuel engine generator is the main block for a fuel engine and is absolutely necessary. It is here that you connect the crank shaft and it also controls the additional perks of the fuel engine to alter its behavior. Keep in mind that beginners should not have to worry much about the additional settings as fuel engines will operate perfectly fine in nearly all cases with the default settings.",
+      "s": 0,
+      "d": ""
+    },
+    "5e9aa788-e4af-4dfb-8f0b-c676926e8b06_name": {
+      "v": 1,
+      "t": "Crank Shaft and Adapters",
+      "s": 0,
+      "d": ""
+    },
+    "5e9aa788-e4af-4dfb-8f0b-c676926e8b06_extraNote": {
+      "v": 1,
+      "t": "Crank shaft adapters connect to all sides of the crank shaft and serve to widen the placement of cylinders and radiators. They will not connect to other adapters. These are optional to use and our sample engine in this guide will not include them.",
+      "s": 0,
+      "d": ""
+    },
+    "5e9aa788-e4af-4dfb-8f0b-c676926e8b06_description": {
+      "v": 1,
+      "t": "The crank shaft is a vital asset of the engine. It is placed in a straight line in front of the fuel engine generator and allows the placement of cylinders and radiators.",
+      "s": 0,
+      "d": ""
+    },
+    "9010837d-e93a-40ce-a069-8192fc311a8d_name": {
+      "v": 1,
+      "t": "Cylinders",
+      "s": 0,
+      "d": ""
+    },
+    "9010837d-e93a-40ce-a069-8192fc311a8d_extraNote": {
+      "v": 1,
+      "t": "As cylinders produce power they will also generate heat. The hotter the cylinder is the less power it can produce. Once it reaches 95C it will overheat and lose all power output until it cools down. Use exhausts attached to cylinders or attach radiators to reduce the heat of cylinders. More details on these will be provided in later steps.",
+      "s": 0,
+      "d": ""
+    },
+    "9010837d-e93a-40ce-a069-8192fc311a8d_description": {
+      "v": 1,
+      "t": "Cylinders are the next vital asset to your engine. They connect to the crank shaft on all sides and will be where you connect carburettors, fuel injectors, exhausts, and radiators. Cylinders without fuel injectors or carburettors attached provide minimal power production.",
+      "s": 0,
+      "d": ""
+    },
+    "215ab21c-7be8-43d7-ae6a-321642b995f5_name": {
+      "v": 1,
+      "t": "Carburettors",
+      "s": 0,
+      "d": ""
+    },
+    "215ab21c-7be8-43d7-ae6a-321642b995f5_extraNote": {
+      "v": 1,
+      "t": "The carburettor version of the fuel engine will be used for most of this guide but the next section briefly talks about fuel injectors which provide more power but are less efficient.",
+      "s": 0,
+      "d": ""
+    },
+    "215ab21c-7be8-43d7-ae6a-321642b995f5_description": {
+      "v": 1,
+      "t": "The next option for your engine is your main power source that will connect to the cylinders. Carburettors are the more fuel-efficient choice for powering fuel engines. They allow the attachment of superchargers and turbochargers which will be detailed in later steps. Carburettors attach to cylinders and will support connecting to cylinders on all sides except for the top side with the round concave. A carburettor can connect to multiple cylinders at once and benefits them without any penalties.",
+      "s": 0,
+      "d": ""
+    },
+    "669c24af-6d13-47c6-9ca0-9a85c1b2edfa_name": {
+      "v": 1,
+      "t": "Fuel Injectors",
+      "s": 0,
+      "d": ""
+    },
+    "669c24af-6d13-47c6-9ca0-9a85c1b2edfa_extraNote": {
+      "v": 1,
+      "t": "Due to how fuel injectors connect to multiple cylinders, their layouts greatly differ from your standard carburettor engines.",
+      "s": 0,
+      "d": ""
+    },
+    "669c24af-6d13-47c6-9ca0-9a85c1b2edfa_description": {
+      "v": 1,
+      "t": "Fuel injectors are the more power-dense option for fuel engines. They can connect to up to two cylinders and provide triple the power output of a single carburettor. This can allow quite compact designs to have a strong power output. However they are not fuel-efficient and do not allow further efficiency gains through the use of turbochargers or superchargers. (Both explained later)",
+      "s": 0,
+      "d": ""
+    },
+    "aa844954-c9f0-4659-94f6-8d4790ae5a29_name": {
+      "v": 1,
+      "t": "Exhaust Pipes",
+      "s": 0,
+      "d": ""
+    },
+    "aa844954-c9f0-4659-94f6-8d4790ae5a29_description": {
+      "v": 1,
+      "t": "Pipes are vital in nearly every engine design out there. They attach to cylinders on all sides and will reduce the heat produced by cylinders, carrying gas that can be used by parts explained later in this guide. The more pipes you have on each cylinder, the more heat that will be mitigated, thus resulting in a higher constant power output. Pipes require at least one block of clearance in order to be effective.\n\nDepending on the number of carburettors/fuel injectors attached, cylinders may need more than one exhaust to be properly cooled. Plan your engine with this in mind!",
+      "s": 0,
+      "d": ""
+    },
+    "a1b89068-e2f6-4fb3-b09e-0a3b6a791f95_name": {
+      "v": 1,
+      "t": "Routing Exhaust",
+      "s": 0,
+      "d": ""
+    },
+    "a1b89068-e2f6-4fb3-b09e-0a3b6a791f95_description": {
+      "v": 1,
+      "t": "You can connect pipes from multiple cylinders, even from other fuel engines, and make one route for them. This greatly helps with managing where the exhaust is emitted. Connecting exhausts together will combine the gas that they carry. There are many different types of pipes that can be used to connect your exhausts in essentially all ways possible!",
+      "s": 0,
+      "d": ""
+    },
+    "82ec8401-03c3-4c6f-8579-bfcea1171f01_name": {
+      "v": 1,
+      "t": "Route the Exhaust Outside",
+      "s": 0,
+      "d": ""
+    },
+    "82ec8401-03c3-4c6f-8579-bfcea1171f01_description": {
+      "v": 1,
+      "t": "If exhausts are routed to where there is a clear line of sight out and away from the craft they will gain a large boost to their cooling potential for cylinders. To seamlessly route pipes outside through a vehicle's armour consider using hull pipes; they are more durable and even contribute to armour stacking for reinforcement.",
+      "s": 0,
+      "d": ""
+    },
+    "42529dc5-7c3c-4183-95ed-40d455e988ac_name": {
+      "v": 1,
+      "t": "Superchargers",
+      "s": 0,
+      "d": ""
+    },
+    "42529dc5-7c3c-4183-95ed-40d455e988ac_extraNote": {
+      "v": 1,
+      "t": "Remember that you can set a maximum drive on the engine by pressing 'Q' on the fuel engine generator and using the slider for the maximum drive. This will limit the engine's RPM which can let you get more out of superchargers.",
+      "s": 0,
+      "d": ""
+    },
+    "42529dc5-7c3c-4183-95ed-40d455e988ac_description": {
+      "v": 1,
+      "t": "We've covered all of the critical aspects of a fuel engine so let's cover ways to improve the fuel efficiency of the engine. Superchargers are designed for large engines intended to run at a low RPM. They connect to the top and sides of carburettors and a single supercharger can connect to multiple carburettors at once. The more superchargers connected to carburettors, the better the efficiency they will provide. This efficiency decreases as the engine runs harder.",
+      "s": 0,
+      "d": ""
+    },
+    "8ed3d7a9-001b-466d-9a48-f67c2dfc72fc_name": {
+      "v": 1,
+      "t": "Cylinder Turbochargers",
+      "s": 0,
+      "d": ""
+    },
+    "8ed3d7a9-001b-466d-9a48-f67c2dfc72fc_extraNote": {
+      "v": 1,
+      "t": "Make sure the protruding pipe on the top silver part looks like it's connected to the carburettor, otherwise the turbocharger will just act like an exhaust. Highlighting the block will show if it's connected to the cylinder and carburettor.",
+      "s": 0,
+      "d": ""
+    },
+    "8ed3d7a9-001b-466d-9a48-f67c2dfc72fc_description": {
+      "v": 1,
+      "t": "Cylinder turbochargers work in the opposite fashion of superchargers. They connect to both a cylinder and a carburettor and increase in efficiency as the engine runs at higher RPMs; the harder the engine works, the more effective turbochargers are. Turbochargers also act as exhausts which help to cool the cylinder they're connected to. You can connect exhaust piping to them just like you would directly connecting to the cylinder.",
+      "s": 0,
+      "d": ""
+    },
+    "704ec5c5-317d-4ebb-bd60-6dc6bf5a74b7_name": {
+      "v": 1,
+      "t": "Carburetted Turbochargers",
+      "s": 0,
+      "d": ""
+    },
+    "704ec5c5-317d-4ebb-bd60-6dc6bf5a74b7_extraNote": {
+      "v": 1,
+      "t": "Carburetted turbochargers have a limit on how much they benefit from exhaust gasses passed to them. As such your engine design may need to vary to get the most out of multiple turbochargers.",
+      "s": 0,
+      "d": ""
+    },
+    "704ec5c5-317d-4ebb-bd60-6dc6bf5a74b7_description": {
+      "v": 1,
+      "t": "Carburetted turbochargers are a variant of the turbocharger that relies on exhaust gasses being supplied to it. It is connected at the bottom by exhaust piping. The round silver part of the turbocharger is connected to a carburettor similar to the cylinder turbocharger and it has an exhaust outlet for you to further pipe the exhaust as you see fit. The more exhaust gasses that feed into it, the more efficiency it provides, especially at higher RPMs.",
+      "s": 0,
+      "d": ""
+    },
+    "2f1070ff-18fa-453d-b4f7-36ab6690be95_name": {
+      "v": 1,
+      "t": "Radiators",
+      "s": 0,
+      "d": ""
+    },
+    "2f1070ff-18fa-453d-b4f7-36ab6690be95_extraNote": {
+      "v": 1,
+      "t": "With enough radiators, it's possible to keep an engine cool without needing any pipes. Check out some of the engine prefabs to see this in action.",
+      "s": 0,
+      "d": ""
+    },
+    "2f1070ff-18fa-453d-b4f7-36ab6690be95_description": {
+      "v": 1,
+      "t": "The last fuel engine piece we'll talk about are radiators. They connect to cylinders, the crank shaft, or other radiators. They help to cool down the cylinders which can lead to increased power production. Their effectiveness depends on how many cylinders are on the engine; the more cylinders there are, the more radiators you'll need to increase their effective cooling.",
+      "s": 0,
+      "d": ""
+    },
+    "3b7e71c3-ed88-4fee-bffc-290a82d37951_name": {
+      "v": 1,
+      "t": "An Engine for Every Occasion",
+      "s": 0,
+      "d": ""
+    },
+    "3b7e71c3-ed88-4fee-bffc-290a82d37951_description": {
+      "v": 1,
+      "t": "There is no perfect engine design that will fit the needs for every craft you intend to make. Building a transport ship that needs to go a long way on a little fuel? Make a large engine running at low RPMs using superchargers to get the most out of your fuel. Need a power-dense engine to power that laser craft? Use some fuel injectors and plenty of exhausts or radiators to pack in the power! Want some effectiveness of both? Build a hybrid carburettor engine that uses a mixture of superchargers and turbochargers! Build the engine to your needs and experiement to find what works best!",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

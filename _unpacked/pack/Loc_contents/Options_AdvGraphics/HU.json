@@ -1,0 +1,521 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "Graphics",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Change graphical options",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoWaterReflections": {
+      "v": 1,
+      "t": "No water reflections",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoWaterReflections_Tip": {
+      "v": 1,
+      "t": "Disable water reflections to improve performance",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ScreenSpaceWaterReflections": {
+      "v": 1,
+      "t": "Screen space water reflections",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ScreenSpaceWaterReflections_Tip": {
+      "v": 1,
+      "t": "Use SSR for water reflections. These look consistent on ships but don't reflect the sky or land very well.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_PlanarWaterReflections": {
+      "v": 1,
+      "t": "Planar reflections on the  water",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_PlanarWaterReflections_Tip": {
+      "v": 1,
+      "t": "Use planar reflections for the water. These are quite graphically complex.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_GPUWaterOptions": {
+      "v": 1,
+      "t": "GPU water options",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderShoreFoam": {
+      "v": 1,
+      "t": "Render shore foam",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderShoreFoam_Tip": {
+      "v": 1,
+      "t": "Render shallow crashing water around the shore",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_VertexDensityFactor_Tip": {
+      "v": 1,
+      "t": "Reduce or increase the number of verts in the water. Lower values will yield higher performance. Keep this as low as possible.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ClarityFactor_Tip": {
+      "v": 1,
+      "t": "Changes the view distance through the water.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_BloomOptions": {
+      "v": 1,
+      "t": "Bloom options",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomIntensityFactor_Tip": {
+      "v": 1,
+      "t": "Reduce or increase the bloom intensity",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomThresholdFactor_Tip": {
+      "v": 1,
+      "t": "Reduce or increase the bloom threshold. Light below the threshold will not bloom.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoReflectionProbe": {
+      "v": 1,
+      "t": "No reflection probe",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_NoReflectionProbe_Tip": {
+      "v": 1,
+      "t": "Disable the reflection probe entirely- you will not see reflections of the environment in shiny blocks.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_InfreqProbeUpdates": {
+      "v": 2,
+      "t": "Infrequent reflection probe updates",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullReflectionProbe": {
+      "v": 1,
+      "t": "Full reflection probe",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Advanced": {
+      "v": 1,
+      "t": "Advanced options",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableAmbientOcc": {
+      "v": 1,
+      "t": "Enable ambient occlusion",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableAmbientOcc_Tip": {
+      "v": 1,
+      "t": "Enable ambient occlusion",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableBloom": {
+      "v": 1,
+      "t": "Enable bloom",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableBloom_Tip": {
+      "v": 1,
+      "t": "Enable bloom",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ExtraShadows": {
+      "v": 1,
+      "t": "Enable extra shadow creators",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ExtraShadows_Tip": {
+      "v": 1,
+      "t": "Allow vehicle lights to cast shadows?",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_CannotChangeOceanInMP": {
+      "v": 1,
+      "t": "You cannot change the ocean type in a multiplayer game. All clients use the same water type as the host.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableGPUOcean": {
+      "v": 1,
+      "t": "Enable GPU ocean",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableGPUOcean_Tip": {
+      "v": 1,
+      "t": "Disable to force the use of the pre 2.2.0 ocean. This puts more pressure on the CPU but less on the GPU. It's generally better for low end machines. It has no reflections and cannot produce large waves.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePBR": {
+      "v": 1,
+      "t": "Enable PBR shaders",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePBR_Tip": {
+      "v": 2,
+      "t": "Disabling this pushes the vehicle block shaders back into the dark ages. Don't do it unless your computer is a potato or you like to add 100K blocks to your vehicles.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePostProcessing": {
+      "v": 1,
+      "t": "Enable color post process",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnablePostProcessing_Tip": {
+      "v": 1,
+      "t": "Enable a color amplifcation post processing method",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HeadTorch": {
+      "v": 1,
+      "t": "Enable head torch",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HeadTorch_Tip": {
+      "v": 1,
+      "t": "Enable a camera mounted 'head torch'. This option is toggleable at any time using the default command of shift+L",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ReflectionIntensityFactor_Tip": {
+      "v": 2,
+      "t": "Reduce or increase the intensity of the reflections. ",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_AmbientIntensityFactor_Tip": {
+      "v": 2,
+      "t": "Reduce or increase the brightness of the ambient lighting. ",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SunIntensityFactor_Tip": {
+      "v": 2,
+      "t": "Reduce or increase the brightness of the sun lighting. ",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Resolutions": {
+      "v": 1,
+      "t": "Resolutions",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Resolution": {
+      "v": 1,
+      "t": "{0} x {1} @ {2} Hz",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Resolution_Tip": {
+      "v": 1,
+      "t": "Select a resolution of {0} x {1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_SwitchRes": {
+      "v": 1,
+      "t": "Switch from {0}x{1} to {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ToggleFullscreen": {
+      "v": 1,
+      "t": "Toggle <<Fullscreen>>",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ToggleFullscreen_Tip": {
+      "v": 1,
+      "t": "Enable full screen",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ToggleFullscreen_Desc": {
+      "v": 1,
+      "t": "Toggle full screen on and off",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fullscreen": {
+      "v": 1,
+      "t": "fullscreen",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Presets": {
+      "v": 1,
+      "t": "Presets",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_BoostPerformance": {
+      "v": 1,
+      "t": "Boost my performance",
+      "s": 0,
+      "d": ""
+    },
+    "Prset_BoostPerformance_Tip": {
+      "v": 1,
+      "t": "Massively simplify for old hardware or very complex builds / battles",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Simple": {
+      "v": 1,
+      "t": "Simple",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Simple_Tip": {
+      "v": 1,
+      "t": "Simplify graphics to allow for bigger builds / battles.",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Mid": {
+      "v": 1,
+      "t": "Mid",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Mid_Tip": {
+      "v": 2,
+      "t": "Add a bit of visual flair",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Max": {
+      "v": 1,
+      "t": "Maximum quality",
+      "s": 0,
+      "d": ""
+    },
+    "Preset_Max_Tip": {
+      "v": 1,
+      "t": "Use all graphical options- framerate will suffer.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Quality": {
+      "v": 1,
+      "t": "Quality options",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HalfRes": {
+      "v": 1,
+      "t": "Half texture resolution",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_HalfRes_Tip": {
+      "v": 1,
+      "t": "Simplest graphics option. Uses half texture resolution",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Simple": {
+      "v": 1,
+      "t": "Simple",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Simple_Tip": {
+      "v": 1,
+      "t": "Simple settings but full texture resolution",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Full": {
+      "v": 1,
+      "t": "Full",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Full_Tip": {
+      "v": 1,
+      "t": "Full settings.. but minus shadows",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullShadows": {
+      "v": 1,
+      "t": "Full with shadows",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullShadows_Tip": {
+      "v": 1,
+      "t": "Full settings.. and with shadows",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_VertexDensityFactor": {
+      "v": 1,
+      "t": "Vertex density factor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ClarityFactor": {
+      "v": 1,
+      "t": "Clarity factor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomIntensityFactor": {
+      "v": 1,
+      "t": "Bloom intensity factor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BloomThresholdFactor": {
+      "v": 1,
+      "t": "Bloom threshold factor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ReflectionIntensityFactor": {
+      "v": 1,
+      "t": "Reflection intensity factor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_AmbientLightIntensityFactor": {
+      "v": 1,
+      "t": "Ambient light intensity factor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SunIntensityFactor": {
+      "v": 1,
+      "t": "Sun intensity factor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EnableEdgeDetection": {
+      "v": 1,
+      "t": "Enable Edge Detection",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_EdgeDetection_Tip": {
+      "v": 1,
+      "t": "Enable Edge Detection post processing effect",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Lighting": {
+      "v": 1,
+      "t": "Lighting options",
+      "s": 0,
+      "d": ""
+    },
+    "ResetLighting": {
+      "v": 1,
+      "t": "Use recommended lighting intensities",
+      "s": 0,
+      "d": ""
+    },
+    "ReflectionsOffDefault": {
+      "v": 1,
+      "t": "We find {0} to be a good number when the reflection probe is turned off",
+      "s": 0,
+      "d": ""
+    },
+    "ReflectionsOnDefault": {
+      "v": 1,
+      "t": "We find {0} to be a good number when the reflection probe is turned on",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Displays": {
+      "v": 1,
+      "t": "Displays",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Display": {
+      "v": 1,
+      "t": "Display {0} ({1} x {2})",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_Display_Tip": {
+      "v": 1,
+      "t": "Switch to display {0} ({1} x {2})",
+      "s": 0,
+      "d": ""
+    },
+    "String_SwitchDisplay": {
+      "v": 1,
+      "t": "Switch to display {0} ({1} x {2})",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderWaterRefraction": {
+      "v": 1,
+      "t": "Water refraction",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_RenderWaterRefraction_Tip": {
+      "v": 1,
+      "t": "Show what lies under the surface through the water, such as the seabed in shallows. Switch it off if the sea looks too dark from above.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FullReflectionProbe_Tip3": {
+      "v": 1,
+      "t": "Shiny blocks reflect the sea and terrain. The reflection keeps updating all the time, which is more demanding.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_InfreqProbeUpdates_Tip2": {
+      "v": 1,
+      "t": "Shiny blocks reflect the sea and terrain. The reflection updates about once a second.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

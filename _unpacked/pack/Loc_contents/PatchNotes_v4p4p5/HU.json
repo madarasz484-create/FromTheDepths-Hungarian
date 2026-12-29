@@ -1,0 +1,263 @@
+{
+  "Items": {
+    "N43B14F1F": {
+      "v": 1,
+      "t": "Strategic map interface no longer flickers",
+      "s": 0,
+      "d": ""
+    },
+    "NA4DF1447": {
+      "v": 1,
+      "t": "Launcher",
+      "s": 0,
+      "d": ""
+    },
+    "N3B65A45F": {
+      "v": 1,
+      "t": "The Profile management tab now has the 'Restore cloud backup' button from the main menu's Settings.",
+      "s": 0,
+      "d": ""
+    },
+    "NDF300629": {
+      "v": 1,
+      "t": "Saving",
+      "s": 0,
+      "d": ""
+    },
+    "NA42FF75E": {
+      "v": 1,
+      "t": "Moving your files to another folder can now be cancelled while they are being copied. What was copied is removed again, and the game carries on with your files where they were.",
+      "s": 0,
+      "d": ""
+    },
+    "N1BAFD32B": {
+      "v": 1,
+      "t": "Campaign",
+      "s": 0,
+      "d": ""
+    },
+    "N77C5EA1B": {
+      "v": 1,
+      "t": "The faction AI builds a wider variety of warships. A headquarters saving for a ship no longer spends the material on the same few cheap ones, builds the ship it saved for once it can pay for it, a faction is slower to repeat a design at any of its headquarters, and even its most expensive ships are now built from time to time.",
+      "s": 0,
+      "d": ""
+    },
+    "N02619C26": {
+      "v": 1,
+      "t": "Steam Workshop",
+      "s": 0,
+      "d": ""
+    },
+    "N26621BF1": {
+      "v": 1,
+      "t": "Blueprints now upload the way planets and mods do, without going through your Steam Cloud, so a full or switched-off Steam Cloud no longer stops an upload. The upload screen no longer asks for a cloud filename. Blueprints uploaded before still download and update as before.",
+      "s": 0,
+      "d": ""
+    },
+    "N84F39876": {
+      "v": 1,
+      "t": "Páncél piercing",
+      "s": 0,
+      "d": ""
+    },
+    "N525BE360": {
+      "v": 1,
+      "t": "APS, CRAM and simple cannon shells that hit armour at an angle now keep that angle all the way through. At every game tick spent inside the armour (every few metres for a slow shell) the angle was taken afresh against whichever face of the next block the shell crossed, and it could ricochet there, so how much it got through depended on its speed and the game speed: a slow shell at 30 degrees got through a quarter less than it should, and at 50 degrees about a tenth more.",
+      "s": 0,
+      "d": ""
+    },
+    "NE6C45069": {
+      "v": 1,
+      "t": "APS, CRAM and simple cannon shells, pulsed lasers and particle cannons fired end on down a pole, or along a row of blocks that touch only each other, no longer lose much of the damage they shed. The blocks still ahead in the shot's path counted as room for it, though the shot destroys them first. Now they do not, and what has nowhere else to go stays with the shot.",
+      "s": 0,
+      "d": ""
+    },
+    "NDA05EAE5": {
+      "v": 1,
+      "t": "Fast forwarding no longer makes armour weaker. When an APS, CRAM or simple cannon shell went through more than 15 blocks of armour in one game tick, which is common at x10 and for fast shells even at normal speed, the 15th of them lost the structural armour boost of the block behind it.",
+      "s": 0,
+      "d": ""
+    },
+    "N2A3A8C5B": {
+      "v": 1,
+      "t": "Building",
+      "s": 0,
+      "d": ""
+    },
+    "NB8D4AFAE": {
+      "v": 1,
+      "t": "Thrusters with a yaw or pitch angle set now point the mirrored way in mirrored copies of prefabs and saved sub-objects.",
+      "s": 0,
+      "d": ""
+    },
+    "N582A4C50": {
+      "v": 1,
+      "t": "Fixed an error from the faction AI, repeated for a while after loading a campaign, when it had been saved just after a faction ordered a new vehicle. The AI then forgot its plans.",
+      "s": 0,
+      "d": ""
+    },
+    "N8FDA2454": {
+      "v": 1,
+      "t": "Decorations",
+      "s": 0,
+      "d": ""
+    },
+    "N8693874F": {
+      "v": 1,
+      "t": "Dragging a handle of the move, rotate or scale widget no longer draws a long black line through the decoration.",
+      "s": 0,
+      "d": ""
+    },
+    "N4FF3BD2D": {
+      "v": 1,
+      "t": "Mirrored decorations of blocks 2 or 4 blocks wide, such as the 2m jet engine, no longer sit a block to one side.",
+      "s": 0,
+      "d": ""
+    },
+    "NE219EB50": {
+      "v": 1,
+      "t": "Interface",
+      "s": 0,
+      "d": ""
+    },
+    "NF5B2127B": {
+      "v": 1,
+      "t": "Fixed a rare error from the messages at the top left of the screen when one arrived or faded at the wrong moment, such as when spawning a design in the designer to take its Workshop picture.",
+      "s": 0,
+      "d": ""
+    },
+    "NAD4E4171": {
+      "v": 1,
+      "t": "In build mode, the lines that show a vehicle's propulsion and lift forces now turn with the vehicle. When it was spinning fast they were drawn several degrees behind.",
+      "s": 0,
+      "d": ""
+    },
+    "N51943EE1": {
+      "v": 1,
+      "t": "Inverse transitions",
+      "s": 0,
+      "d": ""
+    },
+    "N373D2F72": {
+      "v": 1,
+      "t": "Their lower drag from the side is now on the side their slope leans towards. It was on their flat side.",
+      "s": 0,
+      "d": ""
+    },
+    "N020B9263": {
+      "v": 1,
+      "t": "Jet engines",
+      "s": 0,
+      "d": ""
+    },
+    "NC6FA7999": {
+      "v": 1,
+      "t": "The 1x3 jet engine, the 2x3 jet engine with 2 nozzles and the flush 1x3 and 2x3 jet engines now mirror properly. Their details were on the wrong side of the copy.",
+      "s": 0,
+      "d": ""
+    },
+    "NEF5ADED7": {
+      "v": 1,
+      "t": "Localisation",
+      "s": 0,
+      "d": ""
+    },
+    "NC4AC3885": {
+      "v": 1,
+      "t": "German and Polish have been re-read against what each block, screen and setting really does. Thousands of wrong meanings, misleading names and word-for-word sentences are corrected. German keeps its community translators' wording wherever it was right.",
+      "s": 0,
+      "d": ""
+    },
+    "N16210D5E": {
+      "v": 1,
+      "t": "Offset slopes",
+      "s": 0,
+      "d": ""
+    },
+    "N02457550": {
+      "v": 1,
+      "t": "Now have lower drag from the side their slope leans towards, as the slope transitions do. They had full drag from both sides.",
+      "s": 0,
+      "d": ""
+    },
+    "N1F2EDA6E": {
+      "v": 1,
+      "t": "If copying your files to a new folder is cut short, the game no longer treats the part that arrived as a finished copy. If the old folder has since been emptied, the main menu tells you that files may be missing.",
+      "s": 0,
+      "d": ""
+    },
+    "N4D79C6DD": {
+      "v": 1,
+      "t": "If the game cannot read the file that says where your player folder is, it now tells you, instead of offering to copy an old folder out of Documents.",
+      "s": 0,
+      "d": ""
+    },
+    "NCDD31BBF": {
+      "v": 1,
+      "t": "A blueprint deleted from 'Edit existing' now leaves the list straight away. If Steam does not delete it, a message says why.",
+      "s": 0,
+      "d": ""
+    },
+    "N50E25F58": {
+      "v": 1,
+      "t": "A blueprint upload that Steam turns down straight away no longer stays on 'In progress!' for ever.",
+      "s": 0,
+      "d": ""
+    },
+    "NFAD31AB2": {
+      "v": 1,
+      "t": "A change to a published blueprint that Steam refuses is no longer treated as done, and a failed change now shows a message. It used to fail silently.",
+      "s": 0,
+      "d": ""
+    },
+    "NB3692647": {
+      "v": 1,
+      "t": "If you have not accepted the Steam Workshop agreement, uploading a blueprint now opens it and tells you nobody else can see the blueprint until you do.",
+      "s": 0,
+      "d": ""
+    },
+    "ND0CF0802": {
+      "v": 1,
+      "t": "When uploading a blueprint, or changing one you have published, fails, the message now says why: Steam's answer, or your Steam Cloud space and whether Steam Cloud is switched off.",
+      "s": 0,
+      "d": ""
+    },
+    "N9758B969": {
+      "v": 1,
+      "t": "Strategic map",
+      "s": 0,
+      "d": ""
+    },
+    "N8F6E9B93": {
+      "v": 1,
+      "t": "Moving the cursor near your vehicles no longer makes the whole interface vanish for a moment while the material readout flashes at the top of the screen.",
+      "s": 0,
+      "d": ""
+    },
+    "N58F9B6E0": {
+      "v": 1,
+      "t": "Walkers",
+      "s": 0,
+      "d": ""
+    },
+    "N80C6688C": {
+      "v": 1,
+      "t": "A leg whose knee is built out to the side of its ball joint hip now walks with its foot exactly where it is sent, and the Walk cycle tab no longer marks every step of it as missed. Set up again, such a leg's foot is no longer spread twice as far out as it was built.",
+      "s": 0,
+      "d": ""
+    },
+    "N272F7820": {
+      "v": 1,
+      "t": "Graphics",
+      "s": 0,
+      "d": ""
+    },
+    "N991EABC6": {
+      "v": 1,
+      "t": "NVIDIA Ansel photo mode is no longer supported. NVIDIA now treats Ansel as legacy.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

@@ -1,0 +1,149 @@
+{
+  "Items": {
+    "Header_RateController": {
+      "v": 1,
+      "t": "Spin rate controller",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SwivelController": {
+      "v": 1,
+      "t": "Swivel angle controller",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SwivelController_Tip": {
+      "v": 1,
+      "t": "The angle the joint turns to about its own axis, exactly as a spin block does. Only used in the two 'rotate to angle' modes.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_TiltController": {
+      "v": 1,
+      "t": "Tilt angle controller",
+      "s": 0,
+      "d": ""
+    },
+    "Header_TiltController_Tip": {
+      "v": 1,
+      "t": "The angle the joint leans away from its own axis. This axis works in every mode, so a continuously spinning joint can still be held over at an angle.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRate": {
+      "v": 1,
+      "t": "Resting <<rate>> {0}rad/sec, current <<rate>> {1}rad/sec",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRate_Tip": {
+      "v": 1,
+      "t": "Set the rate of rotation in radians per second. The resting rate is changed by moving this slider and by 'non instantaneous' inputs. The current rate can be overridden by 'instantaneous' inputs.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingSwivel": {
+      "v": 1,
+      "t": "Resting <<swivel>> {0}°, current <<swivel>> {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingSwivel_Tip": {
+      "v": 1,
+      "t": "Set the swivel angle in degrees. The demand is clamped to the swivel range set on the first tab.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingTilt": {
+      "v": 1,
+      "t": "Resting <<tilt>> {0}°, current <<tilt>> {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingTilt_Tip": {
+      "v": 1,
+      "t": "Set the tilt angle in degrees. Positive tilt leans towards the joint's own forwards. The demand is clamped to the tilt range set on the first tab.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_AdvControllerOptions": {
+      "v": 1,
+      "t": "Adv Controller Options",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_SpinRateControl": {
+      "v": 1,
+      "t": "Spin rate control",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_SwivelControl": {
+      "v": 1,
+      "t": "Swivel control",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_TiltControl": {
+      "v": 1,
+      "t": "Tilt control",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle": {
+      "v": 1,
+      "t": "Ball joint UI",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RollController": {
+      "v": 1,
+      "t": "Roll angle controller",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RollController_Tip": {
+      "v": 1,
+      "t": "The angle the joint rolls to after it has swivelled and tilted. Works in every mode. Leg setups never move it.",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRoll": {
+      "v": 1,
+      "t": "Resting <<roll>> {0}°, current <<roll>> {1}°",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RestingRoll_Tip": {
+      "v": 1,
+      "t": "Set the roll angle in degrees. The demand is clamped to the roll range set on the first tab.",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_RollControl": {
+      "v": 1,
+      "t": "Roll control",
+      "s": 0,
+      "d": ""
+    },
+    "Header_RateController_Tip2": {
+      "v": 1,
+      "t": "The rate the joint swivels about its own axis in the continuous modes. With 'rotate at a speed determined by the rate controller' on, it is also how fast the joint swivels, tilts and rolls to its angles in the rotate to angle modes.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AxisIsTheWalkCycles": {
+      "v": 1,
+      "t": "<!The walk cycle turns this axis, so this angle is not used.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SwivelIsTheHips": {
+      "v": 1,
+      "t": "<!The walk cycle turns this axis, so this angle is not used.!> To stand the feet further apart, use 'Wide stance' on this joint's Gait tab, or 'Feet apart' on the gait driver's Walk cycle tab.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

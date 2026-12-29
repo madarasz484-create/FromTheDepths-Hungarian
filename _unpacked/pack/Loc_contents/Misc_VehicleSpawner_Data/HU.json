@@ -1,0 +1,113 @@
+{
+  "Items": {
+    "Attribute_MinimumHoldTime": {
+      "v": 1,
+      "t": "Minimum hold time {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumHoldTime_tip": {
+      "v": 1,
+      "t": "Hold before this time is up",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Hold": {
+      "v": 1,
+      "t": "Hold until at least {0}% complete",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Hold_tip": {
+      "v": 1,
+      "t": "Hold if the spawned vehicle has less health than this",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseBuilt": {
+      "v": 1,
+      "t": "Use <i>built in</i> blueprint",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseBuilt_tip": {
+      "v": 1,
+      "t": "Select this toggle if you want to spawn a built in blueprint rather than one of your own.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxLifetimeSpawns": {
+      "v": 1,
+      "t": "Max lifetime spawns",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxLifetimeSpawns_tip": {
+      "v": 2,
+      "t": "This is useful to stop a built in enemy ship replicating forever (max value means infinity)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Spawns": {
+      "v": 1,
+      "t": "Spawns to preserve",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Spawns_tip": {
+      "v": 2,
+      "t": "Set a limit on the number of constructables that this spawner will keep in existence and in play (max value means infinity)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AcbSpawningBlueprint": {
+      "v": 1,
+      "t": "ACB spawning blueprint name",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AcbSpawningBlueprint_tip": {
+      "v": 1,
+      "t": "Use '/' to represent a folder, i.e. \"MyPlanes/MyPlane\"",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DefaultSpawnTrigger": {
+      "v": 1,
+      "t": "Default spawn trigger",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DefaultSpawnTrigger_tip": {
+      "v": 2,
+      "t": "Set this to anything other than 0 and it'll cause a vehicle to be spawned.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreAcbCooldown": {
+      "v": 1,
+      "t": "Block spawns while holding",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IgnoreAcbCooldown_tip": {
+      "v": 1,
+      "t": "When ON, reject ACB spawn requests while this spawner is actively holding a vehicle. The held vehicle stays held until completion or destruction without being replaced. Normal 30s spawn cooldown still applies after the hold ends.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpawnPointDistanceToBack": {
+      "v": 1,
+      "t": "Spawn point distance {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpawnPointDistanceToBack_tip": {
+      "v": 1,
+      "t": "The gap between this spawner and the back of the vehicle. An origin block on the blueprint goes to the spawn point instead.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

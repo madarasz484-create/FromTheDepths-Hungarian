@@ -1,0 +1,455 @@
+{
+  "Items": {
+    "Button_AutoConfigure": {
+      "v": 1,
+      "t": "Set this whole leg up from how it is built",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigure_Tip": {
+      "v": 1,
+      "t": "Measure this leg and set up its hip, knee, ankle and foot. Press once, on any joint of the leg. Picks a stride and step height the joints can manage, names the leg, and widens a joint's range if it cannot hold the built pose. Details in the log.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Opposite": {
+      "v": 1,
+      "t": "Make this the opposite leg",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Opposite_Tip": {
+      "v": 1,
+      "t": "Shift this joint half a cycle and reverse its sweep, turning a copied leg into the opposite one. Copy a finished leg across, then press this on the copies.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Report": {
+      "v": 1,
+      "t": "Write a gait report to the log",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Report_Tip": {
+      "v": 2,
+      "t": "Log everything about this walker's gait: the driver, how each joint is mounted, what each axis demands, and which feet are planted. Send this when a walker will not walk.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ShapeToAll": {
+      "v": 1,
+      "t": "Apply this shape to every other joint",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ShapeToAll_Tip": {
+      "v": 1,
+      "t": "Copy this joint's driver, channel, sweep, centre, curve and stance to every other joint on the vehicle. Phases are left alone.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Sine": {
+      "v": 1,
+      "t": "Sine",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Sine_Tip": {
+      "v": 1,
+      "t": "Smooth back and forth. For a body sway, a counterweight, or a joint that never plants a foot.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_StanceSwing": {
+      "v": 1,
+      "t": "Stance and swing",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_StanceSwing_Tip": {
+      "v": 1,
+      "t": "For a joint whose foot touches the ground. Sweeps steadily while planted, then returns quickly through the air.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_SwingLift": {
+      "v": 1,
+      "t": "Swing lift (knees)",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_SwingLift_Tip": {
+      "v": 1,
+      "t": "For a knee. Holds the pose while planted, then bends once to lift the foot as it swings. Give it the same phase and stance as its hip.",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Triangle": {
+      "v": 1,
+      "t": "Triangle",
+      "s": 0,
+      "d": ""
+    },
+    "Curve_Triangle_Tip": {
+      "v": 1,
+      "t": "Constant rate out and constant rate back, turning sharply at each end.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Ankle": {
+      "v": 1,
+      "t": "Put a ball joint at the bottom of the leg, facing down, with the foot below it, and set it to 'keeping the foot level'. It cancels the tilt from the joints above so the foot lies flat. This uses both axes, so setting one sets the other.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Arrived": {
+      "v": 1,
+      "t": "not reaching (the foot is already low enough)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FootNow": {
+      "v": 1,
+      "t": "Foot is {0}m up, this leg is {1}, and it is {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_GroundSeek": {
+      "v": 2,
+      "t": "Lets this leg reach down when its foot is off the ground, so it can drop into a hollow. Put the same leg name on the clampy foot below. It only reaches down, and only while planted. Use a joint that lengthens the leg, usually the knee, not the hip.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Pick what drives each axis: its own controller, the walk cycle, where the foot has to be, or keeping the foot level. Only that choice's settings are shown. Levelling correction is added on top of all but keeping the foot level.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_KneeFit": {
+      "v": 1,
+      "t": "Turn on 'mounted backwards' only if this joint turns the opposite way to what the leg needs. Use the centre to dial out any angle it sits at when the leg is straight.\n\nTo choose a human or bird knee, use 'knee bends forwards' on the hip. Reversing the knee instead folds the leg double.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Levelling": {
+      "v": 2,
+      "t": "These make this axis correct for the walker tipping. Front and back legs need opposite fore-and-aft signs, and left and right legs opposite side-to-side signs. If a setting makes it worse, flip its sign.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoFoot": {
+      "v": 1,
+      "t": "No clampy foot is named '{0}', so there is nothing to reach for",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoLeg": {
+      "v": 1,
+      "t": "No leg name, so this axis is not reaching for anything",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoReach": {
+      "v": 1,
+      "t": "<!Leg at full stretch, with no room to stride. Lower the stand height below {0}m.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Now": {
+      "v": 1,
+      "t": "This axis is at {0} of its cycle",
+      "s": 0,
+      "d": ""
+    },
+    "Display_PlaceFoot": {
+      "v": 1,
+      "t": "This axis is solved from where the foot has to be: set the stride and step height and the angles follow. Set the leg's top joint to hip and the one below to knee, with the same leg name on both.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Planted": {
+      "v": 1,
+      "t": "planted",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Reach": {
+      "v": 1,
+      "t": "This leg can manage a stride of up to {0}m at this height",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Reaching": {
+      "v": 1,
+      "t": "reaching {0}m further down",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Swinging": {
+      "v": 1,
+      "t": "swinging",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TooLong": {
+      "v": 1,
+      "t": "<!{0}m stride asked, but this leg can only manage {1}m at this height. The foot will fall short.!>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Trim": {
+      "v": 1,
+      "t": "Correcting by {0}° right now",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Ankle": {
+      "v": 1,
+      "t": "Keeping the foot level",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Ankle_Tip": {
+      "v": 1,
+      "t": "Cancels the tilt the joints above put into the leg, keeping the foot flat. Uses both axes. No levelling correction is added.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Controller": {
+      "v": 1,
+      "t": "Its own controller",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Controller_Tip": {
+      "v": 2,
+      "t": "Holds the angle its controller asks for, like a normal spin block. Levelling correction is still added on top.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Cycle": {
+      "v": 1,
+      "t": "The walk cycle",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_Cycle_Tip": {
+      "v": 1,
+      "t": "Follows a named cycle with a phase, sweep, centre and curve, tuned by hand. For legs, 'where the foot has to be' is usually better and is what the setup button uses. Use this for tails, body sways and joints that never plant.",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_PlaceFoot": {
+      "v": 1,
+      "t": "Where the foot has to be",
+      "s": 0,
+      "d": ""
+    },
+    "Driver_PlaceFoot_Tip": {
+      "v": 1,
+      "t": "Solved from the foot's path: set the stride and step height and the hip and knee angles follow, with no tuning joints against each other.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ankle": {
+      "v": 1,
+      "t": "Ankle",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ankle_Tip": {
+      "v": 1,
+      "t": "Make this the joint that holds the foot flat while the rest of the leg sweeps",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Swivel": {
+      "v": 1,
+      "t": "Swivel axis",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Swivel_Tip": {
+      "v": 1,
+      "t": "The axis a plain spin block turns on",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Tilt": {
+      "v": 1,
+      "t": "Tilt axis",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Tilt_Tip": {
+      "v": 1,
+      "t": "The ball joint's second axis, which leans it off its own axis",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Gravity": {
+      "v": 1,
+      "t": "Gravity",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Gravity_Tip": {
+      "v": 1,
+      "t": "Hold the foot level with the horizon. Cheaper; fine for flat ground.",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Ground": {
+      "v": 1,
+      "t": "The ground underneath",
+      "s": 0,
+      "d": ""
+    },
+    "Level_Ground_Tip": {
+      "v": 1,
+      "t": "Lie the foot flat on the slope, so the pad keeps full contact on a hillside.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Hip": {
+      "v": 1,
+      "t": "Hip, the top joint",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Hip_Tip": {
+      "v": 1,
+      "t": "The leg's top joint. Holds the leg's measurements and works out the whole pose.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Knee": {
+      "v": 1,
+      "t": "Knee, the joint below",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_Knee_Tip": {
+      "v": 1,
+      "t": "The joint below the hip. Follows the hip, and needs only the same leg name.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Let a walk cycle drive this joint instead of a breadboard",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Gait",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Roll": {
+      "v": 1,
+      "t": "Roll axis",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Roll_Tip": {
+      "v": 1,
+      "t": "The ball joint's third axis. Placing a foot and keeping it level never move it, so it can only follow its controller or the walk cycle.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FootStands": {
+      "v": 1,
+      "t": "Where the foot stands off the hip. Setting the leg up measures this from how it is built.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToHips": {
+      "v": 1,
+      "t": "Copy to the other hips ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToHips_Tip": {
+      "v": 1,
+      "t": "Copy this hip's settings to every other hip on the vehicle. Each keeps its leg name, phase and measurements, and its levelling keeps its direction.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToKnees": {
+      "v": 1,
+      "t": "Copy to the other knees ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToKnees_Tip": {
+      "v": 1,
+      "t": "Copy this knee's settings to every other knee on the vehicle. Each keeps its leg name, phase and measurements, and its levelling keeps its direction.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToLegJoints": {
+      "v": 1,
+      "t": "Copy to the other hips or knees",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToLegJoints_Tip": {
+      "v": 1,
+      "t": "Set this joint up as a hip or knee to copy its settings to the others.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigureKeeping": {
+      "v": 1,
+      "t": "Set this leg up, keeping my settings",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AutoConfigureKeeping_Tip": {
+      "v": 1,
+      "t": "The same, but angle limits you have changed are left alone, and a leg already set up keeps its stand height, step height, knee direction, spread and foot offset. The stride is shortened to fit inside the limits. Details in the log.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HipMountingEitherJoint": {
+      "v": 2,
+      "t": "A hip is a ball joint, or a spin block with its axis pointing out of the side of the vehicle. On a ball joint, setting one axis to place the foot sets both.\n\nThe stalk can point down for a leg under the walker, or sideways for one beside it. A hip facing out of the side swings its thigh out sideways, like a crab's leg. While this tab is open the step direction is drawn on the walker, in red if the joint is rolled too far.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToSecondKnees": {
+      "v": 1,
+      "t": "Copy to the other second knees ({0})",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CopyToSecondKnees_Tip": {
+      "v": 1,
+      "t": "Copy this second knee's settings to every other second knee on the vehicle. Each keeps its leg name and which way it turns.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SecondKnee": {
+      "v": 1,
+      "t": "This joint turns as the knee above it bends. Choose how far with 'Follows the knee'. Setting the leg up from its hip sets the rest.",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_SecondKnee": {
+      "v": 1,
+      "t": "Second knee, below the knee",
+      "s": 0,
+      "d": ""
+    },
+    "Segment_SecondKnee_Tip": {
+      "v": 1,
+      "t": "A joint below the knee. Turns as the knee bends, and needs the same leg name.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

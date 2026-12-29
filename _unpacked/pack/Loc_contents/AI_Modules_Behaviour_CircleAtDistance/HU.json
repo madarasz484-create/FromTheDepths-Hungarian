@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "Attribute_Circle": {
+      "v": 1,
+      "t": "Kör",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Circle_desc": {
+      "v": 1,
+      "t": "Kerülje körbe az ellenséget adott távolságban",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll": {
+      "v": 2,
+      "t": "Maximális görgetés a célig: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxRoll_tip": {
+      "v": 1,
+      "t": "Minimális/maximális szög, amelyben a vízi jármű elgurul, hogy az oldalát a cél felé mutassa.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll": {
+      "v": 2,
+      "t": "Görgetés a cél felé azimután belül: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Roll_tip": {
+      "v": 1,
+      "t": "Csak akkor guruljon, hogy illeszkedjen a célhoz, ha a lengési szög ezen a szögen belül van a merőlegestől. Ebben a tartományban le van tiltva a kanyarba gördülés, ha a célhoz való görgetés > 0°.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle": {
+      "v": 2,
+      "t": "Minimális megközelítési szög: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumApproachAngle_tip": {
+      "v": 2,
+      "t": "Ha közeledik az ellenséghez, mindig tartsa őket legalább ebben a szögben az orrától. Segít elkerülni a bejövő lövedékeket. Minden 90° feletti érték 90°-nak számít.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Felfelé történő kitérési magasság eltolás: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UpwardsEvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "Ha nem 0, a jármű teljes teljesítménnyel felfelé megy, amíg el nem éri a harci magasságot + ezt az értéket, majd lefelé kapcsol.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset": {
+      "v": 2,
+      "t": "Lefelé történő elkerülési magasság eltolás: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_EvasionAltitudeOffset_tip": {
+      "v": 1,
+      "t": "Ha nem 0, akkor a jármű teljes teljesítménnyel lefelé halad, amíg el nem éri a harci magasságot + ezt az értéket, majd átvált felfelé irányuló mozgásra.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion": {
+      "v": 2,
+      "t": "Az azimuton belüli kitérés: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Evasion_tip": {
+      "v": 1,
+      "t": "Csak akkor használjunk kijátszást, ha ezen a szögen belül vagyunk a célhoz képest 90°-os szögben",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PreferredSide": {
+      "v": 1,
+      "t": "Előnyben részesített oldal",
+      "s": 0,
+      "d": ""
+    },
+    "String_CircleAtDistance": {
+      "v": 1,
+      "t": "Kör a távolságból",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_IsNeeded": {
+      "v": 2,
+      "t": "<<Altitude control>> szükséges az elkerülő rendszer használatához",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle": {
+      "v": 1,
+      "t": "Maximális visszavonulási szög: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaximumRetreatAngle_tip": {
+      "v": 2,
+      "t": "Amikor kinyitja a tartományt, soha ne forduljon ennél távolabb a céltól. A 90° egyáltalán nem nyitja meg a tartományt, és a 180° azonnal fut. A 0 a minimális megközelítési szöget használja. Minden más 90° alatti érték 90°-nak számít.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift": {
+      "v": 1,
+      "t": "Váltson oldalt, ha a hajótest tömegközéppontja {0}m felett van",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HullComShift_tip": {
+      "v": 1,
+      "t": "Az az oldal, amelyik blokkokat veszít, könnyebbé válik, így a tömegközéppont eltávolodik tőle. Ezen a távolságon túl a jármű a másik oldalával fordul az ellenség felé, hogy szétterjessze a sebzést. 0 ki van kapcsolva. Nem használható, ha csak az egyik oldal megengedett. Az alobjektumok nem számítanak bele.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

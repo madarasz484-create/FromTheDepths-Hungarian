@@ -1,0 +1,53 @@
+{
+  "Items": {
+    "Attribute_BearingAveragingTime": {
+      "v": 1,
+      "t": "Bearing averaging time {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingAveragingTime_tip": {
+      "v": 2,
+      "t": "The length of time that bearing estimates are averaged over. e.g. if you set this to five then all bearing measurements made in the last five seconds will be used to calculate the current filtered bearing. Low numbers lead to lower latency but higher inaccuracy. High values lead to more accurate measurements against slow targets but larger latencies against faster targets. Old bearing measurements are correct with your current position and enemy speed before being used so you can set this value quite high. 1s should work for most situations.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RangeAveragingTime": {
+      "v": 1,
+      "t": "Range averaging time {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RangeAveragingTime_tip": {
+      "v": 2,
+      "t": "The length of time that range estimates are averaged over. e.g. if you set this to five then all range measurements made in the last five seconds will be used to calculate the current filtered range. Low numbers lead to lower latency but higher inaccuracy. High values lead to more accurate measurements against slow targets but larger latencies against faster targets. Old bearing measurements are correct with your current position and enemy speed before being used so you can set this value quite high. 1s should work for most situations.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedAveragingTime": {
+      "v": 1,
+      "t": "Speed averaging time {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SpeedAveragingTime_tip": {
+      "v": 2,
+      "t": "The speed is calculated by measuring the change in enemy filtered position over the last 'Speed calculation time' seconds. Higher numbers can ignore fast oscillations in target motion but will not recover well after an enemy turns. 2s should work for most situations.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumDetectionPoints": {
+      "v": 1,
+      "t": "Minimum detection points {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinimumDetectionPoints_tip": {
+      "v": 1,
+      "t": "The minimum number of detection points to use, overriding bearing/range averaging times--this allows using lower averaging times without losing a target or falling back to autodetect when detection rates are low. E.g. if you receive 5 detections per second, set averaging times to 1s, and set this to 10, 2s of detections will be averaged.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

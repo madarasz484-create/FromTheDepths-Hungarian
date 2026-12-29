@@ -1,0 +1,191 @@
+{
+  "Items": {
+    "Attribute_IdleThrust": {
+      "v": 2,
+      "t": "Alapjárati tolóerő: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleThrust_tip": {
+      "v": 1,
+      "t": "Akkora tolóerőt használ, amikor nincs harcban, és nem halad egy útpont felé.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance": {
+      "v": 2,
+      "t": "Üresjárati körözési távolság: {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleCirclingDistance_tip": {
+      "v": 1,
+      "t": "Alapjárati körökben ezen a távolságon az utolsó fordulópont körül.",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Pitch": {
+      "v": 1,
+      "t": "0 hangmagasság megtartása",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchDemandOf": {
+      "v": 2,
+      "t": "{0} hangmagasság-igény",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AdjustYaw": {
+      "v": 1,
+      "t": "Döntés az elhajlás beállításához",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Pitching": {
+      "v": 1,
+      "t": "Felállás ponthoz az útponton",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ReachWaypointAltitude": {
+      "v": 1,
+      "t": "Döntés az útpont magasságának eléréséhez",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingUp": {
+      "v": 1,
+      "t": "{0}. Felhúzás ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_PitchingDown": {
+      "v": 1,
+      "t": "{0}. Lehajlás ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Maintaining0Roll": {
+      "v": 1,
+      "t": "0 tekercs fenntartása",
+      "s": 0,
+      "d": ""
+    },
+    "Message_AchievingRollDemandOf": {
+      "v": 2,
+      "t": "A {0} tekercsigény elérése",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Banking": {
+      "v": 2,
+      "t": "Banki fizetés a {0} számra",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingRight": {
+      "v": 1,
+      "t": "{0}. Jobbra gurul ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_RollingLeft": {
+      "v": 1,
+      "t": "{0}. Balra gurulás ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_ControlPitch": {
+      "v": 1,
+      "t": "Hajlítás a hangmagasság szabályozására",
+      "s": 0,
+      "d": ""
+    },
+    "Message_Yawing": {
+      "v": 1,
+      "t": "Ugrás az útponthoz",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingRight": {
+      "v": 1,
+      "t": "{0}. Hajtás jobbra ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "Message_YawingLeft": {
+      "v": 1,
+      "t": "{0}. Hajlítás balra ({1})",
+      "s": 0,
+      "d": ""
+    },
+    "String_SetPointIs": {
+      "v": 1,
+      "t": "Az alapérték a célmagasság, a vezérlőváltozó az aktuális hangmagasság. Egy dőlésszögű fordulat során a vezérlőérték az elfordulási szög hiba, az alapjel pedig 0.",
+      "s": 0,
+      "d": ""
+    },
+    "String_BringVehiclePitchControlVariable": {
+      "v": 1,
+      "t": "Egy kanyarban ez a modul a jármű dőlésszögét (vezérlő változó) a kívánt alapértékre állítja. Ellenkező esetben az elfordulási hiba 0-ra állítására szolgál.",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurRoll": {
+      "v": 1,
+      "t": "Az alapérték egy céldobás. vezérlő változó a mi dobásunk. Vezérli a görgőtengelyes berendezéseket",
+      "s": 0,
+      "d": ""
+    },
+    "String_ControlVariableIsOurAltitude": {
+      "v": 1,
+      "t": "Az alapérték a célmagasságunk, a vezérlőváltozó pedig a magasságunk. A kimenet vezérli a lebegő tengelyű berendezéseket. A kimenet a dőlésszög modul beállítási pontjának meghatározására is szolgál egy dőlés közben. „A célmagasság eléréséhez szükséges hangmagasság” üzemmódban a lebegési kimenet (megszorozva a maximális hangmagasság értékével) be van táplálva a hangmagasság-vezérlőbe alapértékként.",
+      "s": 0,
+      "d": ""
+    },
+    "String_VehicleRolledAbove45Strafing": {
+      "v": 1,
+      "t": "Amikor a jármű 45° fölé gurult, strafingot kell használni a kívánt magasság eléréséhez a strafe-tengely berendezésének vezérlésével.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Unused": {
+      "v": 1,
+      "t": "Felhasználatlan",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_CannotSitStationary": {
+      "v": 1,
+      "t": "A {0} összeomlást eredményez, ha nem tudja <<sit stationary without crashing>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_ReliesOnHoverPid": {
+      "v": 1,
+      "t": "A {0} a <<hover PID>>-ra, valamint a hangmagasság-vezérlőre támaszkodik.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_BankingTurnsBenefit": {
+      "v": 1,
+      "t": "A dőlésszögű kanyarokban a jó <<hover PID>> segít a dőlésszög szabályozásában (lengési vezérlővel) a kanyar során",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_OptionalFeatureOfThisAi": {
+      "v": 1,
+      "t": "A <<altitude control>> az AI hasznos (opcionális) funkciója.",
+      "s": 0,
+      "d": ""
+    },
+    "Issue_InForwardMotionOnly": {
+      "v": 1,
+      "t": "Ha a járműben van <<reverse>>, vegye figyelembe a hat tengelyes vagy lebegési manővert. Ez a manőver csak előre mozgásban tartja.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

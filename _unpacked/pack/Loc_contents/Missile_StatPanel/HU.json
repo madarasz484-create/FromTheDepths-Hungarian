@@ -1,0 +1,1025 @@
+{
+  "Items": {
+    "WindowTitle": {
+      "v": 1,
+      "t": "Missile stats",
+      "s": 0,
+      "d": ""
+    },
+    "WindowTitle_Tip": {
+      "v": 1,
+      "t": "Basic characteristics of the missile",
+      "s": 0,
+      "d": ""
+    },
+    "Table_ClusterMunition": {
+      "v": 1,
+      "t": "Cluster munition",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLengthReq": {
+      "v": 1,
+      "t": "Container length required",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLengthReq_Tip": {
+      "v": 1,
+      "t": "A cluster container (and extensions) must be of this length in order to fire this munition",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolReq": {
+      "v": 1,
+      "t": "Container volume required",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolReq_Tip": {
+      "v": 1,
+      "t": "A cluster container (and extensions) will use up this volume when ejecting this missile",
+      "s": 0,
+      "d": ""
+    },
+    "Table_ClusterLaunching": {
+      "v": 1,
+      "t": "Cluster launching",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLength": {
+      "v": 1,
+      "t": "Container length",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerLength_Tip": {
+      "v": 1,
+      "t": "Each controller and container extension add this much to the maximum length of a cluster munition",
+      "s": 0,
+      "d": ""
+    },
+    "Return_MPerModule": {
+      "v": 1,
+      "t": "{0}m per module ({1} modules = {2}m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolume": {
+      "v": 1,
+      "t": "Container volume",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolume_Tip": {
+      "v": 1,
+      "t": "Each controller and container extension add this much volume",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ContainerVolume_Return": {
+      "v": 1,
+      "t": "{0}m³ per module ({1} modules = {2}m³)",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Basics": {
+      "v": 1,
+      "t": "Alapok",
+      "s": 0,
+      "d": ""
+    },
+    "String_MissileCount": {
+      "v": 1,
+      "t": "x{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Health": {
+      "v": 1,
+      "t": "Health",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Health_Tip": {
+      "v": 2,
+      "t": "Health of the missile. Missiles take {0}X kinetic and explosive damage from any source",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ReloadTime": {
+      "v": 1,
+      "t": "Újratöltési idő",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ReloadTime_Tip": {
+      "v": 1,
+      "t": "Reload time in seconds",
+      "s": 0,
+      "d": ""
+    },
+    "Row_AmmoCost": {
+      "v": 2,
+      "t": "Anyagköltség",
+      "s": 0,
+      "d": ""
+    },
+    "Row_AmmoCost_Tip": {
+      "v": 2,
+      "t": "Material cost per reload",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Ammo/Sec": {
+      "v": 2,
+      "t": "Launcher material/sec",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Ammo/Sec_Tip": {
+      "v": 2,
+      "t": "Continuously firing uses this much material per second",
+      "s": 0,
+      "d": ""
+    },
+    "Row_GPPUsed": {
+      "v": 1,
+      "t": "General processing power used",
+      "s": 0,
+      "d": ""
+    },
+    "Row_GPPUsed_Tip": {
+      "v": 1,
+      "t": "Not having enough GPP will add inaccuracy",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInAir": {
+      "v": 2,
+      "t": "Passive detection range in air",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInAir_Tip": {
+      "v": 2,
+      "t": "The missile can be detected by passive sensors at this distance over water",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInWater": {
+      "v": 2,
+      "t": "Passive detection range in water",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeInWater_Tip": {
+      "v": 2,
+      "t": "The torpedo can be detected by passive sensors at this distance under water",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Lifetime": {
+      "v": 1,
+      "t": "Lifetime",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Lifetime_Tip": {
+      "v": 1,
+      "t": "The missile will self destruct after this time has passed",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FreeVolume": {
+      "v": 1,
+      "t": "Free internal volume",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FreeVolume_Tip": {
+      "v": 1,
+      "t": "The missile has this many components worth of free internal volume",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableLength": {
+      "v": 1,
+      "t": "Harpoon cable length",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableLength_Tip": {
+      "v": 1,
+      "t": "Harpoon can extend this far",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableStrength": {
+      "v": 1,
+      "t": "Harpoon cable strength",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HarpoonCableStrength_Tip": {
+      "v": 3,
+      "t": "Harpoon cable can take this much force before breaking.\n1 winch power = 2 force.",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Firepower": {
+      "v": 1,
+      "t": "Tűzerő",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Firepower": {
+      "v": 1,
+      "t": "Tűzerő",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Firepower_Tip": {
+      "v": 2,
+      "t": "Firepower of the launchpad",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEDamage": {
+      "v": 1,
+      "t": "HE damage",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEDamage_Tip": {
+      "v": 1,
+      "t": "Total explosive damage",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HERadius": {
+      "v": 1,
+      "t": "HE radius",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HERadius_Tip": {
+      "v": 1,
+      "t": "Radius of the explosion",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragCount": {
+      "v": 1,
+      "t": "Töredékek száma",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragCount_Tip": {
+      "v": 1,
+      "t": "Number of fragments released",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragDamage": {
+      "v": 1,
+      "t": "Fragment damage",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragDamage_Tip": {
+      "v": 1,
+      "t": "Damage of each individual fragment",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragConeAngle": {
+      "v": 1,
+      "t": "Töredék kúpszög",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragConeAngle_Tip": {
+      "v": 1,
+      "t": "The cone in which fragments explode",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragAP": {
+      "v": 1,
+      "t": "Fragment AP",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FragAP_Tip": {
+      "v": 1,
+      "t": "AP value of fragments",
+      "s": 0,
+      "d": ""
+    },
+    "Row_EMPDamage": {
+      "v": 1,
+      "t": "EMP damage",
+      "s": 0,
+      "d": ""
+    },
+    "Row_EMPDamage_Tip": {
+      "v": 1,
+      "t": "EMP damage",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATPenMetric": {
+      "v": 1,
+      "t": "HEAT penetrációs mérőszám",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragCount": {
+      "v": 1,
+      "t": "HEAT frag count",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragDamage": {
+      "v": 1,
+      "t": "HEAT frag damage",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragDamage_Tip": {
+      "v": 1,
+      "t": "Damage done by each heat fragment",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HEATFragDamage_Format": {
+      "v": 1,
+      "t": "{0} ({1} AP)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactDamPerM/S": {
+      "v": 1,
+      "t": "Impact damage per m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactDamPerM/S_Tip": {
+      "v": 1,
+      "t": "Missile does this much thump damage for each m/s speed",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactAP": {
+      "v": 1,
+      "t": "Impact AP",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ImpactAP_Tip": {
+      "v": 1,
+      "t": "AP of the thump damage done by the missile",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptRange": {
+      "v": 1,
+      "t": "Interceptor range",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptRange_Tip": {
+      "v": 1,
+      "t": "How far each interceptor charge can reach",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDam": {
+      "v": 3,
+      "t": "Damage to S/M/L/H missiles",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDam_Tip": {
+      "v": 3,
+      "t": "Interceptor damage done to S/M/L/H missiles",
+      "s": 0,
+      "d": ""
+    },
+    "Table_FlightCharacteristics": {
+      "v": 1,
+      "t": "Flight characteristics",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed0": {
+      "v": 1,
+      "t": "Max speed (0m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed0_Tip": {
+      "v": 1,
+      "t": "Max speed at ground level",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed_Format": {
+      "v": 1,
+      "t": "{0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed300": {
+      "v": 1,
+      "t": "Max speed (300m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed300_Tip": {
+      "v": 1,
+      "t": "Max speed at 300m altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeed300_Format": {
+      "v": 1,
+      "t": "{0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate0": {
+      "v": 1,
+      "t": "Turnrate (0m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate0_Tip": {
+      "v": 1,
+      "t": "Max turning rate at max speed and at ground level",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate0_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate300": {
+      "v": 1,
+      "t": "Turnrate (300m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate300_Tip": {
+      "v": 1,
+      "t": "Max turning rate at max speed and at 300m altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Turnrate300_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters0": {
+      "v": 1,
+      "t": "Turnrate with thrusters (0m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters0_Tip": {
+      "v": 1,
+      "t": "Max turning rate using all turning thrusters at max speed and at ground level",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters300": {
+      "v": 1,
+      "t": "Turnrate with thrusters (300m)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters300_Tip": {
+      "v": 1,
+      "t": "Max turning rate using all turning thrusters at max speed and at 300m altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWithThrusters300_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeedWater": {
+      "v": 1,
+      "t": "Max speed (water)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeedWater_Tip": {
+      "v": 1,
+      "t": "Max speed in water",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSpeedWater_Format": {
+      "v": 1,
+      "t": "{0}m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWater": {
+      "v": 1,
+      "t": "Turnrate (water)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWater_Tip": {
+      "v": 1,
+      "t": "Max turning rate at max speed, in water",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurnrateWater_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_BaseTurnrate": {
+      "v": 1,
+      "t": "Base turnrate",
+      "s": 0,
+      "d": ""
+    },
+    "Row_BaseTurnrate_Tip": {
+      "v": 1,
+      "t": "Base turning rate",
+      "s": 0,
+      "d": ""
+    },
+    "Row_BaseTurnrate_Format": {
+      "v": 1,
+      "t": "{0}°/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel": {
+      "v": 1,
+      "t": "Üzemanyag",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel_Tip": {
+      "v": 1,
+      "t": "Amount of fuel the missile carries",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel/s": {
+      "v": 1,
+      "t": "Fuel/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_Fuel/s_Tip": {
+      "v": 1,
+      "t": "Amount of fuel the thruster uses",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ThrustDur": {
+      "v": 1,
+      "t": "Thrust duration",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ThrustDur_Tip": {
+      "v": 1,
+      "t": "Fuel carried by the missile lasts this long",
+      "s": 0,
+      "d": ""
+    },
+    "Row_ThrustDur_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterFuel/s": {
+      "v": 1,
+      "t": "Water fuel/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterFuel/s_Tip": {
+      "v": 1,
+      "t": "Amount of fuel the propeller uses",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterThrustDur": {
+      "v": 1,
+      "t": "Water thrust duration",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterThrustDur_Tip": {
+      "v": 1,
+      "t": "Fuel carried by the torpedo lasts this long in water",
+      "s": 0,
+      "d": ""
+    },
+    "Row_WaterThrustDur_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel": {
+      "v": 1,
+      "t": "Turning thruster fuel",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel_Tip": {
+      "v": 2,
+      "t": "Total fuel available for the turning thrusters",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel/s": {
+      "v": 1,
+      "t": "Turning thruster fuel/s",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TurningThrusterFuel/s_Tip": {
+      "v": 2,
+      "t": "Amount of fuel the turning thrusters use per second",
+      "s": 0,
+      "d": ""
+    },
+    "Table_Detection": {
+      "v": 1,
+      "t": "Detection",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetectedSignals": {
+      "v": 1,
+      "t": "Detected signals",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetectedSignals_Tip": {
+      "v": 2,
+      "t": "What type of signal the seeker will lock onto.\nYou can check your craft's detection signature in building mode, by cycling through the different detection views (default key is 'semicolon').",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinDetecAngle": {
+      "v": 1,
+      "t": "Minimum detection angle",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinDetecAngle_Tip": {
+      "v": 1,
+      "t": "The seeker can't see objects that are at an angle lower than this from its forward direction",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxDetecAngle": {
+      "v": 1,
+      "t": "Maximum detection angle",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxDetecAngle_Tip": {
+      "v": 1,
+      "t": "The seeker can't see objects that are at an angle higher than this from its forward direction",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq": {
+      "v": 1,
+      "t": "Minimal signal strength threshold",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq_Tip": {
+      "v": 1,
+      "t": "Signals must be at least this strong to be detected by the seeker.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq_Tip_2": {
+      "v": 2,
+      "t": "\nYour craft's detection signature can be found in build mode, by cycling through the different detection views (default key is 'semicolon').",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigStrengthReq_Tip_3": {
+      "v": 2,
+      "t": "\nYou can also use the avatar's 'Detection Viewer' skill from 'Avatar Items' on the character sheet.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MinSigReqStrength_Tip_4": {
+      "v": 2,
+      "t": "\n1m detection range = 1 signal strength at point blank range from that angle.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_SigStrengthMod": {
+      "v": 1,
+      "t": "Signal strength modifier at 500/1000/2000/5000m range",
+      "s": 0,
+      "d": ""
+    },
+    "Row_SigStrengthMod_Tip": {
+      "v": 1,
+      "t": "A target's signal strength gets lower the further it is from the missile",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod": {
+      "v": 1,
+      "t": "Target priority modifier at 0/half/max angle",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod_Tip": {
+      "v": 1,
+      "t": "Missile locks onto the highest priority target it finds",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod_Tip_2": {
+      "v": 2,
+      "t": "\nTarget priority = SIGNAL_STRENGTH_AT_CURRENT_RANGE * ANGLE_MODIFIER",
+      "s": 0,
+      "d": ""
+    },
+    "Row_TargetPriorityMod_Tip_3": {
+      "v": 2,
+      "t": "\nAngle only modifies the priority, if signal strength at range > threshold it'll be detected at any angle within the seeker's vision angles",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxHeatDecoyStrength": {
+      "v": 1,
+      "t": "Max heat decoy signal strength",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxHeatDecoyStrength_Tip": {
+      "v": 2,
+      "t": "Heat signature if all flares are active.\n800 is the same as a huge jet engine that reaches its max 800 C° or a vehicle that reports 800m heat detection range in the build view.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxRadarSimStrength": {
+      "v": 1,
+      "t": "Max radar simulator signal strength",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxRadarSimStrength_Tip": {
+      "v": 2,
+      "t": "Radar signature if all radar target simulators/buoys are active.\n250 is the same as a vehicle that reports 250m radar detection range in the build view.\nFor reference, that's a 10x10m metal wall at a 90° angle.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSonarSimStrength": {
+      "v": 1,
+      "t": "Max sonar simulator signal strength",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSonarSimStrength_Tip": {
+      "v": 2,
+      "t": "Sonar signature if all sonar target simulators/buoys are active.\n500 is the same as a vehicle that reports 500m sonar detection range in the build view.\nFor reference, that's a 10x10m metal wall at a 90° angle.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeActive": {
+      "v": 1,
+      "t": "Active Detection Range",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DetecRangeActive_Tip": {
+      "v": 1,
+      "t": "The missile can be detected at this distance by active sensors (e.g. sonar and radar)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDamCram": {
+      "v": 1,
+      "t": "Damage to 1-2m CRAMs",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDamCram_Tip": {
+      "v": 1,
+      "t": "Damage done to CRAM shells. Damage is directly proportional to shell diameter",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptDamCram_Format": {
+      "v": 1,
+      "t": "{0}-{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Row_HealthWithArmorValue": {
+      "v": 2,
+      "t": "{0} ({1} armour)",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptAp": {
+      "v": 2,
+      "t": "Interceptor armour piercing",
+      "s": 0,
+      "d": ""
+    },
+    "Row_InterceptAp_Tip": {
+      "v": 1,
+      "t": "Armor piercing of the interceptor head",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteBaseError": {
+      "v": 1,
+      "t": "Remote guidance max error",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteBaseError_Tip": {
+      "v": 1,
+      "t": "Missile can be off target by up to this margin",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxError": {
+      "v": 1,
+      "t": "Remote guidance max error at 0 GPP",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxError_Tip": {
+      "v": 1,
+      "t": "Missile with 0 GPP can be off target by up to this margin",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteInterferenceFactor": {
+      "v": 1,
+      "t": "ECM interference error multiplier",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteInterferenceFactor_Tip": {
+      "v": 1,
+      "t": "Extra error added by sensor scramblers is multiplied by this number",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLockDistance": {
+      "v": 1,
+      "t": "Max laser lock distance",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLockDistance_Tip": {
+      "v": 1,
+      "t": "The max distance between the laser's endpoint and the missile for a lock to be possible",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamSeenDistanceNoLimit": {
+      "v": 1,
+      "t": "No limit",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLength": {
+      "v": 1,
+      "t": "Laser emitter beam length",
+      "s": 0,
+      "d": ""
+    },
+    "Row_LaserBeamLength_Tip": {
+      "v": 1,
+      "t": "The laser beam from the emitter block reaches this far",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxStabilityError": {
+      "v": 1,
+      "t": "Remote guidance max error at 0% stability",
+      "s": 0,
+      "d": ""
+    },
+    "Row_RemoteMaxStabilityError_Tip": {
+      "v": 1,
+      "t": "If the vehicles stability is 0% missile can be off target by up to this margin",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireFuel": {
+      "v": 1,
+      "t": "Gyújtó tüzelőanyag",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireFuel_Tip": {
+      "v": 1,
+      "t": "A meggyújtott tűzhöz rendelkezésre álló üzemanyag",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireIntensity": {
+      "v": 1,
+      "t": "Gyújtó intenzitás",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireIntensity_Tip": {
+      "v": 1,
+      "t": "A meggyújtott tűz intenzitása",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireOxidizer": {
+      "v": 1,
+      "t": "Gyújtó oxidálószer",
+      "s": 0,
+      "d": ""
+    },
+    "Row_FireOxidizer_Tip": {
+      "v": 1,
+      "t": "A meggyújtott tűzhöz elérhető oxidálószer",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection": {
+      "v": 1,
+      "t": "Decoy rejection, rolled once per missile",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection_Tip": {
+      "v": 2,
+      "t": "Each missile rolls once at launch for how much of a decoy's signal it believes, somewhere in this band, and keeps it for the whole flight. Every decoy it meets is discounted by the same amount, so some missiles in a salvo are fooled and some are not. More decoys do not improve the odds against any one missile. ",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection_Tip_2": {
+      "v": 1,
+      "t": "Adding a signal processor shifts the whole band down. ",
+      "s": 0,
+      "d": ""
+    },
+    "Row_DecoySigRejection_Tip_3": {
+      "v": 1,
+      "t": "Separately from this, decoys flying within {0}m of each other share one signal between them, so decoys work best spread out.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxRadarSimStrength_Tip_Fade": {
+      "v": 2,
+      "t": "\nA radar target simulator only radiates this for its first {0}s active. After that its signal halves every {1}s. Radar buoys do not fade.",
+      "s": 0,
+      "d": ""
+    },
+    "Row_MaxSonarSimStrength_Tip_Fade": {
+      "v": 2,
+      "t": "\nA sonar target simulator only radiates this for its first {0}s active. After that its signal halves every {1}s. Sonar buoys do not fade.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

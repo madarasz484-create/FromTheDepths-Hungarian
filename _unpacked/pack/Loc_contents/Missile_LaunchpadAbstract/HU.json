@@ -1,0 +1,269 @@
+{
+  "Items": {
+    "Param_WarheadArmDelay": {
+      "v": 1,
+      "t": "Warhead arming delay",
+      "s": 0,
+      "d": ""
+    },
+    "Param_WarheadArmDelay_Desc": {
+      "v": 1,
+      "t": "Missile won't explode until this amount of time passed after launch",
+      "s": 0,
+      "d": ""
+    },
+    "Param_WarheadArmDelay_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Param_GuideActDelay": {
+      "v": 1,
+      "t": "Guidance activation delay",
+      "s": 0,
+      "d": ""
+    },
+    "Param_GuideActDelay_Desc": {
+      "v": 1,
+      "t": "Guidance will activate this much time after launch",
+      "s": 0,
+      "d": ""
+    },
+    "Param_GuideActDelay_Format": {
+      "v": 1,
+      "t": "{0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectElev_Desc": {
+      "v": 1,
+      "t": "Missile will be ejected at this elevation from the launchpad",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectElev_Format": {
+      "v": 1,
+      "t": "{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectAzi": {
+      "v": 1,
+      "t": "Ejection azimuth",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectAzi_Desc": {
+      "v": 1,
+      "t": "Missile will be ejected at this azimuth from the launchpad",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectAzi_Format": {
+      "v": 1,
+      "t": "{0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FreeSpaceUsedFor": {
+      "v": 1,
+      "t": "Free internal space used for",
+      "s": 0,
+      "d": ""
+    },
+    "Param_FreeSpaceUsedFor_Desc": {
+      "v": 1,
+      "t": "Free internal volume that comes with some components will be utilized for this purpose",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ThrustBeforeLocking": {
+      "v": 1,
+      "t": "Thrust before locking",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ThrustBelowLocking_Format": {
+      "v": 1,
+      "t": "{0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Error_NoGantries": {
+      "v": 1,
+      "t": "No gantries",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_ConnectsForwards": {
+      "v": 1,
+      "t": "Connects forwards to missile blocks",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_SupportsOneMissile": {
+      "v": 1,
+      "t": "Supports one missile per launch pad",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FullAmmoCost": {
+      "v": 2,
+      "t": "Full load material cost: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LaunchSpeed": {
+      "v": 2,
+      "t": "Launch speed: <<{0}m/s>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Ejectors": {
+      "v": 3,
+      "t": "<<{0}>> ejectors connected to this launch pad",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_EjectElev": {
+      "v": 2,
+      "t": "Ejection elevation: <<{0}°>>, azimuth: <<{1}°>>",
+      "s": 0,
+      "d": ""
+    },
+    "Param_EjectEli": {
+      "v": 1,
+      "t": "Ejection elevation",
+      "s": 0,
+      "d": ""
+    },
+    "No": {
+      "v": 1,
+      "t": "No",
+      "s": 0,
+      "d": ""
+    },
+    "Yes": {
+      "v": 1,
+      "t": "Yes",
+      "s": 0,
+      "d": ""
+    },
+    "Param_RailEject": {
+      "v": 1,
+      "t": "Dropped as a bomb",
+      "s": 0,
+      "d": ""
+    },
+    "Param_RailEject_Desc": {
+      "v": 1,
+      "t": "Missile will be ejected at a 90° angle from the rail, at a low speed",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughMaterialToReload": {
+      "v": 1,
+      "t": "Not enough material to finish reloading",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NotEnoughEnergyToReload": {
+      "v": 1,
+      "t": "Not enough energy to finish reloading",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance": {
+      "v": 1,
+      "t": "Default guidance",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance_Desc": {
+      "v": 1,
+      "t": "Chose the default guidance that will be used in the absence of any other higher priority guidance",
+      "s": 0,
+      "d": ""
+    },
+    "SeaSkim": {
+      "v": 1,
+      "t": "Sea skimming|Follow the launch direction for the first few seconds then follow the missile forwards direction. Maintain altitude just below the firing altitude, and just above water. ",
+      "s": 0,
+      "d": ""
+    },
+    "StraightLineFiring": {
+      "v": 1,
+      "t": "Straight (firing line)| Always move in the direction we were fired in.",
+      "s": 0,
+      "d": ""
+    },
+    "StraightLineMissile": {
+      "v": 1,
+      "t": "Straight (current missile forwards)| Always move in the direction we are currently moving in.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_EjectLimitedByHatch": {
+      "v": 1,
+      "t": "<<Ejection angle limited by hatch>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HackingCableUsed": {
+      "v": 1,
+      "t": "Hacking cable used: {0}/{1}m",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HackingProgress": {
+      "v": 1,
+      "t": "Hacking capture: {0}% - {1}s remaining",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_HackingProgressHeld": {
+      "v": 1,
+      "t": "Hacking capture: {0}% - {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ThrustBelowLocking_Desc2": {
+      "v": 1,
+      "t": "Thrust before the missile first locks on, as a share of its thruster's thrust. It never goes below the thruster's minimum, and 0% switches the thruster off until then. A missile with no seeker never locks on, so it flies the whole way at this. Short range thrusters ignore it.",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance_Altitude": {
+      "v": 1,
+      "t": "Default guidance altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance_Altitude_Desc": {
+      "v": 1,
+      "t": "The altitude a missile on 'Set altitude' flies at while it has no target. Below 0 is under water.",
+      "s": 0,
+      "d": ""
+    },
+    "Default_Guidance_Altitude_Format": {
+      "v": 1,
+      "t": "{0}m",
+      "s": 0,
+      "d": ""
+    },
+    "LevelOff": {
+      "v": 1,
+      "t": "Level off|Follow the launch direction for the first few seconds, then the missile's own heading. Fly level at the altitude the missile is at.",
+      "s": 0,
+      "d": ""
+    },
+    "SetAltitude": {
+      "v": 1,
+      "t": "Set altitude|Follow the launch direction for the first few seconds, then the missile's own heading. Climb or dive to the default guidance altitude and hold it.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

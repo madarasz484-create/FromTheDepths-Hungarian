@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 2,
+      "t": "One-turn",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 2,
+      "t": "This unit will direct the missile on to the course the player was facing when they launched the missile. If the AI is controlling the missile then it will turn towards the target set by the Weapon Controller. Once a seeker/laser/etc provides a 'real' aim point, the one turn will disable permanently. The one turn operates regardless of the guidance delay.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DownRangeAimDist": {
+      "v": 1,
+      "t": "Down range aim distance",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DownRangeAimDist_Desc": {
+      "v": 2,
+      "t": "The distance down the line of targeting that we aim for. High values create smoother flight but slower convergence, shorter values can create snaking flight following a quick convergence.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_DownRangeAimDist_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ActDelay": {
+      "v": 1,
+      "t": "Activation delay",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ActDelay_Desc": {
+      "v": 1,
+      "t": "One turn won't activate for this much time after launch.",
+      "s": 0,
+      "d": ""
+    },
+    "Param_ActDelay_Format": {
+      "v": 1,
+      "t": "{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Target_AimingViaOneTurn": {
+      "v": 1,
+      "t": "Aiming via the one turn",
+      "s": 0,
+      "d": ""
+    },
+    "Target_WaitingForOneTurn": {
+      "v": 1,
+      "t": "Waiting for one turn to activate",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

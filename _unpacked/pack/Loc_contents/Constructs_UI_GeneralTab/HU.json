@@ -1,0 +1,653 @@
+{
+  "Items": {
+    "Tab_GeneralInfo": {
+      "v": 1,
+      "t": "General info",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_GeneralInfo_Tip": {
+      "v": 1,
+      "t": "General info about the vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Table_PaintColorPalette": {
+      "v": 1,
+      "t": "Paint color palette",
+      "s": 0,
+      "d": ""
+    },
+    "Button_EditThisColor_Tip": {
+      "v": 1,
+      "t": "Edit this color",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Misc": {
+      "v": 1,
+      "t": "Misc. options",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_DisablePumpWaterRemovalEffect": {
+      "v": 1,
+      "t": "Disable air pump water removal visual effect",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_DisablePumpWaterRemovalEffect_Tip": {
+      "v": 1,
+      "t": "Air pumps create square holes in the water surface so that you can see inside your vehicle. You can disable this effect here.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_StlFileCreator": {
+      "v": 1,
+      "t": "STL file creator",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StlFileOfThisVehicle": {
+      "v": 1,
+      "t": "Create a STL file of this vehicle ({0} vertices)",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Physics": {
+      "v": 1,
+      "t": "Physics",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Velocity": {
+      "v": 1,
+      "t": "Velocity {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Altitude": {
+      "v": 1,
+      "t": "Altitude {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AirDensity": {
+      "v": 1,
+      "t": "Air density at this altitude {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AirDensity_Tip": {
+      "v": 1,
+      "t": "Adjusts the thrust / lift of propulsion such as jets, control surfaces, wings and helicopter blades.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Gravity": {
+      "v": 1,
+      "t": "Gravity at this altitude {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WingsToCancel": {
+      "v": 1,
+      "t": "A speed of {0}m/s is required for your vehicle's wings to cancel your vehicle's mass at an altitude just above sea level.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Jet/IonThrustToCancel": {
+      "v": 1,
+      "t": "An elevation angle of of {0}{1} is required for your vehicle's jet/ion thrust to cancel your vehicle's mass at an altitude just above sea level- if you had no wings.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragLeft": {
+      "v": 1,
+      "t": "Drag (left)\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragRight": {
+      "v": 1,
+      "t": "Drag (right)\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragDown": {
+      "v": 1,
+      "t": "Drag (down)\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragUp": {
+      "v": 1,
+      "t": "Drag (up)\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragBack": {
+      "v": 1,
+      "t": "Drag (back)\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DragForward": {
+      "v": 1,
+      "t": "Drag (forward)\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AngularDrag": {
+      "v": 2,
+      "t": "{0}\nAngular Drag:  {1} {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Section_NameAndAuthor": {
+      "v": 1,
+      "t": "Name and author",
+      "s": 0,
+      "d": ""
+    },
+    "Input_ConstructName": {
+      "v": 1,
+      "t": "Construct name",
+      "s": 0,
+      "d": ""
+    },
+    "Input_ConstructName_Tip": {
+      "v": 1,
+      "t": "Name your construct",
+      "s": 0,
+      "d": ""
+    },
+    "Section_PerformanceFigures": {
+      "v": 1,
+      "t": "Performance figures",
+      "s": 0,
+      "d": ""
+    },
+    "String_Missile": {
+      "v": 1,
+      "t": ", Missile: <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Aps": {
+      "v": 1,
+      "t": ", APS: <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Cram": {
+      "v": 1,
+      "t": ", CRAM: <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_Laser": {
+      "v": 1,
+      "t": ", Laser: <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_ParticleCannon": {
+      "v": 1,
+      "t": ", Particle cannon: <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SimpleCannon": {
+      "v": 1,
+      "t": ", Simple cannon: <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_SimpleLaser": {
+      "v": 1,
+      "t": ", Simple laser: <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "String_TotalFirepower": {
+      "v": 2,
+      "t": "Total firepower: <b><color=cyan>{0}</color></b>{1}{2}{3}{4}{5}{6}{7}{8}",
+      "s": 0,
+      "d": ""
+    },
+    "String_ArmorCost": {
+      "v": 1,
+      "t": "Armor cost: <b><color=cyan>{0}%</color></b> ({1} materials)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaxSpeed": {
+      "v": 3,
+      "t": "Speed mode \"Top speed\":{4}<<{0} m/s>> {5}{4}Power use at max speed <<{1}>>{4}Custom jet material burn <<{2} per second>>{4}Steam propellers/jets material burn <<{3} per second>>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaxPowerCreation": {
+      "v": 3,
+      "t": "Fuel engine power creation {0} and power per material burned is {1}. Out of play priority {2}.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_HistoricCombatStatistics": {
+      "v": 1,
+      "t": "Historic combat statistics",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Reset": {
+      "v": 1,
+      "t": "Reset",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Reset_Tip": {
+      "v": 1,
+      "t": "Állítsa vissza az összes statisztikát",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Cost": {
+      "v": 1,
+      "t": "Cost, size and volume",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CostMaterials": {
+      "v": 1,
+      "t": "Cost <b><color=green>{0}</color></b> materials",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AmmoCost": {
+      "v": 2,
+      "t": "Munitions cost: <b><color=green>{0}</color></b> materials",
+      "s": 0,
+      "d": ""
+    },
+    "Display_EnergyCost": {
+      "v": 1,
+      "t": "Energy cost: <b><color=green>{0}</color></b> materials",
+      "s": 0,
+      "d": ""
+    },
+    "Display_LengthWidthHeight": {
+      "v": 3,
+      "t": "Length: <b><color=green>{0}</color></b>, width: <b><color=green>{1}</color></b>, height: <b><color=green>{2}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Blocks": {
+      "v": 5,
+      "t": "Blocks: <b><color=green>{0}</color></b> alive of a total of <b><color=green>{1}</color></b>. Volume {2}m³, cells used <b><color=green>{3}</color></b> (<b><color=green>{4}</color></b> on subconstructs)",
+      "s": 0,
+      "d": ""
+    },
+    "Section_OutOfPlay": {
+      "v": 1,
+      "t": "Out-of-play performance stats",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaxAltitude": {
+      "v": 1,
+      "t": "Max altitude out of play {0} m.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CruiseSpeed": {
+      "v": 2,
+      "t": "Speed mode \"Cruise speed\":{4}<<{0} m/s>> {5}{4}Power use at cruise speed <<{1}>>{4}Custom jet material burn <<{2} per second>>{4}Steam propellers/jets material burn <<{3} per second>>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SteamPower": {
+      "v": 1,
+      "t": "Steam engine power creation {0} and power per material burned is {1}. Out of play priority {2}. {3}% (max) used for battery charging out of play.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ElectricPower": {
+      "v": 1,
+      "t": "Electric engine power creation {0} from {1} electric engine connected battery capacity being {2}% full. Out of play priority {3}.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_CostMaterials_Tip": {
+      "v": 2,
+      "t": "The total material cost of alive blocks (but not their contents) on the hull, all sub objects and all drones.",
+      "s": 0,
+      "d": ""
+    },
+    "Input_SongHashtags": {
+      "v": 1,
+      "t": "Music hashtags",
+      "s": 0,
+      "d": ""
+    },
+    "Input_SongHashtags_Tip": {
+      "v": 2,
+      "t": "Define the music you want your vehicle to play. #DWG[0.5] #SS[2] will create a x0.5 preference for Deepwater Guard music and a x2 preference for Steel Striders music. The game will choose music based on the preference of all spawned vehicles and many other contextual events.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AmmoCost_Tip": {
+      "v": 1,
+      "t": "The total material cost of the ammunition stored in gun and missile clips/racks/etc",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AmmoUsage": {
+      "v": 1,
+      "t": "Weapon material usage <b><color=green>{0}</color></b> materials per minute. Ammo boxes allow a usage of {1} per minute.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_AmmoUsage_Tip": {
+      "v": 1,
+      "t": "An estimate of maximum material-as-ammo usage when all weapons are firing",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FuelUsage": {
+      "v": 1,
+      "t": "Engine/CJE material usage <b><color=green>{0}</color></b> materials per minute. Fuel tanks allow a usage of {1} per minute.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_FuelUsage_Tip": {
+      "v": 1,
+      "t": "An estimate of maximum material-as-fuel usage per minute when all engines / custom jet engines are running at maximum",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Weight": {
+      "v": 1,
+      "t": "Weight: <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ProtectionOfBlocks": {
+      "v": 1,
+      "t": "Cancel the protection of blocks from v3.1.0 connection logic",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ProtectionOfBlocks_Tip": {
+      "v": 1,
+      "t": "v3.1.0 introduced some new connection logic. Blocks placed before this version maintain their old logic. Click here to remove the protection, if you want to. Connection rules will be turned off to stop blocks immediately falling off but there might be some blocks you need to re-connect before turning connection rules back on (backspace in build mode).",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OptoutOfAutosaving": {
+      "v": 1,
+      "t": "Opt-out of auto-saving",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OptoutOfAutosaving_Tip": {
+      "v": 1,
+      "t": "This blueprint will never be auto-saved again",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DefaultAutosaveRules": {
+      "v": 1,
+      "t": "Default auto-save rules",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_DefaultAutosaveRules_Tip": {
+      "v": 1,
+      "t": "This blueprint will be auto-saved if you have auto-save turned on in the options menu",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OptingIn": {
+      "v": 1,
+      "t": "Opting in to auto-save",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OptingIn_Tip": {
+      "v": 1,
+      "t": "This blueprint will be auto-saved even if your global preferences are to only auto-save specific vehicles via an opt in method.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_DisplayedInThisSection": {
+      "v": 1,
+      "t": "<i>The \"out of play\" performance figures are displayed in this section.</i>",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MeasureCruiseSpeedNow": {
+      "v": 1,
+      "t": "Cruise speed not yet measured- press 'Measure cruise speed now'",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MeasureCruiseSpeed_Waiting": {
+      "v": 1,
+      "t": "<i>Waiting to measure cruise speed</i>",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MeasureCruiseSpeed_Now": {
+      "v": 1,
+      "t": "Measure cruise speed now",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MeasureCruiseSpeed_Tip": {
+      "v": 1,
+      "t": "The vehicle will measure it's cruise speed at the next available time",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MeasureCruiseSpeed_Tip2": {
+      "v": 1,
+      "t": "Click to measure the cruise speed of the vehicle. When you measure cruise speed it allows you to activate cruise mode for movement of out of play units (e.g. on the map). When the cruise speed measurement is done it will also measure the power use, fuel use and material use of all propulsion. By lowering the speed and resource use of the vehicle whilst capturing cruise speed you can enable the vehicle to move more efficiently on the map.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MaxPowerCreation_Tip": {
+      "v": 1,
+      "t": "No fuel engine power",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SteamPower_Tip": {
+      "v": 1,
+      "t": "No steam power",
+      "s": 0,
+      "d": ""
+    },
+    "Display_ElectricPower_Tip": {
+      "v": 1,
+      "t": "No electric power",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SubConstructDragFactor": {
+      "v": 1,
+      "t": "Subconstruct drag multiplier\t{0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_BuildToolsPanel": {
+      "v": 1,
+      "t": "Build Tools",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_BuildToolsPanel_Tip": {
+      "v": 1,
+      "t": "Tools to help with building",
+      "s": 0,
+      "d": ""
+    },
+    "String_PlasmaCannon": {
+      "v": 1,
+      "t": ", Plasma cannon: <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RoundedToHalfUnits": {
+      "v": 1,
+      "t": "Center of mass rounded to half unit intervals",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_RoundedToHalfUnitsTip": {
+      "v": 1,
+      "t": "Traditionally the center of mass of all of FtD's vehicles has been rounded to 50cm increments to make balancing thrust behind the center of mass easier.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Exact": {
+      "v": 1,
+      "t": "Center of mass exact",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_ExactTip": {
+      "v": 1,
+      "t": "Calculations will use the precise center of mass.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Flamethrower": {
+      "v": 1,
+      "t": ", Flamethrower: <b><color=green>{0}</color></b>",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CameraPositionsShared": {
+      "v": 1,
+      "t": "Use shared camera positions",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CameraPositionsShared_Tip": {
+      "v": 1,
+      "t": "Use the camera positions saved by other players",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CameraPositionsCustom": {
+      "v": 1,
+      "t": "Use custom camera positions",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_CameraPositionsCustom_Tip": {
+      "v": 1,
+      "t": "Use player-specific camera positions",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FreezeHeight": {
+      "v": 1,
+      "t": "Freeze altitude {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FreezeHeight_Result": {
+      "v": 1,
+      "t": "Change the freeze altitude from {0} m to {1} m",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_UseCustomFreezeHeight": {
+      "v": 1,
+      "t": "Freeze the vehicle at a set altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_UseCustomFreezeHeight_Tip": {
+      "v": 1,
+      "t": "Freezing the vehicle normally lifts it until its lowest block is 15m clear of the terrain or water below it. Turn this on to name the altitude it goes to instead.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StlFileOfThisVehicleWithOptions": {
+      "v": 1,
+      "t": "Create a STL file of this vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Button_StlFileOfThisVehicle_TipProfileFolder": {
+      "v": 2,
+      "t": "Saves an STL file of this vehicle in {0} for 3D modelling programs or 3D printing. A print is not guaranteed to work.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StlDetailedBlocksAsBoxes": {
+      "v": 1,
+      "t": "Detailed blocks as boxes",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StlDetailedBlocksAsBoxes_Tip": {
+      "v": 1,
+      "t": "Blocks with more than {0} triangles, such as laser pumps, are written as plain boxes. Armour and decorations keep their shape.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StlSolidInside": {
+      "v": 1,
+      "t": "Solid inside",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_StlSolidInside_Tip": {
+      "v": 1,
+      "t": "Blocks that can't be seen from outside, and closed-in spaces, are written as one solid lump. Makes a smaller file that prints solid.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IgnoredByEnemies": {
+      "v": 1,
+      "t": "Enemies ignore this vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IgnoredByEnemies_Tip2": {
+      "v": 1,
+      "t": "Enemy AI does not target this vehicle and missiles do not home on it. Stray shots can still hit it. Works in the designer and the multiplayer designer only, and is saved with the vehicle.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ResourcesNotUsedUp": {
+      "v": 1,
+      "t": "Uses no material or energy",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_ResourcesNotUsedUp_Tip": {
+      "v": 1,
+      "t": "Material and battery energy this vehicle spends are not used up, so it never runs out. It still needs enough in store to pay for each thing. Works in the designer and the multiplayer designer only, and is saved with the vehicle.",
+      "s": 0,
+      "d": ""
+    },
+    "Slider_FreezeHeight_TipPhysics": {
+      "v": 2,
+      "t": "The altitude above mean sea level that the centre of mass is held at while the vehicle is frozen, measured like 'Altitude' in the Physics section. Negative values put the vehicle under the water. It is never held lower than {0} m above the terrain under it.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WingsCannotCancel": {
+      "v": 1,
+      "t": "Your vehicle's wings cannot cancel your vehicle's mass at an altitude just above sea level. Wings give no more lift above {0}m/s.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

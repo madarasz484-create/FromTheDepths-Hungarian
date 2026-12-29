@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "Attribute_AlwaysRun": {
+      "v": 1,
+      "t": "Always run",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AlwaysRun_tip": {
+      "v": 1,
+      "t": "Run the cycle at full speed, ignoring the throttle. For checking a walk before driving it.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChannelName": {
+      "v": 1,
+      "t": "Channel name",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ChannelName_tip": {
+      "v": 1,
+      "t": "Name of this walk cycle. Joints and feet with the same name follow it.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DeadZone": {
+      "v": 1,
+      "t": "Dead zone {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DeadZone_tip": {
+      "v": 1,
+      "t": "Input needed before the legs move. Stops shuffling when the stick is nearly centred.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FullStrideAt": {
+      "v": 1,
+      "t": "Full stride at {0} of top speed",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FullStrideAt_tip": {
+      "v": 2,
+      "t": "The share of top speed at which the walker reaches full stride and cadence. Low gets there almost at once, high takes longer. Zero turns gearing off. The graph shows where the walker is on the curve.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip": {
+      "v": 1,
+      "t": "Grip on every foot {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Grip_tip": {
+      "v": 2,
+      "t": "Push along the ground per newton of downforce, roughly the most g the walker can accelerate at. The setup button copies it to every clampy foot. Raise it if the feet slip.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoldRideHeight": {
+      "v": 1,
+      "t": "Hold a ride height",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HoldRideHeight_tip": {
+      "v": 2,
+      "t": "Legs on this channel hold the walker at the ride height. Each leg's Gait tab sets how much it helps.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegCount": {
+      "v": 1,
+      "t": "Legs {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LegCount_tip": {
+      "v": 2,
+      "t": "How many legs this walker has. Filled in by the setup button.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LongestStride": {
+      "v": 1,
+      "t": "Longest stride {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LongestStride_tip": {
+      "v": 2,
+      "t": "Share of the measured stride taken at speed. One is the leg's full reach. Lower it if the walker trips over itself at speed.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pattern": {
+      "v": 1,
+      "t": "Leg pattern",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Pattern_tip": {
+      "v": 1,
+      "t": "How the legs are spaced round the cycle. Applied by 'Set the whole machine up to walk'. Manual leaves typed phases alone.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RideHeight": {
+      "v": 1,
+      "t": "Ride height {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_RideHeight_tip": {
+      "v": 1,
+      "t": "Height of the centre of mass above the ground. Higher clears rough ground; lower is steadier.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShortestStride": {
+      "v": 1,
+      "t": "Shortest stride {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShortestStride_tip": {
+      "v": 2,
+      "t": "Share of stride taken from a standstill. Follows actual speed, not throttle, so a walker stuck against a wall keeps its steps short. Set equal to Longest stride to turn this off.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowestCadence": {
+      "v": 1,
+      "t": "Slowest cadence {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SlowestCadence_tip": {
+      "v": 1,
+      "t": "Share of full cycle rate used from a standstill. Multiplies with Shortest stride, so both low means a slow start. Turning on the spot is not geared. Set to one to gear the stride only.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Speed": {
+      "v": 1,
+      "t": "Full speed {0} cycles/sec",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Speed_tip": {
+      "v": 2,
+      "t": "Walk cycles per second at full throttle. Each leg steps once per cycle, so big slow walkers want a low number.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandFraction": {
+      "v": 1,
+      "t": "Stand at {0} of leg reach",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandFraction_tip": {
+      "v": 2,
+      "t": "Stand height as a share of leg reach. Near full reach leaves no room to step, so the walker shakes at high cadence. Start around 0.75. Zero keeps the built height.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StrideRamp": {
+      "v": 1,
+      "t": "Stride grows with throttle {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StrideRamp_tip": {
+      "v": 1,
+      "t": "How much shorter steps are at low throttle. Zero keeps the full stride at any speed; one barely steps until driven. Speed is stride times cadence, so this makes low throttle much slower.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnAuthority": {
+      "v": 1,
+      "t": "Steer with the legs {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurnAuthority_tip": {
+      "v": 1,
+      "t": "Step size for turning: one side steps forward, the other back, so a pure turn happens on the spot. Low gives many small steps and a slow turn; high gives fewer long steps and a fast one. Zero turns off leg steering.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke": {
+      "v": 1,
+      "t": "Hip stroke",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Stroke_tip": {
+      "v": 1,
+      "t": "How hips with their feet out to the side carry the foot forward and back. Applied by 'Set the whole machine up to walk'.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAcross": {
+      "v": 1,
+      "t": "Spacing across {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAcross_tip": {
+      "v": 1,
+      "t": "How far apart the two sides step. 0.5 puts them opposite, as insects and centipedes walk. 0 keeps each pair together, as millipedes walk.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAlongASide": {
+      "v": 1,
+      "t": "Spacing down a side {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveAlongASide_tip": {
+      "v": 1,
+      "t": "How far behind its neighbour each leg steps, as a share of the cycle. 0.5 is an insect's tripod, 0.33 its tetrapod, small values a slow wave.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveRunsForwards": {
+      "v": 1,
+      "t": "Wave runs back to front",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaveRunsForwards_tip": {
+      "v": 1,
+      "t": "On: each side steps from its back leg forwards, as insects and millipedes do. Off: front to back, as centipedes do.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandTallWhenStopped": {
+      "v": 1,
+      "t": "Stand tall when stopped",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandTallWhenStopped_tip": {
+      "v": 1,
+      "t": "Straighten the legs when the walker stops. They bend again as it sets off.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandLowWhenStopped": {
+      "v": 1,
+      "t": "Stand low when stopped",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_StandLowWhenStopped_tip": {
+      "v": 1,
+      "t": "Bend the legs to lower the walker when it stops. They straighten again as it sets off. Press the setup button after turning this on so the joints can bend far enough.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PauseOnEachStep": {
+      "v": 1,
+      "t": "Pause on each step {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PauseOnEachStep_tip": {
+      "v": 1,
+      "t": "For a heavy walk: each foot eases down, the walker holds on it, then pushes off. Zero is a steady walk. The feet need grip to stop the walker each step; without enough they slide. No pause when side stepping.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_On": {
+      "v": 1,
+      "t": "Gait driver on",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_On_tip": {
+      "v": 1,
+      "t": "Turn off to stop the legs and stand, whatever the controls ask. A breadboard can switch this.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

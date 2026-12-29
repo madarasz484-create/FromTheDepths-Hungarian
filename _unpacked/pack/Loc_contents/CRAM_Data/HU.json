@@ -1,0 +1,377 @@
+{
+  "Items": {
+    "Attribute_DesiredGauge": {
+      "v": 1,
+      "t": "Kívánt szelvény {0} mm",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_DesiredGauge_tip": {
+      "v": 1,
+      "t": "Keeps gauge at this value, even if more gauge increases are available",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinPackPercentage": {
+      "v": 3,
+      "t": "Minimum packing: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MinPackPercentage_tip": {
+      "v": 1,
+      "t": "Cannon won't fire until reaching this percentage of the maximum capacity",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AimType": {
+      "v": 1,
+      "t": "Aiming type",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AimType_tip": {
+      "v": 1,
+      "t": "Change the aiming type",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxMuzzleVel": {
+      "v": 1,
+      "t": "Maximum muzzle velocity is {0} m/s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_MaxMuzzleVel_tip": {
+      "v": 1,
+      "t": "If normal muzzle velocity for this cannon is more than this, it will be reduced to this amount",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle": {
+      "v": 1,
+      "t": "Fragmentation angle: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FragAngle_tip": {
+      "v": 1,
+      "t": "A töredékszórás félkúpszöge. A 180 a töredékeket egy komplett gömbbé fogja szétrobbanni.",
+      "s": 0,
+      "d": ""
+    },
+    "RotateOnReload": {
+      "v": 1,
+      "t": "Rotate when reloading",
+      "s": 0,
+      "d": ""
+    },
+    "RotateOnReload_tip": {
+      "v": 1,
+      "t": "Should the barrel rotate as it reloads?",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation": {
+      "v": 1,
+      "t": "Idle elevation: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleElevation_tip": {
+      "v": 1,
+      "t": "Set the elevation to which the barrel will return when idle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth": {
+      "v": 1,
+      "t": "Idle azimuth: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IdleAzimuth_tip": {
+      "v": 1,
+      "t": "Set the azimuth to which the barrel will return when idle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryIntensity": {
+      "v": 1,
+      "t": "Incendiary intensity: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryIntensity_tip": {
+      "v": 1,
+      "t": "Intensity of fires ignited",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryOxidizer": {
+      "v": 1,
+      "t": "Incendiary oxidizer: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_IncendiaryOxidizer_tip": {
+      "v": 1,
+      "t": "Fraction of the incendiary fuel to be replaced with oxidizer",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseCustomTracerColor": {
+      "v": 1,
+      "t": "Use custom tracer color",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_UseCustomTracerColor_tip": {
+      "v": 1,
+      "t": "Enable or disable custom tracer color for the shell trail",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TracerColor": {
+      "v": 1,
+      "t": "Tracer color",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TracerColor_tip": {
+      "v": 1,
+      "t": "The color of the tracer trail behind the shell",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterAlignment": {
+      "v": 1,
+      "t": "Pattern aligned to",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterAlignment_tip": {
+      "v": 1,
+      "t": "What the pattern's length runs along before it is rotated",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterBomblets": {
+      "v": 1,
+      "t": "Bomblets: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterBomblets_tip": {
+      "v": 2,
+      "t": "How many bomblets a bomb chute splits each shell into. Each carries an equal share of the payload. A shell with too little payload for that many splits into fewer.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterLength": {
+      "v": 1,
+      "t": "Pattern length: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterLength_tip": {
+      "v": 1,
+      "t": "How long an area the bomblets cover, along the line of fire or the target's course. Grows by itself if the bomblets would otherwise land within a blast radius of each other.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterRotation": {
+      "v": 1,
+      "t": "Pattern rotation: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterRotation_tip": {
+      "v": 1,
+      "t": "Turns the pattern clockwise, seen from above, from what it is aligned to. 90 lays a line across the line of fire.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterShape": {
+      "v": 1,
+      "t": "Pattern shape",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterShape_tip": {
+      "v": 1,
+      "t": "The shape a bomb chute's bomblets land in, centred on the aim point",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterWidth": {
+      "v": 1,
+      "t": "Pattern width: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterWidth_tip": {
+      "v": 1,
+      "t": "How wide an area the bomblets cover, across the pattern's length. Grows by itself if the bomblets would otherwise land within a blast radius of each other.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterSpeedVariation": {
+      "v": 1,
+      "t": "Bomblet speed variation: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterSpeedVariation_tip": {
+      "v": 1,
+      "t": "Throws some bomblets down harder than others, so they land one after another. Each still lands on its own spot. The first lands this share of the fall time before the last. 0 lands them all together.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers": {
+      "v": 1,
+      "t": "Belső elrejtése, külső rétegek megtartása: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_HideInteriorLayers_tip": {
+      "v": 1,
+      "t": "0 = off. 1 hides the blocks inside the CRAM cannon and keeps only its outer layer. 2 keeps two layers, and so on. Hidden blocks still work. Makes big CRAM cannons quicker to draw.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterReleaseInterval": {
+      "v": 1,
+      "t": "Bomblet release interval: {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ClusterReleaseInterval_tip": {
+      "v": 1,
+      "t": "Drops the bomblets one at a time, this many seconds apart, starting at the near end of the pattern. Each is still aimed at its own spot. The cannon can't fire again until the last has gone. 0 drops them all at once.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunHorizontalSpread": {
+      "v": 1,
+      "t": "Horizontal spread: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunHorizontalSpread_tip": {
+      "v": 3,
+      "t": "How wide the projectiles spread, side to side. The pattern grows with range.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunVerticalSpread": {
+      "v": 1,
+      "t": "Vertical spread: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunVerticalSpread_tip": {
+      "v": 3,
+      "t": "How far the projectiles spread, up and down. The pattern grows with range. A line does not use it.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunSpeedVariation": {
+      "v": 1,
+      "t": "Projectile speed variation: {0}%",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunSpeedVariation_tip": {
+      "v": 1,
+      "t": "Fires some projectiles faster than others, so they arrive one after another. Each still goes to its own place in the spread. The first arrives this share of the flight time before the last. 0 fires them all at the same speed.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId": {
+      "v": 1,
+      "t": "Lőszer díszítő azonosító",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellDecoratorId_tip": {
+      "v": 1,
+      "t": "Öltöztesd fel ennek az ágyúnak a lövedékeit egy lőszerdíszítő blokkal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail": {
+      "v": 1,
+      "t": "Shell nyomvonal",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrail_tip": {
+      "v": 1,
+      "t": "Kapcsolja ki a lövedékeket nyom nélkül",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellsSpin": {
+      "v": 1,
+      "t": "Shells spin",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellsSpin_tip": {
+      "v": 1,
+      "t": "Turn off to stop the shells spinning in flight, so their decorations stay upright",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength": {
+      "v": 1,
+      "t": "Nyomvonal hossza {0}x",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShellTrailLength_tip": {
+      "v": 1,
+      "t": "How long the trail behind each shell is. 1 is the normal length",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunOn": {
+      "v": 1,
+      "t": "Shotgun",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunOn_tip": {
+      "v": 1,
+      "t": "Fires each shell as a spread of smaller projectiles, in the pattern set below. A bomb chute drops its bomblets instead.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles_v2": {
+      "v": 1,
+      "t": "Projectiles: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunProjectiles_v2_tip": {
+      "v": 2,
+      "t": "How many projectiles the shotgun fires each shell as. Each carries an equal share of the shell. A shell with too little in it for that many fires fewer.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape_v2": {
+      "v": 1,
+      "t": "Spread shape",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_ShotgunShape_v2_tip": {
+      "v": 1,
+      "t": "The shape the shotgun's projectiles spread in, centred on where the barrel points",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

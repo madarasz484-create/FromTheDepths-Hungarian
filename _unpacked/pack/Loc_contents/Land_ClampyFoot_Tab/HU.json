@@ -1,0 +1,95 @@
+{
+  "Items": {
+    "Button_ApplyToAll": {
+      "v": 1,
+      "t": "Alkalmazás az összesre",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ApplyToAll_Tip": {
+      "v": 2,
+      "t": "Apply these settings to every clampy foot on the vehicle. Each foot keeps its own leg name.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ApplyToAllOnObject": {
+      "v": 1,
+      "t": "Apply to all on this object",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ApplyToAllOnObject_Tip": {
+      "v": 3,
+      "t": "Apply these settings to the clampy feet on this part of the vehicle, usually the rest of this leg. Each foot keeps its own leg name.",
+      "s": 0,
+      "d": ""
+    },
+    "FootConfiguration_Title": {
+      "v": 1,
+      "t": "Foot configuration",
+      "s": 0,
+      "d": ""
+    },
+    "FootConfiguration_Tip": {
+      "v": 1,
+      "t": "Foot specific configuration",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace": {
+      "v": 1,
+      "t": "Record what the feet are doing",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace_Tip": {
+      "v": 2,
+      "t": "Log a few seconds of every clamped foot: the weight on it, the force it asked for against what it got, and how hard the attitude controller is working. Useful when a walker bounces or won't settle. Drive the vehicle while it records.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Gait": {
+      "v": 2,
+      "t": "Give this foot the same leg name as the hip above it, and set the planted window to the part of the cycle that leg is standing on. If the hip's stance is 0.6, this foot is planted from 0 to 0.6.\n\nWithout a leg name, every foot plants and lifts at the same time and the walker can't walk.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Ground": {
+      "v": 2,
+      "t": "Grip sets how hard the vehicle can accelerate: about this many g with every foot planted. A foot that isn't touching the ground can't push at all.\n\nThe turn and lean limits are the fastest the controls will turn or lean the vehicle, in degrees a second. Zero means no limit.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Gait": {
+      "v": 1,
+      "t": "Walk cycle timing",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Gait_Tip": {
+      "v": 1,
+      "t": "Time this foot against a walk cycle, so it plants and lifts in step with its leg",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ground": {
+      "v": 1,
+      "t": "Standing on the ground",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Ground_Tip": {
+      "v": 2,
+      "t": "How hard this foot can push on what it is standing on, and how fast the controls may turn and lean the vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip": {
+      "v": 1,
+      "t": "Grip",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

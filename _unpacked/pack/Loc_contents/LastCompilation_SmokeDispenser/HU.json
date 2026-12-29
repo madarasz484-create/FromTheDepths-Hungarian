@@ -1,0 +1,329 @@
+{
+  "Items": {
+    "Attribute_FractionOfFuel": {
+      "v": 2,
+      "t": "<<Fraction of material>>: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FractionOfFuel_tip": {
+      "v": 2,
+      "t": "Do not deploy smoke when available material on the vehicle drops below this fraction of the maximum",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FuelUsePerSecond": {
+      "v": 2,
+      "t": "<<Material use per second>>: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FuelUsePerSecond_tip": {
+      "v": 4,
+      "t": "Material used each second. More material makes thicker smoke, up to a full strength screen at the top of the slider.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WarnerTriggersSmoke": {
+      "v": 1,
+      "t": "<<Warner triggers smoke for>>: {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WarnerTriggersSmoke_tip": {
+      "v": 1,
+      "t": "On receiving a laser warner or ACB signal the dispenser will work for this amount of time before shutting off.",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Smoke dispenser",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 3,
+      "t": "Deploys smoke that disrupts lasers, reducing their armour piercing. Can be automated with a laser warner",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_DeployingSmoke": {
+      "v": 1,
+      "t": "<<Active>>, deploying smoke for <<{0}>> seconds",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_FuelUse": {
+      "v": 3,
+      "t": "Material use when active: <<{0}/s>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeStrength": {
+      "v": 2,
+      "t": "Smoke strength: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeReducesLaserAp": {
+      "v": 4,
+      "t": "Smoke reduces enemy laser intensity to : <<{0}%>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LaserDesignatorMissiles": {
+      "v": 2,
+      "t": "Inaccuracy added to laser designator missiles: <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQToConfigure": {
+      "v": 1,
+      "t": "Press <<Q>> to configure the smoke dispenser",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeVisualDetection": {
+      "v": 2,
+      "t": "Inaccuracy added to visual detection, theirs and <<your own>>: <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeVisualRange": {
+      "v": 1,
+      "t": "Visual detection range increase (when above water): <<{0}m>>",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Deploy": {
+      "v": 1,
+      "t": "Deploy now",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Deploy_tip": {
+      "v": 1,
+      "t": "A 0-tól eltérő bármely bevitel kiváltja ezt",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_JetFeeding": {
+      "v": 1,
+      "t": "<<Feeding>> a cloud <<{0}m>> away",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_JetRange": {
+      "v": 2,
+      "t": "The jet feeds its cloud out to <<{0}m>>. Past that it leaves the cloud to fade and starts another.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmokeCloudRate": {
+      "v": 1,
+      "t": "Lays a <<{0}m>> cloud every <<{1}s>>, each lasting <<{2}s>>. Clouds stay where they are laid, so a moving vehicle drives out of its own screen.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SmotheredNoSmoke": {
+      "v": 1,
+      "t": "<<Covered>> by another dispenser within {0}m, so nothing is being laid",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Alignment": {
+      "v": 1,
+      "t": "Pattern aligned to",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Alignment_tip": {
+      "v": 1,
+      "t": "What the pattern's length, bearing and rotation are measured from",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BurstHeight": {
+      "v": 1,
+      "t": "<<Burst height>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BurstHeight_tip": {
+      "v": 1,
+      "t": "How far above the dispenser the canisters burst. Canisters that would burst under the water don't fire.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CloudRadius": {
+      "v": 1,
+      "t": "<<Cloud radius>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_CloudRadius_tip": {
+      "v": 2,
+      "t": "How big each cloud is. A bigger cloud is no thicker and costs more material, by its area.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Mode": {
+      "v": 1,
+      "t": "Mode",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Mode_tip": {
+      "v": 1,
+      "t": "Lay smoke where the dispenser is, or launch smoke canisters in a pattern around the vehicle",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternBearing": {
+      "v": 1,
+      "t": "<<Pattern bearing>>: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternBearing_tip": {
+      "v": 1,
+      "t": "Which way the pattern is from the vehicle, clockwise seen from above. 0 is ahead, 90 to the right, 180 behind.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternDistance": {
+      "v": 1,
+      "t": "<<Pattern distance>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternDistance_tip": {
+      "v": 1,
+      "t": "How far from the dispenser the middle of the pattern is when the canisters burst. It moves with the vehicle, so a moving vehicle still gets its smoke where it is set.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternLength": {
+      "v": 1,
+      "t": "<<Pattern length>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternLength_tip": {
+      "v": 1,
+      "t": "How long the pattern is. It grows by itself if the clouds would otherwise land inside each other.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternRotation": {
+      "v": 1,
+      "t": "<<Pattern rotation>>: {0}°",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternRotation_tip": {
+      "v": 2,
+      "t": "Turns the pattern clockwise, seen from above. 0 runs its length along the vehicle's heading or course, and 90 lays a line across it.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternWidth": {
+      "v": 1,
+      "t": "<<Pattern width>>: {0} m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_PatternWidth_tip": {
+      "v": 1,
+      "t": "How wide the pattern is, across its length. It grows by itself if the clouds would otherwise land inside each other.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SalvoInterval": {
+      "v": 1,
+      "t": "<<Salvo interval>>: {0} s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_SalvoInterval_tip": {
+      "v": 1,
+      "t": "Seconds between salvos while the dispenser is active. It fires one as soon as it is switched on.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shape": {
+      "v": 1,
+      "t": "Pattern shape",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shape_tip": {
+      "v": 1,
+      "t": "The shape the clouds are laid in",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shells": {
+      "v": 1,
+      "t": "<<Canisters>>: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Shells_tip": {
+      "v": 1,
+      "t": "How many canisters each salvo fires. Each bursts into its own cloud. A vehicle can only have so many clouds in the air at once.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Salvo": {
+      "v": 1,
+      "t": "{0} of {1} canisters fire, costing {2} material a salvo. The furthest bursts after {3}s.",
+      "s": 0,
+      "d": ""
+    },
+    "Error_LauncherAllBlocked": {
+      "v": 1,
+      "t": "This vehicle blocks every smoke canister, so none will fire. Move the dispenser or change the pattern.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LauncherBlocked": {
+      "v": 1,
+      "t": "<<Blocked>>: this vehicle is in the way of {0} of {1} canisters, so they won't fire",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LauncherMaterial": {
+      "v": 1,
+      "t": "Material per canister: <<{0}>>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LauncherSalvo": {
+      "v": 1,
+      "t": "Fires <<{0}>> canisters every <<{1}s>> while active. Each bursts into a <<{2}m>> cloud.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_LauncherUnderwater": {
+      "v": 1,
+      "t": "<<Underwater>>: {0} canisters would burst under the water, so they won't fire",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_CoveredByAnotherDispenser2": {
+      "v": 1,
+      "t": "Another smoke dispenser covers this spot (within {0}m). While both are on, only that one lays smoke.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_LauncherBlocked": {
+      "v": 1,
+      "t": "This vehicle blocks {0} of {1} smoke canisters, so they won't fire. Move the dispenser or change the pattern.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

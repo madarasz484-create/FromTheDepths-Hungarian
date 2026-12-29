@@ -1,0 +1,65 @@
+{
+  "Items": {
+    "Return_Description": {
+      "v": 1,
+      "t": "A vezérelt {0} változásai.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TriggerPulse": {
+      "v": 1,
+      "t": "<color=orange>Trigger impulzus</color>. A 0-n kívül bármi más aktiválja a {0} kiválasztását a legördülő menüben. Nincs szüksége erre a bemenetre, ha a <<Cycling signal>> vagy a <<Selection signal>> jelet használja.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_CyclingSignal": {
+      "v": 1,
+      "t": "<color=orange>Kerékpáros jel</color>. Egész számra kerekítve, és egy új {0}-re vált. azaz az 1-es érték azt jelenti, hogy a következő {0}-t választja a listában, a -1 pedig azt jelenti, hogy az előző {0} a listában. Ha a <<Trigger pulse>> csatlakoztatva van, akkor ez csak akkor történik meg, ha az impulzus > 0. Ezt a bemenetet a rendszer figyelmen kívül hagyja, ha a <<Selection signal>> csatlakoztatva van.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_SelectionSignal": {
+      "v": 1,
+      "t": "<color=orange>Kiválasztási jel</color>. Egész számra kerekítve, és az új {0} kiválasztásához használt. azaz az 1 érték azt jelenti, hogy a lista első {0}-jét választja. Az 1 alatti érték nem tesz semmit. Ha az érték 3, de csak 2 {0} van, akkor visszafordul az első {0} kiválasztásához. Ha a <<Trigger pulse>> csatlakoztatva van, akkor ez csak akkor történik meg, ha az impulzus > 0. Ez a bemenet felülbírálja a <<Cycling signal>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IndexSelect": {
+      "v": 1,
+      "t": "{0} index kiválasztása\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IndexCycle": {
+      "v": 1,
+      "t": "{0} indexciklus\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_IDSelect": {
+      "v": 1,
+      "t": "{0} ID kiválasztása\n{1}\nId: {2}",
+      "s": 0,
+      "d": ""
+    },
+    "Return_Changer": {
+      "v": 1,
+      "t": "{0} váltó\n{1}",
+      "s": 0,
+      "d": ""
+    },
+    "String_WhatClickingDoes": {
+      "v": 1,
+      "t": "Válassza ki ezt a {0} <<Trigger pulse>> > 0 fogadásakor (ha nincs más bemenet csatlakoztatva)",
+      "s": 0,
+      "d": ""
+    },
+    "Display_OwnACharacterPackDlc": {
+      "v": 1,
+      "t": "<color=orange>Ennek a funkciónak a használatához karaktercsomag DLC-vel kell rendelkeznie.</color>",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

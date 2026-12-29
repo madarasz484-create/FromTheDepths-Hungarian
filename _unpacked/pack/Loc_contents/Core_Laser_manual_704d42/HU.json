@@ -1,0 +1,317 @@
+{
+  "Items": {
+    "description": {
+      "v": 1,
+      "t": "Lasers and how they work",
+      "s": 0,
+      "d": ""
+    },
+    "displayName": {
+      "v": 1,
+      "t": "Lasers",
+      "s": 0,
+      "d": ""
+    },
+    "674102b2-d976-4b62-8897-89e600c5bfa9_header": {
+      "v": 1,
+      "t": "What is it?",
+      "s": 0,
+      "d": ""
+    },
+    "674102b2-d976-4b62-8897-89e600c5bfa9_paragraph": {
+      "v": 1,
+      "t": "<<Lasers>> are a instantaneous hit weapon used for both offence and defence.",
+      "s": 0,
+      "d": ""
+    },
+    "7843e8e7-eb20-4b42-8eda-2b0c9e903e1b_header": {
+      "v": 1,
+      "t": "Headline features",
+      "s": 0,
+      "d": ""
+    },
+    "7843e8e7-eb20-4b42-8eda-2b0c9e903e1b_paragraph": {
+      "v": 1,
+      "t": "<<Design>> your <<Lasers>> to fire either a <<Continuous beam>> or <<Pulsed beam>>. With enough engine power they can deal devastating amounts of damage.",
+      "s": 0,
+      "d": ""
+    },
+    "97c6a652-ed8a-440f-ac6a-bfb261ba5fb6_header": {
+      "v": 1,
+      "t": "Laser fundamentals",
+      "s": 0,
+      "d": ""
+    },
+    "f53a1217-bd3f-42e4-bb21-ee0957d17e53_header": {
+      "v": 1,
+      "t": "Two classes of components",
+      "s": 0,
+      "d": ""
+    },
+    "f53a1217-bd3f-42e4-bb21-ee0957d17e53_paragraph": {
+      "v": 1,
+      "t": "The <<Multipurpose Laser>> component is the main component for growing and storing laser energy. <<Laser Combiner>> and <<Laser Missile Defence>> components are the main components that actually USE laser energy. The two sets of components are clearly related but can be treated quite separately.",
+      "s": 0,
+      "d": ""
+    },
+    "6e82b109-e197-44c3-94a8-27cef4059450_header": {
+      "v": 1,
+      "t": "Growing laser energy",
+      "s": 0,
+      "d": ""
+    },
+    "414e8c18-d3ec-421c-884b-097cb0c1030d_header": {
+      "v": 1,
+      "t": "Multipurpose Laser",
+      "s": 0,
+      "d": ""
+    },
+    "414e8c18-d3ec-421c-884b-097cb0c1030d_paragraph": {
+      "v": 1,
+      "t": "The <<Multipurpose Laser>> is the main component used in growing and storing laser energy. Each <<Multipurpose laser>> can have many <<Laser Couplers>> under it's control.",
+      "s": 0,
+      "d": ""
+    },
+    "577de1f0-4f61-46ad-b0ac-3013224662a6_header": {
+      "v": 1,
+      "t": "Laser coupler",
+      "s": 0,
+      "d": ""
+    },
+    "577de1f0-4f61-46ad-b0ac-3013224662a6_paragraph": {
+      "v": 1,
+      "t": "The <<Laser Coupler>> component connects to many <<Laser Cavity Arms>> and harnesses all of their energy. Placing <<Q Switch>> components on the <<Laser Coupler>> will turn the laser beam from a <<Continuous Wave Beam>> into a <<Pulsed Beam>>.",
+      "s": 0,
+      "d": ""
+    },
+    "9bd810b2-362f-4259-9a04-8858d065984a_header": {
+      "v": 1,
+      "t": "Laser Cavity Arm",
+      "s": 0,
+      "d": ""
+    },
+    "9bd810b2-362f-4259-9a04-8858d065984a_paragraph": {
+      "v": 1,
+      "t": "The <<Laser Cavity Arm>> is a chain of <<Laser Cavity>> components and is the store of all laser energy in the system.",
+      "s": 0,
+      "d": ""
+    },
+    "630f61d9-910c-478a-a72a-d3f4f624c0b1_header": {
+      "v": 1,
+      "t": "Laser Cavity",
+      "s": 0,
+      "d": ""
+    },
+    "630f61d9-910c-478a-a72a-d3f4f624c0b1_paragraph": {
+      "v": 1,
+      "t": "The <<Laser Cavity>> component stores <<Laser Energy>>. It is charged by <<Laser Pump>> components. Can only be connected in straight lines to form <<Cavity Arms>>.",
+      "s": 0,
+      "d": ""
+    },
+    "42e49587-c388-42b5-920e-8f5cd42827a0_header": {
+      "v": 1,
+      "t": "Laser Pump",
+      "s": 0,
+      "d": ""
+    },
+    "42e49587-c388-42b5-920e-8f5cd42827a0_paragraph": {
+      "v": 1,
+      "t": "The <<Laser Pump>> component uses <<Power>> from the <<Engines>> of the vehicle to pump <<Laser Energy>> into the <<Laser Cavity>> components. These are crucial. Standard <<Laser Cavity>> blocks can have four pumps connected to them; single-input cavity blocks can only have one, but contribute more storage. The storage cavity has even more storage, but can't connect to pumps.",
+      "s": 0,
+      "d": ""
+    },
+    "212fbf70-b211-4aa7-a0bb-fbf6a9a51e87_header": {
+      "v": 1,
+      "t": "Frequency Doubler",
+      "s": 0,
+      "d": ""
+    },
+    "212fbf70-b211-4aa7-a0bb-fbf6a9a51e87_paragraph": {
+      "v": 1,
+      "t": "The <<Frequency Doubler>> component can be placed in the <<Laser Cavity Arm>> and increases the <<Armour Piercing>> value of the <<Laser Energy>> stored in that <<Laser Cavity Arm>>. The final AP depends on the ratio of <<Frequency Doubler>> components to the volume of <<Laser Pump>> components.",
+      "s": 0,
+      "d": ""
+    },
+    "053a6f54-6a44-4f58-a3a5-ab89853852d3_header": {
+      "v": 1,
+      "t": "Destabiliser",
+      "s": 0,
+      "d": ""
+    },
+    "053a6f54-6a44-4f58-a3a5-ab89853852d3_paragraph": {
+      "v": 1,
+      "t": "The <<Laser Destabiliser>> component can also be placed in the <<Laser Cavity Arm>> and increases the fraction of <<Laser Energy>> that is output with each firing. Lasers generally work best if each <<Laser Cavity Arm>> has the same number of destabilisers, and the same ratio of pumps to storage capacity.",
+      "s": 0,
+      "d": ""
+    },
+    "f7736721-215a-44c4-83b9-5c45eeb1219a_header": {
+      "v": 1,
+      "t": "Q Switch",
+      "s": 0,
+      "d": ""
+    },
+    "f7736721-215a-44c4-83b9-5c45eeb1219a_paragraph": {
+      "v": 1,
+      "t": "The <<Q Switch>> component can be placed on the <<Laser Coupler>> and turns the laser from a <<Continuous Wave Beam>> into a <<Pulsed Beam>>. Up to four <<Q Switches>> can be placed on a <<Laser Coupler>> and the more you have the faster the beam will fire. The faster the beam fires the less energy is in the beam but the more efficient the energy use is. Low <<Q Switch>> counts give better penetration but increase the risk of overpenetrating the target; they are best suited to dealing critical damage through heavy armor, while 4-Q and <<Continuous Wave Beam>> lasers avoid wasting damage and are better at stripping off vulnerable surface blocks. All combiners and missile defense nodes share a cooldown; they can all fire in the same frame, but if one fires while others don't have a target they need to wait for the next pulse to fire.",
+      "s": 0,
+      "d": ""
+    },
+    "142c17c7-76b0-41c5-86d2-a9ab9e51d7a2_header": {
+      "v": 1,
+      "t": "Regulators",
+      "s": 0,
+      "d": ""
+    },
+    "142c17c7-76b0-41c5-86d2-a9ab9e51d7a2_paragraph": {
+      "v": 1,
+      "t": "By default, each shot from a laser consumes a certain proportion of available energy from each cavity. This means that as the cavity drains the damage of each shot goes down. Regulators allow instead using a proportion of total damage, as well as setting a minimum energy per shot and holding fire until the cavity recharges. This allows creating burst lasers, which fire in rapid clusters of shots to improve penetration.",
+      "s": 0,
+      "d": ""
+    },
+    "d0da7de0-e56b-4937-92cc-0593dd9a7b47_header": {
+      "v": 1,
+      "t": "Laser Missile Defence",
+      "s": 0,
+      "d": ""
+    },
+    "d0da7de0-e56b-4937-92cc-0593dd9a7b47_paragraph": {
+      "v": 1,
+      "t": "The <<Missile Defence>> component can be placed on a <<Laser Connector>> and will fire on missiles that the <<Missile Detector>> provides target data for.",
+      "s": 0,
+      "d": ""
+    },
+    "504d01bb-3863-4e45-9487-60354e4cf039_header": {
+      "v": 1,
+      "t": "Firing laser weapons",
+      "s": 0,
+      "d": ""
+    },
+    "7a50ca04-2831-42a8-972e-aeafb45b2f61_header": {
+      "v": 1,
+      "t": "Laser Combiner",
+      "s": 0,
+      "d": ""
+    },
+    "7a50ca04-2831-42a8-972e-aeafb45b2f61_paragraph": {
+      "v": 1,
+      "t": "The <<Laser Combiner>> component is the main component of the <<Laser Weapon>>.",
+      "s": 0,
+      "d": ""
+    },
+    "6a832bc0-7834-406c-ab8a-f11b3478c308_header": {
+      "v": 1,
+      "t": "Laser optics",
+      "s": 0,
+      "d": ""
+    },
+    "6a832bc0-7834-406c-ab8a-f11b3478c308_paragraph": {
+      "v": 1,
+      "t": "Laser optics are placed in front of the <<Laser combiner>> to modify the field of fire and the accuracy of the beam.",
+      "s": 0,
+      "d": ""
+    },
+    "465caba9-cbab-4dcd-a763-19f5cebabe7c_header": {
+      "v": 1,
+      "t": "Connecting to laser",
+      "s": 0,
+      "d": ""
+    },
+    "465caba9-cbab-4dcd-a763-19f5cebabe7c_paragraph": {
+      "v": 1,
+      "t": "Place the <<Laser Combiner>> on the <<Multipurpose Laser>> or on one of the <<Laser connector>> components to connect it to the <<Laser Energy>> it needs.",
+      "s": 0,
+      "d": ""
+    },
+    "ce625040-45d1-4d64-919d-72bbe0bdcfd1_header": {
+      "v": 1,
+      "t": "Firing the weapon",
+      "s": 0,
+      "d": ""
+    },
+    "ce625040-45d1-4d64-919d-72bbe0bdcfd1_paragraph": {
+      "v": 1,
+      "t": "See the <<Weapon Control Tab>> of this help document for information on firing the laser.",
+      "s": 0,
+      "d": ""
+    },
+    "afb40ab1-c79e-44ae-9c6c-32c8dca0ea73_header": {
+      "v": 1,
+      "t": "Laser defences",
+      "s": 0,
+      "d": ""
+    },
+    "3d591891-3453-455f-9dbf-aed087b53efc_header": {
+      "v": 1,
+      "t": "Füst",
+      "s": 0,
+      "d": ""
+    },
+    "3d591891-3453-455f-9dbf-aed087b53efc_paragraph": {
+      "v": 1,
+      "t": "Smoke reduces the AP of all lasers (friendly and hostile) that pass through it, with diminishing returns: weak smoke may achieve a 70% reduction, while heavy smoke reaches about 85% reduction. The effect of smoke is reduced as vehicle speed increases.",
+      "s": 0,
+      "d": ""
+    },
+    "6837e1d3-6006-49d6-9676-1af6fc046c6c_header": {
+      "v": 1,
+      "t": "Shields",
+      "s": 0,
+      "d": ""
+    },
+    "6837e1d3-6006-49d6-9676-1af6fc046c6c_paragraph": {
+      "v": 1,
+      "t": "Shields reduce the AP of incoming, but not outgoing, lasers. The effect is generally smaller than smoke for slow vehicles but is not reduced by speed; it also stacks with smoke, but is subject to the same diminishing returns.",
+      "s": 0,
+      "d": ""
+    },
+    "27fcf35e-570b-4206-9a2e-7bf66942feed_header": {
+      "v": 1,
+      "t": "Tips",
+      "s": 0,
+      "d": ""
+    },
+    "34ab7af9-c976-4f83-b1b5-37b4a37d6600_header": {
+      "v": 1,
+      "t": "Uses",
+      "s": 0,
+      "d": ""
+    },
+    "34ab7af9-c976-4f83-b1b5-37b4a37d6600_paragraph": {
+      "v": 1,
+      "t": "Lasers' primary strength is precision--they are the most accurate weapon and hit instantly, allowing accurate fire on maneuvering targets.They can also be configured for extreme penetration, either with a single <<Q Switch>> and slow fire rate for penetrating single shots or a <<Regulator>> for a burst of individually weaker shots. This makes them excellent for disabling evasive targets, damaging engines or custom jets to allow more damaging weapons to finish the target off.",
+      "s": 0,
+      "d": ""
+    },
+    "ca3896c1-3c3c-4f67-a735-568b363f72e1_header": {
+      "v": 1,
+      "t": "Consume all energy",
+      "s": 0,
+      "d": ""
+    },
+    "ca3896c1-3c3c-4f67-a735-568b363f72e1_paragraph": {
+      "v": 1,
+      "t": "It's possible to build a laser that can't consume energy as fast as the pumps can replenish it, wasting pumping capacity and limiting damage output--this is happening if the cavities fully recharge between shots. There are three ways of counteracting this. First, add storage; energy drain is proportional to storage capacity. Second, add a (or more) <<Destabiliser>>; this increases the proportion of energy drained with each shot. Lastly, increase the number of combiners; each combiner drains the same amount of energy, so adding a combiner increases the energy consumption rate.",
+      "s": 0,
+      "d": ""
+    },
+    "0e5e957c-c5dc-4ad8-97b8-615260d01b7a_header": {
+      "v": 1,
+      "t": "Use the right amount of AP",
+      "s": 0,
+      "d": ""
+    },
+    "0e5e957c-c5dc-4ad8-97b8-615260d01b7a_paragraph": {
+      "v": 1,
+      "t": "Laser damage is proportional to the number of pumps if the AP exceeds the target's AC (accounting for AP reduction from <<Smoke>> and <<Shields>>, and to the number of frequency doublers if not. This means that lasers are most efficient when the AP matches the target's AC. Against targets that don't use laser defenses (typical for small aircraft) 40 AP is sufficient, but such a laser will struggle against heavy armor and laser defenses. 200 AP is enough to deal full damage to metal through moderate smoke, and more than 400 AP is rarely useful.",
+      "s": 0,
+      "d": ""
+    },
+    "categoryName": {
+      "v": 1,
+      "t": "Fegyverek",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

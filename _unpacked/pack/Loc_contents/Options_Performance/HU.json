@@ -1,0 +1,233 @@
+{
+  "Items": {
+    "SpecialName": {
+      "v": 1,
+      "t": "Performance",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Change settings to increase the performance at the expense of visual quality",
+      "s": 0,
+      "d": ""
+    },
+    "Tab_Description": {
+      "v": 2,
+      "t": "These options allow you to tune certain settings to maximise the performance of the game on your computer. Reducing low LOD rendering distance, particle factor and trail length factor will help. Increasing the degraded mode FPS and the desired minimum FPS should also help.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_DecreaseForBetterPerformance": {
+      "v": 1,
+      "t": "Decrease these for better performance...",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_LowLODDistance": {
+      "v": 2,
+      "t": "Low LOD distance {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_LowLODDistance_Tip": {
+      "v": 1,
+      "t": "The distance above which vehicles are rendered with a lower level of detail",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleFactor": {
+      "v": 1,
+      "t": "Particle factor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleFactor_Tip": {
+      "v": 1,
+      "t": "Decrease the number of particles used in particle systems.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_TrailLengthFactor": {
+      "v": 1,
+      "t": "Trail length factor {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_TrailLengthFactor_Tip": {
+      "v": 1,
+      "t": "Decrease the length of trails.",
+      "s": 0,
+      "d": ""
+    },
+    "Section_IncreaseForBetterPerformance": {
+      "v": 1,
+      "t": "Increase these for better performance...",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_DegradedMode": {
+      "v": 1,
+      "t": "Degraded mode FPS {0} Hz",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_DegradedMode_Tip": {
+      "v": 1,
+      "t": "The frame rate below which degraded mode will be entered.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MinFPS": {
+      "v": 1,
+      "t": "Desired minimum FPS {0} Hz",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MinFPS_Tip": {
+      "v": 1,
+      "t": "The frame rate below which the game will slow the speed of time in order to maintain the FPS.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleEmittersNumber": {
+      "v": 1,
+      "t": "Auto-regulate particles emitters {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleEmittersNumber_Total": {
+      "v": 1,
+      "t": " (active particle emitters: {0})",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ParticleEmittersNumber_Tip": {
+      "v": 2,
+      "t": "Will auto-regulate the particle emitters (if there are more particle emitters than this number, they will emit less particles than normal), max value means no regulation",
+      "s": 0,
+      "d": ""
+    },
+    "Section_FrameRate": {
+      "v": 1,
+      "t": "Frame rate",
+      "s": 0,
+      "d": ""
+    },
+    "Section_Rendering": {
+      "v": 1,
+      "t": "Rendering",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BlockMeshLods": {
+      "v": 1,
+      "t": "Simpler block meshes at a distance",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_BlockMeshLods_Tip": {
+      "v": 2,
+      "t": "Use simpler block shapes once the vehicle is too far away to tell the difference. Mostly affects detailed parts like CRAM pellets and engine components.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FaceCulling": {
+      "v": 1,
+      "t": "Hide fully enclosed blocks",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FaceCulling_Tip": {
+      "v": 2,
+      "t": "Blocks sealed in on all six sides by solid neighbours are not drawn. Saves a lot of triangles on heavily armoured vehicles. Turn it off if you think it is hiding something it shouldn't.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FrameRateCapOrNone": {
+      "v": 1,
+      "t": "Frame rate cap {0} fps (0 is none)",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_FrameRateCap_Tip": {
+      "v": 2,
+      "t": "The most frames a second the game draws. Lower saves power and heat when the game runs faster than you need. All the way left is no cap.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MeshLodDistance1": {
+      "v": 1,
+      "t": "Simpler block meshes from {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MeshLodDistance1_Tip": {
+      "v": 2,
+      "t": "Distance at which the first simpler block mesh is used. Lower is faster. Capped by the low LOD distance, where the whole vehicle becomes boxes.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MeshLodDistance2": {
+      "v": 1,
+      "t": "Simplest block meshes from {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_MeshLodDistance2_Tip": {
+      "v": 1,
+      "t": "Distance at which the second, coarsest block mesh is used, for parts that have one. Never comes in nearer than the first.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_PerformanceProbe": {
+      "v": 1,
+      "t": "Log where frame time goes",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_PerformanceProbe_Tip": {
+      "v": 1,
+      "t": "Every ten seconds, writes a line to the game's log file (in the Logs folder) with the frame rate, the slowest frames, and how each frame's time was spent. Send the log with a performance report.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ShowProximityFuseCones": {
+      "v": 1,
+      "t": "Show proximity fuse cones",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_ShowProximityFuseCones_Tip": {
+      "v": 2,
+      "t": "Missiles with a proximity fuse draw the fuse's search cone in faint red lines while near an enemy vehicle and close to the camera. Display only. It never changes when a fuse goes off.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SkipVehiclesOutOfSight": {
+      "v": 1,
+      "t": "Skip vehicles out of sight",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_SkipVehiclesOutOfSight_Tip": {
+      "v": 2,
+      "t": "Vehicles the camera cannot see, and whose shadows it cannot see, are not drawn. Turn it off if a vehicle or its shadow appears a moment late at the edge of the screen.",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_VSync": {
+      "v": 1,
+      "t": "Vertical sync",
+      "s": 0,
+      "d": ""
+    },
+    "Setting_VSync_Tip": {
+      "v": 1,
+      "t": "Shows each frame only when the screen is ready for it. Turn it on if the picture splits into offset bands when the camera moves (tearing). It can lower the frame rate in heavy battles.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

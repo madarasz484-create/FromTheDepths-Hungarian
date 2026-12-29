@@ -1,0 +1,113 @@
+{
+  "Items": {
+    "Check_AtCap": {
+      "v": 2,
+      "t": "{0} is at its gearbox power cap of {1} (3 × the energy it stores). More shaft parts raise the cap. More pistons keep it full.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_AtCapAfterOthers": {
+      "v": 2,
+      "t": "{0} gives its gearbox what is left after its transmissions, propellers, drills and generators take {2} a second. The cap is {1} (3 × the energy it stores). More shaft parts or more pistons raise it.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_BeltSuspended": {
+      "v": 1,
+      "t": "{0}: {1} belt wheel(s) are off their belt, because the shafts' maximum RPM differ. The belt rejoins by itself when they match again.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Belted": {
+      "v": 1,
+      "t": "{0} is belted to {1}: they must keep the same maximum RPM. While a gearbox RPM limit, gear ratio or motor ratio makes them differ, the belt is off.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Friction": {
+      "v": 2,
+      "t": "{0} loses {1} a second to friction, {2}% of what goes in. Friction goes with shaft speed, and a full shaft turns at top speed even when nothing needs the power. A lower gearbox RPM limit cuts friction in proportion, but cuts the stored energy and power cap with its square.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Idle": {
+      "v": 2,
+      "t": "{0}: its {1} boiler(s) are idle. The pressure is full and nothing is taking the steam.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_NoBoiler": {
+      "v": 1,
+      "t": "No boiler: nothing makes steam. A boiler needs a burner and a pipe to the pistons or turbines.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_OneRequest": {
+      "v": 2,
+      "t": "{0}: its {1} propellers share one speed. The shaft takes the largest request, now {2}% from {3}. Differential steering needs a shaft each.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_OpenFaces": {
+      "v": 1,
+      "t": "{0} has {1} open pipe face(s): it leaks {2} steam a second, even with nothing running.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_PropOnGearbox": {
+      "v": 2,
+      "t": "{0}: its {1} propeller(s) sit on a gearbox shaft, so they always run forward at full shaft speed and their control does nothing. Put them behind a transmission to throttle them.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_TransmissionRate": {
+      "v": 2,
+      "t": "The transmission on {0} moves {1} of the {2} a second it can, so its propellers and drills cannot speed up any faster. A larger transmission moves more.",
+      "s": 0,
+      "d": ""
+    },
+    "Check_Venting": {
+      "v": 1,
+      "t": "{0} vents {1}% of the steam that enters it. Second-stage pistons on the exhausts would turn some of that into work.",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_Gearbox": {
+      "v": 1,
+      "t": "gearbox",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_Motor": {
+      "v": 1,
+      "t": "motor",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_None": {
+      "v": 1,
+      "t": "no governor",
+      "s": 0,
+      "d": ""
+    },
+    "Governor_Transmission": {
+      "v": 1,
+      "t": "transmission",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Network": {
+      "v": 1,
+      "t": "Network {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Name_Shaft": {
+      "v": 1,
+      "t": "Shaft {0}",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

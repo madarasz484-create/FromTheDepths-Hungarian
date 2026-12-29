@@ -1,0 +1,503 @@
+{
+  "Items": {
+    "Button_Configure": {
+      "v": 1,
+      "t": "Set the whole machine up to walk",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Configure_Tip": {
+      "v": 1,
+      "t": "Find, measure and phase every leg for the gait above, and copy grip to every foot. Overwrites hand-tuned legs, so press this before tuning, not after. Details go to the log.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace": {
+      "v": 1,
+      "t": "Record the gait for {0} seconds",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Trace_Tip": {
+      "v": 1,
+      "t": "Log {0} seconds of every leg, per axis per physics step: cycle position, phase, stance, and where the foot is asked to go against where it is. Unlike the clampy foot's recording, this includes feet in the air. Walk, stop, and let it run on.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Attitude": {
+      "v": 1,
+      "t": "Tipped {0}° nose down and {1}° onto its left, sitting {2}m up",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Channel": {
+      "v": 1,
+      "t": "Driving channel '{0}'",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Clash": {
+      "v": 1,
+      "t": "<!{0} drivers are set to '{1}'!> Only the first runs. Give each its own name.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Grip": {
+      "v": 2,
+      "t": "Grip limits acceleration: roughly this many g with every foot planted. The setup button copies it to every clampy foot. If the walker moves slower than its legs step, the feet are slipping: raise it.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HeightError": {
+      "v": 1,
+      "t": ", which is {0}m off the ride height",
+      "s": 0,
+      "d": ""
+    },
+    "Display_HowTo": {
+      "v": 1,
+      "t": "Setting up by hand: pick Manual and turn on 'always run'. On each joint's Gait tab, give one side phase 0 and the other 0.5, and plant each clampy foot over the part of the cycle its leg sweeps. Turn 'always run' off when done.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Intro": {
+      "v": 1,
+      "t": "Runs one walk cycle on a named channel. Every ball joint, spin block and clampy foot on that channel follows it at its own phase.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Left": {
+      "v": 1,
+      "t": "balra",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoChannel": {
+      "v": 1,
+      "t": "No channel name set, so nothing can follow this driver",
+      "s": 0,
+      "d": ""
+    },
+    "Display_NoSidestep": {
+      "v": 1,
+      "t": "Not being asked to sidestep.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Pattern": {
+      "v": 2,
+      "t": "Pick a gait, then press 'Set the whole machine up to walk'. It finds every leg (a joint, a joint below it, a clampy foot at the bottom), measures it, and phases it by where it sits on the walker.\n\nTrot suits most walkers. Wave keeps the most feet down, so use it if the walker falls over. Press again after changing the gait or adding or losing a leg.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Position": {
+      "v": 1,
+      "t": "Cycle position {0} of 1",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Rate": {
+      "v": 1,
+      "t": "Running at {0} cycles per second",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Right": {
+      "v": 1,
+      "t": "jobbra",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Sidestep": {
+      "v": 1,
+      "t": "Sidestepping {0} to the {1}; legs aiming {2}° off straight ahead.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepNotAiming": {
+      "v": 1,
+      "t": " The legs are not aiming, so it will not move sideways.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedCould": {
+      "v": 2,
+      "t": " The legs could follow {0} cycles/s (about {1}m/s). Raise the cycle rate.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedNow": {
+      "v": 1,
+      "t": "Full throttle: about {0}m/s ({1}m per cycle at {2} cycles/s).",
+      "s": 0,
+      "d": ""
+    },
+    "Display_StandHeight": {
+      "v": 2,
+      "t": "Stand height, as a share of leg reach. Too tall and the legs have no room to step, so the walker shakes at high cadence. Start around 0.75. Zero keeps the height the legs are built at.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Stride": {
+      "v": 1,
+      "t": "Each leg's stride is measured from its reach at setup. This sets how much of it the legs give up at low throttle; zero keeps the full stride at any speed. Speed is stride times cadence, so turning this up makes low throttle much slower.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Legs": {
+      "v": 1,
+      "t": "Legs following this channel",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Legs_Tip": {
+      "v": 1,
+      "t": "Every axis following this channel and where it is in the cycle. Turn on 'always run' to check the spacing",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Now": {
+      "v": 1,
+      "t": "Running now",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Now_Tip": {
+      "v": 1,
+      "t": "What the cycle is doing at this moment",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Pattern": {
+      "v": 1,
+      "t": "How this machine walks",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Pattern_Tip": {
+      "v": 1,
+      "t": "Pick a gait, then press the setup button to fit every leg to it",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_None": {
+      "v": 1,
+      "t": "Nothing follows this channel yet. Put this channel name on a joint's Gait tab.",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Numbered": {
+      "v": 1,
+      "t": "Leg {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Planted": {
+      "v": 1,
+      "t": "planted",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Row": {
+      "v": 1,
+      "t": "{0} {1}: phase {2}, at {3} of its cycle, {4}",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Swinging": {
+      "v": 1,
+      "t": "swinging",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Swivel": {
+      "v": 1,
+      "t": "swivel",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Tilt": {
+      "v": 1,
+      "t": "tilt",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Unnumbered": {
+      "v": 1,
+      "t": "Unnumbered leg",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Alternating": {
+      "v": 1,
+      "t": "Alternating (by leg number)",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Alternating_Tip": {
+      "v": 2,
+      "t": "Old pattern: odd leg numbers step, then even. Kept for older walkers. Use Trot instead.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Amble": {
+      "v": 1,
+      "t": "Amble",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Amble_Tip": {
+      "v": 2,
+      "t": "A pace with each side's legs slightly out of step, so the walker is never on one side alone. Much steadier than a pace.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Bound": {
+      "v": 1,
+      "t": "Bound",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Bound_Tip": {
+      "v": 1,
+      "t": "Front legs together, then back legs together.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_FrontThenBack": {
+      "v": 1,
+      "t": "Front then back",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_FrontThenBack_Tip": {
+      "v": 2,
+      "t": "Front half steps, then back half, ignoring sides. For walkers without two matching sides, like a tripod.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Gallop": {
+      "v": 1,
+      "t": "Gallop",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Gallop_Tip": {
+      "v": 2,
+      "t": "Back legs, then front, one side leading. Fastest and least stable, often on two feet or fewer.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Manual": {
+      "v": 1,
+      "t": "Manual",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Manual_Tip": {
+      "v": 1,
+      "t": "Leave each joint's phase as typed.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Pace": {
+      "v": 1,
+      "t": "Pace",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Pace_Tip": {
+      "v": 2,
+      "t": "Both legs on a side together. The walker rolls from side to side.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Ripple": {
+      "v": 1,
+      "t": "Ripple round the machine",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Ripple_Tip": {
+      "v": 1,
+      "t": "One leg at a time round the outside, each handing over to its neighbour. The steadiest gait for an odd number of legs.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot": {
+      "v": 1,
+      "t": "Trot",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition": {
+      "v": 1,
+      "t": "Wave",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialDescription": {
+      "v": 1,
+      "t": "The clock for a walk cycle",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Gait driver",
+      "s": 0,
+      "d": ""
+    },
+    "Legs_Roll": {
+      "v": 1,
+      "t": "tekercs",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Stroke": {
+      "v": 1,
+      "t": "Hip stroke: how hips with their feet out to the side carry the foot forward and back. Yaw and Both need a ball joint hip hung down its stalk. Other legs keep Roll.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Wave": {
+      "v": 1,
+      "t": "Insect tripod: 0.5 and 0.5. Tetrapod: 0.33 and 0.33. Millipede: 0.1 and 0. Centipede: 0.1 and 0.5, front to back.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Metachronal": {
+      "v": 1,
+      "t": "Metachronal wave",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Metachronal_Tip": {
+      "v": 1,
+      "t": "A wave of steps down each side, spaced as you set below. Covers insects, millipedes and centipedes.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Tetrapod": {
+      "v": 1,
+      "t": "Tetrapod",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Tetrapod_Tip": {
+      "v": 1,
+      "t": "Legs swing in diagonal pairs, three beats a cycle, so four feet are always down. How insects walk slowly.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_Trot_Tip2": {
+      "v": 1,
+      "t": "Diagonal pairs together. Right for most walkers. On six legs it is an insect's tripod, on eight a spider's or scorpion's walk, on two a walk.",
+      "s": 0,
+      "d": ""
+    },
+    "Pattern_WaveByPosition_Tip2": {
+      "v": 1,
+      "t": "One foot at a time, back to front. Slowest and steadiest. A lizard's walk on four legs, a slow insect's on six.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Both": {
+      "v": 1,
+      "t": "Both",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Both_Tip": {
+      "v": 1,
+      "t": "Yaw and roll together, as a lizard's thigh moves.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Roll": {
+      "v": 1,
+      "t": "Tekercs",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Roll_Tip": {
+      "v": 1,
+      "t": "The leg turns about its own length, swinging the foot under it like a pendulum.",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Yaw": {
+      "v": 1,
+      "t": "Legyezőmozgás",
+      "s": 0,
+      "d": ""
+    },
+    "Stroke_Yaw_Tip": {
+      "v": 1,
+      "t": "The whole leg sweeps forward and back about the hip, as insects, spiders and crayfish step. Uses the ball joint's roll axis.",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Cycle": {
+      "v": 1,
+      "t": "The walk cycle",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Cycle_Tip": {
+      "v": 1,
+      "t": "How fast the cycle runs and what it answers to",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Speed3": {
+      "v": 1,
+      "t": "Speed is cycle rate times stride, so raise the cycle rate to go faster. You are warned when the legs need power to keep up.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpeedAtLimit3": {
+      "v": 1,
+      "t": " That is as fast as the legs follow for free. Faster costs power, shown on each joint.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_WalkingCost": {
+      "v": 1,
+      "t": " Holding the vehicle up costs {0} power while walking.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConfigureKeeping": {
+      "v": 1,
+      "t": "Set up, keeping my settings",
+      "s": 0,
+      "d": ""
+    },
+    "Button_ConfigureKeeping_Tip": {
+      "v": 1,
+      "t": "The same, but angle limits you have changed are left alone, and legs already set up keep their stand height, step height, knee direction, spread and foot offset. The stride is shortened to fit inside the limits. Details go to the log.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SidestepSpinBlocks": {
+      "v": 1,
+      "t": " {0} of {1} hips can't sidestep: a spin block hip only swings its leg one way. Ball joint hips can.",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip": {
+      "v": 1,
+      "t": "Grip on every foot",
+      "s": 0,
+      "d": ""
+    },
+    "Bar_Grip_Applied": {
+      "v": 1,
+      "t": "Set on every clampy foot as you move it.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

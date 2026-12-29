@@ -1,0 +1,977 @@
+{
+  "Items": {
+    "DropDown_InPlay": {
+      "v": 1,
+      "t": "In Play",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_InPlay_Tip": {
+      "v": 1,
+      "t": "Spawn this force in play. This is useful for player starting equipment. In Story missions and multiplayer maps all forces should be in play once spawned.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OfPlay": {
+      "v": 1,
+      "t": "Out Of Play",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_OfPlay_Tip": {
+      "v": 1,
+      "t": "Spawn this force out of play. This is the appropriate state for non player forces distance from the start location.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Prescribed": {
+      "v": 1,
+      "t": "Prescribed (no choice)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Prescribed_Tip": {
+      "v": 1,
+      "t": "The force is prescribed to the player and the blueprint cannot be changed.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Similar": {
+      "v": 1,
+      "t": "Similar (same type of constructable)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Similar_Tip": {
+      "v": 1,
+      "t": "The force can be changed but the player choice must be of the same type (vehicle, structure, fortress) as the original choice.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Optional": {
+      "v": 1,
+      "t": "Optional (remove or swap)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Optional_Tip": {
+      "v": 1,
+      "t": "The force can be removed from play completely or swapped for any other blueprint",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Cartesian": {
+      "v": 1,
+      "t": "Cartesian [Relative to Instance Reference Frame]",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Cartesian_Tip": {
+      "v": 1,
+      "t": "Specify a spawning rectangle in North, East, and Vertical axis, then optionally apply a rotation to it",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Polar": {
+      "v": 1,
+      "t": "Polar [Relative to Instance Reference Frame]",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Polar_Tip": {
+      "v": 1,
+      "t": "Specify a spawning slice relative to the center of the instance origin.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCanSpawnHere": {
+      "v": 1,
+      "t": "You CAN spawn here",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCanSpawnHere_Tip": {
+      "v": 1,
+      "t": "This zone will be marked in green can be spawned within",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCannotSpawnHere": {
+      "v": 1,
+      "t": "You CANNOT spawn here",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_YouCannotSpawnHere_Tip": {
+      "v": 1,
+      "t": "This zone will be marked in red can not be spawned within. This will have precedence over a green zone.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedClockwise": {
+      "v": 1,
+      "t": "Applied Clockwise",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedClockwise_Tip": {
+      "v": 1,
+      "t": "Applied from Start Angle clockwise to End Angle",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedAnticlockwise": {
+      "v": 1,
+      "t": "Applied Anticlockwise",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AppliedAnticlockwise_Tip": {
+      "v": 1,
+      "t": "Applied from Start Angle anticlockwise to End Angle",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated": {
+      "v": 1,
+      "t": "User created and all factions",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated_Tip": {
+      "v": 1,
+      "t": "Replacements can be picked from user created designs and all faction designs",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreatedSameFaction": {
+      "v": 1,
+      "t": "User created and same faction",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreatedSameFaction_Tip": {
+      "v": 1,
+      "t": "Replacements can be picked from user created designs and designs of this faction",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SameFaction": {
+      "v": 1,
+      "t": "Same faction",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_SameFaction_Tip": {
+      "v": 1,
+      "t": "Replacements can be picked from designs of this faction",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AllFactions": {
+      "v": 1,
+      "t": "All factions",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_AllFactions_Tip": {
+      "v": 1,
+      "t": "Replacements can be picked from designs from all factions",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated2": {
+      "v": 1,
+      "t": "User created",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_UserCreated2_Tip": {
+      "v": 1,
+      "t": "Replacements can be picked from user created designs",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialInstructions": {
+      "v": 1,
+      "t": "No Special Instructions",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialInstructions_Tip": {
+      "v": 1,
+      "t": "No special instructions for this force on spawning",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoRawResources": {
+      "v": 1,
+      "t": "Spawn with no raw resources",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoRawResources_Tip": {
+      "v": 1,
+      "t": "Empty all raw resource containers on spawning",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAiModeOverride": {
+      "v": 1,
+      "t": "No AI mode override on spawn",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAiModeOverride_Tip": {
+      "v": 1,
+      "t": "Let nature take it's course and design will probably end up in combat mode.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetMoveMode": {
+      "v": 1,
+      "t": "Force into Fleet Move Mode.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_FleetMoveMode_Tip": {
+      "v": 1,
+      "t": "Force into Fleet Move mode so that in play designs can be given waypoints in the editor which they will follow on spawning. Useful for missions.",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Design": {
+      "v": 1,
+      "t": "Design",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Design_Tip": {
+      "v": 1,
+      "t": "Select a design that we can build",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Corporation": {
+      "v": 1,
+      "t": "Corporation",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_Corporation_Tip": {
+      "v": 1,
+      "t": "Select a corporation that we can build",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None": {
+      "v": 1,
+      "t": "None (only useful for MP map)",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_None_Tip": {
+      "v": 1,
+      "t": "For multiplayer maps removing default spawns can be useful",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoSpecialFleet": {
+      "v": 1,
+      "t": "No Special Fleet",
+      "s": 0,
+      "d": ""
+    },
+    "GenericFleet": {
+      "v": 1,
+      "t": "A generic (not special) fleet can be customised as you please",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ReferenceFrameAdjustment": {
+      "v": 1,
+      "t": "Reference frame adjustment",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MoveAllFleetsAndZones": {
+      "v": 1,
+      "t": "Move all fleets & resource zones",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MoveAllFleetsAndZones_Tip": {
+      "v": 1,
+      "t": "Move all of the fleets and resource zones to a new position. Left click to move position, Right click and hold to also adjust rotation.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelMove": {
+      "v": 1,
+      "t": "Cancel move",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelMove_Tip": {
+      "v": 1,
+      "t": "Click to cancel",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetReferenceFrame": {
+      "v": 1,
+      "t": "Set Reference Frame",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SetReferenceFrame_Tip": {
+      "v": 1,
+      "t": "Click to allow setting of the reference frame (performed with a left click on the map afterwards). Giving a scenario a reference frame allows easy movement of all fleets and forces and also displays the instance on some of the map editor tabs to help avoid changes to heightmaps breaking missions. ",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveReferenceFrame": {
+      "v": 1,
+      "t": "Remove Reference Frame",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveReferenceFrame_Tip": {
+      "v": 2,
+      "t": "Removing the reference frame may be desirable if you have a campaign that covers large parts of the game world",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelSetReferenceFrame": {
+      "v": 1,
+      "t": "Cancel set reference frame",
+      "s": 0,
+      "d": ""
+    },
+    "Button_CancelSetReferenceFrame_Tip": {
+      "v": 1,
+      "t": "Click to stop the reference frame setting.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Wsf&": {
+      "v": 1,
+      "t": "WSF&F",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Wsf&_Tip": {
+      "v": 1,
+      "t": "Learn about placing fleets and forces.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_CurrentlyControlling": {
+      "v": 1,
+      "t": "Currently controlling...",
+      "s": 0,
+      "d": ""
+    },
+    "String_Order": {
+      "v": 1,
+      "t": "Right click to move the movement order for the fleet",
+      "s": 0,
+      "d": ""
+    },
+    "String_Fleet": {
+      "v": 1,
+      "t": "Right click to move the fleet",
+      "s": 0,
+      "d": ""
+    },
+    "String_Force": {
+      "v": 1,
+      "t": "Right click to move the force",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForceCannotBecauseSpecial": {
+      "v": 1,
+      "t": "Cannot move forces in a special fleet",
+      "s": 0,
+      "d": ""
+    },
+    "String_ForceMoveFleetBecauseFlagship": {
+      "v": 1,
+      "t": "Right click to move the flagship force, which will move the fleet too",
+      "s": 0,
+      "d": ""
+    },
+    "String_FleetConstraint": {
+      "v": 1,
+      "t": "Right click and drag to set fleet placement constraints",
+      "s": 0,
+      "d": ""
+    },
+    "Area_Errors": {
+      "v": 1,
+      "t": "Errors",
+      "s": 0,
+      "d": ""
+    },
+    "Area_ForceEditor": {
+      "v": 1,
+      "t": "Force Editor",
+      "s": 0,
+      "d": ""
+    },
+    "Display_TypeOfConstructable_Tip": {
+      "v": 1,
+      "t": "The type of constructable",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Tag": {
+      "v": 1,
+      "t": "Tag",
+      "s": 0,
+      "d": ""
+    },
+    "Input_Tag_Tip": {
+      "v": 1,
+      "t": "In story missions, forces in subsequent missions that share the same tag will share the same player designs automatically. So if you win one mission using blueprint A and the next mission has a vehicle with the same tag it will automatically try and assign blueprint A to the mission",
+      "s": 0,
+      "d": ""
+    },
+    "Display_UniqueId": {
+      "v": 1,
+      "t": "Unique Id",
+      "s": 0,
+      "d": ""
+    },
+    "Display_UniqueId_Tip": {
+      "v": 1,
+      "t": "The unique Id should never be the same for two forces and you should not consider changing it at any point",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveFlagship": {
+      "v": 1,
+      "t": "Remove flagship",
+      "s": 0,
+      "d": ""
+    },
+    "Button_RemoveFlagship_Tip": {
+      "v": 1,
+      "t": "Leave this force without a flagship",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MakeFlagship": {
+      "v": 1,
+      "t": "Make flagship",
+      "s": 0,
+      "d": ""
+    },
+    "Button_MakeFlagship_Tip": {
+      "v": 1,
+      "t": "Make this force the flagship",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumFractionalRpCost": {
+      "v": 1,
+      "t": "Minimum Fractional RP Cost",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumFractionalRpCost_Tip": {
+      "v": 1,
+      "t": "The minimum RP cost that this force can have. Used in multiplayer games to ensure roughly even spends across a fleet. Set to 0 to ignore this value.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisForce": {
+      "v": 1,
+      "t": "Delete this force",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisForce_Tip": {
+      "v": 2,
+      "t": "Permanently remove this force from the fleet. You can only do this if the fleet is not special or has an unspecified number of forces",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete": {
+      "v": 1,
+      "t": "Delete {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete_Desc": {
+      "v": 1,
+      "t": "Are you sure you want to delete {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisForce": {
+      "v": 1,
+      "t": "Focus on this force",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisForce_Tip": {
+      "v": 1,
+      "t": "Move the camera to view this force",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenDesignInfo": {
+      "v": 1,
+      "t": "Open Design info for this force",
+      "s": 0,
+      "d": ""
+    },
+    "Button_OpenDesignInfo_Tip": {
+      "v": 1,
+      "t": "Swaps back to Faction Specification tab and opens this design",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnThisForce": {
+      "v": 1,
+      "t": "Spawn this force [30s]",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawnThisForce_Tip": {
+      "v": 1,
+      "t": "Spawn the force for 30 seconds to see what it's placement looks like.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FactionSelection": {
+      "v": 1,
+      "t": "Faction Selection",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Fleet": {
+      "v": 1,
+      "t": "<color=cyan>[{0}]</color>{1}",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FleetSelection": {
+      "v": 1,
+      "t": "Fleet Selection",
+      "s": 0,
+      "d": ""
+    },
+    "Object_InPlay": {
+      "v": 1,
+      "t": "{0} + {1}",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewFleet": {
+      "v": 1,
+      "t": "Add new fleet",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewFleet_Tip": {
+      "v": 1,
+      "t": "Add a new fleet for {0}",
+      "s": 0,
+      "d": ""
+    },
+    "String_NewFleet": {
+      "v": 1,
+      "t": "New fleet",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FleetEditor": {
+      "v": 1,
+      "t": "Fleet Editor",
+      "s": 0,
+      "d": ""
+    },
+    "Display_SpecialFleet_Tip": {
+      "v": 1,
+      "t": "Registering as a special fleet defines what forces are in the fleet. If the special fleet has no defined number of forces you'll be able to add forces to the fleet. If you don't register as a special fleet you can select any combination of forces that you like for the fleet.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_Forces_Tip": {
+      "v": 1,
+      "t": "Below you'll find the list of forces in the fleet, and buttons for adding new forces (if appropriate). Select a force to open the force editor panel, and to control the position of the force (right click on the map)",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Flagship": {
+      "v": 1,
+      "t": "<color=cyan>[F]</color>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoValidDesign": {
+      "v": 1,
+      "t": "No valid design",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForce": {
+      "v": 1,
+      "t": "Add force",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForce_Tip": {
+      "v": 1,
+      "t": "Add a force to the fleet. This is only possible for \"Generic\" fleets",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForceToSpecialFleet": {
+      "v": 1,
+      "t": "Add force to special fleet",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddForceToSpecialFleet_Tip": {
+      "v": 1,
+      "t": "Add a force to the fleet. This is only possible when \"Exact Number Of Forces\" is set false for the special fleet.",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_SpecialFleetNotFound_Desc": {
+      "v": 1,
+      "t": "Fleet ({0}) had a special fleet linkage but it did not point to a valid special fleet. The linkage has been removed.",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Order_Tip": {
+      "v": 1,
+      "t": "Select this order to allow you to change it",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder": {
+      "v": 1,
+      "t": "Add a new order",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpawnTime": {
+      "v": 1,
+      "t": "Spawn time",
+      "s": 0,
+      "d": ""
+    },
+    "Option_SpawnTime_Tip": {
+      "v": 1,
+      "t": "The spawn time of the fleet sets when this fleet will enter the world. Useful for story missions or campaigns. You cannot assign a spawn point to a force that does not spawn at time 0.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_FactionHq": {
+      "v": 1,
+      "t": "Faction HQ?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawningConstraint": {
+      "v": 1,
+      "t": "Create a spawning constraint",
+      "s": 0,
+      "d": ""
+    },
+    "Button_SpawningConstraint_Tip": {
+      "v": 1,
+      "t": "Spawning constraints are used in Multiplayer games to allow the players to change the spawn positions of their fleets before the battle starts.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisFleet": {
+      "v": 1,
+      "t": "Focus on this fleet",
+      "s": 0,
+      "d": ""
+    },
+    "Button_FocusOnThisFleet_Tip": {
+      "v": 1,
+      "t": "Move the camera to view this fleet",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisFleet": {
+      "v": 1,
+      "t": "Delete this fleet",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisFleet_Tip": {
+      "v": 2,
+      "t": "Permanently delete this fleet",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete2": {
+      "v": 1,
+      "t": "Delete {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Popup_Delete2_Desc": {
+      "v": 1,
+      "t": "Are you sure you want to delete {0}?",
+      "s": 0,
+      "d": ""
+    },
+    "Area_FortressEditor": {
+      "v": 1,
+      "t": "Fortress Editor",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IsPrimaryHq": {
+      "v": 1,
+      "t": "Is primary HQ?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_IsPrimaryHq_Desc": {
+      "v": 1,
+      "t": "Select one primary HQ per team- this will help the strategic AI figure things out.",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewCategoryOfThing": {
+      "v": 1,
+      "t": "Add new category of thing to build",
+      "s": 0,
+      "d": ""
+    },
+    "Button_AddNewCategoryOfThing_Tip": {
+      "v": 2,
+      "t": "Without a category the fortress will build all sorts of things (special fleets, generic fleets). You can specify a category and that will force it to only build things from that category.",
+      "s": 0,
+      "d": ""
+    },
+    "Area_BuildEditor": {
+      "v": 1,
+      "t": "Thing To Build Editor",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisThing": {
+      "v": 1,
+      "t": "Delete this thing to build",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisThing_Tip": {
+      "v": 2,
+      "t": "Permanently delete this category of thing to build",
+      "s": 0,
+      "d": ""
+    },
+    "Area_OrderEditor": {
+      "v": 1,
+      "t": "Order Editor",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisOrder": {
+      "v": 1,
+      "t": "Delete this order",
+      "s": 0,
+      "d": ""
+    },
+    "Button_DeleteThisOrder_Tip": {
+      "v": 2,
+      "t": "Permanently delete this order",
+      "s": 0,
+      "d": ""
+    },
+    "Area_SpawnConstraintEditor": {
+      "v": 1,
+      "t": "Spawn Constraint Editor",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumAltitude": {
+      "v": 1,
+      "t": "Minimum Altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MinimumAltitude_Tip": {
+      "v": 1,
+      "t": "Set the minimum altitude that this fleet can be spawned at",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaximumAltitude": {
+      "v": 1,
+      "t": "Maximum Altitude",
+      "s": 0,
+      "d": ""
+    },
+    "Option_MaximumAltitude_Tip": {
+      "v": 1,
+      "t": "Set the maximum altitude that this fleet can be spawned at",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RectangleRotation": {
+      "v": 1,
+      "t": "Rectangle Rotation",
+      "s": 0,
+      "d": ""
+    },
+    "Option_RectangleRotation_Tip": {
+      "v": 1,
+      "t": "Set the rotation of the rectangle (-180 to 180)",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy": {
+      "v": 1,
+      "t": "Másolat",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Copy_Tip": {
+      "v": 1,
+      "t": "Copy this constraint to allow pasting it elsewhere",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste": {
+      "v": 1,
+      "t": "Paszta",
+      "s": 0,
+      "d": ""
+    },
+    "Button_Paste_Tip": {
+      "v": 1,
+      "t": "Paste the previously copied constrain over this one",
+      "s": 0,
+      "d": ""
+    },
+    "Header_SpecialFleet": {
+      "v": 1,
+      "t": "Special Fleet?",
+      "s": 0,
+      "d": ""
+    },
+    "Header_Forces": {
+      "v": 1,
+      "t": "Forces",
+      "s": 0,
+      "d": ""
+    },
+    "Header_MovementOrders": {
+      "v": 1,
+      "t": "Movement orders",
+      "s": 0,
+      "d": ""
+    },
+    "Object_Order": {
+      "v": 1,
+      "t": "Order: {0}",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoLimitations": {
+      "v": 1,
+      "t": "No limitations",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoLimitations_Tip": {
+      "v": 1,
+      "t": "No limitations when controlled by the player",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAccess": {
+      "v": 1,
+      "t": "No access to its materials ",
+      "s": 0,
+      "d": ""
+    },
+    "DropDown_NoAccess_Tip": {
+      "v": 1,
+      "t": "You cannot trade materials with it, and you cannot scrap it",
+      "s": 0,
+      "d": ""
+    },
+    "Box_Origin": {
+      "v": 1,
+      "t": "{0}m from origin",
+      "s": 0,
+      "d": ""
+    },
+    "ProtectFromDestruct": {
+      "v": 1,
+      "t": "Protect from auto destruction",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition": {
+      "v": 1,
+      "t": "Hold position?",
+      "s": 0,
+      "d": ""
+    },
+    "Button_NewOrder_Tip2": {
+      "v": 1,
+      "t": "Add a move order to the end of the fleet's route. Right click on the map to set where it goes.",
+      "s": 0,
+      "d": ""
+    },
+    "Display_MovementOrders_Tip2": {
+      "v": 1,
+      "t": "The fleet follows these orders in turn when it arrives. An AI faction leaves it alone until it has finished them.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderHoldsAtEnd": {
+      "v": 1,
+      "t": "This fleet holds position at its last order.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderHowTo": {
+      "v": 1,
+      "t": "Right click on the map to set where this order sends the fleet.",
+      "s": 0,
+      "d": ""
+    },
+    "Label_OrderPatrols": {
+      "v": 1,
+      "t": "This fleet patrols round its orders.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_HoldPosition_Tip2": {
+      "v": 1,
+      "t": "The faction's AI keeps this fleet where it is placed, or at the end of its movement orders. It harvests and defends there, and is never sent anywhere else. Off: the AI uses it wherever it is needed.",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Patrol": {
+      "v": 1,
+      "t": "Patrol?",
+      "s": 0,
+      "d": ""
+    },
+    "Toggle_Patrol_Tip": {
+      "v": 1,
+      "t": "The faction's AI sends this fleet round its movement orders and back to where it is placed, again and again. It leaves the route only to refuel or to defend a place near it.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

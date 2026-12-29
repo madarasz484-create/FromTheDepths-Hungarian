@@ -1,0 +1,131 @@
+{
+  "Items": {
+    "SpecialDescription": {
+      "v": 1,
+      "t": "Runs the clock for a walk cycle that joints and feet can follow",
+      "s": 0,
+      "d": ""
+    },
+    "SpecialName": {
+      "v": 1,
+      "t": "Gait driver",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Clock": {
+      "v": 1,
+      "t": "Runs the clock for a walk cycle and publishes it on a named channel",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_Followers": {
+      "v": 2,
+      "t": "Ball joints, spin blocks and clampy feet follow that channel at their own phase. No breadboard needed",
+      "s": 0,
+      "d": ""
+    },
+    "TechInfo_OnePerChannel": {
+      "v": 1,
+      "t": "One driver per channel; extras on the same name are ignored",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Aim": {
+      "v": 1,
+      "t": "Legs aiming {0} degrees off straight ahead",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_AlwaysRun": {
+      "v": 1,
+      "t": "Always running (ignoring the throttle)",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Channel": {
+      "v": 1,
+      "t": "Channel",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Drive": {
+      "v": 1,
+      "t": "Being asked for: {0} forward, {1} turn, {2} strafe",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_NoChannel": {
+      "v": 1,
+      "t": "<!none!>",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Position": {
+      "v": 1,
+      "t": "Cycle position {0}",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_PressQ": {
+      "v": 1,
+      "t": "Press <<Q>> to set the channel and the walking speed",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Rate": {
+      "v": 1,
+      "t": "Running at {0} cycles/sec",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_NoChannel": {
+      "v": 1,
+      "t": "Gait driver has no channel name, so nothing can follow it. Set one, and use the same name on its joints and feet.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_SharedChannel": {
+      "v": 1,
+      "t": "Several gait drivers use channel '{0}'. Only the first runs; give each its own name.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_TwoLegsNeedGyros": {
+      "v": 1,
+      "t": "<!Needs {0} torque to balance on one leg and has {1}!> (add {2} gyros)",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_TwoLegsNeedGyros": {
+      "v": 1,
+      "t": "A two-legged walker needs {0} torque to balance on one leg and has {1}. Add {2} gyros, or bring its feet closer together.",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_LegsNeedPower": {
+      "v": 1,
+      "t": "Cycle runs at {0}/s at full throttle, but the slowest leg follows only {1}/s for free (joint at {2}, {3}°/s). Above that its joints draw power to keep up, and lag if there is not enough.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_SpinBlockHips": {
+      "v": 1,
+      "t": "<!{0} of {1} hips cannot sidestep!> (spin block hips)",
+      "s": 0,
+      "d": ""
+    },
+    "Warning_PauseNeedsPower": {
+      "v": 1,
+      "t": "Pausing on each step makes the legs {0} times quicker between steps. The slowest leg follows only {1} cycles/s for free (joint at {2}). Above that its joints draw power to keep up, and lag if there is not enough.",
+      "s": 0,
+      "d": ""
+    },
+    "Tip_Off": {
+      "v": 2,
+      "t": "Switched off: standing still",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}

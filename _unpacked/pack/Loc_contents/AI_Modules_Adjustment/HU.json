@@ -1,0 +1,293 @@
+{
+  "Items": {
+    "Attribute_AltitudeAboveLand": {
+      "v": 1,
+      "t": "Min. tengerszint feletti magasság {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveLand_tip": {
+      "v": 2,
+      "t": "Minimális határértékek, hogy milyen mélyre mehetünk a szárazföld felett.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater": {
+      "v": 1,
+      "t": "Min. víz feletti magasság {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AltitudeAboveWater_tip": {
+      "v": 2,
+      "t": "Minimális határértékek, hogy milyen mélyre mehetünk a víz fölé. A negatív beállítás lehetővé teszi a víz alatti utazást.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max": {
+      "v": 1,
+      "t": "Max. magasság {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_Max_tip": {
+      "v": 1,
+      "t": "Maximális tengerszint feletti magasság",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired": {
+      "v": 1,
+      "t": "{0}m vízmélység szükséges",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_WaterDepthRequired_tip": {
+      "v": 1,
+      "t": "Ha ezt a negatív értéket választja, fel tud utazni a partra (-2 = partra) 2m)",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired": {
+      "v": 1,
+      "t": "{0}m szükséges földmagasság",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_LandHeightRequired_tip": {
+      "v": 1,
+      "t": "A szükséges földmagasság. Ha ezt -2-re állítja, akkor 2 méter mély vízen keresztül is tud haladni.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse": {
+      "v": 1,
+      "t": "Hátramenet engedélyezése",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowReverse_tip": {
+      "v": 1,
+      "t": "Törölje a jelölőnégyzetet, ha járműve nem tud tolatni.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding": {
+      "v": 1,
+      "t": "Széllel szembeni útkeresés engedélyezése",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_AllowUpwindPathfinding_tip": {
+      "v": 1,
+      "t": "Gyakran nem tud felfelé hajózni. Törölje a jelölőnégyzet bejelölését, ha járműve erősen támaszkodik a vitorlákra.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle": {
+      "v": 1,
+      "t": "Forduló kör {0}m",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TurningCircle_tip": {
+      "v": 3,
+      "t": "A legszűkebb kör, amelyben ez a jármű valóban be tud fordulni. Az útkereső ekörül tervezi meg útvonalait.\n\nHa kisebbre állítja, a jármű nem fordul gyorsabban. Csak olyan útvonalakat kap, amelyekben nem tud megtenni kanyarokat, és ez általában <<out of control>> figyelmeztetésként jelenik meg. Ha egy nagy hajó folyamatosan kapja ezt a figyelmeztetést, először próbálja meg felemelni. A hajó mozgása és a szárazföldi mozgás azt a kört mutatják, amelyben a jármű ténylegesen megfordult.",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime": {
+      "v": 1,
+      "t": "Terepmagasság előrejelzési ideje {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_TerrainHeightPredictionTime_tip": {
+      "v": 1,
+      "t": "A jövőbeni terepmagasság becsléséhez használt idő. Például, ha ezt 2 másodpercre állítja, akkor a jövőben 2 másodpercig megméri a terep magasságát a jármű alatt, és ezzel állítja be az útpont magasságát, hogy elkerülje a terepet.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimited": {
+      "v": 1,
+      "t": "Az útpontok magassága <<limited to {0}m>>. Ezt követően úgy kell beállítani, hogy <<at least {1}m above land>>, végül pedig úgy, hogy <<{2}m {3} the wave level>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_Above": {
+      "v": 1,
+      "t": "above",
+      "s": 0,
+      "d": ""
+    },
+    "String_Below": {
+      "v": 1,
+      "t": "below",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConverted": {
+      "v": 1,
+      "t": "<<Waypoints are converted to ocean/terrain height due to surface pathfinding>>. Az útpontok magassága <<limited to {0}m>>. Ezt követően úgy kell beállítani, hogy <<at least {1}m above land>>, végül pedig úgy, hogy <<{2}m {3} the wave level>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TurningCircle": {
+      "v": 1,
+      "t": "A jármű fordulóköre {0} méter. {1}m méretű útkereső rácsot fog használni, ami megegyezik a {2} elemek teljes felbontású rácsának lépésméretével.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLand": {
+      "v": 1,
+      "t": "A tartály a szárazföldön marad {0}m-nél nagyobb víz feletti magassággal.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_TankStayOnLandAndShallowWater": {
+      "v": 1,
+      "t": "A tartály szárazföldön utazhat <<and in water no deeper than {0}m>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_StayOnWater": {
+      "v": 1,
+      "t": "A hajó {0}m-nél nagyobb mélységű vízen marad.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_ShipStayOnWaterAndShallowLand": {
+      "v": 1,
+      "t": "A hajó a vízen marad <<and land no deeper than {0}m>>.",
+      "s": 0,
+      "d": ""
+    },
+    "String_xzAdjustedSea": {
+      "v": 1,
+      "t": "Ütközés elkerülése (csapágy)",
+      "s": 0,
+      "d": ""
+    },
+    "String_seaSurfacePathfinding": {
+      "v": 1,
+      "t": "Tengerfelszíni útkeresés",
+      "s": 0,
+      "d": ""
+    },
+    "String_colissionAdjusted": {
+      "v": 1,
+      "t": "Ütközés elkerülése (függőleges)",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedSea": {
+      "v": 1,
+      "t": "Alt. beállítás",
+      "s": 0,
+      "d": ""
+    },
+    "String_xZAdjustedLand": {
+      "v": 1,
+      "t": "Ütközés elkerülése (csapágy)",
+      "s": 0,
+      "d": ""
+    },
+    "String_landSurfacePathfinding": {
+      "v": 1,
+      "t": "Földfelszíni útkeresés",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAdjustedLand": {
+      "v": 1,
+      "t": "Ütközés elkerülése (függőleges)",
+      "s": 0,
+      "d": ""
+    },
+    "String_altitudeChangedLand": {
+      "v": 1,
+      "t": "Alt. beállítás",
+      "s": 0,
+      "d": ""
+    },
+    "String_collisionAvoidanceXz": {
+      "v": 1,
+      "t": "Ütközés elkerülése (csapágy)",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin": {
+      "v": 1,
+      "t": "Az útpont a {0}m-en belülre került",
+      "s": 0,
+      "d": ""
+    },
+    "String_WaypointBroughtwithin2": {
+      "v": 1,
+      "t": "Az útpont a {0}m-en belülre került",
+      "s": 0,
+      "d": ""
+    },
+    "String_caVertical": {
+      "v": 1,
+      "t": "Ütközés elkerülése (függőleges)",
+      "s": 0,
+      "d": ""
+    },
+    "String_caAltAdj": {
+      "v": 1,
+      "t": "Alt. beállítás",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Előretekintési idő alt. {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_VerticalCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Az ezen időn belül várható ütközések magasságváltozás elkerülő rutinokat indítanak el",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime": {
+      "v": 1,
+      "t": "Előrejelzési idő csapágy {0}s",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_BearingCollisionAvoidanceTime_tip": {
+      "v": 1,
+      "t": "Az ezen időn belül várható ütközések beindítják a csapágycserét elkerülő rutinokat",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel": {
+      "v": 1,
+      "t": "Mérje meg az átlagos tengerszinttől",
+      "s": 0,
+      "d": ""
+    },
+    "Attribute_FromMeanSeaLevel_tip": {
+      "v": 2,
+      "t": "Min. A víz feletti magasságot az átlagos tengerszinttől mérik a jármű alatti hullámok helyett, így a hullámok nem teszik ugrásszerűvé a lebegésvezérlőt alacsony és gyors repüléskor. Állítsa be a minimumot elég magasra, hogy megtisztítsa a hullámokat. Alapértelmezés szerint be.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_AltitudeLimitedMeanSea": {
+      "v": 1,
+      "t": "Az útvonalpontok magassága <<limited to {0}m>>. Ezt követően úgy kell beállítani, hogy <<at least {1}m above land>>, végül pedig úgy, hogy <<{2}m {3} mean sea level>>.",
+      "s": 0,
+      "d": ""
+    },
+    "Return_WaypointsConvertedMeanSea": {
+      "v": 1,
+      "t": "<<Waypoints are converted to ocean/terrain height due to surface pathfinding>>. Az útpontok magassága <<limited to {0}m>>. Ezt követően úgy kell beállítani, hogy <<at least {1}m above land>>, végül pedig úgy, hogy <<{2}m {3} mean sea level>>.",
+      "s": 0,
+      "d": ""
+    }
+  },
+  "Language": 16
+}
