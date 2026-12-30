@@ -8,7 +8,7 @@
     },
     "Attribute_AllowHover_tip": {
       "v": 1,
-      "t": "For hovercraft. A „lebegő tengelyre” figyelő berendezést használja a talaj feletti magasság megtartásához, amelyet a Beállítások lapon állíthat be. Hagyja ki a kerekeknél és a lánctalpoknál.",
+      "t": "Légpárnákhoz. A „lebegő tengelyre” figyelő berendezést használja a talaji magasság megtartásához, amelyet a felett beállítások lapon állíthat be. Hagyja ki a kerekeknél és a lánctalpoknál.",
       "s": 0,
       "d": ""
     },
@@ -44,19 +44,19 @@
     },
     "Attribute_SetsOffAgainAt_tip": {
       "v": 1,
-      "t": "Meddig lehet a féktávolságon túl tolni vagy elgurulni a járművet, mielőtt újra elindulna. A rés megakadályozza, hogy elinduljon és újra és újra megálljon a szélén.",
+      "t": "M, amíg lehet a féktávolságon túl tolni vagy elgurulni a járművet. A ré újra kormányza, hogy elinduljon és újra megálljon a szélén.",
       "s": 0,
       "d": ""
     },
     "Attribute_Shunt": {
       "v": 1,
-      "t": "Hátráljon egy sarokba, amelyet nem tud bevinni",
+      "t": "Hátráljon egy sarokba, amit nem tud bevinni",
       "s": 0,
       "d": ""
     },
     "Attribute_Shunt_tip": {
       "v": 1,
-      "t": "Lehetővé teszi a kormányzott kerekekkel rendelkező járművet visszafelé, ha az útpont túl közel van az egyik oldalhoz ahhoz, hogy beforduljon, például egy hárompontos kanyar. Enélkül végleg körbejárhatja az útpontot. Nem tesz semmit azokon a járműveken, amelyek a helyszínen megfordulhatnak.",
+      "t": "Lehetővé teszi a kerekekkel rendelkező járművet visszafelé, ha az útpont túl közel van az egyik oldalhoz, hogy beforduljon, például egy három. Enélkül végleg körbejárhatja az útpontot. Nem tesz semmit azokon a járműveken, amelyek a helyszínen megfordulhatnak.",
       "s": 0,
       "d": ""
     },
@@ -68,7 +68,7 @@
     },
     "Attribute_SlowOnSlopes_tip": {
       "v": 1,
-      "t": "Megkönnyíti a gázt, ha a jármű ennél nagyobb dőlésszöggel van felfelé vagy lefelé, így nem borul fel meredek lejtőn, és nem fut le rajtuk. Nem használja a pitch tengelyt. Állítsa 0-ra a lejtők figyelmen kívül hagyásához.",
+      "t": "Megkönnyíti a gázt, ha a jármű nagyobb futottszöggel van felfelé vagy lefelé, így nem borul fel meredek és nem. Nem használ a pitch tengelyt. Állítsa 0-ra a lejtők figyelmen kívül hagyásához.",
       "s": 0,
       "d": ""
     },
@@ -80,7 +80,7 @@
     },
     "Attribute_SlowsOverTheLast_tip": {
       "v": 1,
-      "t": "Milyen messze az utolsó fordulóponttól kezd lassítani a jármű. Célsebessége csökken, ahogy közeledik, és a féktávolságnál eléri a nullát. A szárazföldi járművek jól fékeznek, így ez rövid is lehet, de a gyorsaknak még kell. Állítsa 0-ra, hogy teljes gázzal vezessen.",
+      "t": "Milyen messze az utolsó fordulóponttól kezdje meg a járművet. Célsebessége csökken, ahogy közeledik, és a féktávolságnál eléri a nullát. A szárazföldi járművek jól fékeznek, így ez rövid is lehet, de a gyorsaknak még kell. Állítsa 0-ra, hogy teljesen gázzal veszessen.",
       "s": 0,
       "d": ""
     },
@@ -92,19 +92,19 @@
     },
     "Attribute_StopToTurn_tip": {
       "v": 1,
-      "t": "Le kell-e lassítani, és egy olyan útpont felé fordulni, amelyik jóval az egyik oldalon van. A tankok álló helyzetben fordulnak a legszorosabban, de az autók egyáltalán nem tudnak fordulni, hacsak nem mozognak.\n\nA 'Amikor a kerekek engedik' kidolgozza a kerekekből: a csúszókormányzású járművek forognak, a kormányzott kerekekkel rendelkező járművek nem.",
+      "t": "Le kell-e lassítani, és egy olyan útpont felé fordulni, amelyik jóval az egyik oldalon van. A tankok álló helyzetben fordulnak a legszorosabban, de az autók egyáltalán nem tudnak fordulni, ha csak nem mozognak.\n\nA 'Amikor a kerekek engedik' kidolgozza a kerekekből: a csúszókormányzású járművek forognak, a kormányzott kerekekkel rendelkező járművek nem.",
       "s": 0,
       "d": ""
     },
     "Issue_AWasteOfFuel": {
       "v": 1,
-      "t": "Ha tudunk <<sit stationary without crashing>>, akkor nincs szükségünk {0}-re (ez az üzemanyag pazarlása).",
+      "t": "Ha tudunk <<sit stationary without crashing>>, akkor nincs szükségünk {0}-re (ez üzemanyag az pazarlása).",
       "s": 0,
       "d": ""
     },
     "Issue_ForcedPivot": {
       "v": 1,
-      "t": "A „Stop to turn” beállítása „mindig”, de ennek a járműnek kormányzott kerekei vannak. Amint megáll, nem tud elfordulni, így csak ülni fog. Állítsa „amikor a kerekek engedik” értékre.",
+      "t": "A „Stop to turn” beállítás „mindig”, de ennek a járműnek kormányzott kerekei vannak. Amint megáll, nem tud elfordulni, így csak ülni fog. Állítsa „amikor a kerekek engedik” értékre.",
       "s": 0,
       "d": ""
     },
@@ -152,7 +152,7 @@
     },
     "String_ForwardUsage": {
       "v": 1,
-      "t": "Az utolsó fordulóponthoz való lassítás során használatos. Az alapérték az a sebesség m/s-ban, amely a féktávolságnál nullára csökken, a vezérlőváltozó pedig a haladási sebességünk. Távolabb a fojtószelepet közvetlenül állítják be, és ha leállt, a rendszer nem kér semmit.",
+      "t": "Az utolsó fordulóponthoz való lassítás során használatos. Az alapérték a sebesség m/s-ban, amely a féktávolságnál nullára csökken, a vezérlőváltozó pedig a haladási sebességünk. Távolabb a fojtószelepet közvetlenül állítják be, és ha leállt, a rendszer nem kér semmit.",
       "s": 0,
       "d": ""
     },
@@ -182,7 +182,7 @@
     },
     "Attribute_StopWithinAndBrake_tip": {
       "v": 1,
-      "t": "Megérkezettnek számít, hogy milyen közel van az utolsó fordulóponthoz, vagy a ponthoz egy olyan viselkedés, mint a „pontpont” választás. A bejutást követően a jármű megállásra fékez, majd megáll, így nem kúszik össze-vissza.",
+      "t": "Megérkezettnek számít, hogy milyen közel van az utolsó fordulóponthoz, vagy ponthoz egy olyan viselkedést, mint a „pontpont” választást. A bejutást követően a jármű megállásra fékez, majd megáll, így nem kúszik össze-vissza.",
       "s": 0,
       "d": ""
     },
@@ -200,7 +200,7 @@
     },
     "Message_StoppedFacing": {
       "v": 1,
-      "t": "Megállt a helyemen, és úgy nézett, ahogy a viselkedés kéri",
+      "t": "Megállt a helyemen, és úgy nézett, ahogy a viselkedést kéri",
       "s": 0,
       "d": ""
     }

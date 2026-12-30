@@ -20,7 +20,7 @@
     },
     "Attribute_LeastWorthwhileDemand_tip": {
       "v": 1,
-      "t": "A legkevesebb erővel mozog a gyalogló. Kis igények arra késztetik a sétálót, hogy rövid, lassú lépéseket tegyen, így csoszog. Ezáltal vagy mozdulatlanul áll, vagy rendesen jár.",
+      "t": "A legkevesebb erővel mozog a gyalogló. Kis igények arra késztetik a sétálót, hogy rövid, lassú gyors tegyen, így csoszog. Ezáltal vagy mozdulatlanul áll, vagy rendesen jár.",
       "s": 0,
       "d": ""
     },
@@ -44,7 +44,7 @@
     },
     "Attribute_SetsOffAgainAt_tip": {
       "v": 1,
-      "t": "Meddig sodródhat el a gyalogló az állóhelyi távolságon, mielőtt újra elindulna. A rés megakadályozza, hogy lábai fel-le pumpáljanak, miközben megpróbálja leülepedni.",
+      "t": "Meddig sodródhat el a gyalogló állóhelyi távolságon, majd újra elindulna. A réssza, hogy lábai fel-le pumpáljanak, megpróbálja leülepedni.",
       "s": 0,
       "d": ""
     },
@@ -56,7 +56,7 @@
     },
     "Attribute_SidestepWithin_tip": {
       "v": 1,
-      "t": "Ezen az orrszögön belül a sétáló egyenesen a cél felé sétál. További körben kevesebbet sétál és többet lép oldalra, míg a 90°-os célt egyedüli oldallépéssel el nem éri. Nincs hatással azokra a sétálókra, amelyek nem tudnak oldalra lépni.",
+      "t": "Ezen az orrszögön belül a sétáló egyenesen a cél felé sétál. További körben kevesebbet sétál és többet oldalra, míg a 90°-os cél egyedüli oldallépéssel nem éri. Nincs hatással azokra a sétálókra, amelyek nem tudnak oldalra lépni.",
       "s": 0,
       "d": ""
     },
@@ -80,7 +80,7 @@
     },
     "Attribute_StopWithin_tip": {
       "v": 1,
-      "t": "Milyen közel kell lennie az útponthoz a sétálónak, mielőtt megáll és megáll.",
+      "t": "Milyen közel kell lennie az útponthoz a sétálónak, előre megáll és megáll.",
       "s": 0,
       "d": ""
     },
@@ -104,7 +104,7 @@
     },
     "Attribute_TurnsRoundBeyond_tip": {
       "v": 1,
-      "t": "Az „elkerülje a hátramenetet” bekapcsolt állapotában az ennél rövidebb utakat továbbra is hátrafelé (vagy oldalra lépve) kell megtenni, mert a hátra- és visszafordulás tovább tart. Állítsa 0-ra, hogy mindig megforduljon.",
+      "t": "Az „elkerülje a hátramenetet” bekapcsolt állapotában az ennél rövidebb utakat továbbra is hátrafelé (vagyra oldalt) kell megtenni, mert a hátra- és visszafordulás tovább tart. Állítsa 0-ra, hogy mindig megforduljon.",
       "s": 0,
       "d": ""
     },
@@ -134,7 +134,7 @@
     },
     "Issue_FinerThanAStep": {
       "v": 1,
-      "t": "Egy sétaciklus megmozgatja ezt a {0}m sétálót, így nem állhat meg közelebb, mint körülbelül {1}m. Az állóhelyzeti távolság ennél kisebb, ezért helyette a {1}m-t használják.",
+      "t": "Egy sétaciklus megmozgatja ezt a {0}m sétálót, így nem állhat meg közelebbről, mint {1}m. Az állóhelyzeti távolság ennél kisebb, ezért helyette a {1}m-t képes.",
       "s": 0,
       "d": ""
     },
@@ -152,13 +152,13 @@
     },
     "Issue_Reverse": {
       "v": 1,
-      "t": "Ez a manőver kérheti a <<reverse>> értéket: vagy az „elkerülje a tolatást” ki van kapcsolva, vagy a gyalogjáró rövid utakon továbbra is tolat.",
+      "t": "Ez a manőver kérheti a <<reverse>> értéket: vagy az „elkerülje a tolatást” ki van kapcsolva, vagy a gyalogjáró rövid utakon továbbra is szükséges.",
       "s": 0,
       "d": ""
     },
     "Issue_SitStationary": {
       "v": 1,
-      "t": "<<sit stationary without crashing>> szükséges, mivel ez a manőver leáll megérkezik.",
+      "t": "ZXQFTD000, mivel ez QXZ>ver megérkezik.",
       "s": 0,
       "d": ""
     },
@@ -170,7 +170,7 @@
     },
     "Issue_TurnRateMismatch": {
       "v": 1,
-      "t": "Ez a gyalogló lába csak kb. {0}°-kal tudja elfordítani másodpercenként, de lábai úgy vannak beállítva, hogy akár {1}-t is kérjenek. A mesterséges intelligencia nem kér többet, mint amennyit a lábak tehetnek, de küzdeni fog, hogy bármivel is közel és gyorsan szembenézzen. Hosszabb lépések, gyorsabb ciklus, több <<steering authority>> a járásvezérlőn vagy keskenyebb tartás segít.",
+      "t": "Ez a gyalogló lába csak kb. {0}°-kal tudja elfordítani másodpercenként, de lábai úgy beállítva, hogy akár {1}-t is kérjenek. A mesterséges intelligencia nem kér többet, mint amennyit a lábak tehetnek, de küzdeni fog, hogy bármivel is közel és gyorsan szembenézzen. Hosszabb lépések, gyorsabb ciklus, több <<steering authority>> a járásvezérlőn vagy keskenyebb segít.",
       "s": 0,
       "d": ""
     },
@@ -188,7 +188,7 @@
     },
     "Message_NotTurning": {
       "v": 1,
-      "t": "Nem helyben fordulni. Helyette körbelépés.",
+      "t": "Nem fordulni. Helyette körbelépés.",
       "s": 0,
       "d": ""
     },
@@ -200,31 +200,31 @@
     },
     "Message_SteppingRight": {
       "v": 1,
-      "t": "Jobbra lépés {0}",
+      "t": "Jobbra lépés {0}Z",
       "s": 0,
       "d": ""
     },
     "Message_WaypointYawLock": {
       "v": 1,
-      "t": "Mutatás az iránypontra (lengési zár)",
+      "t": "Mutatás az iránypontra (lengési folyamat zár)",
       "s": 0,
       "d": ""
     },
     "String_ForwardUsage": {
       "v": 1,
-      "t": "A folyamat távolsága a beállítható útponthoz,0 a folyamat távolsága a beállítható útponthoz. A NEGATÍV vezérlőérték egy előremutató parancs. Az előrehajtás csökken az oldalsó góloknál (90°-ban 30%-ra), és elutasításra kerül, ha a „kerülés tolatása” vonatkozik. Ezután felemelkedik a 'commit to a move' minimumra, vagy semmivé válik az állóhelyi távolságon belül.",
+      "t": "A folyamat távolsága útponthoz. A NEGATÍV vezérlőérték egy előremutató parancs. Az előrehajtás csökken az oldalsó góloknál (90°-ban 30%-ra), és elutasításra kerül, ha a „kerülés tolatása” vonatkozik. ezt felemelkedik a 'commit to a move' minimumra, vagy semmivé válik az állóhelyi távolságon belül.",
       "s": 0,
       "d": ""
     },
     "String_StrafeUsage": {
       "v": 1,
-      "t": "Az útpont bal/jobb távolsága a folyamatváltozó, a beállított pont 0. A POZITÍV vezérlőérték jobbra lép. A lehajlási távolságon túli harcból csak az oldalirányú sodródást szünteti meg. Nem használatos, ha a csípő nem tud oldalra lépni.",
+      "t": "Az útpont bal/jobb a folyamatváltozó, a beállított pont 0. A POZITÍV vezérlőérték jobbra lép. A lehajlási távolságon túli harcból csak az oldalirányú sodródást szünteti meg. Nem használatos, ha a csípő nem tud oldalra lépni.",
       "s": 0,
       "d": ""
     },
     "String_YawUsage": {
       "v": 1,
-      "t": "A cél irányszöge a folyamatváltozó, 0 alapértékkel. A NEGATÍV vezérlőérték jobbra fordul. Az eredményt a „legfeljebb fordulás” határozza meg (kivéve, ha a sétáló nem tud oldalra lépni), és a leggyorsabb kanyar, amelyet a lába elbír.",
+      "t": "A cél irányszöge a folyamatváltozó, 0 alapértékkel. A NEGATÍV vezérlőérték jobbra fordul. Az eredmény a „legfeljebb fordulás” meg (kivéve, ha a sétáló nem tud oldalra lépni), és a leggyorsabb kanyar, amit a lába elbír.",
       "s": 0,
       "d": ""
     }

@@ -20,25 +20,25 @@
     },
     "Attribute_YawLockDistance_tip": {
       "v": 1,
-      "t": "Harcon kívül hagyd abba az irányszöget az irányponttól való ilyen távolságon belüli kormányzáshoz, csak előre/oldalra mozgást használj. Befejezi a mozgatási parancsban megadott forgatást.",
+      "t": "Harcon kívül hagyd abba az irányszöget az irányponttól való ilyen távolságon belüli kormányzáshoz, csak előre/oldalra mozgást használj. Befejezi a mozgatási parancsban ajánlott forgatást.",
       "s": 0,
       "d": ""
     },
     "String_StrafeUsage": {
       "v": 1,
-      "t": "A POZITÍV vezérlőváltozó strafe right. A beállított érték mindig 0. A \"Lyagzár távolság\" felett töröljük az oldalsebességet (folyamatváltozóként az oldalsebességet használjuk). Ha a „Lyagzár távolsága” alatt van, a folyamatváltozó az útpont bal/jobb eltolása.",
+      "t": "A POZITÍV vezérlőváltozó strafe jobbra. A beállított érték mindig 0. A \"Lyagzár távolság\" felett töröljük az oldalsebességet (folyamatváltozóként az oldalsebességet használjuk). Ha a „Lyagzár távolsága” alatt van, a folyamatváltozó az útpont bal/jobb eltolása.",
       "s": 0,
       "d": ""
     },
     "String_PitchUsage": {
       "v": 2,
-      "t": "A beállítási pont a kívánt emelkedés, a folyamatváltozó pedig a jármű aktuális emelkedése. A POZITÍV vezérlőváltozó hangmagasság lefelé parancsot, a NEGATÍV vezérlőváltozó pedig hangmagasságot jelent. Ha 20%-nál nagyobb mértékben halad előre vagy hátra, a hangmagasság alapértéke a \"Pitch for forward...\" változóból származik, megszorozva az előrehajtással. Egyes viselkedések meghatározzák a használandó hangmagasságot alapértékként, és ha ez a helyzet, akkor ez a manőver megfelel.",
+      "t": "A beállítási pont a kívánt emelkedés, a folyamatváltozó pedig a jármű aktuális emelkedése. A POZITÍV vezérlőváltozó hangmagasság lefelé parancsot, a NEGATÍV vezérlőváltozó pedig hangmagasságot jelent. Ha 20%-nál nagyobb haladást előre vagy hátra, a hangmagasság alapértéke a \"Pitch for forward...\" változóból származik, megszorozva az előrehajtással. Egyes viselkedések meghatározzák a használt hangmagasságot alapértékként, és ha ez a helyzet, akkor ez a manőver megfelel.",
       "s": 0,
       "d": ""
     },
     "String_RollUsage": {
       "v": 2,
-      "t": "A beállítási pont a kívánt tekercs, a folyamatváltozó pedig a jármű aktuális tekercse. A POZITÍV vezérlőváltozó jobbra gurulás parancsot, a NEGATÍV vezérlőváltozó pedig balra gurulást jelent. Strafing esetén a tekercs alapértéke a \"Gördülés balra/jobbra...\" változóból származik, megszorozva a strafe drive értékével. Egyes viselkedések meghatározzák a dobást alapértékként, és ha ez a helyzet, akkor ez a manőver megfelel.",
+      "t": "A beállítási pont a kívánt tekercs, a folyamatváltozó pedig a jármű aktuális tekercse. A POZITÍV vezérlőváltozó jobbra gurulás parancsot, a NEGATÍV vezérlőváltozó pedig balra gurulást jelent. Strafing esetén a tekercs alapértéke a \"Gördülés balra/jobbra...\" változóból származik, megszorozva a strafe drive értékével. Az Egyes viselkedések meghatározzák a dobást alapértékként, és ha ez a helyzet, akkor ez a manőver megfelel.",
       "s": 0,
       "d": ""
     },
@@ -92,13 +92,13 @@
     },
     "Issue_TurnOn": {
       "v": 1,
-      "t": "A {0} a <<turn on the spot>> előnyeit élvezheti, vagy a jármű túl lassúvá válhat a hatékony kanyarodáshoz.",
+      "t": "A {0} a <<turn on the spot>> előnyeit élvezheti, vagy a jármű túl lassú válhat a hatékony kanyarodáshoz.",
       "s": 0,
       "d": ""
     },
     "Issue_StrafingIsRequired": {
       "v": 1,
-      "t": "A <<strafing>> az útpontok követéséhez szükséges, miközben a célunkra mutatunk.",
+      "t": "A <<strafing>> az útpontok követéséhez szükséges, először a célunkra mutatunk.",
       "s": 0,
       "d": ""
     },
@@ -116,25 +116,25 @@
     },
     "Issue_ForwardsPropulsion": {
       "v": 1,
-      "t": "<<reverse>> will be required as forwards propulsion will be reversed.",
+      "t": "<<reverse>> szükséges, mivel az előre hajtás megfordul.",
       "s": 0,
       "d": ""
     },
     "Attribute_ReduceForwardWhileStillTurning": {
       "v": 1,
-      "t": "Csökkentse az előrehaladást és távolítsa el az ütközést, miközben többet fordul, mint: {0}°",
+      "t": "Csökkentse az előrehaladást és távolítsa el az ütközést, többet fordul, mint: {0}°",
       "s": 0,
       "d": ""
     },
     "Attribute_ReduceForwardWhileStillTurning_tip": {
       "v": 1,
-      "t": "A járműnek még mindig ennél a szögnél nagyobb hátrafordulási szöge van hátra, de csak 30%-os teljesítménnyel halad előre, és megállítja az ütközést, így gyorsabban tud kanyarodni.",
+      "t": "A járműnek még mindig előre a szögnél nagyobb hátrafordulási szög van hátra, de csak 30%-os teljesítménnyel halad, és megállítja az ütközést, így gyorsabban tud kanyarodni.",
       "s": 0,
       "d": ""
     },
     "String_ForwardUsage2": {
       "v": 1,
-      "t": "QA távolságot mindig a vezérlőmodul folyamata és a karbantartási pontjaként táplálják be. A NEGATÍV vezérlőérték előremutató, a POZITÍV vezérlőérték pedig visszafelé parancs lesz. Az ellenőrző érték 30%-ra csökken, miközben a járműnek még mindig több fordulási szöge van, mint a \"Csökkentse előre és távolítsa el a csapást, miközben forduljon több mint\" szögnél.",
+      "t": "QA távolságot mindig a vezérlőmodul folyamata és a karbantartási pontjaként táplálják be. A NEGATÍV vezérlőérték előremutató, a POZITÍV vezérlőérték pedig visszafelé parancs lesz. Az ellenőrző érték 30%-ra csökken, egyre a járműnek még mindig fordulási szöge van, mint a \"Csökkentse előre és távolítsa el a csapást, esetleg forduljon több mint\" szögnél.",
       "s": 0,
       "d": ""
     }
