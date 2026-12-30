@@ -252,7 +252,7 @@ jobs:
                   print("FILE ERROR:", source_path, exc, flush=True)
 
           next_index = start_index if file_errors else end_index
-          progress_path.write_text(str(next_index) + "\\n", encoding="utf-8")
+          progress_path.write_text(str(next_index) + "\n", encoding="utf-8")
           report.extend([
               "Batch completed through source file: " + str(end_index),
               "Next source file index: " + str(next_index),
