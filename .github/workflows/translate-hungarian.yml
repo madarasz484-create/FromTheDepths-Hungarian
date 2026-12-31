@@ -259,7 +259,7 @@ jobs:
               "Batch completed through source file: " + str(end_index),
               "Next source file index: " + str(next_index),
               "File errors in this batch: " + str(file_errors),
-              "Checkpoint held because untranslated strings remain: " + str(bool(failed_strings)),
+              "Untranslated strings recorded for later retry: " + str(failed_strings),
               "New Hungarian JSON files: " + str(translated_files),
               "Existing Hungarian files skipped: " + str(skipped_files),
               "Translated unique strings: " + str(translated_strings),
