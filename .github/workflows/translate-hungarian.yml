@@ -188,7 +188,7 @@ jobs:
               start_index = int(progress_path.read_text(encoding="utf-8").strip()) if progress_path.exists() else 0
           except Exception:
               start_index = 0
-          batch_size = 40
+          batch_size = 10
           end_index = min(start_index + batch_size, len(english_files))
           if start_index >= len(english_files):
               print("All source files have been processed. No further translation batch is needed.", flush=True)
@@ -251,12 +251,13 @@ jobs:
                   report.append("FILE ERROR: " + str(source_path) + " | " + str(exc))
                   print("FILE ERROR:", source_path, exc, flush=True)
 
-          next_index = start_index if file_errors else end_index
+          next_index = start_index if (file_errors or failed_strings) else end_index
           progress_path.write_text(str(next_index) + "\n", encoding="utf-8")
           report.extend([
               "Batch completed through source file: " + str(end_index),
               "Next source file index: " + str(next_index),
               "File errors in this batch: " + str(file_errors),
+  "Checkpoint held because untranslated strings remain: " + str(bool(failed_strings)),
               "New Hungarian JSON files: " + str(translated_files),
               "Existing Hungarian files skipped: " + str(skipped_files),
               "Translated unique strings: " + str(translated_strings),
