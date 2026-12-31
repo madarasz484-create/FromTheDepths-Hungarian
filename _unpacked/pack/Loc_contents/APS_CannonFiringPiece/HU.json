@@ -20,7 +20,7 @@
     },
     "Attribute_EnergyUsed_tip": {
       "v": 1,
-      "t": "A pontosság javítására felhasznált energia százalékos aránya. Ezt az energiát nem használják fel a sebesség növelésére. A sínpisztolyház-héjmodulok nagyobb pontosságot biztosítanak ezzel a módszerrel.",
+      "t": "A pontosság javítására felhasznált energia százalékos aránya. Ezt az energiát nem használhatja fel a sebesség növelésére. A szinpisztolyház-héjmodulok nagyobb pontosságot biztosítanak ezzel a módszerrel.",
       "s": 0,
       "d": ""
     },
@@ -56,7 +56,7 @@
     },
     "Attribute_MaxEnergy_tip": {
       "v": 1,
-      "t": "Használjon ennyi energiát minden egyes lövéshez, vagy a lehető legtöbbet a betöltött kagylóhoz (amelyik alacsonyabb)",
+      "t": "Használjon ennyi energiát minden egyes lövéshez, vagy a lehető legtöbbet a betöltött kagylóhoz (amelyik olcsóbban)",
       "s": 0,
       "d": ""
     },
@@ -92,7 +92,7 @@
     },
     "Attribute_CanMagnetsSpin_tip": {
       "v": 2,
-      "t": "Engedélyezze a sínpisztoly vizuális forgását",
+      "t": "Engedélyezze a szinpisztoly vizuális forgását",
       "s": 0,
       "d": ""
     },
@@ -128,19 +128,19 @@
     },
     "Attribute_BarrelSpacing_tip": {
       "v": 1,
-      "t": "Ennek a számnak a csökkentésével csökkentheti a többcsövű fegyverek csőtávolságát. Állítsa nullára, és a lehető legközelebb legyenek egymáshoz, állítsa 0,5 m-re, és a lehető legtávolabb legyenek egymástól. Minden másért kísérletezzen!",
+      "t": "Ennek a számnak csökkentheti a többcsövű fegyverek csőtávolságát. Állítsa nullára, és a lehető legközelebb legyenek egymáshoz, állítsa 0,5 m-re, és a lehető legtávolabb legyenek egymástól. Minden másért kísérletezzen!",
       "s": 0,
       "d": ""
     },
     "Attribute_ForceGauge": {
       "v": 1,
-      "t": "Force desired gauge",
+      "t": "Kényszerítse a kívánt mérőműszert",
       "s": 0,
       "d": ""
     },
     "Attribute_ForceGauge_tip": {
       "v": 1,
-      "t": "Mindig a kívánt mérőkészletet használja a csúszkán. Nem törli a klipeket, és nem indul el, ha nem áll rendelkezésre elegendő mérőnövekedés",
+      "t": "Mindig a kívánt mérőkészletet használd a csúszkán. Nem törli a klipeket, és nem indul el, ha nem áll rendelkezésre elegendő mérőnövekedés",
       "s": 0,
       "d": ""
     },
@@ -224,7 +224,7 @@
     },
     "Tip_CannonUsingMaxComponents": {
       "v": 2,
-      "t": "{0} alkatrészeket használó ágyú",
+      "t": "{0} alkatrészek használt ágyú",
       "s": 0,
       "d": ""
     },
@@ -278,19 +278,19 @@
     },
     "Stats_SustainedFirepower": {
       "v": 1,
-      "t": "(tartós: <<{0}>>)",
+      "t": "(tartók: <<{0}>>)",
       "s": 0,
       "d": ""
     },
     "Stats_SustainedAmmo": {
       "v": 1,
-      "t": "(tartós: <<{0}/s>>)",
+      "t": "(tartók: <<{0}/s>>)",
       "s": 0,
       "d": ""
     },
     "Tip_SustainedFirepower": {
       "v": 1,
-      "t": "Firepower: <<{0}>>{1}",
+      "t": "Tűzerő: <<{0}>>{1}",
       "s": 0,
       "d": ""
     },
@@ -404,7 +404,7 @@
     },
     "Warning_RotationIsOdd": {
       "v": 1,
-      "t": "Az elsütődarab és a köpeny különböző forgással kerül elhelyezésre",
+      "t": "Az elütődarab és a köpeny különböző forgással kerül elhelyezésre",
       "s": 0,
       "d": ""
     },
@@ -452,7 +452,7 @@
     },
     "Attribute_HideInteriorLayers_tip": {
       "v": 1,
-      "t": "0 = kikapcsolva. 1 elrejti a blokkokat a fejlett ágyú belsejében, és csak a külső rétegét tartja meg. A 2 két réteget tart, és így tovább. A rejtett blokkok továbbra is működnek. Gyorsabbá teszi a nagy, fejlett ágyúk rajzolását.",
+      "t": "0 = kikapcsolva. 1 elrejti a blokkokat a fejlett ágyú belsejében, és csak a külső réteget tartja meg. A 2 két réteget tart, és így tovább. A rejtett blokkok továbbra is működnek. Gyorsabbá teszi a nagy, fejlett ágyúk rajzolását.",
       "s": 0,
       "d": ""
     },
@@ -470,7 +470,7 @@
     },
     "Tip_RecoilPush": {
       "v": 1,
-      "t": "Visszapattanás a járművön: <<{0}%>>. A gyors héjak és a hajtóanyag a hordóban nem éget, és kevésbé nyomják.",
+      "t": "Visszapattanás a járművön: <<{0}%>>. A gyors héjak és a hajtóanyag a hordóban nem éget, és kevesebb nyomják.",
       "s": 0,
       "d": ""
     },
@@ -518,7 +518,7 @@
     },
     "Attribute_MaxRPM2_tip": {
       "v": 1,
-      "t": "Állítsa be a percenkénti maximális lövésszámot.",
+      "t": "Állítsa be a percenkénti maximális lövésesszámot.",
       "s": 0,
       "d": ""
     }
