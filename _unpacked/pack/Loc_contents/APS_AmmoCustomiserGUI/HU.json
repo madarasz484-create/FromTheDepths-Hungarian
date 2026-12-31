@@ -8,13 +8,13 @@
     },
     "Attribute_FirePowerPerIntake_Tip": {
       "v": 1,
-      "t": "Minden teljesen kihasznált lőszerfelvétel ennyi tűzerőt ad hozzá (1 tűzerő = 1 kis rakéta robbanófej/másodperc értékű sebzés).",
+      "t": "Minden teljesen használható lőszerfelvétel ennyi tűzerőt ad1 tűzerő = 1 kis rakéta robbanó/másodperc értékű sebzés).",
       "s": 0,
       "d": ""
     },
     "Attribute_ShellPower_Tip": {
       "v": 1,
-      "t": "Mindegyik lövedék nagyjából ennyi kis rakéta robbanófej értékű sebzést okoz.",
+      "t": "Minden lövedék ennyi kis rakéta robófej értékes sebzést okoz.",
       "s": 0,
       "d": ""
     },
@@ -32,7 +32,7 @@
     },
     "Attribute_lengthForFullBurn_Tip": {
       "v": 1,
-      "t": "Ez a hordóhossz elégeti az összes hajtóanyagot, és biztosítja a héj maximális torkolati sebességét. Az egyenlet 6 * hajtóanyaghossz^0,75.",
+      "t": "Ez a hordóhossz elégeti az összes hajtóanyagot, és biztosítja a héj maximálisan torkolati sebességét. Az egyenlet 6 * hajtóanyaghossz^0,75.",
       "s": 0,
       "d": ""
     },
@@ -98,13 +98,13 @@
     },
     "Attribute_HESHSpall_Tip": {
       "v": 5,
-      "t": "A keletkezett töredékek teljes sebzése ez az érték osztva az átadott blokkok páncélzatának négyzetgyökével.\nAz ívott töredékek AP-ja megegyezik a HESH lökéshullám által áthaladt blokkok páncélzatának vastagsággal súlyozott átlagával, ahol a réteg háromszoros számlálásából keletkezik a kipattogzás.",
+      "t": "A keletkezett töredékek teljes sebzése ez az érték osztva az átadott blokkok páncélzatának négyzetgyökével.\nAz ívott töredékek AP-ja megegyezik a HESH lökéshullám által áthaladt három blokkok páncélzatának vastagsággal súlyozott átlagával, ahol a rétegszoros számlálásából keletkezik a kipattogzás.",
       "s": 0,
       "d": ""
     },
     "Attribute_HESHThump_Tip": {
       "v": 1,
-      "t": "A HESH robbanás által okozott kinetikus ütési sérülés.",
+      "t": "A HESH robbanás által kinetikus ütési sérülés.",
       "s": 0,
       "d": ""
     },
@@ -122,7 +122,7 @@
     },
     "Attribute_FragAngle_Tip": {
       "v": 1,
-      "t": "Az a szög, amelyben a töredékek szétterülnek. Ez a héjban lévő összes robbanófej átlaga",
+      "t": "Az a szög, a töredékek szétterülnek. Ez a héjban lévő összes robbanófej átlaga",
       "s": 0,
       "d": ""
     },
@@ -164,7 +164,7 @@
     },
     "DisplayAttribute_Health_Desc": {
       "v": 2,
-      "t": "A sérülések, amelyeket a héj ellenáll, mielőtt megsemmisülne. Ez a héj és a héjon belüli adott modulok térfogatának függvénye.",
+      "t": "A sérülések, azt a héj ellenáll, meg semmisülne. Ez a héj és a héjon belüli adott modulok mennyiségének függvénye.",
       "s": 0,
       "d": ""
     },
@@ -188,7 +188,7 @@
     },
     "Box_ShellHealth": {
       "v": 1,
-      "t": "A héj állapota {0} tényezővel megváltozott (a lézeres lőszerelhárító rendszerek elleni védelem érdekében)",
+      "t": "A héj állapota {0} tényezővel (a lézer lőszerelhárító rendszerek elleni védelem érdekében)",
       "s": 0,
       "d": ""
     },
@@ -200,7 +200,7 @@
     },
     "Box_SpeedModifier": {
       "v": 1,
-      "t": "Sebesség módosító {0}",
+      "t": "Sebesség módosítása {0}",
       "s": 0,
       "d": ""
     },
@@ -242,7 +242,7 @@
     },
     "Slider_TimedFuse_Tip": {
       "v": 1,
-      "t": "A lövedék automatikusan felrobban ennyi másodperccel a kilövés után",
+      "t": "A lövedék legfelrobban ennyi másodperccel a kilövés után",
       "s": 0,
       "d": ""
     },
@@ -254,7 +254,7 @@
     },
     "Slider_ExplodeAbove_Tip": {
       "v": 1,
-      "t": "A lövedék automatikusan felrobban e magasság felett",
+      "t": "A lövedék felrobban e magasság felett",
       "s": 0,
       "d": ""
     },
@@ -266,7 +266,7 @@
     },
     "Slider_ExplodeBelow_Tip": {
       "v": 1,
-      "t": "A héj automatikusan felrobban ezen magasság alatt",
+      "t": "A héj felrobban ezen alatt",
       "s": 0,
       "d": ""
     },
@@ -302,7 +302,7 @@
     },
     "Slider_DepthDistance_Tip": {
       "v": 1,
-      "t": "A héj felrobbanása előtt elért behatolási mélység. Ha a héj kinetikus energiája e mélység előtt elfogy, automatikusan felrobban",
+      "t": "A héj felrobbanása előtt elért behatolási mélység. Ha a kinetikus energiája e mélység előtt elfogy, héj felrobban",
       "s": 0,
       "d": ""
     },
@@ -314,7 +314,7 @@
     },
     "Slider_FirstSurface_Tip": {
       "v": 2,
-      "t": "A héj ennyi másodperccel azután fog felrobbanni, hogy elérte első felületét.",
+      "t": "A héj ennyi másodperccel azután fog felrobbanni, hogy elérje első felületét.",
       "s": 0,
       "d": ""
     },
@@ -326,7 +326,7 @@
     },
     "Slider_AngleTolerance_Tip": {
       "v": 1,
-      "t": "Az a szög, amelyben a héj eltéríthető, mielőtt az inerciális biztosíték kiold.",
+      "t": "Az a szög, biztosít a héj eltéríthető, csak az inerciék kiold.",
       "s": 0,
       "d": ""
     },
@@ -380,7 +380,7 @@
     },
     "Attribute_ShellInaccuracy": {
       "v": 2,
-      "t": "Shell pontatlanság módosító",
+      "t": "Shell pontatlanság módosítása",
       "s": 0,
       "d": ""
     },
@@ -494,7 +494,7 @@
     },
     "Slider_Width_Tip": {
       "v": 2,
-      "t": "A fáklya szélessége egy szabványos héjhoz képest",
+      "t": "A fáklya szélessége egy szabványos héjhoz alkalmas",
       "s": 0,
       "d": ""
     },
@@ -542,7 +542,7 @@
     },
     "SliderPurpose": {
       "v": 3,
-      "t": "Válassza ki a nyomtávot és a vasúti díjat a statisztikákhoz. Nem befolyásolja az ágyú viselkedését.",
+      "t": "Fizetni ki a nyomtávot és a vasúti díjat a statisztikákhoz. Nem befolyásolja az ágyú viselkedését.",
       "s": 0,
       "d": ""
     },
@@ -554,7 +554,7 @@
     },
     "DropDownExplanation_Tip": {
       "v": 1,
-      "t": "Használja ezt a legördülő listát egy mérőeszköz kiválasztásához, amelyet az egyik fegyvere használ, vagy keressen olyan mérőeszközt, amely tökéletesen kitölti a klip hosszát.",
+      "t": "Használja ezt a legördülő listát egy mérőeszközhöz, amely az egyik fegyvert használja, vagy keressen olyan mérőeszközt, amely tökéletesen kitölti a klip hosszát.",
       "s": 0,
       "d": ""
     },
@@ -656,7 +656,7 @@
     },
     "Unit_Speed_Modifier": {
       "v": 1,
-      "t": "{0} [m/s] (a módosító: x{1})",
+      "t": "{0} [m/s] (a módosítás: x{1})",
       "s": 0,
       "d": ""
     },
@@ -776,19 +776,19 @@
     },
     "Attribute_Kinetic": {
       "v": 1,
-      "t": "{0} (a módosító: x{1})",
+      "t": "{0} (a módosítás: x{1})",
       "s": 0,
       "d": ""
     },
     "Attribute_ExpectedAP2": {
       "v": 1,
-      "t": "{0} (a módosító: x{1})",
+      "t": "{0} (a módosítás: x{1})",
       "s": 0,
       "d": ""
     },
     "Attribute_ThumpAP2": {
       "v": 1,
-      "t": "{0} (a módosító: x{1})",
+      "t": "{0} (a módosítás: x{1})",
       "s": 0,
       "d": ""
     },
@@ -884,7 +884,7 @@
     },
     "String_Body": {
       "v": 1,
-      "t": "TEST",
+      "t": "TESZT",
       "s": 0,
       "d": ""
     },
@@ -962,13 +962,13 @@
     },
     "PenFactorShaped_Desc": {
       "v": 1,
-      "t": "Módosítsa az egyensúlyt a réz térfogata (a töredékek száma) és a behatolási mélység között. Ha ezt a magasra állítja, akkor hatalmas behatolási távolságok érhetők el, de a repedés alacsony hozamát eredményezi. Ha alacsonyra állítja, akkor kisebb a behatolási mélység, de nagyobb a repedés.",
+      "t": "Módosítsa az egyensúlyt a réz térfogata (a töredékek száma) és a behatolási mélység között. Ha ezt a magasra állítja, akkor hatalmas behatolási távolságok érhetők el, de a rep alacsony hozamát fizeti. Ha alacsonyra állítja, akkor kisebb a behatolási mélység, de nagyobb a repedés.",
       "s": 0,
       "d": ""
     },
     "PenFactorSec_Desc": {
       "v": 1,
-      "t": "Módosítsa az egyensúlyt a réz térfogata (a töredékek száma) és a behatolási mélység között. Ha ezt magasra állítja, hatalmas behatolási távolságok érhetők el (amely bizonyos blokkokat károsíthat vagy akár el is roncsolhat), de csekély a repedés. Ha alacsonyra állítja, akkor kisebb a behatolási mélység, de nagyobb a repedezés. Gyakorlati példa erre az, ha alacsonyra állítjuk, hogy 100%-os kibocsátást érjünk el 1 méteres páncélzat után, míg magasra állítsuk, hogy 4 méter fémpáncél után kis mértékű repedést érjünk el.",
+      "t": "Módosítsa az egyensúlyt a réz térfogata (a töredékek száma) és a behatolási mélység között. Ha ezt a magasra állítja, hatalmas behatolási távolságból érhető el (amely bizonyos blokkokat károsíthat vagy akár el is roncsolhat), de csekély a repedés. Ha alacsonyra állítja, akkor kisebb a behatolási mélység, de nagyobb a repedezés. Gyakorlati példa erre az, ha alacsonyra állítjuk, hogy 100%-os kibocsátást érjünk el 1 méteres páncélzat után, míg magasra állítsuk, hogy 4 méter fémpáncél után kis mértékű repedést érjünk el.",
       "s": 0,
       "d": ""
     },
@@ -1082,7 +1082,7 @@
     },
     "Attribute_FireOxidizer_Tip": {
       "v": 1,
-      "t": "Minden egységnyi oxidálószer 1 egység tüzelőanyag víz alatti elégetését teszi lehetővé.",
+      "t": "Minden egységnyi oxidálószer 1 egység tüzelőanyag víz alatti elégetését lehetővé teszi.",
       "s": 0,
       "d": ""
     },
@@ -1106,19 +1106,19 @@
     },
     "Attribute_ExpectedKinetic_Tip_v2": {
       "v": 1,
-      "t": "Az okozott kinetikai sérülés, egyenesen arányos a héj sebességével.",
+      "t": "Az kinetikai sérülés, egyenesen arányos a héj sebességével.",
       "s": 0,
       "d": ""
     },
     "Attribute_ExpectedKinetic_v2": {
       "v": 1,
-      "t": "Várható kinetikai károsodás",
+      "t": "Várható kinetikai sérülés",
       "s": 0,
       "d": ""
     },
     "Attribute_ExpectedThump_Tip_v2": {
       "v": 1,
-      "t": "Az okozott ütési sérülés, egyenesen arányos a héj sebességével",
+      "t": "Az ütési sérülés, egyenesen arányos a héj sebességével",
       "s": 0,
       "d": ""
     },
@@ -1172,7 +1172,7 @@
     },
     "Attribute_PierceShed_Tip": {
       "v": 2,
-      "t": "Ahogy a héj átlyukad, a fennmaradó kinetikai károsodásának ezt a részét elkölti a keresztezett szerkezeti blokk méterenként. Ezt a sebzést oldalra osztják a héj AP-jának ütéseként, és kilép a kinetikai költségvetéséből. Tisztán leállítja a túl sok AP-t átütő kagylót az egész járműben.",
+      "t": "Ahogy a héj átlyukad, a fennmaradó kinetikai sérülésnek ezt a részét elkölti a keresztezett szerkezeti blokk méterenként. Ezt a sebzést oldalra osztják a héj AP-jának ütéseként, és kilép a kinetikai költségvetéséből. Tisztán leállítja a túl sok AP-t átütő kagylót az egész járműben.",
       "s": 0,
       "d": ""
     },
@@ -1214,7 +1214,7 @@
     },
     "Button_CopyShell_Tip": {
       "v": 1,
-      "t": "Másolja le ezt a héjkialakítást, hogy bármely jármű beépített héjába beillessze",
+      "t": "Másolja le ezt a héjkialakítást, hogy bármelyik járművel beépített héjába beillessze",
       "s": 0,
       "d": ""
     },
@@ -1232,7 +1232,7 @@
     },
     "Button_PasteShell_TipEmpty": {
       "v": 1,
-      "t": "Először másoljon egy shellt",
+      "t": "először másoljon egy shellt",
       "s": 0,
       "d": ""
     },
@@ -1250,13 +1250,13 @@
     },
     "Attribute_SmokeToHold_Tip": {
       "v": 1,
-      "t": "Ha az egyik ilyen kagyló ilyen gyakran ugyanabba a felhőbe kerül, akkor minden kagyló teljesen feltölti azt. Egy felhő legfeljebb {0} méretű, és a héjak között elvékonyodik.",
+      "t": "Ha az egyik ilyen kagyló ilyen gyakran ugyanabba a felhőbe kerül, akkor minden kagyló teljesen feltölti azt. Egy felhő {0} méretű, és a héjak között elvékonyodik.",
       "s": 0,
       "d": ""
     },
     "Box_FinInaccuracy2": {
       "v": 2,
-      "t": "A pontatlanság-módosító leesik, mivel a héjtest nagyobb része bordákból áll, csökkenő hozamokkal: a bordákban lévő test egyötöde {0}-t, fele {1}-t, a teljesen bordás test pedig {2}-t ad. A test minden modulból áll, kivéve a fejet és a burkolatokat.",
+      "t": "A pontatlanság-módosító leesik, mivel a héjtest nagyobb része bordákból áll, csökkenő hozamokkal: a bordákban lévő test egyötöde {0}-t, fele {1}-t, a teljesen bordás test pedig {2}-t a {2}-t. A test minden modulból áll, ki a fejet és a burkolatokat.",
       "s": 0,
       "d": ""
     }
